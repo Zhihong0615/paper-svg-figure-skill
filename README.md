@@ -65,9 +65,10 @@ uv run scripts/render_and_diff.py \
 ## Repository Structure
 ```text
 paper-svg-figure-skill/
-├── SKILL.md                      # Universal Agent Skill instructions
+├── SKILL.md                      # Universal Agent Skill (3-Stage Protocol + 7-Point Anti-Slop Checklist)
 ├── README.md
 ├── scripts/
+│   ├── hw_primitives.py          # Zero-dep Top-Venue Hardware SVG Component Library (3D mem, MUX, FIFO, ALU tree, PE grid, pipe arrows, zoom cones)
 │   ├── search_exemplars.py       # Keyword & archetype search across all 101 exemplars
 │   ├── svg_to_png.py             # Fast resvg SVG -> PNG renderer
 │   └── render_and_diff.py        # 1:1 visual diff heatmap & IoU/MAE scorer
