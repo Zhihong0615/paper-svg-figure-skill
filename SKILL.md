@@ -65,21 +65,29 @@ from hw_primitives import SvgCanvas
 c = SvgCanvas(1200, 560, palette="tellme_pastel")
 ```
 
-### Required Hardware Primitives (Use Instead of Plain Rectangles!)
+### Required Hardware Primitives (22+ Components — Use Instead of Plain Rectangles!)
 | Hardware Concept | Use `hw_primitives.py` Method |
 | :--- | :--- |
-| Subsystem / Stage container | `c.zone(..., style="dashed" \| "tab" \| "tinted")` |
-| SRAM / BRAM / URAM / LUT / KV-Cache | `c.mem_stack(..., layers=3)` (3D stacked bank) |
-| FIFO / Register / Vector stream (`P0..P7`) | `c.fifo_cells(..., cells=[...])` |
-| MUX / Demux / Arbiter | `c.mux(..., orientation="right" \| "down")` |
-| Adder / ALU / Reduction / Precompute tree | `c.adder_tree(..., leaves=4, op="+")` |
-| Scalar/elementwise op (`+`, `×`, `÷`, `σ`) | `c.op_circle(..., symbol="σ")` |
-| 2D PE / Systolic / AIE Tile Array | `c.pe_grid(..., highlight=(0,3), cascade_arrows=True, broadcast_arrows=True)` |
-| Wide data bus / tensor stream | `c.pipe_arrow(..., width=16)` |
+| Subsystem / Stage container | `c.zone(..., style="dashed" \| "tab" \| "tinted", shadow=True)` |
+| Multi-function horizontal swimlanes | `c.swimlane(..., label="RMSNorm")` (SkipOPU style) |
+| Off-chip HBM / Stacked DRAM | `c.hbm_stack(..., dies=4, label="HBM2E")` |
+| Crossbar / NoC Interconnect Switch | `c.crossbar(..., n_ports=4, label="AXI Crossbar")` |
+| SRAM / BRAM / URAM / KV-Cache | `c.mem_stack(..., layers=3)` (3D stacked bank) |
+| 3D LUT / Memory Table with live entries | `c.lut_table_3d(..., rows=[[...]], header="TL-LUT Bank")` |
+| Tiled Matrix Grid (`A × B`) | `c.matrix_grid(..., highlights={(0,0): ("blue","A0")})` |
+| Bit-level DSP packing strip | `c.bit_row(..., colors=[...], strike=True, right_label="36b")` |
+| FIFO / Register / Vector stream (`P0..P7`) | `c.fifo_cells(..., cells=[...], cell_colors=[...])` |
+| MUX / Demux / Arbiter | `c.mux(..., orientation="right" \| "down", gradient=True)` |
+| Adder / ALU / Precompute tree | `c.adder_tree(..., leaves=4, op="+")` |
+| Scalar/elementwise op (`+`, `×`, `÷√`, `σ`) | `c.op_circle(..., symbol="σ")` |
+| 2D PE / Systolic / AIE Tile Array | `c.pe_grid(..., highlight=(0,2), cascade_arrows=True, broadcast_arrows=True)` |
+| Wide metallic data bus / tensor stream | `c.pipe_arrow(..., width=16, gradient=True)` + `c.bus_tick(..., label="512b")` |
+| Dimension curly brace (`N_TL`, `M×N`) | `c.curly_brace(..., side="top" \| "right", label="N_TL")` |
 | Routing wire / control signal | `c.ortho_arrow(points, dashed=...)` or `c.curved_arrow(...)` |
-| Macro-to-micro zoom-in | `c.zoom_cone(src_rect, dst_rect)` |
+| Macro-to-micro shaded zoom-in | `c.zoom_cone(src_rect, dst_rect, shaded=True)` |
 | Overlapped execution schedule | `c.pipeline_staircase(..., stages=[...])` |
-| Subfigure caption & legend | `c.subfig_label(...)`, `c.legend_bar(...)` |
+| Folded-corner User API / Code card | `c.code_card(..., lines=[...], title="USER API")` + `c.chip_icon(...)` |
+| Math subscripts/superscripts & captions | `c.math_text(...)`, `c.subfig_label(...)`, `c.legend_bar(...)` |
 
 - Keep `draw.py` cleanly parameterized with semantic `<g id="...">` groups so the user can edit any layer in Inkscape / Illustrator / Figma.
 - For **data plots** (line, bar, scatter, heatmap), use `matplotlib` with `plt.rcParams["svg.fonttype"] = "none"` or pure SVG XML, consulting `<SKILL_DIR>/references/design_guidelines.md`.
