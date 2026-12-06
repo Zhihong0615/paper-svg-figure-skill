@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="DejaVu Sans" fill="#000000" xmlns="http://www.w3.org/2000/svg" width="796" height="502" viewBox="0 0 796 502">
+  <title>Scheduler efficiency by number of tasks stolen per request</title>
+  <rect width="796" height="502" fill="#ffffff" />
+  <g id="grid" stroke="#a5a6a5" stroke-width="1.36" stroke-dasharray="5.04 2.197">
+    <line x1="149.15" y1="434.75" x2="149.15" y2="20.79" />
+    <line x1="250.83833333333334" y1="434.75" x2="250.83833333333334" y2="20.79" />
+    <line x1="352.52666666666664" y1="434.75" x2="352.52666666666664" y2="20.79" />
+    <line x1="454.21500000000003" y1="434.75" x2="454.21500000000003" y2="20.79" />
+    <line x1="555.9033333333333" y1="434.75" x2="555.9033333333333" y2="20.79" />
+    <line x1="657.5916666666667" y1="434.75" x2="657.5916666666667" y2="20.79" />
+    <line x1="759.28" y1="434.75" x2="759.28" y2="20.79" />
+    <line x1="80.26" y1="434.75" x2="769.82" y2="434.75" />
+    <line x1="80.26" y1="383.64382716049386" x2="769.82" y2="383.64382716049386" />
+    <line x1="80.26" y1="332.53765432098766" x2="769.82" y2="332.53765432098766" />
+    <line x1="80.26" y1="281.43148148148146" x2="769.82" y2="281.43148148148146" />
+    <line x1="80.26" y1="230.32530864197534" x2="769.82" y2="230.32530864197534" />
+    <line x1="80.26" y1="179.21913580246917" x2="769.82" y2="179.21913580246917" />
+    <line x1="80.26" y1="128.11296296296297" x2="769.82" y2="128.11296296296297" />
+    <line x1="80.26" y1="77.00679012345682" x2="769.82" y2="77.00679012345682" />
+    <line x1="80.26" y1="25.90061728395068" x2="769.82" y2="25.90061728395068" />
+  </g>
+  <g id="axes" stroke="#000000" stroke-width="1.15">
+    <rect x="80.26" y="20.79" width="689.5600000000001" height="413.96" fill="none" />
+    <line x1="149.15" y1="434.75" x2="149.15" y2="439.6" />
+    <line x1="250.83833333333334" y1="434.75" x2="250.83833333333334" y2="439.6" />
+    <line x1="352.52666666666664" y1="434.75" x2="352.52666666666664" y2="439.6" />
+    <line x1="454.21500000000003" y1="434.75" x2="454.21500000000003" y2="439.6" />
+    <line x1="555.9033333333333" y1="434.75" x2="555.9033333333333" y2="439.6" />
+    <line x1="657.5916666666667" y1="434.75" x2="657.5916666666667" y2="439.6" />
+    <line x1="759.28" y1="434.75" x2="759.28" y2="439.6" />
+    <line x1="75.41000000000001" y1="434.75" x2="80.26" y2="434.75" />
+    <line x1="75.41000000000001" y1="383.64382716049386" x2="80.26" y2="383.64382716049386" />
+    <line x1="75.41000000000001" y1="332.53765432098766" x2="80.26" y2="332.53765432098766" />
+    <line x1="75.41000000000001" y1="281.43148148148146" x2="80.26" y2="281.43148148148146" />
+    <line x1="75.41000000000001" y1="230.32530864197534" x2="80.26" y2="230.32530864197534" />
+    <line x1="75.41000000000001" y1="179.21913580246917" x2="80.26" y2="179.21913580246917" />
+    <line x1="75.41000000000001" y1="128.11296296296297" x2="80.26" y2="128.11296296296297" />
+    <line x1="75.41000000000001" y1="77.00679012345682" x2="80.26" y2="77.00679012345682" />
+    <line x1="75.41000000000001" y1="25.90061728395068" x2="80.26" y2="25.90061728395068" />
+  </g>
+  <g id="tick-labels">
+    <text transform="translate(149.15 454.95) scale(0.987 1)" font-size="13.9" text-anchor="middle">16</text>
+    <text transform="translate(250.83833333333334 454.95) scale(0.987 1)" font-size="13.9" text-anchor="middle">32</text>
+    <text transform="translate(352.52666666666664 454.95) scale(0.987 1)" font-size="13.9" text-anchor="middle">64</text>
+    <text transform="translate(454.21500000000003 454.95) scale(0.987 1)" font-size="13.9" text-anchor="middle">128</text>
+    <text transform="translate(555.9033333333333 454.95) scale(0.987 1)" font-size="13.9" text-anchor="middle">256</text>
+    <text transform="translate(657.5916666666667 454.95) scale(0.987 1)" font-size="13.9" text-anchor="middle">512</text>
+    <text transform="translate(759.28 454.95) scale(0.987 1)" font-size="13.9" text-anchor="middle">1024</text>
+    <text transform="translate(70.71000000000001 439.85) scale(0.987 1)" font-size="13.9" text-anchor="end">20</text>
+    <text transform="translate(70.71000000000001 388.7438271604939) scale(0.987 1)" font-size="13.9" text-anchor="end">30</text>
+    <text transform="translate(70.71000000000001 337.6376543209877) scale(0.987 1)" font-size="13.9" text-anchor="end">40</text>
+    <text transform="translate(70.71000000000001 286.5314814814815) scale(0.987 1)" font-size="13.9" text-anchor="end">50</text>
+    <text transform="translate(70.71000000000001 235.42530864197533) scale(0.987 1)" font-size="13.9" text-anchor="end">60</text>
+    <text transform="translate(70.71000000000001 184.31913580246916) scale(0.987 1)" font-size="13.9" text-anchor="end">70</text>
+    <text transform="translate(70.71000000000001 133.21296296296296) scale(0.987 1)" font-size="13.9" text-anchor="end">80</text>
+    <text transform="translate(70.71000000000001 82.10679012345682) scale(0.987 1)" font-size="13.9" text-anchor="end">90</text>
+    <text transform="translate(70.71000000000001 31.00061728395068) scale(0.987 1)" font-size="13.9" text-anchor="end">100</text>
+  </g>
+  <g id="axis-titles">
+    <text transform="translate(425.04 478.1) scale(0.983 1)" font-size="19.45" text-anchor="middle">Number of tasks stolen per request</text>
+    <text transform="translate(35 227.77) rotate(-90) translate(0 0) scale(0.983 1)" font-size="19.45" text-anchor="middle">Efficiency (%)</text>
+  </g>
+  <g id="efficiency-series">
+    <polyline points="149.150,381.778 250.838,303.433 352.527,200.377 454.215,147.150 555.903,160.642 657.592,209.116 759.280,172.831" stroke="#1f77b3" stroke-width="2.78" stroke-linejoin="round" fill="none" />
+    <g id="sample-markers">
+      <circle cx="149.15" cy="381.77845185185186" r="4.85" fill="#1f77b3" />
+      <circle cx="250.83833333333334" cy="303.4326888888889" r="4.85" fill="#1f77b3" />
+      <circle cx="352.52666666666664" cy="200.37709135802473" r="4.85" fill="#1f77b3" />
+      <circle cx="454.21500000000003" cy="147.150012345679" r="4.85" fill="#1f77b3" />
+      <circle cx="555.9033333333333" cy="160.64204197530864" r="4.85" fill="#1f77b3" />
+      <circle cx="657.5916666666667" cy="209.1162469135802" r="4.85" fill="#1f77b3" />
+      <circle cx="759.28" cy="172.83086419753084" r="4.85" fill="#1f77b3" />
+    </g>
+  </g>
+  <g id="legend">
+    <rect x="647.84" y="403.69" width="115.04" height="24.13" rx="2.78" fill="#ffffff" fill-opacity="0.8" stroke="#d5d5d5" stroke-width="1.1" />
+    <line x1="652" y1="414.98" x2="681.95" y2="414.98" stroke="#1f77b3" stroke-width="2.78" />
+    <circle cx="667" cy="414.98" r="4.85" fill="#1f77b3" />
+    <text transform="translate(691.55 419.98) scale(0.987 1)" font-size="13.9" text-anchor="start">Efficiency</text>
+  </g>
+</svg>

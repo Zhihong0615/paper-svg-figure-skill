@@ -1,0 +1,304 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="Liberation Sans" font-size="24.15" xmlns="http://www.w3.org/2000/svg" width="2179" height="533" viewBox="0 0 2179 533">
+  <defs>
+    <marker id="blue-tip" markerUnits="userSpaceOnUse" orient="auto-start-reverse" markerWidth="11.6" markerHeight="11.6" refX="11.6" refY="5.8">
+      <polygon points="0,0 11.6,5.8 0,11.6 3.364,5.8" fill="#0f739d" />
+    </marker>
+    <marker id="purple-tip" markerUnits="userSpaceOnUse" orient="auto-start-reverse" markerWidth="11.6" markerHeight="11.6" refX="11.6" refY="5.8">
+      <polygon points="0,0 11.6,5.8 0,11.6 3.364,5.8" fill="#9573a6" />
+    </marker>
+    <marker id="reconfig-tip" markerUnits="userSpaceOnUse" orient="auto-start-reverse" markerWidth="22" markerHeight="22.4" refX="22" refY="11.2">
+      <polygon points="0,0 22,11.2 0,22.4 6.38,11.2" fill="#cca2be" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="2179" height="533" rx="0" fill="#ffffff" stroke="none" stroke-width="1.2" />
+  <g id="single">
+    <rect x="186.6" y="50.4" width="347.5" height="415.4" rx="36" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
+    <rect x="317.3" y="19.4" width="66" height="24.5" rx="0" fill="#fafafa" stroke="none" stroke-width="1.2" />
+    <text x="349.95" y="37.83" text-anchor="middle" fill="#000000">FPGA</text>
+    <g id="single-host">
+      <rect x="21.1" y="67.4" width="156.9" height="386.4" rx="24" fill="#ff9999" stroke="#b8534f" stroke-width="1.2" />
+      <rect x="73.6" y="22" width="51" height="28" rx="0" fill="#fafafa" stroke="none" stroke-width="1.2" />
+      <text x="98.65" y="43.980000000000004" text-anchor="middle" fill="#000000">CPU</text>
+      <text x="99.15" y="96.88" text-anchor="middle" fill="#000000">Overlay class</text>
+      <rect x="33.2" y="162.8" width="132.7" height="48.2" rx="7.23" fill="#f7cdcc" stroke="#b8534f" stroke-width="1.2" />
+      <text x="98.75" y="194.98000000000002" text-anchor="middle" fill="#000000">MMIO</text>
+      <rect x="33.2" y="224.4" width="132.7" height="154.4" rx="20" fill="#f7cdcc" stroke="#b8534f" stroke-width="1.2" />
+      <text x="99.25" y="253.88" text-anchor="middle" fill="#000000">DMA</text>
+      <rect x="45.3" y="259.0" width="108.5" height="48.3" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
+      <text x="98.75" y="290.97999999999996" text-anchor="middle" fill="#000000">send</text>
+      <rect x="45.3" y="319.3" width="108.5" height="48.3" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
+      <text x="98.75" y="351.28" text-anchor="middle" fill="#000000">recv</text>
+    </g>
+    <g id="single-fpga">
+      <rect x="196.2" y="67.4" width="122" height="386.4" rx="19" fill="#fff1cc" stroke="#d5b556" stroke-width="1.2" />
+      <text x="256.84999999999997" y="96.88" text-anchor="middle" fill="#000000">Static</text>
+      <text x="256.84999999999997" y="125.98" text-anchor="middle" fill="#000000">Region</text>
+      <text x="253.75" y="231.88" text-anchor="middle" fill="#000000">Registers</text>
+      <text x="256.84999999999997" y="405.88" text-anchor="middle" fill="#000000">DMA</text>
+      <text x="259.95" y="434.88" text-anchor="middle" fill="#000000">streams</text>
+      <g id="single-layer-0">
+        <rect x="380.9" y="114.2" width="124.2" height="338" rx="19" fill="#b9dfa5" stroke="#81b366" stroke-width="1.2" />
+        <rect x="393.59999999999997" y="146.8" width="99.5" height="281.5" rx="17" fill="#b9c7d3" stroke="#23445c" stroke-width="1.2" />
+        <text x="402.04999999999995" y="454.78" text-anchor="start" fill="#000000">Appk</text>
+      </g>
+      <g id="single-layer-1">
+        <rect x="361.6" y="91.3" width="124.3" height="338.2" rx="19" fill="#b9dfa5" stroke="#81b366" stroke-width="1.2" />
+        <rect x="374.3" y="123.9" width="99.6" height="281.7" rx="17" fill="#b9c7d3" stroke="#23445c" stroke-width="1.2" />
+        <text x="382.75" y="432.08" text-anchor="start" fill="#000000">App2</text>
+      </g>
+      <g id="single-layer-2">
+        <rect x="324.1" y="67.4" width="142.3" height="338.1" rx="19" fill="#b9dfa5" stroke="#81b366" stroke-width="1.2" />
+        <rect x="336.8" y="103.60000000000001" width="117.60000000000001" height="277.70000000000005" rx="17" fill="#b9c7d3" stroke="#23445c" stroke-width="1.2" />
+        <text x="345.25" y="408.08" text-anchor="start" fill="#000000">App1</text>
+      </g>
+      <text x="389.84999999999997" y="96.88" text-anchor="middle" fill="#000000">PR Region</text>
+      <text x="395.04999999999995" y="132.98" text-anchor="middle" fill="#000000">Verilog</text>
+      <rect x="354.2" y="164" width="87.7" height="48.3" rx="7" fill="#d5e7d4" stroke="#81b366" stroke-width="1.2" />
+      <text x="397.65" y="196.08" text-anchor="middle" fill="#000000">AXI Lite</text>
+      <rect x="354.2" y="260.6" width="87.7" height="46.8" rx="7" fill="#d5e7d4" stroke="#81b366" stroke-width="1.2" />
+      <text x="397.65" y="277.18" text-anchor="middle" fill="#000000">AXI</text>
+      <text x="397.65" y="306.18" text-anchor="middle" fill="#000000">Stream</text>
+      <rect x="354.2" y="319.4" width="87.7" height="48.2" rx="7" fill="#d5e7d4" stroke="#81b366" stroke-width="1.2" />
+      <text x="397.65" y="335.97999999999996" text-anchor="middle" fill="#000000">AXI</text>
+      <text x="397.65" y="364.97999999999996" text-anchor="middle" fill="#000000">Stream</text>
+      <path d="M230.05 170.1 H266.05 A6.15 18.1 0 0 1 266.05 206.3 H230.05 A6.15 18.1 0 0 1 230.05 170.1 Z" stroke="#0f739d" stroke-width="1.2" fill="#b0ddf0" stroke-linejoin="round" />
+      <ellipse cx="266.05" cy="188.2" rx="6.15" ry="18.1" fill="#b0ddf0" stroke="#0f739d" stroke-width="1.2" />
+      <path d="M217.25 265.1 H283.35 A6.15 18.1 0 0 1 283.35 301.3 H217.25 A6.15 18.1 0 0 1 217.25 265.1 Z" stroke="#9573a6" stroke-width="1.2" fill="#e1d5e7" stroke-linejoin="round" />
+      <ellipse cx="217.25" cy="283.20000000000005" rx="6.15" ry="18.1" fill="#e1d5e7" stroke="#9573a6" stroke-width="1.2" />
+      <path d="M215.45000000000002 327.9 H281.55000000000007 A6.15 18.1 0 0 1 281.55000000000007 364.09999999999997 H215.45000000000002 A6.15 18.1 0 0 1 215.45000000000002 327.9 Z" stroke="#9573a6" stroke-width="1.2" fill="#e1d5e7" stroke-linejoin="round" />
+      <ellipse cx="215.45000000000002" cy="346.0" rx="6.15" ry="18.1" fill="#e1d5e7" stroke="#9573a6" stroke-width="1.2" />
+      <path d="M166 187 L223.9 188.2" stroke="#0f739d" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#blue-tip)" marker-start="url(#blue-tip)" />
+      <path d="M272.2 188.2 L354.2 188.2" stroke="#0f739d" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#blue-tip)" marker-start="url(#blue-tip)" />
+      <path d="M153.8 283.1 L211.1 283.1" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M289.5 283.1 L354.2 283.6" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M209.3 345.2 L153.8 344.7" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M354.2 344.5 L287.7 345.9" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+    </g>
+    <g id="single-reconfiguration">
+      <path d="M395.4 67.4 C456 39 480 40 466.4 91.3" stroke="#cca2be" stroke-width="4.8" fill="none" stroke-linejoin="round" marker-start="url(#reconfig-tip)" marker-end="url(#reconfig-tip)" />
+      <path d="M483.4 111.1 Q554 55 505.1 164" stroke="#cca2be" stroke-width="4.8" fill="none" stroke-linejoin="round" marker-start="url(#reconfig-tip)" marker-end="url(#reconfig-tip)" />
+      <rect x="477.6" y="58.2" width="94.6" height="28" rx="0" fill="#fafafa" stroke="none" stroke-width="1.2" />
+      <text x="477.25" y="79.98" text-anchor="start" fill="#cca2be">Reconfig</text>
+    </g>
+  </g>
+  <g id="independent">
+    <rect x="770.6" y="50.4" width="480.4" height="439.5" rx="36" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
+    <rect x="966.6" y="19.4" width="66" height="24.5" rx="0" fill="#fafafa" stroke="none" stroke-width="1.2" />
+    <text x="999.25" y="37.83" text-anchor="middle" fill="#000000">FPGA</text>
+    <g id="independent-host">
+      <rect x="605.3" y="67.4" width="156.9" height="386.4" rx="24" fill="#ff9999" stroke="#b8534f" stroke-width="1.2" />
+      <rect x="659.1" y="22" width="51" height="28" rx="0" fill="#fafafa" stroke="none" stroke-width="1.2" />
+      <text x="684.15" y="43.980000000000004" text-anchor="middle" fill="#000000">CPU</text>
+      <text x="683.3499999999999" y="96.88" text-anchor="middle" fill="#000000">Overlay class</text>
+      <rect x="617.4" y="122.8" width="132.7" height="31.4" rx="4.71" fill="#f7cdcc" stroke="#b8534f" stroke-width="1.2" />
+      <text x="682.9499999999999" y="146.58" text-anchor="middle" fill="#000000">MMIO</text>
+      <rect x="617.4" y="159.2" width="132.7" height="89.3" rx="13" fill="#f7cdcc" stroke="#b8534f" stroke-width="1.2" />
+      <rect x="629.5" y="173.1" width="108.5" height="27.2" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
+      <text x="682.9499999999999" y="194.68" text-anchor="middle" fill="#000000">send</text>
+      <rect x="629.5" y="207.0" width="108.5" height="27.2" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
+      <text x="682.9499999999999" y="228.58" text-anchor="middle" fill="#000000">recv</text>
+      <rect x="617.4" y="315.1" width="132.7" height="31.4" rx="4.71" fill="#f7cdcc" stroke="#b8534f" stroke-width="1.2" />
+      <text x="682.9499999999999" y="338.88" text-anchor="middle" fill="#000000">MMIO</text>
+      <rect x="617.4" y="351.5" width="132.7" height="89.3" rx="13" fill="#f7cdcc" stroke="#b8534f" stroke-width="1.2" />
+      <rect x="629.5" y="365.4" width="108.5" height="27.2" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
+      <text x="682.9499999999999" y="386.97999999999996" text-anchor="middle" fill="#000000">send</text>
+      <rect x="629.5" y="399.29999999999995" width="108.5" height="27.2" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
+      <text x="682.9499999999999" y="420.87999999999994" text-anchor="middle" fill="#000000">recv</text>
+    </g>
+    <g id="independent-fpga">
+      <rect x="780.2" y="67.4" width="122" height="386.4" rx="19" fill="#fff1cc" stroke="#d5b556" stroke-width="1.2" />
+      <text x="840.75" y="96.88" text-anchor="middle" fill="#000000">Static</text>
+      <text x="840.75" y="125.88" text-anchor="middle" fill="#000000">Region</text>
+      <g id="independent-rp0-spare">
+        <rect x="952.9" y="79.5" width="262" height="193.2" rx="29" fill="#b9dfa5" stroke="#81b366" stroke-width="1.2" />
+        <rect x="965.6999999999999" y="119.8" width="237.2" height="132.6" rx="20" fill="#b9c7d3" stroke="#23445c" stroke-width="1.2" />
+        <text x="960.55" y="108.98" text-anchor="start" fill="#000000">Cocotb-Pynq-PR</text>
+        <text x="1180.5500000000002" y="265.08" text-anchor="start" fill="#000000">App2</text>
+        <text x="1037.5500000000002" y="253.78" text-anchor="middle" fill="#000000">Stream</text>
+      </g>
+      <g id="independent-rp0-active">
+        <rect x="908.1" y="67.4" width="262" height="193.2" rx="29" fill="#b9dfa5" stroke="#81b366" stroke-width="1.2" />
+        <rect x="920.9" y="107.7" width="237.2" height="132.6" rx="20" fill="#b9c7d3" stroke="#23445c" stroke-width="1.2" />
+        <text x="915.75" y="96.88000000000001" text-anchor="start" fill="#000000">Cocotb-Pynq-PR</text>
+        <text x="1154.75" y="136.88000000000002" text-anchor="end" fill="#000000">Verilog</text>
+        <text x="1163.75" y="257.67999999999995" text-anchor="end" fill="#000000">App1</text>
+        <rect x="938.3000000000001" y="118.80000000000001" width="95.2" height="37.6" rx="5.264000000000001" fill="#d5e7d4" stroke="#81b366" stroke-width="1.2" />
+        <text x="985.25" y="145.08" text-anchor="middle" fill="#000000">AXI Lite</text>
+        <rect x="938.3000000000001" y="170.10000000000002" width="143.6" height="27.2" rx="3.8080000000000003" fill="#d5e7d4" stroke="#81b366" stroke-width="1.2" />
+        <text x="1009.4499999999999" y="191.18" text-anchor="middle" fill="#000000">AXI Stream</text>
+        <rect x="938.3000000000001" y="206.9" width="143.6" height="24.1" rx="3.3740000000000006" fill="#d5e7d4" stroke="#81b366" stroke-width="1.2" />
+        <text x="1009.4499999999999" y="226.43" text-anchor="middle" fill="#000000">AXI Stream</text>
+      </g>
+      <path d="M816.15 122.8 H852.0500000000001 A6.15 15.7 0 0 1 852.0500000000001 154.2 H816.15 A6.15 15.7 0 0 1 816.15 122.8 Z" stroke="#0f739d" stroke-width="1.2" fill="#b0ddf0" stroke-linejoin="round" />
+      <ellipse cx="852.0500000000001" cy="138.5" rx="6.15" ry="15.7" fill="#b0ddf0" stroke="#0f739d" stroke-width="1.2" />
+      <path d="M750.0999999999999 138.5 L810.0 138.5" stroke="#0f739d" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#blue-tip)" marker-start="url(#blue-tip)" />
+      <path d="M858.2 138.5 L938.3000000000001 138.15" stroke="#0f739d" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#blue-tip)" marker-start="url(#blue-tip)" />
+      <path d="M800.8499999999999 167.8 H867.15 A6.15 16.2 0 0 1 867.15 200.20000000000002 H800.8499999999999 A6.15 16.2 0 0 1 800.8499999999999 167.8 Z" stroke="#9573a6" stroke-width="1.2" fill="#e1d5e7" stroke-linejoin="round" />
+      <ellipse cx="800.8499999999999" cy="184.0" rx="6.15" ry="16.2" fill="#e1d5e7" stroke="#9573a6" stroke-width="1.2" />
+      <path d="M738.0 185.8 L794.6999999999999 185.0" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M873.3 184.0 L938.3000000000001 183.5" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M800.8499999999999 204.5 H867.15 A6.15 16.2 0 0 1 867.15 236.9 H800.8499999999999 A6.15 16.2 0 0 1 800.8499999999999 204.5 Z" stroke="#9573a6" stroke-width="1.2" fill="#e1d5e7" stroke-linejoin="round" />
+      <ellipse cx="800.8499999999999" cy="220.7" rx="6.15" ry="16.2" fill="#e1d5e7" stroke="#9573a6" stroke-width="1.2" />
+      <path d="M794.6999999999999 220.7 L738.0 220.39999999999998" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M938.3000000000001 220.0 L873.3 220.7" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <g id="independent-rp1-spare">
+        <rect x="952.9" y="284.70000000000005" width="262" height="193.2" rx="29" fill="#b9dfa5" stroke="#81b366" stroke-width="1.2" />
+        <rect x="965.6999999999999" y="325.00000000000006" width="237.2" height="132.6" rx="20" fill="#b9c7d3" stroke="#23445c" stroke-width="1.2" />
+        <text x="960.55" y="314.18" text-anchor="start" fill="#000000">Cocotb-Pynq-PR</text>
+        <text x="1180.5500000000002" y="462.08000000000004" text-anchor="start" fill="#000000">App4</text>
+        <text x="1037.5500000000002" y="458.98" text-anchor="middle" fill="#000000">Stream</text>
+      </g>
+      <g id="independent-rp1-active">
+        <rect x="908.1" y="260.6" width="262" height="193.2" rx="29" fill="#b9dfa5" stroke="#81b366" stroke-width="1.2" />
+        <rect x="920.9" y="300.90000000000003" width="237.2" height="132.6" rx="20" fill="#b9c7d3" stroke="#23445c" stroke-width="1.2" />
+        <text x="915.75" y="290.08" text-anchor="start" fill="#000000">Cocotb-Pynq-PR</text>
+        <text x="1154.75" y="330.08" text-anchor="end" fill="#000000">Verilog</text>
+        <text x="1163.75" y="450.88" text-anchor="end" fill="#000000">App3</text>
+        <rect x="938.3000000000001" y="312.0" width="95.2" height="37.6" rx="5.264000000000001" fill="#d5e7d4" stroke="#81b366" stroke-width="1.2" />
+        <text x="985.25" y="338.28" text-anchor="middle" fill="#000000">AXI Lite</text>
+        <rect x="938.3000000000001" y="363.3" width="143.6" height="27.2" rx="3.8080000000000003" fill="#d5e7d4" stroke="#81b366" stroke-width="1.2" />
+        <text x="1009.4499999999999" y="384.38" text-anchor="middle" fill="#000000">AXI Stream</text>
+        <rect x="938.3000000000001" y="400.1" width="143.6" height="24.1" rx="3.3740000000000006" fill="#d5e7d4" stroke="#81b366" stroke-width="1.2" />
+        <text x="1009.4499999999999" y="419.63" text-anchor="middle" fill="#000000">AXI Stream</text>
+      </g>
+      <path d="M816.15 315.1 H852.0500000000001 A6.15 15.7 0 0 1 852.0500000000001 346.5 H816.15 A6.15 15.7 0 0 1 816.15 315.1 Z" stroke="#0f739d" stroke-width="1.2" fill="#b0ddf0" stroke-linejoin="round" />
+      <ellipse cx="852.0500000000001" cy="330.8" rx="6.15" ry="15.7" fill="#b0ddf0" stroke="#0f739d" stroke-width="1.2" />
+      <path d="M750.0999999999999 330.8 L810.0 330.8" stroke="#0f739d" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#blue-tip)" marker-start="url(#blue-tip)" />
+      <path d="M858.2 330.8 L938.3000000000001 330.8" stroke="#0f739d" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#blue-tip)" marker-start="url(#blue-tip)" />
+      <path d="M800.8499999999999 360.1 H867.15 A6.15 16.2 0 0 1 867.15 392.5 H800.8499999999999 A6.15 16.2 0 0 1 800.8499999999999 360.1 Z" stroke="#9573a6" stroke-width="1.2" fill="#e1d5e7" stroke-linejoin="round" />
+      <ellipse cx="800.8499999999999" cy="376.3" rx="6.15" ry="16.2" fill="#e1d5e7" stroke="#9573a6" stroke-width="1.2" />
+      <path d="M738.0 378.1 L794.6999999999999 377.3" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M873.3 376.3 L938.3000000000001 375.8" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M800.8499999999999 396.8 H867.15 A6.15 16.2 0 0 1 867.15 429.2 H800.8499999999999 A6.15 16.2 0 0 1 800.8499999999999 396.8 Z" stroke="#9573a6" stroke-width="1.2" fill="#e1d5e7" stroke-linejoin="round" />
+      <ellipse cx="800.8499999999999" cy="413.0" rx="6.15" ry="16.2" fill="#e1d5e7" stroke="#9573a6" stroke-width="1.2" />
+      <path d="M794.6999999999999 413.0 L738.0 412.7" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M938.3000000000001 412.3 L873.3 413.0" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+    </g>
+    <g id="independent-reconfiguration">
+      <g transform="translate(0.0 0)">
+        <path d="M1038.8 67.4 C1117 37 1162 26 1184 42 C1197 50 1199 62 1196 80.9" stroke="#cca2be" stroke-width="4.8" fill="none" stroke-linejoin="round" marker-start="url(#reconfig-tip)" marker-end="url(#reconfig-tip)" />
+        <path d="M1038.8 454 C1029 482 1036 499 1066 500.5 C1094 502 1138 490 1177.8 477.9" stroke="#cca2be" stroke-width="4.8" fill="none" stroke-linejoin="round" marker-start="url(#reconfig-tip)" marker-end="url(#reconfig-tip)" />
+        <rect x="1195.8" y="486" width="94.8" height="27" rx="0" fill="#fafafa" stroke="none" stroke-width="1.2" />
+        <text x="1195.65" y="506.78" text-anchor="start" fill="#cca2be">Reconfig</text>
+      </g>
+      <rect x="1208.2" y="39.1" width="94.6" height="28" rx="0" fill="#fafafa" stroke="none" stroke-width="1.2" />
+      <text x="1207.8500000000001" y="60.88" text-anchor="start" fill="#cca2be">Reconfig</text>
+    </g>
+  </g>
+  <g id="switched">
+    <rect x="1488.6" y="49" width="607.1" height="439.4" rx="36" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
+    <rect x="1759.4" y="19.4" width="66" height="24.5" rx="0" fill="#fafafa" stroke="none" stroke-width="1.2" />
+    <text x="1792.0500000000002" y="37.83" text-anchor="middle" fill="#000000">FPGA</text>
+    <g id="switched-host">
+      <rect x="1323.3" y="67.4" width="156.9" height="386.4" rx="24" fill="#ff9999" stroke="#b8534f" stroke-width="1.2" />
+      <rect x="1367.8" y="22" width="51" height="28" rx="0" fill="#fafafa" stroke="none" stroke-width="1.2" />
+      <text x="1392.8500000000001" y="43.980000000000004" text-anchor="middle" fill="#000000">CPU</text>
+      <text x="1401.3500000000001" y="96.88" text-anchor="middle" fill="#000000">Overlay class</text>
+      <rect x="1335.3999999999999" y="122.8" width="132.7" height="31.4" rx="4.71" fill="#f7cdcc" stroke="#b8534f" stroke-width="1.2" />
+      <text x="1400.95" y="146.58" text-anchor="middle" fill="#000000">MMIO</text>
+      <rect x="1335.3999999999999" y="159.2" width="132.7" height="89.3" rx="13" fill="#f7cdcc" stroke="#b8534f" stroke-width="1.2" />
+      <rect x="1347.5" y="173.1" width="108.5" height="27.2" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
+      <text x="1400.95" y="194.68" text-anchor="middle" fill="#000000">send</text>
+      <rect x="1347.5" y="207.0" width="108.5" height="27.2" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
+      <text x="1400.95" y="228.58" text-anchor="middle" fill="#000000">recv</text>
+      <rect x="1335.3999999999999" y="315.1" width="132.7" height="31.4" rx="4.71" fill="#f7cdcc" stroke="#b8534f" stroke-width="1.2" />
+      <text x="1400.95" y="338.88" text-anchor="middle" fill="#000000">MMIO</text>
+      <rect x="1335.3999999999999" y="351.5" width="132.7" height="89.3" rx="13" fill="#f7cdcc" stroke="#b8534f" stroke-width="1.2" />
+      <rect x="1347.5" y="365.4" width="108.5" height="27.2" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
+      <text x="1400.95" y="386.97999999999996" text-anchor="middle" fill="#000000">send</text>
+      <rect x="1347.5" y="399.29999999999995" width="108.5" height="27.2" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.2" />
+      <text x="1400.95" y="420.87999999999994" text-anchor="middle" fill="#000000">recv</text>
+    </g>
+    <g id="switched-fpga">
+      <rect x="1494.8" y="67.4" width="263.1" height="386.4" rx="40" fill="#fff1cc" stroke="#d5b556" stroke-width="1.2" />
+      <text x="1625.65" y="96.88" text-anchor="middle" fill="#000000">Static Region</text>
+      <rect x="1616.7" y="107.7" width="120.8" height="335.4" rx="18" fill="#d9e7fb" stroke="#6b8ebe" stroke-width="1.2" />
+      <text x="1676.25" y="136.88" text-anchor="middle" fill="#000000">Network-</text>
+      <text x="1676.25" y="165.88" text-anchor="middle" fill="#000000">on-Chip</text>
+      <path d="M1628.7 212.3 H1652.7 L1701.1 357.2 H1725.2" stroke="#000000" stroke-width="1.2" fill="none" stroke-linejoin="round" />
+      <path d="M1628.7 357.2 H1652.7 L1701.1 212.3 H1725.2" stroke="#000000" stroke-width="1.2" fill="none" stroke-linejoin="round" />
+      <g id="switch-rp0-spare">
+        <rect x="1809.8" y="79.5" width="262" height="193.2" rx="29" fill="#b9dfa5" stroke="#81b366" stroke-width="1.2" />
+        <rect x="1822.6" y="119.8" width="237.2" height="132.6" rx="20" fill="#b9c7d3" stroke="#23445c" stroke-width="1.2" />
+        <text x="1817.45" y="108.98" text-anchor="start" fill="#000000">Cocotb-Pynq-PR</text>
+        <text x="2026.45" y="161.38" text-anchor="start" fill="#000000">App2</text>
+        <text x="1894.45" y="253.78" text-anchor="middle" fill="#000000">Stream</text>
+      </g>
+      <g id="switch-rp0-active">
+        <rect x="1765" y="67.4" width="262" height="193.2" rx="29" fill="#b9dfa5" stroke="#81b366" stroke-width="1.2" />
+        <rect x="1777.8" y="107.7" width="237.2" height="132.6" rx="20" fill="#b9c7d3" stroke="#23445c" stroke-width="1.2" />
+        <text x="1772.65" y="96.88000000000001" text-anchor="start" fill="#000000">Cocotb-Pynq-PR</text>
+        <text x="2010.3500000000001" y="136.88000000000002" text-anchor="end" fill="#000000">Verilog</text>
+        <text x="2008.65" y="161.38000000000002" text-anchor="end" fill="#000000">App1</text>
+        <rect x="1795.2" y="118.80000000000001" width="107" height="37.6" rx="5.264000000000001" fill="#d5e7d4" stroke="#81b366" stroke-width="1.2" />
+        <text x="1848.0500000000002" y="145.08" text-anchor="middle" fill="#000000">AXI Lite</text>
+        <rect x="1795.2" y="170.10000000000002" width="168" height="27.2" rx="3.8080000000000003" fill="#d5e7d4" stroke="#81b366" stroke-width="1.2" />
+        <text x="1878.5500000000002" y="191.18" text-anchor="middle" fill="#000000">AXI Stream</text>
+        <rect x="1795.2" y="206.9" width="168" height="24.1" rx="3.3740000000000006" fill="#d5e7d4" stroke="#81b366" stroke-width="1.2" />
+        <text x="1878.5500000000002" y="226.43" text-anchor="middle" fill="#000000">AXI Stream</text>
+      </g>
+      <path d="M1534.15 122.8 H1570.05 A6.15 15.7 0 0 1 1570.05 154.2 H1534.15 A6.15 15.7 0 0 1 1534.15 122.8 Z" stroke="#0f739d" stroke-width="1.2" fill="#b0ddf0" stroke-linejoin="round" />
+      <ellipse cx="1570.05" cy="138.5" rx="6.15" ry="15.7" fill="#b0ddf0" stroke="#0f739d" stroke-width="1.2" />
+      <path d="M1468.1 138.5 L1528.0 138.5" stroke="#0f739d" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#blue-tip)" marker-start="url(#blue-tip)" />
+      <path d="M1576.2 138.5 L1616.7 138.15" stroke="#0f739d" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#blue-tip)" marker-start="url(#blue-tip)" />
+      <path d="M1742.5 137.8 L1795.2 137.8" stroke="#0f739d" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#blue-tip)" marker-start="url(#blue-tip)" />
+      <path d="M1518.8500000000001 167.8 H1585.1499999999999 A6.15 16.2 0 0 1 1585.1499999999999 200.20000000000002 H1518.8500000000001 A6.15 16.2 0 0 1 1518.8500000000001 167.8 Z" stroke="#9573a6" stroke-width="1.2" fill="#e1d5e7" stroke-linejoin="round" />
+      <ellipse cx="1518.8500000000001" cy="184.0" rx="6.15" ry="16.2" fill="#e1d5e7" stroke="#9573a6" stroke-width="1.2" />
+      <path d="M1456.0 185.8 L1512.7 185.0" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M1591.3 184.0 L1616.7 183.5" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M1737.5 183.5 L1795.2 183.5" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M1518.8500000000001 204.5 H1585.1499999999999 A6.15 16.2 0 0 1 1585.1499999999999 236.9 H1518.8500000000001 A6.15 16.2 0 0 1 1518.8500000000001 204.5 Z" stroke="#9573a6" stroke-width="1.2" fill="#e1d5e7" stroke-linejoin="round" />
+      <ellipse cx="1518.8500000000001" cy="220.7" rx="6.15" ry="16.2" fill="#e1d5e7" stroke="#9573a6" stroke-width="1.2" />
+      <path d="M1512.7 220.7 L1456.0 220.39999999999998" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M1616.7 220.0 L1591.3 220.7" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M1795.2 218.9 L1737.5 218.9" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <g id="switch-rp1-spare">
+        <rect x="1809.8" y="284.70000000000005" width="262" height="193.2" rx="29" fill="#b9dfa5" stroke="#81b366" stroke-width="1.2" />
+        <rect x="1822.6" y="325.00000000000006" width="237.2" height="132.6" rx="20" fill="#b9c7d3" stroke="#23445c" stroke-width="1.2" />
+        <text x="1817.45" y="314.18" text-anchor="start" fill="#000000">Cocotb-Pynq-PR</text>
+        <text x="2026.45" y="366.58000000000004" text-anchor="start" fill="#000000">App4</text>
+        <text x="1894.45" y="458.98" text-anchor="middle" fill="#000000">Stream</text>
+      </g>
+      <g id="switch-rp1-active">
+        <rect x="1765" y="260.6" width="262" height="193.2" rx="29" fill="#b9dfa5" stroke="#81b366" stroke-width="1.2" />
+        <rect x="1777.8" y="300.90000000000003" width="237.2" height="132.6" rx="20" fill="#b9c7d3" stroke="#23445c" stroke-width="1.2" />
+        <text x="1772.65" y="290.08" text-anchor="start" fill="#000000">Cocotb-Pynq-PR</text>
+        <text x="2010.3500000000001" y="330.08" text-anchor="end" fill="#000000">Verilog</text>
+        <text x="2008.65" y="354.58" text-anchor="end" fill="#000000">App3</text>
+        <rect x="1795.2" y="312.0" width="107" height="37.6" rx="5.264000000000001" fill="#d5e7d4" stroke="#81b366" stroke-width="1.2" />
+        <text x="1848.0500000000002" y="338.28" text-anchor="middle" fill="#000000">AXI Lite</text>
+        <rect x="1795.2" y="363.3" width="156" height="27.2" rx="3.8080000000000003" fill="#d5e7d4" stroke="#81b366" stroke-width="1.2" />
+        <text x="1872.5500000000002" y="384.38" text-anchor="middle" fill="#000000">AXI Stream</text>
+        <rect x="1795.2" y="400.1" width="156" height="24.1" rx="3.3740000000000006" fill="#d5e7d4" stroke="#81b366" stroke-width="1.2" />
+        <text x="1872.5500000000002" y="419.63" text-anchor="middle" fill="#000000">AXI Stream</text>
+      </g>
+      <path d="M1534.15 315.1 H1570.05 A6.15 15.7 0 0 1 1570.05 346.5 H1534.15 A6.15 15.7 0 0 1 1534.15 315.1 Z" stroke="#0f739d" stroke-width="1.2" fill="#b0ddf0" stroke-linejoin="round" />
+      <ellipse cx="1570.05" cy="330.8" rx="6.15" ry="15.7" fill="#b0ddf0" stroke="#0f739d" stroke-width="1.2" />
+      <path d="M1468.1 330.8 L1528.0 330.8" stroke="#0f739d" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#blue-tip)" marker-start="url(#blue-tip)" />
+      <path d="M1576.2 330.8 L1610.7 330.8" stroke="#0f739d" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#blue-tip)" marker-start="url(#blue-tip)" />
+      <path d="M1737.5 331.0 L1795.2 331.0" stroke="#0f739d" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#blue-tip)" marker-start="url(#blue-tip)" />
+      <path d="M1518.8500000000001 360.1 H1585.1499999999999 A6.15 16.2 0 0 1 1585.1499999999999 392.5 H1518.8500000000001 A6.15 16.2 0 0 1 1518.8500000000001 360.1 Z" stroke="#9573a6" stroke-width="1.2" fill="#e1d5e7" stroke-linejoin="round" />
+      <ellipse cx="1518.8500000000001" cy="376.3" rx="6.15" ry="16.2" fill="#e1d5e7" stroke="#9573a6" stroke-width="1.2" />
+      <path d="M1456.0 378.1 L1512.7 377.3" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M1591.3 376.3 L1616.7 375.8" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M1737.5 375.8 L1795.2 376.70000000000005" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M1518.8500000000001 396.8 H1585.1499999999999 A6.15 16.2 0 0 1 1585.1499999999999 429.2 H1518.8500000000001 A6.15 16.2 0 0 1 1518.8500000000001 396.8 Z" stroke="#9573a6" stroke-width="1.2" fill="#e1d5e7" stroke-linejoin="round" />
+      <ellipse cx="1518.8500000000001" cy="413.0" rx="6.15" ry="16.2" fill="#e1d5e7" stroke="#9573a6" stroke-width="1.2" />
+      <path d="M1512.7 413.0 L1456.0 412.7" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M1616.7 412.3 L1591.3 413.0" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+      <path d="M1795.2 412.1 L1737.5 412.1" stroke="#9573a6" stroke-width="1.2" fill="none" stroke-linejoin="round" marker-end="url(#purple-tip)" />
+    </g>
+    <text x="1406.15" y="481.97999999999996" text-anchor="middle" fill="#000000">Host Code</text>
+    <g id="switched-reconfiguration">
+      <g transform="translate(856.8 0)">
+        <path d="M1038.8 67.4 C1117 37 1162 26 1184 42 C1197 50 1199 62 1196 80.9" stroke="#cca2be" stroke-width="4.8" fill="none" stroke-linejoin="round" marker-start="url(#reconfig-tip)" marker-end="url(#reconfig-tip)" />
+        <path d="M1038.8 454 C1029 482 1036 499 1066 500.5 C1094 502 1138 490 1177.8 477.9" stroke="#cca2be" stroke-width="4.8" fill="none" stroke-linejoin="round" marker-start="url(#reconfig-tip)" marker-end="url(#reconfig-tip)" />
+        <rect x="1195.8" y="486" width="94.8" height="27" rx="0" fill="#fafafa" stroke="none" stroke-width="1.2" />
+        <text x="1195.65" y="506.78" text-anchor="start" fill="#cca2be">Reconfig</text>
+      </g>
+      <rect x="2065.0" y="39.1" width="94.6" height="28" rx="0" fill="#fafafa" stroke="none" stroke-width="1.2" />
+      <text x="2064.65" y="60.88" text-anchor="start" fill="#cca2be">Reconfig</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1087" height="800" viewBox="0 0 1087 800">
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <g id="physical-dfx">
+    <text x="92.0" y="49" fill="#000000" font-family="Nimbus Roman" font-size="41.072" font-style="normal">(a)</text>
+    <text x="152.19" y="49" fill="#000000" font-family="Nimbus Roman" font-size="42.862" font-style="normal">Physical</text>
+    <text x="307.28" y="49" fill="#000000" font-family="Nimbus Roman" font-size="41.656" font-style="normal">DFX</text>
+    <text x="405.56" y="49" fill="#000000" font-family="Nimbus Roman" font-size="40.955" font-style="normal">(partition</text>
+    <text x="574.16" y="49" fill="#000000" font-family="Nimbus Roman" font-size="41.422" font-style="normal">slots</text>
+    <text x="664.38" y="49" fill="#000000" font-family="Nimbus Roman" font-size="41.967" font-style="normal">on</text>
+    <text x="721.5" y="49" fill="#000000" font-family="Nimbus Roman" font-size="42.278" font-style="normal">Zynq</text>
+    <text x="823.0" y="49" fill="#000000" font-family="Nimbus Roman" font-size="42.161" font-style="normal">PL</text>
+    <text x="886.28" y="49" fill="#000000" font-family="Nimbus Roman" font-size="41.305" font-style="normal">fabric)</text>
+    <g id="physical-chassis">
+      <g id="physical-controller">
+        <polygon points="23,302.8 210,302.8 275.5,278 88.5,278" fill="#b0ddf0" stroke="#2b84aa" stroke-width="1" />
+        <polygon points="210,302.8 275.5,278 275.5,307.4 210,332.2" fill="#a6bfe6" stroke="#2b84aa" stroke-width="1" />
+        <rect x="23" y="302.8" width="187" height="29.4" rx="4.5" fill="#bfd4f0" stroke="#6b8ebe" stroke-width="1" />
+      </g>
+      <g id="physical-fabric">
+        <polygon points="228,298 908,298 1065,244 385,244" fill="#cce8bf" stroke="#5d8b41" stroke-width="1" />
+        <polygon points="908,298 1065,244 1065,278 908,332" fill="#9ac882" stroke="#5d8b41" stroke-width="1" />
+        <rect x="228" y="298" width="680" height="34" rx="4.5" fill="#b9dfa5" stroke="#88b86e" stroke-width="1" />
+      </g>
+      <g id="physical-slot-0">
+        <polygon points="289,291.4 547,291.4 625,262.4 367,262.4" fill="#9ec18f" stroke="#94b983" stroke-width="0.7" />
+      </g>
+      <g id="physical-slot-1">
+        <polygon points="613,291.4 871,291.4 949,262.4 691,262.4" fill="#9ec18f" stroke="#94b983" stroke-width="0.7" />
+      </g>
+      <g id="physical-old">
+        <polygon points="556.5,152 799.5,152 871.5,125 628.5,125" fill="#fbebea" stroke="#d99a99" stroke-width="0.65" />
+        <polygon points="799.5,152 871.5,125 871.5,136.3 799.5,163.3" fill="#f7c9c9" stroke="#d99a99" stroke-width="0.65" />
+        <rect x="556.5" y="152" width="243" height="11.3" rx="1" fill="#fbd0d0" stroke="#edb4b3" stroke-width="0.65" />
+      </g>
+      <g id="physical-new">
+        <polygon points="660.5,217.4 903.5,217.4 975.5,190.2 732.5,190.2" fill="#fff1cc" stroke="#d6a934" stroke-width="0.65" />
+        <polygon points="903.5,217.4 975.5,190.2 975.5,201.3 903.5,228.5" fill="#f5dd87" stroke="#d6a934" stroke-width="0.65" />
+        <rect x="660.5" y="217.4" width="243" height="11.1" rx="1" fill="#fae8ab" stroke="#e1bc60" stroke-width="0.65" />
+      </g>
+      <g id="physical-active">
+        <polygon points="302.5,268 545.5,268 617.5,240.6 374.5,240.6" fill="#ffe6cc" stroke="#d69d09" stroke-width="0.65" />
+        <polygon points="545.5,268 617.5,240.6 617.5,251.7 545.5,279.1" fill="#f5c78e" stroke="#d69d09" stroke-width="0.65" />
+        <rect x="302.5" y="268" width="243" height="11.1" rx="1" fill="#fad8b0" stroke="#dba21a" stroke-width="0.65" />
+      </g>
+      <g id="physical-contacts-0">
+        <rect x="284.5" y="267.3" width="8.3" height="6.1" rx="0.8" fill="#ffd9a7" stroke="#dba21a" stroke-width="0.65" />
+        <rect x="284.5" y="278.3" width="8.3" height="6.1" rx="0.8" fill="#ffd9a7" stroke="#dba21a" stroke-width="0.65" />
+        <rect x="284.5" y="289.4" width="8.3" height="6.1" rx="0.8" fill="#ffd9a7" stroke="#dba21a" stroke-width="0.65" />
+      </g>
+      <g id="physical-contacts-1">
+        <rect x="553.5" y="263.5" width="8.3" height="6.1" rx="0.8" fill="#ffd9a7" stroke="#dba21a" stroke-width="0.65" />
+        <rect x="553.5" y="276" width="8.3" height="6.1" rx="0.8" fill="#ffd9a7" stroke="#dba21a" stroke-width="0.65" />
+        <rect x="553.5" y="287" width="8.3" height="6.1" rx="0.8" fill="#ffd9a7" stroke="#dba21a" stroke-width="0.65" />
+      </g>
+      <g id="physical-contacts-2">
+        <rect x="609" y="267.3" width="8.3" height="6.1" rx="0.8" fill="#d9d9d9" stroke="#aaaaaa" stroke-width="0.65" />
+        <rect x="609" y="278.3" width="8.3" height="6.1" rx="0.8" fill="#d9d9d9" stroke="#aaaaaa" stroke-width="0.65" />
+        <rect x="609" y="289.4" width="8.3" height="6.1" rx="0.8" fill="#d9d9d9" stroke="#aaaaaa" stroke-width="0.65" />
+      </g>
+      <g id="physical-contacts-3">
+        <rect x="866.5" y="267.3" width="8.3" height="6.1" rx="0.8" fill="#d9d9d9" stroke="#aaaaaa" stroke-width="0.65" />
+        <rect x="866.5" y="278.3" width="8.3" height="6.1" rx="0.8" fill="#d9d9d9" stroke="#aaaaaa" stroke-width="0.65" />
+        <rect x="866.5" y="289.4" width="8.3" height="6.1" rx="0.8" fill="#d9d9d9" stroke="#aaaaaa" stroke-width="0.65" />
+      </g>
+    </g>
+    <line x1="585.4" y1="99" x2="631" y2="139" stroke="#b8534f" stroke-width="1.6" stroke-dasharray="10 6" />
+    <line x1="913" y1="116.5" x2="879" y2="199" stroke="#5d8b41" stroke-width="1.6" stroke-dasharray="10 7" />
+    <text x="80.38" y="300" fill="#212121" font-family="Liberation Sans" font-size="31.49" font-style="italic">PS (ARM)</text>
+    <text x="32.44" y="325" fill="#545454" font-family="Liberation Sans" font-size="24.833" font-style="normal">Python / PYNQ</text>
+    <text x="383.81" y="334" fill="#6b8ebe" font-family="Liberation Sans" font-size="26.975" font-style="italic">DFX</text>
+    <text x="345" y="263" fill="#212121" font-family="Liberation Sans" font-size="31.581" font-style="italic">gaussian3x3.bit</text>
+    <text x="602.56" y="147" fill="#777070" font-family="Liberation Sans" font-size="31.552" font-style="italic">laplacian3x3.bit</text>
+    <text x="724.75" y="212" fill="#212121" font-family="Liberation Sans" font-size="31.494" font-style="italic">sobel_mag.bit</text>
+    <text x="435.91" y="309.25" fill="#212121" font-family="Liberation Sans" font-size="31.46" font-style="italic">Partition 0</text>
+    <text x="729.81" y="292.25" fill="#212121" font-family="Liberation Sans" font-size="31.43" font-style="italic">Partition 1</text>
+    <text x="951.56" y="300" fill="#212121" font-family="Liberation Sans" font-size="31.49" font-style="italic">static</text>
+    <text x="424.25" y="93.25" fill="#b8534f" font-family="Liberation Sans" font-size="31.46" font-style="normal">Old RM ejects</text>
+    <text x="843" y="93.12" fill="#5d8b41" font-family="Liberation Sans" font-size="31.46" font-style="normal">New RM inserts</text>
+  </g>
+  <g id="simulation">
+    <text x="21.0" y="413" fill="#000000" font-family="Nimbus Roman" font-size="41.033" font-style="normal">(b)</text>
+    <text x="83.47" y="413" fill="#000000" font-family="Nimbus Roman" font-size="41.695" font-style="normal">Simulation</text>
+    <text x="278.81" y="413" fill="#000000" font-family="Nimbus Roman" font-size="41.733" font-style="normal">mapping</text>
+    <text x="438.0" y="413" fill="#000000" font-family="Nimbus Roman" font-size="41.733" font-style="normal">(DPI-bridge</text>
+    <text x="652.62" y="413" fill="#000000" font-family="Nimbus Roman" font-size="41.383" font-style="normal">slots</text>
+    <text x="742.0" y="413" fill="#000000" font-family="Nimbus Roman" font-size="41.733" font-style="normal">and</text>
+    <text x="816.0" y="413" fill="#000000" font-family="Nimbus Roman" font-size="40.605" font-style="normal">RM</text>
+    <text x="893.84" y="413" fill="#000000" font-family="Nimbus Roman" font-size="41.928" font-style="normal">processes)</text>
+    <g id="simulation-chassis" transform="translate(-.5 366.7) scale(.954)">
+      <g id="simulation-controller">
+        <polygon points="23,302.8 210,302.8 275.5,278 88.5,278" fill="#b0ddf0" stroke="#2b84aa" stroke-width="1" />
+        <polygon points="210,302.8 275.5,278 275.5,307.4 210,332.2" fill="#a6bfe6" stroke="#2b84aa" stroke-width="1" />
+        <rect x="23" y="302.8" width="187" height="29.4" rx="4.5" fill="#bfd4f0" stroke="#6b8ebe" stroke-width="1" />
+      </g>
+      <g id="simulation-fabric">
+        <polygon points="228,298 908,298 1065,244 385,244" fill="#cce8bf" stroke="#5d8b41" stroke-width="1" />
+        <polygon points="908,298 1065,244 1065,278 908,332" fill="#9ac882" stroke="#5d8b41" stroke-width="1" />
+        <rect x="228" y="298" width="680" height="34" rx="4.5" fill="#b9dfa5" stroke="#88b86e" stroke-width="1" />
+      </g>
+      <g id="simulation-slot-0">
+        <polygon points="289,291.4 547,291.4 625,262.4 367,262.4" fill="#9ec18f" stroke="#94b983" stroke-width="0.7" />
+      </g>
+      <g id="simulation-slot-1">
+        <polygon points="613,291.4 871,291.4 949,262.4 691,262.4" fill="#9ec18f" stroke="#94b983" stroke-width="0.7" />
+      </g>
+      <g id="simulation-old">
+        <polygon points="556.5,152 799.5,152 871.5,125 628.5,125" fill="#fbebea" stroke="#d99a99" stroke-width="0.65" />
+        <polygon points="799.5,152 871.5,125 871.5,136.3 799.5,163.3" fill="#f7c9c9" stroke="#d99a99" stroke-width="0.65" />
+        <rect x="556.5" y="152" width="243" height="11.3" rx="1" fill="#fbd0d0" stroke="#edb4b3" stroke-width="0.65" />
+      </g>
+      <g id="simulation-new">
+        <polygon points="660.5,217.4 903.5,217.4 975.5,190.2 732.5,190.2" fill="#fff1cc" stroke="#d6a934" stroke-width="0.65" />
+        <polygon points="903.5,217.4 975.5,190.2 975.5,201.3 903.5,228.5" fill="#f5dd87" stroke="#d6a934" stroke-width="0.65" />
+        <rect x="660.5" y="217.4" width="243" height="11.1" rx="1" fill="#fae8ab" stroke="#e1bc60" stroke-width="0.65" />
+      </g>
+      <g id="simulation-active">
+        <polygon points="302.5,268 545.5,268 617.5,240.6 374.5,240.6" fill="#ffe6cc" stroke="#d69d09" stroke-width="0.65" />
+        <polygon points="545.5,268 617.5,240.6 617.5,251.7 545.5,279.1" fill="#f5c78e" stroke="#d69d09" stroke-width="0.65" />
+        <rect x="302.5" y="268" width="243" height="11.1" rx="1" fill="#fad8b0" stroke="#dba21a" stroke-width="0.65" />
+      </g>
+      <g id="simulation-contacts-0">
+        <rect x="284.5" y="267.3" width="8.3" height="6.1" rx="0.8" fill="#ffd9a7" stroke="#dba21a" stroke-width="0.65" />
+        <rect x="284.5" y="278.3" width="8.3" height="6.1" rx="0.8" fill="#ffd9a7" stroke="#dba21a" stroke-width="0.65" />
+        <rect x="284.5" y="289.4" width="8.3" height="6.1" rx="0.8" fill="#ffd9a7" stroke="#dba21a" stroke-width="0.65" />
+      </g>
+      <g id="simulation-contacts-1">
+        <rect x="553.5" y="263.5" width="8.3" height="6.1" rx="0.8" fill="#ffd9a7" stroke="#dba21a" stroke-width="0.65" />
+        <rect x="553.5" y="276" width="8.3" height="6.1" rx="0.8" fill="#ffd9a7" stroke="#dba21a" stroke-width="0.65" />
+        <rect x="553.5" y="287" width="8.3" height="6.1" rx="0.8" fill="#ffd9a7" stroke="#dba21a" stroke-width="0.65" />
+      </g>
+      <g id="simulation-contacts-2">
+        <rect x="609" y="267.3" width="8.3" height="6.1" rx="0.8" fill="#d9d9d9" stroke="#aaaaaa" stroke-width="0.65" />
+        <rect x="609" y="278.3" width="8.3" height="6.1" rx="0.8" fill="#d9d9d9" stroke="#aaaaaa" stroke-width="0.65" />
+        <rect x="609" y="289.4" width="8.3" height="6.1" rx="0.8" fill="#d9d9d9" stroke="#aaaaaa" stroke-width="0.65" />
+      </g>
+      <g id="simulation-contacts-3">
+        <rect x="866.5" y="267.3" width="8.3" height="6.1" rx="0.8" fill="#d9d9d9" stroke="#aaaaaa" stroke-width="0.65" />
+        <rect x="866.5" y="278.3" width="8.3" height="6.1" rx="0.8" fill="#d9d9d9" stroke="#aaaaaa" stroke-width="0.65" />
+        <rect x="866.5" y="289.4" width="8.3" height="6.1" rx="0.8" fill="#d9d9d9" stroke="#aaaaaa" stroke-width="0.65" />
+      </g>
+    </g>
+    <g id="shared-memory">
+      <polygon points="217,746.7 865.5,746.7 1015,695.2 366.5,695.2" fill="#e1d5e7" stroke="#8860ae" stroke-width="1" />
+      <polygon points="865.5,746.7 1015,695.2 1015,727.6 865.5,779.1" fill="#bda0d5" stroke="#8860ae" stroke-width="1" />
+      <rect x="217" y="746.7" width="648.5" height="32.4" rx="4.5" fill="#d3bde3" stroke="#9672b7" stroke-width="1" />
+    </g>
+    <g id="partition-0-mapping">
+      <polygon points="277.3,744.5 522.3,744.5 595.3,716.7 350.3,716.7" fill="#ccb1e3" stroke="#8860ae" stroke-width="1" />
+      <line x1="277.3" y1="744.5" x2="277.3" y2="644.5" stroke="#8860ae" stroke-width="1.15" stroke-dasharray="2.6 2.6" />
+      <line x1="522.3" y1="744.5" x2="522.3" y2="644.5" stroke="#8860ae" stroke-width="1.15" stroke-dasharray="2.6 2.6" />
+      <line x1="350.3" y1="716.7" x2="350.3" y2="616.7" stroke="#8860ae" stroke-width="1.15" stroke-dasharray="2.6 2.6" />
+      <line x1="595.3" y1="716.7" x2="595.3" y2="616.7" stroke="#8860ae" stroke-width="1.15" stroke-dasharray="2.6 2.6" />
+      <text x="324.6" y="739" fill="#212121" font-family="Liberation Sans" font-size="25.8" font-style="italic">partition_0.shm</text>
+    </g>
+    <g id="partition-1-mapping">
+      <polygon points="586.3,744.5 831.3,744.5 904.3,716.7 659.3,716.7" fill="#ccb1e3" stroke="#8860ae" stroke-width="1" />
+      <line x1="586.3" y1="744.5" x2="586.3" y2="644.5" stroke="#8860ae" stroke-width="1.15" stroke-dasharray="2.6 2.6" />
+      <line x1="831.3" y1="744.5" x2="831.3" y2="644.5" stroke="#8860ae" stroke-width="1.15" stroke-dasharray="2.6 2.6" />
+      <line x1="659.3" y1="716.7" x2="659.3" y2="616.7" stroke="#8860ae" stroke-width="1.15" stroke-dasharray="2.6 2.6" />
+      <line x1="904.3" y1="716.7" x2="904.3" y2="616.7" stroke="#8860ae" stroke-width="1.15" stroke-dasharray="2.6 2.6" />
+      <text x="633.5999999999999" y="739" fill="#212121" font-family="Liberation Sans" font-size="25.8" font-style="italic">partition_1.shm</text>
+    </g>
+    <text x="849.1" y="731" fill="#6a4a86" font-family="Liberation Sans" font-size="25.77" font-style="italic">shared memory</text>
+    <text x="884.75" y="762" fill="#6a4a86" font-family="Liberation Sans" font-size="25.6" font-style="italic">(mmap'd)</text>
+    <line x1="558" y1="461" x2="601" y2="499" stroke="#b8534f" stroke-width="1.5" stroke-dasharray="9 6" />
+    <line x1="869.5" y1="478" x2="838" y2="555" stroke="#5d8b41" stroke-width="1.5" stroke-dasharray="10 6" />
+    <text x="99.19" y="653" fill="#212121" font-family="Liberation Sans" font-size="30.112" font-style="italic">cocotb</text>
+    <text x="21.75" y="677" fill="#545454" font-family="Liberation Sans" font-size="23.582" font-style="normal">Python test (VPI)</text>
+    <text x="344.25" y="685" fill="#6b8ebe" font-family="Liberation Sans" font-size="25.516" font-style="italic">Verilator</text>
+    <text x="337.28" y="618.25" fill="#212121" font-family="Liberation Sans" font-size="30.056" font-style="italic">gaussian3x3.v</text>
+    <text x="582.81" y="507.25" fill="#777070" font-family="Liberation Sans" font-size="30" font-style="italic">laplacian3x3.v</text>
+    <text x="699" y="569" fill="#212121" font-family="Liberation Sans" font-size="30.056" font-style="italic">sobel_mag.v</text>
+    <text x="399.38" y="661.88" fill="#212121" font-family="Liberation Sans" font-size="30.028" font-style="italic">DPI bridge 0</text>
+    <text x="679.19" y="645.19" fill="#212121" font-family="Liberation Sans" font-size="30.112" font-style="italic">DPI bridge 1</text>
+    <text x="907.19" y="653" fill="#212121" font-family="Liberation Sans" font-size="30" font-style="italic">static</text>
+    <text x="355.75" y="456" fill="#b8534f" font-family="Liberation Sans" font-size="30" font-style="normal">Old RM process exits</text>
+    <text x="753.91" y="456" fill="#5d8b41" font-family="Liberation Sans" font-size="30.056" font-style="normal">New RM process starts</text>
+  </g>
+</svg>

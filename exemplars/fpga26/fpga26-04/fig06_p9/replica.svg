@@ -1,0 +1,297 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="DejaVu Serif" xmlns="http://www.w3.org/2000/svg" width="2108" height="517" viewBox="0 0 2108 517">
+  <title>KANELÉ FPGA resource ablation study on JSC OpenML</title>
+  <rect width="2108" height="517" fill="#ffffff" />
+  <g id="panel-a">
+    <g id="panel-a-grid" stroke="#cecfce" stroke-width="1.9614" stroke-dasharray="7.2571 3.1382">
+      <line x1="176.6362" y1="416.5983" x2="176.6362" y2="57.4230" />
+      <line x1="292.0284" y1="416.5983" x2="292.0284" y2="57.4230" />
+      <line x1="407.4206" y1="416.5983" x2="407.4206" y2="57.4230" />
+      <line x1="522.8127" y1="416.5983" x2="522.8127" y2="57.4230" />
+      <line x1="135.0950" y1="380.9248" x2="541.2755" y2="380.9248" />
+      <line x1="135.0950" y1="321.3947" x2="541.2755" y2="321.3947" />
+      <line x1="135.0950" y1="261.8645" x2="541.2755" y2="261.8645" />
+      <line x1="135.0950" y1="202.3343" x2="541.2755" y2="202.3343" />
+      <line x1="135.0950" y1="142.8042" x2="541.2755" y2="142.8042" />
+      <line x1="135.0950" y1="83.2740" x2="541.2755" y2="83.2740" />
+    </g>
+    <g id="panel-a-axes" stroke="#000000" stroke-width="1.9614">
+      <line x1="176.6362" y1="416.5983" x2="176.6362" y2="425.1793" />
+      <text x="176.6362" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">70</text>
+      <line x1="292.0284" y1="416.5983" x2="292.0284" y2="425.1793" />
+      <text x="292.0284" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">72</text>
+      <line x1="407.4206" y1="416.5983" x2="407.4206" y2="425.1793" />
+      <text x="407.4206" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">74</text>
+      <line x1="522.8127" y1="416.5983" x2="522.8127" y2="425.1793" />
+      <text x="522.8127" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">76</text>
+      <line x1="126.5140" y1="380.9248" x2="135.0950" y2="380.9248" />
+      <text x="112.7800" y="388.3758" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">200</text>
+      <line x1="126.5140" y1="321.3947" x2="135.0950" y2="321.3947" />
+      <text x="112.7800" y="328.8457" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">400</text>
+      <line x1="126.5140" y1="261.8645" x2="135.0950" y2="261.8645" />
+      <text x="112.7800" y="269.3155" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">600</text>
+      <line x1="126.5140" y1="202.3343" x2="135.0950" y2="202.3343" />
+      <text x="112.7800" y="209.7853" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">800</text>
+      <line x1="126.5140" y1="142.8042" x2="135.0950" y2="142.8042" />
+      <text x="112.7800" y="150.2552" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">1000</text>
+      <line x1="126.5140" y1="83.2740" x2="135.0950" y2="83.2740" />
+      <text x="112.7800" y="90.7250" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">1200</text>
+      <rect x="135.0950" y="57.4230" width="406.1805" height="359.1753" fill="none" />
+    </g>
+    <text x="338.1852" y="42.9630" font-size="29.4210" text-anchor="middle" fill="#000000" stroke="none">(a)</text>
+    <text x="338.1852" y="490.0883" font-size="29.4210" text-anchor="middle" fill="#000000" stroke="none">Accuracy (%)</text>
+    <text x="0" y="0" font-size="34.3240" text-anchor="middle" fill="#000000" stroke="none" transform="translate(45.899 237.01065) rotate(-90)">Resource Count</text>
+    <g id="panel-a-LUT">
+      <polyline points="153.5577,391.0450 357.2250,320.5017 437.9995,254.4232 480.6946,229.4206 522.8127,73.7492" fill="none" stroke="#1f77b4" stroke-width="3.4324" stroke-linejoin="round" stroke-linecap="square" />
+      <circle cx="153.5577" cy="391.0450" r="6.8650" fill="#1f77b4" />
+      <circle cx="357.2250" cy="320.5017" r="6.8650" fill="#1f77b4" />
+      <circle cx="437.9995" cy="254.4232" r="6.8650" fill="#1f77b4" />
+      <circle cx="480.6946" cy="229.4206" r="6.8650" fill="#1f77b4" />
+      <circle cx="522.8127" cy="73.7492" r="6.8650" fill="#1f77b4" />
+    </g>
+    <g id="panel-a-FF">
+      <polyline points="153.5577,400.2722 357.2250,338.6584 437.9995,286.5695 480.6946,246.3867 522.8127,172.5692" fill="none" stroke="#ff7f0e" stroke-width="3.4324" stroke-linejoin="round" stroke-dasharray="12.6998 5.4918" />
+      <polygon points="153.5577,393.4072 160.4228,407.1372 146.6927,407.1372" fill="#ff7f0e" />
+      <polygon points="357.2250,331.7934 364.0900,345.5234 350.3600,345.5234" fill="#ff7f0e" />
+      <polygon points="437.9995,279.7045 444.8645,293.4345 431.1345,293.4345" fill="#ff7f0e" />
+      <polygon points="480.6946,239.5217 487.5596,253.2517 473.8296,253.2517" fill="#ff7f0e" />
+      <polygon points="522.8127,165.7042 529.6777,179.4342 515.9477,179.4342" fill="#ff7f0e" />
+    </g>
+    <g id="panel-a-legend">
+      <rect x="147.3540" y="69.6820" width="140.3200" height="79.3000" rx="4.9000" fill="#ffffff" fill-opacity="0.8000" stroke="#cccccc" stroke-width="0.5880" stroke-opacity="0.8000" />
+      <polyline points="157.1610,89.5220 206.1940,89.5220" fill="none" stroke="#1f77b4" stroke-width="3.4324" stroke-linejoin="round" stroke-linecap="square" />
+      <circle cx="181.6780" cy="89.5220" r="6.8650" fill="#1f77b4" />
+      <text x="225.8090" y="98.1030" font-size="24.5170" text-anchor="start" fill="#000000" stroke="none">LUT</text>
+      <polyline points="157.1610,125.4930 206.1940,125.4930" fill="none" stroke="#ff7f0e" stroke-width="3.4324" stroke-linejoin="round" stroke-dasharray="12.6998 5.4918" />
+      <polygon points="181.6780,118.6280 188.5430,132.3580 174.8130,132.3580" fill="#ff7f0e" />
+      <text x="225.8090" y="134.0740" font-size="24.5170" text-anchor="start" fill="#000000" stroke="none">FF</text>
+    </g>
+  </g>
+  <g id="panel-b">
+    <g id="panel-b-grid" stroke="#cecfce" stroke-width="1.9614" stroke-dasharray="7.2571 3.1382">
+      <line x1="668.5372" y1="416.5983" x2="668.5372" y2="57.4230" />
+      <line x1="745.6017" y1="416.5983" x2="745.6017" y2="57.4230" />
+      <line x1="822.6663" y1="416.5983" x2="822.6663" y2="57.4230" />
+      <line x1="899.7309" y1="416.5983" x2="899.7309" y2="57.4230" />
+      <line x1="976.7955" y1="416.5983" x2="976.7955" y2="57.4230" />
+      <line x1="1053.8601" y1="416.5983" x2="1053.8601" y2="57.4230" />
+      <line x1="650.0744" y1="410.5699" x2="1056.2549" y2="410.5699" />
+      <line x1="650.0744" y1="367.6628" x2="1056.2549" y2="367.6628" />
+      <line x1="650.0744" y1="324.7557" x2="1056.2549" y2="324.7557" />
+      <line x1="650.0744" y1="281.8486" x2="1056.2549" y2="281.8486" />
+      <line x1="650.0744" y1="238.9415" x2="1056.2549" y2="238.9415" />
+      <line x1="650.0744" y1="196.0344" x2="1056.2549" y2="196.0344" />
+      <line x1="650.0744" y1="153.1273" x2="1056.2549" y2="153.1273" />
+      <line x1="650.0744" y1="110.2202" x2="1056.2549" y2="110.2202" />
+      <line x1="650.0744" y1="67.3131" x2="1056.2549" y2="67.3131" />
+    </g>
+    <g id="panel-b-axes" stroke="#000000" stroke-width="1.9614">
+      <line x1="668.5372" y1="416.5983" x2="668.5372" y2="425.1793" />
+      <text x="668.5372" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">0</text>
+      <line x1="745.6017" y1="416.5983" x2="745.6017" y2="425.1793" />
+      <text x="745.6017" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">20</text>
+      <line x1="822.6663" y1="416.5983" x2="822.6663" y2="425.1793" />
+      <text x="822.6663" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">40</text>
+      <line x1="899.7309" y1="416.5983" x2="899.7309" y2="425.1793" />
+      <text x="899.7309" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">60</text>
+      <line x1="976.7955" y1="416.5983" x2="976.7955" y2="425.1793" />
+      <text x="976.7955" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">80</text>
+      <line x1="1053.8601" y1="416.5983" x2="1053.8601" y2="425.1793" />
+      <text x="1053.8601" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">100</text>
+      <line x1="641.4934" y1="410.5699" x2="650.0744" y2="410.5699" />
+      <text x="627.7594" y="418.0209" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">0</text>
+      <line x1="641.4934" y1="367.6628" x2="650.0744" y2="367.6628" />
+      <text x="627.7594" y="375.1138" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">200</text>
+      <line x1="641.4934" y1="324.7557" x2="650.0744" y2="324.7557" />
+      <text x="627.7594" y="332.2067" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">400</text>
+      <line x1="641.4934" y1="281.8486" x2="650.0744" y2="281.8486" />
+      <text x="627.7594" y="289.2996" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">600</text>
+      <line x1="641.4934" y1="238.9415" x2="650.0744" y2="238.9415" />
+      <text x="627.7594" y="246.3925" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">800</text>
+      <line x1="641.4934" y1="196.0344" x2="650.0744" y2="196.0344" />
+      <text x="627.7594" y="203.4854" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">1000</text>
+      <line x1="641.4934" y1="153.1273" x2="650.0744" y2="153.1273" />
+      <text x="627.7594" y="160.5783" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">1200</text>
+      <line x1="641.4934" y1="110.2202" x2="650.0744" y2="110.2202" />
+      <text x="627.7594" y="117.6712" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">1400</text>
+      <line x1="641.4934" y1="67.3131" x2="650.0744" y2="67.3131" />
+      <text x="627.7594" y="74.7641" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">1600</text>
+      <rect x="650.0744" y="57.4230" width="406.1805" height="359.1753" fill="none" />
+    </g>
+    <text x="853.1647" y="42.9630" font-size="29.4210" text-anchor="middle" fill="#000000" stroke="none">(b)</text>
+    <text x="853.1647" y="490.0883" font-size="29.4210" text-anchor="middle" fill="#000000" stroke="none">Pruning Percentage (%)</text>
+    <g id="panel-b-LUT">
+      <polyline points="668.5372,73.7492 769.4532,139.6115 870.3693,211.0519 923.1200,267.2602 996.5241,363.3720 1037.7922,400.2722" fill="none" stroke="#1f77b4" stroke-width="3.4324" stroke-linejoin="round" stroke-linecap="square" />
+      <circle cx="668.5372" cy="73.7492" r="6.8650" fill="#1f77b4" />
+      <circle cx="769.4532" cy="139.6115" r="6.8650" fill="#1f77b4" />
+      <circle cx="870.3693" cy="211.0519" r="6.8650" fill="#1f77b4" />
+      <circle cx="923.1200" cy="267.2602" r="6.8650" fill="#1f77b4" />
+      <circle cx="996.5241" cy="363.3720" r="6.8650" fill="#1f77b4" />
+      <circle cx="1037.7922" cy="400.2722" r="6.8650" fill="#1f77b4" />
+    </g>
+    <g id="panel-b-FF">
+      <polyline points="668.5372,142.8296 769.4532,179.9442 870.3693,233.1490 923.1200,280.9904 996.5241,347.0674 1037.7922,395.1233" fill="none" stroke="#ff7f0e" stroke-width="3.4324" stroke-linejoin="round" stroke-dasharray="12.6998 5.4918" />
+      <polygon points="668.5372,135.9646 675.4022,149.6946 661.6722,149.6946" fill="#ff7f0e" />
+      <polygon points="769.4532,173.0792 776.3182,186.8092 762.5882,186.8092" fill="#ff7f0e" />
+      <polygon points="870.3693,226.2840 877.2343,240.0140 863.5043,240.0140" fill="#ff7f0e" />
+      <polygon points="923.1200,274.1254 929.9850,287.8554 916.2550,287.8554" fill="#ff7f0e" />
+      <polygon points="996.5241,340.2024 1003.3891,353.9324 989.6591,353.9324" fill="#ff7f0e" />
+      <polygon points="1037.7922,388.2583 1044.6572,401.9883 1030.9272,401.9883" fill="#ff7f0e" />
+    </g>
+    <g id="panel-b-legend">
+      <rect x="903.6749" y="69.6820" width="140.3200" height="79.3000" rx="4.9000" fill="#ffffff" fill-opacity="0.8000" stroke="#cccccc" stroke-width="0.5880" stroke-opacity="0.8000" />
+      <polyline points="913.4819,89.5220 962.5149,89.5220" fill="none" stroke="#1f77b4" stroke-width="3.4324" stroke-linejoin="round" stroke-linecap="square" />
+      <circle cx="937.9989" cy="89.5220" r="6.8650" fill="#1f77b4" />
+      <text x="982.1299" y="98.1030" font-size="24.5170" text-anchor="start" fill="#000000" stroke="none">LUT</text>
+      <polyline points="913.4819,125.4930 962.5149,125.4930" fill="none" stroke="#ff7f0e" stroke-width="3.4324" stroke-linejoin="round" stroke-dasharray="12.6998 5.4918" />
+      <polygon points="937.9989,118.6280 944.8639,132.3580 931.1339,132.3580" fill="#ff7f0e" />
+      <text x="982.1299" y="134.0740" font-size="24.5170" text-anchor="start" fill="#000000" stroke="none">FF</text>
+    </g>
+  </g>
+  <g id="panel-c">
+    <g id="panel-c-grid" stroke="#cecfce" stroke-width="1.9614" stroke-dasharray="7.2571 3.1382">
+      <line x1="1177.6554" y1="416.5983" x2="1177.6554" y2="57.4230" />
+      <line x1="1294.8792" y1="416.5983" x2="1294.8792" y2="57.4230" />
+      <line x1="1412.1030" y1="416.5983" x2="1412.1030" y2="57.4230" />
+      <line x1="1529.3268" y1="416.5983" x2="1529.3268" y2="57.4230" />
+      <line x1="1165.0538" y1="404.4675" x2="1571.2343" y2="404.4675" />
+      <line x1="1165.0538" y1="351.3614" x2="1571.2343" y2="351.3614" />
+      <line x1="1165.0538" y1="298.2553" x2="1571.2343" y2="298.2553" />
+      <line x1="1165.0538" y1="245.1492" x2="1571.2343" y2="245.1492" />
+      <line x1="1165.0538" y1="192.0430" x2="1571.2343" y2="192.0430" />
+      <line x1="1165.0538" y1="138.9369" x2="1571.2343" y2="138.9369" />
+      <line x1="1165.0538" y1="85.8308" x2="1571.2343" y2="85.8308" />
+    </g>
+    <g id="panel-c-axes" stroke="#000000" stroke-width="1.9614">
+      <line x1="1177.6554" y1="416.5983" x2="1177.6554" y2="425.1793" />
+      <text x="1177.6554" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">0</text>
+      <line x1="1294.8792" y1="416.5983" x2="1294.8792" y2="425.1793" />
+      <text x="1294.8792" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">20</text>
+      <line x1="1412.1030" y1="416.5983" x2="1412.1030" y2="425.1793" />
+      <text x="1412.1030" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">40</text>
+      <line x1="1529.3268" y1="416.5983" x2="1529.3268" y2="425.1793" />
+      <text x="1529.3268" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">60</text>
+      <line x1="1156.4728" y1="404.4675" x2="1165.0538" y2="404.4675" />
+      <text x="1142.7388" y="411.9185" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">0</text>
+      <line x1="1156.4728" y1="351.3614" x2="1165.0538" y2="351.3614" />
+      <text x="1142.7388" y="358.8124" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">2 k</text>
+      <line x1="1156.4728" y1="298.2553" x2="1165.0538" y2="298.2553" />
+      <text x="1142.7388" y="305.7063" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">4 k</text>
+      <line x1="1156.4728" y1="245.1492" x2="1165.0538" y2="245.1492" />
+      <text x="1142.7388" y="252.6002" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">6 k</text>
+      <line x1="1156.4728" y1="192.0430" x2="1165.0538" y2="192.0430" />
+      <text x="1142.7388" y="199.4940" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">8 k</text>
+      <line x1="1156.4728" y1="138.9369" x2="1165.0538" y2="138.9369" />
+      <text x="1142.7388" y="146.3879" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">10 k</text>
+      <line x1="1156.4728" y1="85.8308" x2="1165.0538" y2="85.8308" />
+      <text x="1142.7388" y="93.2818" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">12 k</text>
+      <rect x="1165.0538" y="57.4230" width="406.1805" height="359.1753" fill="none" />
+    </g>
+    <text x="1368.1441" y="42.9630" font-size="29.4210" text-anchor="middle" fill="#000000" stroke="none">(c)</text>
+    <text x="1368.1441" y="490.0883" font-size="29.4210" text-anchor="middle" fill="#000000" stroke="none">Hidden Layer Width</text>
+    <g id="panel-c-LUT">
+      <polyline points="1183.5166,400.2722 1189.3777,394.4570 1201.1001,382.6675 1224.5449,361.2126 1271.4344,323.6400 1365.2135,239.5730 1552.7716,73.7492" fill="none" stroke="#1f77b4" stroke-width="3.4324" stroke-linejoin="round" stroke-linecap="square" />
+      <circle cx="1183.5166" cy="400.2722" r="6.8650" fill="#1f77b4" />
+      <circle cx="1189.3777" cy="394.4570" r="6.8650" fill="#1f77b4" />
+      <circle cx="1201.1001" cy="382.6675" r="6.8650" fill="#1f77b4" />
+      <circle cx="1224.5449" cy="361.2126" r="6.8650" fill="#1f77b4" />
+      <circle cx="1271.4344" cy="323.6400" r="6.8650" fill="#1f77b4" />
+      <circle cx="1365.2135" cy="239.5730" r="6.8650" fill="#1f77b4" />
+      <circle cx="1552.7716" cy="73.7492" r="6.8650" fill="#1f77b4" />
+    </g>
+    <g id="panel-c-FF">
+      <polyline points="1183.5166,399.7411 1189.3777,395.9971 1201.1001,387.4736 1224.5449,370.3734 1271.4344,340.2888 1365.2135,273.2689 1552.7716,153.1694" fill="none" stroke="#ff7f0e" stroke-width="3.4324" stroke-linejoin="round" stroke-dasharray="12.6998 5.4918" />
+      <polygon points="1183.5166,392.8761 1190.3816,406.6061 1176.6516,406.6061" fill="#ff7f0e" />
+      <polygon points="1189.3777,389.1321 1196.2427,402.8621 1182.5127,402.8621" fill="#ff7f0e" />
+      <polygon points="1201.1001,380.6086 1207.9651,394.3386 1194.2351,394.3386" fill="#ff7f0e" />
+      <polygon points="1224.5449,363.5084 1231.4099,377.2384 1217.6799,377.2384" fill="#ff7f0e" />
+      <polygon points="1271.4344,333.4238 1278.2994,347.1538 1264.5694,347.1538" fill="#ff7f0e" />
+      <polygon points="1365.2135,266.4039 1372.0785,280.1339 1358.3485,280.1339" fill="#ff7f0e" />
+      <polygon points="1552.7716,146.3044 1559.6366,160.0344 1545.9066,160.0344" fill="#ff7f0e" />
+    </g>
+    <g id="panel-c-legend">
+      <rect x="1177.3128" y="69.6820" width="140.3200" height="79.3000" rx="4.9000" fill="#ffffff" fill-opacity="0.8000" stroke="#cccccc" stroke-width="0.5880" stroke-opacity="0.8000" />
+      <polyline points="1187.1198,89.5220 1236.1528,89.5220" fill="none" stroke="#1f77b4" stroke-width="3.4324" stroke-linejoin="round" stroke-linecap="square" />
+      <circle cx="1211.6368" cy="89.5220" r="6.8650" fill="#1f77b4" />
+      <text x="1255.7678" y="98.1030" font-size="24.5170" text-anchor="start" fill="#000000" stroke="none">LUT</text>
+      <polyline points="1187.1198,125.4930 1236.1528,125.4930" fill="none" stroke="#ff7f0e" stroke-width="3.4324" stroke-linejoin="round" stroke-dasharray="12.6998 5.4918" />
+      <polygon points="1211.6368,118.6280 1218.5018,132.3580 1204.7718,132.3580" fill="#ff7f0e" />
+      <text x="1255.7678" y="134.0740" font-size="24.5170" text-anchor="start" fill="#000000" stroke="none">FF</text>
+    </g>
+  </g>
+  <g id="panel-d">
+    <g id="panel-d-grid" stroke="#cecfce" stroke-width="1.9614" stroke-dasharray="7.2571 3.1382">
+      <line x1="1698.4959" y1="416.5983" x2="1698.4959" y2="57.4230" />
+      <line x1="1772.3470" y1="416.5983" x2="1772.3470" y2="57.4230" />
+      <line x1="1846.1980" y1="416.5983" x2="1846.1980" y2="57.4230" />
+      <line x1="1920.0490" y1="416.5983" x2="1920.0490" y2="57.4230" />
+      <line x1="1993.9000" y1="416.5983" x2="1993.9000" y2="57.4230" />
+      <line x1="2067.7510" y1="416.5983" x2="2067.7510" y2="57.4230" />
+      <line x1="1680.0332" y1="402.0826" x2="2086.2137" y2="402.0826" />
+      <line x1="1680.0332" y1="348.5183" x2="2086.2137" y2="348.5183" />
+      <line x1="1680.0332" y1="294.9539" x2="2086.2137" y2="294.9539" />
+      <line x1="1680.0332" y1="241.3895" x2="2086.2137" y2="241.3895" />
+      <line x1="1680.0332" y1="187.8252" x2="2086.2137" y2="187.8252" />
+      <line x1="1680.0332" y1="134.2608" x2="2086.2137" y2="134.2608" />
+      <line x1="1680.0332" y1="80.6964" x2="2086.2137" y2="80.6964" />
+    </g>
+    <g id="panel-d-axes" stroke="#000000" stroke-width="1.9614">
+      <line x1="1698.4959" y1="416.5983" x2="1698.4959" y2="425.1793" />
+      <text x="1698.4959" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">12</text>
+      <line x1="1772.3470" y1="416.5983" x2="1772.3470" y2="425.1793" />
+      <text x="1772.3470" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">10</text>
+      <line x1="1846.1980" y1="416.5983" x2="1846.1980" y2="425.1793" />
+      <text x="1846.1980" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">8</text>
+      <line x1="1920.0490" y1="416.5983" x2="1920.0490" y2="425.1793" />
+      <text x="1920.0490" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">6</text>
+      <line x1="1993.9000" y1="416.5983" x2="1993.9000" y2="425.1793" />
+      <text x="1993.9000" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">4</text>
+      <line x1="2067.7510" y1="416.5983" x2="2067.7510" y2="425.1793" />
+      <text x="2067.7510" y="454.0603" font-size="19.6140" text-anchor="middle" fill="#000000" stroke="none">2</text>
+      <line x1="1671.4522" y1="402.0826" x2="1680.0332" y2="402.0826" />
+      <text x="1657.7182" y="409.5336" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">0</text>
+      <line x1="1671.4522" y1="348.5183" x2="1680.0332" y2="348.5183" />
+      <text x="1657.7182" y="355.9693" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">10 k</text>
+      <line x1="1671.4522" y1="294.9539" x2="1680.0332" y2="294.9539" />
+      <text x="1657.7182" y="302.4049" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">20 k</text>
+      <line x1="1671.4522" y1="241.3895" x2="1680.0332" y2="241.3895" />
+      <text x="1657.7182" y="248.8405" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">30 k</text>
+      <line x1="1671.4522" y1="187.8252" x2="1680.0332" y2="187.8252" />
+      <text x="1657.7182" y="195.2762" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">40 k</text>
+      <line x1="1671.4522" y1="134.2608" x2="1680.0332" y2="134.2608" />
+      <text x="1657.7182" y="141.7118" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">50 k</text>
+      <line x1="1671.4522" y1="80.6964" x2="1680.0332" y2="80.6964" />
+      <text x="1657.7182" y="88.1474" font-size="19.6140" text-anchor="end" fill="#000000" stroke="none">60 k</text>
+      <rect x="1680.0332" y="57.4230" width="406.1805" height="359.1753" fill="none" />
+    </g>
+    <text x="1883.1235" y="42.9630" font-size="29.4210" text-anchor="middle" fill="#000000" stroke="none">(d)</text>
+    <text x="1883.1235" y="490.0883" font-size="29.4210" text-anchor="middle" fill="#000000" stroke="none">Model Bitwidth</text>
+    <g id="panel-d-LUT">
+      <polyline points="1698.4959,73.7491 1772.3470,324.9339 1846.1980,380.5230 1920.0490,394.0694 1993.9000,397.4814 2067.7510,400.2722" fill="none" stroke="#1f77b4" stroke-width="3.4324" stroke-linejoin="round" stroke-linecap="square" />
+      <circle cx="1698.4959" cy="73.7491" r="6.8650" fill="#1f77b4" />
+      <circle cx="1772.3470" cy="324.9339" r="6.8650" fill="#1f77b4" />
+      <circle cx="1846.1980" cy="380.5230" r="6.8650" fill="#1f77b4" />
+      <circle cx="1920.0490" cy="394.0694" r="6.8650" fill="#1f77b4" />
+      <circle cx="1993.9000" cy="397.4814" r="6.8650" fill="#1f77b4" />
+      <circle cx="2067.7510" cy="400.2722" r="6.8650" fill="#1f77b4" />
+    </g>
+    <g id="panel-d-FF">
+      <polyline points="1698.4959,386.3883 1772.3470,391.2733 1846.1980,393.6891 1920.0490,395.7031 1993.9000,398.2260 2067.7510,400.0579" fill="none" stroke="#ff7f0e" stroke-width="3.4324" stroke-linejoin="round" stroke-dasharray="12.6998 5.4918" />
+      <polygon points="1698.4959,379.5233 1705.3610,393.2533 1691.6309,393.2533" fill="#ff7f0e" />
+      <polygon points="1772.3470,384.4083 1779.2120,398.1383 1765.4820,398.1383" fill="#ff7f0e" />
+      <polygon points="1846.1980,386.8241 1853.0630,400.5541 1839.3330,400.5541" fill="#ff7f0e" />
+      <polygon points="1920.0490,388.8381 1926.9140,402.5681 1913.1840,402.5681" fill="#ff7f0e" />
+      <polygon points="1993.9000,391.3610 2000.7650,405.0910 1987.0350,405.0910" fill="#ff7f0e" />
+      <polygon points="2067.7510,393.1929 2074.6159,406.9229 2060.8860,406.9229" fill="#ff7f0e" />
+    </g>
+    <g id="panel-d-legend">
+      <rect x="1933.6337" y="69.6820" width="140.3200" height="79.3000" rx="4.9000" fill="#ffffff" fill-opacity="0.8000" stroke="#cccccc" stroke-width="0.5880" stroke-opacity="0.8000" />
+      <polyline points="1943.4407,89.5220 1992.4737,89.5220" fill="none" stroke="#1f77b4" stroke-width="3.4324" stroke-linejoin="round" stroke-linecap="square" />
+      <circle cx="1967.9577" cy="89.5220" r="6.8650" fill="#1f77b4" />
+      <text x="2012.0887" y="98.1030" font-size="24.5170" text-anchor="start" fill="#000000" stroke="none">LUT</text>
+      <polyline points="1943.4407,125.4930 1992.4737,125.4930" fill="none" stroke="#ff7f0e" stroke-width="3.4324" stroke-linejoin="round" stroke-dasharray="12.6998 5.4918" />
+      <polygon points="1967.9577,118.6280 1974.8227,132.3580 1961.0927,132.3580" fill="#ff7f0e" />
+      <text x="2012.0887" y="134.0740" font-size="24.5170" text-anchor="start" fill="#000000" stroke="none">FF</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="924" height="790" viewBox="0 0 924 790">
+  <title>GraphLeap architecture</title>
+  <rect width="924" height="790" fill="#FFFFFF" />
+  <g id="host-system">
+    <rect x="21.2" y="22" width="881.6999999999999" height="135.55" rx="20.3" fill="#FFFFFF" stroke="#000000" stroke-width="2.26" />
+    <g id="cpu">
+      <rect x="43.8" y="44.6" width="331.7" height="90.4" rx="13.56" fill="#F5F5F5" stroke="#666666" stroke-width="2.26" stroke-dasharray="6.78 6.78" />
+      <text x="209.0" y="100" fill="#333333" text-anchor="middle" font-family="Liberation Sans" font-size="31.64">Host processor</text>
+    </g>
+    <g id="ddr">
+      <rect x="654.3" y="44.6" width="229.70000000000005" height="90.4" rx="13.56" fill="#F5F5F5" stroke="#666666" stroke-width="2.26" />
+      <text x="768.25" y="100" fill="#333333" text-anchor="middle" font-family="Liberation Sans" font-size="31.64">Host DDR</text>
+    </g>
+    <g id="processor-ddr-link">
+      <polygon points="376.4,89.6 403.60858806345897,77.7196491805588 403.60360431611326,84.61964738072251 626.103618506127,84.78035522773588 626.1086022534727,77.88035702757217 653.3,89.8 626.091411936541,101.68035081944119 626.0963956838867,94.78035261927748 403.596381493873,94.61964477226411 403.5913977465273,101.51964297242782" fill="#F5F5F5" stroke="#666666" stroke-width="2.26" />
+    </g>
+  </g>
+  <g id="fpga-platform">
+    <rect x="21.2" y="248" width="881.6999999999999" height="520" rx="78" fill="#FFFFFF" stroke="#000000" stroke-width="2.26" />
+    <text x="186.75" y="292" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="31.64">FPGA Platform</text>
+    <g id="compute-engines">
+      <rect x="58.3" y="315.8" width="655.6" height="429.7" rx="64.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.26" stroke-dasharray="6.78 6.78" />
+      <text x="209.25" y="360" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="29.38">Compute Engines</text>
+      <g id="construction">
+        <rect x="77.8" y="383.6" width="497.3" height="110.79999999999995" rx="16.6" fill="#D9E7FB" stroke="#6B8EBE" stroke-width="6.78" />
+        <text x="325.3" y="448" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="24.86">Graph Construction Engine</text>
+      </g>
+      <g id="update">
+        <rect x="77.8" y="509.1" width="497.3" height="213.69999999999993" rx="32.1" fill="#D9E7FB" stroke="#6B8EBE" stroke-width="6.78" />
+        <text x="329.8" y="559" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="24.86">Feature Update Engine</text>
+        <g id="gather">
+          <rect x="111.7" y="581.7" width="101.7" height="113.89999999999998" rx="15.3" fill="#FFE6CC" stroke="#D69A00" stroke-width="6.78" />
+          <text x="161.4" y="633" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="22.6">Gather</text>
+          <text x="161.4" y="661" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="22.6">Module</text>
+        </g>
+        <g id="graph-convolution">
+          <rect x="249.6" y="581.7" width="160.6" height="113.89999999999998" rx="17.1" fill="#FFE6CC" stroke="#D69A00" stroke-width="6.78" />
+          <text x="328.65" y="620" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="22.6">Graph</text>
+          <text x="328.65" y="647" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="22.6">Convolution</text>
+          <text x="328.65" y="674.0" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="22.6">Module</text>
+        </g>
+        <g id="ffn">
+          <rect x="450.9" y="582.1" width="90.20000000000005" height="113.5" rx="13.6" fill="#FFE6CC" stroke="#D69A00" stroke-width="6.78" />
+          <text x="494.9" y="633" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="22.6">FFN</text>
+          <text x="494.9" y="661" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="22.6">Module</text>
+        </g>
+        <g id="module-flow">
+          <line x1="213.4" x2="235.6" y1="638.6" y2="638.6" stroke="#000000" stroke-width="2.26" />
+          <polygon points="249.6,638.6 228.9,628.2 234.1,638.6 228.9,649.0" fill="#000000" />
+          <line x1="410.2" x2="436.9" y1="638.6" y2="638.6" stroke="#000000" stroke-width="2.26" />
+          <polygon points="450.9,638.6 430.2,628.2 435.4,638.6 430.2,649.0" fill="#000000" />
+        </g>
+      </g>
+      <g id="buffers">
+        <rect x="605.3" y="380.55" width="84.80000000000007" height="341.99999999999994" rx="12.7" fill="#D5E7D4" stroke="#81B366" stroke-width="6.78" />
+        <text x="638.9" y="553" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="24.86" transform="rotate(-90 638.9 553)">On-Chip</text>
+        <text x="671.1" y="549.6" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="24.86" transform="rotate(-90 671.1 549.6)">Buffers</text>
+      </g>
+    </g>
+    <g id="hbm">
+      <rect x="774.8" y="280.3" width="90.40000000000009" height="465.3" rx="13.56" fill="#D5E7D4" stroke="#81B366" stroke-width="6.78" />
+      <text x="827" y="512.5" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="24.86" transform="rotate(-90 827 512.5)">HBM</text>
+    </g>
+    <g id="compute-hbm-link">
+      <polygon points="714.3,530.9 728.2268483790854,520.162547125786 728.157673904581,526.0621415942285 760.2595709674603,526.4385457473945 760.3287454419647,520.538951278952 774.0,531.6 760.0731516209146,542.337452874214 760.142326095419,536.4378584057715 728.0404290325397,536.0614542526055 727.9712545580353,541.961048721048" fill="#F5F5F5" stroke="#666666" stroke-width="2.26" />
+    </g>
+  </g>
+  <g id="ddr-hbm-link">
+    <polygon points="821.2,137.3 832.886405054143,164.49279200285443 825.9866186387535,164.43850183792645 825.3130718183326,250.04017956051987 832.212858233722,250.09446972544785 820.1,277.1 808.4135949458571,249.9072079971456 815.3133813612466,249.96149816207358 815.9869281816675,164.35982043948016 809.087141766278,164.30553027455218" fill="#F5F5F5" stroke="#666666" stroke-width="2.26" />
+  </g>
+  <g id="pcie-link">
+    <polygon points="194.8,158.6 238.5,199.5 214.8,199.5 214.8,212.7 238.5,212.7 194.8,246.8 151,212.7 175,212.7 175,199.5 151,199.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.26" />
+    <text x="203" y="202.35" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="24.86" transform="rotate(-90 203 202.35)">PCIe</text>
+  </g>
+</svg>

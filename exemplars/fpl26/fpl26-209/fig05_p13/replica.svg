@@ -1,0 +1,952 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1685" height="687" viewBox="0 0 1685 687">
+  <title>ARMOR hardware implementation workflow and resource model</title>
+  <rect x="0" y="0" width="1685" height="687" rx="0" fill="#FFFFFF" />
+  <defs>
+    <clipPath id="printed-page">
+      <rect x="0" y="20" width="1685" height="360" rx="0" />
+    </clipPath>
+  </defs>
+  <g id="resource-model" clip-path="url(#printed-page)">
+    <g aria-label="BRAM" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(21.950 18.270) scale(1 1)" font-size="41.32">B</text>
+      <text transform="translate(46.140 18.270) scale(1 1)" font-size="41.32">R</text>
+      <text transform="translate(70.951 18.076) scale(0.9504 0.9553)" font-size="41.32">A</text>
+      <text transform="translate(98.901 18.328) scale(0.9529 0.9721)" font-size="41.32">M</text>
+    </g>
+    <g aria-label="usage" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(144.275 18.138) scale(1.0194 0.9112)" font-size="41.32">u</text>
+      <text transform="translate(166.619 18.315) scale(0.9214 0.9178)" font-size="41.32">s</text>
+      <text transform="translate(181.959 18.208) scale(0.9742 0.9156)" font-size="41.32">a</text>
+      <text transform="translate(200.416 19.138) scale(0.9631 0.9617)" font-size="41.32">g</text>
+      <text transform="translate(221.319 17.869) scale(0.9608 0.9271)" font-size="41.32">e</text>
+    </g>
+    <g aria-label="depends" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(250.143 18.051) scale(0.9676 0.9398)" font-size="41.32">d</text>
+      <text transform="translate(270.939 17.869) scale(0.9608 0.9271)" font-size="41.32">e</text>
+      <text transform="translate(289.199 18.848) scale(1.0387 0.9502)" font-size="41.32">p</text>
+      <text transform="translate(310.959 17.869) scale(0.9608 0.9271)" font-size="41.32">e</text>
+      <text transform="translate(329.617 18.307) scale(1.0463 0.9089)" font-size="41.32">n</text>
+      <text transform="translate(351.673 18.051) scale(0.9676 0.9398)" font-size="41.32">d</text>
+      <text transform="translate(373.169 18.315) scale(0.9214 0.9178)" font-size="41.32">s</text>
+    </g>
+    <g aria-label="on" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(398.942 18.216) scale(0.9848 0.9046)" font-size="41.32">o</text>
+      <text transform="translate(419.917 18.307) scale(1.0463 0.9089)" font-size="41.32">n</text>
+    </g>
+    <g aria-label="the" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(452.422 18.030) scale(1.0452 0.9257)" font-size="41.32">t</text>
+      <text transform="translate(465.199 18.320) scale(1.0598 0.9378)" font-size="41.32">h</text>
+      <text transform="translate(487.519 17.869) scale(0.9608 0.9271)" font-size="41.32">e</text>
+    </g>
+    <g aria-label="array" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(516.319 18.208) scale(0.9742 0.9156)" font-size="41.32">a</text>
+      <text transform="translate(535.478 18.249) scale(1.0304 0.9143)" font-size="41.32">r</text>
+      <text transform="translate(550.778 18.249) scale(1.0304 0.9143)" font-size="41.32">r</text>
+      <text transform="translate(565.729 18.208) scale(0.9742 0.9156)" font-size="41.32">a</text>
+      <text transform="translate(584.316 18.671) scale(0.9765 0.9586)" font-size="41.32">y</text>
+    </g>
+    <g aria-label="partitioning" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(615.999 18.848) scale(1.0387 0.9502)" font-size="41.32">p</text>
+      <text transform="translate(637.469 18.208) scale(0.9742 0.9156)" font-size="41.32">a</text>
+      <text transform="translate(656.628 18.249) scale(1.0304 0.9143)" font-size="41.32">r</text>
+      <text transform="translate(671.602 18.030) scale(1.0452 0.9257)" font-size="41.32">t</text>
+      <text transform="translate(684.341 18.167) scale(0.9992 0.9672)" font-size="41.32">i</text>
+      <text transform="translate(695.752 18.030) scale(1.0452 0.9257)" font-size="41.32">t</text>
+      <text transform="translate(708.491 18.167) scale(0.9992 0.9672)" font-size="41.32">i</text>
+      <text transform="translate(719.902 18.216) scale(0.9848 0.9046)" font-size="41.32">o</text>
+      <text transform="translate(740.867 18.307) scale(1.0463 0.9089)" font-size="41.32">n</text>
+      <text transform="translate(762.671 18.167) scale(0.9992 0.9672)" font-size="41.32">i</text>
+      <text transform="translate(774.307 18.307) scale(1.0463 0.9089)" font-size="41.32">n</text>
+      <text transform="translate(795.996 19.138) scale(0.9631 0.9617)" font-size="41.32">g</text>
+    </g>
+    <g aria-label="strategy" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(828.029 18.315) scale(0.9214 0.9178)" font-size="41.32">s</text>
+      <text transform="translate(843.392 18.030) scale(1.0452 0.9257)" font-size="41.32">t</text>
+      <text transform="translate(856.718 18.249) scale(1.0304 0.9143)" font-size="41.32">r</text>
+      <text transform="translate(871.659 18.208) scale(0.9742 0.9156)" font-size="41.32">a</text>
+      <text transform="translate(890.492 18.030) scale(1.0452 0.9257)" font-size="41.32">t</text>
+      <text transform="translate(903.459 17.869) scale(0.9608 0.9271)" font-size="41.32">e</text>
+      <text transform="translate(921.506 19.138) scale(0.9631 0.9617)" font-size="41.32">g</text>
+      <text transform="translate(942.216 18.671) scale(0.9765 0.9586)" font-size="41.32">y</text>
+    </g>
+    <g aria-label="applied" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(974.009 18.208) scale(0.9742 0.9156)" font-size="41.32">a</text>
+      <text transform="translate(992.689 18.848) scale(1.0387 0.9502)" font-size="41.32">p</text>
+      <text transform="translate(1014.039 18.848) scale(1.0387 0.9502)" font-size="41.32">p</text>
+      <text transform="translate(1035.042 18.266) scale(0.9929 0.9674)" font-size="41.32">l</text>
+      <text transform="translate(1046.141 18.167) scale(0.9992 0.9672)" font-size="41.32">i</text>
+      <text transform="translate(1057.519 17.869) scale(0.9608 0.9271)" font-size="41.32">e</text>
+      <text transform="translate(1076.223 18.051) scale(0.9676 0.9398)" font-size="41.32">d</text>
+    </g>
+    <g aria-label="to" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1107.452 18.030) scale(1.0452 0.9257)" font-size="41.32">t</text>
+      <text transform="translate(1120.452 18.216) scale(0.9848 0.9046)" font-size="41.32">o</text>
+    </g>
+    <g aria-label="the" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1151.592 18.030) scale(1.0452 0.9257)" font-size="41.32">t</text>
+      <text transform="translate(1164.369 18.320) scale(1.0598 0.9378)" font-size="41.32">h</text>
+      <text transform="translate(1186.689 17.869) scale(0.9608 0.9271)" font-size="41.32">e</text>
+    </g>
+    <g aria-label="input." font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1215.261 18.167) scale(0.9992 0.9672)" font-size="41.32">i</text>
+      <text transform="translate(1226.907 18.307) scale(1.0463 0.9089)" font-size="41.32">n</text>
+      <text transform="translate(1248.809 18.848) scale(1.0387 0.9502)" font-size="41.32">p</text>
+      <text transform="translate(1270.485 18.138) scale(1.0194 0.9112)" font-size="41.32">u</text>
+      <text transform="translate(1292.162 18.030) scale(1.0452 0.9257)" font-size="41.32">t</text>
+      <text transform="translate(1304.848 18.315) scale(0.8912 0.9002)" font-size="41.32">.</text>
+    </g>
+    <g aria-label="The" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1324.310 18.270) scale(1 1)" font-size="41.32">T</text>
+      <text transform="translate(1348.949 18.320) scale(1.0598 0.9378)" font-size="41.32">h</text>
+      <text transform="translate(1371.269 17.869) scale(0.9608 0.9271)" font-size="41.32">e</text>
+    </g>
+    <g aria-label="DSP" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1399.419 18.320) scale(0.9678 0.9842)" font-size="41.32">D</text>
+      <text transform="translate(1428.031 18.295) scale(0.9067 0.9904)" font-size="41.32">S</text>
+      <text transform="translate(1447.998 17.745) scale(0.9972 0.9843)" font-size="41.32">P</text>
+    </g>
+    <g aria-label="and" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1481.559 18.208) scale(0.9742 0.9156)" font-size="41.32">a</text>
+      <text transform="translate(1500.627 18.307) scale(1.0463 0.9089)" font-size="41.32">n</text>
+      <text transform="translate(1522.683 18.051) scale(0.9676 0.9398)" font-size="41.32">d</text>
+    </g>
+    <g aria-label="BRAM" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1553.610 18.270) scale(1 1)" font-size="41.32">B</text>
+      <text transform="translate(1577.800 18.270) scale(1 1)" font-size="41.32">R</text>
+      <text transform="translate(1602.611 18.076) scale(0.9504 0.9553)" font-size="41.32">A</text>
+      <text transform="translate(1630.561 18.328) scale(0.9529 0.9721)" font-size="41.32">M</text>
+    </g>
+    <g aria-label="usage" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(22.427 67.947) scale(1.0194 0.9112)" font-size="41.51">u</text>
+      <text transform="translate(44.974 68.126) scale(0.9214 0.9178)" font-size="41.51">s</text>
+      <text transform="translate(60.450 68.018) scale(0.9742 0.9156)" font-size="41.51">a</text>
+      <text transform="translate(79.075 68.952) scale(0.9631 0.9617)" font-size="41.51">g</text>
+      <text transform="translate(100.180 67.677) scale(0.9608 0.9271)" font-size="41.51">e</text>
+    </g>
+    <g aria-label="for" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(127.308 68.142) scale(1.1643 0.9712)" font-size="41.51">f</text>
+      <text transform="translate(142.013 68.026) scale(0.9848 0.9046)" font-size="41.51">o</text>
+      <text transform="translate(163.261 68.059) scale(1.0304 0.9143)" font-size="41.51">r</text>
+    </g>
+    <g aria-label="each" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(188.720 67.677) scale(0.9608 0.9271)" font-size="41.51">e</text>
+      <text transform="translate(207.280 68.018) scale(0.9742 0.9156)" font-size="41.51">a</text>
+      <text transform="translate(226.291 67.735) scale(0.8875 0.9099)" font-size="41.51">c</text>
+      <text transform="translate(243.819 68.130) scale(1.0598 0.9378)" font-size="41.51">h</text>
+    </g>
+    <g aria-label="MCE" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(276.471 68.138) scale(0.9529 0.9721)" font-size="41.51">M</text>
+      <text transform="translate(311.363 67.785) scale(0.9567 0.964)" font-size="41.51">C</text>
+      <text transform="translate(338.092 67.980) scale(0.9177 0.9796)" font-size="41.51">E</text>
+    </g>
+    <g aria-label="can" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(371.911 67.735) scale(0.8875 0.9099)" font-size="41.51">c</text>
+      <text transform="translate(389.630 68.018) scale(0.9742 0.9156)" font-size="41.51">a</text>
+      <text transform="translate(408.870 68.117) scale(1.0463 0.9089)" font-size="41.51">n</text>
+    </g>
+    <g aria-label="be" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(441.608 68.047) scale(0.935 0.9588)" font-size="41.51">b</text>
+      <text transform="translate(462.360 67.677) scale(0.9608 0.9271)" font-size="41.51">e</text>
+    </g>
+    <g aria-label="modeled" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(491.543 67.931) scale(1.0015 0.9202)" font-size="41.51">m</text>
+      <text transform="translate(524.123 68.026) scale(0.9848 0.9046)" font-size="41.51">o</text>
+      <text transform="translate(545.325 67.860) scale(0.9676 0.9398)" font-size="41.51">d</text>
+      <text transform="translate(566.300 67.677) scale(0.9608 0.9271)" font-size="41.51">e</text>
+      <text transform="translate(584.391 68.076) scale(0.9929 0.9674)" font-size="41.51">l</text>
+      <text transform="translate(595.820 67.677) scale(0.9608 0.9271)" font-size="41.51">e</text>
+      <text transform="translate(614.685 67.860) scale(0.9676 0.9398)" font-size="41.51">d</text>
+    </g>
+    <g aria-label="as:" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(646.040 68.018) scale(0.9742 0.9156)" font-size="41.51">a</text>
+      <text transform="translate(665.734 68.126) scale(0.9214 0.9178)" font-size="41.51">s</text>
+      <text transform="translate(680.992 66.569) scale(0.8831 0.7918)" font-size="41.51">:</text>
+    </g>
+    <g aria-label="DSP" font-family="Liberation Serif" font-style="italic" fill="#000000">
+      <text transform="translate(389.205 151.960) scale(0.9204 0.9899)" font-size="41.51">D</text>
+      <text transform="translate(418.971 151.844) scale(0.8987 0.9816)" font-size="41.51">S</text>
+      <text transform="translate(440.554 151.441) scale(0.8814 0.99)" font-size="41.51">P</text>
+    </g>
+    <g aria-label="maxpool" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(460.778 158.946) scale(0.9989 0.9171)" font-size="30.3">m</text>
+      <text transform="translate(484.581 159.068) scale(0.9756 0.917)" font-size="30.3">a</text>
+      <text transform="translate(498.365 159.098) scale(0.9758 0.9283)" font-size="30.3">x</text>
+      <text transform="translate(513.193 159.237) scale(1.0373 0.9483)" font-size="30.3">p</text>
+      <text transform="translate(529.455 158.828) scale(0.9742 0.9071)" font-size="30.3">o</text>
+      <text transform="translate(544.945 158.828) scale(0.9742 0.9071)" font-size="30.3">o</text>
+      <text transform="translate(559.842 158.910) scale(0.969 0.9845)" font-size="30.3">l</text>
+    </g>
+    <g aria-label="=" transform="translate(581.47 152.28)">
+      <rect x="2.65" y="-16.3" width="21.3" height="2.35" rx="0" />
+      <rect x="2.65" y="-8.25" width="21.3" height="2.35" rx="0" />
+    </g>
+    <g aria-label="N" font-family="Liberation Serif" font-style="italic" fill="#000000">
+      <text transform="translate(617.753 152.263) scale(1.1232 0.9611)" font-size="41.51">N</text>
+    </g>
+    <g aria-label="pe" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(646.913 159.237) scale(1.0373 0.9483)" font-size="30.3">p</text>
+      <text transform="translate(663.171 158.722) scale(0.9586 0.9168)" font-size="30.3">e</text>
+    </g>
+    <g aria-label="/" transform="translate(678.44 152.28)">
+      <path d="M3.6 7.5 L15.5 -29.5" fill="none" stroke="#000000" stroke-width="2.4" />
+    </g>
+    <g aria-label="ρ" font-family="Liberation Serif" font-style="italic" fill="#000000">
+      <text transform="translate(700.539 151.852) scale(0.9803 0.9257)" font-size="41.51">ρ</text>
+    </g>
+    <g aria-label="2" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(720.103 158.428) scale(0.8701 0.9107)" font-size="30.3">2</text>
+    </g>
+    <g aria-label="+" transform="translate(745.09 152.28)">
+      <rect x="2.5" y="-12.45" width="21.5" height="2.55" rx="0" />
+      <rect x="12" y="-21.8" width="2.6" height="21.5" rx="0" />
+    </g>
+    <g aria-label="d" font-family="Liberation Serif" font-style="italic" fill="#000000">
+      <text transform="translate(780.701 152.122) scale(0.9344 0.9346)" font-size="41.51">d</text>
+    </g>
+    <g aria-label="ov" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(800.745 158.828) scale(0.9742 0.9071)" font-size="30.3">o</text>
+      <text transform="translate(815.765 158.383) scale(0.9436 0.9224)" font-size="30.3">v</text>
+    </g>
+    <g aria-label="," font-family="Liberation Serif" font-style="italic" fill="#000000">
+      <text transform="translate(831.956 151.989) scale(0.8466 0.9172)" font-size="41.51">,</text>
+    </g>
+    <g aria-label="BRAM" font-family="Liberation Serif" font-style="italic" fill="#000000">
+      <text transform="translate(974.065 151.711) scale(0.8679 0.9859)" font-size="41.51">B</text>
+      <text transform="translate(997.760 151.952) scale(0.9061 1.0015)" font-size="41.51">R</text>
+      <text transform="translate(1024.218 151.616) scale(0.917 0.9502)" font-size="41.51">A</text>
+      <text transform="translate(1049.071 152.077) scale(0.9993 0.9832)" font-size="41.51">M</text>
+    </g>
+    <g aria-label="maxpool" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1081.508 158.946) scale(0.9989 0.9171)" font-size="30.3">m</text>
+      <text transform="translate(1105.311 159.068) scale(0.9756 0.917)" font-size="30.3">a</text>
+      <text transform="translate(1119.085 159.098) scale(0.9758 0.9283)" font-size="30.3">x</text>
+      <text transform="translate(1133.913 159.237) scale(1.0373 0.9483)" font-size="30.3">p</text>
+      <text transform="translate(1150.175 158.828) scale(0.9742 0.9071)" font-size="30.3">o</text>
+      <text transform="translate(1165.665 158.828) scale(0.9742 0.9071)" font-size="30.3">o</text>
+      <text transform="translate(1180.562 158.910) scale(0.969 0.9845)" font-size="30.3">l</text>
+    </g>
+    <g aria-label="=" transform="translate(1202.19 152.28)">
+      <rect x="2.65" y="-16.3" width="21.3" height="2.35" rx="0" />
+      <rect x="2.65" y="-8.25" width="21.3" height="2.35" rx="0" />
+    </g>
+    <g aria-label="N" font-family="Liberation Serif" font-style="italic" fill="#000000">
+      <text transform="translate(1238.473 152.263) scale(1.1232 0.9611)" font-size="41.51">N</text>
+    </g>
+    <g aria-label="pe" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1267.633 159.237) scale(1.0373 0.9483)" font-size="30.3">p</text>
+      <text transform="translate(1283.891 158.722) scale(0.9586 0.9168)" font-size="30.3">e</text>
+    </g>
+    <g aria-label="where" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(20.864 237.122) scale(0.9861 0.9434)" font-size="41.09">w</text>
+      <text transform="translate(50.888 237.159) scale(1.0598 0.9378)" font-size="41.09">h</text>
+      <text transform="translate(72.957 236.711) scale(0.9608 0.9271)" font-size="41.09">e</text>
+      <text transform="translate(91.505 237.089) scale(1.0304 0.9143)" font-size="41.09">r</text>
+      <text transform="translate(105.947 236.711) scale(0.9608 0.9271)" font-size="41.09">e</text>
+    </g>
+    <g aria-label="ρ" font-family="Liberation Serif" font-style="italic" fill="#000000">
+      <text transform="translate(135.019 236.682) scale(0.9803 0.9257)" font-size="41.51">ρ</text>
+    </g>
+    <g aria-label="2" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(154.583 243.248) scale(0.8701 0.9107)" font-size="30.3">2</text>
+    </g>
+    <g aria-label="=" transform="translate(181.87 237.11)">
+      <rect x="2.65" y="-16.3" width="21.3" height="2.35" rx="0" />
+      <rect x="2.65" y="-8.25" width="21.3" height="2.35" rx="0" />
+    </g>
+    <g aria-label="1" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(218.005 236.995) scale(0.9389 0.9144)" font-size="41.09">1</text>
+    </g>
+    <g aria-label="." font-family="Liberation Serif" font-style="italic" fill="#000000">
+      <text transform="translate(238.357 236.878) scale(0.8876 0.9016)" font-size="41.51">.</text>
+    </g>
+    <g aria-label="6" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(248.263 236.736) scale(0.8377 0.8451)" font-size="41.09">6</text>
+    </g>
+    <g aria-label="is" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(274.491 237.007) scale(0.9992 0.9672)" font-size="41.09">i</text>
+      <text transform="translate(286.454 237.155) scale(0.9214 0.9178)" font-size="41.09">s</text>
+    </g>
+    <g aria-label="the" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(309.820 236.872) scale(1.0452 0.9257)" font-size="41.09">t</text>
+      <text transform="translate(322.448 237.159) scale(1.0598 0.9378)" font-size="41.09">h</text>
+      <text transform="translate(344.527 236.711) scale(0.9608 0.9271)" font-size="41.09">e</text>
+    </g>
+    <g aria-label="empirically" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(370.847 236.711) scale(0.9608 0.9271)" font-size="41.09">e</text>
+      <text transform="translate(389.288 236.962) scale(1.0015 0.9202)" font-size="41.09">m</text>
+      <text transform="translate(421.048 237.685) scale(1.0387 0.9502)" font-size="41.09">p</text>
+      <text transform="translate(442.061 237.007) scale(0.9992 0.9672)" font-size="41.09">i</text>
+      <text transform="translate(453.665 237.089) scale(1.0304 0.9143)" font-size="41.09">r</text>
+      <text transform="translate(468.211 237.007) scale(0.9992 0.9672)" font-size="41.09">i</text>
+      <text transform="translate(479.508 236.769) scale(0.8875 0.9099)" font-size="41.09">c</text>
+      <text transform="translate(496.877 237.048) scale(0.9742 0.9156)" font-size="41.09">a</text>
+      <text transform="translate(515.003 237.106) scale(0.9929 0.9674)" font-size="41.09">l</text>
+      <text transform="translate(525.743 237.106) scale(0.9929 0.9674)" font-size="41.09">l</text>
+      <text transform="translate(536.746 237.509) scale(0.9765 0.9586)" font-size="41.09">y</text>
+    </g>
+    <g aria-label="determined" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(566.062 236.892) scale(0.9676 0.9398)" font-size="41.09">d</text>
+      <text transform="translate(586.617 236.711) scale(0.9608 0.9271)" font-size="41.09">e</text>
+      <text transform="translate(604.840 236.872) scale(1.0452 0.9257)" font-size="41.09">t</text>
+      <text transform="translate(617.657 236.711) scale(0.9608 0.9271)" font-size="41.09">e</text>
+      <text transform="translate(636.195 237.089) scale(1.0304 0.9143)" font-size="41.09">r</text>
+      <text transform="translate(651.228 236.962) scale(1.0015 0.9202)" font-size="41.09">m</text>
+      <text transform="translate(682.891 237.007) scale(0.9992 0.9672)" font-size="41.09">i</text>
+      <text transform="translate(694.404 237.147) scale(1.0463 0.9089)" font-size="41.09">n</text>
+      <text transform="translate(716.187 236.711) scale(0.9608 0.9271)" font-size="41.09">e</text>
+      <text transform="translate(734.722 236.892) scale(0.9676 0.9398)" font-size="41.09">d</text>
+    </g>
+    <g aria-label="DSP" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(762.731 237.159) scale(0.9678 0.9842)" font-size="41.09">D</text>
+      <text transform="translate(791.025 237.135) scale(0.9067 0.9904)" font-size="41.09">S</text>
+      <text transform="translate(810.771 236.588) scale(0.9972 0.9843)" font-size="41.09">P</text>
+    </g>
+    <g aria-label="packing" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(841.688 237.685) scale(1.0387 0.9502)" font-size="41.09">p</text>
+      <text transform="translate(862.917 237.048) scale(0.9742 0.9156)" font-size="41.09">a</text>
+      <text transform="translate(881.548 236.769) scale(0.8875 0.9099)" font-size="41.09">c</text>
+      <text transform="translate(898.397 237.135) scale(0.9878 0.9702)" font-size="41.09">k</text>
+      <text transform="translate(919.521 237.007) scale(0.9992 0.9672)" font-size="41.09">i</text>
+      <text transform="translate(931.044 237.147) scale(1.0463 0.9089)" font-size="41.09">n</text>
+      <text transform="translate(952.486 237.973) scale(0.9631 0.9617)" font-size="41.09">g</text>
+    </g>
+    <g aria-label="factor" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(979.564 237.172) scale(1.1643 0.9712)" font-size="41.09">f</text>
+      <text transform="translate(993.957 237.048) scale(0.9742 0.9156)" font-size="41.09">a</text>
+      <text transform="translate(1012.588 236.769) scale(0.8875 0.9099)" font-size="41.09">c</text>
+      <text transform="translate(1029.990 236.872) scale(1.0452 0.9257)" font-size="41.09">t</text>
+      <text transform="translate(1042.840 237.057) scale(0.9848 0.9046)" font-size="41.09">o</text>
+      <text transform="translate(1063.675 237.089) scale(1.0304 0.9143)" font-size="41.09">r</text>
+    </g>
+    <g aria-label="and" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1086.587 237.048) scale(0.9742 0.9156)" font-size="41.09">a</text>
+      <text transform="translate(1105.444 237.147) scale(1.0463 0.9089)" font-size="41.09">n</text>
+      <text transform="translate(1127.252 236.892) scale(0.9676 0.9398)" font-size="41.09">d</text>
+    </g>
+    <g aria-label="d" font-family="Liberation Serif" font-style="italic" fill="#000000">
+      <text transform="translate(1155.691 236.952) scale(0.9344 0.9346)" font-size="41.51">d</text>
+    </g>
+    <g aria-label="ov" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1175.725 243.648) scale(0.9742 0.9071)" font-size="30.3">o</text>
+      <text transform="translate(1190.745 243.203) scale(0.9436 0.9224)" font-size="30.3">v</text>
+    </g>
+    <g aria-label="=" transform="translate(1219.1 237.11)">
+      <rect x="2.65" y="-16.3" width="21.3" height="2.35" rx="0" />
+      <rect x="2.65" y="-8.25" width="21.3" height="2.35" rx="0" />
+    </g>
+    <g aria-label="4" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1255.455 235.397) scale(0.8357 0.8767)" font-size="41.09">4</text>
+    </g>
+    <g aria-label="is" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1282.301 237.007) scale(0.9992 0.9672)" font-size="41.09">i</text>
+      <text transform="translate(1294.254 237.155) scale(0.9214 0.9178)" font-size="41.09">s</text>
+    </g>
+    <g aria-label="a" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1317.587 237.048) scale(0.9742 0.9156)" font-size="41.09">a</text>
+    </g>
+    <g aria-label="fixed" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1342.534 237.172) scale(1.1643 0.9712)" font-size="41.09">f</text>
+      <text transform="translate(1356.441 237.007) scale(0.9992 0.9672)" font-size="41.09">i</text>
+      <text transform="translate(1366.867 237.159) scale(0.9679 0.9271)" font-size="41.09">x</text>
+      <text transform="translate(1387.037 236.711) scale(0.9608 0.9271)" font-size="41.09">e</text>
+      <text transform="translate(1405.522 236.892) scale(0.9676 0.9398)" font-size="41.09">d</text>
+    </g>
+    <g aria-label="DSP" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1433.581 237.159) scale(0.9678 0.9842)" font-size="41.09">D</text>
+      <text transform="translate(1461.865 237.135) scale(0.9067 0.9904)" font-size="41.09">S</text>
+      <text transform="translate(1481.611 236.588) scale(0.9972 0.9843)" font-size="41.09">P</text>
+    </g>
+    <g aria-label="overhead" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1512.690 237.057) scale(0.9848 0.9046)" font-size="41.09">o</text>
+      <text transform="translate(1532.955 236.773) scale(0.921 0.9282)" font-size="41.09">v</text>
+      <text transform="translate(1552.767 236.711) scale(0.9608 0.9271)" font-size="41.09">e</text>
+      <text transform="translate(1571.305 237.089) scale(1.0304 0.9143)" font-size="41.09">r</text>
+      <text transform="translate(1585.898 237.159) scale(1.0598 0.9378)" font-size="41.09">h</text>
+      <text transform="translate(1607.967 236.711) scale(0.9608 0.9271)" font-size="41.09">e</text>
+      <text transform="translate(1626.157 237.048) scale(0.9742 0.9156)" font-size="41.09">a</text>
+      <text transform="translate(1644.772 236.892) scale(0.9676 0.9398)" font-size="41.09">d</text>
+    </g>
+    <g aria-label="for" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(20.403 286.983) scale(1.1643 0.9712)" font-size="41.92">f</text>
+      <text transform="translate(35.386 286.866) scale(0.9848 0.9046)" font-size="41.92">o</text>
+      <text transform="translate(57.057 286.899) scale(1.0304 0.9143)" font-size="41.92">r</text>
+    </g>
+    <g aria-label="other" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(83.606 286.866) scale(0.9848 0.9046)" font-size="41.92">o</text>
+      <text transform="translate(104.946 286.677) scale(1.0452 0.9257)" font-size="41.92">t</text>
+      <text transform="translate(118.100 286.970) scale(1.0598 0.9378)" font-size="41.92">h</text>
+      <text transform="translate(141.072 286.513) scale(0.9608 0.9271)" font-size="41.92">e</text>
+      <text transform="translate(160.367 286.899) scale(1.0304 0.9143)" font-size="41.92">r</text>
+    </g>
+    <g aria-label="shared" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(187.654 286.966) scale(0.9214 0.9178)" font-size="41.92">s</text>
+      <text transform="translate(203.250 286.970) scale(1.0598 0.9378)" font-size="41.92">h</text>
+      <text transform="translate(226.222 286.857) scale(0.9742 0.9156)" font-size="41.92">a</text>
+      <text transform="translate(245.937 286.899) scale(1.0304 0.9143)" font-size="41.92">r</text>
+      <text transform="translate(260.982 286.513) scale(0.9608 0.9271)" font-size="41.92">e</text>
+      <text transform="translate(280.228 286.698) scale(0.9676 0.9398)" font-size="41.92">d</text>
+    </g>
+    <g aria-label="operations." font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(312.796 286.866) scale(0.9848 0.9046)" font-size="41.92">o</text>
+      <text transform="translate(333.981 287.507) scale(1.0387 0.9502)" font-size="41.92">p</text>
+      <text transform="translate(356.382 286.513) scale(0.9608 0.9271)" font-size="41.92">e</text>
+      <text transform="translate(375.667 286.899) scale(1.0304 0.9143)" font-size="41.92">r</text>
+      <text transform="translate(391.052 286.857) scale(0.9742 0.9156)" font-size="41.92">a</text>
+      <text transform="translate(410.436 286.677) scale(1.0452 0.9257)" font-size="41.92">t</text>
+      <text transform="translate(423.552 286.815) scale(0.9992 0.9672)" font-size="41.92">i</text>
+      <text transform="translate(435.296 286.866) scale(0.9848 0.9046)" font-size="41.92">o</text>
+      <text transform="translate(456.875 286.958) scale(1.0463 0.9089)" font-size="41.92">n</text>
+      <text transform="translate(480.274 286.966) scale(0.9214 0.9178)" font-size="41.92">s</text>
+      <text transform="translate(495.777 286.966) scale(0.8912 0.9002)" font-size="41.92">.</text>
+    </g>
+    <g aria-label="Although" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(516.911 286.723) scale(0.9504 0.9553)" font-size="41.92">A</text>
+      <text transform="translate(545.469 286.916) scale(0.9929 0.9674)" font-size="41.92">l</text>
+      <text transform="translate(557.146 286.677) scale(1.0452 0.9257)" font-size="41.92">t</text>
+      <text transform="translate(570.300 286.970) scale(1.0598 0.9378)" font-size="41.92">h</text>
+      <text transform="translate(593.306 286.866) scale(0.9848 0.9046)" font-size="41.92">o</text>
+      <text transform="translate(614.822 286.786) scale(1.0194 0.9112)" font-size="41.92">u</text>
+      <text transform="translate(636.755 287.800) scale(0.9631 0.9617)" font-size="41.92">g</text>
+      <text transform="translate(658.080 286.970) scale(1.0598 0.9378)" font-size="41.92">h</text>
+    </g>
+    <g aria-label="max-pooling" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(692.438 286.769) scale(1.0015 0.9202)" font-size="41.92">m</text>
+      <text transform="translate(725.632 286.857) scale(0.9742 0.9156)" font-size="41.92">a</text>
+      <text transform="translate(744.748 286.970) scale(0.9679 0.9271)" font-size="41.92">x</text>
+      <text transform="translate(765.950 285.046) scale(0.9524 0.8649)" font-size="41.92">-</text>
+      <text transform="translate(779.921 287.507) scale(1.0387 0.9502)" font-size="41.92">p</text>
+      <text transform="translate(802.346 286.866) scale(0.9848 0.9046)" font-size="41.92">o</text>
+      <text transform="translate(823.986 286.866) scale(0.9848 0.9046)" font-size="41.92">o</text>
+      <text transform="translate(844.819 286.916) scale(0.9929 0.9674)" font-size="41.92">l</text>
+      <text transform="translate(856.242 286.815) scale(0.9992 0.9672)" font-size="41.92">i</text>
+      <text transform="translate(868.215 286.958) scale(1.0463 0.9089)" font-size="41.92">n</text>
+      <text transform="translate(890.545 287.800) scale(0.9631 0.9617)" font-size="41.92">g</text>
+    </g>
+    <g aria-label="itself" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(922.972 286.815) scale(0.9992 0.9672)" font-size="41.92">i</text>
+      <text transform="translate(934.706 286.677) scale(1.0452 0.9257)" font-size="41.92">t</text>
+      <text transform="translate(948.774 286.966) scale(0.9214 0.9178)" font-size="41.92">s</text>
+      <text transform="translate(964.562 286.513) scale(0.9608 0.9271)" font-size="41.92">e</text>
+      <text transform="translate(983.019 286.916) scale(0.9929 0.9674)" font-size="41.92">l</text>
+      <text transform="translate(992.853 286.983) scale(1.1643 0.9712)" font-size="41.92">f</text>
+    </g>
+    <g aria-label="does" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1018.998 286.698) scale(0.9676 0.9398)" font-size="41.92">d</text>
+      <text transform="translate(1040.436 286.866) scale(0.9848 0.9046)" font-size="41.92">o</text>
+      <text transform="translate(1061.992 286.513) scale(0.9608 0.9271)" font-size="41.92">e</text>
+      <text transform="translate(1081.644 286.966) scale(0.9214 0.9178)" font-size="41.92">s</text>
+    </g>
+    <g aria-label="not" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1108.885 286.958) scale(1.0463 0.9089)" font-size="41.92">n</text>
+      <text transform="translate(1131.596 286.866) scale(0.9848 0.9046)" font-size="41.92">o</text>
+      <text transform="translate(1152.936 286.677) scale(1.0452 0.9257)" font-size="41.92">t</text>
+    </g>
+    <g aria-label="use" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1177.622 286.786) scale(1.0194 0.9112)" font-size="41.92">u</text>
+      <text transform="translate(1200.614 286.966) scale(0.9214 0.9178)" font-size="41.92">s</text>
+      <text transform="translate(1216.412 286.513) scale(0.9608 0.9271)" font-size="41.92">e</text>
+    </g>
+    <g aria-label="DSPs," font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1245.772 286.970) scale(0.9678 0.9842)" font-size="41.92">D</text>
+      <text transform="translate(1275.222 286.945) scale(0.9067 0.9904)" font-size="41.92">S</text>
+      <text transform="translate(1295.779 286.388) scale(0.9972 0.9843)" font-size="41.92">P</text>
+      <text transform="translate(1320.314 286.966) scale(0.9214 0.9178)" font-size="41.92">s</text>
+      <text transform="translate(1336.511 286.991) scale(0.8603 0.907)" font-size="41.92">,</text>
+    </g>
+    <g aria-label="the" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1356.636 286.677) scale(1.0452 0.9257)" font-size="41.92">t</text>
+      <text transform="translate(1369.790 286.970) scale(1.0598 0.9378)" font-size="41.92">h</text>
+      <text transform="translate(1392.762 286.513) scale(0.9608 0.9271)" font-size="41.92">e</text>
+    </g>
+    <g aria-label="MCE" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1422.571 286.979) scale(0.9529 0.9721)" font-size="41.92">M</text>
+      <text transform="translate(1458.154 286.622) scale(0.9567 0.964)" font-size="41.92">C</text>
+      <text transform="translate(1485.422 286.819) scale(0.9177 0.9796)" font-size="41.92">E</text>
+    </g>
+    <g aria-label="employs" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(1520.422 286.513) scale(0.9608 0.9271)" font-size="41.92">e</text>
+      <text transform="translate(1539.598 286.769) scale(1.0015 0.9202)" font-size="41.92">m</text>
+      <text transform="translate(1572.671 287.507) scale(1.0387 0.9502)" font-size="41.92">p</text>
+      <text transform="translate(1594.299 286.916) scale(0.9929 0.9674)" font-size="41.92">l</text>
+      <text transform="translate(1605.986 286.866) scale(0.9848 0.9046)" font-size="41.92">o</text>
+      <text transform="translate(1626.787 287.327) scale(0.9765 0.9586)" font-size="41.92">y</text>
+      <text transform="translate(1649.514 286.966) scale(0.9214 0.9178)" font-size="41.92">s</text>
+    </g>
+    <g aria-label="DSPs" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(21.527 336.780) scale(0.9678 0.9842)" font-size="41.51">D</text>
+      <text transform="translate(50.398 336.755) scale(0.9067 0.9904)" font-size="41.51">S</text>
+      <text transform="translate(70.545 336.203) scale(0.9972 0.9843)" font-size="41.51">P</text>
+      <text transform="translate(94.624 336.776) scale(0.9214 0.9178)" font-size="41.51">s</text>
+    </g>
+    <g aria-label="for" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(118.678 336.792) scale(1.1643 0.9712)" font-size="41.51">f</text>
+      <text transform="translate(133.373 336.676) scale(0.9848 0.9046)" font-size="41.51">o</text>
+      <text transform="translate(154.631 336.709) scale(1.0304 0.9143)" font-size="41.51">r</text>
+    </g>
+    <g aria-label="requantizations" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(180.451 336.709) scale(1.0304 0.9143)" font-size="41.51">r</text>
+      <text transform="translate(195.200 336.327) scale(0.9608 0.9271)" font-size="41.51">e</text>
+      <text transform="translate(214.252 337.469) scale(0.976 0.9492)" font-size="41.51">q</text>
+      <text transform="translate(235.127 336.597) scale(1.0194 0.9112)" font-size="41.51">u</text>
+      <text transform="translate(256.960 336.668) scale(0.9742 0.9156)" font-size="41.51">a</text>
+      <text transform="translate(276.200 336.767) scale(1.0463 0.9089)" font-size="41.51">n</text>
+      <text transform="translate(298.463 336.489) scale(1.0452 0.9257)" font-size="41.51">t</text>
+      <text transform="translate(311.322 336.626) scale(0.9992 0.9672)" font-size="41.51">i</text>
+      <text transform="translate(323.489 337.037) scale(0.9075 0.9261)" font-size="41.51">z</text>
+      <text transform="translate(340.400 336.668) scale(0.9742 0.9156)" font-size="41.51">a</text>
+      <text transform="translate(359.403 336.489) scale(1.0452 0.9257)" font-size="41.51">t</text>
+      <text transform="translate(372.262 336.626) scale(0.9992 0.9672)" font-size="41.51">i</text>
+      <text transform="translate(383.773 336.676) scale(0.9848 0.9046)" font-size="41.51">o</text>
+      <text transform="translate(404.930 336.767) scale(1.0463 0.9089)" font-size="41.51">n</text>
+      <text transform="translate(427.874 336.776) scale(0.9214 0.9178)" font-size="41.51">s</text>
+    </g>
+    <g aria-label="and" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(453.730 336.668) scale(0.9742 0.9156)" font-size="41.51">a</text>
+      <text transform="translate(472.970 336.767) scale(1.0463 0.9089)" font-size="41.51">n</text>
+      <text transform="translate(495.215 336.510) scale(0.9676 0.9398)" font-size="41.51">d</text>
+    </g>
+    <g aria-label="other" font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(526.613 336.676) scale(0.9848 0.9046)" font-size="41.51">o</text>
+      <text transform="translate(547.533 336.489) scale(1.0452 0.9257)" font-size="41.51">t</text>
+      <text transform="translate(560.429 336.780) scale(1.0598 0.9378)" font-size="41.51">h</text>
+      <text transform="translate(582.950 336.327) scale(0.9608 0.9271)" font-size="41.51">e</text>
+      <text transform="translate(601.861 336.709) scale(1.0304 0.9143)" font-size="41.51">r</text>
+    </g>
+    <g aria-label="logic." font-family="Liberation Serif" font-style="normal" fill="#000000">
+      <text transform="translate(626.851 336.726) scale(0.9929 0.9674)" font-size="41.51">l</text>
+      <text transform="translate(638.313 336.676) scale(0.9848 0.9046)" font-size="41.51">o</text>
+      <text transform="translate(658.855 337.602) scale(0.9631 0.9617)" font-size="41.51">g</text>
+      <text transform="translate(679.732 336.626) scale(0.9992 0.9672)" font-size="41.51">i</text>
+      <text transform="translate(691.251 336.385) scale(0.8875 0.9099)" font-size="41.51">c</text>
+      <text transform="translate(708.698 336.776) scale(0.8912 0.9002)" font-size="41.51">.</text>
+    </g>
+  </g>
+  <g id="hardware-workflow">
+    <g id="workflow-boundaries">
+      <rect x="47.5" y="434.5" width="190.7" height="229.5" rx="32" id="model-input-frame" stroke-dashoffset="0.6" fill="none" stroke="#000000" stroke-width="1.75" stroke-dasharray="7 5" />
+      <rect x="940" y="434.5" width="406.8" height="95.1" rx="16" id="data-input-frame" stroke-dashoffset="4.7" fill="none" stroke="#000000" stroke-width="1.75" stroke-dasharray="7 5" />
+      <rect x="1385" y="434.5" width="256.7" height="229.5" rx="38" id="platform-frame" stroke-dashoffset="-2.5" fill="none" stroke="#000000" stroke-width="1.75" stroke-dasharray="7 5" />
+      <path id="implementation-frame" d="M310 435.5 L895 435 Q924 435 924 458 L925 519 Q925 537 951 544 H1320 Q1346 544 1346 570 V641 Q1346 665 1320 665 L300 666 Q260 666 260 628 V474 Q260 442 309 435Z" fill="none" stroke="#000000" stroke-width="1.75" stroke-dasharray="7 5" />
+      <rect x="276.3" y="524.6" width="450.1" height="125.8" rx="20" id="automated-flow-frame" fill="none" stroke="#702FA0" stroke-width="2.55" stroke-dasharray="10.5 7.5" stroke-dashoffset="8.4" />
+    </g>
+    <g id="selected-model">
+      <rect x="70.5" y="557.3" width="142.9" height="84.2" rx="14" fill="#F9EFBC" stroke="black" stroke-width="1.75" />
+      <g aria-label="Selected" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(94.239 592.233) scale(0.8255 0.8994)" font-size="27.39">S</text>
+        <text transform="translate(106.985 592.408) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(120.491 592.120) scale(0.9695 0.9107)" font-size="27.39">l</text>
+        <text transform="translate(126.975 592.408) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(140.642 592.320) scale(0.8709 0.9146)" font-size="27.39">c</text>
+        <text transform="translate(152.249 592.186) scale(0.8897 0.9192)" font-size="27.39">t</text>
+        <text transform="translate(161.495 592.408) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(175.149 592.109) scale(0.9109 0.909)" font-size="27.39">d</text>
+      </g>
+      <g aria-label="Model" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(105.584 626.273) scale(0.9172 0.9694)" font-size="27.39">M</text>
+        <text transform="translate(129.010 625.158) scale(0.9152 0.9183)" font-size="27.39">o</text>
+        <text transform="translate(143.609 624.969) scale(0.9109 0.909)" font-size="27.39">d</text>
+        <text transform="translate(158.165 625.268) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(171.671 624.980) scale(0.9695 0.9107)" font-size="27.39">l</text>
+      </g>
+    </g>
+    <g id="hls-templates">
+      <rect x="281.9" y="453.3" width="209.7" height="51.8" rx="8.5" fill="#F9EFBC" stroke="black" stroke-width="1.75" />
+      <g aria-label="HLS" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(306.199 488.015) scale(0.7863 0.8789)" font-size="27.39">H</text>
+        <text transform="translate(323.879 488.231) scale(0.7871 0.8755)" font-size="27.39">L</text>
+        <text transform="translate(334.909 488.393) scale(0.8255 0.8994)" font-size="27.39">S</text>
+      </g>
+      <g aria-label="Templates" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(353.418 488.417) scale(0.8285 0.894)" font-size="27.39">T</text>
+        <text transform="translate(364.905 488.568) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(378.684 488.458) scale(0.9584 0.9081)" font-size="27.39">m</text>
+        <text transform="translate(400.646 488.467) scale(0.9031 0.9199)" font-size="27.39">p</text>
+        <text transform="translate(414.581 488.280) scale(0.9695 0.9107)" font-size="27.39">l</text>
+        <text transform="translate(421.194 488.272) scale(0.9122 0.9203)" font-size="27.39">a</text>
+        <text transform="translate(433.729 488.346) scale(0.8897 0.9192)" font-size="27.39">t</text>
+        <text transform="translate(442.975 488.568) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(456.766 488.491) scale(0.8467 0.9265)" font-size="27.39">s</text>
+      </g>
+    </g>
+    <g id="template-configuration">
+      <rect x="294.85" y="554.9" width="185.8" height="86.9" rx="14.4" fill="#D8BDEB" stroke="black" stroke-width="1.75" />
+      <g aria-label="Template" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(335.888 590.997) scale(0.8285 0.894)" font-size="27.39">T</text>
+        <text transform="translate(347.385 591.148) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(361.154 591.038) scale(0.9584 0.9081)" font-size="27.39">m</text>
+        <text transform="translate(383.116 591.047) scale(0.9031 0.9199)" font-size="27.39">p</text>
+        <text transform="translate(397.321 590.860) scale(0.9695 0.9107)" font-size="27.39">l</text>
+        <text transform="translate(403.674 590.852) scale(0.9122 0.9203)" font-size="27.39">a</text>
+        <text transform="translate(416.479 590.926) scale(0.8897 0.9192)" font-size="27.39">t</text>
+        <text transform="translate(425.445 591.148) scale(0.9016 0.9317)" font-size="27.39">e</text>
+      </g>
+      <g aria-label="Configuration" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(312.389 624.003) scale(0.7906 0.8808)" font-size="27.39">C</text>
+        <text transform="translate(326.710 623.918) scale(0.9152 0.9183)" font-size="27.39">o</text>
+        <text transform="translate(341.084 623.847) scale(0.9012 0.9106)" font-size="27.39">n</text>
+        <text transform="translate(355.096 623.880) scale(0.8762 0.9378)" font-size="27.39">f</text>
+        <text transform="translate(363.589 623.842) scale(0.9549 0.8992)" font-size="27.39">i</text>
+        <text transform="translate(369.870 624.047) scale(0.8971 0.9385)" font-size="27.39">g</text>
+        <text transform="translate(383.016 623.812) scale(0.8819 0.9064)" font-size="27.39">u</text>
+        <text transform="translate(397.548 623.899) scale(0.9145 0.912)" font-size="27.39">r</text>
+        <text transform="translate(406.664 623.732) scale(0.9122 0.9203)" font-size="27.39">a</text>
+        <text transform="translate(419.199 623.806) scale(0.8897 0.9192)" font-size="27.39">t</text>
+        <text transform="translate(428.239 623.842) scale(0.9549 0.8992)" font-size="27.39">i</text>
+        <text transform="translate(434.630 623.918) scale(0.9152 0.9183)" font-size="27.39">o</text>
+        <text transform="translate(449.274 623.847) scale(0.9012 0.9106)" font-size="27.39">n</text>
+      </g>
+    </g>
+    <g id="export-parameters">
+      <rect x="520.65" y="554.9" width="186.0" height="86.9" rx="14.4" fill="#D8BDEB" stroke="black" stroke-width="1.75" />
+      <g aria-label="Export" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(538.423 590.978) scale(0.7901 0.8925)" font-size="27.39">E</text>
+        <text transform="translate(551.547 591.142) scale(0.8635 0.9356)" font-size="27.39">x</text>
+        <text transform="translate(563.726 591.047) scale(0.9031 0.9199)" font-size="27.39">p</text>
+        <text transform="translate(577.730 591.038) scale(0.9152 0.9183)" font-size="27.39">o</text>
+        <text transform="translate(592.428 591.019) scale(0.9145 0.912)" font-size="27.39">r</text>
+        <text transform="translate(601.739 590.926) scale(0.8897 0.9192)" font-size="27.39">t</text>
+      </g>
+      <g aria-label="Model" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(617.024 592.153) scale(0.9172 0.9694)" font-size="27.39">M</text>
+        <text transform="translate(640.730 591.038) scale(0.9152 0.9183)" font-size="27.39">o</text>
+        <text transform="translate(655.049 590.849) scale(0.9109 0.909)" font-size="27.39">d</text>
+        <text transform="translate(669.605 591.148) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(683.111 590.860) scale(0.9695 0.9107)" font-size="27.39">l</text>
+      </g>
+      <g aria-label="Parameters" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(550.791 623.773) scale(0.7982 0.8681)" font-size="27.39">P</text>
+        <text transform="translate(564.414 623.732) scale(0.9122 0.9203)" font-size="27.39">a</text>
+        <text transform="translate(577.488 623.899) scale(0.9145 0.912)" font-size="27.39">r</text>
+        <text transform="translate(586.604 623.732) scale(0.9122 0.9203)" font-size="27.39">a</text>
+        <text transform="translate(599.684 623.918) scale(0.9584 0.9081)" font-size="27.39">m</text>
+        <text transform="translate(621.525 624.028) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(634.739 623.806) scale(0.8897 0.9192)" font-size="27.39">t</text>
+        <text transform="translate(643.985 624.028) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(657.738 623.899) scale(0.9145 0.912)" font-size="27.39">r</text>
+        <text transform="translate(666.816 623.951) scale(0.8467 0.9265)" font-size="27.39">s</text>
+      </g>
+    </g>
+    <g id="hls-synthesis">
+      <rect x="747.05" y="559.0" width="158.1" height="87" rx="14.4" fill="#D8BDEB" stroke="black" stroke-width="1.75" />
+      <g aria-label="HLS" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(764.879 594.835) scale(0.7863 0.8789)" font-size="27.39">H</text>
+        <text transform="translate(782.559 595.051) scale(0.7871 0.8755)" font-size="27.39">L</text>
+        <text transform="translate(793.589 595.213) scale(0.8255 0.8994)" font-size="27.39">S</text>
+      </g>
+      <g aria-label="Design" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(813.034 594.829) scale(0.7625 0.8717)" font-size="27.39">D</text>
+        <text transform="translate(829.345 595.388) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(843.136 595.311) scale(0.8467 0.9265)" font-size="27.39">s</text>
+        <text transform="translate(853.789 595.202) scale(0.9549 0.8992)" font-size="27.39">i</text>
+        <text transform="translate(859.790 595.407) scale(0.8971 0.9385)" font-size="27.39">g</text>
+        <text transform="translate(873.184 595.207) scale(0.9012 0.9106)" font-size="27.39">n</text>
+      </g>
+      <g aria-label="Synthesis" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(774.039 628.093) scale(0.8255 0.8994)" font-size="27.39">S</text>
+        <text transform="translate(786.369 628.829) scale(0.8963 0.9848)" font-size="27.39">y</text>
+        <text transform="translate(799.134 628.087) scale(0.9012 0.9106)" font-size="27.39">n</text>
+        <text transform="translate(813.149 628.046) scale(0.8897 0.9192)" font-size="27.39">t</text>
+        <text transform="translate(822.315 628.098) scale(0.8978 0.915)" font-size="27.39">h</text>
+        <text transform="translate(836.915 628.268) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(850.706 628.191) scale(0.8467 0.9265)" font-size="27.39">s</text>
+        <text transform="translate(861.089 628.082) scale(0.9549 0.8992)" font-size="27.39">i</text>
+        <text transform="translate(867.696 628.191) scale(0.8467 0.9265)" font-size="27.39">s</text>
+      </g>
+    </g>
+    <g id="logic-synthesis">
+      <rect x="945.25" y="559.8" width="208.4" height="86.9" rx="14.4" fill="#D8BDEB" stroke="black" stroke-width="1.75" />
+      <g aria-label="Logic" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(963.029 595.801) scale(0.7871 0.8755)" font-size="27.39">L</text>
+        <text transform="translate(974.080 596.028) scale(0.9152 0.9183)" font-size="27.39">o</text>
+        <text transform="translate(988.490 596.157) scale(0.8971 0.9385)" font-size="27.39">g</text>
+        <text transform="translate(1001.379 595.952) scale(0.9549 0.8992)" font-size="27.39">i</text>
+        <text transform="translate(1007.852 596.050) scale(0.8709 0.9146)" font-size="27.39">c</text>
+      </g>
+      <g aria-label="Synthesis," font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(1025.549 595.963) scale(0.8255 0.8994)" font-size="27.39">S</text>
+        <text transform="translate(1037.869 596.699) scale(0.8963 0.9848)" font-size="27.39">y</text>
+        <text transform="translate(1050.634 595.957) scale(0.9012 0.9106)" font-size="27.39">n</text>
+        <text transform="translate(1064.659 595.916) scale(0.8897 0.9192)" font-size="27.39">t</text>
+        <text transform="translate(1073.825 595.968) scale(0.8978 0.915)" font-size="27.39">h</text>
+        <text transform="translate(1088.415 596.138) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(1102.216 596.061) scale(0.8467 0.9265)" font-size="27.39">s</text>
+        <text transform="translate(1112.589 595.952) scale(0.9549 0.8992)" font-size="27.39">i</text>
+        <text transform="translate(1119.196 596.061) scale(0.8467 0.9265)" font-size="27.39">s</text>
+        <text transform="translate(1128.402 595.976) scale(1.2889 1.0017)" font-size="27.39">,</text>
+      </g>
+      <g aria-label="Place" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(972.121 628.743) scale(0.7982 0.8681)" font-size="27.39">P</text>
+        <text transform="translate(985.961 628.710) scale(0.9695 0.9107)" font-size="27.39">l</text>
+        <text transform="translate(992.584 628.702) scale(0.9122 0.9203)" font-size="27.39">a</text>
+        <text transform="translate(1005.562 628.910) scale(0.8709 0.9146)" font-size="27.39">c</text>
+        <text transform="translate(1017.095 628.998) scale(0.9016 0.9317)" font-size="27.39">e</text>
+      </g>
+      <g aria-label="&amp;" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(1036.493 629.129) scale(0.929 0.9121)" font-size="27.39">&amp;</text>
+      </g>
+      <g aria-label="Route" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(1061.105 628.168) scale(0.8428 0.8383)" font-size="27.39">R</text>
+        <text transform="translate(1075.880 628.888) scale(0.9152 0.9183)" font-size="27.39">o</text>
+        <text transform="translate(1090.546 628.782) scale(0.8819 0.9064)" font-size="27.39">u</text>
+        <text transform="translate(1104.549 628.776) scale(0.8897 0.9192)" font-size="27.39">t</text>
+        <text transform="translate(1113.785 628.998) scale(0.9016 0.9317)" font-size="27.39">e</text>
+      </g>
+    </g>
+    <g id="bitstream">
+      <rect x="1192.3" y="572.1" width="140.7" height="63" rx="10.5" fill="#F9EFBC" stroke="black" stroke-width="1.75" />
+      <g aria-label="Bitstream" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(1209.019 612.864) scale(0.7824 0.8751)" font-size="27.39">B</text>
+        <text transform="translate(1223.579 612.632) scale(0.9549 0.8992)" font-size="27.39">i</text>
+        <text transform="translate(1229.599 612.596) scale(0.8897 0.9192)" font-size="27.39">t</text>
+        <text transform="translate(1239.226 612.741) scale(0.8467 0.9265)" font-size="27.39">s</text>
+        <text transform="translate(1249.329 612.596) scale(0.8897 0.9192)" font-size="27.39">t</text>
+        <text transform="translate(1258.908 612.689) scale(0.9145 0.912)" font-size="27.39">r</text>
+        <text transform="translate(1267.885 612.818) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(1281.714 612.522) scale(0.9122 0.9203)" font-size="27.39">a</text>
+        <text transform="translate(1295.074 612.708) scale(0.9584 0.9081)" font-size="27.39">m</text>
+      </g>
+    </g>
+    <g id="input-data">
+      <rect x="1176.8" y="448.15" width="148.7" height="64.5" rx="10.7" fill="#F9EFBC" stroke="black" stroke-width="1.75" />
+      <g aria-label="Input" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(1192.904 489.520) scale(0.7823 0.878)" font-size="27.39">I</text>
+        <text transform="translate(1199.384 489.377) scale(0.9012 0.9106)" font-size="27.39">n</text>
+        <text transform="translate(1214.016 489.457) scale(0.9031 0.9199)" font-size="27.39">p</text>
+        <text transform="translate(1228.436 489.342) scale(0.8819 0.9064)" font-size="27.39">u</text>
+        <text transform="translate(1242.709 489.336) scale(0.8897 0.9192)" font-size="27.39">t</text>
+      </g>
+      <g aria-label="Data" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(1258.104 488.999) scale(0.7625 0.8717)" font-size="27.39">D</text>
+        <text transform="translate(1274.834 489.262) scale(0.9122 0.9203)" font-size="27.39">a</text>
+        <text transform="translate(1287.359 489.336) scale(0.8897 0.9192)" font-size="27.39">t</text>
+        <text transform="translate(1296.744 489.262) scale(0.9122 0.9203)" font-size="27.39">a</text>
+      </g>
+    </g>
+    <g id="dependencies">
+      <path transform="translate(213.5 597) rotate(0.0)" d="M0 -3.3 H69.5 V-7 L80.5 0 L69.5 7 V3.3 H0 Z" />
+      <path transform="translate(382.4 505) rotate(90.0)" d="M0 -3.3 H39.0 V-7 L50.0 0 L39.0 7 V3.3 H0 Z" />
+      <path transform="translate(480.7 599) rotate(0.0)" d="M0 -3.3 H29.000000000000057 V-7 L40.00000000000006 0 L29.000000000000057 7 V3.3 H0 Z" />
+      <path transform="translate(706.7 601.7) rotate(0.0)" d="M0 -3.3 H29.299999999999955 V-7 L40.299999999999955 0 L29.299999999999955 7 V3.3 H0 Z" />
+      <path transform="translate(905.2 604.5) rotate(0.0)" d="M0 -3.3 H29.09999999999991 V-7 L40.09999999999991 0 L29.09999999999991 7 V3.3 H0 Z" />
+      <path transform="translate(1153.7 601.7) rotate(0.0)" d="M0 -3.3 H27.59999999999991 V-7 L38.59999999999991 0 L27.59999999999991 7 V3.3 H0 Z" />
+      <path transform="translate(1333 603.7) rotate(0.0)" d="M0 -3.3 H40.0 V-7 L51.0 0 L40.0 7 V3.3 H0 Z" />
+      <path transform="translate(1325.5 481.5) rotate(0.0)" d="M0 -3.3 H49.0 V-7 L60.0 0 L49.0 7 V3.3 H0 Z" />
+    </g>
+    <g id="model-user">
+      <g transform="translate(156.1 460.9)" stroke="#000000" stroke-width="1.65" stroke-linejoin="round" fill="#FFFFFF">
+        <path d="M12 39 V17 C12 -5 41 -6 41 17 V39 Z" />
+        <path d="M21 31 V35 C18 38 4 39 2 46 L0.5 60 Q0 63 6 65 H48 Q54 63 53 60 L51.5 46 Q50 41 35 37 L32 34 V30" />
+        <path d="M16 15 H37 V21 C37 36 16 36 16 21 Z" />
+        <path d="M17 37 Q26 41 36 37" />
+        <path d="M8 68 V48 Q8 45 11 45 H42 Q45 45 45 48 V68 H51 L50 71 H3 L2 68 Z" />
+        <path d="M22 54 L18 58 L22 62 M29 53 L25 63 M32 54 L36 58 L32 62" />
+      </g>
+    </g>
+    <g id="data-user">
+      <g transform="translate(1081.7 445.3)" stroke="#000000" stroke-width="1.65" stroke-linejoin="round" fill="#FFFFFF">
+        <path d="M12 39 V17 C12 -5 41 -6 41 17 V39 Z" />
+        <path d="M21 31 V35 C18 38 4 39 2 46 L0.5 60 Q0 63 6 65 H48 Q54 63 53 60 L51.5 46 Q50 41 35 37 L32 34 V30" />
+        <path d="M16 15 H37 V21 C37 36 16 36 16 21 Z" />
+        <path d="M17 37 Q26 41 36 37" />
+        <path d="M8 68 V48 Q8 45 11 45 H42 Q45 45 45 48 V68 H51 L50 71 H3 L2 68 Z" />
+        <path d="M22 54 L18 58 L22 62 M29 53 L25 63 M32 54 L36 58 L32 62" />
+      </g>
+    </g>
+    <g id="hardware-platform">
+      <g id="fpga-icon" transform="translate(1445.4 542.3)">
+        <g transform="rotate(0)">
+          <rect x="-16.6" y="-35" width="6" height="12" rx="3" />
+          <rect x="-3" y="-35" width="6" height="12" rx="3" />
+          <rect x="10.6" y="-35" width="6" height="12" rx="3" />
+        </g>
+        <g transform="rotate(90)">
+          <rect x="-16.6" y="-35" width="6" height="12" rx="3" />
+          <rect x="-3" y="-35" width="6" height="12" rx="3" />
+          <rect x="10.6" y="-35" width="6" height="12" rx="3" />
+        </g>
+        <g transform="rotate(180)">
+          <rect x="-16.6" y="-35" width="6" height="12" rx="3" />
+          <rect x="-3" y="-35" width="6" height="12" rx="3" />
+          <rect x="10.6" y="-35" width="6" height="12" rx="3" />
+        </g>
+        <g transform="rotate(270)">
+          <rect x="-16.6" y="-35" width="6" height="12" rx="3" />
+          <rect x="-3" y="-35" width="6" height="12" rx="3" />
+          <rect x="10.6" y="-35" width="6" height="12" rx="3" />
+        </g>
+        <rect x="-22.1" y="-23" width="44.2" height="46" rx="4" fill="white" stroke="black" stroke-width="6.1" />
+        <rect x="-12" y="-12" width="24" height="24" rx="0" />
+      </g>
+      <path fill="#262626" d="M1491 542.3 L1501 532 V537.4 H1515.5 V532 L1525.4 542.3 L1515.5 552.6 V547.3 H1501 V552.6Z" />
+      <g id="host-icon" transform="translate(1539 514)">
+        <rect x="0" y="0" width="62.5" height="62.5" rx="3" />
+        <g transform="rotate(0 31.25 31.25)">
+          <rect x="12" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="21" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="30" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="39" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="48" y="-0.5" width="4" height="6" rx="0" fill="white" />
+        </g>
+        <g transform="rotate(90 31.25 31.25)">
+          <rect x="12" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="21" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="30" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="39" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="48" y="-0.5" width="4" height="6" rx="0" fill="white" />
+        </g>
+        <g transform="rotate(180 31.25 31.25)">
+          <rect x="12" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="21" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="30" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="39" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="48" y="-0.5" width="4" height="6" rx="0" fill="white" />
+        </g>
+        <g transform="rotate(270 31.25 31.25)">
+          <rect x="12" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="21" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="30" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="39" y="-0.5" width="4" height="6" rx="0" fill="white" />
+          <rect x="48" y="-0.5" width="4" height="6" rx="0" fill="white" />
+        </g>
+        <text x="31.3" y="37.6" font-family="Lato" font-weight="bold" font-size="17.8" text-anchor="middle" fill="white">CPU</text>
+      </g>
+    </g>
+    <g id="workflow-labels">
+      <g aria-label="Host" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(1545.269 602.315) scale(0.7863 0.8789)" font-size="27.39">H</text>
+        <text transform="translate(1562.510 602.758) scale(0.9152 0.9183)" font-size="27.39">o</text>
+        <text transform="translate(1576.966 602.791) scale(0.8467 0.9265)" font-size="27.39">s</text>
+        <text transform="translate(1587.339 602.646) scale(0.8897 0.9192)" font-size="27.39">t</text>
+      </g>
+      <g aria-label="Processor" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(1516.951 635.473) scale(0.7982 0.8681)" font-size="27.39">P</text>
+        <text transform="translate(1531.038 635.599) scale(0.9145 0.912)" font-size="27.39">r</text>
+        <text transform="translate(1539.900 635.618) scale(0.9152 0.9183)" font-size="27.39">o</text>
+        <text transform="translate(1554.222 635.640) scale(0.8709 0.9146)" font-size="27.39">c</text>
+        <text transform="translate(1566.035 635.728) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(1579.836 635.651) scale(0.8467 0.9265)" font-size="27.39">s</text>
+        <text transform="translate(1590.516 635.651) scale(0.8467 0.9265)" font-size="27.39">s</text>
+        <text transform="translate(1600.980 635.618) scale(0.9152 0.9183)" font-size="27.39">o</text>
+        <text transform="translate(1615.678 635.599) scale(0.9145 0.912)" font-size="27.39">r</text>
+      </g>
+      <g aria-label="FPGA" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(1414.574 611.907) scale(0.7578 0.8729)" font-size="27.39">F</text>
+        <text transform="translate(1426.971 612.323) scale(0.7982 0.8681)" font-size="27.39">P</text>
+        <text transform="translate(1441.225 612.022) scale(0.8138 0.8837)" font-size="27.39">G</text>
+        <text transform="translate(1458.140 612.282) scale(0.8441 0.8976)" font-size="27.39">A</text>
+      </g>
+      <g aria-label="User" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(999.350 473.928) scale(0.8287 0.8817)" font-size="27.39">U</text>
+        <text transform="translate(1016.946 473.791) scale(0.8467 0.9265)" font-size="27.39">s</text>
+        <text transform="translate(1027.525 473.868) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(1041.278 473.739) scale(0.9145 0.912)" font-size="27.39">r</text>
+      </g>
+      <g aria-label="Inputs" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(989.974 506.710) scale(0.7823 0.878)" font-size="27.39">I</text>
+        <text transform="translate(996.454 506.567) scale(0.9012 0.9106)" font-size="27.39">n</text>
+        <text transform="translate(1011.076 506.647) scale(0.9031 0.9199)" font-size="27.39">p</text>
+        <text transform="translate(1025.506 506.532) scale(0.8819 0.9064)" font-size="27.39">u</text>
+        <text transform="translate(1039.779 506.526) scale(0.8897 0.9192)" font-size="27.39">t</text>
+        <text transform="translate(1049.126 506.671) scale(0.8467 0.9265)" font-size="27.39">s</text>
+      </g>
+      <g aria-label="User" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(77.020 495.338) scale(0.8287 0.8817)" font-size="27.39">U</text>
+        <text transform="translate(94.606 495.201) scale(0.8467 0.9265)" font-size="27.39">s</text>
+        <text transform="translate(105.185 495.278) scale(0.9016 0.9317)" font-size="27.39">e</text>
+        <text transform="translate(118.948 495.149) scale(0.9145 0.912)" font-size="27.39">r</text>
+      </g>
+      <g aria-label="Inputs" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(67.894 528.120) scale(0.7823 0.878)" font-size="27.39">I</text>
+        <text transform="translate(74.364 527.977) scale(0.9012 0.9106)" font-size="27.39">n</text>
+        <text transform="translate(88.996 528.057) scale(0.9031 0.9199)" font-size="27.39">p</text>
+        <text transform="translate(103.426 527.942) scale(0.8819 0.9064)" font-size="27.39">u</text>
+        <text transform="translate(117.699 527.936) scale(0.8897 0.9192)" font-size="27.39">t</text>
+        <text transform="translate(127.046 528.081) scale(0.8467 0.9265)" font-size="27.39">s</text>
+      </g>
+      <g aria-label="Hardware" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(1409.069 481.785) scale(0.7863 0.8789)" font-size="27.39">H</text>
+        <text transform="translate(1426.554 482.042) scale(0.9122 0.9203)" font-size="27.39">a</text>
+        <text transform="translate(1439.628 482.209) scale(0.9145 0.912)" font-size="27.39">r</text>
+        <text transform="translate(1448.569 482.039) scale(0.9109 0.909)" font-size="27.39">d</text>
+        <text transform="translate(1462.804 482.261) scale(0.8838 0.9074)" font-size="27.39">w</text>
+        <text transform="translate(1482.434 482.042) scale(0.9122 0.9203)" font-size="27.39">a</text>
+        <text transform="translate(1495.508 482.209) scale(0.9145 0.912)" font-size="27.39">r</text>
+        <text transform="translate(1504.755 482.338) scale(0.9016 0.9317)" font-size="27.39">e</text>
+      </g>
+      <g aria-label="Platform" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(1524.691 482.083) scale(0.7982 0.8681)" font-size="27.39">P</text>
+        <text transform="translate(1538.541 482.050) scale(0.9695 0.9107)" font-size="27.39">l</text>
+        <text transform="translate(1544.884 482.042) scale(0.9122 0.9203)" font-size="27.39">a</text>
+        <text transform="translate(1557.689 482.116) scale(0.8897 0.9192)" font-size="27.39">t</text>
+        <text transform="translate(1566.726 482.190) scale(0.8762 0.9378)" font-size="27.39">f</text>
+        <text transform="translate(1574.760 482.228) scale(0.9152 0.9183)" font-size="27.39">o</text>
+        <text transform="translate(1589.458 482.209) scale(0.9145 0.912)" font-size="27.39">r</text>
+        <text transform="translate(1599.064 482.228) scale(0.9584 0.9081)" font-size="27.39">m</text>
+      </g>
+      <g aria-label="Hardware" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(546.515 489.213) scale(0.7863 0.8789)" font-size="30.88">H</text>
+        <text transform="translate(565.921 489.503) scale(0.9122 0.9203)" font-size="30.88">a</text>
+        <text transform="translate(580.654 489.692) scale(0.9145 0.912)" font-size="30.88">r</text>
+        <text transform="translate(590.733 489.500) scale(0.9109 0.909)" font-size="30.88">d</text>
+        <text transform="translate(606.787 489.750) scale(0.8838 0.9074)" font-size="30.88">w</text>
+        <text transform="translate(628.911 489.503) scale(0.9122 0.9203)" font-size="30.88">a</text>
+        <text transform="translate(643.644 489.692) scale(0.9145 0.912)" font-size="30.88">r</text>
+        <text transform="translate(653.763 489.837) scale(0.9016 0.9317)" font-size="30.88">e</text>
+      </g>
+      <g aria-label="Implementation" font-family="Lato" font-style="normal" fill="#000000">
+        <text transform="translate(676.742 489.794) scale(0.7823 0.878)" font-size="30.88">I</text>
+        <text transform="translate(684.113 489.713) scale(0.9584 0.9081)" font-size="30.88">m</text>
+        <text transform="translate(708.871 489.722) scale(0.9031 0.9199)" font-size="30.88">p</text>
+        <text transform="translate(724.576 489.513) scale(0.9695 0.9107)" font-size="30.88">l</text>
+        <text transform="translate(731.883 489.837) scale(0.9016 0.9317)" font-size="30.88">e</text>
+        <text transform="translate(747.413 489.713) scale(0.9584 0.9081)" font-size="30.88">m</text>
+        <text transform="translate(772.023 489.837) scale(0.9016 0.9317)" font-size="30.88">e</text>
+        <text transform="translate(787.485 489.633) scale(0.9012 0.9106)" font-size="30.88">n</text>
+        <text transform="translate(802.982 489.587) scale(0.8897 0.9192)" font-size="30.88">t</text>
+        <text transform="translate(813.561 489.503) scale(0.9122 0.9203)" font-size="30.88">a</text>
+        <text transform="translate(827.372 489.587) scale(0.8897 0.9192)" font-size="30.88">t</text>
+        <text transform="translate(837.872 489.627) scale(0.9549 0.8992)" font-size="30.88">i</text>
+        <text transform="translate(845.074 489.713) scale(0.9152 0.9183)" font-size="30.88">o</text>
+        <text transform="translate(861.285 489.633) scale(0.9012 0.9106)" font-size="30.88">n</text>
+      </g>
+      <g aria-label="Automated" font-family="Lato" font-style="normal" fill="#702FA0">
+        <text transform="translate(416.213 545.068) scale(0.8441 0.8976)" font-size="20.67">A</text>
+        <text transform="translate(428.320 545.128) scale(0.8819 0.9064)" font-size="20.67">u</text>
+        <text transform="translate(439.084 545.124) scale(0.8897 0.9192)" font-size="20.67">t</text>
+        <text transform="translate(445.763 545.209) scale(0.9152 0.9183)" font-size="20.67">o</text>
+        <text transform="translate(456.869 545.209) scale(0.9584 0.9081)" font-size="20.67">m</text>
+        <text transform="translate(473.445 545.068) scale(0.9122 0.9203)" font-size="20.67">a</text>
+        <text transform="translate(482.904 545.124) scale(0.8897 0.9192)" font-size="20.67">t</text>
+        <text transform="translate(489.669 545.292) scale(0.9016 0.9317)" font-size="20.67">e</text>
+        <text transform="translate(499.973 545.066) scale(0.9109 0.909)" font-size="20.67">d</text>
+      </g>
+      <g aria-label="Design" font-family="Lato" font-style="normal" fill="#702FA0">
+        <text transform="translate(515.181 544.870) scale(0.7625 0.8717)" font-size="20.67">D</text>
+        <text transform="translate(527.699 545.292) scale(0.9016 0.9317)" font-size="20.67">e</text>
+        <text transform="translate(537.896 545.234) scale(0.8467 0.9265)" font-size="20.67">s</text>
+        <text transform="translate(545.734 545.151) scale(0.9549 0.8992)" font-size="20.67">i</text>
+        <text transform="translate(550.260 545.306) scale(0.8971 0.9385)" font-size="20.67">g</text>
+        <text transform="translate(560.164 545.155) scale(0.9012 0.9106)" font-size="20.67">n</text>
+      </g>
+      <g aria-label="Generation" font-family="Lato" font-style="normal" fill="#702FA0">
+        <text transform="translate(575.823 544.872) scale(0.8138 0.8837)" font-size="20.67">G</text>
+        <text transform="translate(588.669 545.292) scale(0.9016 0.9317)" font-size="20.67">e</text>
+        <text transform="translate(598.804 545.155) scale(0.9012 0.9106)" font-size="20.67">n</text>
+        <text transform="translate(609.749 545.292) scale(0.9016 0.9317)" font-size="20.67">e</text>
+        <text transform="translate(620.127 545.194) scale(0.9145 0.912)" font-size="20.67">r</text>
+        <text transform="translate(626.805 545.068) scale(0.9122 0.9203)" font-size="20.67">a</text>
+        <text transform="translate(636.254 545.124) scale(0.8897 0.9192)" font-size="20.67">t</text>
+        <text transform="translate(643.284 545.151) scale(0.9549 0.8992)" font-size="20.67">i</text>
+        <text transform="translate(648.103 545.209) scale(0.9152 0.9183)" font-size="20.67">o</text>
+        <text transform="translate(659.154 545.155) scale(0.9012 0.9106)" font-size="20.67">n</text>
+      </g>
+      <g aria-label="Flow" font-family="Lato" font-style="normal" fill="#702FA0">
+        <text transform="translate(674.546 544.785) scale(0.7578 0.8729)" font-size="20.67">F</text>
+        <text transform="translate(683.601 545.075) scale(0.9695 0.9107)" font-size="20.67">l</text>
+        <text transform="translate(688.403 545.209) scale(0.9152 0.9183)" font-size="20.67">o</text>
+        <text transform="translate(699.418 545.234) scale(0.8838 0.9074)" font-size="20.67">w</text>
+      </g>
+    </g>
+  </g>
+</svg>

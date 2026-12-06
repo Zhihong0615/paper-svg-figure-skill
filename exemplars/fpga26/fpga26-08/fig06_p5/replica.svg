@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1015" height="433" viewBox="0 0 1015 433">
+  <title>Delay generator behavior and implementation</title>
+  <rect width="1015" height="433" fill="#FFFFFF" />
+  <g id="behavior">
+    <g id="incoming-tokens">
+      <ellipse cx="32.43" cy="32.9" rx="11.8" ry="11.45" fill="#68EAD3" stroke="#000000" stroke-width="1.22" />
+      <text x="32.43" y="39.55" font-size="18.3" font-family="DejaVu Sans" text-anchor="middle">3</text>
+      <ellipse cx="32.43" cy="69.44" rx="11.8" ry="11.45" fill="#68EAD3" stroke="#000000" stroke-width="1.22" />
+      <text x="32.43" y="76.09" font-size="18.3" font-family="DejaVu Sans" text-anchor="middle">2</text>
+      <ellipse cx="32.43" cy="105.97999999999999" rx="11.8" ry="11.45" fill="#68EAD3" stroke="#000000" stroke-width="1.22" />
+      <text x="32.43" y="112.63" font-size="18.3" font-family="DejaVu Sans" text-anchor="middle">1</text>
+      <ellipse cx="32.43" cy="142.52" rx="11.8" ry="11.45" fill="#68EAD3" stroke="#000000" stroke-width="1.22" />
+      <text x="32.43" y="149.17000000000002" font-size="18.3" font-family="DejaVu Sans" text-anchor="middle">0</text>
+    </g>
+    <polyline points="53.250,22.600 53.250,140.900 89.100,140.900" fill="none" stroke="#000000" stroke-width="2.95" />
+    <polygon points="97.500,140.900 87.000,145.000 88.680,140.900 87.000,136.800" />
+    <g id="history-0">
+      <ellipse cx="118.25" cy="209.4" rx="11.8" ry="11.45" fill="#68EAD3" stroke="#000000" stroke-width="1.22" />
+      <text x="118.25" y="216.05" font-size="18.3" font-family="DejaVu Sans" text-anchor="middle">3</text>
+      <ellipse cx="118.25" cy="245.94" rx="11.8" ry="11.45" fill="#68EAD3" stroke="#000000" stroke-width="1.22" />
+      <text x="118.25" y="252.59" font-size="18.3" font-family="DejaVu Sans" text-anchor="middle">2</text>
+      <ellipse cx="118.25" cy="282.48" rx="11.8" ry="11.45" fill="#68EAD3" stroke="#000000" stroke-width="1.22" />
+      <text x="118.25" y="289.13" font-size="18.3" font-family="DejaVu Sans" text-anchor="middle">1</text>
+      <ellipse cx="118.25" cy="319.02" rx="11.8" ry="11.45" fill="#68EAD3" stroke="#000000" stroke-width="1.22" />
+      <text x="118.25" y="325.66999999999996" font-size="18.3" font-family="DejaVu Sans" text-anchor="middle">0</text>
+    </g>
+    <polyline points="144.830,190.400 144.830,342.900" fill="none" stroke="#000000" stroke-width="3.0" />
+    <polygon points="144.830,351.300 140.730,340.800 144.830,342.480 148.930,340.800" />
+    <g id="history-1">
+      <ellipse cx="177.29" cy="209.4" rx="11.8" ry="11.45" fill="#68EAD3" stroke="#000000" stroke-width="1.22" />
+      <text x="177.29" y="216.05" font-size="18.3" font-family="DejaVu Sans" text-anchor="middle">2</text>
+      <ellipse cx="177.29" cy="245.94" rx="11.8" ry="11.45" fill="#68EAD3" stroke="#000000" stroke-width="1.22" />
+      <text x="177.29" y="252.59" font-size="18.3" font-family="DejaVu Sans" text-anchor="middle">1</text>
+      <ellipse cx="177.29" cy="282.48" rx="11.8" ry="11.45" fill="#68EAD3" stroke="#000000" stroke-width="1.22" />
+      <text x="177.29" y="289.13" font-size="18.3" font-family="DejaVu Sans" text-anchor="middle">0</text>
+      <ellipse cx="177.29" cy="319.02" rx="11.8" ry="11.45" fill="#CCCCCC" stroke="#000000" stroke-width="1.22" />
+      <text x="177.29" y="327.21999999999997" font-size="23" font-family="DejaVu Sans" text-anchor="middle">X</text>
+    </g>
+    <polyline points="203.870,190.400 203.870,342.900" fill="none" stroke="#000000" stroke-width="3.0" />
+    <polygon points="203.870,351.300 199.770,340.800 203.870,342.480 207.970,340.800" />
+    <g id="history-2">
+      <ellipse cx="236.32999999999998" cy="209.4" rx="11.8" ry="11.45" fill="#68EAD3" stroke="#000000" stroke-width="1.22" />
+      <text x="236.32999999999998" y="216.05" font-size="18.3" font-family="DejaVu Sans" text-anchor="middle">1</text>
+      <ellipse cx="236.32999999999998" cy="245.94" rx="11.8" ry="11.45" fill="#68EAD3" stroke="#000000" stroke-width="1.22" />
+      <text x="236.32999999999998" y="252.59" font-size="18.3" font-family="DejaVu Sans" text-anchor="middle">0</text>
+      <ellipse cx="236.32999999999998" cy="282.48" rx="11.8" ry="11.45" fill="#CCCCCC" stroke="#000000" stroke-width="1.22" />
+      <text x="236.32999999999998" y="290.68" font-size="23" font-family="DejaVu Sans" text-anchor="middle">X</text>
+      <ellipse cx="236.32999999999998" cy="319.02" rx="11.8" ry="11.45" fill="#CCCCCC" stroke="#000000" stroke-width="1.22" />
+      <text x="236.32999999999998" y="327.21999999999997" font-size="23" font-family="DejaVu Sans" text-anchor="middle">X</text>
+    </g>
+    <polyline points="262.910,190.400 262.910,342.900" fill="none" stroke="#000000" stroke-width="3.0" />
+    <polygon points="262.910,351.300 258.810,340.800 262.910,342.480 267.010,340.800" />
+    <rect x="100.6" y="100.2" width="191.9" height="90.3" rx="6.4" fill="#F2F2F2" stroke="#000000" stroke-width="1.15" stroke-dasharray="1.5 1" />
+    <text x="0" y="0" font-family="DejaVu Sans" font-size="24.19" transform="translate(157.86 138.77) skewX(-12.5) scale(1.0169491525423728 1)">Delay</text>
+    <text x="0" y="0" font-family="DejaVu Sans" font-size="24.22" transform="translate(130.09 169.77) skewX(-12.5) scale(1.0251857968620974 1)">Generator</text>
+    <g id="caption-behavior">
+      <text x="0" y="0" font-family="Nimbus Roman" font-size="34.3" font-weight="bold" transform="translate(65.56 405.7) scale(0.92 1)">(a)</text>
+      <text x="0" y="0" font-family="Nimbus Roman" font-size="30.6" font-weight="bold" transform="translate(109.75 404.8) scale(1.179 1)">Behavior</text>
+    </g>
+  </g>
+  <g id="implementation">
+    <rect x="448.5" y="143.2" width="545.6" height="155.9" rx="5.2" fill="#F2F2F2" stroke="#000000" stroke-width="1.15" stroke-dasharray="1.5 1" />
+    <text x="0" y="0" font-family="DejaVu Sans" font-size="21.96" transform="translate(357.55 229.0) skewX(-12.5) scale(1.018214936247723 1)">Input</text>
+    <polyline points="424.300,221.900 471.150,221.900" fill="none" stroke="#000000" stroke-width="2.6" />
+    <polygon points="478.350,221.900 469.350,225.550 470.790,221.900 469.350,218.250" />
+    <g id="delay-stage-1">
+      <polyline points="506.820,195.900 548.920,195.900" fill="none" stroke="#000000" stroke-width="2.6" />
+      <polygon points="556.120,195.900 547.120,199.550 548.560,195.900 547.120,192.250" />
+      <polyline points="506.820,248.380 532.820,248.380 532.820,312.800" fill="none" stroke="#000000" stroke-width="2.6" />
+      <polygon points="532.820,320.000 529.170,311.000 532.820,312.440 536.470,311.000" />
+      <polyline points="585.570,221.900 609.750,221.900" fill="none" stroke="#000000" stroke-width="2.6" />
+      <polygon points="616.950,221.900 607.950,225.550 609.390,221.900 607.950,218.250" />
+      <g id="fork-1">
+        <rect x="479.27" y="160.0" width="27.55" height="123.67" fill="#E69087" stroke="#000000" stroke-width="2.55" stroke-linejoin="round" />
+        <text x="0" y="6.65" font-size="18.25" font-family="DejaVu Sans" text-anchor="middle" transform="translate(493.04499999999996 222.4) rotate(-90)">FORK</text>
+      </g>
+      <g id="init-1">
+        <rect x="558.02" y="160.0" width="27.55" height="123.67" fill="#66E8D1" stroke="#000000" stroke-width="2.55" stroke-linejoin="round" />
+        <text x="0" y="6.65" font-size="18.25" font-family="DejaVu Serif" text-anchor="middle" transform="translate(571.795 222.4) rotate(-90)">INIT</text>
+      </g>
+    </g>
+    <g id="delay-stage-2">
+      <polyline points="645.300,195.900 687.370,195.900" fill="none" stroke="#000000" stroke-width="2.6" />
+      <polygon points="694.570,195.900 685.570,199.550 687.010,195.900 685.570,192.250" />
+      <polyline points="645.300,248.380 671.300,248.380 671.300,312.800" fill="none" stroke="#000000" stroke-width="2.6" />
+      <polygon points="671.300,320.000 667.650,311.000 671.300,312.440 674.950,311.000" />
+      <polyline points="724.020,221.900 748.100,221.900" fill="none" stroke="#000000" stroke-width="2.6" />
+      <polygon points="755.300,221.900 746.300,225.550 747.740,221.900 746.300,218.250" />
+      <g id="fork-2">
+        <rect x="617.75" y="160.0" width="27.55" height="123.67" fill="#E69087" stroke="#000000" stroke-width="2.55" stroke-linejoin="round" />
+        <text x="0" y="6.65" font-size="18.25" font-family="DejaVu Sans" text-anchor="middle" transform="translate(631.525 222.4) rotate(-90)">FORK</text>
+      </g>
+      <g id="init-2">
+        <rect x="696.47" y="160.0" width="27.55" height="123.67" fill="#66E8D1" stroke="#000000" stroke-width="2.55" stroke-linejoin="round" />
+        <text x="0" y="6.65" font-size="18.25" font-family="DejaVu Serif" text-anchor="middle" transform="translate(710.245 222.4) rotate(-90)">INIT</text>
+      </g>
+    </g>
+    <g id="delay-stage-3">
+      <polyline points="872.030,195.900 914.140,195.900" fill="none" stroke="#000000" stroke-width="2.6" />
+      <polygon points="921.340,195.900 912.340,199.550 913.780,195.900 912.340,192.250" />
+      <polyline points="872.030,248.380 898.030,248.380 898.030,312.800" fill="none" stroke="#000000" stroke-width="2.6" />
+      <polygon points="898.030,320.000 894.380,311.000 898.030,312.440 901.680,311.000" />
+      <polyline points="950.790,219.800 976.140,219.800 976.140,312.800" fill="none" stroke="#000000" stroke-width="2.6" />
+      <polygon points="976.140,320.000 972.490,311.000 976.140,312.440 979.790,311.000" />
+      <g id="fork-3">
+        <rect x="844.48" y="160.0" width="27.55" height="123.67" fill="#E69087" stroke="#000000" stroke-width="2.55" stroke-linejoin="round" />
+        <text x="0" y="6.65" font-size="18.25" font-family="DejaVu Sans" text-anchor="middle" transform="translate(858.255 222.4) rotate(-90)">FORK</text>
+      </g>
+      <g id="init-3">
+        <rect x="923.24" y="160.0" width="27.55" height="123.67" fill="#66E8D1" stroke="#000000" stroke-width="2.55" stroke-linejoin="round" />
+        <text x="0" y="6.65" font-size="18.25" font-family="DejaVu Serif" text-anchor="middle" transform="translate(937.015 222.4) rotate(-90)">INIT</text>
+      </g>
+    </g>
+    <text x="782.7" y="223.1" font-size="24" font-family="DejaVu Sans" text-anchor="middle">...</text>
+    <polyline points="813.600,221.900 836.350,221.900" fill="none" stroke="#000000" stroke-width="2.6" />
+    <polygon points="843.550,221.900 834.550,225.550 835.990,221.900 834.550,218.250" />
+    <text x="0" y="0" font-family="DejaVu Sans" font-size="21.41" transform="translate(597.73 346.75) skewX(-12.5) scale(1.0322279308734237 1)">Delayed tokens at the output</text>
+    <g id="caption-implementation">
+      <text x="0" y="0" font-family="Nimbus Roman" font-size="34.3" font-weight="bold" transform="translate(528.83 405.7) scale(0.92 1)">(b)</text>
+      <text x="0" y="0" font-family="Nimbus Roman" font-size="30.6" font-weight="bold" transform="translate(575.39 404.8) scale(1.179 1)">Implementation</text>
+    </g>
+  </g>
+</svg>

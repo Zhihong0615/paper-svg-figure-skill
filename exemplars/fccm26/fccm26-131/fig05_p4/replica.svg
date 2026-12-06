@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="272" viewBox="0 0 660 272">
+  <title>Component latency of quantized and FP16 linear layers</title>
+  <rect x="0" y="0" width="660" height="272" fill="#FFFFFF" stroke="none" stroke-width="2.47" stroke-linejoin="round" />
+  <g id="component-legend">
+    <rect x="132.24" y="21.23" width="495.53" height="31.54" fill="none" stroke="#000000" stroke-width="2.47" stroke-linejoin="round" />
+    <g id="legend-activation">
+      <rect x="147.7" y="30.93" width="11.85" height="12.1" fill="#9EAFC4" stroke="#000000" stroke-width="2.47" stroke-linejoin="round" />
+      <text transform="translate(164.15 43.54) scale(0.899 1)" text-anchor="start" font-family="DejaVu Sans" font-style="normal" font-size="19.8" fill="#000000">Dynamic Act. Quant.</text>
+    </g>
+    <g id="legend-matmul">
+      <rect x="363.0" y="30.93" width="11.85" height="12.1" fill="#4A98A0" stroke="#000000" stroke-width="2.47" stroke-linejoin="round" />
+      <text transform="translate(380.3 43.3) scale(1.048 1)" text-anchor="start" font-family="DejaVu Sans" font-style="normal" font-size="19.16" fill="#000000">MatMul</text>
+    </g>
+    <g id="legend-dequant">
+      <rect x="467.0" y="30.93" width="11.85" height="12.1" fill="#3E5E7E" stroke="#000000" stroke-width="2.47" stroke-linejoin="round" />
+      <text transform="translate(484.16 43.2) scale(0.934 1)" text-anchor="start" font-family="DejaVu Sans" font-style="normal" font-size="19.18" fill="#000000">Dequantization</text>
+    </g>
+  </g>
+  <g id="latency-axis">
+    <text transform="translate(131.79000000000002 223) scale(0.95 1)" text-anchor="middle" font-family="DejaVu Sans" font-style="normal" font-size="19.2" fill="#000000">0</text>
+    <line x1="297.27" x2="297.27" y1="64.5" y2="188.37" stroke="#A6A6A6" stroke-width="1.83" stroke-dasharray="1.92 2.03" />
+    <text transform="translate(296.79 223) scale(0.95 1)" text-anchor="middle" font-family="DejaVu Sans" font-style="normal" font-size="19.2" fill="#000000">0.1</text>
+    <line x1="462.27" x2="462.27" y1="64.5" y2="188.37" stroke="#A6A6A6" stroke-width="1.83" stroke-dasharray="1.92 2.03" />
+    <text transform="translate(461.79 223) scale(0.95 1)" text-anchor="middle" font-family="DejaVu Sans" font-style="normal" font-size="19.2" fill="#000000">0.2</text>
+    <text transform="translate(626.79 223) scale(0.95 1)" text-anchor="middle" font-family="DejaVu Sans" font-style="normal" font-size="19.2" fill="#000000">0.3</text>
+    <rect x="132.24" y="64.5" width="495" height="123.87" fill="none" stroke="#000000" stroke-width="2.47" stroke-linejoin="round" />
+    <text transform="translate(351 248) scale(1.103 1)" text-anchor="middle" font-family="Lato" font-style="italic" font-size="19.6" fill="#000000">Component Latency (ms)</text>
+  </g>
+  <g id="latency-breakdown">
+    <g id="row-quantized">
+      <text transform="translate(111.94000000000001 101.25) scale(0.916 1)" text-anchor="end" font-family="DejaVu Sans" font-style="normal" font-size="19.6" fill="#000000">Quantized</text>
+      <rect x="132.24" y="81.12" width="241.23" height="28.26" fill="#9EAFC4" stroke="#000000" stroke-width="2.47" stroke-linejoin="round" id="quantized-activation" />
+      <rect x="373.47" y="81.12" width="87.0705" height="28.26" fill="#4A98A0" stroke="#000000" stroke-width="2.47" stroke-linejoin="round" id="quantized-matmul" />
+      <rect x="460.5405" y="81.12" width="51.3975" height="28.26" fill="#3E5E7E" stroke="#000000" stroke-width="2.47" stroke-linejoin="round" id="quantized-dequant" />
+      <text transform="translate(524.338 103) scale(1.0 1)" text-anchor="start" font-family="Lato" font-style="italic" font-size="19.6" fill="#000000">0.230</text>
+    </g>
+    <g id="row-fp16">
+      <text transform="translate(111.94000000000001 163.21) scale(0.916 1)" text-anchor="end" font-family="DejaVu Sans" font-style="normal" font-size="19.6" fill="#000000">FP16</text>
+      <rect x="132.24" y="143.08" width="104.19749999999999" height="28.26" fill="#4A98A0" stroke="#000000" stroke-width="2.47" stroke-linejoin="round" id="fp16-matmul" />
+      <text transform="translate(245.0375 163) scale(1.0 1)" text-anchor="start" font-family="Lato" font-style="italic" font-size="19.6" fill="#000000">0.063</text>
+    </g>
+  </g>
+</svg>

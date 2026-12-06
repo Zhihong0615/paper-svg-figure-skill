@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="378" viewBox="0 0 864 378">
+  <title>Remote notifier server architecture</title>
+  <rect width="864" height="378" fill="#FFFFFF" />
+  <g id="routes">
+    <g id="counter-address" fill="#B75350">
+      <polyline points="194.700,132.500 277.700,132.500" fill="none" stroke="#B75350" stroke-width="6.1" />
+      <polygon points="302.000,132.500 276.700,145.200 276.700,119.800" />
+    </g>
+    <g id="address-upper-bits" fill="#B75350">
+      <polyline points="265.550,132.500 265.550,259.950 352.750,259.950 352.750,247.800" fill="none" stroke="#B75350" stroke-width="5.45" />
+      <polygon points="352.750,223.500 365.450,248.800 340.050,248.800" />
+    </g>
+    <g id="remote-send" fill="#9573A5">
+      <polyline points="392.500,78.250 831.350,78.250 831.350,320.500" fill="none" stroke="#9573A5" stroke-width="5.45" />
+      <polygon points="831.350,344.900 818.650,319.500 844.050,319.500" />
+    </g>
+    <g id="local-address" fill="#000000">
+      <polyline points="391.700,186.450 517.650,186.190" fill="none" stroke="#000000" stroke-width="3.65" />
+      <polygon points="537.000,186.150 516.671,196.392 516.629,175.992" />
+    </g>
+    <g id="remote-receive" fill="#82B266">
+      <polyline points="264.550,357.400 264.550,296.250 513.600,296.250" fill="none" stroke="#82B266" stroke-width="5.45" />
+      <polygon points="538.000,296.250 512.600,308.950 512.600,283.550" />
+    </g>
+    <g id="local-delivery" fill="#D79A00">
+      <polyline points="629.700,235.450 768.900,235.493" fill="none" stroke="#D79A00" stroke-width="5.45" />
+      <polygon points="793.300,235.500 767.896,248.192 767.904,222.792" />
+    </g>
+  </g>
+  <g id="logic-blocks" fill="#FFFFFF" stroke="#000000" stroke-width="3.65">
+    <polygon id="demux" points="300.900,59.200 391.700,22.900 391.700,240.800 300.900,204.500" />
+    <polygon id="arbiter" points="538.800,125.400 629.650,161.700 629.650,307.100 538.800,343.500" />
+  </g>
+  <g id="labels" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="21.8">
+    <g id="label-source">
+      <text x="105.25" y="110" font-weight="400">From Local</text>
+      <text x="105.25" y="136" font-weight="400">Argument Notifier</text>
+      <text x="105.25" y="163" font-weight="400">Network</text>
+    </g>
+    <g id="label-address">
+      <text x="234" y="92" font-weight="400">Counter</text>
+      <text x="234" y="120" font-weight="400">Address</text>
+    </g>
+    <g id="label-selector">
+      <text x="203.25" y="216" font-weight="400">Address</text>
+      <text x="203.25" y="243" font-weight="700">Upper Bits</text>
+    </g>
+    <g id="label-stages">
+      <text x="345.75" y="140" font-weight="400">Demux</text>
+      <text x="583.75" y="241" font-weight="400">Arbiter</text>
+    </g>
+    <g id="label-outbound">
+      <text x="606.5" y="72" font-weight="400">Counter Address</text>
+      <text x="606.5" y="100" font-weight="700">to Remote</text>
+    </g>
+    <g id="label-inbound">
+      <text x="414" y="288" font-weight="400">Counter Address</text>
+      <text x="413.75" y="316" font-weight="700">from Remote</text>
+    </g>
+    <g id="label-slave">
+      <text x="195.25" y="317.75" font-weight="400">Inter-FPGA</text>
+      <text x="197.75" y="345" font-weight="400">Slave</text>
+    </g>
+    <g id="label-master">
+      <text x="764" y="307.75" font-weight="400">Inter-FPGA</text>
+      <text x="766.25" y="334" font-weight="400">Master</text>
+    </g>
+    <g id="label-destination">
+      <text x="722.75" y="190" font-weight="400">To Local</text>
+      <text x="722.75" y="218" font-weight="400">Argument Server</text>
+    </g>
+  </g>
+</svg>

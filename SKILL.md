@@ -4,7 +4,7 @@ description: >
   Design and generate publication-grade academic paper vector figures (SVG) in Python
   from paper prose, technical descriptions, or reference images. Combines (1) a
   zero-dependency hardware/architecture SVG component library (scripts/hw_primitives.py),
-  (2) 101 verified 1:1 SVG exemplars (mean ink_iou 0.955) from top FPGA/architecture
+  (2) 246 verified 1:1 SVG exemplars (mean ink_iou 0.953) from 35 top FPGA/architecture
   venues (FPGA, FCCM, FPL 2026) with Text-to-Figure design cards, and (3) a mandatory
   3-stage Visual Design & Reviewer Critic Loop. Use whenever asked to draw, design,
   redesign, or replicate a scientific/hardware/ML paper figure as editable vector SVG.

@@ -1,0 +1,753 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1891" height="753" viewBox="0 0 1891 753">
+  <title>Repeated application of Rewrite D at a do-while loop header</title>
+  <rect width="1891" height="753" fill="#ffffff" />
+  <g transform="translate(0 0)" font-family="Liberation Sans">
+    <g id="circuit-1">
+      <g id="circuit-1-frame-1">
+        <rect x="22.3" y="178.18" width="310.28" height="385.34" rx="37.23" fill="#ffffff" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-rewrite-region-1">
+        <rect x="56.31" y="196.88" width="244.26" height="147.08" rx="22.06" fill="#d9e7fb" stroke="none" stroke-width="2.298" />
+      </g>
+      <g id="circuit-1-wire-1">
+        <polyline points="152.72,334.26 152.44,346.22" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="152.252,354.262 148.419,346.126 156.461,346.314" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-wire-2">
+        <polyline points="191.91,269.26 191.67,287.89" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="191.566,295.933 187.648,287.838 195.692,287.942" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-mux-1">
+        <rect x="74.58" y="299.21" width="155.14" height="34.48" rx="5.172" fill="#ffe6cc" stroke="#000000" stroke-width="2.298" />
+        <text x="137.38" y="322.96" font-size="14.939" font-weight="bold">Mux</text>
+      </g>
+      <g id="circuit-1-wire-3">
+        <polyline points="114.23,273.35 114.07,287.89" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="113.981,295.934 110.048,287.846 118.092,287.934" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-supp-1">
+        <rect x="90.67" y="238.3" width="45.97" height="34.48" rx="5.172" fill="#e3abe7" stroke="#000000" stroke-width="2.298" />
+        <text x="93.07" y="262.06" font-size="14.939" font-weight="bold">Supp.</text>
+      </g>
+      <g id="circuit-1-wire-4">
+        <polyline points="171.23,240.53 171.17,256.17 160.6,256.15" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="152.556,256.135 160.608,252.128 160.592,260.172" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-control-port-1">
+        <circle cx="142.38" cy="255.54" r="5.746" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+      </g>
+      <g id="circuit-1-wire-5">
+        <polyline points="255.87,285.35 255.86,317.08 242.19,317.05" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="234.146,317.032 242.199,313.028 242.181,321.072" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-wire-6">
+        <polyline points="256.39,229.03 256.15,238.98" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="255.956,247.022 252.129,238.883 260.171,239.077" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-init-f-1">
+        <rect x="232.32" y="250.3" width="45.97" height="34.48" rx="5.172" fill="#ffe6cc" stroke="#000000" stroke-width="2.298" />
+        <text x="235.24" y="273.05" font-size="14.939" font-weight="bold">Init. F</text>
+      </g>
+      <g id="circuit-1-wire-7">
+        <polyline points="113.94,390.08 114.01,402.95" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="114.054,410.994 109.988,402.972 118.032,402.928" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-wire-8">
+        <polyline points="191.63,389.79 193.35,389.82 193.36,403.22" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="193.366,411.264 189.338,403.223 197.382,403.217" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-loop-body-1">
+        <rect x="74.58" y="355.03" width="155.14" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="113.3" y="378.12" font-size="14.939" font-weight="bold">Loop Body</text>
+      </g>
+      <g id="circuit-1-wire-9">
+        <polyline points="175.34,450.82 175.31,507.15 44.3,507.15 44.3,216.41 114.17,216.41 114.19,226.99" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="114.205,235.034 110.168,226.998 118.212,226.982" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-wire-10">
+        <polyline points="209.93,451.65 209.92,462.24" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="209.912,470.284 205.898,462.236 213.942,462.244" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-wire-11">
+        <polyline points="209.91,508.61 209.91,524.6" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="209.910,532.644 205.888,524.600 213.932,524.600" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-supp-2">
+        <rect x="186.35" y="473.56" width="45.97" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="188.45" y="495.99" font-size="14.939" font-weight="bold">Supp.</text>
+      </g>
+      <g id="circuit-1-control-port-2">
+        <circle cx="240.47" cy="490.73" r="5.746" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+      </g>
+      <g id="circuit-1-wire-12">
+        <polyline points="282.42,422.95 282.5,433.45" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="282.561,441.494 278.478,433.481 286.522,433.419" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-not-1">
+        <rect x="261.9" y="444.76" width="40.22" height="28.73" rx="4.31" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="266.39" y="464.96" font-size="14.939" font-weight="bold">NOT</text>
+      </g>
+      <g id="circuit-1-wire-13">
+        <polyline points="282.58,474.07 282.52,491.29 258.69,491.31" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="250.646,491.317 258.687,487.288 258.693,495.332" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-fork-1">
+        <rect x="79.9" y="414.54" width="67.49" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="97.05" y="437.88" font-size="14.939" font-weight="bold">Fork</text>
+      </g>
+      <g id="circuit-1-fork-2">
+        <rect x="157.9" y="415.77" width="67.49" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="175.2" y="439.03" font-size="14.939" font-weight="bold">Fork</text>
+      </g>
+      <g id="circuit-1-wire-14">
+        <polyline points="100.69,449.59 100.64,464.82" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="100.614,472.864 96.618,464.807 104.662,464.833" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-wire-15">
+        <polyline points="115.49,449.59 115.44,464.82" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="115.414,472.864 111.418,464.807 119.462,464.833" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-1-wire-16">
+        <polyline points="130.57,449.69 130.52,464.92" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="130.494,472.964 126.498,464.907 134.542,464.933" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <text x="134.29" y="42.06" font-size="25.282" font-weight="bold">Circuit 1:</text>
+      <text x="101.27" y="71.94" font-size="25.282" font-weight="bold"> Elastic Circuit</text>
+      <text x="99.93" y="102.97" font-size="25.282" font-weight="bold">Do-While Loop</text>
+      <text x="63.58" y="589.97" font-size="25.282" font-weight="normal">In blue: initial circuit to</text>
+      <text x="95.89" y="620.1" font-size="25.282" font-weight="normal">apply </text>
+      <text x="163.11" y="620.1" font-size="25.282" font-weight="bold">Rewrite D</text>
+      <text x="186.56" y="262.06" font-size="14.939" font-weight="bold">A</text>
+      <text x="164.73" y="235.12" font-size="14.939" font-weight="bold">B</text>
+      <text x="250.92" y="223.88" font-size="14.939" font-weight="bold">B</text>
+      <text x="276.2" y="416.04" font-size="14.939" font-weight="bold">B</text>
+      <text x="203.8" y="553.94" font-size="14.939" font-weight="bold">C</text>
+      <text x="105.53" y="137.95" font-size="25.282" font-weight="normal">Corresponds to</text>
+      <text x="94.7" y="168.07" font-size="25.282" font-weight="normal">Fig. 1's Circuit 2a</text>
+      <text x="125.32" y="294.88" font-size="13.79" font-weight="bold">T</text>
+      <text x="170.38" y="294.88" font-size="13.79" font-weight="bold">F</text>
+      <text x="109.57" y="489.99" font-size="14.939" font-weight="bold">B</text>
+    </g>
+    <g id="circuit-2">
+      <g id="circuit-2-frame-1">
+        <rect x="344.49" y="182.0" width="486.83" height="399.57" rx="27.97" fill="#ffffff" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-wire-1">
+        <polyline points="471.64,297.05 471.35,309.01" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="471.155,317.052 467.329,308.913 475.371,309.107" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-wire-2">
+        <polyline points="509.44,231.3 510.05,250.68" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="510.303,258.720 506.030,250.807 514.070,250.553" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-mux-1">
+        <rect x="393.5" y="262.0" width="155.14" height="34.48" rx="5.172" fill="#ffe6cc" stroke="#000000" stroke-width="2.298" />
+        <text x="455.7" y="285.04" font-size="14.939" font-weight="bold">Mux</text>
+      </g>
+      <g id="circuit-2-wire-3">
+        <polyline points="599.04,212.38 598.87,220.8" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="598.708,228.842 594.849,220.719 602.891,220.881" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-wire-4">
+        <polyline points="598.63,267.17 598.66,279.85 561.1,279.82" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="553.056,279.814 561.103,275.798 561.097,283.842" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-init-f-1">
+        <rect x="575.07" y="232.12" width="45.97" height="34.48" rx="5.172" fill="#ffe6cc" stroke="#000000" stroke-width="2.298" />
+        <text x="577.69" y="254.91" font-size="14.939" font-weight="bold">Init. F</text>
+      </g>
+      <g id="circuit-2-wire-5">
+        <polyline points="432.86,414.3 433.0,425.16" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="433.104,433.203 428.978,425.212 437.022,425.108" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-wire-6">
+        <polyline points="517.56,413.4 517.29,424.87" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="517.101,432.912 513.269,424.775 521.311,424.965" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-loop-body-1">
+        <rect x="393.5" y="379.25" width="155.14" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="431.62" y="402.0" font-size="14.939" font-weight="bold">Loop Body</text>
+      </g>
+      <g id="circuit-2-wire-7">
+        <polyline points="535.64,447.11 536.26,471.41 535.91,482.56" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="535.658,490.600 531.890,482.434 539.930,482.686" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-wire-8">
+        <polyline points="495.98,471.24 496.04,530.14 371.81,530.14 371.81,239.4 432.83,239.4 432.85,250.68" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="432.864,258.724 428.828,250.687 436.872,250.673" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-fork-1">
+        <rect x="474.39" y="436.19" width="84.07" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="500.41" y="458.96" font-size="14.939" font-weight="bold">Fork</text>
+      </g>
+      <g id="circuit-2-wire-9">
+        <polyline points="536.48,528.06 536.1,539.01" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="535.821,547.049 532.080,538.871 540.120,539.149" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-supp-1">
+        <rect x="512.92" y="493.01" width="45.97" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="514.81" y="516.02" font-size="14.939" font-weight="bold">Supp.</text>
+      </g>
+      <g id="circuit-2-wire-10">
+        <polyline points="606.74,493.58 606.7,510.83 582.85,510.82" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="574.806,510.817 582.852,506.798 582.848,514.842" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-control-port-1">
+        <circle cx="564.63" cy="510.24" r="5.746" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+      </g>
+      <g id="circuit-2-wire-11">
+        <polyline points="606.58,442.47 606.66,452.96" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="606.721,461.004 602.638,452.991 610.682,452.929" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-not-1">
+        <rect x="586.05" y="464.28" width="40.22" height="28.73" rx="4.31" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="590.46" y="484.99" font-size="14.939" font-weight="bold">NOT</text>
+      </g>
+      <g id="circuit-2-wire-12">
+        <polyline points="471.24,355.68 471.45,367.93" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="471.588,375.973 467.429,367.999 475.471,367.861" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-supp-2">
+        <rect x="447.68" y="320.63" width="45.97" height="34.48" rx="5.172" fill="#e3abe7" stroke="#000000" stroke-width="2.298" />
+        <text x="450.46" y="342.9" font-size="14.939" font-weight="bold">Supp.</text>
+      </g>
+      <g id="circuit-2-wire-13">
+        <polyline points="543.91,338.33 517.59,338.34" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="509.546,338.343 517.588,334.318 517.592,342.362" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-control-port-2">
+        <circle cx="499.39" cy="337.87" r="5.746" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+      </g>
+      <g id="circuit-2-wire-14">
+        <polyline points="774.85,271.65 774.83,282.26 736.82,282.28" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="728.776,282.284 736.818,278.258 736.822,286.302" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-init-f-2">
+        <rect x="742.67" y="236.6" width="63.2" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" />
+        <text x="754.09" y="260.01" font-size="14.939" font-weight="bold">Init. F</text>
+      </g>
+      <g id="circuit-2-wire-15">
+        <polyline points="654.46,229.85 654.29,253.15" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="654.231,261.194 650.268,253.121 658.312,253.179" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-wire-16">
+        <polyline points="677.78,299.52 677.78,306.88" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="677.780,314.924 673.758,306.880 681.802,306.880" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-mux-2">
+        <rect x="630.05" y="264.47" width="94.3" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" />
+        <text x="661.98" y="287.09" font-size="14.939" font-weight="bold">Mux</text>
+      </g>
+      <g id="circuit-2-wire-17">
+        <polyline points="732.33,230.28 732.31,241.35 701.4,241.35 701.37,253.15" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="701.350,261.194 697.348,253.140 705.392,253.160" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-true-1">
+        <rect x="700.15" y="195.23" width="63.2" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" stroke-dasharray="6.895 6.895" />
+        <text x="715.72" y="218.14" font-size="14.939" font-weight="bold">True</text>
+      </g>
+      <g id="circuit-2-wire-18">
+        <polyline points="693.58,353.24 693.58,361.32 819.07,361.32 819.07,216.53 774.83,216.53 774.84,225.28" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="774.849,233.324 770.818,225.285 778.862,225.275" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-wire-19">
+        <polyline points="656.81,354.31 657.08,372.98" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="657.196,381.023 653.058,373.038 661.102,372.922" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-fork-2">
+        <rect x="645.6" y="318.2" width="63.2" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" />
+        <text x="661.3" y="341.1" font-size="14.939" font-weight="bold">Fork</text>
+      </g>
+      <g id="circuit-2-fork-3">
+        <rect x="398.82" y="436.48" width="67.49" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="416.52" y="458.96" font-size="14.939" font-weight="bold">Fork</text>
+      </g>
+      <g id="circuit-2-wire-20">
+        <polyline points="423.61,471.53 423.56,486.76" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="423.534,494.804 419.538,486.747 427.582,486.773" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-wire-21">
+        <polyline points="443.14,472.13 443.1,487.35" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="443.079,495.394 439.078,487.339 447.122,487.361" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-2-wire-22">
+        <polyline points="672.64,354.31 672.92,372.98" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="673.041,381.023 668.898,373.040 676.942,372.920" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <text x="503.73" y="222.98" font-size="14.939" font-weight="bold">A</text>
+      <text x="594.52" y="205.0" font-size="14.939" font-weight="bold">D</text>
+      <text x="600.26" y="435.08" font-size="14.939" font-weight="bold">B</text>
+      <text x="552.0" y="345.05" font-size="14.939" font-weight="bold">D</text>
+      <text x="648.53" y="222.98" font-size="14.939" font-weight="bold">B</text>
+      <text x="660.02" y="401.11" font-size="14.939" font-weight="bold">D</text>
+      <text x="520.74" y="39.12" font-size="25.282" font-weight="bold">Circuit 2:</text>
+      <text x="484.47" y="68.99" font-size="25.282" font-weight="bold">After Rewrite D</text>
+      <text x="483.35" y="612.05" font-size="25.282" font-weight="normal">Loop re-entry is</text>
+      <text x="400.43" y="641.93" font-size="25.282" font-weight="normal">eagerly executed a single time</text>
+      <text x="529.02" y="570.03" font-size="14.939" font-weight="bold">C</text>
+      <text x="444.79" y="256.96" font-size="13.79" font-weight="bold">T</text>
+      <text x="489.6" y="256.96" font-size="13.79" font-weight="bold">F</text>
+      <text x="665.43" y="260.01" font-size="13.79" font-weight="bold">T</text>
+      <text x="683.81" y="260.01" font-size="13.79" font-weight="bold">F</text>
+      <text x="429.04" y="512.07" font-size="14.939" font-weight="bold">B</text>
+    </g>
+    <g id="circuit-3">
+      <g id="circuit-3-frame-1">
+        <rect x="853.32" y="178.49" width="505.64" height="471.69" rx="42.45" fill="#ffffff" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-rewrite-region-1">
+        <rect x="890.39" y="196.88" width="243.31" height="151.98" rx="22.8" fill="#d9e7fb" stroke="none" stroke-width="2.298" />
+      </g>
+      <g id="circuit-3-wire-1">
+        <polyline points="993.12,337.77 992.84,349.73" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="992.652,357.772 988.819,349.636 996.861,349.824" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-wire-2">
+        <polyline points="1030.92,272.01 1031.53,291.4" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1031.783,299.440 1027.510,291.526 1035.550,291.274" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-mux-1">
+        <rect x="914.98" y="302.72" width="155.14" height="34.48" rx="5.172" fill="#ffe6cc" stroke="#000000" stroke-width="2.298" />
+        <text x="977.43" y="325.91" font-size="14.939" font-weight="bold">Mux</text>
+      </g>
+      <g id="circuit-3-wire-3">
+        <polyline points="1091.63,234.49 1091.46,242.91" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1091.298,250.952 1087.439,242.829 1095.481,242.991" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-wire-4">
+        <polyline points="1091.22,289.28 1091.19,320.53 1082.59,320.53" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1074.546,320.530 1082.590,316.508 1082.590,324.552" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-init-f-1">
+        <rect x="1067.66" y="254.23" width="45.97" height="34.48" rx="5.172" fill="#ffe6cc" stroke="#000000" stroke-width="2.298" />
+        <text x="1070.69" y="276.99" font-size="14.939" font-weight="bold">Init. F</text>
+      </g>
+      <g id="circuit-3-wire-5">
+        <polyline points="940.63,396.48 940.46,404.98" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="940.299,413.022 936.439,404.900 944.481,405.060" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-wire-6">
+        <polyline points="1037.82,396.6 1038.34,441.34" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1038.433,449.383 1034.318,441.387 1042.362,441.293" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-loop-body-1">
+        <rect x="914.98" y="360.69" width="155.14" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="953.35" y="384.12" font-size="14.939" font-weight="bold">Loop Body</text>
+      </g>
+      <g id="circuit-3-fork-1">
+        <rect x="995.87" y="452.66" width="84.07" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="1022.14" y="476.05" font-size="14.939" font-weight="bold">Fork</text>
+      </g>
+      <g id="circuit-3-wire-7">
+        <polyline points="1057.75,598.21 1057.47,612.72" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1057.315,620.763 1053.449,612.642 1061.491,612.798" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-supp-1">
+        <rect x="1034.2" y="563.16" width="45.97" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="1036.54" y="586.12" font-size="14.939" font-weight="bold">Supp.</text>
+      </g>
+      <g id="circuit-3-control-port-1">
+        <circle cx="1085.91" cy="580.4" r="5.746" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+      </g>
+      <g id="circuit-3-wire-8">
+        <polyline points="1148.6,518.3 1148.65,530.1" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1148.684,538.144 1144.628,530.117 1152.672,530.083" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-not-1">
+        <rect x="1128.02" y="541.42" width="40.22" height="28.73" rx="4.31" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="1132.87" y="561.99" font-size="14.939" font-weight="bold">NOT</text>
+      </g>
+      <g id="circuit-3-wire-9">
+        <polyline points="1148.71,570.73 1148.77,580.93 1104.12,580.96" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1096.076,580.965 1104.117,576.938 1104.123,584.982" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-init-f-2">
+        <rect x="1257.24" y="231.25" width="63.2" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" />
+        <text x="1268.92" y="254.01" font-size="14.939" font-weight="bold">Init. F</text>
+      </g>
+      <g id="circuit-3-wire-10">
+        <polyline points="1169.03,224.49 1168.85,247.8" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1168.788,255.844 1164.828,247.769 1172.872,247.831" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-mux-2">
+        <rect x="1144.62" y="259.12" width="94.3" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" />
+        <text x="1176.81" y="281.99" font-size="14.939" font-weight="bold">Mux</text>
+      </g>
+      <g id="circuit-3-wire-11">
+        <polyline points="1289.41,266.3 1289.43,276.97 1251.39,276.94" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1243.346,276.934 1251.393,272.918 1251.387,280.962" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-wire-12">
+        <polyline points="1246.9,224.93 1246.91,235.95 1215.88,235.95 1215.9,247.8" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1215.914,255.844 1211.878,247.807 1219.922,247.793" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-true-1">
+        <rect x="1214.72" y="189.88" width="63.2" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" stroke-dasharray="6.895 6.895" />
+        <text x="1230.55" y="212.14" font-size="14.939" font-weight="bold">True</text>
+      </g>
+      <g id="circuit-3-wire-13">
+        <polyline points="1214.72,347.99 1214.73,355.46 1333.67,355.46 1333.67,210.67 1289.43,210.67 1289.43,219.93" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1289.430,227.974 1285.408,219.930 1293.452,219.930" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-fork-2">
+        <rect x="1160.17" y="312.84" width="63.2" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" />
+        <text x="1176.12" y="335.1" font-size="14.939" font-weight="bold">Fork</text>
+      </g>
+      <g id="circuit-3-wire-14">
+        <polyline points="1192.34,294.17 1192.34,301.52" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1192.340,309.564 1188.318,301.520 1196.362,301.520" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-wire-15">
+        <polyline points="941.93,454.43 941.93,465.5" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="941.930,473.544 937.908,465.500 945.952,465.500" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-supp-2">
+        <rect x="918.37" y="419.38" width="45.97" height="34.48" rx="5.172" fill="#e3abe7" stroke="#000000" stroke-width="2.298" />
+        <text x="920.47" y="441.98" font-size="14.939" font-weight="bold">Supp.</text>
+      </g>
+      <g id="circuit-3-wire-16">
+        <polyline points="1001.03,426.33 1000.98,437.17 988.3,437.18" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="980.256,437.186 988.297,433.158 988.303,441.202" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-control-port-2">
+        <circle cx="970.08" cy="436.62" r="5.746" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+      </g>
+      <g id="circuit-3-wire-17">
+        <polyline points="1057.75,542.39 1057.75,551.84" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1057.750,559.884 1053.728,551.840 1061.772,551.840" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-supp-3">
+        <rect x="1034.2" y="507.34" width="45.97" height="34.48" rx="5.172" fill="#e3abe7" stroke="#000000" stroke-width="2.298" />
+        <text x="1036.54" y="530.96" font-size="14.939" font-weight="bold">Supp.</text>
+      </g>
+      <g id="circuit-3-wire-18">
+        <polyline points="1059.5,487.71 1057.75,487.73 1057.75,496.02" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1057.750,504.064 1053.728,496.020 1061.772,496.020" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-wire-19">
+        <polyline points="1118.25,511.37 1118.2,525.2 1104.12,525.17" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1096.076,525.153 1104.129,521.148 1104.111,529.192" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-control-port-3">
+        <circle cx="1085.91" cy="524.57" r="5.746" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+      </g>
+      <g id="circuit-3-wire-20">
+        <polyline points="953.42,278.04 953.9,291.4" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="954.189,299.439 949.881,291.544 957.919,291.256" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-supp-4">
+        <rect x="929.86" y="242.99" width="45.97" height="34.48" rx="5.172" fill="#e3abe7" stroke="#000000" stroke-width="2.298" />
+        <text x="931.96" y="265.9" font-size="14.939" font-weight="bold">Supp.</text>
+      </g>
+      <g id="circuit-3-wire-21">
+        <polyline points="1017.46,487.71 1017.42,576.1 871.7,576.1 871.7,221.01 953.41,221.01 953.41,231.67" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="953.410,239.714 949.388,231.670 957.432,231.670" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-wire-22">
+        <polyline points="1009.9,243.13 1009.95,260.77 999.79,260.78" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="991.746,260.788 999.786,256.758 999.794,264.802" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-control-port-4">
+        <circle cx="981.57" cy="260.23" r="5.746" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+      </g>
+      <g id="circuit-3-wire-23">
+        <polyline points="1164.74,347.43 1165.02,366.09" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1165.141,374.133 1160.998,366.150 1169.042,366.030" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-fork-3">
+        <rect x="907.6" y="477.17" width="67.49" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="925.61" y="499.93" font-size="14.939" font-weight="bold">Fork</text>
+      </g>
+      <g id="circuit-3-wire-24">
+        <polyline points="932.39,512.22 932.34,527.45" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="932.314,535.494 928.318,527.437 936.362,527.463" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-wire-25">
+        <polyline points="951.93,512.82 951.88,528.05" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="951.854,536.094 947.858,528.037 955.902,528.063" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-wire-26">
+        <polyline points="1178.53,347.43 1178.81,366.09" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1178.931,374.133 1174.788,366.150 1182.832,366.030" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-wire-27">
+        <polyline points="1193.47,347.42 1193.75,366.08" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1193.871,374.123 1189.728,366.140 1197.772,366.020" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-3-wire-28">
+        <polyline points="1207.26,347.36 1207.54,366.02" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1207.661,374.063 1203.518,366.080 1211.562,365.960" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <text x="1043.99" y="42.06" font-size="25.282" font-weight="bold">Circuit 3.</text>
+      <text x="958.73" y="71.94" font-size="25.282" font-weight="bold">After Several Rewrite A</text>
+      <text x="958.72" y="684.05" font-size="25.282" font-weight="normal">The initial circuit required</text>
+      <text x="936.94" y="712.93" font-size="25.282" font-weight="normal">to apply </text>
+      <text x="1032.76" y="712.93" font-size="25.282" font-weight="bold">Rewrite D</text>
+      <text x="1149.14" y="712.93" font-size="25.282" font-weight="normal"> re-occurs</text>
+      <text x="1025.46" y="262.95" font-size="14.939" font-weight="bold">A</text>
+      <text x="1086.36" y="227.08" font-size="14.939" font-weight="bold">D</text>
+      <text x="1142.67" y="510.93" font-size="14.939" font-weight="bold">B</text>
+      <text x="1163.36" y="216.99" font-size="14.939" font-weight="bold">B</text>
+      <text x="1181.75" y="393.96" font-size="14.939" font-weight="bold">D</text>
+      <text x="995.58" y="419.89" font-size="14.939" font-weight="bold">D</text>
+      <text x="1112.79" y="504.03" font-size="14.939" font-weight="bold">D</text>
+      <text x="1003.62" y="235.12" font-size="14.939" font-weight="bold">D</text>
+      <text x="1050.74" y="641.03" font-size="14.939" font-weight="bold">C</text>
+      <text x="1002.46" y="137.95" font-size="25.282" font-weight="normal">Corresponds to</text>
+      <text x="991.63" y="168.07" font-size="25.282" font-weight="normal">Fig. 1's Circuit 2b</text>
+      <text x="966.51" y="299.08" font-size="13.79" font-weight="bold">T</text>
+      <text x="1011.33" y="299.08" font-size="13.79" font-weight="bold">F</text>
+      <text x="1177.96" y="256.06" font-size="13.79" font-weight="bold">T</text>
+      <text x="1198.89" y="256.06" font-size="13.79" font-weight="bold">F</text>
+      <text x="934.67" y="550.9" font-size="14.939" font-weight="bold">B</text>
+    </g>
+    <g id="circuit-4">
+      <g id="circuit-4-frame-1">
+        <rect x="1369.28" y="178.18" width="499.89" height="486.08" rx="38.89" fill="#ffffff" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-wire-1">
+        <polyline points="1495.13,293.14 1494.84,305.11" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1494.645,313.152 1490.819,305.013 1498.861,305.207" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-wire-2">
+        <polyline points="1532.92,227.39 1533.53,246.77" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1533.783,254.810 1529.510,246.897 1537.550,246.643" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-mux-1">
+        <rect x="1416.98" y="258.09" width="155.14" height="34.48" rx="5.172" fill="#ffe6cc" stroke="#000000" stroke-width="2.298" />
+        <text x="1479.61" y="281.09" font-size="14.939" font-weight="bold">Mux</text>
+      </g>
+      <g id="circuit-4-wire-3">
+        <polyline points="1599.53,203.21 1599.36,211.63" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1599.198,219.672 1595.339,211.549 1603.381,211.711" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-wire-4">
+        <polyline points="1599.12,258.0 1599.13,275.94 1584.59,275.92" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1576.546,275.909 1584.596,271.898 1584.584,279.942" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-init-f-1">
+        <rect x="1575.56" y="222.95" width="45.97" height="34.48" rx="5.172" fill="#ffe6cc" stroke="#000000" stroke-width="2.298" />
+        <text x="1578.62" y="245.97" font-size="14.939" font-weight="bold">Init. F</text>
+      </g>
+      <g id="circuit-4-wire-5">
+        <polyline points="1797.92,273.79 1797.93,284.44 1759.9,284.42" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1751.856,284.416 1759.902,280.398 1759.898,288.442" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-init-f-2">
+        <rect x="1765.75" y="238.74" width="63.2" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" />
+        <text x="1776.85" y="262.06" font-size="14.939" font-weight="bold">Init. F</text>
+      </g>
+      <g id="circuit-4-wire-6">
+        <polyline points="1677.54,231.98 1677.36,255.29" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1677.298,263.334 1673.338,255.259 1681.382,255.321" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-wire-7">
+        <polyline points="1700.85,301.66 1700.85,309.01" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1700.850,317.054 1696.828,309.010 1704.872,309.010" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-mux-2">
+        <rect x="1653.13" y="266.61" width="94.3" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" />
+        <text x="1684.74" y="288.89" font-size="14.939" font-weight="bold">Mux</text>
+      </g>
+      <g id="circuit-4-wire-8">
+        <polyline points="1755.4,232.42 1755.41,243.53 1724.39,243.53 1724.41,255.29" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1724.424,263.334 1720.388,255.297 1728.432,255.283" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-true-1">
+        <rect x="1723.23" y="197.37" width="63.2" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" stroke-dasharray="6.895 6.895" />
+        <text x="1738.48" y="219.94" font-size="14.939" font-weight="bold">True</text>
+      </g>
+      <g id="circuit-4-wire-9">
+        <polyline points="1716.65,355.38 1716.69,363.39 1842.18,363.39 1842.18,218.6 1797.93,218.6 1797.93,227.42" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1797.930,235.464 1793.908,227.420 1801.952,227.420" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-fork-1">
+        <rect x="1668.67" y="320.33" width="63.2" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" />
+        <text x="1684.06" y="342.9" font-size="14.939" font-weight="bold">Fork</text>
+      </g>
+      <g id="circuit-4-wire-10">
+        <polyline points="1804.76,500.01 1804.71,510.6 1766.73,510.62" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1758.686,510.624 1766.728,506.598 1766.732,514.642" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-init-f-3">
+        <rect x="1772.58" y="464.96" width="63.2" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" />
+        <text x="1783.75" y="487.94" font-size="14.939" font-weight="bold">Init. F</text>
+      </g>
+      <g id="circuit-4-wire-11">
+        <polyline points="1684.37,458.2 1684.2,481.5" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1684.141,489.544 1680.178,481.471 1688.222,481.529" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-wire-12">
+        <polyline points="1707.69,527.87 1707.69,535.23" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1707.690,543.274 1703.668,535.230 1711.712,535.230" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-mux-3">
+        <rect x="1659.96" y="492.82" width="94.3" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" />
+        <text x="1691.64" y="516.02" font-size="14.939" font-weight="bold">Mux</text>
+      </g>
+      <g id="circuit-4-wire-13">
+        <polyline points="1762.24,458.64 1762.19,469.69 1731.28,469.69 1731.27,481.5" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1731.263,489.544 1727.248,481.497 1735.292,481.503" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-true-2">
+        <rect x="1730.06" y="423.59" width="63.2" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" stroke-dasharray="6.895 6.895" />
+        <text x="1745.38" y="447.07" font-size="14.939" font-weight="bold">True</text>
+      </g>
+      <g id="circuit-4-wire-14">
+        <polyline points="1723.49,581.6 1723.47,589.66 1848.96,589.66 1848.96,444.87 1804.71,444.87 1804.74,453.64" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1804.768,461.684 1800.718,453.654 1808.762,453.626" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-fork-2">
+        <rect x="1675.51" y="546.55" width="63.2" height="34.48" rx="5.172" fill="#f7cdcc" stroke="#000000" stroke-width="2.298" />
+        <text x="1690.95" y="570.03" font-size="14.939" font-weight="bold">Fork</text>
+      </g>
+      <g id="circuit-4-wire-15">
+        <polyline points="1442.63,406.73 1442.46,415.23" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1442.299,423.272 1438.439,415.150 1446.481,415.310" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-wire-16">
+        <polyline points="1539.82,406.85 1540.4,435.79 1540.45,451.59" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1540.475,459.634 1536.428,451.603 1544.472,451.577" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-loop-body-1">
+        <rect x="1416.98" y="370.94" width="155.14" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="1455.53" y="393.96" font-size="14.939" font-weight="bold">Loop Body</text>
+      </g>
+      <g id="circuit-4-wire-17">
+        <polyline points="1561.5,497.96 1559.71,497.96 1559.73,506.27" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1559.749,514.314 1555.708,506.280 1563.752,506.260" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-wire-18">
+        <polyline points="1519.47,497.96 1519.49,610.58 1383.08,610.58 1383.08,235.95 1456.4,235.95 1456.38,246.77" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1456.365,254.814 1452.358,246.763 1460.402,246.777" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-fork-3">
+        <rect x="1497.87" y="462.91" width="84.07" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="1523.17" y="486.14" font-size="14.939" font-weight="bold">Fork</text>
+      </g>
+      <g id="circuit-4-wire-19">
+        <polyline points="1559.76,608.46 1559.92,622.51" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1560.012,630.553 1555.898,622.556 1563.942,622.464" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-supp-1">
+        <rect x="1536.2" y="573.41" width="45.97" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="1538.72" y="595.96" font-size="14.939" font-weight="bold">Supp.</text>
+      </g>
+      <g id="circuit-4-wire-20">
+        <polyline points="1633.59,578.22 1633.6,591.27 1606.13,591.24" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1598.086,591.231 1606.134,587.218 1606.126,595.262" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-control-port-1">
+        <circle cx="1587.91" cy="590.65" r="5.746" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+      </g>
+      <g id="circuit-4-wire-21">
+        <polyline points="1633.48,525.79 1633.53,537.59" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1633.564,545.634 1629.508,537.607 1637.552,537.573" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-not-1">
+        <rect x="1612.91" y="548.91" width="40.22" height="28.73" rx="4.31" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="1616.67" y="568.88" font-size="14.939" font-weight="bold">NOT</text>
+      </g>
+      <g id="circuit-4-wire-22">
+        <polyline points="1443.93,464.68 1443.93,475.82" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1443.930,483.864 1439.908,475.820 1447.952,475.820" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-supp-2">
+        <rect x="1420.37" y="429.63" width="45.97" height="34.48" rx="5.172" fill="#e3abe7" stroke="#000000" stroke-width="2.298" />
+        <text x="1422.66" y="453.07" font-size="14.939" font-weight="bold">Supp.</text>
+      </g>
+      <g id="circuit-4-wire-23">
+        <polyline points="1506.03,437.89 1506.04,447.4 1490.3,447.42" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1482.256,447.430 1490.295,443.398 1490.305,451.442" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-control-port-2">
+        <circle cx="1472.09" cy="446.87" r="5.746" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+      </g>
+      <g id="circuit-4-wire-24">
+        <polyline points="1559.76,552.64 1559.76,562.1" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1559.760,570.144 1555.738,562.100 1563.782,562.100" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-supp-3">
+        <rect x="1536.2" y="517.59" width="45.97" height="34.48" rx="5.172" fill="#e3abe7" stroke="#000000" stroke-width="2.298" />
+        <text x="1538.72" y="541.05" font-size="14.939" font-weight="bold">Supp.</text>
+      </g>
+      <g id="circuit-4-wire-25">
+        <polyline points="1613.37,517.06 1613.38,535.42 1606.13,535.41" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1598.086,535.399 1606.136,531.388 1606.124,539.432" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-control-port-3">
+        <circle cx="1587.91" cy="534.83" r="5.746" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+      </g>
+      <g id="circuit-4-wire-26">
+        <polyline points="1496.2,349.68 1495.71,359.63" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1495.314,367.664 1491.693,359.432 1499.727,359.828" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-supp-4">
+        <rect x="1472.64" y="314.63" width="45.97" height="34.48" rx="5.172" fill="#e3abe7" stroke="#000000" stroke-width="2.298" />
+        <text x="1474.37" y="337.9" font-size="14.939" font-weight="bold">Supp.</text>
+      </g>
+      <g id="circuit-4-wire-27">
+        <polyline points="1555.45,332.17 1542.53,332.15" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1534.486,332.138 1542.536,328.128 1542.524,336.172" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-control-port-4">
+        <circle cx="1524.35" cy="331.87" r="5.746" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+      </g>
+      <g id="circuit-4-wire-28">
+        <polyline points="1676.09,355.68 1676.36,374.34" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1676.476,382.383 1672.338,374.398 1680.382,374.282" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-wire-29">
+        <polyline points="1691.03,355.68 1691.3,374.34" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1691.416,382.383 1687.278,374.398 1695.322,374.282" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-wire-30">
+        <polyline points="1707.13,355.99 1707.4,374.65" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1707.516,382.693 1703.378,374.708 1711.422,374.592" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-wire-31">
+        <polyline points="1689.33,581.6 1689.39,599.99" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1689.416,608.034 1685.368,600.003 1693.412,599.977" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-wire-32">
+        <polyline points="1704.21,581.6 1704.28,599.99" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1704.311,608.034 1700.258,600.005 1708.302,599.975" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-fork-4">
+        <rect x="1409.62" y="487.13" width="67.49" height="34.48" rx="5.172" fill="#ffffff" stroke="#000000" stroke-width="2.298" />
+        <text x="1427.79" y="510.03" font-size="14.939" font-weight="bold">Fork</text>
+      </g>
+      <g id="circuit-4-wire-33">
+        <polyline points="1434.41,522.18 1434.36,537.41" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1434.334,545.454 1430.338,537.397 1438.382,537.423" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <g id="circuit-4-wire-34">
+        <polyline points="1453.94,522.78 1453.9,538.01" fill="none" stroke="#000000" stroke-width="3.448" />
+        <polygon points="1453.879,546.054 1449.878,537.999 1457.922,538.021" fill="#000000" stroke="#000000" stroke-width="3.448" />
+      </g>
+      <text x="1526.5" y="219.04" font-size="14.939" font-weight="bold">A</text>
+      <text x="1594.71" y="196.05" font-size="14.939" font-weight="bold">E</text>
+      <text x="1671.29" y="225.03" font-size="14.939" font-weight="bold">B</text>
+      <text x="1678.19" y="450.02" font-size="14.939" font-weight="bold">D</text>
+      <text x="1692.39" y="626.99" font-size="14.939" font-weight="bold">E</text>
+      <text x="1627.62" y="518.07" font-size="14.939" font-weight="bold">B</text>
+      <text x="1500.07" y="430.08" font-size="14.939" font-weight="bold">D</text>
+      <text x="1610.39" y="508.88" font-size="14.939" font-weight="bold">D</text>
+      <text x="1565.98" y="338.15" font-size="14.939" font-weight="bold">E</text>
+      <text x="1554.08" y="649.98" font-size="14.939" font-weight="bold">C</text>
+      <text x="1561.11" y="48.06" font-size="25.282" font-weight="bold">Circuit 4.</text>
+      <text x="1523.89" y="77.94" font-size="25.282" font-weight="bold">After Rewrite D</text>
+      <text x="1440.52" y="697.09" font-size="25.282" font-weight="normal">Rewrite D is re-applied, increasing</text>
+      <text x="1434.87" y="726.97" font-size="25.282" font-weight="normal">the number of eager loop re-entries</text>
+      <text x="1684.74" y="262.95" font-size="13.79" font-weight="bold">T</text>
+      <text x="1705.68" y="262.95" font-size="13.79" font-weight="bold">F</text>
+      <text x="1695.08" y="487.94" font-size="13.79" font-weight="bold">T</text>
+      <text x="1711.42" y="487.94" font-size="13.79" font-weight="bold">F</text>
+      <text x="1467.55" y="253.11" font-size="13.79" font-weight="bold">T</text>
+      <text x="1512.36" y="253.11" font-size="13.79" font-weight="bold">F</text>
+      <text x="1686.23" y="402.0" font-size="14.939" font-weight="bold">D</text>
+      <text x="1439.16" y="566.98" font-size="14.939" font-weight="bold">B</text>
+    </g>
+  </g>
+</svg>

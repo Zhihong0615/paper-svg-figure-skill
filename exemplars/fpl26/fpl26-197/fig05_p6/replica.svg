@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="515" viewBox="0 0 1000 515">
+  <title>Set-associative memory in the Data Manager</title>
+  <defs>
+    <marker id="arrowhead" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto">
+      <polygon points="0,0 9,4.5 0,9" />
+    </marker>
+    <filter id="soft-shadow">
+      <feGaussianBlur stdDeviation="2.5" />
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="1000" height="515" fill="#FFFFFF" stroke="#042433" stroke-width="0" />
+  <g id="stripe-address">
+    <rect x="58.42" y="74.5" width="266.0" height="37.879999999999995" fill="#D9D9D9" stroke="#042433" stroke-width="2.2" />
+    <polyline points="212.3,74.4 212.3,112.5" fill="none" stroke="#042433" stroke-width="2.2" />
+    <text x="112.65" y="42.0" font-family="Lato" font-size="23.5" textLength="62.95" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="-0.4 -0.35 0.35 0.8 0 -0.4">Stripe</text>
+    <text x="184.28" y="42.0" font-family="Lato" font-size="23.25" textLength="87.2" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="-0.4 0.4 0 0 0 -0.4">Number</text>
+    <text x="120.39999999999999" y="102.75" font-family="Lato" font-size="22.25" textLength="30.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0 -0.4 0.4">Tag</text>
+    <text x="223.4" y="102.0" font-family="Lato" font-size="21.0" textLength="30.07" lengthAdjust="spacingAndGlyphs" font-weight="normal" dx="0">Set</text>
+    <text x="260.52" y="102.0" font-family="DejaVu Sans" font-size="19.5" textLength="51.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0">Index</text>
+    <path d="M58.3,71.0 Q58.3,63.2 59.8,63.2 H188 Q189,63.2 189,55.400000000000006 Q189,63.2 190,63.2 H323.0 Q324.5,63.2 324.5,71.0" fill="none" stroke="#000000" stroke-width="2.2" />
+    <path d="M212.3,115.6 Q212.3,123.0 213.8,123.0 H268.5 Q269.5,123.0 269.5,130.4 Q269.5,123.0 270.5,123.0 H323.0 Q324.5,123.0 324.5,115.6" fill="none" stroke="#000000" stroke-width="2.2" />
+    <text x="225.64999999999998" y="148.0" font-family="Lato" font-size="17.75" textLength="32.33" lengthAdjust="spacingAndGlyphs" font-weight="normal" dx="0 0.4 -0.8">Log</text>
+    <text x="256.52" y="152.9" font-family="DejaVu Sans" font-size="11.95" textLength="6.33" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">2</text>
+    <text x="263.52" y="148.25" font-family="Lato" font-size="19.0" textLength="49.45" lengthAdjust="spacingAndGlyphs" font-weight="normal" dx="0 0.4 0 -0.4 -0.75 0.75">(#Set)</text>
+    <text x="256.9" y="172.98" font-family="DejaVu Sans" font-size="17.75" textLength="29.95" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="-0.4 0.4 0.4 -0.4">Bits</text>
+  </g>
+  <g id="per-path-counters">
+    <rect x="380.4" y="72.8" width="149.375" height="37.7" fill="#83CAEA" stroke="#024058" stroke-width="2.2" />
+    <text x="390.65" y="98.9" font-family="Lato" font-size="18.45" textLength="36.08" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0 -0.75 0.75 0">Path</text>
+    <text x="432.78" y="98.9" font-family="Liberation Sans" font-size="19.95" textLength="9.07" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="-0.4">3</text>
+    <text x="449.9" y="98.9" font-family="Lato" font-size="17.7" textLength="68.58" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="-0.75 1.15 0 -0.4 -0.4 0.4 0">Counter</text>
+    <rect x="529.775" y="72.8" width="149.375" height="37.7" fill="#83CAEA" stroke="#024058" stroke-width="2.2" />
+    <text x="540.155" y="98.9" font-family="Lato" font-size="18.2" textLength="35.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0 -0.75 0.75 0">Path</text>
+    <text x="582.395" y="98.9" font-family="Lato" font-size="18.95" textLength="9.2" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">2</text>
+    <text x="598.395" y="98.9" font-family="Liberation Sans" font-size="16.95" textLength="68.83" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="-0.75 1.15 0 -0.4 -0.4 0.4 0">Counter</text>
+    <rect x="679.15" y="72.8" width="149.375" height="37.7" fill="#83CAEA" stroke="#024058" stroke-width="2.2" />
+    <text x="689.4" y="98.9" font-family="Lato" font-size="18.45" textLength="36.08" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0 -0.75 0.75 0">Path</text>
+    <text x="734.9" y="98.9" font-family="Lato" font-size="19.45" textLength="3.33" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="1" dx="-0.75">1</text>
+    <text x="748.9" y="98.9" font-family="Lato" font-size="17.7" textLength="68.2" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="-0.75 1.15 0 -0.4 -0.4 0.4 0">Counter</text>
+    <rect x="828.525" y="72.8" width="149.375" height="37.7" fill="#83CAEA" stroke="#024058" stroke-width="2.2" />
+    <text x="838.905" y="98.9" font-family="Lato" font-size="18.45" textLength="35.83" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0 -0.75 0.75 0">Path</text>
+    <text x="881.145" y="98.9" font-family="Lato" font-size="19.2" textLength="9.57" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.5" dx="0">0</text>
+    <text x="897.905" y="98.9" font-family="Lato" font-size="17.7" textLength="68.58" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="-0.75 1.15 0 -0.4 -0.4 0.4 0">Counter</text>
+    <path d="M380.4,68.3 Q380.4,60.3 381.9,60.3 H672.1 Q673.1,60.3 673.1,52.3 Q673.1,60.3 674.1,60.3 H976.4 Q977.9,60.3 977.9,68.3" fill="none" stroke="#000000" stroke-width="2.2" />
+    <text x="537.4" y="39.0" font-family="Lato" font-size="24.25" textLength="58.45" lengthAdjust="spacingAndGlyphs" font-weight="normal" dx="0 0 0.75 -0.75">Drop</text>
+    <text x="603.52" y="39.0" font-family="Lato" font-size="23.75" textLength="67.08" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="-1.25 2 0 -1.15 -0.35">Count</text>
+    <text x="676.4" y="39.0" font-family="Lato" font-size="23.25" textLength="51.83" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0 -1.25 1.25 0">from</text>
+    <text x="735.15" y="39.0" font-family="Lato" font-size="23.75" textLength="63.58" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="-0.4 -0.35 0.35 0.8 0 -0.4">Stripe</text>
+    <text x="804.9" y="39.12" font-family="Liberation Sans" font-size="26.25" textLength="16.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" dx="0">#</text>
+  </g>
+  <g id="tag-memory">
+    <rect x="71.5" y="222.79999999999998" width="381.5" height="186.29999999999998" fill="#000000" stroke="#000000" stroke-width="2" opacity=".44" filter="url(#soft-shadow)" />
+    <rect x="67.1" y="222.1" width="381.5" height="186.29999999999998" fill="#D9D9D9" stroke="#042433" stroke-width="3.35" stroke-dasharray="3.28 3.28" />
+    <text x="65.64999999999999" y="211.85" font-family="Lato" font-size="25.45" textLength="42.95" lengthAdjust="spacingAndGlyphs" font-weight="bold" stroke="#000000" stroke-width="0.15" dx="0 -0.4 0.4">Tag</text>
+    <text x="115.65" y="211.1" font-family="DejaVu Sans" font-size="22.7" textLength="103.95" lengthAdjust="spacingAndGlyphs" font-weight="bold" dx="0 0 -0.4 0.4 -0.4 0.4">Memory</text>
+    <g id="tag-way-0">
+      <rect x="82.62" y="240.59" width="97.44999999999999" height="36.27000000000001" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <polyline points="146.26,240.59 146.26,276.86" fill="none" stroke="#000000" stroke-width="2.2" />
+      <text x="93.42" y="268.7" font-family="Lato" font-size="21.8" textLength="31.08" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0 -0.4 0.4">Tag</text>
+      <text x="130.67000000000002" y="267.95" font-family="Liberation Sans" font-size="22.8" textLength="11.32" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.5" dx="0">0</text>
+      <text x="151.06" y="266.7" font-family="Liberation Sans" font-size="24.05" textLength="15.32" lengthAdjust="spacingAndGlyphs" font-weight="normal" dx="0.4">V</text>
+      <rect x="82.62" y="276.86" width="97.44999999999999" height="37.879999999999995" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <polyline points="146.26,276.86 146.26,314.74" fill="none" stroke="#000000" stroke-width="2.2" />
+      <text x="93.42" y="305.2" font-family="Lato" font-size="21.8" textLength="31.08" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0 -0.4 0.4">Tag</text>
+      <text x="130.67000000000002" y="304.45" font-family="Liberation Sans" font-size="22.8" textLength="11.32" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.5" dx="0">0</text>
+      <text x="151.06" y="303.2" font-family="Liberation Sans" font-size="24.05" textLength="15.32" lengthAdjust="spacingAndGlyphs" font-weight="normal" dx="0.4">V</text>
+      <rect x="82.62" y="356.44" width="97.44999999999999" height="37.879999999999995" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <polyline points="146.26,356.44 146.26,394.32" fill="none" stroke="#000000" stroke-width="2.2" />
+      <text x="93.42" y="385.5" font-family="Lato" font-size="21.8" textLength="31.08" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0 -0.4 0.4">Tag</text>
+      <text x="130.67000000000002" y="384.75" font-family="Liberation Sans" font-size="22.8" textLength="11.32" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.5" dx="0">0</text>
+      <text x="151.06" y="383.5" font-family="Liberation Sans" font-size="24.05" textLength="15.32" lengthAdjust="spacingAndGlyphs" font-weight="normal" dx="0.4">V</text>
+      <rect x="128.2" y="328.8" width="3.2" height="3.2" />
+      <rect x="128.2" y="335.45" width="3.2" height="3.2" />
+      <rect x="128.2" y="342.1" width="3.2" height="3.2" />
+    </g>
+    <g id="tag-way-1">
+      <rect x="180.14" y="240.32" width="97.44999999999999" height="37.879999999999995" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <polyline points="244.54999999999998,240.32 244.54999999999998,278.2" fill="none" stroke="#000000" stroke-width="2.2" />
+      <text x="191.54" y="268.7" font-family="Lato" font-size="21.8" textLength="30.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0 -0.4 0.4">Tag</text>
+      <text x="232.79" y="267.58" font-family="DejaVu Sans" font-size="21.23" textLength="3.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="1" dx="-0.75">1</text>
+      <text x="249.35" y="266.7" font-family="Liberation Sans" font-size="24.05" textLength="15.32" lengthAdjust="spacingAndGlyphs" font-weight="normal" dx="0.4">V</text>
+      <rect x="180.14" y="278.2" width="97.44999999999999" height="36.54000000000002" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <polyline points="244.54999999999998,278.2 244.54999999999998,314.74" fill="none" stroke="#000000" stroke-width="2.2" />
+      <text x="191.54" y="305.2" font-family="Lato" font-size="21.8" textLength="30.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0 -0.4 0.4">Tag</text>
+      <text x="232.79" y="304.08" font-family="DejaVu Sans" font-size="21.23" textLength="3.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="1" dx="-0.75">1</text>
+      <text x="249.35" y="303.2" font-family="Liberation Sans" font-size="24.05" textLength="15.32" lengthAdjust="spacingAndGlyphs" font-weight="normal" dx="0.4">V</text>
+      <rect x="180.14" y="356.44" width="97.44999999999999" height="37.879999999999995" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <polyline points="244.54999999999998,356.44 244.54999999999998,394.32" fill="none" stroke="#000000" stroke-width="2.2" />
+      <text x="191.54" y="385.5" font-family="Lato" font-size="21.8" textLength="30.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0 -0.4 0.4">Tag</text>
+      <text x="232.79" y="384.38" font-family="DejaVu Sans" font-size="21.23" textLength="3.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="1" dx="-0.75">1</text>
+      <text x="249.35" y="383.5" font-family="Liberation Sans" font-size="24.05" textLength="15.32" lengthAdjust="spacingAndGlyphs" font-weight="normal" dx="0.4">V</text>
+      <rect x="229.9" y="328.8" width="3.2" height="3.2" />
+      <rect x="229.9" y="335.45" width="3.2" height="3.2" />
+      <rect x="229.9" y="342.1" width="3.2" height="3.2" />
+    </g>
+    <g id="tag-way-N">
+      <rect x="333.04" y="240.0" width="97.44999999999999" height="38.0" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <polyline points="402.39,240.0 402.39,278.0" fill="none" stroke="#000000" stroke-width="2.2" />
+      <text x="344.44" y="268.02" font-family="Lato" font-size="23.3" textLength="29.95" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0 -0.4 0.4">Tag</text>
+      <text x="381.69" y="267.28" font-family="Lato" font-size="21.05" textLength="18.07" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">N</text>
+      <text x="407.19" y="266.4" font-family="Liberation Sans" font-size="24.05" textLength="15.32" lengthAdjust="spacingAndGlyphs" font-weight="normal" dx="0.4">V</text>
+      <rect x="333.04" y="278.0" width="97.44999999999999" height="38.339999999999975" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <polyline points="402.39,278.0 402.39,316.34" fill="none" stroke="#000000" stroke-width="2.2" />
+      <text x="344.44" y="306.62" font-family="Lato" font-size="23.3" textLength="29.95" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0 -0.4 0.4">Tag</text>
+      <text x="381.69" y="305.88" font-family="Lato" font-size="21.05" textLength="18.07" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">N</text>
+      <text x="407.19" y="305.0" font-family="Liberation Sans" font-size="24.05" textLength="15.32" lengthAdjust="spacingAndGlyphs" font-weight="normal" dx="0.4">V</text>
+      <rect x="333.04" y="357.68" width="97.44999999999999" height="37.879999999999995" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <polyline points="402.39,357.68 402.39,395.56" fill="none" stroke="#000000" stroke-width="2.2" />
+      <text x="344.44" y="386.82" font-family="Lato" font-size="23.3" textLength="29.95" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0 -0.4 0.4">Tag</text>
+      <text x="381.69" y="386.08" font-family="Lato" font-size="21.05" textLength="18.07" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">N</text>
+      <text x="407.19" y="385.2" font-family="Liberation Sans" font-size="24.05" textLength="15.32" lengthAdjust="spacingAndGlyphs" font-weight="normal" dx="0.4">V</text>
+      <rect x="381.8" y="328.8" width="3.2" height="3.2" />
+      <rect x="381.8" y="335.45" width="3.2" height="3.2" />
+      <rect x="381.8" y="342.1" width="3.2" height="3.2" />
+    </g>
+    <rect x="296.8" y="257.3" width="3.2" height="3.2" />
+    <rect x="303.45" y="257.3" width="3.2" height="3.2" />
+    <rect x="310.1" y="257.3" width="3.2" height="3.2" />
+    <rect x="296.8" y="290.8" width="3.2" height="3.2" />
+    <rect x="303.45" y="290.8" width="3.2" height="3.2" />
+    <rect x="310.1" y="290.8" width="3.2" height="3.2" />
+    <rect x="296.8" y="377.0" width="3.2" height="3.2" />
+    <rect x="303.45" y="377.0" width="3.2" height="3.2" />
+    <rect x="310.1" y="377.0" width="3.2" height="3.2" />
+  </g>
+  <g id="data-memory">
+    <rect x="539.5" y="221.79999999999998" width="381.5" height="186.70000000000002" fill="#000000" stroke="#000000" stroke-width="2" opacity=".44" filter="url(#soft-shadow)" />
+    <rect x="535.1" y="221.1" width="381.5" height="186.70000000000002" fill="#D9D9D9" stroke="#042433" stroke-width="3.35" stroke-dasharray="3.28 3.28" />
+    <text x="532.9000000000001" y="211.1" font-family="Lato" font-size="24.2" textLength="59.2" lengthAdjust="spacingAndGlyphs" font-weight="bold" stroke="#000000" stroke-width="0.15" dx="0">Data</text>
+    <text x="599.6500000000001" y="211.1" font-family="DejaVu Sans" font-size="22.7" textLength="104.95" lengthAdjust="spacingAndGlyphs" font-weight="bold" dx="0 0 -0.4 0.4 -0.4 0.4">Memory</text>
+    <g id="data-way-0">
+      <rect x="550.63" y="239.6" width="97.45000000000005" height="36.70000000000002" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <text x="572.33" y="268.02" font-family="DejaVu Sans" font-size="23.85" textLength="33.2" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">Blk</text>
+      <text x="613.08" y="267.9" font-family="Liberation Sans" font-size="25.85" textLength="12.95" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.5" dx="0">0</text>
+      <rect x="550.63" y="276.3" width="97.45000000000005" height="37.80000000000001" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <text x="572.33" y="304.32" font-family="DejaVu Sans" font-size="23.85" textLength="33.2" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">Blk</text>
+      <text x="613.08" y="304.2" font-family="Liberation Sans" font-size="25.85" textLength="12.95" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.5" dx="0">0</text>
+      <rect x="550.63" y="359.3" width="97.45000000000005" height="37.89999999999998" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <text x="572.33" y="387.02" font-family="DejaVu Sans" font-size="23.85" textLength="33.2" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">Blk</text>
+      <text x="613.08" y="386.9" font-family="Liberation Sans" font-size="25.85" textLength="12.95" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.5" dx="0">0</text>
+      <rect x="596.5" y="328.2" width="3.2" height="3.2" />
+      <rect x="596.5" y="334.84999999999997" width="3.2" height="3.2" />
+      <rect x="596.5" y="341.5" width="3.2" height="3.2" />
+    </g>
+    <g id="data-way-1">
+      <rect x="648.0" y="239.6" width="97.45000000000005" height="36.70000000000002" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <text x="670.0500000000001" y="267.9" font-family="DejaVu Sans" font-size="24.1" textLength="32.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">Blk</text>
+      <text x="714.5500000000001" y="267.65" font-family="Liberation Sans" font-size="25.6" textLength="5.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="1" dx="-0.75">1</text>
+      <rect x="648.0" y="276.3" width="97.45000000000005" height="37.80000000000001" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <text x="670.0500000000001" y="304.2" font-family="DejaVu Sans" font-size="24.1" textLength="32.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">Blk</text>
+      <text x="714.5500000000001" y="303.95" font-family="Liberation Sans" font-size="25.6" textLength="5.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="1" dx="-0.75">1</text>
+      <rect x="648.0" y="359.3" width="97.45000000000005" height="37.89999999999998" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <text x="670.0500000000001" y="386.9" font-family="DejaVu Sans" font-size="24.1" textLength="32.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">Blk</text>
+      <text x="714.5500000000001" y="386.65" font-family="Liberation Sans" font-size="25.6" textLength="5.7" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="1" dx="-0.75">1</text>
+      <rect x="698.3" y="328.2" width="3.2" height="3.2" />
+      <rect x="698.3" y="334.84999999999997" width="3.2" height="3.2" />
+      <rect x="698.3" y="341.5" width="3.2" height="3.2" />
+    </g>
+    <g id="data-way-N">
+      <rect x="801.39" y="239.6" width="97.45000000000005" height="36.70000000000002" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <text x="819.37" y="267.9" font-family="Lato" font-size="24.35" textLength="33.08" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">Blk</text>
+      <text x="860.12" y="268.02" font-family="Lato" font-size="24.35" textLength="20.95" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">N</text>
+      <rect x="801.39" y="276.3" width="97.45000000000005" height="37.80000000000001" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <text x="819.37" y="304.2" font-family="Lato" font-size="24.35" textLength="33.08" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">Blk</text>
+      <text x="860.12" y="304.32" font-family="Lato" font-size="24.35" textLength="20.95" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">N</text>
+      <rect x="801.39" y="359.3" width="97.45000000000005" height="37.89999999999998" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+      <text x="819.37" y="386.9" font-family="Lato" font-size="24.35" textLength="33.08" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">Blk</text>
+      <text x="860.12" y="387.02" font-family="Lato" font-size="24.35" textLength="20.95" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">N</text>
+      <rect x="849.8" y="328.2" width="3.2" height="3.2" />
+      <rect x="849.8" y="334.84999999999997" width="3.2" height="3.2" />
+      <rect x="849.8" y="341.5" width="3.2" height="3.2" />
+    </g>
+    <rect x="764.9" y="256.8" width="3.2" height="3.2" />
+    <rect x="771.55" y="256.8" width="3.2" height="3.2" />
+    <rect x="778.1999999999999" y="256.8" width="3.2" height="3.2" />
+    <rect x="764.9" y="291.4" width="3.2" height="3.2" />
+    <rect x="771.55" y="291.4" width="3.2" height="3.2" />
+    <rect x="778.1999999999999" y="291.4" width="3.2" height="3.2" />
+    <rect x="764.9" y="376.6" width="3.2" height="3.2" />
+    <rect x="771.55" y="376.6" width="3.2" height="3.2" />
+    <rect x="778.1999999999999" y="376.6" width="3.2" height="3.2" />
+  </g>
+  <g id="address-and-readout-wiring">
+    <polyline points="135.4,112.9 135.4,170 21.23,170 21.23,467.47 67.2,467.47" fill="none" stroke="#000000" stroke-width="2.2" marker-end="url(#arrowhead)" />
+    <polyline points="325.2,93.3 350.5,93.3 350.5,157.8 482.4,157.8 482.4,295.1" fill="none" stroke="#000000" stroke-width="2.2" />
+    <polyline points="482.4,295.5 430.6,295.5" fill="none" stroke="#000000" stroke-width="2.2" marker-end="url(#arrowhead)" />
+    <polyline points="482.4,295.5 550.7,295.5" fill="none" stroke="#000000" stroke-width="2.2" marker-end="url(#arrowhead)" />
+    <polyline points="82.1,295.9 56.3,295.9 56.3,420.2 287.88,420.2 287.88,295.9 278,295.9" fill="none" stroke="#000000" stroke-width="2.2" />
+    <polyline points="333,296 313.61,296 313.61,420.8 160.3,420.8 160.3,444.6" fill="none" stroke="#000000" stroke-width="2.2" marker-end="url(#arrowhead)" />
+    <polyline points="524.3,295.1 524.3,415.9 565.2,415.9 565.2,445.6" fill="none" stroke="#000000" stroke-width="2.2" marker-end="url(#arrowhead)" />
+    <polyline points="745.8,295.2 756.3,295.2 756.3,415.9 628.9,415.9 628.9,446.4" fill="none" stroke="#000000" stroke-width="2.2" marker-end="url(#arrowhead)" />
+    <polyline points="801.3,296.4 782.7,296.4 782.7,416 706.7,416 706.7,445.7" fill="none" stroke="#000000" stroke-width="2.2" marker-end="url(#arrowhead)" />
+    <polyline points="253.3,467.5 535.4,468.6" fill="none" stroke="#000000" stroke-width="2.2" marker-end="url(#arrowhead)" />
+    <polyline points="721.4,468.5 899.1,468.5" fill="none" stroke="#000000" stroke-width="2.2" marker-end="url(#arrowhead)" />
+    <polyline points="276.9,480.1 296.5,459.4" fill="none" stroke="#000000" stroke-width="2.2" />
+    <text x="288.4" y="456.5" font-family="Lato" font-size="18.75" textLength="14.82" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">N</text>
+    <polyline points="380.4,111 550.7,239.5" fill="none" stroke="#000000" stroke-width="2.2" stroke-dasharray="2.15 2.15" />
+    <polyline points="977.9,111 648.1,239.5" fill="none" stroke="#000000" stroke-width="2.2" stroke-dasharray="2.15 2.15" />
+  </g>
+  <g id="comparison-and-way-selection">
+    <rect x="67.3" y="444.5" width="185.87" height="45.879999999999995" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+    <rect x="535.3" y="445.8" width="186.20000000000005" height="45.539999999999964" fill="#F2F2F2" stroke="#042433" stroke-width="2.2" />
+    <text x="89.89999999999999" y="477.3" font-family="Lato" font-size="24.0" textLength="141.2" lengthAdjust="spacingAndGlyphs" font-weight="normal" dx="-0.4 1.65 0 -0.5 -2 0.85 -0.85 0.5 0.35 0.4 0.75">Comparators</text>
+    <text x="565.9" y="477.7" font-family="Lato" font-size="24.0" textLength="20.57" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.3" dx="0">N</text>
+    <text x="593.27" y="478.08" font-family="Lato" font-size="23.5" textLength="23.07" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="0">to</text>
+    <text x="628.4" y="477.7" font-family="Liberation Sans" font-size="26.25" textLength="5.33" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="1" dx="-0.75">1</text>
+    <text x="645.15" y="477.95" font-family="DejaVu Sans" font-size="22.5" textLength="45.95" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="-0.75 0.75 0">Mux</text>
+    <text x="767.78" y="493.7" font-family="Lato" font-size="23.0" textLength="65.83" lengthAdjust="spacingAndGlyphs" font-weight="normal" stroke="#000000" stroke-width="0.15" dx="-0.4 1.15 0 -0.35 -0.4 0">Result</text>
+  </g>
+  <g id="set-count">
+    <g transform="translate(934.66 0) rotate(90)">
+      <path d="M223.1,6.1 Q223.1,0 224.6,0 H312.0 Q313.0,0 313.0,-6.1 Q313.0,0 314.0,0 H404.8 Q406.3,0 406.3,6.1" fill="none" stroke="#000000" stroke-width="2.2" />
+    </g>
+    <text x="0" y="0" font-family="Lato" font-size="25.7" textLength="72.4" lengthAdjust="spacingAndGlyphs" font-weight="normal" transform="translate(955.0 282.6) rotate(90)" dx="0">M Sets</text>
+  </g>
+</svg>

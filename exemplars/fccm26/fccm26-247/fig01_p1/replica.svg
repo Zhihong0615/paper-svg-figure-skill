@@ -1,0 +1,288 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1083" height="455" viewBox="0 0 1083 455">
+  <rect x="0" y="0" width="1083" height="455" fill="#FFFFFF" stroke="none" stroke-width="0" stroke-linejoin="round" />
+  <g id="scalar">
+    <g id="scalar-frame">
+      <rect x="22.15" y="21.6" width="237.95000000000002" height="25.699999999999996" fill="#D9D9D9" stroke="#000000" stroke-width="3.18" stroke-linejoin="round" />
+      <rect x="22.15" y="47.3" width="237.95000000000002" height="354.5" fill="#FFFFFF" stroke="#000000" stroke-width="3.18" stroke-linejoin="round" />
+      <rect x="22.15" y="401.8" width="237.95000000000002" height="30.69999999999999" fill="#D9D9D9" stroke="#000000" stroke-width="3.18" stroke-linejoin="round" />
+      <text x="141.245" y="41.55" font-family="Liberation Sans" font-size="21.1" text-anchor="middle" fill="#000000">(FP32 x FP32 + FP32)</text>
+      <text x="141.125" y="426.1" font-family="Liberation Sans" font-size="25.3" text-anchor="middle" fill="#000000">1 op/cycle</text>
+    </g>
+    <g id="scalar-fpu">
+      <rect x="42.35" y="153.09" width="205.88" height="190.51000000000002" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round" />
+      <text x="41.2" y="335.8" font-family="Liberation Sans" font-size="28.2" text-anchor="start" fill="#000000">FPU</text>
+    </g>
+    <g id="scalar-datapath">
+      <text x="52.12" y="101.75" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">FP32</text>
+      <line x1="88.45" y1="112.2" x2="88.45" y2="173.9" stroke="#000000" stroke-width="4" />
+      <polygon points="88.450,199.200 78.950,173.600 88.450,173.600 97.950,173.600" />
+      <line x1="79.65" y1="130.4" x2="97.25" y2="137.6" stroke="#000000" stroke-width="4" />
+      <text x="52.75" y="141.87" font-family="Liberation Sans" font-size="20.5" text-anchor="start" fill="#000000">32</text>
+      <text x="108.12" y="101.75" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">FP32</text>
+      <line x1="131.65" y1="109.3" x2="131.65" y2="173.9" stroke="#000000" stroke-width="4" />
+      <polygon points="131.650,199.200 122.150,173.600 131.650,173.600 141.150,173.600" />
+      <line x1="122.85000000000001" y1="130.4" x2="140.45000000000002" y2="137.6" stroke="#000000" stroke-width="4" />
+      <text x="142.55" y="142.87" font-family="Liberation Sans" font-size="20.5" text-anchor="start" fill="#000000">32</text>
+      <text x="168.2" y="101.75" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">FP32</text>
+      <line x1="194.85" y1="106.4" x2="194.85" y2="233.70000000000002" stroke="#000000" stroke-width="4" />
+      <polygon points="194.850,259.000 185.350,233.400 194.850,233.400 204.350,233.400" />
+      <line x1="186.04999999999998" y1="130.4" x2="203.65" y2="137.6" stroke="#000000" stroke-width="4" />
+      <text x="206.75" y="142.87" font-family="Liberation Sans" font-size="20.5" text-anchor="start" fill="#000000">32</text>
+      <line x1="109" y1="264.5" x2="128.13215230819074" y2="278.00787637839596" stroke="#000000" stroke-width="4" />
+      <polygon points="148.800,292.600 122.408,285.596 127.887,277.835 133.366,270.074" />
+      <line x1="178.8" y1="323" x2="178.8" y2="370.25" stroke="#000000" stroke-width="4" />
+      <polygon points="178.800,395.550 169.300,369.950 178.800,369.950 188.300,369.950" />
+      <line x1="170.0" y1="351.09999999999997" x2="187.60000000000002" y2="358.3" stroke="#000000" stroke-width="4" />
+      <text x="190.75" y="362.88" font-family="Liberation Sans" font-size="20.5" text-anchor="start" fill="#000000">32</text>
+      <text x="99.63" y="387.73" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">FP32</text>
+      <circle cx="110.1" cy="228.78" r="37.57" fill="#B7B7B7" stroke="#000000" stroke-width="3.1" />
+      <text x="110.1" y="241" font-family="Liberation Sans" font-size="35.35" text-anchor="middle" fill="#000000">X</text>
+      <circle cx="182.3" cy="292.83" r="33.73" fill="#B7B7B7" stroke="#000000" stroke-width="3.1" />
+      <text x="182.3" y="304" font-family="Liberation Sans" font-size="33" text-anchor="middle" fill="#000000">+</text>
+    </g>
+  </g>
+  <g id="packed">
+    <g id="packed-frame">
+      <rect x="260.1" y="21.6" width="263.48" height="25.699999999999996" fill="#D9D9D9" stroke="#000000" stroke-width="3.18" stroke-linejoin="round" />
+      <rect x="260.1" y="47.3" width="263.48" height="354.5" fill="#FFFFFF" stroke="#000000" stroke-width="3.18" stroke-linejoin="round" />
+      <rect x="260.1" y="401.8" width="263.48" height="30.69999999999999" fill="#D9D9D9" stroke="#000000" stroke-width="3.18" stroke-linejoin="round" />
+      <text x="391.96000000000004" y="41.55" font-family="Liberation Sans" font-size="21.1" text-anchor="middle" fill="#000000">4* (FP8 x FP8 + FP8)</text>
+      <text x="391.84000000000003" y="426.1" font-family="Liberation Sans" font-size="25.3" text-anchor="middle" fill="#000000">4 op/cycle</text>
+    </g>
+    <g id="packed-fpu">
+      <rect x="276.59" y="153.07" width="229.35000000000002" height="185.99" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round" />
+      <text x="276.07" y="333.7" font-family="Liberation Sans" font-size="28.2" text-anchor="start" fill="#000000">FPU</text>
+    </g>
+    <g id="packed-datapath">
+      <text x="311.45000000000005" y="68.95" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">4x</text>
+      <text x="311.70000000000005" y="93.7" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">FP8</text>
+      <line x1="326.2" y1="97.1" x2="326.2" y2="128.8" stroke="#000000" stroke-width="4" />
+      <polygon points="326.200,154.100 316.700,128.500 326.200,128.500 335.700,128.500" />
+      <line x1="317.4" y1="106.7" x2="335.0" y2="113.89999999999999" stroke="#000000" stroke-width="4" />
+      <text x="360.35" y="68.95" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">4x</text>
+      <text x="360.6" y="93.7" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">FP8</text>
+      <line x1="377" y1="97.1" x2="377.0" y2="127.7" stroke="#000000" stroke-width="4" />
+      <polygon points="377.000,153.000 367.500,127.400 377.000,127.400 386.500,127.400" />
+      <line x1="368.2" y1="106.7" x2="385.8" y2="113.89999999999999" stroke="#000000" stroke-width="4" />
+      <text x="416.35" y="68.95" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">4x</text>
+      <text x="416.6" y="93.7" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">FP8</text>
+      <line x1="435.85" y1="97.1" x2="435.85" y2="128.3" stroke="#000000" stroke-width="4" />
+      <polygon points="435.850,153.600 426.350,128.000 435.850,128.000 445.350,128.000" />
+      <line x1="427.05" y1="106.7" x2="444.65000000000003" y2="113.89999999999999" stroke="#000000" stroke-width="4" />
+      <text x="288.88" y="114.88" font-family="Liberation Sans" font-size="20.5" text-anchor="start" fill="#000000">32</text>
+      <text x="385.88" y="113.88" font-family="Liberation Sans" font-size="20.5" text-anchor="start" fill="#000000">32</text>
+      <text x="448.88" y="119.88" font-family="Liberation Sans" font-size="20.5" text-anchor="start" fill="#000000">32</text>
+      <text x="283.05" y="174.65" font-family="Liberation Sans" font-size="20.25" text-anchor="start" fill="#000000">8</text>
+      <text x="404.75" y="171.75" font-family="Liberation Sans" font-size="20.25" text-anchor="start" fill="#000000">8</text>
+      <text x="468.55" y="192.65" font-family="Liberation Sans" font-size="20.25" text-anchor="start" fill="#000000">8</text>
+      <line x1="346" y1="245" x2="364.8130175558016" y2="270.8678991392272" stroke="#000000" stroke-width="4" />
+      <polygon points="376.400,286.800 358.571,275.037 364.637,270.625 370.702,266.214" />
+      <line x1="359" y1="245" x2="377.8130175558016" y2="270.8678991392272" stroke="#000000" stroke-width="4" />
+      <polygon points="389.400,286.800 371.571,275.037 377.637,270.625 383.702,266.214" />
+      <line x1="372" y1="245" x2="390.8130175558016" y2="270.8678991392272" stroke="#000000" stroke-width="4" />
+      <polygon points="402.400,286.800 384.571,275.037 390.637,270.625 396.702,266.214" />
+      <line x1="385" y1="245" x2="403.8130175558016" y2="270.8678991392272" stroke="#000000" stroke-width="4" />
+      <polygon points="415.400,286.800 397.571,275.037 403.637,270.625 409.702,266.214" />
+      <line x1="407.75" y1="323" x2="407.75" y2="372.7" stroke="#000000" stroke-width="4" />
+      <polygon points="407.750,398.000 398.250,372.400 407.750,372.400 417.250,372.400" />
+      <line x1="398.95" y1="351.9" x2="416.55" y2="359.1" stroke="#000000" stroke-width="4" />
+      <line x1="423.25" y1="323" x2="423.25" y2="372.7" stroke="#000000" stroke-width="4" />
+      <polygon points="423.250,398.000 413.750,372.400 423.250,372.400 432.750,372.400" />
+      <line x1="414.45" y1="351.9" x2="432.05" y2="359.1" stroke="#000000" stroke-width="4" />
+      <line x1="436.7" y1="323" x2="436.7" y2="372.7" stroke="#000000" stroke-width="4" />
+      <polygon points="436.700,398.000 427.200,372.400 436.700,372.400 446.200,372.400" />
+      <line x1="427.9" y1="351.9" x2="445.5" y2="359.1" stroke="#000000" stroke-width="4" />
+      <line x1="451.45" y1="323" x2="451.45" y2="372.7" stroke="#000000" stroke-width="4" />
+      <polygon points="451.450,398.000 441.950,372.400 451.450,372.400 460.950,372.400" />
+      <line x1="442.65" y1="351.9" x2="460.25" y2="359.1" stroke="#000000" stroke-width="4" />
+      <text x="461.37" y="362.33" font-family="Liberation Sans" font-size="20" text-anchor="start" fill="#000000">8</text>
+      <text x="327.7" y="384.9" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">4x FP8</text>
+      <circle cx="370.35" cy="222.88" r="31.7" fill="#B7B7B7" stroke="#000000" stroke-width="2.67" />
+      <circle cx="357.05" cy="222.88" r="31.7" fill="#B7B7B7" stroke="#000000" stroke-width="2.67" />
+      <circle cx="343.73" cy="222.88" r="31.7" fill="#B7B7B7" stroke="#000000" stroke-width="2.67" />
+      <circle cx="330.53" cy="222.88" r="31.7" fill="#B7B7B7" stroke="#000000" stroke-width="2.67" />
+      <text x="330.53" y="233" font-family="Liberation Sans" font-size="29.75" text-anchor="middle" fill="#000000">X</text>
+      <line x1="308.6" y1="154" x2="308.6" y2="184.5" stroke="#000000" stroke-width="3" />
+      <polygon points="308.600,196.200 301.000,176.200 308.600,184.200 316.200,176.200" />
+      <line x1="299.8" y1="158.0" x2="317.40000000000003" y2="165.2" stroke="#000000" stroke-width="4" />
+      <line x1="321.7" y1="154" x2="321.7" y2="184.5" stroke="#000000" stroke-width="3" />
+      <polygon points="321.700,196.200 314.100,176.200 321.700,184.200 329.300,176.200" />
+      <line x1="312.9" y1="158.0" x2="330.5" y2="165.2" stroke="#000000" stroke-width="4" />
+      <line x1="332.6" y1="154" x2="332.6" y2="184.5" stroke="#000000" stroke-width="3" />
+      <polygon points="332.600,196.200 325.000,176.200 332.600,184.200 340.200,176.200" />
+      <line x1="323.8" y1="158.0" x2="341.40000000000003" y2="165.2" stroke="#000000" stroke-width="4" />
+      <line x1="343.5" y1="154" x2="343.5" y2="184.5" stroke="#000000" stroke-width="3" />
+      <polygon points="343.500,196.200 335.900,176.200 343.500,184.200 351.100,176.200" />
+      <line x1="334.7" y1="158.0" x2="352.3" y2="165.2" stroke="#000000" stroke-width="4" />
+      <line x1="362.25" y1="154" x2="362.25" y2="183.9" stroke="#000000" stroke-width="3" />
+      <polygon points="362.250,195.600 354.650,175.600 362.250,183.600 369.850,175.600" />
+      <line x1="353.45" y1="157.4" x2="371.05" y2="164.6" stroke="#000000" stroke-width="4" />
+      <line x1="375.35" y1="154" x2="375.35" y2="183.9" stroke="#000000" stroke-width="3" />
+      <polygon points="375.350,195.600 367.750,175.600 375.350,183.600 382.950,175.600" />
+      <line x1="366.55" y1="157.4" x2="384.15000000000003" y2="164.6" stroke="#000000" stroke-width="4" />
+      <line x1="386.25" y1="154" x2="386.25" y2="183.9" stroke="#000000" stroke-width="3" />
+      <polygon points="386.250,195.600 378.650,175.600 386.250,183.600 393.850,175.600" />
+      <line x1="377.45" y1="157.4" x2="395.05" y2="164.6" stroke="#000000" stroke-width="4" />
+      <line x1="397.2" y1="154" x2="397.2" y2="183.9" stroke="#000000" stroke-width="3" />
+      <polygon points="397.200,195.600 389.600,175.600 397.200,183.600 404.800,175.600" />
+      <line x1="388.4" y1="157.4" x2="406.0" y2="164.6" stroke="#000000" stroke-width="4" />
+      <line x1="419.8" y1="154" x2="419.8" y2="249.7" stroke="#000000" stroke-width="3" />
+      <polygon points="419.800,261.400 412.200,241.400 419.800,249.400 427.400,241.400" />
+      <line x1="411.0" y1="180.20000000000002" x2="428.6" y2="187.4" stroke="#000000" stroke-width="4" />
+      <line x1="432.9" y1="154" x2="432.9" y2="249.7" stroke="#000000" stroke-width="3" />
+      <polygon points="432.900,261.400 425.300,241.400 432.900,249.400 440.500,241.400" />
+      <line x1="424.09999999999997" y1="180.20000000000002" x2="441.7" y2="187.4" stroke="#000000" stroke-width="4" />
+      <line x1="443.8" y1="154" x2="443.8" y2="249.7" stroke="#000000" stroke-width="3" />
+      <polygon points="443.800,261.400 436.200,241.400 443.800,249.400 451.400,241.400" />
+      <line x1="435.0" y1="180.20000000000002" x2="452.6" y2="187.4" stroke="#000000" stroke-width="4" />
+      <line x1="454.7" y1="154" x2="454.7" y2="249.7" stroke="#000000" stroke-width="3" />
+      <polygon points="454.700,261.400 447.100,241.400 454.700,249.400 462.300,241.400" />
+      <line x1="445.9" y1="180.20000000000002" x2="463.5" y2="187.4" stroke="#000000" stroke-width="4" />
+      <circle cx="448" cy="293.91999999999996" r="33.7" fill="#B7B7B7" stroke="#000000" stroke-width="3.23" />
+      <circle cx="436.68" cy="294.37" r="33.7" fill="#B7B7B7" stroke="#000000" stroke-width="3.23" />
+      <circle cx="423.32" cy="294.82" r="33.7" fill="#B7B7B7" stroke="#000000" stroke-width="3.23" />
+      <circle cx="409.5" cy="295.27" r="33.7" fill="#B7B7B7" stroke="#000000" stroke-width="3.23" />
+      <text x="409.5" y="305.95" font-family="Liberation Sans" font-size="33" text-anchor="middle" fill="#000000">+</text>
+    </g>
+  </g>
+  <g id="mixed">
+    <g id="mixed-frame">
+      <rect x="523.58" y="21.6" width="263.77" height="25.699999999999996" fill="#D9D9D9" stroke="#000000" stroke-width="3.18" stroke-linejoin="round" />
+      <rect x="523.58" y="47.3" width="263.77" height="354.5" fill="#FFFFFF" stroke="#000000" stroke-width="3.18" stroke-linejoin="round" />
+      <rect x="523.58" y="401.8" width="263.77" height="30.69999999999999" fill="#D9D9D9" stroke="#000000" stroke-width="3.18" stroke-linejoin="round" />
+      <text x="655.585" y="41.55" font-family="Liberation Sans" font-size="21.1" text-anchor="middle" fill="#000000">(FP8 x FP8 + FP32) no DP</text>
+      <text x="655.465" y="426.1" font-family="Liberation Sans" font-size="25.3" text-anchor="middle" fill="#000000">1 op/cycle</text>
+    </g>
+    <g id="mixed-fpu">
+      <rect x="556.35" y="158.33" width="205.88" height="180.17" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round" />
+      <text x="555.78" y="332.7" font-family="Liberation Sans" font-size="28.2" text-anchor="start" fill="#000000">FPU</text>
+    </g>
+    <g id="mixed-datapath">
+      <text x="574.95" y="91.75" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">FP8</text>
+      <line x1="595.85" y1="101.8" x2="595.85" y2="133.00000000000003" stroke="#000000" stroke-width="4" />
+      <polygon points="595.850,158.300 586.350,132.700 595.850,132.700 605.350,132.700" />
+      <line x1="587.0500000000001" y1="110.4" x2="604.65" y2="117.6" stroke="#000000" stroke-width="4" />
+      <text x="558.75" y="118.88" font-family="Liberation Sans" font-size="20.5" text-anchor="start" fill="#000000">32</text>
+      <text x="626.25" y="91.75" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">FP8</text>
+      <line x1="646.55" y1="101.2" x2="646.55" y2="131.70000000000002" stroke="#000000" stroke-width="4" />
+      <polygon points="646.550,157.000 637.050,131.400 646.550,131.400 656.050,131.400" />
+      <line x1="637.75" y1="110.4" x2="655.3499999999999" y2="117.6" stroke="#000000" stroke-width="4" />
+      <text x="655.95" y="118.88" font-family="Liberation Sans" font-size="20.5" text-anchor="start" fill="#000000">32</text>
+      <text x="683.38" y="91.75" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">FP32</text>
+      <line x1="705.2" y1="101.1" x2="705.2" y2="237.4" stroke="#000000" stroke-width="4" />
+      <polygon points="705.200,262.700 695.700,237.100 705.200,237.100 714.700,237.100" />
+      <line x1="696.4000000000001" y1="110.4" x2="714.0" y2="117.6" stroke="#000000" stroke-width="4" />
+      <text x="718.55" y="123.88" font-family="Liberation Sans" font-size="20.5" text-anchor="start" fill="#000000">32</text>
+      <text x="584.95" y="179.65" font-family="Liberation Sans" font-size="20" text-anchor="start" fill="#000000">8</text>
+      <text x="642.7" y="180.65" font-family="Liberation Sans" font-size="20" text-anchor="start" fill="#000000">8</text>
+      <line x1="695.7" y1="183.4" x2="713.3" y2="190.6" stroke="#000000" stroke-width="4" />
+      <text x="715.45" y="201.73" font-family="Liberation Sans" font-size="20.38" text-anchor="start" fill="#000000">32</text>
+      <line x1="594" y1="248.6" x2="636.64881169274" y2="278.7843090653199" stroke="#000000" stroke-width="4" />
+      <polygon points="657.300,293.400 630.916,286.365 636.404,278.611 641.892,270.857" />
+      <line x1="692.65" y1="324.5" x2="692.65" y2="370.9" stroke="#000000" stroke-width="4" />
+      <polygon points="692.650,396.200 683.150,370.600 692.650,370.600 702.150,370.600" />
+      <line x1="683.85" y1="351.79999999999995" x2="701.4499999999999" y2="359.0" stroke="#000000" stroke-width="4" />
+      <text x="704.75" y="363.98" font-family="Liberation Sans" font-size="20.5" text-anchor="start" fill="#000000">32</text>
+      <text x="626.63" y="387.83" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">FP32</text>
+      <circle cx="639.38" cy="222.23" r="31.7" fill="#B7B7B7" stroke="#000000" stroke-width="2.67" />
+      <circle cx="626.08" cy="222.23" r="31.7" fill="#B7B7B7" stroke="#000000" stroke-width="2.67" />
+      <circle cx="612.75" cy="222.23" r="31.7" fill="#B7B7B7" stroke="#000000" stroke-width="2.67" />
+      <circle cx="599.68" cy="222.23" r="31.7" fill="#B7B7B7" stroke="#000000" stroke-width="2.67" />
+      <text x="599.68" y="232.28" font-family="Liberation Sans" font-size="30.3" text-anchor="middle" fill="#000000">X</text>
+      <line x1="576.7" y1="159" x2="576.7" y2="190.9" stroke="#000000" stroke-width="3" />
+      <polygon points="576.700,202.600 569.100,182.600 576.700,190.600 584.300,182.600" />
+      <line x1="567.9000000000001" y1="163.5" x2="585.5" y2="170.7" stroke="#000000" stroke-width="4" />
+      <line x1="630.2" y1="159" x2="630.2" y2="190.9" stroke="#000000" stroke-width="3" />
+      <polygon points="630.200,202.600 622.600,182.600 630.200,190.600 637.800,182.600" />
+      <line x1="621.4000000000001" y1="163.5" x2="639.0" y2="170.7" stroke="#000000" stroke-width="4" />
+      <circle cx="691.38" cy="293.43" r="33.7" fill="#B7B7B7" stroke="#000000" stroke-width="3.23" />
+      <text x="691.38" y="303.65" font-family="Liberation Sans" font-size="32" text-anchor="middle" fill="#000000">+</text>
+    </g>
+  </g>
+  <g id="dot-product">
+    <g id="dot-product-frame">
+      <rect x="787.35" y="21.6" width="273.35" height="25.699999999999996" fill="#D9D9D9" stroke="#FF0000" stroke-width="3.18" stroke-linejoin="round" />
+      <rect x="787.35" y="47.3" width="273.35" height="354.5" fill="#FFFFFF" stroke="#FF0000" stroke-width="3.18" stroke-linejoin="round" />
+      <rect x="787.35" y="401.8" width="273.35" height="30.69999999999999" fill="#D9D9D9" stroke="#FF0000" stroke-width="3.18" stroke-linejoin="round" />
+      <text x="924.1450000000001" y="41.55" font-family="Liberation Sans" font-size="21.1" text-anchor="middle" fill="#FF0000">(FP8 x FP8 + FP32) with DP</text>
+      <text x="924.0250000000001" y="426.1" font-family="Liberation Sans" font-size="25.3" text-anchor="middle" fill="#000000">4 op/cycle</text>
+    </g>
+    <g id="dot-product-fpu">
+      <rect x="802.71" y="152.2" width="229.33999999999992" height="186.02000000000004" fill="none" stroke="#000000" stroke-width="4" stroke-linejoin="round" />
+      <text x="801.6" y="332.75" font-family="Liberation Sans" font-size="28.2" text-anchor="start" fill="#000000">FPU</text>
+    </g>
+    <g id="dot-product-datapath">
+      <text x="828.35" y="66.85" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">4x</text>
+      <text x="828.6" y="91.75" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">FP8</text>
+      <line x1="852.1" y1="96.5" x2="852.1" y2="127.7" stroke="#000000" stroke-width="4" />
+      <polygon points="852.100,153.000 842.600,127.400 852.100,127.400 861.600,127.400" />
+      <line x1="843.3000000000001" y1="104.9" x2="860.9" y2="112.1" stroke="#000000" stroke-width="4" />
+      <text x="814.95" y="113.97999999999999" font-family="Liberation Sans" font-size="20.5" text-anchor="start" fill="#000000">32</text>
+      <text x="877.25" y="66.85" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">4x</text>
+      <text x="877.5" y="91.75" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">FP8</text>
+      <line x1="903.1" y1="96.5" x2="903.1" y2="126.89999999999999" stroke="#000000" stroke-width="4" />
+      <polygon points="903.100,152.200 893.600,126.600 903.100,126.600 912.600,126.600" />
+      <line x1="894.3000000000001" y1="104.9" x2="911.9" y2="112.1" stroke="#000000" stroke-width="4" />
+      <text x="912.15" y="113.97999999999999" font-family="Liberation Sans" font-size="20.5" text-anchor="start" fill="#000000">32</text>
+      <text x="952.9" y="88.73" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">FP32</text>
+      <line x1="980.25" y1="95.6" x2="980.25" y2="242.20000000000002" stroke="#000000" stroke-width="4" />
+      <polygon points="980.250,267.500 970.750,241.900 980.250,241.900 989.750,241.900" />
+      <line x1="971.45" y1="104.4" x2="989.05" y2="111.6" stroke="#000000" stroke-width="4" />
+      <text x="991.85" y="115.88" font-family="Liberation Sans" font-size="20.5" text-anchor="start" fill="#000000">32</text>
+      <text x="993.98" y="192" font-family="Liberation Sans" font-size="20.85" text-anchor="start" fill="#000000">32</text>
+      <text x="809.45" y="173.7" font-family="Liberation Sans" font-size="20" text-anchor="start" fill="#000000">8</text>
+      <text x="930.63" y="170.3" font-family="Liberation Sans" font-size="20" text-anchor="start" fill="#000000">8</text>
+      <line x1="838" y1="235" x2="850" y2="264" stroke="#000000" stroke-width="3.2" />
+      <line x1="875" y1="235" x2="861" y2="264" stroke="#000000" stroke-width="3.2" />
+      <line x1="884" y1="235" x2="897" y2="264" stroke="#000000" stroke-width="3.2" />
+      <line x1="922" y1="235" x2="911" y2="264" stroke="#000000" stroke-width="3.2" />
+      <line x1="857" y1="281" x2="870" y2="309" stroke="#000000" stroke-width="4" />
+      <line x1="899" y1="281" x2="883" y2="306" stroke="#000000" stroke-width="4" />
+      <line x1="878" y1="314.6" x2="944.0" y2="314.6" stroke="#000000" stroke-width="3" />
+      <polygon points="955.700,314.600 935.700,322.400 943.700,314.600 935.700,306.800" />
+      <line x1="983.65" y1="329" x2="983.65" y2="373.0" stroke="#000000" stroke-width="4" />
+      <polygon points="983.650,398.300 974.150,372.700 983.650,372.700 993.150,372.700" />
+      <line x1="974.85" y1="352.59999999999997" x2="992.4499999999999" y2="359.8" stroke="#000000" stroke-width="4" />
+      <text x="996.75" y="363.98" font-family="Liberation Sans" font-size="20.5" text-anchor="start" fill="#000000">32</text>
+      <text x="912.18" y="388.83" font-family="Liberation Sans" font-size="21.4" text-anchor="start" fill="#000000">FP32</text>
+      <circle cx="905.1" cy="218.1" r="26.9" fill="#B7B7B7" stroke="#000000" stroke-width="2.3" />
+      <circle cx="886.48" cy="218.1" r="26.9" fill="#B7B7B7" stroke="#000000" stroke-width="2.3" />
+      <circle cx="867.85" cy="218.1" r="26.9" fill="#B7B7B7" stroke="#000000" stroke-width="2.3" />
+      <circle cx="849.45" cy="218.1" r="26.9" fill="#B7B7B7" stroke="#000000" stroke-width="2.3" />
+      <text x="849.45" y="227" font-family="Liberation Sans" font-size="25.25" text-anchor="middle" fill="#000000">X</text>
+      <line x1="834.55" y1="153" x2="834.55" y2="183.5" stroke="#000000" stroke-width="3" />
+      <polygon points="834.550,195.200 826.950,175.200 834.550,183.200 842.150,175.200" />
+      <line x1="825.75" y1="157.20000000000002" x2="843.3499999999999" y2="164.4" stroke="#000000" stroke-width="4" />
+      <line x1="847.65" y1="153" x2="847.65" y2="183.5" stroke="#000000" stroke-width="3" />
+      <polygon points="847.650,195.200 840.050,175.200 847.650,183.200 855.250,175.200" />
+      <line x1="838.85" y1="157.20000000000002" x2="856.4499999999999" y2="164.4" stroke="#000000" stroke-width="4" />
+      <line x1="858.55" y1="153" x2="858.55" y2="183.5" stroke="#000000" stroke-width="3" />
+      <polygon points="858.550,195.200 850.950,175.200 858.550,183.200 866.150,175.200" />
+      <line x1="849.75" y1="157.20000000000002" x2="867.3499999999999" y2="164.4" stroke="#000000" stroke-width="4" />
+      <line x1="869.5" y1="153" x2="869.5" y2="183.5" stroke="#000000" stroke-width="3" />
+      <polygon points="869.500,195.200 861.900,175.200 869.500,183.200 877.100,175.200" />
+      <line x1="860.7" y1="157.20000000000002" x2="878.3" y2="164.4" stroke="#000000" stroke-width="4" />
+      <line x1="888.25" y1="153" x2="888.25" y2="183.5" stroke="#000000" stroke-width="3" />
+      <polygon points="888.250,195.200 880.650,175.200 888.250,183.200 895.850,175.200" />
+      <line x1="879.45" y1="157.20000000000002" x2="897.05" y2="164.4" stroke="#000000" stroke-width="4" />
+      <line x1="901.35" y1="153" x2="901.35" y2="183.5" stroke="#000000" stroke-width="3" />
+      <polygon points="901.350,195.200 893.750,175.200 901.350,183.200 908.950,175.200" />
+      <line x1="892.5500000000001" y1="157.20000000000002" x2="910.15" y2="164.4" stroke="#000000" stroke-width="4" />
+      <line x1="912.3" y1="153" x2="912.3" y2="183.5" stroke="#000000" stroke-width="3" />
+      <polygon points="912.300,195.200 904.700,175.200 912.300,183.200 919.900,175.200" />
+      <line x1="903.5" y1="157.20000000000002" x2="921.0999999999999" y2="164.4" stroke="#000000" stroke-width="4" />
+      <line x1="923.2" y1="153" x2="923.2" y2="183.5" stroke="#000000" stroke-width="3" />
+      <polygon points="923.200,195.200 915.600,175.200 923.200,183.200 930.800,175.200" />
+      <line x1="914.4000000000001" y1="157.20000000000002" x2="932.0" y2="164.4" stroke="#000000" stroke-width="4" />
+      <circle cx="855.75" cy="273.48" r="17.38" fill="#B7B7B7" stroke="#FF0000" stroke-width="3.15" />
+      <text x="855.75" y="283.93" font-family="Liberation Sans" font-size="33" text-anchor="middle" fill="#FF0000">+</text>
+      <circle cx="904.98" cy="274.43" r="17.38" fill="#B7B7B7" stroke="#FF0000" stroke-width="3.15" />
+      <text x="904.98" y="284.88" font-family="Liberation Sans" font-size="33" text-anchor="middle" fill="#FF0000">+</text>
+      <circle cx="878.2" cy="314.38" r="17.38" fill="#B7B7B7" stroke="#FF0000" stroke-width="3.15" />
+      <text x="878.2" y="324.83" font-family="Liberation Sans" font-size="33" text-anchor="middle" fill="#FF0000">+</text>
+      <circle cx="983.58" cy="299.28" r="31.63" fill="#B7B7B7" stroke="#000000" stroke-width="3.23" />
+      <text x="983.58" y="309.85" font-family="Liberation Sans" font-size="33" text-anchor="middle" fill="#000000">+</text>
+    </g>
+  </g>
+</svg>

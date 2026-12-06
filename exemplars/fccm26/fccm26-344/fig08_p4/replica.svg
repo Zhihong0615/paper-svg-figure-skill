@@ -1,0 +1,204 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1951" height="683" viewBox="0 0 1951 683" font-family="Liberation Sans" font-size="23.4" text-anchor="middle">
+  <rect x="0" y="0" width="1951" height="683" fill="#FFFFFF" stroke="none" stroke-width="0" />
+  <g id="ethernet-star-network">
+    <rect x="22.66" y="583.55" width="1906.07" height="77.03000000000009" fill="#FFFFFF" stroke="#000000" stroke-width="3.9" />
+    <text x="974.7" y="629" font-weight="normal">Ethernet Star Network</text>
+  </g>
+  <g id="fpga-n" transform="translate(0 0)">
+    <rect x="22.95" y="23.24" width="927.9399999999999" height="509.12" fill="none" stroke="#000000" stroke-width="3.9" />
+    <rect x="33.28" y="35.72" width="425.94000000000005" height="345.08000000000004" fill="#D5E8D4" stroke="none" stroke-width="0" />
+    <rect x="33.28" y="380.8" width="692.0" height="139.34999999999997" fill="#B7C7B4" stroke="none" stroke-width="0" />
+    <text x="385.6" y="62" font-weight="bold">Scheduler</text>
+    <text x="712.4" y="68" font-weight="bold">FPGA n</text>
+    <g id="local-network-n">
+      <rect x="41.53" y="44.67" width="162.37" height="461.25" fill="none" stroke="#000000" stroke-width="3.9" />
+      <text x="123.4" y="68" font-weight="normal">Local Network</text>
+      <g id="task-unit-n-1">
+        <rect x="76.02" y="79.12" width="93.35000000000001" height="86.0" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+        <text x="123.45" y="117" font-weight="normal">Task</text>
+        <text x="123.45" y="146" font-weight="normal">Unit</text>
+      </g>
+      <g id="task-unit-n-2">
+        <rect x="76.02" y="184.02" width="93.35000000000001" height="85.99999999999997" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+        <text x="123.45" y="222" font-weight="normal">Task</text>
+        <text x="123.45" y="251" font-weight="normal">Unit</text>
+      </g>
+      <g id="task-unit-n-3">
+        <rect x="76.02" y="290.55" width="93.35000000000001" height="86.0" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+        <text x="123.45" y="327" font-weight="normal">Task</text>
+        <text x="123.45" y="356" font-weight="normal">Unit</text>
+      </g>
+      <g id="task-unit-n-4">
+        <rect x="76.02" y="397.23" width="93.35000000000001" height="86.0" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+        <text x="123.45" y="435" font-weight="normal">Task</text>
+        <text x="123.45" y="464" font-weight="normal">Unit</text>
+      </g>
+    </g>
+    <g id="compute-lane-n-1">
+      <rect x="323.51" y="91.14" width="112.90000000000003" height="61.780000000000015" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+      <rect x="498.52" y="83.42" width="106.72000000000003" height="77.09999999999998" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+      <text x="380.3" y="117" font-weight="normal">Task</text>
+      <text x="380.3" y="146" font-weight="normal">Queue</text>
+      <text x="552.6" y="117" font-weight="normal">Task</text>
+      <text x="552.6" y="146" font-weight="normal">PE</text>
+      <polygon points="324.200,123.270 307.689,131.549 307.711,114.949" fill="#000000" />
+      <polygon points="170.650,123.070 187.161,114.791 187.139,131.391" fill="#000000" />
+      <polyline points="186.850,123.091 308.000,123.249" fill="none" stroke="#000000" stroke-width="1.94" />
+      <polygon points="498.970,123.170 482.456,131.443 482.484,114.843" fill="#000000" />
+      <polygon points="437.750,123.070 454.264,114.797 454.236,131.397" fill="#000000" />
+      <polyline points="453.950,123.096 482.770,123.144" fill="none" stroke="#000000" stroke-width="1.94" />
+      <polygon points="805.500,122.570 789.000,130.870 789.000,114.270" fill="#000000" />
+      <polygon points="606.480,122.570 622.980,114.270 622.980,130.870" fill="#000000" />
+      <polyline points="622.680,122.570 789.300,122.570" fill="none" stroke="#000000" stroke-width="1.94" />
+    </g>
+    <g id="compute-lane-n-2">
+      <rect x="323.51" y="196.76" width="112.90000000000003" height="61.77999999999997" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+      <rect x="499.12" y="188.78" width="106.72000000000003" height="77.1" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+      <text x="380.3" y="222" font-weight="normal">Task</text>
+      <text x="380.3" y="251" font-weight="normal">Queue</text>
+      <text x="552.6" y="222" font-weight="normal">Task</text>
+      <text x="552.6" y="251" font-weight="normal">PE</text>
+      <polygon points="324.200,228.370 307.689,236.649 307.711,220.049" fill="#000000" />
+      <polygon points="170.650,228.170 187.161,219.891 187.139,236.491" fill="#000000" />
+      <polyline points="186.850,228.191 308.000,228.349" fill="none" stroke="#000000" stroke-width="1.94" />
+      <polygon points="499.570,228.270 483.057,236.543 483.083,219.943" fill="#000000" />
+      <polygon points="437.750,228.170 454.263,219.897 454.237,236.497" fill="#000000" />
+      <polyline points="453.950,228.196 483.370,228.244" fill="none" stroke="#000000" stroke-width="1.94" />
+      <polygon points="805.500,228.370 788.971,236.612 789.029,220.012" fill="#000000" />
+      <polygon points="607.080,227.670 623.609,219.428 623.551,236.028" fill="#000000" />
+      <polyline points="623.280,227.727 789.300,228.313" fill="none" stroke="#000000" stroke-width="1.94" />
+    </g>
+    <g id="scheduler-server-n">
+      <rect x="321.49" y="290.95" width="116.92000000000002" height="85.87" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+      <text x="380.5" y="327" font-weight="normal">Scheduler</text>
+      <text x="380.5" y="356" font-weight="normal">Server</text>
+      <polygon points="322.100,334.880 305.577,343.133 305.624,326.533" fill="#000000" />
+      <polygon points="170.650,334.450 187.173,326.197 187.126,342.797" fill="#000000" />
+      <polyline points="186.850,334.496 305.900,334.834" fill="none" stroke="#000000" stroke-width="1.94" />
+      <polygon points="807.100,314.090 790.586,322.363 790.614,305.763" fill="#000000" />
+      <polygon points="439.840,313.490 456.354,305.217 456.326,321.817" fill="#000000" />
+      <polyline points="456.040,313.516 790.900,314.064" fill="none" stroke="#000000" stroke-width="1.94" />
+    </g>
+    <g id="memory-n">
+      <rect x="805.98" y="55.98" width="117.03999999999996" height="444.90999999999997" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+      <text x="863.5" y="273" font-weight="normal">Memory</text>
+      <text x="863.5" y="302" font-weight="normal">Hierarchy</text>
+    </g>
+    <g id="remote-task-server-n">
+      <polygon points="480.200,400.100 466.836,373.008 493.935,373.194" fill="#B75350" />
+      <polyline points="438.900,334.750 480.640,336.020 480.383,373.401" fill="none" stroke="#B75350" stroke-width="5.85" />
+      <text x="526" y="349" font-weight="normal">Steal /</text>
+      <text x="526" y="378" font-weight="normal">Serve</text>
+      <polygon points="171.130,418.300 198.130,404.750 198.130,431.850" fill="#6C8EBE" />
+      <polyline points="459.600,418.300 197.830,418.300" fill="none" stroke="#6C8EBE" stroke-width="5.85" />
+      <polygon points="460.450,441.170 433.450,454.720 433.450,427.620" fill="#D6B555" />
+      <polyline points="170.900,441.170 433.750,441.170" fill="none" stroke="#D6B555" stroke-width="5.85" />
+      <polygon points="460.490,476.270 433.490,489.820 433.490,462.720" fill="#82B266" />
+      <polyline points="390.420,584.500 390.420,476.270 433.790,476.270" fill="none" stroke="#82B266" stroke-width="5.85" />
+      <polygon points="702.160,584.480 688.610,557.480 715.710,557.480" fill="#9573A5" />
+      <polyline points="645.400,476.270 702.160,476.270 702.160,557.780" fill="none" stroke="#9573A5" stroke-width="5.85" />
+      <rect x="459.69" y="398.61" width="185.66000000000003" height="102.21999999999997" fill="#FFFFFF" stroke="#000000" stroke-width="3.9" />
+      <text x="553.1" y="444" font-weight="bold">Remote Task</text>
+      <text x="553.1" y="473" font-weight="bold">Server</text>
+    </g>
+  </g>
+  <g id="fpga-m" transform="translate(977.85 -1)">
+    <rect x="22.95" y="23.24" width="927.9399999999999" height="509.12" fill="none" stroke="#000000" stroke-width="3.9" />
+    <rect x="33.28" y="35.72" width="425.94000000000005" height="345.08000000000004" fill="#D5E8D4" stroke="none" stroke-width="0" />
+    <rect x="33.28" y="380.8" width="692.0" height="139.34999999999997" fill="#B7C7B4" stroke="none" stroke-width="0" />
+    <text x="385.6" y="63" font-weight="bold">Scheduler</text>
+    <text x="713.1999999999999" y="67" font-weight="bold">FPGA m</text>
+    <g id="local-network-m">
+      <rect x="41.53" y="44.67" width="162.37" height="461.25" fill="none" stroke="#000000" stroke-width="3.9" />
+      <text x="123.4" y="69" font-weight="normal">Local Network</text>
+      <g id="task-unit-m-1">
+        <rect x="76.02" y="79.12" width="93.35000000000001" height="86.0" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+        <text x="123.45" y="116" font-weight="normal">Task</text>
+        <text x="123.45" y="145" font-weight="normal">Unit</text>
+      </g>
+      <g id="task-unit-m-2">
+        <rect x="76.02" y="184.02" width="93.35000000000001" height="85.99999999999997" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+        <text x="123.45" y="221" font-weight="normal">Task</text>
+        <text x="123.45" y="250" font-weight="normal">Unit</text>
+      </g>
+      <g id="task-unit-m-3">
+        <rect x="76.02" y="290.55" width="93.35000000000001" height="86.0" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+        <text x="123.45" y="326" font-weight="normal">Task</text>
+        <text x="123.45" y="355" font-weight="normal">Unit</text>
+      </g>
+      <g id="task-unit-m-4">
+        <rect x="76.02" y="397.23" width="93.35000000000001" height="86.0" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+        <text x="123.45" y="434" font-weight="normal">Task</text>
+        <text x="123.45" y="463" font-weight="normal">Unit</text>
+      </g>
+    </g>
+    <g id="compute-lane-m-1">
+      <rect x="323.51" y="91.14" width="112.90000000000003" height="61.780000000000015" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+      <rect x="498.52" y="83.42" width="106.72000000000003" height="77.09999999999998" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+      <text x="380.3" y="116" font-weight="normal">Task</text>
+      <text x="380.3" y="145" font-weight="normal">Queue</text>
+      <text x="552.6" y="116" font-weight="normal">Task</text>
+      <text x="552.6" y="145" font-weight="normal">PE</text>
+      <polygon points="324.200,123.270 307.689,131.549 307.711,114.949" fill="#000000" />
+      <polygon points="170.650,123.070 187.161,114.791 187.139,131.391" fill="#000000" />
+      <polyline points="186.850,123.091 308.000,123.249" fill="none" stroke="#000000" stroke-width="1.94" />
+      <polygon points="498.970,123.170 482.456,131.443 482.484,114.843" fill="#000000" />
+      <polygon points="437.750,123.070 454.264,114.797 454.236,131.397" fill="#000000" />
+      <polyline points="453.950,123.096 482.770,123.144" fill="none" stroke="#000000" stroke-width="1.94" />
+      <polygon points="805.500,122.570 789.000,130.870 789.000,114.270" fill="#000000" />
+      <polygon points="606.480,122.570 622.980,114.270 622.980,130.870" fill="#000000" />
+      <polyline points="622.680,122.570 789.300,122.570" fill="none" stroke="#000000" stroke-width="1.94" />
+    </g>
+    <g id="compute-lane-m-2">
+      <rect x="323.51" y="196.76" width="112.90000000000003" height="61.77999999999997" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+      <rect x="499.12" y="188.78" width="106.72000000000003" height="77.1" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+      <text x="380.3" y="221" font-weight="normal">Task</text>
+      <text x="380.3" y="250" font-weight="normal">Queue</text>
+      <text x="552.6" y="221" font-weight="normal">Task</text>
+      <text x="552.6" y="250" font-weight="normal">PE</text>
+      <polygon points="324.200,228.370 307.689,236.649 307.711,220.049" fill="#000000" />
+      <polygon points="170.650,228.170 187.161,219.891 187.139,236.491" fill="#000000" />
+      <polyline points="186.850,228.191 308.000,228.349" fill="none" stroke="#000000" stroke-width="1.94" />
+      <polygon points="499.570,228.270 483.057,236.543 483.083,219.943" fill="#000000" />
+      <polygon points="437.750,228.170 454.263,219.897 454.237,236.497" fill="#000000" />
+      <polyline points="453.950,228.196 483.370,228.244" fill="none" stroke="#000000" stroke-width="1.94" />
+      <polygon points="805.500,228.370 788.971,236.612 789.029,220.012" fill="#000000" />
+      <polygon points="607.080,227.670 623.609,219.428 623.551,236.028" fill="#000000" />
+      <polyline points="623.280,227.727 789.300,228.313" fill="none" stroke="#000000" stroke-width="1.94" />
+    </g>
+    <g id="scheduler-server-m">
+      <rect x="321.49" y="290.95" width="116.92000000000002" height="85.87" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+      <text x="380.5" y="328" font-weight="normal">Scheduler</text>
+      <text x="380.5" y="357" font-weight="normal">Server</text>
+      <polygon points="322.100,334.880 305.577,343.133 305.624,326.533" fill="#000000" />
+      <polygon points="170.650,334.450 187.173,326.197 187.126,342.797" fill="#000000" />
+      <polyline points="186.850,334.496 305.900,334.834" fill="none" stroke="#000000" stroke-width="1.94" />
+      <polygon points="807.100,314.090 790.586,322.363 790.614,305.763" fill="#000000" />
+      <polygon points="439.840,313.490 456.354,305.217 456.326,321.817" fill="#000000" />
+      <polyline points="456.040,313.516 790.900,314.064" fill="none" stroke="#000000" stroke-width="1.94" />
+    </g>
+    <g id="memory-m">
+      <rect x="805.98" y="55.98" width="117.03999999999996" height="444.90999999999997" fill="#FFFFFF" stroke="#000000" stroke-width="2.9" />
+      <text x="863.5" y="272" font-weight="normal">Memory</text>
+      <text x="863.5" y="301" font-weight="normal">Hierarchy</text>
+    </g>
+    <g id="remote-task-server-m">
+      <polygon points="480.200,400.100 466.836,373.008 493.935,373.194" fill="#B75350" />
+      <polyline points="438.900,334.750 480.640,336.020 480.383,373.401" fill="none" stroke="#B75350" stroke-width="5.85" />
+      <text x="526" y="350" font-weight="normal">Steal /</text>
+      <text x="526" y="379" font-weight="normal">Serve</text>
+      <polygon points="171.130,418.300 198.130,404.750 198.130,431.850" fill="#6C8EBE" />
+      <polyline points="459.600,418.300 197.830,418.300" fill="none" stroke="#6C8EBE" stroke-width="5.85" />
+      <polygon points="460.450,441.170 433.450,454.720 433.450,427.620" fill="#D6B555" />
+      <polyline points="170.900,441.170 433.750,441.170" fill="none" stroke="#D6B555" stroke-width="5.85" />
+      <polygon points="460.490,476.270 433.490,489.820 433.490,462.720" fill="#82B266" />
+      <polyline points="390.420,584.500 390.420,476.270 433.790,476.270" fill="none" stroke="#82B266" stroke-width="5.85" />
+      <polygon points="702.160,584.480 688.610,557.480 715.710,557.480" fill="#9573A5" />
+      <polyline points="645.400,476.270 702.160,476.270 702.160,557.780" fill="none" stroke="#9573A5" stroke-width="5.85" />
+      <rect x="459.69" y="398.61" width="185.66000000000003" height="102.21999999999997" fill="#FFFFFF" stroke="#000000" stroke-width="3.9" />
+      <text x="551.6" y="443" font-weight="bold">Remote Task</text>
+      <text x="551.6" y="472" font-weight="bold">Server</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1081" height="858" viewBox="0 0 1081 858">
+  <rect width="1081" height="858" fill="#FFFFFF" />
+  <g id="preceding-page-text">
+    <g clip-path="url(#page-crop)">
+      <text transform="translate(255 19.6) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="40" fill="#000000">y</text>
+      <text transform="translate(297 19.6) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="40" fill="#000000">p</text>
+      <text transform="translate(773 19.6) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="40" fill="#000000">y</text>
+    </g>
+    <text transform="translate(19.75 69.07) scale(1.009 1) rotate(0)" font-family="Nimbus Roman" font-size="41.6" fill="#000000">protocol.</text>
+  </g>
+  <defs>
+    <clipPath id="page-crop">
+      <rect x="0" y="20" width="1081" height="9" />
+    </clipPath>
+  </defs>
+  <g id="mechanism-legend">
+    <circle cx="390.65" cy="140.65" r="13.15" fill="#E45756" />
+    <text transform="translate(433.25 152.13) scale(1.003 1) rotate(0)" font-family="Nimbus Roman" font-size="33.2" fill="#000000">process swap</text>
+    <rect x="673.2" y="127.5" width="26.3" height="26.3" fill="#00A6A6" />
+    <text transform="translate(728.45 152.13) scale(0.9985 1) rotate(0)" font-family="Nimbus Roman" font-size="33.2" fill="#000000">library swap</text>
+  </g>
+  <g id="per-design">
+    <text transform="translate(217.53 224.04) scale(0.9966 1) rotate(0)" font-family="Nimbus Roman" font-size="35.37" fill="#000000">(a) per design</text>
+    <text transform="translate(51.02 613.96) scale(0.9721 1) rotate(-90)" font-family="Liberation Serif" font-size="35.04" fill="#000000">swap latency (ms)</text>
+    <g id="design-axes">
+      <path d="M217.53 249.15 V722.8 h349.1" fill="none" stroke="#000000" stroke-width="2.15" />
+      <line x1="208.73" y1="705.2578492849458" x2="217.53" y2="705.2578492849458" stroke="#000000" stroke-width="1.8" />
+      <line x1="208.73" y1="663.1659889216095" x2="217.53" y2="663.1659889216095" stroke="#000000" stroke-width="1.8" />
+      <line x1="208.73" y1="630.5170055391952" x2="217.53" y2="630.5170055391952" stroke="#000000" stroke-width="1.8" />
+      <line x1="208.73" y1="603.8408437457505" x2="217.53" y2="603.8408437457505" stroke="#000000" stroke-width="1.8" />
+      <line x1="208.73" y1="581.286470319197" x2="217.53" y2="581.286470319197" stroke="#000000" stroke-width="1.8" />
+      <line x1="208.73" y1="561.7489833824142" x2="217.53" y2="561.7489833824142" stroke="#000000" stroke-width="1.8" />
+      <line x1="208.73" y1="544.5156985698915" x2="217.53" y2="544.5156985698915" stroke="#000000" stroke-width="1.8" />
+      <line x1="204.33" y1="529.1" x2="217.53" y2="529.1" stroke="#000000" stroke-width="2.15" />
+      <line x1="208.73" y1="427.68299446080476" x2="217.53" y2="427.68299446080476" stroke="#000000" stroke-width="1.8" />
+      <line x1="208.73" y1="368.35784928494576" x2="217.53" y2="368.35784928494576" stroke="#000000" stroke-width="1.8" />
+      <line x1="208.73" y1="326.2659889216095" x2="217.53" y2="326.2659889216095" stroke="#000000" stroke-width="1.8" />
+      <line x1="208.73" y1="293.61700553919525" x2="217.53" y2="293.61700553919525" stroke="#000000" stroke-width="1.8" />
+      <line x1="208.73" y1="266.9408437457505" x2="217.53" y2="266.9408437457505" stroke="#000000" stroke-width="1.8" />
+      <text transform="translate(93 281) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="34.9" fill="#000000">6</text>
+      <text transform="translate(117.62 280.81) scale(0.996 1) rotate(0)" font-family="Liberation Serif" font-size="34.5" fill="#000000">×</text>
+      <text transform="translate(144.31 280.85) scale(1.0015 1) rotate(0)" font-family="Liberation Serif" font-size="35.1" fill="#000000">10</text>
+      <text transform="translate(180.31 265.85) scale(0.963 1) rotate(0)" font-family="Nimbus Roman" font-size="24.2" fill="#000000">0</text>
+      <text transform="translate(93 340) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="34.9" fill="#000000">4</text>
+      <text transform="translate(117.62 339.81) scale(0.996 1) rotate(0)" font-family="Liberation Serif" font-size="34.5" fill="#000000">×</text>
+      <text transform="translate(144.31 339.85) scale(1.0015 1) rotate(0)" font-family="Liberation Serif" font-size="35.1" fill="#000000">10</text>
+      <text transform="translate(180.31 324.85) scale(0.963 1) rotate(0)" font-family="Nimbus Roman" font-size="24.2" fill="#000000">0</text>
+      <text transform="translate(93 382) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="34.9" fill="#000000">3</text>
+      <text transform="translate(117.62 381.81) scale(0.996 1) rotate(0)" font-family="Liberation Serif" font-size="34.5" fill="#000000">×</text>
+      <text transform="translate(144.31 381.85) scale(1.0015 1) rotate(0)" font-family="Liberation Serif" font-size="35.1" fill="#000000">10</text>
+      <text transform="translate(180.31 366.85) scale(0.963 1) rotate(0)" font-family="Nimbus Roman" font-size="24.2" fill="#000000">0</text>
+      <text transform="translate(93 441) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="34.9" fill="#000000">2</text>
+      <text transform="translate(117.62 440.81) scale(0.996 1) rotate(0)" font-family="Liberation Serif" font-size="34.5" fill="#000000">×</text>
+      <text transform="translate(144.31 440.85) scale(1.0015 1) rotate(0)" font-family="Liberation Serif" font-size="35.1" fill="#000000">10</text>
+      <text transform="translate(180.31 425.85) scale(0.963 1) rotate(0)" font-family="Nimbus Roman" font-size="24.2" fill="#000000">0</text>
+      <text transform="translate(75.8 617) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="34.9" fill="#000000">6</text>
+      <text transform="translate(100.17 616.81) scale(0.996 1) rotate(0)" font-family="Liberation Serif" font-size="34.5" fill="#000000">×</text>
+      <text transform="translate(127.11 617) scale(0.9935 1) rotate(0)" font-family="Nimbus Roman" font-size="34.92" fill="#000000">10</text>
+      <text transform="translate(163.05 602.8) scale(0.9785 1) rotate(0)" font-family="Liberation Serif" font-size="24.2" fill="#000000">−1</text>
+      <text transform="translate(75.8 676) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="34.9" fill="#000000">4</text>
+      <text transform="translate(100.17 675.81) scale(0.996 1) rotate(0)" font-family="Liberation Serif" font-size="34.5" fill="#000000">×</text>
+      <text transform="translate(127.11 676) scale(0.9935 1) rotate(0)" font-family="Nimbus Roman" font-size="34.92" fill="#000000">10</text>
+      <text transform="translate(163.05 661.8) scale(0.9785 1) rotate(0)" font-family="Liberation Serif" font-size="24.2" fill="#000000">−1</text>
+      <text transform="translate(75.8 718) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="34.9" fill="#000000">3</text>
+      <text transform="translate(100.17 717.81) scale(0.996 1) rotate(0)" font-family="Liberation Serif" font-size="34.5" fill="#000000">×</text>
+      <text transform="translate(127.11 718) scale(0.9935 1) rotate(0)" font-family="Nimbus Roman" font-size="34.92" fill="#000000">10</text>
+      <text transform="translate(163.05 703.8) scale(0.9785 1) rotate(0)" font-family="Liberation Serif" font-size="24.2" fill="#000000">−1</text>
+      <text transform="translate(145.77 540.75) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="30" fill="#000000">10</text>
+      <text transform="translate(176.83 528.01) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="21.2" fill="#000000">0</text>
+      <line x1="248.7" y1="722.8" x2="248.7" y2="735.9" stroke="#000000" stroke-width="2.15" />
+      <line x1="343.98" y1="722.8" x2="343.98" y2="735.9" stroke="#000000" stroke-width="2.15" />
+      <line x1="439.26" y1="722.8" x2="439.26" y2="735.9" stroke="#000000" stroke-width="2.15" />
+      <line x1="534.54" y1="722.8" x2="534.54" y2="735.9" stroke="#000000" stroke-width="2.15" />
+    </g>
+    <g id="design-axi">
+      <text transform="translate(217.83 783.08) scale(1 1) rotate(-30)" font-family="Nimbus Roman" font-size="26.3" fill="#000000">axi</text>
+      <circle cx="233.45" cy="271.64906099769763" r="13.15" fill="#E45756" />
+      <rect x="250.74999999999997" y="686.603982619721" width="26.3" height="26.3" fill="#00A6A6" />
+    </g>
+    <g id="design-stream">
+      <text transform="translate(280.65 802.03) scale(1 1) rotate(-30)" font-family="Nimbus Roman" font-size="26.3" fill="#000000">stream</text>
+      <circle cx="328.73" cy="274.4457611239377" r="13.15" fill="#E45756" />
+      <rect x="346.03000000000003" y="687.3102453472336" width="26.3" height="26.3" fill="#00A6A6" />
+    </g>
+    <g id="design-switch">
+      <text transform="translate(377.13 801.55) scale(1 1) rotate(-30)" font-family="Liberation Serif" font-size="26.3" fill="#000000">switch</text>
+      <circle cx="424.01" cy="274.8313049858975" r="13.15" fill="#E45756" />
+      <rect x="441.31" y="688.2572636110004" width="26.3" height="26.3" fill="#00A6A6" />
+    </g>
+    <g id="design-dual-dma">
+      <text transform="translate(447.5 815.6) scale(1 1) rotate(-30)" font-family="Nimbus Roman" font-size="26.3" fill="#000000">dual dma</text>
+      <circle cx="519.29" cy="274.96004569895774" r="13.15" fill="#E45756" />
+      <rect x="536.59" y="686.8390249368584" width="26.3" height="26.3" fill="#00A6A6" />
+    </g>
+  </g>
+  <g id="pooled-cdf">
+    <text transform="translate(711.41 222.21) scale(0.9768 1) rotate(0)" font-family="Nimbus Roman" font-size="35.97" fill="#000000">(b) pooled, 18×</text>
+    <text transform="translate(619.79 520.46) scale(1.01 1) rotate(-90)" font-family="Liberation Serif" font-size="34.96" fill="#000000">CDF</text>
+    <text transform="translate(734.79 830.12) scale(1.0122 1) rotate(0)" font-family="Liberation Serif" font-size="34.64" fill="#000000">swap wall-clock (ms)</text>
+    <g id="process-distribution">
+      <path d="M855.3 723 C858.1 718 858.9 609 861.1 491 C863 393 863.6 282 867.8 266.9 Q870 259.3 891 259.3 H914.3" fill="none" stroke="#E45756" stroke-width="6.1" />
+      <circle cx="861.1795226486994" cy="490.94999999999993" r="10.9" fill="#E45756" />
+      <text transform="translate(887.41 451.9) scale(1.014 1) rotate(0)" font-family="Nimbus Roman" font-size="28.15" fill="#E45756">5.70 ms</text>
+    </g>
+    <g id="library-distribution">
+      <path d="M727.7 723 C729.2 714 729.5 603 731.1 491 C732.5 408 731.9 321 736.6 294 C741.4 263.2 746 262.6 757.3 262.2 L1025.9 261.7 Q1028.7 261.8 1030.5 259.8 L1043.6 259.3 Q1044.1 259.3 1044.1 256.8" fill="none" stroke="#00A6A6" stroke-width="6.1" />
+      <rect x="720.1611182955467" y="480.04999999999995" width="21.8" height="21.8" fill="#00A6A6" />
+      <text transform="translate(756.91 451.9) scale(1.014 1) rotate(0)" font-family="Nimbus Roman" font-size="28.15" fill="#00A6A6">0.31 ms</text>
+    </g>
+    <g id="cdf-axes">
+      <path d="M711.71 249.15 V722.8 h349.1" fill="none" stroke="#000000" stroke-width="2.15" />
+      <line x1="698.51" y1="722.8" x2="711.71" y2="722.8" stroke="#000000" stroke-width="2.15" />
+      <text transform="translate(645.2 732.77) scale(1.003 1) rotate(0)" font-family="Liberation Serif" font-size="30.3" fill="#000000">0.0</text>
+      <line x1="698.51" y1="630.06" x2="711.71" y2="630.06" stroke="#000000" stroke-width="2.15" />
+      <text transform="translate(645.2 640.97) scale(1.003 1) rotate(0)" font-family="Nimbus Roman" font-size="30.3" fill="#000000">0.2</text>
+      <line x1="698.51" y1="537.3199999999999" x2="711.71" y2="537.3199999999999" stroke="#000000" stroke-width="2.15" />
+      <text transform="translate(645.2 547.53) scale(1.003 1) rotate(0)" font-family="Liberation Serif" font-size="30.3" fill="#000000">0.4</text>
+      <line x1="698.51" y1="444.58" x2="711.71" y2="444.58" stroke="#000000" stroke-width="2.15" />
+      <text transform="translate(645.2 454.91) scale(1.003 1) rotate(0)" font-family="Nimbus Roman" font-size="30.3" fill="#000000">0.6</text>
+      <line x1="698.51" y1="351.84" x2="711.71" y2="351.84" stroke="#000000" stroke-width="2.15" />
+      <text transform="translate(645.2 362.9) scale(1.003 1) rotate(0)" font-family="Nimbus Roman" font-size="30.3" fill="#000000">0.8</text>
+      <line x1="698.51" y1="259.09999999999997" x2="711.71" y2="259.09999999999997" stroke="#000000" stroke-width="2.15" />
+      <text transform="translate(645.2 269.89) scale(1.003 1) rotate(0)" font-family="Nimbus Roman" font-size="30.3" fill="#000000">1.0</text>
+      <line x1="729.5957771106532" y1="722.8" x2="729.5957771106532" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="742.4519731076473" y1="722.8" x2="742.4519731076473" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="752.4240134461763" y1="722.8" x2="752.4240134461763" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="760.5717636644769" y1="722.8" x2="760.5717636644769" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="767.460588317467" y1="722.8" x2="767.460588317467" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="773.4279596614709" y1="722.8" x2="773.4279596614709" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="778.6915542213065" y1="722.8" x2="778.6915542213065" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="783.4" y1="722.8" x2="783.4" y2="735.9" stroke="#000000" stroke-width="2.15" />
+      <line x1="814.3759865538236" y1="722.8" x2="814.3759865538236" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="832.4957771106532" y1="722.8" x2="832.4957771106532" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="845.3519731076473" y1="722.8" x2="845.3519731076473" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="855.3240134461763" y1="722.8" x2="855.3240134461763" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="863.471763664477" y1="722.8" x2="863.471763664477" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="870.360588317467" y1="722.8" x2="870.360588317467" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="876.3279596614709" y1="722.8" x2="876.3279596614709" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="881.5915542213065" y1="722.8" x2="881.5915542213065" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="886.3" y1="722.8" x2="886.3" y2="735.9" stroke="#000000" stroke-width="2.15" />
+      <line x1="917.2759865538237" y1="722.8" x2="917.2759865538237" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="935.3957771106533" y1="722.8" x2="935.3957771106533" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="948.2519731076474" y1="722.8" x2="948.2519731076474" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="958.2240134461763" y1="722.8" x2="958.2240134461763" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="966.3717636644769" y1="722.8" x2="966.3717636644769" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="973.260588317467" y1="722.8" x2="973.260588317467" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="979.227959661471" y1="722.8" x2="979.227959661471" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="984.4915542213065" y1="722.8" x2="984.4915542213065" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="989.2" y1="722.8" x2="989.2" y2="735.9" stroke="#000000" stroke-width="2.15" />
+      <line x1="1020.1759865538237" y1="722.8" x2="1020.1759865538237" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="1038.2957771106533" y1="722.8" x2="1038.2957771106533" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <line x1="1051.1519731076473" y1="722.8" x2="1051.1519731076473" y2="731.5" stroke="#000000" stroke-width="1.8" />
+      <text transform="translate(761.9499999999999 777.75) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="30" fill="#000000">10</text>
+      <text transform="translate(792.6999999999999 765.75) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="21.1" fill="#000000">0</text>
+      <text transform="translate(864.8499999999999 777.75) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="30" fill="#000000">10</text>
+      <text transform="translate(895.5999999999999 765.75) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="21.1" fill="#000000">1</text>
+      <text transform="translate(967.75 777.75) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="30" fill="#000000">10</text>
+      <text transform="translate(998.5 765.75) scale(1 1) rotate(0)" font-family="Nimbus Roman" font-size="21.1" fill="#000000">2</text>
+    </g>
+  </g>
+</svg>

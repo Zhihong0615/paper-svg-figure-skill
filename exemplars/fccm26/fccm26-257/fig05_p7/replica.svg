@@ -1,0 +1,408 @@
+<svg font-family="Liberation Sans" text-anchor="middle" xmlns="http://www.w3.org/2000/svg" width="1529" height="760" viewBox="0 0 1529 760">
+  <title>Compute Flow of the ImageHD On-Device Continual Learning Accelerator</title>
+  <defs>
+    <linearGradient id="dpe-fill" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a6b5de" />
+      <stop offset="100%" stop-color="#8aa0d7" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1529" height="760" rx="0" fill="#ffffff" stroke="none" stroke-width="2.2" />
+  <rect x="21.9" y="21.9" width="1485.1" height="715.7" rx="9" fill="#dceaf7" stroke="#042333" stroke-width="3.3" />
+  <g id="residual-feature-extractor">
+    <rect x="49.1" y="41.9" width="1368.1" height="313.9" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+    <text x="94.6" y="72" font-size="22.1">Repeat</text>
+    <text x="73.3" y="98" font-size="25" font-family="Liberation Serif">×</text>
+    <text x="92.3" y="98" font-size="22" font-family="Liberation Serif" font-style="italic">L</text>
+    <polyline points="152.400,154.700 152.400,55.200 1388.900,55.200 1388.900,211.400" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="1388.900,223.600 1382.300,210.400 1395.500,210.400" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <text x="739.35" y="81.1" font-size="22.1">Residual Connection</text>
+    <g id="input-tile">
+      <polygon points="57.700,258.700 82.550,258.700 98.300,243.800 73.450,243.800" fill="#b9daa3" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="82.550,258.700 107.400,258.700 123.150,243.800 98.300,243.800" fill="#ecc3dd" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="107.400,258.700 132.250,258.700 148.000,243.800 123.150,243.800" fill="#afcfeb" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="132.250,258.700 157.100,258.700 172.850,243.800 148.000,243.800" fill="#ffdf84" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="157.100,258.700 172.850,243.800 172.850,265.750 157.100,280.650" fill="#cdad52" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="157.100,280.650 172.850,265.750 172.850,287.700 157.100,302.600" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="157.100,302.600 172.850,287.700 172.850,309.650 157.100,324.550" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="73.450,243.800 98.300,243.800 114.050,228.900 89.200,228.900" fill="#b9daa3" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="98.300,243.800 123.150,243.800 138.900,228.900 114.050,228.900" fill="#ecc3dd" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="123.150,243.800 148.000,243.800 163.750,228.900 138.900,228.900" fill="#afcfeb" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="148.000,243.800 172.850,243.800 188.600,228.900 163.750,228.900" fill="#ffdf84" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="172.850,243.800 188.600,228.900 188.600,250.850 172.850,265.750" fill="#cdad52" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="172.850,265.750 188.600,250.850 188.600,272.800 172.850,287.700" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="172.850,287.700 188.600,272.800 188.600,294.750 172.850,309.650" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="89.200,228.900 114.050,228.900 129.800,214.000 104.950,214.000" fill="#b9daa3" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="114.050,228.900 138.900,228.900 154.650,214.000 129.800,214.000" fill="#ecc3dd" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="138.900,228.900 163.750,228.900 179.500,214.000 154.650,214.000" fill="#afcfeb" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="163.750,228.900 188.600,228.900 204.350,214.000 179.500,214.000" fill="#ffdf84" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="188.600,228.900 204.350,214.000 204.350,235.950 188.600,250.850" fill="#cdad52" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="188.600,250.850 204.350,235.950 204.350,257.900 188.600,272.800" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="188.600,272.800 204.350,257.900 204.350,279.850 188.600,294.750" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="104.950,214.000 129.800,214.000 145.550,199.100 120.700,199.100" fill="#b9daa3" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="129.800,214.000 154.650,214.000 170.400,199.100 145.550,199.100" fill="#ecc3dd" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="154.650,214.000 179.500,214.000 195.250,199.100 170.400,199.100" fill="#afcfeb" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="179.500,214.000 204.350,214.000 220.100,199.100 195.250,199.100" fill="#ffdf84" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="204.350,214.000 220.100,199.100 220.100,221.050 204.350,235.950" fill="#cdad52" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="204.350,235.950 220.100,221.050 220.100,243.000 204.350,257.900" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="204.350,257.900 220.100,243.000 220.100,264.950 204.350,279.850" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <rect x="57.7" y="258.7" width="24.85" height="21.95" rx="0" fill="#a9d18e" stroke="#172c51" stroke-width="2.2" />
+      <rect x="57.7" y="280.65" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="57.7" y="302.59999999999997" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="82.55000000000001" y="258.7" width="24.85" height="21.95" rx="0" fill="#e8b4d4" stroke="#172c51" stroke-width="2.2" />
+      <rect x="82.55000000000001" y="280.65" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="82.55000000000001" y="302.59999999999997" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="107.4" y="258.7" width="24.85" height="21.95" rx="0" fill="#9dc3e6" stroke="#172c51" stroke-width="2.2" />
+      <rect x="107.4" y="280.65" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="107.4" y="302.59999999999997" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="132.25" y="258.7" width="24.85" height="21.95" rx="0" fill="#ffd966" stroke="#172c51" stroke-width="2.2" />
+      <rect x="132.25" y="280.65" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="132.25" y="302.59999999999997" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+    </g>
+    <text x="152.05" y="184.1" font-size="22.1">Input Buffer</text>
+    <g id="row-tile">
+      <polygon points="501.500,266.800 526.350,266.800 542.100,251.900 517.250,251.900" fill="#b9daa3" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="526.350,266.800 551.200,266.800 566.950,251.900 542.100,251.900" fill="#ecc3dd" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="551.200,266.800 576.050,266.800 591.800,251.900 566.950,251.900" fill="#afcfeb" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="576.050,266.800 600.900,266.800 616.650,251.900 591.800,251.900" fill="#ffdf84" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="600.900,266.800 616.650,251.900 616.650,273.850 600.900,288.750" fill="#cdad52" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="600.900,288.750 616.650,273.850 616.650,295.800 600.900,310.700" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="600.900,310.700 616.650,295.800 616.650,317.750 600.900,332.650" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="517.250,251.900 542.100,251.900 557.850,237.000 533.000,237.000" fill="#b9daa3" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="542.100,251.900 566.950,251.900 582.700,237.000 557.850,237.000" fill="#ecc3dd" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="566.950,251.900 591.800,251.900 607.550,237.000 582.700,237.000" fill="#afcfeb" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="591.800,251.900 616.650,251.900 632.400,237.000 607.550,237.000" fill="#ffdf84" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="616.650,251.900 632.400,237.000 632.400,258.950 616.650,273.850" fill="#cdad52" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="616.650,273.850 632.400,258.950 632.400,280.900 616.650,295.800" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="616.650,295.800 632.400,280.900 632.400,302.850 616.650,317.750" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="533.000,237.000 557.850,237.000 573.600,222.100 548.750,222.100" fill="#b9daa3" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="557.850,237.000 582.700,237.000 598.450,222.100 573.600,222.100" fill="#ecc3dd" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="582.700,237.000 607.550,237.000 623.300,222.100 598.450,222.100" fill="#afcfeb" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="607.550,237.000 632.400,237.000 648.150,222.100 623.300,222.100" fill="#ffdf84" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="632.400,237.000 648.150,222.100 648.150,244.050 632.400,258.950" fill="#cdad52" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="632.400,258.950 648.150,244.050 648.150,266.000 632.400,280.900" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="632.400,280.900 648.150,266.000 648.150,287.950 632.400,302.850" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="548.750,222.100 573.600,222.100 589.350,207.200 564.500,207.200" fill="#b9daa3" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="573.600,222.100 598.450,222.100 614.200,207.200 589.350,207.200" fill="#ecc3dd" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="598.450,222.100 623.300,222.100 639.050,207.200 614.200,207.200" fill="#afcfeb" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="623.300,222.100 648.150,222.100 663.900,207.200 639.050,207.200" fill="#ffdf84" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="648.150,222.100 663.900,207.200 663.900,229.150 648.150,244.050" fill="#cdad52" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="648.150,244.050 663.900,229.150 663.900,251.100 648.150,266.000" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="648.150,266.000 663.900,251.100 663.900,273.050 648.150,287.950" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="564.500,207.200 589.350,207.200 605.100,192.300 580.250,192.300" fill="#b9daa3" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="589.350,207.200 614.200,207.200 629.950,192.300 605.100,192.300" fill="#ecc3dd" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="614.200,207.200 639.050,207.200 654.800,192.300 629.950,192.300" fill="#afcfeb" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="639.050,207.200 663.900,207.200 679.650,192.300 654.800,192.300" fill="#ffdf84" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="663.900,207.200 679.650,192.300 679.650,214.250 663.900,229.150" fill="#cdad52" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="663.900,229.150 679.650,214.250 679.650,236.200 663.900,251.100" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="663.900,251.100 679.650,236.200 679.650,258.150 663.900,273.050" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="580.250,192.300 605.100,192.300 620.850,177.400 596.000,177.400" fill="#b9daa3" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="605.100,192.300 629.950,192.300 645.700,177.400 620.850,177.400" fill="#ecc3dd" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="629.950,192.300 654.800,192.300 670.550,177.400 645.700,177.400" fill="#afcfeb" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="654.800,192.300 679.650,192.300 695.400,177.400 670.550,177.400" fill="#ffdf84" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="679.650,192.300 695.400,177.400 695.400,199.350 679.650,214.250" fill="#cdad52" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="679.650,214.250 695.400,199.350 695.400,221.300 679.650,236.200" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <polygon points="679.650,236.200 695.400,221.300 695.400,243.250 679.650,258.150" fill="#cdcdcc" stroke="#172c51" stroke-width="2.2" />
+      <rect x="501.5" y="266.8" width="24.85" height="21.95" rx="0" fill="#a9d18e" stroke="#172c51" stroke-width="2.2" />
+      <rect x="501.5" y="288.75" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="501.5" y="310.7" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="526.35" y="266.8" width="24.85" height="21.95" rx="0" fill="#e8b4d4" stroke="#172c51" stroke-width="2.2" />
+      <rect x="526.35" y="288.75" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="526.35" y="310.7" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="551.2" y="266.8" width="24.85" height="21.95" rx="0" fill="#9dc3e6" stroke="#172c51" stroke-width="2.2" />
+      <rect x="551.2" y="288.75" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="551.2" y="310.7" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="576.05" y="266.8" width="24.85" height="21.95" rx="0" fill="#ffd966" stroke="#172c51" stroke-width="2.2" />
+      <rect x="576.05" y="288.75" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="576.05" y="310.7" width="24.85" height="21.95" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+    </g>
+    <text x="642.45" y="163.95" font-size="22.1">Row Buffer</text>
+    <rect x="490.6" y="258.6" width="92.8" height="83.2" rx="0" fill="none" stroke="#ff0000" stroke-width="3.2" stroke-dasharray="13.5 9.5" />
+    <text x="672.3" y="318.8" font-size="22.1" fill="#ff0000">Window</text>
+    <text x="672.3" y="345.2" font-size="22.1" fill="#ff0000">Buffer</text>
+    <g id="expansion-pcu">
+      <rect x="272.2" y="136.5" width="179.7" height="195.9" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="272.2" y="70.5" width="179.7" height="38.7" rx="7" fill="#ebedf1" stroke="#000000" stroke-width="2.2" />
+      <text x="362.15" y="98.05" font-size="22.1">Weight Buffer</text>
+      <polyline points="362.050,109.900 362.050,124.300" stroke="#155f82" fill="none" stroke-width="3.3" />
+      <polygon points="362.050,136.500 355.450,123.300 368.650,123.300" fill="#155f82" stroke="none" stroke-width="2.2" />
+      <text x="361.44999999999993" y="161.45" font-size="24.25" font-weight="bold">PCU</text>
+      <rect x="295.3" y="167.9" width="135.5" height="26.6" rx="4.6" fill="#a9d18e" stroke="#000000" stroke-width="2.2" />
+      <text x="363.04999999999995" y="188.5" font-size="22.1">PPE 0</text>
+      <rect x="295.3" y="208.45" width="135.5" height="26.6" rx="4.6" fill="#e8b4d4" stroke="#000000" stroke-width="2.2" />
+      <text x="363.04999999999995" y="229.54999999999998" font-size="22.1">PPE 1</text>
+      <rect x="295.3" y="249.0" width="135.5" height="26.6" rx="4.6" fill="#9dc3e6" stroke="#000000" stroke-width="2.2" />
+      <text x="363.04999999999995" y="270.45" font-size="22.1">PPE 2</text>
+      <rect x="295.3" y="289.55" width="135.5" height="26.6" rx="4.6" fill="#ffd966" stroke="#000000" stroke-width="2.2" />
+      <text x="363.04999999999995" y="310.5" font-size="22.1">PPE 3</text>
+    </g>
+    <g id="projection-pcu">
+      <rect x="1159.1" y="136.5" width="179.7" height="195.9" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="1159.1" y="70.5" width="179.7" height="38.7" rx="7" fill="#ebedf1" stroke="#000000" stroke-width="2.2" />
+      <text x="1249.0499999999997" y="98.05" font-size="22.1">Weight Buffer</text>
+      <polyline points="1248.950,109.900 1248.950,124.300" stroke="#155f82" fill="none" stroke-width="3.3" />
+      <polygon points="1248.950,136.500 1242.350,123.300 1255.550,123.300" fill="#155f82" stroke="none" stroke-width="2.2" />
+      <text x="1248.35" y="161.45" font-size="24.25" font-weight="bold">PCU</text>
+      <rect x="1182.1999999999998" y="167.9" width="135.5" height="26.6" rx="4.6" fill="#a9d18e" stroke="#000000" stroke-width="2.2" />
+      <text x="1249.9499999999998" y="188.5" font-size="22.1">PPE 0</text>
+      <rect x="1182.1999999999998" y="208.45" width="135.5" height="26.6" rx="4.6" fill="#e8b4d4" stroke="#000000" stroke-width="2.2" />
+      <text x="1249.9499999999998" y="229.54999999999998" font-size="22.1">PPE 1</text>
+      <rect x="1182.1999999999998" y="249.0" width="135.5" height="26.6" rx="4.6" fill="#9dc3e6" stroke="#000000" stroke-width="2.2" />
+      <text x="1249.9499999999998" y="270.45" font-size="22.1">PPE 2</text>
+      <rect x="1182.1999999999998" y="289.55" width="135.5" height="26.6" rx="4.6" fill="#ffd966" stroke="#000000" stroke-width="2.2" />
+      <text x="1249.9499999999998" y="310.5" font-size="22.1">PPE 3</text>
+    </g>
+    <g id="depthwise-convolution">
+      <rect x="748.7" y="118.3" width="279" height="223.7" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <rect x="758.5" y="128.2" width="138.3" height="202.8" rx="0" fill="#ffffff" stroke="#172c51" stroke-width="2.2" />
+      <text x="828.2" y="158.7" font-size="22.1">Weight Buffer</text>
+      <text x="968.3" y="156.6" font-size="24.2" font-weight="bold">DCU</text>
+      <rect x="778.2" y="170.5" width="103.8" height="24.7" rx="4.6" fill="#f1f2f1" stroke="#4471c4" stroke-width="1" />
+      <text x="830.25" y="191.0" font-size="22.1">Bank 0</text>
+      <polyline points="882.000,182.700 904.006,183.408" stroke="#4471c4" fill="none" stroke-width="1" />
+      <polygon points="916.200,183.800 902.795,189.972 903.219,176.779" fill="#4471c4" stroke="none" stroke-width="2.2" />
+      <rect x="916.3" y="171.7" width="104" height="24.8" rx="4.4" fill="url(#dpe-fill)" stroke="#4471c4" stroke-width="1" />
+      <text x="968.3" y="191.55" font-size="22.1">DPE 0</text>
+      <rect x="778.2" y="211.05" width="103.8" height="24.7" rx="4.6" fill="#f1f2f1" stroke="#4471c4" stroke-width="1" />
+      <text x="830.25" y="231.55" font-size="22.1">Bank 1</text>
+      <polyline points="882.000,223.250 904.006,223.958" stroke="#4471c4" fill="none" stroke-width="1" />
+      <polygon points="916.200,224.350 902.795,230.522 903.219,217.329" fill="#4471c4" stroke="none" stroke-width="2.2" />
+      <rect x="916.3" y="212.25" width="104" height="24.8" rx="4.4" fill="url(#dpe-fill)" stroke="#4471c4" stroke-width="1" />
+      <text x="968.3" y="232.85000000000002" font-size="22.1">DPE 1</text>
+      <rect x="778.2" y="251.6" width="103.8" height="24.7" rx="4.6" fill="#f1f2f1" stroke="#4471c4" stroke-width="1" />
+      <text x="830.25" y="272.1" font-size="22.1">Bank 2</text>
+      <polyline points="882.000,263.800 904.006,264.508" stroke="#4471c4" fill="none" stroke-width="1" />
+      <polygon points="916.200,264.900 902.795,271.072 903.219,257.879" fill="#4471c4" stroke="none" stroke-width="2.2" />
+      <rect x="916.3" y="252.79999999999998" width="104" height="24.8" rx="4.4" fill="url(#dpe-fill)" stroke="#4471c4" stroke-width="1" />
+      <text x="968.3" y="272.65" font-size="22.1">DPE 2</text>
+      <rect x="778.2" y="292.15" width="103.8" height="24.7" rx="4.6" fill="#f1f2f1" stroke="#4471c4" stroke-width="1" />
+      <text x="830.25" y="312.65" font-size="22.1">Bank 3</text>
+      <polyline points="882.000,304.350 904.006,305.058" stroke="#4471c4" fill="none" stroke-width="1" />
+      <polygon points="916.200,305.450 902.795,311.622 903.219,298.429" fill="#4471c4" stroke="none" stroke-width="2.2" />
+      <rect x="916.3" y="293.34999999999997" width="104" height="24.8" rx="4.4" fill="url(#dpe-fill)" stroke="#4471c4" stroke-width="1" />
+      <text x="968.3" y="313.7" font-size="22.1">DPE 3</text>
+    </g>
+    <g id="depthwise-output-buffer">
+      <text x="1094.75" y="163.15" font-size="22.1">Buffer</text>
+      <rect x="1072.2" y="176.7" width="40.3" height="34.5" rx="2.3" fill="#ebedf1" stroke="#172c51" stroke-width="2.2" />
+      <rect x="1072.2" y="211.14999999999998" width="40.3" height="34.5" rx="2.3" fill="#ebedf1" stroke="#172c51" stroke-width="2.2" />
+      <rect x="1072.2" y="245.6" width="40.3" height="34.5" rx="2.3" fill="#ebedf1" stroke="#172c51" stroke-width="2.2" />
+      <rect x="1072.2" y="280.05" width="40.3" height="34.5" rx="2.3" fill="#ebedf1" stroke="#172c51" stroke-width="2.2" />
+    </g>
+    <g id="residual-output-buffer">
+      <text x="1455.6" y="165" font-size="22.1">Buffer</text>
+      <rect x="1435.3" y="174.1" width="40.3" height="34.5" rx="2.3" fill="#ebedf1" stroke="#172c51" stroke-width="2.2" />
+      <rect x="1435.3" y="208.55" width="40.3" height="34.5" rx="2.3" fill="#ebedf1" stroke="#172c51" stroke-width="2.2" />
+      <rect x="1435.3" y="243.0" width="40.3" height="34.5" rx="2.3" fill="#ebedf1" stroke="#172c51" stroke-width="2.2" />
+      <rect x="1435.3" y="277.45" width="40.3" height="34.5" rx="2.3" fill="#ebedf1" stroke="#172c51" stroke-width="2.2" />
+    </g>
+    <polyline points="226.800,242.600 253.600,242.600" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="265.800,242.600 252.600,249.200 252.600,236.000" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <polyline points="458.700,241.400 485.500,241.400" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="497.700,241.400 484.500,248.000 484.500,234.800" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <polyline points="702.600,241.400 729.500,241.400" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="741.700,241.400 728.500,248.000 728.500,234.800" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <polyline points="1030.800,245.000 1057.800,245.000" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="1070.000,245.000 1056.800,251.600 1056.800,238.400" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <polyline points="1116.300,246.000 1143.200,246.000" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="1155.400,246.000 1142.200,252.600 1142.200,239.400" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <polyline points="1338.900,242.000 1358.100,242.000" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="1370.300,242.000 1357.100,248.600 1357.100,235.400" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <polyline points="1407.900,242.000 1425.300,242.000" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="1437.500,242.000 1424.300,248.600 1424.300,235.400" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <circle cx="1388.9" cy="242" r="18.7" fill="white" stroke="black" stroke-width="2.2" />
+    <polyline points="1370.200,242.000 1407.600,242.000" stroke="#000000" fill="none" stroke-width="2.2" />
+    <polyline points="1388.900,223.300 1388.900,260.700" stroke="#000000" fill="none" stroke-width="2.2" />
+  </g>
+  <g id="hyperdimensional-learning-path">
+    <polyline points="1455.500,312.600 1455.500,372.300 40.400,372.300 40.400,551.500 68.000,551.500" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="80.200,551.500 67.000,558.100 67.000,544.900" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <g id="level-memory">
+      <rect x="107.5" y="400.4" width="353.5" height="13.816666666666666" rx="0" fill="#95dcf8" stroke="none" stroke-width="2.2" />
+      <rect x="107.5" y="414.1166666666666" width="353.5" height="13.816666666666666" rx="0" fill="#b4e4a1" stroke="none" stroke-width="2.2" />
+      <rect x="107.5" y="427.8333333333333" width="353.5" height="13.816666666666666" rx="0" fill="#46b0e0" stroke="none" stroke-width="2.2" />
+      <rect x="107.5" y="441.54999999999995" width="353.5" height="13.816666666666666" rx="0" fill="#95dcf8" stroke="none" stroke-width="2.2" />
+      <rect x="107.5" y="455.26666666666665" width="353.5" height="13.816666666666666" rx="0" fill="#b4e4a1" stroke="none" stroke-width="2.2" />
+      <rect x="107.5" y="468.9833333333333" width="353.5" height="13.816666666666666" rx="0" fill="#46b0e0" stroke="none" stroke-width="2.2" />
+      <polyline points="151.298,400.400 151.298,482.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="195.585,400.400 195.585,482.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="239.873,400.400 239.873,482.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="284.100,400.400 284.100,482.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="327.918,400.400 327.918,482.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="372.125,400.400 372.125,482.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="416.652,400.400 416.652,482.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="107.500,413.887 461.000,413.887" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="107.500,427.673 461.000,427.673" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="107.500,441.440 461.000,441.440" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="107.500,455.187 461.000,455.187" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="107.500,468.863 461.000,468.863" stroke="#042333" fill="none" stroke-width="3.45" />
+      <rect x="107.5" y="400.4" width="353.5" height="82.3" rx="0.5" fill="none" stroke="#042333" stroke-width="3.3" />
+    </g>
+    <g id="position-memory">
+      <rect x="106.8" y="620.4" width="353.2" height="13.866666666666665" rx="0" fill="#ffe699" stroke="none" stroke-width="2.2" />
+      <rect x="106.8" y="634.1666666666666" width="353.2" height="13.866666666666665" rx="0" fill="#c5dfb4" stroke="none" stroke-width="2.2" />
+      <rect x="106.8" y="647.9333333333333" width="353.2" height="13.866666666666665" rx="0" fill="#8faadc" stroke="none" stroke-width="2.2" />
+      <rect x="106.8" y="661.6999999999999" width="353.2" height="13.866666666666665" rx="0" fill="#ffe699" stroke="none" stroke-width="2.2" />
+      <rect x="106.8" y="675.4666666666667" width="353.2" height="13.866666666666665" rx="0" fill="#c5dfb4" stroke="none" stroke-width="2.2" />
+      <rect x="106.8" y="689.2333333333333" width="353.2" height="13.866666666666665" rx="0" fill="#8faadc" stroke="none" stroke-width="2.2" />
+      <polyline points="150.620,620.400 150.620,703.000" stroke="#172c51" fill="none" stroke-width="3.45" />
+      <polyline points="194.790,620.400 194.790,703.000" stroke="#172c51" fill="none" stroke-width="3.45" />
+      <polyline points="239.080,620.400 239.080,703.000" stroke="#172c51" fill="none" stroke-width="3.45" />
+      <polyline points="283.280,620.400 283.280,703.000" stroke="#172c51" fill="none" stroke-width="3.45" />
+      <polyline points="327.060,620.400 327.060,703.000" stroke="#172c51" fill="none" stroke-width="3.45" />
+      <polyline points="371.220,620.400 371.220,703.000" stroke="#172c51" fill="none" stroke-width="3.45" />
+      <polyline points="415.650,620.400 415.650,703.000" stroke="#172c51" fill="none" stroke-width="3.45" />
+      <polyline points="106.800,634.037 460.000,634.037" stroke="#172c51" fill="none" stroke-width="3.45" />
+      <polyline points="106.800,647.803 460.000,647.803" stroke="#172c51" fill="none" stroke-width="3.45" />
+      <polyline points="106.800,661.770 460.000,661.770" stroke="#172c51" fill="none" stroke-width="3.45" />
+      <polyline points="106.800,675.627 460.000,675.627" stroke="#172c51" fill="none" stroke-width="3.45" />
+      <polyline points="106.800,689.303 460.000,689.303" stroke="#172c51" fill="none" stroke-width="3.45" />
+      <rect x="106.8" y="620.4" width="353.2" height="82.6" rx="0.5" fill="none" stroke="#172c51" stroke-width="3.3" />
+    </g>
+    <text x="285.35" y="395.1" font-size="22.5">Level Table Buffer</text>
+    <text x="281" y="730.1" font-size="22.5">Position Table Buffer</text>
+    <polyline points="284.700,471.000 284.700,490.200" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="284.700,502.400 278.100,489.200 291.300,489.200" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <polyline points="283.300,620.700 283.300,612.800" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="283.300,600.600 289.900,613.800 276.700,613.800" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <g id="encoder">
+      <rect x="80.3" y="502.6" width="409.6" height="97.5" rx="5" fill="#fae2d5" stroke="#163d63" stroke-width="3.4" />
+      <rect x="95.1" y="514.5" width="140.7" height="43.9" rx="0" fill="#a6c9eb" stroke="#042333" stroke-width="3.3" />
+      <text x="165.45" y="545.1" font-size="22.45">XOR Array</text>
+      <rect x="257.9" y="514.5" width="143.9" height="43.9" rx="0" fill="#a6c9eb" stroke="#042333" stroke-width="3.3" />
+      <text x="329.84999999999997" y="545.1" font-size="22.45">Adder Tree</text>
+      <polyline points="236.600,536.600 247.300,536.600" stroke="#155f82" fill="none" stroke-width="3.3" />
+      <polygon points="259.500,536.600 246.300,543.200 246.300,530.000" fill="#155f82" stroke="none" stroke-width="2.2" />
+      <polyline points="402.800,536.600 414.600,536.600" stroke="#155f82" fill="none" stroke-width="3.3" />
+      <polygon points="426.800,536.600 413.600,543.200 413.600,530.000" fill="#155f82" stroke="none" stroke-width="2.2" />
+      <rect x="427.5" y="516" width="48.6" height="39.4" rx="7" fill="#fae2d5" stroke="#042333" stroke-width="3.3" />
+      <polyline points="440.800,544.700 451.900,544.700 451.900,525.700 462.700,525.700" stroke="#155f82" fill="none" stroke-width="3.3" />
+      <text x="282" y="588.05" font-size="22.1">Hyperdimensional Encoder Unit (HEU)</text>
+    </g>
+    <polyline points="476.500,542.500 515.000,542.500" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="527.200,542.500 514.000,549.100 514.000,535.900" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <g id="hv-memory">
+      <rect x="526.9" y="445.5" width="37.5" height="16.166666666666668" rx="0" fill="#92d050" stroke="none" stroke-width="2.2" />
+      <rect x="526.9" y="461.56666666666666" width="37.5" height="16.166666666666668" rx="0" fill="#92d050" stroke="none" stroke-width="2.2" />
+      <rect x="526.9" y="477.6333333333333" width="37.5" height="16.166666666666668" rx="0" fill="#92d050" stroke="none" stroke-width="2.2" />
+      <rect x="526.9" y="493.7" width="37.5" height="16.166666666666668" rx="0" fill="#92d050" stroke="none" stroke-width="2.2" />
+      <rect x="526.9" y="509.76666666666665" width="37.5" height="16.166666666666668" rx="0" fill="#92d050" stroke="none" stroke-width="2.2" />
+      <rect x="526.9" y="525.8333333333334" width="37.5" height="16.166666666666668" rx="0" fill="#92d050" stroke="none" stroke-width="2.2" />
+      <rect x="526.9" y="541.9" width="37.5" height="16.166666666666668" rx="0" fill="#92d050" stroke="none" stroke-width="2.2" />
+      <rect x="526.9" y="557.9666666666667" width="37.5" height="16.166666666666668" rx="0" fill="#92d050" stroke="none" stroke-width="2.2" />
+      <rect x="526.9" y="574.0333333333333" width="37.5" height="16.166666666666668" rx="0" fill="#92d050" stroke="none" stroke-width="2.2" />
+      <rect x="526.9" y="590.1" width="37.5" height="16.166666666666668" rx="0" fill="#92d050" stroke="none" stroke-width="2.2" />
+      <rect x="526.9" y="606.1666666666666" width="37.5" height="16.166666666666668" rx="0" fill="#92d050" stroke="none" stroke-width="2.2" />
+      <rect x="526.9" y="622.2333333333333" width="37.5" height="16.166666666666668" rx="0" fill="#92d050" stroke="none" stroke-width="2.2" />
+      <polyline points="526.900,461.827 564.400,461.827" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="526.900,478.473 564.400,478.473" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="526.900,494.330 564.400,494.330" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="526.900,510.297 564.400,510.297" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="526.900,526.433 564.400,526.433" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="526.900,542.700 564.400,542.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="526.900,558.647 564.400,558.647" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="526.900,574.563 564.400,574.563" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="526.900,590.300 564.400,590.300" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="526.900,606.327 564.400,606.327" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="526.900,622.303 564.400,622.303" stroke="#042333" fill="none" stroke-width="3.45" />
+      <rect x="526.9" y="445.5" width="37.5" height="192.8" rx="0.5" fill="none" stroke="#042333" stroke-width="3.3" />
+    </g>
+    <text x="545.6" y="438.1" font-size="22.1">HV Buffer</text>
+    <polyline points="564.400,534.700 593.000,534.700 593.000,464.000 609.300,464.000" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="621.500,464.000 608.300,470.600 608.300,457.400" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <g id="learner">
+      <rect x="621.5" y="415.2" width="467.9" height="97.7" rx="4.8" fill="#fae2d5" stroke="#163d63" stroke-width="3.4" />
+      <rect x="636.4" y="427.2" width="140.6" height="43.9" rx="0" fill="#a6c9eb" stroke="#042333" stroke-width="3.3" />
+      <text x="706.6999999999999" y="457.1" font-size="22.45">XOR Array</text>
+      <rect x="799.2" y="426.2" width="144" height="43.9" rx="0" fill="#a6c9eb" stroke="#042333" stroke-width="3.3" />
+      <text x="871.2" y="456.1" font-size="22.45">Adder Tree</text>
+      <rect x="967.9" y="428.7" width="108.2" height="44.1" rx="0" fill="#a6c9eb" stroke="#042333" stroke-width="3.3" />
+      <text x="1022.0" y="459" font-size="22.1">Arg Min</text>
+      <polyline points="777.700,449.300 788.400,449.300" stroke="#155f82" fill="none" stroke-width="3.3" />
+      <polygon points="800.600,449.300 787.400,455.900 787.400,442.700" fill="#155f82" stroke="none" stroke-width="2.2" />
+      <polyline points="943.400,449.800 955.700,449.800" stroke="#155f82" fill="none" stroke-width="3.3" />
+      <polygon points="967.900,449.800 954.700,456.400 954.700,443.200" fill="#155f82" stroke="none" stroke-width="2.2" />
+      <text x="852.95" y="499.2" font-size="22.1">Hyperdimensional Learning Unit (HLU)</text>
+    </g>
+    <g id="prototype-memory">
+      <rect x="623.4" y="547.1" width="460.4" height="16.05" rx="0" fill="#006fc0" stroke="none" stroke-width="2.2" />
+      <rect x="623.4" y="563.0500000000001" width="460.4" height="16.05" rx="0" fill="#f1aa84" stroke="none" stroke-width="2.2" />
+      <rect x="623.4" y="579.0" width="460.4" height="16.05" rx="0" fill="#d76dcc" stroke="none" stroke-width="2.2" />
+      <rect x="623.4" y="594.95" width="460.4" height="16.05" rx="0" fill="#ff0000" stroke="none" stroke-width="2.2" />
+      <rect x="623.4" y="610.9" width="460.4" height="16.05" rx="0" fill="#84e191" stroke="none" stroke-width="2.2" />
+      <rect x="623.4" y="626.85" width="460.4" height="16.05" rx="0" fill="#3a7c22" stroke="none" stroke-width="2.2" />
+      <rect x="623.4" y="642.8" width="460.4" height="16.05" rx="0" fill="#ffc000" stroke="none" stroke-width="2.2" />
+      <rect x="623.4" y="658.75" width="460.4" height="16.05" rx="0" fill="#92d050" stroke="none" stroke-width="2.2" />
+      <polyline points="661.747,547.100 661.747,674.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="700.053,547.100 700.053,674.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="738.480,547.100 738.480,674.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="776.817,547.100 776.817,674.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="815.183,547.100 815.183,674.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="853.650,547.100 853.650,674.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="891.887,547.100 891.887,674.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="930.233,547.100 930.233,674.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="968.670,547.100 968.670,674.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="1006.937,547.100 1006.937,674.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="1045.353,547.100 1045.353,674.700" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="623.400,562.840 1083.800,562.840" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="623.400,578.470 1083.800,578.470" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="623.400,594.260 1083.800,594.260" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="623.400,610.270 1083.800,610.270" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="623.400,626.240 1083.800,626.240" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="623.400,642.460 1083.800,642.460" stroke="#042333" fill="none" stroke-width="3.45" />
+      <polyline points="623.400,658.600 1083.800,658.600" stroke="#042333" fill="none" stroke-width="3.45" />
+      <rect x="623.4" y="547.1" width="460.4" height="127.6" rx="0.5" fill="none" stroke="#042333" stroke-width="3.3" />
+    </g>
+    <text x="855.65" y="704.95" font-size="22.1">Class Prototype Buffer</text>
+    <polyline points="845.900,514.300 845.640,537.001" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="845.500,549.200 839.052,535.925 852.251,536.077" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <polyline points="860.100,547.200 860.100,526.500" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="860.100,514.300 866.700,527.500 853.500,527.500" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <polyline points="1113.150,464.000 1101.800,464.000" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="1089.600,464.000 1102.800,457.400 1102.800,470.600" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <polyline points="1111.150,464.000 1122.500,464.000" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="1134.700,464.000 1121.500,470.600 1121.500,457.400" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <polyline points="1109.650,611.800 1094.800,611.800" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="1082.600,611.800 1095.800,605.200 1095.800,618.400" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <polyline points="1107.650,611.800 1122.500,611.800" stroke="#155f82" fill="none" stroke-width="3.3" />
+    <polygon points="1134.700,611.800 1121.500,618.400 1121.500,605.200" fill="#155f82" stroke="none" stroke-width="2.2" />
+    <g id="merger">
+      <rect x="1134.7" y="412.9" width="349.6" height="282.9" rx="15" fill="#fae2d5" stroke="#163d63" stroke-width="3.4" />
+      <rect x="1147.8" y="430.4" width="174.7" height="229.2" rx="0" fill="none" stroke="#042333" stroke-width="3.3" stroke-dasharray="13.5 9.6" stroke-dashoffset="-8.3" />
+      <rect x="1163.3" y="442.8" width="140.5" height="43.9" rx="0" fill="#a6c9eb" stroke="#042333" stroke-width="3.3" />
+      <text x="1233.55" y="472.6" font-size="22.1">LFSR</text>
+      <polyline points="1233.600,487.400 1233.600,510.600" stroke="#155f82" fill="none" stroke-width="3.3" />
+      <polygon points="1233.600,522.800 1227.000,509.600 1240.200,509.600" fill="#155f82" stroke="none" stroke-width="2.2" />
+      <rect x="1163.3" y="523.05" width="140.5" height="43.9" rx="0" fill="#a6c9eb" stroke="#042333" stroke-width="3.3" />
+      <text x="1233.55" y="552.8499999999999" font-size="22.1">Classifier</text>
+      <polyline points="1233.600,567.650 1233.600,590.850" stroke="#155f82" fill="none" stroke-width="3.3" />
+      <polygon points="1233.600,603.050 1227.000,589.850 1240.200,589.850" fill="#155f82" stroke="none" stroke-width="2.2" />
+      <rect x="1163.3" y="603.3" width="140.5" height="43.9" rx="0" fill="#a6c9eb" stroke="#042333" stroke-width="3.3" />
+      <text x="1233.55" y="633.0999999999999" font-size="22.1">Adder</text>
+      <polyline points="1324.800,554.700 1336.600,554.700" stroke="#155f82" fill="none" stroke-width="3.3" />
+      <polygon points="1348.800,554.700 1335.600,561.300 1335.600,548.100" fill="#155f82" stroke="none" stroke-width="2.2" />
+      <g id="fifo-memory">
+        <rect x="1348.9" y="444.1" width="19.733333333333334" height="204.1" rx="0" fill="#e49edd" stroke="none" stroke-width="2.2" />
+        <rect x="1368.5333333333335" y="444.1" width="19.733333333333334" height="204.1" rx="0" fill="#a6c9eb" stroke="none" stroke-width="2.2" />
+        <rect x="1388.1666666666667" y="444.1" width="19.733333333333334" height="204.1" rx="0" fill="#dceaf7" stroke="none" stroke-width="2.2" />
+        <rect x="1407.8000000000002" y="444.1" width="19.733333333333334" height="204.1" rx="0" fill="#e49edd" stroke="none" stroke-width="2.2" />
+        <rect x="1427.4333333333334" y="444.1" width="19.733333333333334" height="204.1" rx="0" fill="#a6c9eb" stroke="none" stroke-width="2.2" />
+        <rect x="1447.0666666666668" y="444.1" width="19.733333333333334" height="204.1" rx="0" fill="#dceaf7" stroke="none" stroke-width="2.2" />
+        <polyline points="1368.653,444.100 1368.653,648.200" stroke="#042333" fill="none" stroke-width="3.45" />
+        <polyline points="1388.217,444.100 1388.217,648.200" stroke="#042333" fill="none" stroke-width="3.45" />
+        <polyline points="1407.960,444.100 1407.960,648.200" stroke="#042333" fill="none" stroke-width="3.45" />
+        <polyline points="1427.823,444.100 1427.823,648.200" stroke="#042333" fill="none" stroke-width="3.45" />
+        <polyline points="1447.317,444.100 1447.317,648.200" stroke="#042333" fill="none" stroke-width="3.45" />
+        <polyline points="1348.900,469.333 1466.700,469.333" stroke="#042333" fill="none" stroke-width="3.45" />
+        <polyline points="1348.900,494.845 1466.700,494.845" stroke="#042333" fill="none" stroke-width="3.45" />
+        <polyline points="1348.900,520.528 1466.700,520.528" stroke="#042333" fill="none" stroke-width="3.45" />
+        <polyline points="1348.900,545.970 1466.700,545.970" stroke="#042333" fill="none" stroke-width="3.45" />
+        <polyline points="1348.900,571.403 1466.700,571.403" stroke="#042333" fill="none" stroke-width="3.45" />
+        <polyline points="1348.900,596.835 1466.700,596.835" stroke="#042333" fill="none" stroke-width="3.45" />
+        <polyline points="1348.900,622.518 1466.700,622.518" stroke="#042333" fill="none" stroke-width="3.45" />
+        <rect x="1348.9" y="444.1" width="117.8" height="204.1" rx="0.5" fill="none" stroke="#042333" stroke-width="3.3" />
+      </g>
+      <text x="1407.5" y="439.6" font-size="22.1">FIFO</text>
+      <text x="1303.8" y="683.95" font-size="22.1">Cluster Merge Unit (CMU)</text>
+    </g>
+  </g>
+</svg>

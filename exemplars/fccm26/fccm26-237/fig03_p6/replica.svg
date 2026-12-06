@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1004" height="454" viewBox="0 0 1004 454">
+  <title>Gather Mesh</title>
+  <g id="enclosure">
+    <rect x="0" y="0" width="1004" height="454" fill="#ffffff" stroke="none" />
+    <rect x="21.0" y="21.4" width="961.6" height="412.0" fill="#ffe6cc" stroke="#d69a00" rx="8" stroke-width="1.15" />
+    <text x="51.09" y="72.99" font-size="34.4" text-anchor="start" font-family="Liberation Sans" font-style="normal" fill="#000000">Gather Mesh</text>
+  </g>
+  <g id="feature-access">
+    <polygon points="539.1,120.5 524.6,127.6 528.08,120.5 524.6,113.4" fill="#ff8000" />
+    <polyline points="244.1,108.2 244.1,89.25 512.65,89.25 512.65,120.5 528.08,120.5" stroke="#ff8000" stroke-width="2.2" fill="none" />
+    <polygon points="767.35,127.25 752.8031192559421,134.25344633863622 756.3302435259703,127.17673846111448 752.8975216018745,120.05376013798085" fill="#ff8000" />
+    <polyline points="677.1,126.65 756.3302435259703,127.17673846111448" stroke="#ff8000" stroke-width="2.2" fill="none" />
+  </g>
+  <g id="edge-index-fifos">
+    <g id="fifo-row-0">
+      <rect x="103.25" y="108.2" width="57.6" height="48.1" fill="#fab16e" stroke="#bd6f00" stroke-width="1.15" />
+      <polygon points="215.9,132.25 205.4,137.6 207.92000000000002,132.25 205.4,126.9" fill="#000000" />
+      <polyline points="160.85,132.25 207.92000000000002,132.25" stroke="#000000" stroke-width="1.35" fill="none" />
+      <rect x="215.9" y="108.2" width="57.6" height="48.1" fill="#fab16e" stroke="#bd6f00" stroke-width="1.15" />
+      <text x="243.55" y="137.05" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(0,0)</text>
+      <rect x="273.5" y="108.2" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="301.90000000000003" y="137.05" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(0,1)</text>
+      <rect x="331.1" y="108.2" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="359.50000000000006" y="137.05" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(0,2)</text>
+      <rect x="388.70000000000005" y="108.2" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="417.1000000000001" y="137.05" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(0,3)</text>
+      <rect x="446.3" y="108.2" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="474.70000000000005" y="137.05" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(0,4)</text>
+    </g>
+    <g id="fifo-row-1">
+      <rect x="103.25" y="179.2" width="57.6" height="48.1" fill="#fab16e" stroke="#bd6f00" stroke-width="1.15" />
+      <polygon points="215.9,203.25 205.4,208.6 207.92000000000002,203.25 205.4,197.9" fill="#000000" />
+      <polyline points="160.85,203.25 207.92000000000002,203.25" stroke="#000000" stroke-width="1.35" fill="none" />
+      <rect x="215.9" y="179.2" width="57.6" height="48.1" fill="#fab16e" stroke="#bd6f00" stroke-width="1.15" />
+      <text x="243.55" y="208.04999999999998" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(1,1)</text>
+      <rect x="273.5" y="179.2" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="301.90000000000003" y="208.04999999999998" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(1,5)</text>
+      <rect x="331.1" y="179.2" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="359.50000000000006" y="208.04999999999998" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(1,3)</text>
+      <rect x="388.70000000000005" y="179.2" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="417.1000000000001" y="208.04999999999998" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(1,2)</text>
+      <rect x="446.3" y="179.2" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="474.70000000000005" y="208.04999999999998" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(1,6)</text>
+    </g>
+    <g id="fifo-row-2">
+      <rect x="103.25" y="247.9" width="57.6" height="48.1" fill="#fab16e" stroke="#bd6f00" stroke-width="1.15" />
+      <polygon points="215.9,271.95 205.4,277.3 207.92000000000002,271.95 205.4,266.59999999999997" fill="#000000" />
+      <polyline points="160.85,271.95 207.92000000000002,271.95" stroke="#000000" stroke-width="1.35" fill="none" />
+      <rect x="215.9" y="247.9" width="57.6" height="48.1" fill="#fab16e" stroke="#bd6f00" stroke-width="1.15" />
+      <text x="243.55" y="276.75" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(2,2)</text>
+      <rect x="273.5" y="247.9" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="301.90000000000003" y="276.75" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(2,4)</text>
+      <rect x="331.1" y="247.9" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="359.50000000000006" y="276.75" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(2,5)</text>
+      <rect x="388.70000000000005" y="247.9" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="417.1000000000001" y="276.75" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(2,6)</text>
+      <rect x="446.3" y="247.9" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="474.70000000000005" y="276.75" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(2,7)</text>
+    </g>
+    <g id="fifo-row-3">
+      <rect x="103.25" y="316.7" width="57.6" height="48.1" fill="#fab16e" stroke="#bd6f00" stroke-width="1.15" />
+      <polygon points="215.9,340.75 205.4,346.1 207.92000000000002,340.75 205.4,335.4" fill="#000000" />
+      <polyline points="160.85,340.75 207.92000000000002,340.75" stroke="#000000" stroke-width="1.35" fill="none" />
+      <rect x="215.9" y="316.7" width="57.6" height="48.1" fill="#fab16e" stroke="#bd6f00" stroke-width="1.15" />
+      <text x="243.55" y="345.55" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(3,3)</text>
+      <rect x="273.5" y="316.7" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="301.90000000000003" y="345.55" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(3,6)</text>
+      <rect x="331.1" y="316.7" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="359.50000000000006" y="345.55" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(3,2)</text>
+      <rect x="388.70000000000005" y="316.7" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="417.1000000000001" y="345.55" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(3,4)</text>
+      <rect x="446.3" y="316.7" width="57.6" height="48.1" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+      <text x="474.70000000000005" y="345.55" font-size="16.06" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">(3,5)</text>
+    </g>
+    <text x="367.45" y="402.03" font-size="22.93" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">Edge Index FIFOs</text>
+  </g>
+  <g id="feature-buffer">
+    <rect x="539.55" y="339.14000000000004" width="137.5" height="25.660000000000004" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+    <rect x="539.55" y="313.48" width="137.5" height="25.660000000000004" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+    <rect x="539.55" y="287.82000000000005" width="137.5" height="25.660000000000004" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+    <rect x="539.55" y="262.16" width="137.5" height="25.660000000000004" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+    <rect x="539.55" y="236.5" width="137.5" height="25.660000000000004" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+    <rect x="539.55" y="210.84000000000003" width="137.5" height="25.660000000000004" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+    <rect x="539.55" y="185.18" width="137.5" height="25.660000000000004" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+    <rect x="539.55" y="159.52" width="137.5" height="25.660000000000004" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+    <rect x="539.55" y="133.86" width="137.5" height="25.660000000000004" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+    <rect x="539.55" y="108.2" width="137.5" height="25.660000000000004" fill="#fab16e" stroke="#bd6f00" stroke-width="1.15" />
+    <text x="616.25" y="93.02" font-size="22.92" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">Feature Buffer</text>
+  </g>
+  <g id="feature-banks">
+    <rect x="767.85" y="264.11" width="91.6" height="38.89" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+    <text x="812.65" y="289.65500000000003" font-size="18.3" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">4</text>
+    <rect x="767.85" y="225.22" width="91.6" height="38.89" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+    <text x="812.65" y="250.76500000000001" font-size="18.3" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">3</text>
+    <rect x="767.85" y="186.32999999999998" width="91.6" height="38.89" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+    <text x="812.65" y="211.87499999999997" font-size="18.3" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">2</text>
+    <rect x="767.85" y="147.44" width="91.6" height="38.89" fill="#a8c3eb" stroke="#7da6df" stroke-width="1.15" />
+    <text x="812.65" y="172.98499999999999" font-size="18.3" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">1</text>
+    <rect x="767.85" y="108.55" width="91.6" height="38.89" fill="#fab16e" stroke="#bd6f00" stroke-width="1.15" />
+    <text x="812.65" y="134.095" font-size="18.3" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">0</text>
+    <text x="821.83" y="93.02" font-size="22.92" text-anchor="middle" font-family="Liberation Sans" font-style="normal" fill="#000000">Feature Banks</text>
+  </g>
+  <g id="dimensions">
+    <polygon points="86.65,364.4 79.55000000000001,349.9 86.65,353.38 93.75,349.9" fill="#000000" />
+    <polygon points="86.65,107.65 93.75,122.15 86.65,118.67 79.55000000000001,122.15" fill="#000000" />
+    <polyline points="86.65,118.67 86.65,353.38" stroke="#000000" stroke-width="2.2" fill="none" />
+    <polygon points="699.3,364.4 692.1999999999999,349.9 699.3,353.38 706.4,349.9" fill="#000000" />
+    <polygon points="699.3,107.65 706.4,122.15 699.3,118.67 692.1999999999999,122.15" fill="#000000" />
+    <polyline points="699.3,118.67 699.3,353.38" stroke="#000000" stroke-width="2.2" fill="none" />
+    <polygon points="870.25,304.95 863.15,290.45 870.25,293.93 877.35,290.45" fill="#000000" />
+    <polygon points="870.25,107.85 877.35,122.35 870.25,118.86999999999999 863.15,122.35" fill="#000000" />
+    <polyline points="870.25,118.86999999999999 870.25,293.93" stroke="#000000" stroke-width="2.2" fill="none" />
+    <polygon points="676.9,379.1 662.4,386.20000000000005 665.88,379.1 662.4,372.0" fill="#000000" />
+    <polygon points="539.1,379.1 553.6,372.0 550.12,379.1 553.6,386.20000000000005" fill="#000000" />
+    <polyline points="550.12,379.1 665.88,379.1" stroke="#000000" stroke-width="2.2" fill="none" />
+    <polygon points="859.1,315.15 844.6,322.25 848.08,315.15 844.6,308.04999999999995" fill="#000000" />
+    <polygon points="767.1,315.15 781.6,308.04999999999995 778.12,315.15 781.6,322.25" fill="#000000" />
+    <polyline points="778.12,315.15 848.08,315.15" stroke="#000000" stroke-width="2.2" fill="none" />
+    <text x="72.3" y="241.1" font-size="28" text-anchor="middle" font-family="Liberation Serif" font-style="italic" fill="#000000" transform="translate(72.3 0) scale(1.17 1) translate(-72.3 0)">n</text>
+    <text x="721" y="241" font-size="28" text-anchor="middle" font-family="Liberation Serif" font-style="italic" fill="#000000" transform="translate(721 0) scale(1.17 1) translate(-721 0)">N</text>
+    <text x="887.8" y="214.0" font-size="28" text-anchor="middle" font-family="Liberation Serif" font-style="italic" fill="#000000">k</text>
+    <text x="616" y="409" font-size="29" text-anchor="middle" font-family="Liberation Serif" font-style="italic" fill="#000000">D</text>
+    <text x="795" y="345" font-size="29" text-anchor="middle" font-family="Liberation Serif" font-style="italic" fill="#000000">D</text>
+    <text x="832" y="345" font-size="29" text-anchor="middle" font-family="Liberation Serif" font-style="italic" fill="#000000">H</text>
+    <text x="874.2" y="356.5" font-size="26" text-anchor="middle" font-family="Liberation Serif" font-style="italic" fill="#000000">×</text>
+    <text x="898" y="355.4" font-size="29" text-anchor="middle" font-family="Liberation Serif" font-style="italic" fill="#000000">H</text>
+    <text x="805" y="396.7" font-size="24" text-anchor="middle" font-family="Liberation Serif" font-style="italic" fill="#000000">×</text>
+    <text x="822.2" y="396.1" font-size="26" text-anchor="middle" font-family="Liberation Serif" font-style="italic" fill="#000000" transform="translate(822.2 0) scale(1.17 1) translate(-822.2 0)">n</text>
+    <line x1="817.35" y1="324.2" x2="807.45" y2="350.75" stroke="#000000" stroke-width="1.45" />
+    <circle cx="795.3" cy="370.65" r="3.45" />
+    <circle cx="813.6" cy="370.65" r="3.45" />
+    <circle cx="832.0" cy="370.65" r="3.45" />
+  </g>
+</svg>

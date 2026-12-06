@@ -1,0 +1,10 @@
+# Paper Context — Figure 12
+- **Paper**: NetCilk: Extending Task-Level Parallelism Seamlessly Across FPGAs
+- **Venue**: fccm26
+- **PDF**: `pdf/fccm26/fccm26-344.pdf`
+
+## Caption
+> Fig. 12: Effect of changing the stealing policy (number of tasks stolen across FPGAs per request) on the efficiency of the multi-FPGA scheduler. Increasing the number of tasks stolen per request, within reasonable boundaries, reduces the effect of network latency and bandwidth when crossing the borders of FPGAs.
+
+## Citing Paragraphs in Paper
+- **[p.6]** We study the system for each of the benchmarks with a constant number of 128 PEs divided across two, four, and eight FPGAs and compare it with the base HardCilk scheduler on a single FPGA. Efﬁciency is computed as the ratio between the perfect execution time of the task on 128 PEs (i.e., the time on one PE divided by 128) over the actual execution time. For each run we sweep across multiple task sizes, represented by the number of cycles taken to complete a task, that start from 16 cycles up to 512 cycles to represent a range of task types. Further, we change the stealing policy between 16, 32, 64, and 128 tasks moved across FPGAs per request. Figure 12 shows the results across the three benchmarks, illustrating the effect of the inter-FPGA task moving policy. For Benchmark 1, as the number of tasks moved per request increases, system efﬁciency increases until it reaches, and in some cases surpasses, the efﬁciency of the base scheduler. The ring network in the base scheduler only moves a single task per request, in contrast to the inter-FPGA network that moves many tasks, and this is the likely cause of the better performance in the networked FPGAs. Benchmark 2 follows a similar pattern to Benchmark 1. Finally, Benchmark 3 is a little different since it generally has less parallelism than Benchmarks 1 and 2; with fewer tasks to be moved among FPGAs, the effect of the policy is less apparent. Additionally, this benchmark beneﬁts from the larger memory bandwidth provided as multiple FPGAs are introduced in the system.

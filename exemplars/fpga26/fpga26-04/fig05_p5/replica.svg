@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1058" height="851" viewBox="0 0 1058 851">
+  <title>Balanced, pipelined adder tree</title>
+  <rect width="1058" height="851" fill="#FFFFFF" />
+  <defs>
+    <filter id="printed-edge" x="-1%" y="-1%" width="102%" height="102%">
+      <feGaussianBlur stdDeviation="0.33" />
+    </filter>
+  </defs>
+  <g id="printed-figure" filter="url(#printed-edge)">
+    <g id="page-header-fragment">
+      <defs>
+        <clipPath id="page-crop">
+          <rect x="0" y="20" width="1058" height="10" />
+        </clipPath>
+      </defs>
+      <g clip-path="url(#page-crop)">
+        <text transform="translate(401.8 20) scale(1 1)" font-family="Nimbus Roman" font-size="38" fill="#000000" font-style="normal">p</text>
+        <text transform="translate(506.5 20) scale(1 1)" font-family="Nimbus Roman" font-size="38" fill="#000000" font-style="normal">g</text>
+        <text transform="translate(642 20) scale(1 1)" font-family="Nimbus Roman" font-size="38" fill="#000000" font-style="normal">p</text>
+      </g>
+      <text transform="translate(121.5 65.2) scale(0.985 1)" font-family="Nimbus Roman" font-size="38" fill="#000000" font-style="normal">Affects</text>
+      <text transform="translate(238.8 65.2) scale(1.055 1)" font-family="Nimbus Roman" font-size="37.3" fill="#000000" font-style="normal">pruning</text>
+      <text transform="translate(369.2 65.2) scale(1.05 1)" font-family="Nimbus Roman" font-size="37.6" fill="#000000" font-style="normal">warmup</text>
+      <text transform="translate(507.9 65.2) scale(1.023 1)" font-family="Nimbus Roman" font-size="38" fill="#000000" font-style="normal">rate</text>
+      <line x1="20" y1="86.32" x2="1038" y2="86.32" stroke="#000000" stroke-width="3.15" />
+    </g>
+    <g id="input-layer">
+      <rect x="146.5" y="179.2" width="642" height="87.9" fill="none" stroke="#000000" stroke-width="3.55" stroke-dasharray="27.8 10.25" stroke-linejoin="round" />
+      <text transform="translate(837.5 238.20000000000002) scale(0.89 1)" font-family="DejaVu Sans" font-size="42.6" fill="#000000" font-style="normal">Layer</text>
+      <text transform="translate(952.4 237.8) scale(1.06 1)" font-family="Liberation Sans" font-size="44" fill="#000000" font-style="italic">i</text>
+      <ellipse cx="229.7" cy="222" rx="22.85" ry="22.5" fill="#F9CB9C" stroke="#000000" stroke-width="1.6" />
+      <ellipse cx="391" cy="222" rx="22.85" ry="22.5" fill="#F9CB9C" stroke="#000000" stroke-width="1.6" />
+      <ellipse cx="550" cy="222" rx="22.85" ry="22.5" fill="#F9CB9C" stroke="#000000" stroke-width="1.6" />
+      <ellipse cx="709.1" cy="222" rx="22.85" ry="22.5" fill="#F9CB9C" stroke="#000000" stroke-width="1.6" />
+    </g>
+    <g id="output-layer">
+      <rect x="146.5" y="739.6" width="642" height="88.6" fill="none" stroke="#000000" stroke-width="3.55" stroke-dasharray="27.8 10.25" stroke-linejoin="round" />
+      <text transform="translate(837.5 800.1999999999999) scale(0.89 1)" font-family="DejaVu Sans" font-size="42.6" fill="#000000" font-style="normal">Layer</text>
+      <text transform="translate(952.4 799.8) scale(1.06 1)" font-family="Liberation Sans" font-size="44" fill="#000000" font-style="italic">i</text>
+      <text transform="translate(971 798.8) scale(0.9 1)" font-family="DejaVu Sans" font-size="36" fill="#000000" font-style="normal">+</text>
+      <text transform="translate(1004 799.8) scale(0.83 1)" font-family="Liberation Sans" font-size="43" fill="#000000" font-style="italic">1</text>
+      <line x1="488.85" y1="693.25" x2="488.85" y2="747.3" stroke="#000000" stroke-width="2.4" />
+      <polygon points="488.85,761.8 483.05,746.3 494.65000000000003,746.3" fill="#000000" />
+      <ellipse cx="488.85" cy="784.3" rx="22.85" ry="22.5" fill="#F9CB9C" stroke="#000000" stroke-width="1.6" />
+    </g>
+    <g id="lookup-lane-1">
+      <line x1="229.7" y1="244.5" x2="229.7" y2="294.16" stroke="#000000" stroke-width="2.4" />
+      <polygon points="229.7,308.66 223.89999999999998,293.16 235.5,293.16" fill="#000000" />
+      <rect x="168.54999999999998" y="308.66" width="122.3" height="27.22" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+      <line x1="183.83749999999998" y1="308.66" x2="183.83749999999998" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="199.12499999999997" y1="308.66" x2="199.12499999999997" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="214.41249999999997" y1="308.66" x2="214.41249999999997" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="229.7" y1="308.66" x2="229.7" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="244.98749999999998" y1="308.66" x2="244.98749999999998" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="260.275" y1="308.66" x2="260.275" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="275.5625" y1="308.66" x2="275.5625" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="229.7" y1="335.88" x2="229.7" y2="365.8" stroke="#000000" stroke-width="2.4" />
+      <polygon points="229.7,380.3 223.89999999999998,364.8 235.5,364.8" fill="#000000" />
+      <rect x="168.54999999999998" y="380.3" width="122.3" height="27.6" fill="#F3F3F3" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+      <polygon points="168.54999999999998,382.7 195.85,394.1 168.54999999999998,405.50000000000006" fill="#FFE599" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+    </g>
+    <g id="lookup-lane-2">
+      <line x1="391" y1="244.5" x2="391.0" y2="294.16" stroke="#000000" stroke-width="2.4" />
+      <polygon points="391,308.66 385.2,293.16 396.8,293.16" fill="#000000" />
+      <rect x="329.85" y="308.66" width="122.3" height="27.22" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+      <line x1="345.13750000000005" y1="308.66" x2="345.13750000000005" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="360.425" y1="308.66" x2="360.425" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="375.71250000000003" y1="308.66" x2="375.71250000000003" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="391.0" y1="308.66" x2="391.0" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="406.2875" y1="308.66" x2="406.2875" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="421.57500000000005" y1="308.66" x2="421.57500000000005" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="436.8625" y1="308.66" x2="436.8625" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="391" y1="335.88" x2="391.0" y2="365.8" stroke="#000000" stroke-width="2.4" />
+      <polygon points="391,380.3 385.2,364.8 396.8,364.8" fill="#000000" />
+      <rect x="329.85" y="380.3" width="122.3" height="27.6" fill="#F3F3F3" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+      <polygon points="329.85,382.7 357.15000000000003,394.1 329.85,405.50000000000006" fill="#FFE599" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+    </g>
+    <g id="lookup-lane-3">
+      <line x1="550" y1="244.5" x2="550.0" y2="294.16" stroke="#000000" stroke-width="2.4" />
+      <polygon points="550,308.66 544.2,293.16 555.8,293.16" fill="#000000" />
+      <rect x="488.85" y="308.66" width="122.3" height="27.22" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+      <line x1="504.13750000000005" y1="308.66" x2="504.13750000000005" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="519.4250000000001" y1="308.66" x2="519.4250000000001" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="534.7125" y1="308.66" x2="534.7125" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="550.0" y1="308.66" x2="550.0" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="565.2875" y1="308.66" x2="565.2875" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="580.575" y1="308.66" x2="580.575" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="595.8625000000001" y1="308.66" x2="595.8625000000001" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="550" y1="335.88" x2="550.0" y2="365.8" stroke="#000000" stroke-width="2.4" />
+      <polygon points="550,380.3 544.2,364.8 555.8,364.8" fill="#000000" />
+      <rect x="488.85" y="380.3" width="122.3" height="27.6" fill="#F3F3F3" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+      <polygon points="488.85,382.7 516.15,394.1 488.85,405.50000000000006" fill="#FFE599" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+    </g>
+    <g id="lookup-lane-4">
+      <line x1="709.1" y1="244.5" x2="709.1" y2="294.16" stroke="#000000" stroke-width="2.4" />
+      <polygon points="709.1,308.66 703.3000000000001,293.16 714.9,293.16" fill="#000000" />
+      <rect x="647.95" y="308.66" width="122.3" height="27.22" fill="#FFFFFF" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+      <line x1="663.2375000000001" y1="308.66" x2="663.2375000000001" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="678.5250000000001" y1="308.66" x2="678.5250000000001" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="693.8125" y1="308.66" x2="693.8125" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="709.1" y1="308.66" x2="709.1" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="724.3875" y1="308.66" x2="724.3875" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="739.6750000000001" y1="308.66" x2="739.6750000000001" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="754.9625000000001" y1="308.66" x2="754.9625000000001" y2="335.88" stroke="#000000" stroke-width="1.6" />
+      <line x1="709.1" y1="335.88" x2="709.1" y2="365.8" stroke="#000000" stroke-width="2.4" />
+      <polygon points="709.1,380.3 703.3000000000001,364.8 714.9,364.8" fill="#000000" />
+      <rect x="647.95" y="380.3" width="122.3" height="27.6" fill="#F3F3F3" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+      <polygon points="647.95,382.7 675.25,394.1 647.95,405.50000000000006" fill="#FFE599" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+    </g>
+    <g id="hardware-labels">
+      <text transform="translate(57.2 335.4) scale(0.92 1)" font-family="Inter" font-size="35" fill="#000000" font-style="normal">LUTs</text>
+      <text transform="translate(57.3 401.2) scale(0.88 1)" font-family="Inter" font-size="35.5" fill="#000000" font-style="normal">FFs</text>
+    </g>
+    <g id="reduction-stage-1">
+      <line x1="229.7" y1="407.90000000000003" x2="300.84288261204017" y2="444.9959316477067" stroke="#000000" stroke-width="2.4" />
+      <polygon points="313.7,451.7 297.27455752022905,449.67642906135313 302.6378122020637,439.3907351509853" fill="#000000" />
+      <line x1="391" y1="407.90000000000003" x2="326.31555503063197" y2="444.55172949105196" stroke="#000000" stroke-width="2.4" />
+      <polygon points="313.7,451.7 324.3262851050274,439.0125233057683 330.0449015121858,449.10496733027384" fill="#000000" />
+      <ellipse cx="313.7" cy="474.2" rx="22.85" ry="22.5" fill="#D9EAD3" stroke="#000000" stroke-width="1.6" />
+      <line x1="290.84999999999997" y1="474.2" x2="336.55" y2="474.2" stroke="#000000" stroke-width="1.6" />
+      <line x1="313.7" y1="451.7" x2="313.7" y2="496.7" stroke="#000000" stroke-width="1.6" />
+      <line x1="313.7" y1="496.7" x2="313.7" y2="506.70000000000005" stroke="#000000" stroke-width="2.4" />
+      <polygon points="313.7,521.2 307.9,505.70000000000005 319.5,505.70000000000005" fill="#000000" />
+      <rect x="252.54999999999998" y="521.2" width="122.3" height="27.6" fill="#F3F3F3" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+      <polygon points="252.54999999999998,523.6 279.84999999999997,535.0 252.54999999999998,546.4000000000001" fill="#FFE599" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+      <line x1="541.3" y1="407.90000000000003" x2="612.0560442111721" y2="444.9707504359969" stroke="#000000" stroke-width="2.4" />
+      <polygon points="624.9,451.7 608.4785543311689,449.6442465747002 613.8619539823715,439.369081943638" fill="#000000" />
+      <line x1="702.5" y1="407.90000000000003" x2="637.5274018826254" y2="444.5726778033635" stroke="#000000" stroke-width="2.4" />
+      <polygon points="624.9,451.7 635.5473283062208,439.0301775884763 641.24918606353,449.13209909457663" fill="#000000" />
+      <ellipse cx="624.9" cy="474.2" rx="22.85" ry="22.5" fill="#D9EAD3" stroke="#000000" stroke-width="1.6" />
+      <line x1="602.05" y1="474.2" x2="647.75" y2="474.2" stroke="#000000" stroke-width="1.6" />
+      <line x1="624.9" y1="451.7" x2="624.9" y2="496.7" stroke="#000000" stroke-width="1.6" />
+      <line x1="624.9" y1="496.7" x2="624.9" y2="506.70000000000005" stroke="#000000" stroke-width="2.4" />
+      <polygon points="624.9,521.2 619.1,505.70000000000005 630.6999999999999,505.70000000000005" fill="#000000" />
+      <rect x="563.75" y="521.2" width="122.3" height="27.6" fill="#F3F3F3" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+      <polygon points="563.75,523.6 591.05,535.0 563.75,546.4000000000001" fill="#FFE599" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+    </g>
+    <g id="reduction-stage-2">
+      <line x1="313.7" y1="548.8000000000001" x2="474.8565090844236" y2="592.5510248756171" stroke="#000000" stroke-width="2.4" />
+      <polygon points="488.85,596.35 472.37185069566516,597.8864229574075 475.4110307951715,586.6916302249464" fill="#000000" />
+      <line x1="624.9" y1="548.8000000000001" x2="502.5380623567504" y2="591.5659693857884" stroke="#000000" stroke-width="2.4" />
+      <polygon points="488.85,596.35 501.5684544115314,585.7608112972806 505.39567890290056,596.7112611826809" fill="#000000" />
+      <ellipse cx="488.85" cy="618.85" rx="22.85" ry="22.5" fill="#D9EAD3" stroke="#000000" stroke-width="1.6" />
+      <line x1="466.0" y1="618.85" x2="511.70000000000005" y2="618.85" stroke="#000000" stroke-width="1.6" />
+      <line x1="488.85" y1="596.35" x2="488.85" y2="641.35" stroke="#000000" stroke-width="1.6" />
+      <line x1="488.85" y1="641.35" x2="488.85" y2="651.15" stroke="#000000" stroke-width="2.4" />
+      <polygon points="488.85,665.65 483.05,650.15 494.65000000000003,650.15" fill="#000000" />
+      <rect x="427.70000000000005" y="665.65" width="122.3" height="27.6" fill="#F3F3F3" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+      <polygon points="427.70000000000005,668.05 455.00000000000006,679.4499999999999 427.70000000000005,690.85" fill="#FFE599" stroke="#000000" stroke-width="1.6" stroke-linejoin="round" />
+    </g>
+    <g id="cycle-delays">
+      <line x1="820.95" y1="314" x2="820.95" y2="396.59999999999997" stroke="#4A86E8" stroke-width="1.7" />
+      <polygon points="820.95,407.4 816.85,395.59999999999997 825.0500000000001,395.59999999999997" fill="#4A86E8" />
+      <text transform="translate(842.9 374.85) scale(0.945 1)" font-family="DejaVu Sans" font-size="41" fill="#3C78D8" font-style="normal">1</text>
+      <text transform="translate(875.2 375.55) scale(0.945 1)" font-family="Lato" font-size="46.8" fill="#3C78D8" font-style="normal">cycle</text>
+      <line x1="820.95" y1="451.9" x2="820.95" y2="534.5" stroke="#4A86E8" stroke-width="1.7" />
+      <polygon points="820.95,545.3 816.85,533.5 825.0500000000001,533.5" fill="#4A86E8" />
+      <text transform="translate(842.9 512.75) scale(0.945 1)" font-family="DejaVu Sans" font-size="41" fill="#3C78D8" font-style="normal">1</text>
+      <text transform="translate(875.2 513.4499999999999) scale(0.945 1)" font-family="Lato" font-size="46.8" fill="#3C78D8" font-style="normal">cycle</text>
+      <line x1="820.95" y1="590" x2="820.95" y2="672.6" stroke="#4A86E8" stroke-width="1.7" />
+      <polygon points="820.95,683.4 816.85,671.6 825.0500000000001,671.6" fill="#4A86E8" />
+      <text transform="translate(842.9 650.85) scale(0.945 1)" font-family="DejaVu Sans" font-size="41" fill="#3C78D8" font-style="normal">1</text>
+      <text transform="translate(875.2 651.55) scale(0.945 1)" font-family="Lato" font-size="46.8" fill="#3C78D8" font-style="normal">cycle</text>
+    </g>
+  </g>
+</svg>

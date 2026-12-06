@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="745" height="437" viewBox="0 0 745 437">
+  <defs>
+    <clipPath id="plot-clip">
+      <rect x="142.42" y="26.5" width="566.38" height="289.2" />
+    </clipPath>
+  </defs>
+  <rect width="745" height="437" fill="#FFFFFF" />
+  <g id="grid" stroke="#DFDFDF" stroke-width="2.34" stroke-dasharray="2.34 3.842" clip-path="url(#plot-clip)">
+    <line x1="142.42" y1="28.97" x2="142.42" y2="315.7" />
+    <line x1="284.015" y1="28.97" x2="284.015" y2="315.7" />
+    <line x1="425.61" y1="28.97" x2="425.61" y2="315.7" />
+    <line x1="567.2049999999999" y1="28.97" x2="567.2049999999999" y2="315.7" />
+    <line x1="708.8" y1="28.97" x2="708.8" y2="315.7" />
+    <line x1="142.42" y1="223.91999999999996" x2="708.8" y2="223.91999999999996" />
+    <line x1="142.42" y1="131.37999999999997" x2="708.8" y2="131.37999999999997" />
+    <line x1="142.42" y1="38.839999999999975" x2="708.8" y2="38.839999999999975" />
+  </g>
+  <g id="bandwidth-series" clip-path="url(#plot-clip)">
+    <g id="green-curve">
+      <line x1="142.42" y1="302.67154" x2="708.8" y2="247.5177" stroke="#3ED84C" stroke-width="5.85" />
+      <circle cx="142.42" cy="302.67154" r="7.25" fill="#3ED84C" />
+      <circle cx="227.37699999999998" cy="294.398464" r="7.25" fill="#3ED84C" />
+      <circle cx="312.33399999999995" cy="286.125388" r="7.25" fill="#3ED84C" />
+      <circle cx="397.291" cy="277.852312" r="7.25" fill="#3ED84C" />
+      <circle cx="482.24799999999993" cy="269.579236" r="7.25" fill="#3ED84C" />
+      <circle cx="567.2049999999999" cy="261.30616" r="7.25" fill="#3ED84C" />
+      <circle cx="652.162" cy="253.03308399999997" r="7.25" fill="#3ED84C" />
+    </g>
+    <g id="violet-curve">
+      <line x1="142.42" y1="261.30616" x2="708.8" y2="40.69079999999997" stroke="#7788EE" stroke-width="5.85" />
+      <rect x="135.17" y="254.05615999999998" width="14.5" height="14.5" fill="#7788EE" />
+      <rect x="220.12699999999998" y="220.96385599999996" width="14.5" height="14.5" fill="#7788EE" />
+      <rect x="305.08399999999995" y="187.87155199999998" width="14.5" height="14.5" fill="#7788EE" />
+      <rect x="390.041" y="154.779248" width="14.5" height="14.5" fill="#7788EE" />
+      <rect x="474.99799999999993" y="121.68694399999998" width="14.5" height="14.5" fill="#7788EE" />
+      <rect x="559.9549999999999" y="88.59463999999997" width="14.5" height="14.5" fill="#7788EE" />
+      <rect x="644.912" y="55.50233599999996" width="14.5" height="14.5" fill="#7788EE" />
+    </g>
+  </g>
+  <g id="axes">
+    <g id="spines-and-ticks" stroke="#000000" stroke-width="2.34">
+      <line x1="142.42" y1="26.5" x2="142.42" y2="315.7" />
+      <line x1="142.42" y1="315.7" x2="708.8" y2="315.7" />
+      <line x1="142.42" y1="315.7" x2="142.42" y2="326.0" />
+      <line x1="284.015" y1="315.7" x2="284.015" y2="326.0" />
+      <line x1="425.61" y1="315.7" x2="425.61" y2="326.0" />
+      <line x1="567.2049999999999" y1="315.7" x2="567.2049999999999" y2="326.0" />
+      <line x1="708.8" y1="315.7" x2="708.8" y2="326.0" />
+      <line x1="132.11999999999998" y1="223.91999999999996" x2="142.42" y2="223.91999999999996" />
+      <line x1="132.11999999999998" y1="131.37999999999997" x2="142.42" y2="131.37999999999997" />
+      <line x1="132.11999999999998" y1="38.839999999999975" x2="142.42" y2="38.839999999999975" />
+    </g>
+    <g id="tick-labels">
+      <text x="142.42" y="359.78" font-family="Nimbus Roman" font-size="34.8" text-anchor="middle">5</text>
+      <text x="284.015" y="359.78" font-family="Nimbus Roman" font-size="34.8" text-anchor="middle">10</text>
+      <text x="425.61" y="359.78" font-family="Nimbus Roman" font-size="34.8" text-anchor="middle">15</text>
+      <text x="567.2049999999999" y="359.78" font-family="Nimbus Roman" font-size="34.8" text-anchor="middle">20</text>
+      <text x="708.8" y="359.78" font-family="Nimbus Roman" font-size="34.8" text-anchor="middle">25</text>
+      <text x="121.85" y="236.09999999999997" font-family="Nimbus Roman" font-size="34.8" text-anchor="end">50</text>
+      <text x="121.85" y="143.55999999999997" font-family="Nimbus Roman" font-size="34.8" text-anchor="end">100</text>
+      <text x="121.85" y="51.019999999999975" font-family="Nimbus Roman" font-size="34.8" text-anchor="end">150</text>
+    </g>
+    <text x="425.60999999999996" y="408.0" font-family="Liberation Serif" font-size="40.9" text-anchor="middle">Round-Trip Latency (ms)</text>
+    <text x="0" y="0" font-family="Nimbus Roman" font-size="40.9" text-anchor="middle" transform="translate(49 171.5) rotate(-90)">Bitmap Size (KiB)</text>
+  </g>
+  <g id="legend">
+    <rect x="158.3" y="43.7" width="239.5" height="100.4" rx="5.6" fill="#FFFFFF" fill-opacity="0.8" stroke="#D5D6D5" stroke-width="2.4" />
+    <line x1="168.4" y1="67.68" x2="238.4" y2="67.68" stroke="#3ED84C" stroke-width="5.85" />
+    <circle cx="203.4" cy="67.68" r="7.25" fill="#3ED84C" />
+    <text x="261.1" y="78.99000000000001" font-family="Nimbus Roman" font-size="32" text-anchor="start">400 Gbps</text>
+    <line x1="168.4" y1="112.98" x2="238.4" y2="112.98" stroke="#7788EE" stroke-width="5.85" />
+    <rect x="196.15" y="105.73" width="14.5" height="14.5" fill="#7788EE" />
+    <text x="261.1" y="124.29" font-family="Nimbus Roman" font-size="32" text-anchor="start">1.6 Tbps</text>
+  </g>
+  <g id="scaling-factors">
+    <g id="latency-ratio">
+      <g stroke="#000000" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <line x1="152.61999999999998" y1="247.5177" x2="698.3" y2="247.5177" stroke-dasharray="12.97 5.57" />
+        <polyline points="165.61999999999998,254.11769999999999 152.61999999999998,247.5177 165.61999999999998,240.9177" />
+        <polyline points="685.3,254.11769999999999 698.3,247.5177 685.3,240.9177" />
+      </g>
+      <text x="425.60999999999996" y="229.0177" font-family="Liberation Serif" font-size="35" text-anchor="middle" font-weight="bold">5×</text>
+    </g>
+    <g id="bandwidth-ratio">
+      <g stroke="#000000" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <line x1="708.8" y1="50.79079999999997" x2="708.8" y2="237.21769999999998" stroke-dasharray="12.97 5.57" />
+        <polyline points="702.1999999999999,63.79079999999997 708.8,50.79079999999997 715.4,63.79079999999997" />
+        <polyline points="702.1999999999999,224.21769999999998 708.8,237.21769999999998 715.4,224.21769999999998" />
+      </g>
+      <text x="670.0999999999999" y="152.40425" font-family="Liberation Serif" font-size="35" text-anchor="middle" font-weight="bold">4×</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1058" height="466" viewBox="0 0 1058 466" font-family="Liberation Sans">
+  <title>Reconfiguration timeline</title>
+  <rect width="1058" height="466" fill="#ffffff" />
+  <g id="phase-request">
+    <circle cx="261.79999999999995" cy="30.6" r="9.35" fill="none" stroke="#0f739d" stroke-width="0.95" />
+    <text x="261.79999999999995" y="36.7" text-anchor="middle" font-size="17.6" fill="#0f739d">1</text>
+    <text x="278.29999999999995" y="38" text-anchor="start" font-size="20.52" fill="#0f739d">request</text>
+    <text x="299.04999999999995" y="62.9" text-anchor="middle" font-size="20.52" fill="#0f739d">(pr_download)</text>
+  </g>
+  <g id="phase-swap">
+    <circle cx="589.75" cy="30.6" r="9.35" fill="none" stroke="#b8534f" stroke-width="0.95" />
+    <text x="589.75" y="36.7" text-anchor="middle" font-size="17.6" fill="#b8534f">2</text>
+    <text x="606.25" y="38" text-anchor="start" font-size="20.52" fill="#b8534f">swap</text>
+    <text x="592.9652" y="62.9" text-anchor="end" font-size="20.52" fill="#b8534f">(old exits</text>
+    <polygon points="599.942,54.179 612.254,54.179 612.254,50.896 616.358,55.000 612.254,59.104 612.254,55.821 599.942,55.821" fill="#b8534f" />
+    <text x="623.3348" y="62.9" text-anchor="start" font-size="20.52" fill="#b8534f">new starts)</text>
+    <line x1="457.45" x2="457.45" y1="65.95" y2="392.4" stroke="#b8534f" stroke-width="1.54" stroke-dasharray="4.62 4.62" />
+  </g>
+  <g id="phase-ready">
+    <circle cx="880.45" cy="30.6" r="9.35" fill="none" stroke="#81b366" stroke-width="0.95" />
+    <text x="880.45" y="36.7" text-anchor="middle" font-size="17.6" fill="#81b366">3</text>
+    <text x="896.95" y="38" text-anchor="start" font-size="20.52" fill="#81b366">ready</text>
+    <text x="909.6" y="62.9" text-anchor="middle" font-size="20.52" fill="#81b366">(rm_ready)</text>
+    <line x1="775.65" x2="775.65" y1="65.95" y2="392.4" stroke="#81b366" stroke-width="1.54" stroke-dasharray="4.62 4.62" />
+  </g>
+  <g id="lane-host">
+    <text x="138.0" y="111.9" text-anchor="end" font-size="20.52" fill="#000000">Python / host</text>
+    <g id="host-request">
+      <rect x="150.2" y="71.55" width="297.7" height="66.7" rx="10.25" fill="#b0ddf0" stroke="#0f739d" stroke-width="1.04" />
+      <text x="298.44999999999993" y="111.94999999999999" text-anchor="middle" font-size="22.58" fill="#000000">write request</text>
+    </g>
+    <g id="host-swap">
+      <rect x="468.3" y="71.55" width="297.7" height="66.7" rx="10.25" fill="#b0ddf0" stroke="#0f739d" stroke-width="1.04" />
+      <text x="616.55" y="111.94999999999999" text-anchor="middle" font-size="22.58" fill="#000000">poll (advance clock)</text>
+    </g>
+    <g id="host-ready">
+      <rect x="786.45" y="71.55" width="246.3" height="66.7" rx="10.25" fill="#b0ddf0" stroke="#0f739d" stroke-width="1.04" />
+      <text x="909.0" y="111.94999999999999" text-anchor="middle" font-size="22.58" fill="#000000">done</text>
+    </g>
+  </g>
+  <g id="lane-static">
+    <text x="138.0" y="193.88" text-anchor="end" font-size="20.52" fill="#000000">Static region</text>
+    <g id="static-request">
+      <rect x="150.2" y="153.65" width="297.7" height="66.7" rx="10.25" fill="#fff1cc" stroke="#d6b75b" stroke-width="1.04" />
+      <text x="298.44999999999993" y="193.98000000000002" text-anchor="middle" font-size="22.58" fill="#000000">cycling</text>
+    </g>
+    <g id="static-swap">
+      <rect x="468.3" y="153.65" width="297.7" height="66.7" rx="10.25" fill="#fff1cc" stroke="#d6b75b" stroke-width="1.04" />
+      <text x="616.55" y="193.98000000000002" text-anchor="middle" font-size="22.58" fill="#000000">spin-wait (no RM)</text>
+    </g>
+    <g id="static-ready">
+      <rect x="786.45" y="153.65" width="246.3" height="66.7" rx="10.25" fill="#fff1cc" stroke="#d6b75b" stroke-width="1.04" />
+      <text x="909.0" y="193.98000000000002" text-anchor="middle" font-size="22.58" fill="#000000">cycling resumes</text>
+    </g>
+  </g>
+  <g id="lane-old">
+    <text x="138.0" y="275.96" text-anchor="end" font-size="20.52" fill="#000000">Old RM</text>
+    <g id="old-request">
+      <rect x="150.2" y="235.85" width="297.7" height="66.7" rx="10.25" fill="#f7cdcc" stroke="#b8534f" stroke-width="1.04" />
+      <text x="298.44999999999993" y="276.11" text-anchor="middle" font-size="22.58" fill="#000000">cycling</text>
+    </g>
+    <g id="old-swap">
+      <rect x="468.3" y="235.85" width="123.2" height="66.7" rx="10.25" fill="#f7cdcc" stroke="#b8534f" stroke-width="1.04" />
+      <text x="529.3" y="264.1" text-anchor="middle" font-size="20.52" fill="#000000">exit at</text>
+      <text x="529.3" y="288.75" text-anchor="middle" font-size="20.52" fill="#000000">barrier</text>
+    </g>
+  </g>
+  <g id="lane-new">
+    <text x="138.0" y="357.81" text-anchor="end" font-size="20.52" fill="#000000">New RM</text>
+    <g id="new-swap">
+      <rect x="468.3" y="317.82" width="297.7" height="66.7" rx="10.25" fill="#d5e7d4" stroke="#81b366" stroke-width="1.04" />
+      <text x="616.55" y="358.01" text-anchor="middle" font-size="22.58" fill="#000000">start + reset (10 cyc)</text>
+    </g>
+    <g id="new-ready">
+      <rect x="786.45" y="317.82" width="246.3" height="66.7" rx="10.25" fill="#d5e7d4" stroke="#81b366" stroke-width="1.04" />
+      <text x="879.2908" y="358.01" text-anchor="end" font-size="22.58" fill="#000000">cycling</text>
+      <polygon points="886.968,348.413 900.516,348.413 900.516,344.801 905.032,349.317 900.516,353.833 900.516,350.220 886.968,350.220" fill="#000000" />
+      <text x="912.7092" y="358.01" text-anchor="start" font-size="22.58" fill="#000000">rm_ready</text>
+    </g>
+  </g>
+  <g id="time-axis">
+    <line x1="150.2" x2="576.5" y1="399.87" y2="399.87" stroke="#666666" stroke-width="1.03" />
+    <line x1="612.4" x2="1032" y1="399.87" y2="399.87" stroke="#666666" stroke-width="1.03" />
+    <path d="M 1038 399.87 l -9.6 -4.8 2.6 4.8 -2.6 4.8 Z" fill="#666666" />
+    <text x="594.2" y="406.95" text-anchor="middle" font-size="19.5" fill="#000000">time</text>
+  </g>
+  <g id="barrier-note">
+    <text x="591.45" y="441.1" text-anchor="middle" font-size="19.5" fill="#23445c">barrier = 3 per-cycle sync points keeping all processes lock-step</text>
+  </g>
+</svg>

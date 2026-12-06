@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1055" viewBox="0 0 960 1055" font-family="Liberation Sans" font-size="23.5">
+  <title>Example task-parallel execution</title>
+  <rect width="960" height="1055" fill="#ffffff" />
+  <g id="execution-tree">
+    <ellipse cx="479.7" cy="350.25" rx="305.2" ry="35.2" fill="#637686" stroke="#304353" stroke-width="1.96" />
+    <text x="478.7" y="357.1" text-anchor="middle" fill="#ffffff" font-weight="normal">Rest of the Execution Tree</text>
+    <path d="M 454.09641597217484 71.75358402782517 L 398.67 113.07" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="none" />
+    <polygon points="0,0 -18,9 -13,0 -18,-9" transform="translate(389.0535840278252 120.24641597217483) rotate(143.29354545723967)" />
+    <path d="M 495.6035840278252 71.75358402782517 L 543.55 109.88" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="none" />
+    <polygon points="0,0 -18,9 -13,0 -18,-9" transform="translate(552.9464159721749 117.34641597217482) rotate(38.487932229441434)" />
+    <path d="M 347.5464159721748 161.75358402782518 L 314.61 201.05" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="none" />
+    <polygon points="0,0 -18,9 -13,0 -18,-9" transform="translate(306.90358402782516 210.24641597217482) rotate(129.96706004288097)" />
+    <path d="M 389.0535840278252 161.75358402782518 L 418.55 200.68" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="none" />
+    <polygon points="0,0 -18,9 -13,0 -18,-9" transform="translate(425.7964159721748 210.24641597217482) rotate(52.848930977037256)" />
+    <path d="M 594.4535840278252 158.85358402782515 L 624.26 200.49" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="none" />
+    <polygon points="0,0 -18,9 -13,0 -18,-9" transform="translate(631.2464159721749 210.24641597217482) rotate(54.40060583308134)" />
+    <path d="M 286.15 231 L 286.89 313.80" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="none" />
+    <polygon points="0,0 -18,9 -13,0 -18,-9" transform="translate(287 325.8) rotate(89.48628578527415)" />
+    <path d="M 446.55 231 L 446.25 301.20" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="none" />
+    <polygon points="0,0 -18,9 -13,0 -18,-9" transform="translate(446.2 313.2) rotate(90.24395865744853)" />
+    <path d="M 652 231 L 651.91 310.20" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="none" />
+    <polygon points="0,0 -18,9 -13,0 -18,-9" transform="translate(651.9 322.2) rotate(90.06282429446382)" />
+    <text x="409.5" y="54" text-anchor="middle" fill="#000000" font-weight="normal">Root</text>
+    <g id="node-T0">
+      <circle cx="474.85" cy="51" r="29.35" fill="#f8cecc" stroke="#b75350" stroke-width="1.96" />
+      <text x="473.05" y="58" text-anchor="middle" fill="#000000" font-weight="normal">T0</text>
+    </g>
+    <g id="node-T1">
+      <circle cx="368.3" cy="141" r="29.35" fill="#dae8fb" stroke="#6c8ebe" stroke-width="1.96" />
+      <text x="367.3" y="148" text-anchor="middle" fill="#000000" font-weight="normal">T1</text>
+    </g>
+    <g id="node-T2">
+      <circle cx="573.7" cy="138.1" r="29.35" fill="#d5e8d4" stroke="#82b266" stroke-width="1.96" />
+      <text x="572.7" y="146.0" text-anchor="middle" fill="#000000" font-weight="normal">T2</text>
+    </g>
+    <g id="node-T3">
+      <circle cx="286.15" cy="231" r="29.35" fill="#fff1cc" stroke="#d6b555" stroke-width="1.96" />
+      <text x="285.15" y="238" text-anchor="middle" fill="#000000" font-weight="normal">T3</text>
+    </g>
+    <g id="node-T4">
+      <circle cx="446.55" cy="231" r="29.35" fill="#e1d5e7" stroke="#9573a5" stroke-width="1.96" />
+      <text x="445.55" y="238" text-anchor="middle" fill="#000000" font-weight="normal">T4</text>
+    </g>
+    <g id="node-T5">
+      <circle cx="652" cy="231" r="29.35" fill="#f5f5f5" stroke="#666666" stroke-width="1.96" />
+      <text x="651" y="238" text-anchor="middle" fill="#333333" font-weight="normal">T5</text>
+    </g>
+  </g>
+  <g id="stage-a">
+    <text x="25" y="441" text-anchor="start" fill="#000000" font-weight="bold">(a)</text>
+    <g id="a-queue-and-pe-0">
+      <rect x="60.25" y="514.65" width="234.76" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="167" y="504" text-anchor="middle" fill="#000000" font-weight="normal">Task queue 0</text>
+      <rect x="375.1" y="514.65" width="78.3" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="414.25" y="560.9499999999999" text-anchor="middle" fill="#000000" font-weight="normal">PE 0</text>
+    </g>
+    <g id="a-queue-and-pe-1">
+      <rect x="60.25" y="638.85" width="234.76" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="167" y="627" text-anchor="middle" fill="#000000" font-weight="normal">Task queue 1</text>
+      <rect x="375.1" y="638.85" width="78.3" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="414.25" y="684.0500000000001" text-anchor="middle" fill="#000000" font-weight="normal">PE 1</text>
+    </g>
+    <g id="transfers-a">
+      <path d="M 252 523.4 C 306 441 416 438 427.66 469.25" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="15.65 15.65" />
+      <polygon points="0,0 -16,8.3 -16,-8.3" transform="translate(432.9 483.3) rotate(69.54104267020631)" />
+      <text x="290" y="449" text-anchor="middle" fill="#000000" font-weight="normal">Execute</text>
+    </g>
+    <g id="a-card-0-T0">
+      <rect x="222.65" y="523.4" width="58.7" height="58.7" fill="#f8cecc" stroke="#b75350" stroke-width="1.96" />
+      <text x="252.0" y="560.5" text-anchor="middle" fill="#000000" font-weight="normal">T0</text>
+    </g>
+    <g id="a-card-1-T0">
+      <rect x="418.25" y="483.3" width="58.7" height="58.7" fill="#f8cecc" stroke="#b75350" stroke-width="1.96" />
+      <text x="447.6" y="519.5" text-anchor="middle" fill="#000000" font-weight="normal">T0</text>
+    </g>
+  </g>
+  <g id="stage-b">
+    <text x="501.9" y="441" text-anchor="start" fill="#000000" font-weight="bold">(b)</text>
+    <g id="b-queue-and-pe-0">
+      <rect x="521.87" y="514.65" width="234.76" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="640.4" y="500" text-anchor="middle" fill="#000000" font-weight="normal">Task queue 0</text>
+      <rect x="836.75" y="515.65" width="78.3" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="874.0" y="560.9499999999999" text-anchor="middle" fill="#000000" font-weight="normal">PE 0</text>
+    </g>
+    <g id="b-queue-and-pe-1">
+      <rect x="521.87" y="638.85" width="234.76" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="640.4" y="627" text-anchor="middle" fill="#000000" font-weight="normal">Task queue 1</text>
+      <rect x="836.75" y="638.85" width="78.3" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="874.0" y="684.0500000000001" text-anchor="middle" fill="#000000" font-weight="normal">PE 1</text>
+    </g>
+    <g id="transfers-b">
+      <path d="M 836.8 553.8 L 772.60 553.07" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="none" />
+      <polygon points="0,0 -16,8.3 -16,-8.3" transform="translate(757.6 552.9) rotate(-179.34893961977053)" />
+      <text x="796.9" y="539" text-anchor="middle" fill="#000000" font-weight="normal">Spawn</text>
+    </g>
+    <g id="b-card-0-T2">
+      <rect x="619.8" y="523.4" width="58.7" height="58.7" fill="#d5e8d4" stroke="#82b266" stroke-width="1.96" />
+      <text x="649.15" y="560.5" text-anchor="middle" fill="#000000" font-weight="normal">T2</text>
+    </g>
+    <g id="b-card-1-T1">
+      <rect x="688.1" y="524.45" width="58.7" height="58.7" fill="#dae8fb" stroke="#6c8ebe" stroke-width="1.96" />
+      <text x="715.75" y="560.6500000000001" text-anchor="middle" fill="#000000" font-weight="normal">T1</text>
+    </g>
+    <g id="b-card-2-T0">
+      <rect x="879.8" y="484.3" width="58.7" height="58.7" fill="#f8cecc" stroke="#b75350" stroke-width="1.96" />
+      <text x="907.4499999999999" y="520.5" text-anchor="middle" fill="#000000" font-weight="normal">T0</text>
+    </g>
+  </g>
+  <g id="stage-c">
+    <text x="19.4" y="795" text-anchor="start" fill="#000000" font-weight="bold">(c)</text>
+    <g id="c-queue-and-pe-0">
+      <rect x="60.25" y="833" width="234.76" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="178.7" y="821" text-anchor="middle" fill="#000000" font-weight="normal">Task queue 0</text>
+      <rect x="365.35" y="833" width="78.3" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="404.5" y="877.9" text-anchor="middle" fill="#000000" font-weight="normal">PE 0</text>
+    </g>
+    <g id="c-queue-and-pe-1">
+      <rect x="60.25" y="957.27" width="234.76" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="178.7" y="944" text-anchor="middle" fill="#000000" font-weight="normal">Task queue 1</text>
+      <rect x="365.35" y="957.27" width="78.3" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="404.5" y="1002.47" text-anchor="middle" fill="#000000" font-weight="normal">PE 1</text>
+    </g>
+    <g id="transfers-c">
+      <path d="M 248.1 842.8 C 301 758 415 747 422.13 783.58" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="15.65 15.65" />
+      <polygon points="0,0 -16,8.3 -16,-8.3" transform="translate(425 798.3) rotate(78.96955691652452)" />
+      <path d="M 144.4 872 C 7 978 166 991 210.64 994.63" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="15.65 15.65" />
+      <polygon points="0,0 -18,9 -13,0 -18,-9" transform="translate(222.6 995.6) rotate(4.646335491195912)" />
+      <path d="M 252 966 C 308 938 361 934 396.91 935.41" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="15.65 15.65" />
+      <polygon points="0,0 -16,8.3 -16,-8.3" transform="translate(411.9 936) rotate(2.2501501030618916)" />
+      <text x="288.1" y="766" text-anchor="middle" fill="#000000" font-weight="normal">Execute</text>
+      <text x="335.2" y="928.2" text-anchor="middle" fill="#000000" font-weight="normal">Execute</text>
+      <text x="55.1" y="940" text-anchor="middle" fill="#000000" font-weight="normal">Steal</text>
+    </g>
+    <g id="c-card-0-T2">
+      <rect x="144.4" y="842.75" width="58.7" height="58.7" fill="#d5e8d4" stroke="#82b266" stroke-width="1.96" />
+      <text x="173.75" y="879.85" text-anchor="middle" fill="#000000" font-weight="normal">T2</text>
+    </g>
+    <g id="c-card-1-T1">
+      <rect x="218.75" y="842.75" width="58.7" height="58.7" fill="#dae8fb" stroke="#6c8ebe" stroke-width="1.96" />
+      <text x="248.1" y="879.85" text-anchor="middle" fill="#000000" font-weight="normal">T1</text>
+    </g>
+    <g id="c-card-2-T2">
+      <rect x="222.7" y="966.05" width="58.7" height="58.7" fill="#d5e8d4" stroke="#82b266" stroke-width="1.96" />
+      <text x="252.04999999999998" y="1003.15" text-anchor="middle" fill="#000000" font-weight="normal">T2</text>
+    </g>
+    <g id="c-card-3-T1">
+      <rect x="410.35" y="798.35" width="58.7" height="58.7" fill="#dae8fb" stroke="#6c8ebe" stroke-width="1.96" />
+      <text x="439.70000000000005" y="834.5500000000001" text-anchor="middle" fill="#000000" font-weight="normal">T1</text>
+    </g>
+    <g id="c-card-4-T2">
+      <rect x="412.25" y="921.7" width="58.7" height="58.7" fill="#d5e8d4" stroke="#82b266" stroke-width="1.96" />
+      <text x="441.6" y="957.9000000000001" text-anchor="middle" fill="#000000" font-weight="normal">T2</text>
+    </g>
+  </g>
+  <g id="stage-d">
+    <text x="501.9" y="793" text-anchor="start" fill="#000000" font-weight="bold">(d)</text>
+    <g id="d-queue-and-pe-0">
+      <rect x="520.87" y="833" width="234.76" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="642.5" y="821" text-anchor="middle" fill="#000000" font-weight="normal">Task queue 0</text>
+      <rect x="835.75" y="833" width="78.3" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="873.9" y="877.9" text-anchor="middle" fill="#000000" font-weight="normal">PE 0</text>
+      <rect x="566.9" y="842.99" width="23.5" height="58.7" fill="#637686" stroke="#304353" stroke-width="1.96" />
+      <rect x="598.1999999999999" y="842.99" width="23.5" height="58.7" fill="#637686" stroke="#304353" stroke-width="1.96" />
+      <rect x="629.5" y="842.99" width="23.5" height="58.7" fill="#637686" stroke="#304353" stroke-width="1.96" />
+      <rect x="660.8" y="842.99" width="23.5" height="58.7" fill="#637686" stroke="#304353" stroke-width="1.96" />
+      <rect x="692.1" y="842.99" width="23.5" height="58.7" fill="#637686" stroke="#304353" stroke-width="1.96" />
+      <rect x="723.4" y="842.99" width="23.5" height="58.7" fill="#637686" stroke="#304353" stroke-width="1.96" />
+    </g>
+    <g id="d-queue-and-pe-1">
+      <rect x="520.87" y="957.27" width="234.76" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="646.4" y="944" text-anchor="middle" fill="#000000" font-weight="normal">Task queue 1</text>
+      <rect x="835.75" y="957.27" width="78.3" height="76.3" fill="#ffffff" stroke="#000000" stroke-width="1.96" />
+      <text x="873.9" y="1002.47" text-anchor="middle" fill="#000000" font-weight="normal">PE 1</text>
+      <rect x="566.9" y="966.53" width="23.5" height="58.7" fill="#637686" stroke="#304353" stroke-width="1.96" />
+      <rect x="598.1999999999999" y="966.53" width="23.5" height="58.7" fill="#637686" stroke="#304353" stroke-width="1.96" />
+      <rect x="629.5" y="966.53" width="23.5" height="58.7" fill="#637686" stroke="#304353" stroke-width="1.96" />
+      <rect x="660.8" y="966.53" width="23.5" height="58.7" fill="#637686" stroke="#304353" stroke-width="1.96" />
+      <rect x="692.1" y="966.53" width="23.5" height="58.7" fill="#637686" stroke="#304353" stroke-width="1.96" />
+      <rect x="723.4" y="966.53" width="23.5" height="58.7" fill="#637686" stroke="#304353" stroke-width="1.96" />
+    </g>
+    <g id="transfers-d">
+      <path d="M 795 871.25 L 771.60 871.25" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="none" />
+      <polygon points="0,0 -16,8.3 -16,-8.3" transform="translate(756.6 871.25) rotate(180.0)" />
+      <path d="M 793 871.25 L 819.90 871.25" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="none" />
+      <polygon points="0,0 -16,8.3 -16,-8.3" transform="translate(834.9 871.25) rotate(0.0)" />
+      <path d="M 795 995.5 L 771.60 995.50" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="none" />
+      <polygon points="0,0 -16,8.3 -16,-8.3" transform="translate(756.6 995.5) rotate(180.0)" />
+      <path d="M 793 995.5 L 819.90 995.50" fill="none" stroke="#000000" stroke-width="1.96" stroke-dasharray="none" />
+      <polygon points="0,0 -16,8.3 -16,-8.3" transform="translate(834.9 995.5) rotate(0.0)" />
+    </g>
+    <g id="d-card-0-T">
+      <rect x="876" y="798.35" width="58.7" height="58.7" fill="#637686" stroke="#304353" stroke-width="1.96" />
+      <text x="905.35" y="834.5500000000001" text-anchor="middle" fill="#ffffff" font-weight="normal">T</text>
+    </g>
+    <g id="d-card-1-T">
+      <rect x="876" y="921.7" width="58.7" height="58.7" fill="#637686" stroke="#304353" stroke-width="1.96" />
+      <text x="905.35" y="957.9000000000001" text-anchor="middle" fill="#ffffff" font-weight="normal">T</text>
+    </g>
+  </g>
+</svg>

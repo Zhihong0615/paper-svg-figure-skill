@@ -1,0 +1,10 @@
+# Paper Context — Figure 8
+- **Paper**: Adaptive AIE–PL Systems for Efficient End-to-End Pyramidal 3D Image Registration
+- **Venue**: fccm26
+- **PDF**: `pdf/fccm26/fccm26-141.pdf`
+
+## Caption
+> Fig. 8. Latency comparison against literature. PeterPan 𝑜𝑛𝑙𝑦𝑃𝑦𝑟outperforms any other solution, with further gains attained using the DPPU (PeterPan2).
+
+## Citing Paragraphs in Paper
+- **[p.8]** We compare PeterPan2 configuration against hardware- accelerated solutions from the literature. In addition, we include two variants to isolate the contribution of each optimization: (i) 𝑇𝑅𝐼𝐿𝐿𝐼 𝑃𝑌𝑅, that integrates TRILLI into our pyra- midal registration pipeline (requiring a bitstream per level); (ii) PeterPan 𝑜𝑛𝑙𝑦𝑃𝑦𝑟, performing pyramidal registration on entire 3D images (no sub-volume extraction). Figure 8 reports end-to-end latency, including data transfers for each solution. For energy (J), we use the power costs in Table I. Overall, AIE– PL designs outperform GPU- and FPGA-based alternatives. Quantitatively, PeterPan2 achieves a 6.93× speedup over the fastest GPU solution (NVIDIA A100) and a 11.17× energy improvement over the most energy-efficient GPU alternative (still A100-accelerated). Then, by comparing the two AIE-PL alternatives, PeterPan2 and TRILLI, we prove the improvements achieved thanks to software programmability. First, we consider 𝑇𝑅𝐼𝐿𝐿𝐼 𝑃𝑌𝑅. This solution is 3.31× slower than the single- resolution TRILLI version. In other words, the reconfigurability overhead completely cancels any pyramidal benefit, leading to even worse performance than non-optimized applications. In contrast, the runtime-flexible PeterPan 𝑜𝑛𝑙𝑦𝑃𝑦𝑟removes such overheads and becomes 1.51× faster than single-resolution TRILLI and 5.01× faster than 𝑇𝑅𝐼𝐿𝐿𝐼 𝑃𝑌𝑅, directly quan- tifying the impact of avoiding reconfiguration. Finally, the complete PeterPan2 pipeline achieves a 3.06× speedup over single-resolution TRILLI and a 2.74× improvement in energy efficiency, despite a +4W higher power consumption (Table I).

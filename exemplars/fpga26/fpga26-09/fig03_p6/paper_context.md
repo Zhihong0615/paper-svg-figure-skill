@@ -1,0 +1,12 @@
+# Paper Context — Figure 3
+- **Paper**: EagerlyElastic: Correct-by-Construction Eager Execution in Dynamically-Scheduled HLS
+- **Venue**: fpga26
+- **PDF**: `pdf/fpga26/fpga26-09.pdf`
+
+## Caption
+> Figure 3: A selection of key elastic circuit rewrites patterns, formally verified to preserve correctness, which enable eager execution. Rewrite A enables eager execution on straight data paths, while Rewrite B, C and D enables eager execution to continue when control flow converges.
+
+## Citing Paragraphs in Paper
+- **[p.6]** We now move to discuss the core contributions of this work: en- abling eager execution on elastic circuits. EagerlyElastic consists of a set of circuit rewrite patterns and rewrite sequences, which transform a standard elastic circuit into an eagerly-executing elas- tic circuit, through the downward motion of suppressor units. Our rewrites are formally proven, given a specific context, to preserve circuit correctness using the ElasticMiter [9] framework. Fig. 3 shows a selection of rewrites most important to this process.
+- **[p.6]** Rewrite A, on the left side of Fig. 3, is our simplest, most general, and most essential rewrite: eager execution is enabled on elastic circuits through the downward movement of suppressor units. It applies to almost all elastic units, including all logical units, arith- metic units, and fork units. As writes to memory can never be eagerly executed, Rewrite A does not apply to store units. We com- mit or discard the results of eager execution directly before store operations—all computation is done eagerly, but the store operation itself receives the same inputs as without eager execution. Rewrite A applies to many of the load units in Dynamatic [5], enabling data to be eagerly loaded. However, while there is no academic reason that can block eager execution of a load, we currently do
+- **[p.8]** Rewrite D, shown in Fig. 3, is a key rewrite, as it allows eager execution of loop iterations. At the execution start, and each time the loop exits (i.e. when C is False), Rewrite D enables a single token from "A" to pass the mux without waiting for the select input, allowing the loop to be eagerly re-entered once for each distinct time the loop executes. Tokens from "A" are then combined with the branch condition at the suppressor. Tokens from "B" are combined with True tokens at the suppressor, and so are never suppressed.

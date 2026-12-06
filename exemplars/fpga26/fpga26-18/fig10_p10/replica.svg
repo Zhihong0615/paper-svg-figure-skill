@@ -1,0 +1,377 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="Nimbus Roman" xmlns="http://www.w3.org/2000/svg" width="1009" height="508" viewBox="0 0 1009 508">
+  <title>Average throughput by quartet class</title>
+  <rect width="1009" height="508" fill="#FFFFFF" />
+  <g id="class-dividers" stroke="#656665" stroke-width="4.1500" stroke-dasharray="4.15 6.8475">
+    <line x1="451.4150" y1="444.2310" x2="451.4150" y2="62.6740" />
+    <line x1="769.0950" y1="444.2310" x2="769.0950" y2="62.6740" />
+  </g>
+  <g id="axis-frame" stroke="#000000" stroke-width="2.0750">
+    <rect x="113.8800" y="62.6740" width="873.6200" height="381.5570" fill="none" />
+    <line x1="113.8800" y1="444.2310" x2="126.3300" y2="444.2310" />
+    <line x1="987.5000" y1="444.2310" x2="975.0500" y2="444.2310" />
+    <line x1="113.8800" y1="367.9196" x2="126.3300" y2="367.9196" />
+    <line x1="987.5000" y1="367.9196" x2="975.0500" y2="367.9196" />
+    <line x1="113.8800" y1="291.6082" x2="126.3300" y2="291.6082" />
+    <line x1="987.5000" y1="291.6082" x2="975.0500" y2="291.6082" />
+    <line x1="113.8800" y1="215.2968" x2="126.3300" y2="215.2968" />
+    <line x1="987.5000" y1="215.2968" x2="975.0500" y2="215.2968" />
+    <line x1="113.8800" y1="138.9854" x2="126.3300" y2="138.9854" />
+    <line x1="987.5000" y1="138.9854" x2="975.0500" y2="138.9854" />
+    <line x1="113.8800" y1="62.6740" x2="126.3300" y2="62.6740" />
+    <line x1="987.5000" y1="62.6740" x2="975.0500" y2="62.6740" />
+    <line x1="153.5900" y1="444.2310" x2="153.5900" y2="431.7810" />
+    <line x1="272.7200" y1="444.2310" x2="272.7200" y2="431.7810" />
+    <line x1="471.2700" y1="444.2310" x2="471.2700" y2="431.7810" />
+    <line x1="630.1100" y1="444.2310" x2="630.1100" y2="431.7810" />
+    <line x1="828.6600" y1="444.2310" x2="828.6600" y2="431.7810" />
+    <line x1="947.7900" y1="444.2310" x2="947.7900" y2="431.7810" />
+  </g>
+  <g id="tick-labels">
+    <text x="83.042" y="455.5410" font-size="33.0750">0</text>
+    <text x="66.505 83.042" y="379.2296" font-size="33.0750">10</text>
+    <text x="66.505 83.042" y="302.9182" font-size="33.0750">20</text>
+    <text x="66.505 83.042" y="226.6068" font-size="33.0750">30</text>
+    <text x="66.505 83.042" y="150.2954" font-size="33.0750">40</text>
+    <text x="66.505 83.042" y="73.9840" font-size="33.0750">50</text>
+    <text x="116.627 126.235 137.492" y="480.0010" font-size="28.9400">[ss</text>
+    <line x1="153.1400" y1="458.5300" x2="153.1400" y2="487.1700" stroke="#000000" stroke-width="1.3000" />
+    <text x="158.500 169.758 181.015" y="480.0010" font-size="28.9400">ss]</text>
+    <text x="232.544 242.152 256.622" y="480.0010" font-size="28.9400">[pp</text>
+    <line x1="275.4823" y1="458.5300" x2="275.4823" y2="487.1700" stroke="#000000" stroke-width="1.3000" />
+    <text x="280.842 292.100 303.358" y="480.0010" font-size="28.9400">ss]</text>
+    <text x="431.094 440.702 455.172" y="480.0010" font-size="28.9400">[dd</text>
+    <line x1="474.0323" y1="458.5300" x2="474.0323" y2="487.1700" stroke="#000000" stroke-width="1.3000" />
+    <text x="479.392 490.650 501.908" y="480.0010" font-size="28.9400">ss]</text>
+    <text x="586.722 596.330 610.800" y="480.0010" font-size="28.9400">[pp</text>
+    <line x1="629.6600" y1="458.5300" x2="629.6600" y2="487.1700" stroke="#000000" stroke-width="1.3000" />
+    <text x="635.020 649.490 663.960" y="480.0010" font-size="28.9400">pp]</text>
+    <text x="785.272 794.880 809.350" y="480.0010" font-size="28.9400">[dd</text>
+    <line x1="828.2100" y1="458.5300" x2="828.2100" y2="487.1700" stroke="#000000" stroke-width="1.3000" />
+    <text x="833.570 848.040 862.510" y="480.0010" font-size="28.9400">pp]</text>
+    <text x="904.402 914.010 928.480" y="480.0010" font-size="28.9400">[dd</text>
+    <line x1="947.3400" y1="458.5300" x2="947.3400" y2="487.1700" stroke="#000000" stroke-width="1.3000" />
+    <text x="952.700 967.170 981.640" y="480.0010" font-size="28.9400">dd]</text>
+  </g>
+  <g id="y-axis-title">
+    <text x="0.000 20.176 36.713 47.694 64.232 80.769 97.307 113.844 130.382 146.919 156.081 164.350 175.331 193.687 204.668 213.830 239.529 248.691 257.853 266.188 282.229 296.881 305.150 328.997 349.173 371.201 382.182 400.538" y="0" font-size="33.0750" transform="translate(43.022 459.508) rotate(-90)">Throughput (Primitive GERIS)</text>
+  </g>
+  <g id="throughput-series">
+    <g id="series-ink">
+      <polyline points="153.5900,431.7632 193.3000,406.8285 233.0100,369.4237 272.7200,332.0227 312.4300,332.0227 352.1400,219.8068 391.8500,219.8083 431.5600,107.6092 471.2700,301.3494 510.9800,301.1937 550.6900,229.7273 590.4000,229.6716 630.1100,255.8403 669.8200,229.7548 709.5300,229.6846 749.2400,229.6609 788.9500,284.8516 828.6600,257.5390 868.3700,248.6601 908.0800,218.9254 947.7900,211.6445" fill="none" stroke="#000000" stroke-width="4.1500" stroke-linejoin="round" stroke-linecap="square" />
+      <g transform="translate(153.5900 431.7632) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(193.3000 406.8285) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(233.0100 369.4237) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(272.7200 332.0227) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(312.4300 332.0227) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(352.1400 219.8068) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(391.8500 219.8083) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(431.5600 107.6092) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(471.2700 301.3494) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(510.9800 301.1937) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(550.6900 229.7273) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(590.4000 229.6716) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(630.1100 255.8403) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(669.8200 229.7548) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(709.5300 229.6846) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(749.2400 229.6609) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(788.9500 284.8516) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(828.6600 257.5390) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(868.3700 248.6601) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(908.0800 218.9254) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <g transform="translate(947.7900 211.6445) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+    </g>
+    <g id="series-seri">
+      <polyline points="153.5900,430.2393 193.3000,401.9552 233.0100,358.3433 272.7200,334.9882 312.4300,370.3822 352.1400,299.4942 391.8500,295.7702 431.5600,321.7802 471.2700,304.8383 510.9800,368.5186 550.6900,302.1407 590.4000,371.2643 630.1100,379.1366 669.8200,309.6948 709.5300,282.1830 749.2400,304.7086 788.9500,287.5927 828.6600,308.9080 868.3700,309.4841 908.0800,269.9678 947.7900,332.5470" fill="none" stroke="#FF0000" stroke-width="4.1500" stroke-linejoin="round" stroke-dasharray="15.355000000000002 6.640000000000001" />
+      <g transform="translate(153.5900 430.2393) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(193.3000 401.9552) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(233.0100 358.3433) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(272.7200 334.9882) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(312.4300 370.3822) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(352.1400 299.4942) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(391.8500 295.7702) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(431.5600 321.7802) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(471.2700 304.8383) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(510.9800 368.5186) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(550.6900 302.1407) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(590.4000 371.2643) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(630.1100 379.1366) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(669.8200 309.6948) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(709.5300 282.1830) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(749.2400 304.7086) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(788.9500 287.5927) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(828.6600 308.9080) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(868.3700 309.4841) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(908.0800 269.9678) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <g transform="translate(947.7900 332.5470) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+    </g>
+    <g id="series-cpu">
+      <polyline points="153.5900,432.4325 193.3000,422.2579 233.0100,406.5423 272.7200,388.0864 312.4300,389.5890 352.1400,340.7077 391.8500,351.0792 431.5600,311.5362 471.2700,283.5383 510.9800,328.6696 550.6900,263.1135 590.4000,282.3280 630.1100,222.3388 669.8200,274.3183 709.5300,303.1923 749.2400,241.6113 788.9500,300.4351 828.6600,237.2302 868.3700,283.0514 908.0800,276.3848 947.7900,302.1613" fill="none" stroke="#0000FF" stroke-width="4.1500" stroke-linejoin="round" stroke-dasharray="26.560000000000002 6.640000000000001 4.15 6.640000000000001" />
+      <g transform="translate(153.5900 432.4325) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(193.3000 422.2579) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(233.0100 406.5423) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(272.7200 388.0864) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(312.4300 389.5890) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(352.1400 340.7077) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(391.8500 351.0792) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(431.5600 311.5362) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(471.2700 283.5383) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(510.9800 328.6696) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(550.6900 263.1135) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(590.4000 282.3280) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(630.1100 222.3388) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(669.8200 274.3183) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(709.5300 303.1923) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(749.2400 241.6113) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(788.9500 300.4351) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(828.6600 237.2302) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(868.3700 283.0514) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(908.0800 276.3848) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <g transform="translate(947.7900 302.1613) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+    </g>
+    <g id="series-gpu">
+      <polyline points="153.5900,409.2071 193.3000,374.3244 233.0100,342.1004 272.7200,294.4935 312.4300,313.7568 352.1400,246.7623 391.8500,285.5857 431.5600,212.2344 471.2700,200.4924 510.9800,302.3200 550.6900,173.5415 590.4000,235.0668 630.1100,209.2331 669.8200,145.1178 709.5300,226.7527 749.2400,206.4760 788.9500,195.7451 828.6600,179.8387 868.3700,286.6380 908.0800,284.7096 947.7900,331.9372" fill="none" stroke="#007F00" stroke-width="4.1500" stroke-linejoin="round" stroke-dasharray="4.15 6.8475" />
+      <g transform="translate(153.5900 409.2071) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(193.3000 374.3244) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(233.0100 342.1004) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(272.7200 294.4935) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(312.4300 313.7568) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(352.1400 246.7623) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(391.8500 285.5857) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(431.5600 212.2344) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(471.2700 200.4924) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(510.9800 302.3200) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(550.6900 173.5415) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(590.4000 235.0668) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(630.1100 209.2331) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(669.8200 145.1178) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(709.5300 226.7527) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(749.2400 206.4760) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(788.9500 195.7451) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(828.6600 179.8387) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(868.3700 286.6380) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(908.0800 284.7096) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <g transform="translate(947.7900 331.9372) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+    </g>
+  </g>
+  <g id="legend">
+    <g id="key-ink">
+      <polyline points="155.1300,104.1800 221.5300,104.1800" fill="none" stroke="#000000" stroke-width="4.1500" stroke-linejoin="round" stroke-linecap="square" />
+      <g transform="translate(188.3300 104.1800) scale(1.0)" stroke="#000000" stroke-width="4.1500">
+        <circle cx="0" cy="0" r="4.1500" fill="#000000" />
+      </g>
+      <text x="248.090 266.447 290.294 312.322 334.350 354.525 376.553" y="116.0200" font-size="33.0750">SORCERI</text>
+    </g>
+    <g id="key-seri">
+      <polyline points="155.1300,151.1800 221.5300,151.1800" fill="none" stroke="#FF0000" stroke-width="4.1500" stroke-linejoin="round" stroke-dasharray="15.355000000000002 6.640000000000001" />
+      <g transform="translate(188.3300 151.1800) scale(1.0)" stroke="#FF0000" stroke-width="4.1500">
+        <polygon points="0,4.15 4.15,-4.15 -4.15,-4.15" fill="#FF0000" />
+      </g>
+      <text x="248.090 266.447 286.622 308.650" y="163.0200" font-size="33.0750">SERI</text>
+    </g>
+    <g id="key-cpu">
+      <polyline points="454.1500,104.1800 520.5500,104.1800" fill="none" stroke="#0000FF" stroke-width="4.1500" stroke-linejoin="round" stroke-dasharray="26.560000000000002 6.640000000000001 4.15 6.640000000000001" />
+      <g transform="translate(487.3500 104.1800) scale(1.0)" stroke="#0000FF" stroke-width="4.1500">
+        <path d="M-6.225 6.225L6.225 -6.225 M-6.225 -6.225L6.225 6.225" fill="none" />
+      </g>
+      <text x="547.110 563.648 580.185 591.166 613.194 631.550" y="116.0200" font-size="33.0750">64-CPU</text>
+    </g>
+    <g id="key-gpu">
+      <polyline points="721.9200,104.1800 788.3200,104.1800" fill="none" stroke="#007F00" stroke-width="4.1500" stroke-linejoin="round" stroke-dasharray="4.15 6.8475" />
+      <g transform="translate(755.1200 104.1800) scale(1.0)" stroke="#007F00" stroke-width="4.1500">
+        <path d="M0 0V-10.375 M0 0L-8.3 5.1875 M0 0L8.3 5.1875" fill="none" />
+      </g>
+      <text x="814.880 838.727 855.265 871.802 880.071 903.918 922.275" y="116.0200" font-size="33.0750">A40 GPU</text>
+    </g>
+  </g>
+  <g id="regime-headings">
+    <line x1="114.9600" y1="20.6900" x2="114.9600" y2="51.1700" stroke="#000000" stroke-width="2.4900" stroke-linecap="square" />
+    <line x1="450.9400" y1="20.6900" x2="450.9400" y2="51.1700" stroke="#000000" stroke-width="2.4900" stroke-linecap="square" />
+    <line x1="768.8600" y1="20.6900" x2="768.8600" y2="51.1700" stroke="#000000" stroke-width="2.4900" stroke-linecap="square" />
+    <line x1="986.2100" y1="20.6900" x2="986.2100" y2="51.1700" stroke="#000000" stroke-width="2.4900" stroke-linecap="square" />
+    <text x="0" y="0" font-size="28.9400" font-family="Nimbus Roman" transform="translate(250.675 42.30) skewX(-13)">μ</text>
+    <line x1="277.6750" y1="31.8700" x2="296.6750" y2="31.8700" stroke="#000000" stroke-width="1.1600" />
+    <line x1="277.6750" y1="37.4200" x2="296.6750" y2="37.4200" stroke="#000000" stroke-width="1.1600" />
+    <text x="305.095" y="42.3000" font-size="28.9400">1</text>
+    <text x="320.3750" y="42.3000" font-size="28.9400" font-style="italic">,</text>
+    <text x="330.795" y="42.3000" font-size="28.9400">2</text>
+    <text x="0" y="0" font-size="28.9400" font-family="Nimbus Roman" transform="translate(577.253 42.30) skewX(-13)">μ</text>
+    <line x1="604.2530" y1="31.8700" x2="623.2530" y2="31.8700" stroke="#000000" stroke-width="1.1600" />
+    <line x1="604.2530" y1="37.4200" x2="623.2530" y2="37.4200" stroke="#000000" stroke-width="1.1600" />
+    <text x="631.673" y="42.3000" font-size="28.9400">3</text>
+    <text x="0" y="0" font-size="28.9400" font-family="Nimbus Roman" transform="translate(836.299 42.30) skewX(-13)">μ</text>
+    <line x1="863.2990" y1="31.8700" x2="882.2990" y2="31.8700" stroke="#000000" stroke-width="1.1600" />
+    <line x1="863.2990" y1="37.4200" x2="882.2990" y2="37.4200" stroke="#000000" stroke-width="1.1600" />
+    <text x="890.719" y="42.3000" font-size="28.9400">4</text>
+    <text x="905.9990" y="42.3000" font-size="28.9400" font-style="italic">,</text>
+    <text x="916.419" y="42.3000" font-size="28.9400">5</text>
+  </g>
+</svg>

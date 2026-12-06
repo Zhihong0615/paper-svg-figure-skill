@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="993" height="504" viewBox="0 0 993 504" font-family="DejaVu Sans">
+  <title>Placement quality normalized to manual placement</title>
+  <rect x="0" y="0" width="993" height="504" fill="#ffffff" />
+  <g id="metric-groups">
+    <g id="metric-1">
+      <g id="metric-1-manual">
+        <rect x="159.1662" y="190.2600" width="28.6625" height="214.6000" fill="#1f77b4" />
+        <text x="179.3475" y="187.6600" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 179.3475 187.66)">1</text>
+      </g>
+      <g id="metric-1-sa">
+        <rect x="187.8287" y="175.2380" width="28.6625" height="229.6220" fill="#ff7e0e" />
+        <text x="208.0100" y="172.6380" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 208.01 172.63800000000003)">1.07</text>
+      </g>
+      <g id="metric-1-lsmo">
+        <rect x="216.4912" y="168.8000" width="28.6625" height="236.0600" fill="#2c9f2c" />
+        <text x="236.6725" y="166.2000" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 236.67249999999999 166.20000000000002)">1.1</text>
+      </g>
+      <line x1="202.1600" y1="404.8600" x2="202.1600" y2="408.1600" stroke="#000000" stroke-width="0.6700" />
+      <text x="202.1600" y="422.1000" text-anchor="middle" font-size="15.1500" font-weight="normal">NPU Runtime</text>
+    </g>
+    <g id="metric-2">
+      <g id="metric-2-manual">
+        <rect x="273.8162" y="190.2600" width="28.6625" height="214.6000" fill="#1f77b4" />
+        <text x="293.9975" y="187.6600" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 293.9975 187.66)">1</text>
+      </g>
+      <g id="metric-2-sa">
+        <rect x="302.4787" y="207.4280" width="28.6625" height="197.4320" fill="#ff7e0e" />
+        <text x="322.6600" y="204.8280" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 322.66 204.82800000000003)">0.92</text>
+      </g>
+      <g id="metric-2-lsmo">
+        <rect x="331.1413" y="205.2820" width="28.6625" height="199.5780" fill="#2c9f2c" />
+        <text x="351.3225" y="202.6820" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 351.32250000000005 202.682)">0.93</text>
+      </g>
+      <line x1="316.8100" y1="404.8600" x2="316.8100" y2="408.1600" stroke="#000000" stroke-width="0.6700" />
+      <text x="316.8100" y="422.1000" text-anchor="middle" font-size="15.1500" font-weight="normal">Total</text>
+      <text x="316.8100" y="439.2000" text-anchor="middle" font-size="15.1500" font-weight="normal">Route Length</text>
+    </g>
+    <g id="metric-3">
+      <g id="metric-3-manual">
+        <rect x="388.4663" y="190.2600" width="28.6625" height="214.6000" fill="#1f77b4" />
+        <text x="408.6475" y="187.6600" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 408.64750000000004 187.66)">1</text>
+      </g>
+      <g id="metric-3-sa">
+        <rect x="417.1288" y="173.0920" width="28.6625" height="231.7680" fill="#ff7e0e" />
+        <text x="437.3100" y="170.4920" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 437.31000000000006 170.492)">1.08</text>
+      </g>
+      <g id="metric-3-lsmo">
+        <rect x="445.7913" y="173.0920" width="28.6625" height="231.7680" fill="#2c9f2c" />
+        <text x="465.9725" y="170.4920" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 465.9725000000001 170.492)">1.08</text>
+      </g>
+      <line x1="431.4600" y1="404.8600" x2="431.4600" y2="408.1600" stroke="#000000" stroke-width="0.6700" />
+      <text x="431.4600" y="422.1000" text-anchor="middle" font-size="15.1500" font-weight="normal">Num Net</text>
+      <text x="431.4600" y="439.2000" text-anchor="middle" font-size="15.1500" font-weight="normal">Using</text>
+      <text x="431.4600" y="456.3000" text-anchor="middle" font-size="15.1500" font-weight="normal">Shared Memory</text>
+    </g>
+    <g id="metric-4">
+      <g id="metric-4-manual">
+        <rect x="503.1162" y="190.2600" width="28.6625" height="214.6000" fill="#1f77b4" />
+        <text x="523.2975" y="187.6600" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 523.2975 187.66)">1</text>
+      </g>
+      <g id="metric-4-sa">
+        <rect x="531.7788" y="203.1360" width="28.6625" height="201.7240" fill="#ff7e0e" />
+        <text x="551.9600" y="200.5360" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 551.96 200.53600000000003)">0.94</text>
+      </g>
+      <g id="metric-4-lsmo">
+        <rect x="560.4413" y="203.1360" width="28.6625" height="201.7240" fill="#2c9f2c" />
+        <text x="580.6225" y="200.5360" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 580.6225000000001 200.53600000000003)">0.94</text>
+      </g>
+      <line x1="546.1100" y1="404.8600" x2="546.1100" y2="408.1600" stroke="#000000" stroke-width="0.6700" />
+      <text x="546.1100" y="422.1000" text-anchor="middle" font-size="15.1500" font-weight="normal">Num Net</text>
+      <text x="546.1100" y="439.2000" text-anchor="middle" font-size="15.1500" font-weight="normal">Using</text>
+      <text x="546.1100" y="456.3000" text-anchor="middle" font-size="15.1500" font-weight="normal">AXI Stream</text>
+    </g>
+    <g id="metric-5">
+      <g id="metric-5-manual">
+        <rect x="617.7663" y="190.2600" width="28.6625" height="214.6000" fill="#1f77b4" />
+        <text x="637.9475" y="187.6600" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 637.9475 187.66)">1</text>
+      </g>
+      <g id="metric-5-sa">
+        <rect x="646.4288" y="198.8440" width="28.6625" height="206.0160" fill="#ff7e0e" />
+        <text x="666.6100" y="196.2440" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 666.61 196.24400000000003)">0.96</text>
+      </g>
+      <g id="metric-5-lsmo">
+        <rect x="675.0913" y="185.9680" width="28.6625" height="218.8920" fill="#2c9f2c" />
+        <text x="695.2725" y="183.3680" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 695.2725 183.36800000000002)">1.02</text>
+      </g>
+      <line x1="660.7600" y1="404.8600" x2="660.7600" y2="408.1600" stroke="#000000" stroke-width="0.6700" />
+      <text x="660.7600" y="422.1000" text-anchor="middle" font-size="15.1500" font-weight="normal">Average</text>
+      <text x="660.7600" y="439.2000" text-anchor="middle" font-size="15.1500" font-weight="normal">AXI Stream</text>
+      <text x="660.7600" y="456.3000" text-anchor="middle" font-size="15.1500" font-weight="normal">Route Length</text>
+    </g>
+    <g id="metric-6">
+      <g id="metric-6-manual">
+        <rect x="732.4162" y="190.2600" width="28.6625" height="214.6000" fill="#1f77b4" />
+        <text x="752.5975" y="187.6600" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 752.5975 187.66)">1</text>
+      </g>
+      <g id="metric-6-sa">
+        <rect x="761.0788" y="192.4060" width="28.6625" height="212.4540" fill="#ff7e0e" />
+        <text x="781.2600" y="189.8060" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 781.26 189.80600000000004)">0.99</text>
+      </g>
+      <g id="metric-6-lsmo">
+        <rect x="789.7413" y="192.4060" width="28.6625" height="212.4540" fill="#2c9f2c" />
+        <text x="809.9225" y="189.8060" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 809.9225 189.80600000000004)">0.99</text>
+      </g>
+      <line x1="775.4100" y1="404.8600" x2="775.4100" y2="408.1600" stroke="#000000" stroke-width="0.6700" />
+      <text x="775.4100" y="422.1000" text-anchor="middle" font-size="15.1500" font-weight="normal">Total</text>
+      <text x="775.4100" y="439.2000" text-anchor="middle" font-size="15.1500" font-weight="normal">Buffer Usage</text>
+    </g>
+    <g id="metric-7">
+      <g id="metric-7-manual">
+        <rect x="847.0663" y="190.2600" width="28.6625" height="214.6000" fill="#1f77b4" />
+        <text x="867.2475" y="187.6600" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 867.2475000000001 187.66)">1</text>
+      </g>
+      <g id="metric-7-sa">
+        <rect x="875.7288" y="190.2600" width="28.6625" height="214.6000" fill="#ff7e0e" />
+        <text x="895.9100" y="187.6600" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 895.9100000000001 187.66)">1</text>
+      </g>
+      <g id="metric-7-lsmo">
+        <rect x="904.3913" y="190.2600" width="28.6625" height="214.6000" fill="#2c9f2c" />
+        <text x="924.5725" y="187.6600" text-anchor="start" font-size="21.0600" font-weight="normal" transform="rotate(-90 924.5725000000001 187.66)">1</text>
+      </g>
+      <line x1="890.0600" y1="404.8600" x2="890.0600" y2="408.1600" stroke="#000000" stroke-width="0.6700" />
+      <text x="890.0600" y="422.1000" text-anchor="middle" font-size="15.1500" font-weight="normal">Average</text>
+      <text x="890.0600" y="439.2000" text-anchor="middle" font-size="15.1500" font-weight="normal">Buffer Usage</text>
+      <text x="890.0600" y="456.3000" text-anchor="middle" font-size="15.1500" font-weight="normal">per Compute Tile</text>
+    </g>
+  </g>
+  <g id="axes-and-grid">
+    <line x1="117.0600" y1="404.8600" x2="120.3600" y2="404.8600" stroke="#000000" stroke-width="0.6700" />
+    <text x="114.8600" y="412.9600" text-anchor="end" font-size="21.2800" font-weight="normal">0.00</text>
+    <line x1="120.3600" y1="351.2100" x2="971.8100" y2="351.2100" stroke="#b0b0b0" stroke-width="0.6800" stroke-dasharray="2.46 1.05" opacity="0.6000" />
+    <line x1="117.0600" y1="351.2100" x2="120.3600" y2="351.2100" stroke="#000000" stroke-width="0.6700" />
+    <text x="114.8600" y="359.3100" text-anchor="end" font-size="21.2800" font-weight="normal">0.25</text>
+    <line x1="120.3600" y1="297.5600" x2="971.8100" y2="297.5600" stroke="#b0b0b0" stroke-width="0.6800" stroke-dasharray="2.46 1.05" opacity="0.6000" />
+    <line x1="117.0600" y1="297.5600" x2="120.3600" y2="297.5600" stroke="#000000" stroke-width="0.6700" />
+    <text x="114.8600" y="305.6600" text-anchor="end" font-size="21.2800" font-weight="normal">0.50</text>
+    <line x1="120.3600" y1="243.9100" x2="971.8100" y2="243.9100" stroke="#b0b0b0" stroke-width="0.6800" stroke-dasharray="2.46 1.05" opacity="0.6000" />
+    <line x1="117.0600" y1="243.9100" x2="120.3600" y2="243.9100" stroke="#000000" stroke-width="0.6700" />
+    <text x="114.8600" y="252.0100" text-anchor="end" font-size="21.2800" font-weight="normal">0.75</text>
+    <line x1="120.3600" y1="190.2600" x2="971.8100" y2="190.2600" stroke="#b0b0b0" stroke-width="0.6800" stroke-dasharray="2.46 1.05" opacity="0.6000" />
+    <line x1="117.0600" y1="190.2600" x2="120.3600" y2="190.2600" stroke="#000000" stroke-width="0.6700" />
+    <text x="114.8600" y="198.3600" text-anchor="end" font-size="21.2800" font-weight="normal">1.00</text>
+    <line x1="120.3600" y1="136.6100" x2="971.8100" y2="136.6100" stroke="#b0b0b0" stroke-width="0.6800" stroke-dasharray="2.46 1.05" opacity="0.6000" />
+    <line x1="117.0600" y1="136.6100" x2="120.3600" y2="136.6100" stroke="#000000" stroke-width="0.6700" />
+    <text x="114.8600" y="144.7100" text-anchor="end" font-size="21.2800" font-weight="normal">1.25</text>
+    <line x1="120.3600" y1="82.9600" x2="971.8100" y2="82.9600" stroke="#b0b0b0" stroke-width="0.6800" stroke-dasharray="2.46 1.05" opacity="0.6000" />
+    <line x1="117.0600" y1="82.9600" x2="120.3600" y2="82.9600" stroke="#000000" stroke-width="0.6700" />
+    <text x="114.8600" y="91.0600" text-anchor="end" font-size="21.2800" font-weight="normal">1.50</text>
+    <rect x="120.3600" y="61.5000" width="851.4500" height="343.3600" fill="none" stroke="#000000" stroke-width="0.6800" />
+  </g>
+  <g id="axis-titles">
+    <text x="546.0850" y="478.7000" text-anchor="middle" font-size="21.0600" font-weight="bold">Benchmark Categories</text>
+    <text x="36.1500" y="233.1800" text-anchor="middle" font-size="21.0600" font-weight="bold" transform="rotate(-90 36.15 233.18)">Metric Value</text>
+    <text x="60.0500" y="233.1800" text-anchor="middle" font-size="21.0600" font-weight="bold" transform="rotate(-90 60.05 233.18)">(Normalized)</text>
+  </g>
+  <g id="method-legend">
+    <rect x="220.5500" y="20.5000" width="651" height="37.1000" fill="#fefefe" rx="4" stroke="#dbdbdb" stroke-width="0.9000" />
+    <rect x="229.2000" y="30.1700" width="42.1000" height="14.7600" fill="#1f77b4" />
+    <text x="287.9500" y="45.0000" text-anchor="start" font-size="21.0600" font-weight="normal">Manual Placement</text>
+    <rect x="524.5000" y="30.1700" width="42.1000" height="14.7600" fill="#ff7e0e" />
+    <text x="583.2500" y="45.0000" text-anchor="start" font-size="21.0600" font-weight="normal">SA + BBCG</text>
+    <rect x="744.3000" y="30.1700" width="42.1000" height="14.7600" fill="#2c9f2c" />
+    <text x="803.0500" y="45.0000" text-anchor="start" font-size="21.0600" font-weight="normal">LSMO</text>
+  </g>
+</svg>

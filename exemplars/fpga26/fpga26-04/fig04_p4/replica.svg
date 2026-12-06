@@ -1,0 +1,206 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="999" height="1329" viewBox="0 0 999 1329">
+  <rect x="0" y="0" width="999" height="1329" rx="0" fill="#ffffff" stroke="none" stroke-width="0" />
+  <rect x="20" y="20" width="959" height="1289" rx="0" fill="#feffff" stroke="none" stroke-width="0" />
+  <g id="parameters">
+    <path d="M 267.29999999999995 22.9 L 372.20000000000005 54.3 H 267.29999999999995 Z" fill="#c0c0c0" stroke="#5e5e5e" stroke-width="5.7" stroke-linejoin="round" />
+    <path d="M 29.1 22.9 H 252.29999999999998 V 58.3 H 372.20000000000005 V 154.20000000000002 H 29.1 Z" fill="#c0c0c0" stroke="#5e5e5e" stroke-width="5.7" stroke-linejoin="round" />
+    <text x="0" y="0" transform="translate(37.84 80.0) scale(0.98104 1)" fill="#000000" font-family="Inter" font-size="38.0" font-weight="500">KAN</text>
+    <text x="0" y="0" transform="translate(39.2 126.96) scale(1.01077 1)" fill="#000000" font-family="Inter" font-size="37.145" font-weight="500">Parameters</text>
+  </g>
+  <g id="training-file">
+    <path d="M 605.6999999999999 229.7 L 683.0 255.5 H 605.6999999999999 Z" fill="#c0c0c0" stroke="#5e5e5e" stroke-width="5.7" stroke-linejoin="round" />
+    <path d="M 431.2 229.7 H 594.9 V 259.5 H 683.0 V 339.79999999999995 H 431.2 Z" fill="#c0c0c0" stroke="#5e5e5e" stroke-width="5.7" stroke-linejoin="round" />
+    <text x="0" y="0" transform="translate(437.75 276.17) scale(0.98187 1)" fill="#000000" font-family="Inter" font-size="34.699" font-weight="500">Training</text>
+    <text x="0" y="0" transform="translate(439.99 318.96) scale(1.01058 1)" fill="#000000" font-family="Inter" font-size="34.212" font-weight="500">parameters</text>
+  </g>
+  <g id="dataset">
+    <path d="M747.7 242.9 H953.5 V326.1 C953.5 344.2 747.7 344.2 747.7 326.1 Z" fill="#d5d5d5" stroke="#000000" stroke-width="5.7" />
+    <ellipse cx="850.6" cy="242.9" rx="102.9" ry="13.2" fill="#d5d5d5" stroke="#000000" stroke-width="5.7" />
+    <text x="0" y="0" transform="translate(787.44 308.02) scale(1.00027 1)" fill="#000000" font-family="Inter" font-size="34.779" font-weight="500">Dataset</text>
+  </g>
+  <g id="generation">
+    <rect x="23.2" y="227.4" width="343.2" height="114.7" rx="24" fill="#f1d3d0" stroke="#b41700" stroke-width="5.7" />
+    <text x="0" y="0" transform="translate(61.88 275.95) scale(1.0048 1)" fill="#000000" font-family="Inter" font-size="34.503" font-weight="500">KAN Generation</text>
+    <text x="0" y="0" transform="translate(117.15 319.08) scale(0.9688 1)" fill="#000000" font-family="Inter" font-size="34.73" font-weight="500">(PyTorch)</text>
+  </g>
+  <g id="training">
+    <rect x="32.8" y="437.3" width="942.8" height="234.2" rx="24" fill="#f1d3d0" stroke="#b41700" stroke-width="5.7" />
+    <text x="0" y="0" transform="translate(45.91 523.0) scale(0.98435 1)" fill="#000000" font-family="Inter" font-size="36.0" font-weight="500">Quantization-aware</text>
+    <text x="0" y="0" transform="translate(43.92 569.0) scale(1.00073 1)" fill="#000000" font-family="Inter" font-size="36.0" font-weight="500">training and pruning</text>
+    <text x="0" y="0" transform="translate(42.97 615.21) scale(0.98018 1)" fill="#000000" font-family="Inter" font-size="36.128" font-weight="500">(Pytorch)</text>
+    <g id="learned-network">
+      <path d="M 476.8 465 L 445.1 496 M 446.1 528 L 476.8 561" fill="none" stroke="#000000" stroke-width="4.4" />
+      <g transform="translate(433.1 496)">
+        <rect x="0" y="0" width="31.8" height="31.9" rx="0" fill="#f1d3d0" stroke="#000000" stroke-width="4.4" />
+        <path d="M0 22 Q11 23 12 12 Q13 3 17 8 C20 12 14 21 32 22" fill="none" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <path d="M 476.8 465 L 502.5 496 M 500.5 528 L 614.2 561" fill="none" stroke="#000000" stroke-width="4.4" />
+      <g transform="translate(484.5 496)">
+        <rect x="0" y="0" width="31.8" height="31.9" rx="0" fill="#f1d3d0" stroke="#000000" stroke-width="4.4" />
+        <path d="M0 19 Q6 18 7 24 Q11 32 14 22 Q16 18 19 17 Q23 7 25 10 Q27 20 32 18" fill="none" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <path d="M 614.2 465 L 587 496 M 591 528 L 476.8 561" fill="none" stroke="#000000" stroke-width="4.4" />
+      <g transform="translate(574 496)">
+        <rect x="0" y="0" width="31.8" height="31.9" rx="0" fill="#f1d3d0" stroke="#000000" stroke-width="4.4" />
+        <path d="M1 1 C7 8 5 30 17 30 C25 31 26 10 31 2" fill="none" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <path d="M 614.2 465 L 644.2 496 M 648.2 528 L 614.2 561" fill="none" stroke="#000000" stroke-width="4.4" />
+      <g transform="translate(629.2 496)">
+        <rect x="0" y="0" width="31.8" height="31.9" rx="0" fill="#f1d3d0" stroke="#000000" stroke-width="4.4" />
+        <path d="M1 31 Q3 20 14 18 Q26 17 32 2" fill="none" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <path d="M476.8 562 V626 l25.5 18" fill="none" stroke="#000000" stroke-width="4.4" />
+      <circle cx="476.8" cy="465.1" r="13.7" fill="#000000" stroke="none" stroke-width="0" />
+      <circle cx="476.8" cy="560.7" r="13.6" fill="#feffff" stroke="#000000" stroke-width="4.4" />
+      <path d="M467.3 560.7 h19 M476.8 551 v19" fill="none" stroke="#000000" stroke-width="2.3" />
+      <g transform="translate(460.90000000000003 593.7)">
+        <rect x="0" y="0" width="31.8" height="31.9" rx="0" fill="#f1d3d0" stroke="#000000" stroke-width="4.4" />
+        <path d="M0 2 C13 9 2 30 15 30 C22 30 16 17 32 17" fill="none" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <path d="M614.2 562 V626 l-35 18" fill="none" stroke="#000000" stroke-width="4.4" />
+      <circle cx="614.2" cy="465.1" r="13.7" fill="#000000" stroke="none" stroke-width="0" />
+      <circle cx="614.2" cy="560.7" r="13.6" fill="#feffff" stroke="#000000" stroke-width="4.4" />
+      <path d="M604.7 560.7 h19 M614.2 551 v19" fill="none" stroke="#000000" stroke-width="2.3" />
+      <g transform="translate(598.3000000000001 593.7)">
+        <rect x="0" y="0" width="31.8" height="31.9" rx="0" fill="#f1d3d0" stroke="#000000" stroke-width="4.4" />
+        <path d="M3 30 Q9 -7 14 11 Q18 29 25 12 L31 1" fill="none" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <rect x="521" y="651" width="6" height="6" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+      <rect x="539.2" y="651" width="6" height="6" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+      <rect x="557.4" y="651" width="6" height="6" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+    </g>
+    <g id="pruned-network">
+      <path d="M 770.2 465 L 738.4 496 M 741.4 528 L 770.2 561" fill="none" stroke="#000000" stroke-width="4.4" />
+      <g transform="translate(726.4 496)">
+        <rect x="0" y="0" width="31.8" height="31.9" rx="0" fill="#f1d3d0" stroke="#000000" stroke-width="4.4" />
+        <circle cx="3" cy="29" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="15" cy="7" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="29" cy="26" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="10" cy="19" r="1.4" fill="#000000" stroke="none" stroke-width="0" />
+        <circle cx="19" cy="17" r="1.4" fill="#000000" stroke="none" stroke-width="0" />
+      </g>
+      <path d="M 907.6 465 L 879.4 496 M 881.4 528 L 770.2 561" fill="none" stroke="#000000" stroke-width="4.4" />
+      <g transform="translate(867.4 496)">
+        <rect x="0" y="0" width="31.8" height="31.9" rx="0" fill="#f1d3d0" stroke="#000000" stroke-width="4.4" />
+        <circle cx="3" cy="9" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="16" cy="29" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="28" cy="9" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="10" cy="19" r="1.4" fill="#000000" stroke="none" stroke-width="0" />
+        <circle cx="19" cy="17" r="1.4" fill="#000000" stroke="none" stroke-width="0" />
+      </g>
+      <path d="M 907.6 465 L 937.5 496 M 938.5 528 L 907.6 561" fill="none" stroke="#000000" stroke-width="4.4" />
+      <g transform="translate(922.5 496)">
+        <rect x="0" y="0" width="31.8" height="31.9" rx="0" fill="#f1d3d0" stroke="#000000" stroke-width="4.4" />
+        <circle cx="2" cy="29" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="18" cy="16" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="31" cy="5" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="10" cy="19" r="1.4" fill="#000000" stroke="none" stroke-width="0" />
+        <circle cx="19" cy="17" r="1.4" fill="#000000" stroke="none" stroke-width="0" />
+      </g>
+      <path d="M770.2 562 V626 l40.7 22" fill="none" stroke="#000000" stroke-width="4.4" />
+      <circle cx="770.2" cy="465.1" r="13.7" fill="#000000" stroke="none" stroke-width="0" />
+      <circle cx="770.2" cy="560.7" r="13.6" fill="#feffff" stroke="#000000" stroke-width="4.4" />
+      <path d="M760.7 560.7 h19 M770.2 551 v19" fill="none" stroke="#000000" stroke-width="2.3" />
+      <g transform="translate(754.3000000000001 593.7)">
+        <rect x="0" y="0" width="31.8" height="31.9" rx="0" fill="#f1d3d0" stroke="#000000" stroke-width="4.4" />
+        <circle cx="2" cy="4" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="9" cy="16" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="16" cy="27" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="28" cy="16" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="10" cy="19" r="1.4" fill="#000000" stroke="none" stroke-width="0" />
+        <circle cx="19" cy="17" r="1.4" fill="#000000" stroke="none" stroke-width="0" />
+      </g>
+      <path d="M907.6 562 V626 l-37.7 22" fill="none" stroke="#000000" stroke-width="4.4" />
+      <circle cx="907.6" cy="465.1" r="13.7" fill="#000000" stroke="none" stroke-width="0" />
+      <circle cx="907.6" cy="560.7" r="13.6" fill="#feffff" stroke="#000000" stroke-width="4.4" />
+      <path d="M898.1 560.7 h19 M907.6 551 v19" fill="none" stroke="#000000" stroke-width="2.3" />
+      <g transform="translate(891.7 593.7)">
+        <rect x="0" y="0" width="31.8" height="31.9" rx="0" fill="#f1d3d0" stroke="#000000" stroke-width="4.4" />
+        <circle cx="3" cy="28" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="11" cy="7" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="22" cy="19" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="31" cy="4" r="4.6" fill="#f27100" stroke="none" stroke-width="0" />
+        <circle cx="10" cy="19" r="1.4" fill="#000000" stroke="none" stroke-width="0" />
+        <circle cx="19" cy="17" r="1.4" fill="#000000" stroke="none" stroke-width="0" />
+      </g>
+      <rect x="820" y="653" width="6" height="6" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+      <rect x="838.2" y="653" width="6" height="6" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+      <rect x="856.4" y="653" width="6" height="6" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+    </g>
+    <path d="M694 444.9 V663.8" fill="none" stroke="#000000" stroke-width="2.8" />
+    <polygon points="670.90,581.75 701.70,581.75 701.70,590.90 725.70,578.90 701.70,566.90 701.70,576.05 670.90,576.05" fill="#f27100" />
+  </g>
+  <g id="conversion">
+    <rect x="29.2" y="716.3" width="942.8" height="250.6" rx="24" fill="#f1d3d0" stroke="#b41700" stroke-width="5.7" />
+    <text x="0" y="0" transform="translate(57.37 797.97) scale(1.00649 1)" fill="#000000" font-family="Inter" font-size="35.794" font-weight="500">Learned activations</text>
+    <text x="0" y="0" transform="translate(57.7 843.95) scale(1.02139 1)" fill="#000000" font-family="Inter" font-size="35.7" font-weight="500">to lookup tables</text>
+    <text x="0" y="0" transform="translate(56.19 889.0) scale(0.99287 1)" fill="#000000" font-family="Inter" font-size="36.0" font-weight="500">representation</text>
+    <g id="activation-plot">
+      <rect x="473.6" y="744.8" width="165.9" height="168.8" rx="0" fill="none" stroke="#000000" stroke-width="11.4" />
+      <polyline points="481.6,904.5 518.1,841.7 596.7,814.8 636.5,751" fill="none" stroke="#000000" stroke-width="7" stroke-dasharray="7 7" />
+      <circle cx="481.6" cy="904.5" r="12.4" fill="#f27100" stroke="none" stroke-width="0" />
+      <text x="0" y="0" transform="translate(497 906) scale(1 1)" fill="#f27100" font-family="Liberation Serif" font-size="33" font-weight="400">00</text>
+      <circle cx="518.1" cy="841.7" r="12.4" fill="#f27100" stroke="none" stroke-width="0" />
+      <text x="0" y="0" transform="translate(510 826) scale(1 1)" fill="#f27100" font-family="Liberation Serif" font-size="33" font-weight="400">01</text>
+      <circle cx="596.7" cy="814.8" r="12.4" fill="#f27100" stroke="none" stroke-width="0" />
+      <text x="0" y="0" transform="translate(574 802) scale(1 1)" fill="#f27100" font-family="Liberation Serif" font-size="33" font-weight="400">10</text>
+      <circle cx="636.5" cy="751" r="12.4" fill="#f27100" stroke="none" stroke-width="0" />
+      <text x="0" y="0" transform="translate(653 753) scale(1 1)" fill="#f27100" font-family="Liberation Serif" font-size="33" font-weight="400">11</text>
+      <text x="0" y="0" transform="translate(547 955) scale(1 1)" fill="#000000" font-family="Liberation Serif" font-size="52" font-weight="400" font-style="italic">x</text>
+      <text x="0" y="0" transform="translate(440 840) scale(1 1)" fill="#000000" font-family="Liberation Serif" font-size="52" font-weight="400" font-style="italic">y</text>
+    </g>
+    <polygon points="647.80,833.90 692.30,833.90 692.30,844.80 722.30,830.30 692.30,815.80 692.30,826.70 647.80,826.70" fill="#000000" />
+    <g id="lookup-table">
+      <rect x="723.8" y="741.8" width="195.9" height="177.25" rx="0" fill="#f9f6e8" stroke="none" stroke-width="0" />
+      <rect x="723.8" y="741.8" width="98.2" height="177.25" rx="0" fill="#f8ba00" stroke="none" stroke-width="0" />
+      <rect x="723.8" y="741.8" width="195.9" height="35.45" rx="0" fill="#fe9300" stroke="none" stroke-width="0" />
+      <path d="M723.8 777.25 h196" fill="none" stroke="#000000" stroke-width="1.1" />
+      <path d="M723.8 812.6999999999999 h196" fill="none" stroke="#000000" stroke-width="1.1" />
+      <path d="M723.8 848.15 h196" fill="none" stroke="#000000" stroke-width="1.1" />
+      <path d="M723.8 883.5999999999999 h196" fill="none" stroke="#000000" stroke-width="1.1" />
+      <path d="M822 741.8 v177.25" fill="none" stroke="#000000" stroke-width="1.1" />
+      <rect x="723.8" y="741.8" width="195.9" height="177.25" rx="0" fill="none" stroke="#000000" stroke-width="7.2" />
+      <text x="0" y="0" transform="translate(774 768) scale(1 1)" fill="#000000" font-family="Liberation Serif" font-size="39" font-weight="400" text-anchor="middle" font-style="italic">x</text>
+      <text x="0" y="0" transform="translate(872 768) scale(1 1)" fill="#000000" font-family="Liberation Serif" font-size="39" font-weight="400" text-anchor="middle" font-style="italic">y</text>
+      <text x="0" y="0" transform="translate(774.4 803.9) scale(1 1)" fill="#000000" font-family="Liberation Sans" font-size="21.5" font-weight="400" text-anchor="middle">00</text>
+      <text x="0" y="0" transform="translate(869.8 803.2) scale(1 1)" fill="#000000" font-family="Liberation Sans" font-size="21.5" font-weight="400" text-anchor="middle">1010</text>
+      <text x="0" y="0" transform="translate(774.4 839.35) scale(1 1)" fill="#000000" font-family="Liberation Sans" font-size="21.5" font-weight="400" text-anchor="middle">01</text>
+      <text x="0" y="0" transform="translate(869.8 837.8) scale(1 1)" fill="#000000" font-family="Liberation Sans" font-size="21.5" font-weight="400" text-anchor="middle">1111</text>
+      <text x="0" y="0" transform="translate(774.4 874.8) scale(1 1)" fill="#000000" font-family="Liberation Sans" font-size="21.5" font-weight="400" text-anchor="middle">10</text>
+      <text x="0" y="0" transform="translate(869.8 874.1) scale(1 1)" fill="#000000" font-family="Liberation Sans" font-size="21.5" font-weight="400" text-anchor="middle">0000</text>
+      <text x="0" y="0" transform="translate(774.4 910.25) scale(1 1)" fill="#000000" font-family="Liberation Sans" font-size="21.5" font-weight="400" text-anchor="middle">11</text>
+      <text x="0" y="0" transform="translate(869.8 909.1) scale(1 1)" fill="#000000" font-family="Liberation Sans" font-size="21.5" font-weight="400" text-anchor="middle">0001</text>
+    </g>
+  </g>
+  <g id="simulation">
+    <rect x="28.9" y="1014.1" width="411" height="114.7" rx="24" fill="#c7dbc4" stroke="#017000" stroke-width="5.7" />
+    <text x="0" y="0" transform="translate(112.24 1062.98) scale(0.99511 1)" fill="#000000" font-family="Inter" font-size="34.489" font-weight="500">RTL Testbench</text>
+    <text x="0" y="0" transform="translate(124.1 1106.13) scale(1.0072 1)" fill="#000000" font-family="Inter" font-size="34.481" font-weight="500">(Vivado xsim)</text>
+  </g>
+  <g id="synthesis">
+    <rect x="547.4" y="1012" width="410.8" height="114.7" rx="24" fill="#c7dbc4" stroke="#017000" stroke-width="5.7" />
+    <text x="0" y="0" transform="translate(569.68 1061.0) scale(0.99517 1)" fill="#000000" font-family="Inter" font-size="35.0" font-weight="500">Systhesis and place &amp;</text>
+    <text x="0" y="0" transform="translate(639.18 1104.13) scale(0.97368 1)" fill="#000000" font-family="Inter" font-size="34.481" font-weight="500">route (Vivado)</text>
+  </g>
+  <g id="results">
+    <rect x="34.1" y="1191.4" width="410.8" height="114.6" rx="24" fill="#c7dbc4" stroke="#017000" stroke-width="5.7" />
+    <text x="0" y="0" transform="translate(64.12 1240.1) scale(1.00243 1)" fill="#000000" font-family="Inter" font-size="34.715" font-weight="500">Functional simulation</text>
+    <text x="0" y="0" transform="translate(184.02 1283.01) scale(0.99736 1)" fill="#000000" font-family="Inter" font-size="34.216" font-weight="500">results</text>
+  </g>
+  <g id="bitstream">
+    <rect x="547.4" y="1191.4" width="410.8" height="114.6" rx="24" fill="#c7dbc4" stroke="#017000" stroke-width="5.7" />
+    <text x="0" y="0" transform="translate(672.68 1261.97) scale(0.99069 1)" fill="#000000" font-family="Inter" font-size="36.138" font-weight="500">Bitstream</text>
+  </g>
+  <g id="workflow-arrows">
+    <polygon points="191.20,153.10 191.20,200.10 180.20,200.10 194.80,229.40 209.40,200.10 198.40,200.10 198.40,153.10" fill="#000000" />
+    <polygon points="190.50,341.00 190.50,396.70 177.60,396.70 194.80,431.00 212.00,396.70 199.10,396.70 199.10,341.00" fill="#000000" />
+    <polygon points="552.70,339.20 552.70,403.70 539.80,403.70 557.00,438.00 574.20,403.70 561.30,403.70 561.30,339.20" fill="#000000" />
+    <polygon points="846.30,340.00 846.30,403.00 833.40,403.00 850.60,437.30 867.80,403.00 854.90,403.00 854.90,340.00" fill="#000000" />
+    <polygon points="488.50,673.60 488.50,692.70 475.60,692.70 492.80,727.00 510.00,692.70 497.10,692.70 497.10,673.60" fill="#000000" />
+    <polygon points="230.20,967.80 230.20,980.10 217.30,980.10 234.50,1014.40 251.70,980.10 238.80,980.10 238.80,967.80" fill="#000000" />
+    <polygon points="752.00,964.60 752.00,984.70 739.10,984.70 756.30,1019.00 773.50,984.70 760.60,984.70 760.60,964.60" fill="#000000" />
+    <polygon points="230.20,1132.20 230.20,1157.90 217.30,1157.90 234.50,1192.20 251.70,1157.90 238.80,1157.90 238.80,1132.20" fill="#000000" />
+    <polygon points="756.50,1123.20 756.50,1155.30 743.60,1155.30 760.80,1189.60 778.00,1155.30 765.10,1155.30 765.10,1123.20" fill="#000000" />
+  </g>
+</svg>

@@ -1,0 +1,402 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="976" height="1012" viewBox="0 0 976 1012">
+  <title>AIE array architecture in XDNA2 NPU devices</title>
+  <rect width="976" height="1012" fill="#ffffff" />
+  <g id="axi-stream-mesh">
+    <line x1="29.8000" y1="78.0900" x2="57.7200" y2="78.0900" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="20.800,78.090 35.100,85.240 31.400,78.090 35.100,70.940" fill="#000000" />
+    <polygon points="66.720,78.090 52.420,70.940 56.120,78.090 52.420,85.240" fill="#000000" />
+    <line x1="121.6600" y1="77.8900" x2="348.6500" y2="77.8900" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="112.660,77.890 126.960,85.040 123.260,77.890 126.960,70.740" fill="#000000" />
+    <polygon points="357.650,77.890 343.350,70.740 347.050,77.890 343.350,85.040" fill="#000000" />
+    <line x1="412.5900" y1="78.2400" x2="639.5200" y2="78.2400" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="403.590,78.240 417.890,85.390 414.190,78.240 417.890,71.090" fill="#000000" />
+    <polygon points="648.520,78.240 634.220,71.090 637.920,78.240 634.220,85.390" fill="#000000" />
+    <line x1="703.4600" y1="78.2400" x2="945.5500" y2="78.2400" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="694.460,78.240 708.760,85.390 705.060,78.240 708.760,71.090" fill="#000000" />
+    <polygon points="954.550,78.240 940.250,71.090 943.950,78.240 940.250,85.390" fill="#000000" />
+    <line x1="89.6900" y1="29.3500" x2="89.6900" y2="46.3300" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="89.690,20.350 82.540,34.650 89.690,30.950 96.840,34.650" fill="#000000" />
+    <polygon points="89.690,55.330 96.840,41.030 89.690,44.730 82.540,41.030" fill="#000000" />
+    <line x1="119.0010" y1="107.6569" x2="136.7090" y2="125.4931" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="112.660,101.270 117.661,116.456 120.128,108.792 127.809,106.380" fill="#000000" />
+    <polygon points="143.050,131.880 138.049,116.694 135.582,124.358 127.901,126.770" fill="#000000" />
+    <line x1="380.6200" y1="29.3500" x2="380.6200" y2="46.3300" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="380.620,20.350 373.470,34.650 380.620,30.950 387.770,34.650" fill="#000000" />
+    <polygon points="380.620,55.330 387.770,41.030 380.620,44.730 373.470,41.030" fill="#000000" />
+    <line x1="409.9310" y1="107.6569" x2="427.6390" y2="125.4931" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="403.590,101.270 408.591,116.456 411.058,108.792 418.739,106.380" fill="#000000" />
+    <polygon points="433.980,131.880 428.979,116.694 426.512,124.358 418.831,126.770" fill="#000000" />
+    <line x1="671.4900" y1="29.3500" x2="671.4900" y2="46.3300" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="671.490,20.350 664.340,34.650 671.490,30.950 678.640,34.650" fill="#000000" />
+    <polygon points="671.490,55.330 678.640,41.030 671.490,44.730 664.340,41.030" fill="#000000" />
+    <line x1="700.8010" y1="107.6569" x2="718.5090" y2="125.4931" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="694.460,101.270 699.461,116.456 701.928,108.792 709.609,106.380" fill="#000000" />
+    <polygon points="724.850,131.880 719.849,116.694 717.382,124.358 709.701,126.770" fill="#000000" />
+    <line x1="29.8000" y1="307.6900" x2="57.7200" y2="307.6900" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="20.800,307.690 35.100,314.840 31.400,307.690 35.100,300.540" fill="#000000" />
+    <polygon points="66.720,307.690 52.420,300.540 56.120,307.690 52.420,314.840" fill="#000000" />
+    <line x1="121.6600" y1="307.4900" x2="348.6500" y2="307.4900" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="112.660,307.490 126.960,314.640 123.260,307.490 126.960,300.340" fill="#000000" />
+    <polygon points="357.650,307.490 343.350,300.340 347.050,307.490 343.350,314.640" fill="#000000" />
+    <line x1="412.5900" y1="307.4900" x2="639.5200" y2="307.4900" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="403.590,307.490 417.890,314.640 414.190,307.490 417.890,300.340" fill="#000000" />
+    <polygon points="648.520,307.490 634.220,300.340 637.920,307.490 634.220,314.640" fill="#000000" />
+    <line x1="703.4600" y1="307.7300" x2="945.5500" y2="307.7300" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="694.460,307.730 708.760,314.880 705.060,307.730 708.760,300.580" fill="#000000" />
+    <polygon points="954.550,307.730 940.250,300.580 943.950,307.730 940.250,314.880" fill="#000000" />
+    <line x1="89.1400" y1="110.2700" x2="89.1400" y2="275.8800" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="89.140,101.270 81.990,115.570 89.140,111.870 96.290,115.570" fill="#000000" />
+    <polygon points="89.140,284.880 96.290,270.580 89.140,274.280 81.990,270.580" fill="#000000" />
+    <line x1="119.0010" y1="337.2069" x2="136.7090" y2="355.0431" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="112.660,330.820 117.661,346.006 120.128,338.342 127.809,335.930" fill="#000000" />
+    <polygon points="143.050,361.430 138.049,346.244 135.582,353.908 127.901,356.320" fill="#000000" />
+    <line x1="379.0200" y1="110.2700" x2="379.0200" y2="275.8800" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="379.020,101.270 371.870,115.570 379.020,111.870 386.170,115.570" fill="#000000" />
+    <polygon points="379.020,284.880 386.170,270.580 379.020,274.280 371.870,270.580" fill="#000000" />
+    <line x1="409.9310" y1="337.2069" x2="427.6390" y2="355.0431" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="403.590,330.820 408.591,346.006 411.058,338.342 418.739,335.930" fill="#000000" />
+    <polygon points="433.980,361.430 428.979,346.244 426.512,353.908 418.831,356.320" fill="#000000" />
+    <line x1="671.3700" y1="110.2700" x2="671.3700" y2="275.8800" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="671.370,101.270 664.220,115.570 671.370,111.870 678.520,115.570" fill="#000000" />
+    <polygon points="671.370,284.880 678.520,270.580 671.370,274.280 664.220,270.580" fill="#000000" />
+    <line x1="700.8010" y1="337.2069" x2="718.5090" y2="355.0431" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="694.460,330.820 699.461,346.006 701.928,338.342 709.609,335.930" fill="#000000" />
+    <polygon points="724.850,361.430 719.849,346.244 717.382,353.908 709.701,356.320" fill="#000000" />
+    <line x1="29.8000" y1="537.2400" x2="57.7200" y2="537.2400" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="20.800,537.240 35.100,544.390 31.400,537.240 35.100,530.090" fill="#000000" />
+    <polygon points="66.720,537.240 52.420,530.090 56.120,537.240 52.420,544.390" fill="#000000" />
+    <line x1="121.6600" y1="537.0500" x2="348.6500" y2="537.0500" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="112.660,537.050 126.960,544.200 123.260,537.050 126.960,529.900" fill="#000000" />
+    <polygon points="357.650,537.050 343.350,529.900 347.050,537.050 343.350,544.200" fill="#000000" />
+    <line x1="412.5900" y1="537.5800" x2="639.5200" y2="537.5800" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="403.590,537.580 417.890,544.730 414.190,537.580 417.890,530.430" fill="#000000" />
+    <polygon points="648.520,537.580 634.220,530.430 637.920,537.580 634.220,544.730" fill="#000000" />
+    <line x1="703.4600" y1="537.2800" x2="945.5500" y2="537.2800" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="694.460,537.280 708.760,544.430 705.060,537.280 708.760,530.130" fill="#000000" />
+    <polygon points="954.550,537.280 940.250,530.130 943.950,537.280 940.250,544.430" fill="#000000" />
+    <line x1="88.9684" y1="339.8197" x2="90.4116" y2="505.5103" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="88.890,330.820 81.865,345.182 88.982,341.420 96.164,345.057" fill="#000000" />
+    <polygon points="90.490,514.510 97.515,500.148 90.398,503.910 83.216,500.273" fill="#000000" />
+    <line x1="119.0010" y1="566.8369" x2="136.7090" y2="584.6731" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="112.660,560.450 117.661,575.636 120.128,567.972 127.809,565.560" fill="#000000" />
+    <polygon points="143.050,591.060 138.049,575.874 135.582,583.538 127.901,585.950" fill="#000000" />
+    <line x1="380.6200" y1="339.8200" x2="380.6200" y2="505.5100" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="380.620,330.820 373.470,345.120 380.620,341.420 387.770,345.120" fill="#000000" />
+    <polygon points="380.620,514.510 387.770,500.210 380.620,503.910 373.470,500.210" fill="#000000" />
+    <line x1="409.9310" y1="566.8369" x2="427.6390" y2="584.6731" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="403.590,560.450 408.591,575.636 411.058,567.972 418.739,565.560" fill="#000000" />
+    <polygon points="433.980,591.060 428.979,575.874 426.512,583.538 418.831,585.950" fill="#000000" />
+    <line x1="671.4900" y1="339.8200" x2="671.4900" y2="505.5100" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="671.490,330.820 664.340,345.120 671.490,341.420 678.640,345.120" fill="#000000" />
+    <polygon points="671.490,514.510 678.640,500.210 671.490,503.910 664.340,500.210" fill="#000000" />
+    <line x1="700.8010" y1="566.8369" x2="718.5090" y2="584.6731" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="694.460,560.450 699.461,575.636 701.928,567.972 709.609,565.560" fill="#000000" />
+    <polygon points="724.850,591.060 719.849,575.874 717.382,583.538 709.701,585.950" fill="#000000" />
+    <line x1="29.8000" y1="736.5000" x2="57.7200" y2="736.5000" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="20.800,736.500 35.100,743.650 31.400,736.500 35.100,729.350" fill="#000000" />
+    <polygon points="66.720,736.500 52.420,729.350 56.120,736.500 52.420,743.650" fill="#000000" />
+    <line x1="121.6600" y1="736.5000" x2="348.6500" y2="736.5000" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="112.660,736.500 126.960,743.650 123.260,736.500 126.960,729.350" fill="#000000" />
+    <polygon points="357.650,736.500 343.350,729.350 347.050,736.500 343.350,743.650" fill="#000000" />
+    <line x1="412.5900" y1="735.7600" x2="639.5200" y2="735.7600" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="403.590,735.760 417.890,742.910 414.190,735.760 417.890,728.610" fill="#000000" />
+    <polygon points="648.520,735.760 634.220,728.610 637.920,735.760 634.220,742.910" fill="#000000" />
+    <line x1="703.4600" y1="736.5000" x2="945.5500" y2="736.5000" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="694.460,736.500 708.760,743.650 705.060,736.500 708.760,729.350" fill="#000000" />
+    <polygon points="954.550,736.500 940.250,729.350 943.950,736.500 940.250,743.650" fill="#000000" />
+    <line x1="89.6900" y1="569.4500" x2="89.6900" y2="704.4800" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="89.690,560.450 82.540,574.750 89.690,571.050 96.840,574.750" fill="#000000" />
+    <polygon points="89.690,713.480 96.840,699.180 89.690,702.880 82.540,699.180" fill="#000000" />
+    <line x1="119.0010" y1="765.8069" x2="136.7090" y2="783.6431" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="112.660,759.420 117.661,774.606 120.128,766.942 127.809,764.530" fill="#000000" />
+    <polygon points="143.050,790.030 138.049,774.844 135.582,782.508 127.901,784.920" fill="#000000" />
+    <line x1="235.0200" y1="875.8300" x2="235.0200" y2="894.4000" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="235.020,866.830 227.870,881.130 235.020,877.430 242.170,881.130" fill="#000000" />
+    <polygon points="235.020,903.400 242.170,889.100 235.020,892.800 227.870,889.100" fill="#000000" />
+    <line x1="380.6200" y1="569.4500" x2="380.6200" y2="704.4800" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="380.620,560.450 373.470,574.750 380.620,571.050 387.770,574.750" fill="#000000" />
+    <polygon points="380.620,713.480 387.770,699.180 380.620,702.880 373.470,699.180" fill="#000000" />
+    <line x1="409.9310" y1="765.8069" x2="427.6390" y2="783.6431" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="403.590,759.420 408.591,774.606 411.058,766.942 418.739,764.530" fill="#000000" />
+    <polygon points="433.980,790.030 428.979,774.844 426.512,782.508 418.831,784.920" fill="#000000" />
+    <line x1="525.9500" y1="875.8300" x2="525.9500" y2="894.4000" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="525.950,866.830 518.800,881.130 525.950,877.430 533.100,881.130" fill="#000000" />
+    <polygon points="525.950,903.400 533.100,889.100 525.950,892.800 518.800,889.100" fill="#000000" />
+    <line x1="671.4900" y1="569.4500" x2="671.4900" y2="704.4800" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="671.490,560.450 664.340,574.750 671.490,571.050 678.640,574.750" fill="#000000" />
+    <polygon points="671.490,713.480 678.640,699.180 671.490,702.880 664.340,699.180" fill="#000000" />
+    <line x1="700.8010" y1="765.8069" x2="718.5090" y2="783.6431" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="694.460,759.420 699.461,774.606 701.928,766.942 709.609,764.530" fill="#000000" />
+    <polygon points="724.850,790.030 719.849,774.844 717.382,782.508 709.701,784.920" fill="#000000" />
+    <line x1="816.8200" y1="875.8300" x2="816.8200" y2="894.4000" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="816.820,866.830 809.670,881.130 816.820,877.430 823.970,881.130" fill="#000000" />
+    <polygon points="816.820,903.400 823.970,889.100 816.820,892.800 809.670,889.100" fill="#000000" />
+  </g>
+  <g id="shared-memory-access">
+    <line x1="29.8000" y1="193.1300" x2="134.0500" y2="193.1300" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="20.800,193.130 35.100,200.280 31.400,193.130 35.100,185.980" fill="#006dae" />
+    <polygon points="143.050,193.130 128.750,185.980 132.450,193.130 128.750,200.280" fill="#006dae" />
+    <line x1="335.9900" y1="193.1300" x2="424.9800" y2="193.1300" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="326.990,193.130 341.290,200.280 337.590,193.130 341.290,185.980" fill="#006dae" />
+    <polygon points="433.980,193.130 419.680,185.980 423.380,193.130 419.680,200.280" fill="#006dae" />
+    <line x1="626.9200" y1="193.1300" x2="715.8500" y2="193.1300" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="617.920,193.130 632.220,200.280 628.520,193.130 632.220,185.980" fill="#006dae" />
+    <polygon points="724.850,193.130 710.550,185.980 714.250,193.130 710.550,200.280" fill="#006dae" />
+    <line x1="917.7900" y1="193.1300" x2="945.5500" y2="193.1300" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="908.790,193.130 923.090,200.280 919.390,193.130 923.090,185.980" fill="#006dae" />
+    <polygon points="954.550,193.130 940.250,185.980 943.950,193.130 940.250,200.280" fill="#006dae" />
+    <line x1="235.0200" y1="29.3500" x2="235.0200" y2="122.8800" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="235.020,20.350 227.870,34.650 235.020,30.950 242.170,34.650" fill="#006dae" />
+    <polygon points="235.020,131.880 242.170,117.580 235.020,121.280 227.870,117.580" fill="#006dae" />
+    <line x1="525.9500" y1="29.3500" x2="525.9500" y2="122.8800" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="525.950,20.350 518.800,34.650 525.950,30.950 533.100,34.650" fill="#006dae" />
+    <polygon points="525.950,131.880 533.100,117.580 525.950,121.280 518.800,117.580" fill="#006dae" />
+    <line x1="816.8200" y1="29.3500" x2="816.8200" y2="122.8800" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="816.820,20.350 809.670,34.650 816.820,30.950 823.970,34.650" fill="#006dae" />
+    <polygon points="816.820,131.880 823.970,117.580 816.820,121.280 809.670,117.580" fill="#006dae" />
+    <line x1="29.8000" y1="422.7250" x2="134.0500" y2="422.7250" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="20.800,422.725 35.100,429.875 31.400,422.725 35.100,415.575" fill="#006dae" />
+    <polygon points="143.050,422.725 128.750,415.575 132.450,422.725 128.750,429.875" fill="#006dae" />
+    <line x1="335.9900" y1="422.7250" x2="424.9800" y2="422.7250" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="326.990,422.725 341.290,429.875 337.590,422.725 341.290,415.575" fill="#006dae" />
+    <polygon points="433.980,422.725 419.680,415.575 423.380,422.725 419.680,429.875" fill="#006dae" />
+    <line x1="626.9200" y1="422.7250" x2="715.8500" y2="422.7250" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="617.920,422.725 632.220,429.875 628.520,422.725 632.220,415.575" fill="#006dae" />
+    <polygon points="724.850,422.725 710.550,415.575 714.250,422.725 710.550,429.875" fill="#006dae" />
+    <line x1="917.7900" y1="422.7250" x2="945.5500" y2="422.7250" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="908.790,422.725 923.090,429.875 919.390,422.725 923.090,415.575" fill="#006dae" />
+    <polygon points="954.550,422.725 940.250,415.575 943.950,422.725 940.250,429.875" fill="#006dae" />
+    <line x1="235.0200" y1="263.3800" x2="235.0200" y2="352.4300" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="235.020,254.380 227.870,268.680 235.020,264.980 242.170,268.680" fill="#006dae" />
+    <polygon points="235.020,361.430 242.170,347.130 235.020,350.830 227.870,347.130" fill="#006dae" />
+    <line x1="525.9500" y1="263.3800" x2="525.9500" y2="352.4300" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="525.950,254.380 518.800,268.680 525.950,264.980 533.100,268.680" fill="#006dae" />
+    <polygon points="525.950,361.430 533.100,347.130 525.950,350.830 518.800,347.130" fill="#006dae" />
+    <line x1="816.8200" y1="263.3800" x2="816.8200" y2="352.4300" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="816.820,254.380 809.670,268.680 816.820,264.980 823.970,268.680" fill="#006dae" />
+    <polygon points="816.820,361.430 823.970,347.130 816.820,350.830 809.670,347.130" fill="#006dae" />
+    <line x1="29.8000" y1="637.0000" x2="134.0500" y2="637.0000" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="20.800,637.000 35.100,644.150 31.400,637.000 35.100,629.850" fill="#006dae" />
+    <polygon points="143.050,637.000 128.750,629.850 132.450,637.000 128.750,644.150" fill="#006dae" />
+    <line x1="335.9900" y1="637.0000" x2="424.9800" y2="637.0000" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="326.990,637.000 341.290,644.150 337.590,637.000 341.290,629.850" fill="#006dae" />
+    <polygon points="433.980,637.000 419.680,629.850 423.380,637.000 419.680,644.150" fill="#006dae" />
+    <line x1="626.9200" y1="637.0000" x2="715.8500" y2="637.0000" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="617.920,637.000 632.220,644.150 628.520,637.000 632.220,629.850" fill="#006dae" />
+    <polygon points="724.850,637.000 710.550,629.850 714.250,637.000 710.550,644.150" fill="#006dae" />
+    <line x1="917.7900" y1="637.0000" x2="945.5500" y2="637.0000" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="908.790,637.000 923.090,644.150 919.390,637.000 923.090,629.850" fill="#006dae" />
+    <polygon points="954.550,637.000 940.250,629.850 943.950,637.000 940.250,644.150" fill="#006dae" />
+  </g>
+  <g id="stream-switches">
+    <g id="switch-0-0">
+      <rect x="66.7200" y="55.3300" width="45.9400" height="45.9400" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+    </g>
+    <g id="switch-0-1">
+      <rect x="357.6500" y="55.3300" width="45.9400" height="45.9400" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+    </g>
+    <g id="switch-0-2">
+      <rect x="648.5200" y="55.3300" width="45.9400" height="45.9400" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+    </g>
+    <g id="switch-1-0">
+      <rect x="66.7200" y="284.8800" width="45.9400" height="45.9400" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+    </g>
+    <g id="switch-1-1">
+      <rect x="357.6500" y="284.8800" width="45.9400" height="45.9400" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+    </g>
+    <g id="switch-1-2">
+      <rect x="648.5200" y="284.8800" width="45.9400" height="45.9400" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+    </g>
+    <g id="switch-2-0">
+      <rect x="66.7200" y="514.5100" width="45.9400" height="45.9400" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+    </g>
+    <g id="switch-2-1">
+      <rect x="357.6500" y="514.5100" width="45.9400" height="45.9400" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+    </g>
+    <g id="switch-2-2">
+      <rect x="648.5200" y="514.5100" width="45.9400" height="45.9400" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+    </g>
+    <g id="switch-3-0">
+      <rect x="66.7200" y="713.4800" width="45.9400" height="45.9400" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+    </g>
+    <g id="switch-3-1">
+      <rect x="357.6500" y="713.4800" width="45.9400" height="45.9400" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+    </g>
+    <g id="switch-3-2">
+      <rect x="648.5200" y="713.4800" width="45.9400" height="45.9400" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+    </g>
+  </g>
+  <g id="aie-tiles">
+    <g id="compute-tile-0-0">
+      <rect x="143.0500" y="131.8800" width="183.9400" height="122.5000" fill="#dae8fb" stroke="#000000" stroke-width="1.7500" />
+      <g id="compute-tile-0-0-core">
+        <rect x="159.9000" y="147.1800" width="76.0000" height="76.5000" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="197.5500" y="192.0800" fill="#333333" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Core</text>
+      </g>
+      <g id="compute-tile-0-0-mem">
+        <rect x="249.4500" y="147.1800" width="60.6500" height="30.6500" fill="#fff1cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="278.6250" y="169.0800" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Mem</text>
+      </g>
+      <g id="compute-tile-0-0-dma">
+        <rect x="249.4500" y="193.1300" width="60.6500" height="30.6500" fill="#ffe6cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="278.6250" y="215.0800" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">DMA</text>
+      </g>
+      <text letter-spacing="0" x="234.2200" y="244.0800" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Compute Tile</text>
+    </g>
+    <g id="compute-tile-0-1">
+      <rect x="433.9800" y="131.8800" width="183.9400" height="122.5000" fill="#dae8fb" stroke="#000000" stroke-width="1.7500" />
+      <g id="compute-tile-0-1-core">
+        <rect x="450.8300" y="147.1800" width="76.0000" height="76.5000" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="488.4800" y="192.0800" fill="#333333" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Core</text>
+      </g>
+      <g id="compute-tile-0-1-mem">
+        <rect x="540.3800" y="147.1800" width="60.6500" height="30.6500" fill="#fff1cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="569.5550" y="169.0800" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Mem</text>
+      </g>
+      <g id="compute-tile-0-1-dma">
+        <rect x="540.3800" y="193.1300" width="60.6500" height="30.6500" fill="#ffe6cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="569.5550" y="215.0800" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">DMA</text>
+      </g>
+      <text letter-spacing="0" x="525.1500" y="244.0800" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Compute Tile</text>
+    </g>
+    <g id="compute-tile-0-2">
+      <rect x="724.8500" y="131.8800" width="183.9400" height="122.5000" fill="#dae8fb" stroke="#000000" stroke-width="1.7500" />
+      <g id="compute-tile-0-2-core">
+        <rect x="741.7000" y="147.1800" width="76.0000" height="76.5000" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="779.3500" y="192.0800" fill="#333333" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Core</text>
+      </g>
+      <g id="compute-tile-0-2-mem">
+        <rect x="831.2500" y="147.1800" width="60.6500" height="30.6500" fill="#fff1cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="860.4250" y="169.0800" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Mem</text>
+      </g>
+      <g id="compute-tile-0-2-dma">
+        <rect x="831.2500" y="193.1300" width="60.6500" height="30.6500" fill="#ffe6cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="860.4250" y="215.0800" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">DMA</text>
+      </g>
+      <text letter-spacing="0" x="816.0200" y="244.0800" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Compute Tile</text>
+    </g>
+    <g id="compute-tile-1-0">
+      <rect x="143.0500" y="361.4300" width="183.9400" height="122.5900" fill="#dae8fb" stroke="#000000" stroke-width="1.7500" />
+      <g id="compute-tile-1-0-core">
+        <rect x="159.9000" y="376.7300" width="76.0000" height="76.5000" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="197.5500" y="421.6300" fill="#333333" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Core</text>
+      </g>
+      <g id="compute-tile-1-0-mem">
+        <rect x="249.4500" y="376.7300" width="60.6500" height="30.6500" fill="#fff1cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="278.6250" y="398.6300" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Mem</text>
+      </g>
+      <g id="compute-tile-1-0-dma">
+        <rect x="249.4500" y="422.6800" width="60.6500" height="30.6500" fill="#ffe6cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="278.6250" y="444.6300" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">DMA</text>
+      </g>
+      <text letter-spacing="0" x="234.2200" y="473.7200" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Compute Tile</text>
+    </g>
+    <g id="compute-tile-1-1">
+      <rect x="433.9800" y="361.4300" width="183.9400" height="122.5900" fill="#dae8fb" stroke="#000000" stroke-width="1.7500" />
+      <g id="compute-tile-1-1-core">
+        <rect x="450.8300" y="376.7300" width="76.0000" height="76.5000" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="488.4800" y="421.6300" fill="#333333" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Core</text>
+      </g>
+      <g id="compute-tile-1-1-mem">
+        <rect x="540.3800" y="376.7300" width="60.6500" height="30.6500" fill="#fff1cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="569.5550" y="398.6300" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Mem</text>
+      </g>
+      <g id="compute-tile-1-1-dma">
+        <rect x="540.3800" y="422.6800" width="60.6500" height="30.6500" fill="#ffe6cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="569.5550" y="444.6300" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">DMA</text>
+      </g>
+      <text letter-spacing="0" x="525.1500" y="473.7200" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Compute Tile</text>
+    </g>
+    <g id="compute-tile-1-2">
+      <rect x="724.8500" y="361.4300" width="183.9400" height="122.5900" fill="#dae8fb" stroke="#000000" stroke-width="1.7500" />
+      <g id="compute-tile-1-2-core">
+        <rect x="741.7000" y="376.7300" width="76.0000" height="76.5000" fill="#f5f5f5" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="779.3500" y="421.6300" fill="#333333" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Core</text>
+      </g>
+      <g id="compute-tile-1-2-mem">
+        <rect x="831.2500" y="376.7300" width="60.6500" height="30.6500" fill="#fff1cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="860.4250" y="398.6300" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Mem</text>
+      </g>
+      <g id="compute-tile-1-2-dma">
+        <rect x="831.2500" y="422.6800" width="60.6500" height="30.6500" fill="#ffe6cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="860.4250" y="444.6300" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">DMA</text>
+      </g>
+      <text letter-spacing="0" x="816.0200" y="473.7200" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Compute Tile</text>
+    </g>
+    <g id="memory-tile-2-0">
+      <rect x="143.0500" y="591.0600" width="183.9400" height="91.8800" fill="#d4e8d3" stroke="#000000" stroke-width="1.7500" />
+      <g id="memory-tile-2-0-dma">
+        <rect x="159.9000" y="608.7100" width="61.4000" height="30.6500" fill="#ffe6cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="190.2500" y="632.1600" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">DMA</text>
+      </g>
+      <g id="memory-tile-2-0-mem">
+        <rect x="250.2500" y="608.7100" width="61.4000" height="30.6500" fill="#fff1cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="280.6000" y="632.1600" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Mem</text>
+      </g>
+      <text letter-spacing="0.2400" x="234.0200" y="672.9400" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Memory Tile</text>
+    </g>
+    <g id="memory-tile-2-1">
+      <rect x="433.9800" y="591.0600" width="183.9400" height="91.8800" fill="#d4e8d3" stroke="#000000" stroke-width="1.7500" />
+      <g id="memory-tile-2-1-dma">
+        <rect x="449.2800" y="608.7100" width="61.4000" height="30.6500" fill="#ffe6cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="479.6300" y="632.1600" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">DMA</text>
+      </g>
+      <g id="memory-tile-2-1-mem">
+        <rect x="541.1800" y="608.7100" width="61.4000" height="30.6500" fill="#fff1cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="571.5300" y="632.1600" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Mem</text>
+      </g>
+      <text letter-spacing="0.2400" x="524.9500" y="672.9400" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Memory Tile</text>
+    </g>
+    <g id="memory-tile-2-2">
+      <rect x="724.8500" y="591.0600" width="183.9400" height="91.8800" fill="#d4e8d3" stroke="#000000" stroke-width="1.7500" />
+      <g id="memory-tile-2-2-dma">
+        <rect x="741.7000" y="608.7100" width="61.4000" height="30.6500" fill="#ffe6cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="772.0500" y="632.1600" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">DMA</text>
+      </g>
+      <g id="memory-tile-2-2-mem">
+        <rect x="832.0500" y="608.7100" width="61.4000" height="30.6500" fill="#fff1cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="862.4000" y="632.1600" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Mem</text>
+      </g>
+      <text letter-spacing="0.2400" x="815.8200" y="672.9400" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Memory Tile</text>
+    </g>
+    <g id="shim-tile-3-0">
+      <rect x="143.0500" y="790.0300" width="183.9400" height="76.8000" fill="#e0d4e7" stroke="#000000" stroke-width="1.7500" />
+      <g id="shim-tile-3-0-dma">
+        <rect x="204.3500" y="799.2300" width="61.3000" height="30.6500" fill="#ffe6cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="234.6500" y="822.0800" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">DMA</text>
+      </g>
+      <text letter-spacing="0.2300" x="234.8700" y="857.0300" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Shim Tile</text>
+    </g>
+    <g id="shim-tile-3-1">
+      <rect x="433.9800" y="790.0300" width="183.9400" height="76.8000" fill="#e0d4e7" stroke="#000000" stroke-width="1.7500" />
+      <g id="shim-tile-3-1-dma">
+        <rect x="495.2800" y="799.2300" width="61.3000" height="30.6500" fill="#ffe6cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="525.5800" y="822.0800" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">DMA</text>
+      </g>
+      <text letter-spacing="0.2300" x="525.8000" y="857.0300" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Shim Tile</text>
+    </g>
+    <g id="shim-tile-3-2">
+      <rect x="724.8500" y="790.0300" width="183.9400" height="76.8000" fill="#e0d4e7" stroke="#000000" stroke-width="1.7500" />
+      <g id="shim-tile-3-2-dma">
+        <rect x="786.1500" y="799.2300" width="61.3000" height="30.6500" fill="#ffe6cc" stroke="#000000" stroke-width="1.5300" />
+        <text letter-spacing="0" x="816.4500" y="822.0800" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">DMA</text>
+      </g>
+      <text letter-spacing="0.2300" x="816.6700" y="857.0300" fill="#000000" font-family="DejaVu Sans" font-size="21.4500" text-anchor="middle">Shim Tile</text>
+    </g>
+  </g>
+  <g id="external-memory">
+    <rect x="20.8000" y="903.4000" width="933.7500" height="61.2300" fill="#f8cecc" stroke="#000000" stroke-width="1.5300" />
+    <text letter-spacing="0.2300" x="486.7000" y="944.0000" fill="#000000" font-family="DejaVu Sans" font-size="27.5500" text-anchor="middle">External Memory (DRAM)</text>
+  </g>
+  <g id="interconnect-legend">
+    <line x1="29.8000" y1="979.7000" x2="51.8000" y2="979.7000" stroke="#006dae" stroke-width="1.5300" />
+    <polygon points="20.800,979.700 35.100,986.850 31.400,979.700 35.100,972.550" fill="#006dae" />
+    <polygon points="60.800,979.700 46.500,972.550 50.200,979.700 46.500,986.850" fill="#006dae" />
+    <text letter-spacing="0" x="74.1000" y="987.0000" fill="#006dae" font-family="DejaVu Sans" font-size="24.5000" text-anchor="start">Shared Memory Access</text>
+    <line x1="475.3000" y1="979.7000" x2="497.3000" y2="979.7000" stroke="#000000" stroke-width="1.5300" />
+    <polygon points="466.300,979.700 480.600,986.850 476.900,979.700 480.600,972.550" fill="#000000" />
+    <polygon points="506.300,979.700 492.000,972.550 495.700,979.700 492.000,986.850" fill="#000000" />
+    <text letter-spacing="0.6400" x="521" y="987.0000" fill="#000000" font-family="DejaVu Sans" font-size="24.5000" text-anchor="start">AXI-Stream</text>
+  </g>
+</svg>

@@ -1,0 +1,486 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1077" height="622" viewBox="0 0 1077 622">
+  <defs>
+    <linearGradient id="mix-fixed" x1="0%" x2="0%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#ea9999" />
+      <stop offset="100%" stop-color="#93c47d" />
+    </linearGradient>
+    <linearGradient id="mix-native" x1="0%" x2="0%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#ea9999" />
+      <stop offset="100%" stop-color="#45818e" />
+    </linearGradient>
+  </defs>
+  <rect width="1077" height="622" fill="#ffffff" />
+  <g id="fixed-dot-product">
+    <g id="fixed-lanes">
+      <g id="fixed-multiplier-1">
+        <polygon points="193.400,83.440 179.400,88.640 179.400,78.240" fill="#3d85c6" />
+        <polyline points="73.940,83.440 180.400,83.440" fill="none" stroke="#3d85c6" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="73.94" cy="83.61" r="23.32" fill="#6ea8dc" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(74.2 84.6) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="fixed-multiplier-2">
+        <polygon points="193.400,116.001 179.442,121.313 179.359,110.913" fill="#3d85c6" />
+        <polyline points="117.040,116.612 180.400,116.105" fill="none" stroke="#3d85c6" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="117.04" cy="116.41" r="23.32" fill="#6ea8dc" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(117.3 116.4) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="fixed-multiplier-3">
+        <polygon points="193.400,147.910 179.400,153.110 179.400,142.710" fill="#3d85c6" />
+        <polyline points="74.000,147.910 180.400,147.910" fill="none" stroke="#3d85c6" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="74" cy="148.14" r="23.32" fill="#6ea8dc" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(74.1 148.2) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="fixed-multiplier-4">
+        <polygon points="193.400,180.461 179.442,185.773 179.359,175.373" fill="#3d85c6" />
+        <polyline points="117.050,181.072 180.400,180.565" fill="none" stroke="#3d85c6" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="117.05" cy="180.9" r="23.32" fill="#6ea8dc" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(117.2 181.2) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="fixed-multiplier-5">
+        <polygon points="193.400,212.950 179.400,218.150 179.400,207.750" fill="#3d85c6" />
+        <polyline points="74.700,212.950 180.400,212.950" fill="none" stroke="#3d85c6" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="74.7" cy="212.46" r="22.83" fill="#6ea8dc" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(74.7 212.5) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="fixed-multiplier-6">
+        <polygon points="193.400,245.461 179.442,250.773 179.359,240.373" fill="#3d85c6" />
+        <polyline points="117.040,246.072 180.400,245.565" fill="none" stroke="#3d85c6" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="117.04" cy="245.92" r="23.32" fill="#6ea8dc" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(117.2 246.1) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="fixed-multiplier-7">
+        <polygon points="193.400,277.440 179.400,282.640 179.400,272.240" fill="#3d85c6" />
+        <polyline points="74.000,277.440 180.400,277.440" fill="none" stroke="#3d85c6" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="74" cy="277.64" r="23.32" fill="#6ea8dc" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(74.1 278.1) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="fixed-multiplier-8">
+        <polygon points="193.400,311.950 179.400,317.150 179.400,306.750" fill="#3d85c6" />
+        <polyline points="117.050,311.950 180.400,311.950" fill="none" stroke="#3d85c6" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="117.05" cy="310.41" r="23.32" fill="#6ea8dc" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(117.6 310.3) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="fixed-multiplier-9">
+        <polygon points="192.400,342.950 178.400,348.150 178.400,337.750" fill="#cc0000" />
+        <polyline points="74.000,342.950 179.400,342.950" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="74" cy="343.2" r="23.32" fill="#ea9999" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(74.2 343.2) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="fixed-multiplier-10">
+        <polygon points="192.400,375.529 178.442,380.841 178.359,370.441" fill="#cc0000" />
+        <polyline points="117.030,376.132 179.400,375.633" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="117.03" cy="375.97" r="23.32" fill="#ea9999" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(116.9 376.4) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="fixed-multiplier-11">
+        <polygon points="192.400,409.740 178.400,414.940 178.400,404.540" fill="#6aa84e" />
+        <polyline points="74.230,409.740 179.400,409.740" fill="none" stroke="#6aa84e" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="74.23" cy="409.25" r="22.83" fill="#93c47d" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(74.3 409.3) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="fixed-multiplier-12">
+        <polygon points="192.400,442.329 178.442,447.641 178.359,437.241" fill="#bf9000" />
+        <polyline points="116.570,442.935 179.400,442.433" fill="none" stroke="#bf9000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="116.57" cy="442.74" r="23.32" fill="#f0c231" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(116.9 443) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="fixed-multiplier-13">
+        <polygon points="192.400,476.680 178.400,481.880 178.400,471.480" fill="#bf9000" />
+        <polyline points="73.530,476.680 179.400,476.680" fill="none" stroke="#bf9000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="73.53" cy="476.9" r="23.32" fill="#f0c231" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(74.6 476.4) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="fixed-multiplier-14">
+        <polygon points="192.400,509.289 178.442,514.601 178.359,504.201" fill="#bf9000" />
+        <polyline points="116.570,509.895 179.400,509.393" fill="none" stroke="#bf9000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="116.57" cy="509.69" r="23.32" fill="#f0c231" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(116.8 510) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="fixed-multiplier-15">
+        <polygon points="192.400,543.220 178.400,548.420 178.400,538.020" fill="#bf9000" />
+        <polyline points="73.520,543.220 179.400,543.220" fill="none" stroke="#bf9000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="73.52" cy="543.41" r="23.32" fill="#f0c231" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(73.9 543.7) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="fixed-multiplier-16">
+        <polygon points="192.400,575.829 178.442,581.141 178.359,570.741" fill="#bf9000" />
+        <polyline points="116.560,576.436 179.400,575.933" fill="none" stroke="#bf9000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="116.56" cy="576.19" r="23.32" fill="#f0c231" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(116.9 576.1) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+    </g>
+    <g id="fixed-output-selection">
+      <polygon points="407.200,294.100 393.200,299.300 393.200,288.900" fill="#000000" />
+      <polyline points="237.900,194.300 373.000,194.300 373.000,294.100 394.200,294.100" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <polygon points="293.800,353.200 288.600,339.200 299.000,339.200" fill="#000000" />
+      <polyline points="293.800,194.300 293.800,340.200" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <polygon points="330.300,488.800 325.100,474.800 335.500,474.800" fill="#000000" />
+      <polyline points="330.300,375.400 330.300,475.800" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <polygon points="270.100,375.400 256.100,380.600 256.100,370.200" fill="#000000" />
+      <polyline points="237.900,375.400 257.100,375.400" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <polygon points="408.200,375.400 394.200,380.600 394.200,370.200" fill="#000000" />
+      <polyline points="293.800,375.400 395.200,375.400" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <polygon points="306.600,511.000 292.600,516.200 292.600,505.800" fill="#000000" />
+      <polyline points="237.900,511.000 293.600,511.000" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <polygon points="406.200,455.900 392.200,461.100 392.200,450.700" fill="#000000" />
+      <polyline points="330.300,511.000 373.000,511.000 373.000,455.900 393.200,455.900" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <ellipse cx="293.8" cy="376.15" rx="23.4" ry="22.4" fill="#ededed" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <g transform="translate(293.8 376.15) rotate(0)">
+        <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+        <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+      </g>
+      <ellipse cx="330.3" cy="511" rx="23.4" ry="22.4" fill="#ededed" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <g transform="translate(330.3 511) rotate(0)">
+        <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+        <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+      </g>
+      <polygon points="408.200,280.400 444.300,318.400 444.300,432.400 408.200,470.100" fill="#ededed" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <polygon points="479.600,375.400 465.600,380.600 465.600,370.200" fill="#000000" />
+      <polyline points="444.300,375.400 466.600,375.400" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+    </g>
+    <g id="fixed-reduction-1">
+      <rect x="193.3" y="69.9" width="45.6" height="249.2" fill="#6ea8dc" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <g transform="translate(216.10000000000002 194.5) rotate(0)">
+        <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+        <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+      </g>
+    </g>
+    <g id="fixed-reduction-2">
+      <rect x="192.2" y="334.2" width="45.8" height="82.6" fill="url(#mix-fixed)" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <g transform="translate(215.1 375.5) rotate(0)">
+        <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+        <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+      </g>
+    </g>
+    <g id="fixed-reduction-3">
+      <rect x="192.2" y="432" width="45.7" height="158.1" fill="#f0c231" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <g transform="translate(215.04999999999998 510.25) rotate(0)">
+        <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+        <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+      </g>
+    </g>
+    <g id="fixed-labels">
+      <text x="134.2" y="73" text-anchor="middle" font-family="Liberation Sans" font-size="26.5" fill="#3d85c6" font-weight="bold">20</text>
+      <polyline points="136.500,88.000 143.500,78.000" fill="none" stroke="#3d85c6" stroke-width="1" stroke-linejoin="round" />
+      <text x="152.4" y="335.6" text-anchor="middle" font-family="Liberation Sans" font-size="25.6" fill="#cc0000" font-weight="bold">16</text>
+      <polyline points="133.500,348.000 140.500,338.000" fill="none" stroke="#cc0000" stroke-width="1" stroke-linejoin="round" />
+      <text x="152.2" y="402.8" text-anchor="middle" font-family="Liberation Sans" font-size="25.6" fill="#6aa84e" font-weight="bold">14</text>
+      <polyline points="133.500,414.000 140.500,404.000" fill="none" stroke="#6aa84e" stroke-width="1" stroke-linejoin="round" />
+      <text x="152.2" y="470.8" text-anchor="middle" font-family="Liberation Sans" font-size="25.6" fill="#bf9000" font-weight="bold">10</text>
+      <polyline points="134.500,481.000 141.500,471.000" fill="none" stroke="#bf9000" stroke-width="1" stroke-linejoin="round" />
+      <text x="41" y="194.4" text-anchor="middle" font-family="Liberation Sans" font-size="26.1" fill="#3d85c6" font-weight="bold" transform="rotate(-90 41 194.4)">8 x 10x10</text>
+      <text x="40.8" y="322.6" text-anchor="middle" font-family="Liberation Sans" font-size="26.1" fill="#cc0000" font-weight="bold" transform="rotate(-90 40.8 322.6)">2 x 8x8</text>
+      <text x="39.8" y="407.4" text-anchor="middle" font-family="Liberation Sans" font-size="26.1" fill="#6aa84e" font-weight="bold" transform="rotate(-90 39.8 407.4)">7x7</text>
+      <text x="39" y="511" text-anchor="middle" font-family="Liberation Sans" font-size="26.1" fill="#bf9000" font-weight="bold" transform="rotate(-90 39 511)">5x 5x5</text>
+      <text x="352" y="159" text-anchor="middle" font-family="Liberation Sans" font-size="23.3" fill="#000000" font-weight="normal">E3M2</text>
+      <text x="352" y="187" text-anchor="middle" font-family="Liberation Sans" font-size="23.3" fill="#000000" font-weight="normal">dot-8</text>
+      <text x="364" y="340" text-anchor="middle" font-family="Liberation Sans" font-size="23.3" fill="#000000" font-weight="normal">E2M3</text>
+      <text x="364" y="368" text-anchor="middle" font-family="Liberation Sans" font-size="23.3" fill="#000000" font-weight="normal">dot-11</text>
+      <text x="389" y="533" text-anchor="middle" font-family="Liberation Sans" font-size="23.3" fill="#000000" font-weight="normal">E2M1</text>
+      <text x="389" y="561" text-anchor="middle" font-family="Liberation Sans" font-size="23.3" fill="#000000" font-weight="normal">dot-16</text>
+    </g>
+  </g>
+  <g id="native-dot-product">
+    <g id="native-lanes">
+      <g id="native-multiplier-1">
+        <polygon points="697.600,84.240 683.600,89.440 683.600,79.040" fill="#cc0000" />
+        <polyline points="577.940,84.240 684.600,84.240" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="770.800,84.320 756.800,89.520 756.800,79.120" fill="#cc0000" />
+        <polyline points="734.000,84.320 757.800,84.320" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="577.94" cy="84.41" r="23.32" fill="#ea9999" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(578.2 85.19999999999999) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="native-multiplier-2">
+        <polygon points="697.600,116.799 683.642,122.111 683.559,111.711" fill="#cc0000" />
+        <polyline points="621.040,117.412 684.600,116.903" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="770.800,117.260 756.800,122.460 756.800,112.060" fill="#cc0000" />
+        <polyline points="734.000,117.260 757.800,117.260" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="621.04" cy="117.21" r="23.32" fill="#ea9999" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(621.3 117.0) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="native-multiplier-3">
+        <polygon points="697.600,148.710 683.600,153.910 683.600,143.510" fill="#cc0000" />
+        <polyline points="578.000,148.710 684.600,148.710" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="770.800,148.910 756.800,154.110 756.800,143.710" fill="#cc0000" />
+        <polyline points="734.000,148.910 757.800,148.910" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="578" cy="148.94" r="23.32" fill="#ea9999" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(578.1 148.79999999999998) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="native-multiplier-4">
+        <polygon points="697.600,181.259 683.642,186.571 683.559,176.171" fill="#cc0000" />
+        <polyline points="621.050,181.872 684.600,181.363" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="770.800,181.680 756.800,186.880 756.800,176.480" fill="#cc0000" />
+        <polyline points="734.000,181.680 757.800,181.680" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="621.05" cy="181.70000000000002" r="23.32" fill="#ea9999" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(621.2 181.79999999999998) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="native-multiplier-5">
+        <polygon points="697.600,213.750 683.600,218.950 683.600,208.550" fill="#cc0000" />
+        <polyline points="578.700,213.750 684.600,213.750" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="770.800,213.740 756.800,218.940 756.800,208.540" fill="#cc0000" />
+        <polyline points="734.000,213.740 757.800,213.740" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="578.7" cy="213.26000000000002" r="22.83" fill="#ea9999" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(578.7 213.1) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="native-multiplier-6">
+        <polygon points="697.600,246.259 683.642,251.571 683.559,241.171" fill="#cc0000" />
+        <polyline points="621.040,246.872 684.600,246.363" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="770.800,244.740 756.800,249.940 756.800,239.540" fill="#cc0000" />
+        <polyline points="734.000,244.740 757.800,244.740" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="621.04" cy="246.72" r="23.32" fill="#ea9999" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(621.2 246.7) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="native-multiplier-7">
+        <polygon points="697.600,278.240 683.600,283.440 683.600,273.040" fill="#cc0000" />
+        <polyline points="578.000,278.240 684.600,278.240" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="770.800,278.440 756.800,283.640 756.800,273.240" fill="#cc0000" />
+        <polyline points="734.000,278.440 757.800,278.440" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="578" cy="278.44" r="23.32" fill="#ea9999" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(578.1 278.70000000000005) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="native-multiplier-8">
+        <polygon points="697.600,312.750 683.600,317.950 683.600,307.550" fill="#cc0000" />
+        <polyline points="621.050,312.750 684.600,312.750" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="770.800,312.740 756.800,317.940 756.800,307.540" fill="#cc0000" />
+        <polyline points="734.000,312.740 757.800,312.740" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="621.05" cy="311.21000000000004" r="23.32" fill="#ea9999" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(621.6 310.90000000000003) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="native-multiplier-9">
+        <polygon points="697.600,343.750 683.600,348.950 683.600,338.550" fill="#cc0000" />
+        <polyline points="578.000,343.750 684.600,343.750" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="770.800,343.950 756.800,349.150 756.800,338.750" fill="#cc0000" />
+        <polyline points="734.000,343.950 757.800,343.950" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="578" cy="344.0" r="23.32" fill="#ea9999" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(578.2 343.8) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="native-multiplier-10">
+        <polygon points="697.600,376.319 683.642,381.631 683.559,371.231" fill="#cc0000" />
+        <polyline points="621.030,376.932 684.600,376.423" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="770.800,376.050 756.800,381.250 756.800,370.850" fill="#cc0000" />
+        <polyline points="734.000,376.050 757.800,376.050" fill="none" stroke="#cc0000" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="621.03" cy="376.77000000000004" r="23.32" fill="#ea9999" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(620.9 377.0) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="native-multiplier-11">
+        <polygon points="697.600,410.540 683.600,415.740 683.600,405.340" fill="#134e5b" />
+        <polyline points="578.230,410.540 684.600,410.540" fill="none" stroke="#134e5b" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="769.700,408.140 755.700,413.340 755.700,402.940" fill="#134e5b" />
+        <polyline points="734.000,408.140 756.700,408.140" fill="none" stroke="#134e5b" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="578.23" cy="410.05" r="22.83" fill="#45818e" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(578.3 409.90000000000003) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="native-multiplier-12">
+        <polygon points="697.600,443.119 683.642,448.431 683.559,438.031" fill="#134e5b" />
+        <polyline points="620.570,443.735 684.600,443.223" fill="none" stroke="#134e5b" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="769.700,445.740 755.700,450.940 755.700,440.540" fill="#134e5b" />
+        <polyline points="734.000,445.740 756.700,445.740" fill="none" stroke="#134e5b" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="620.5699999999999" cy="443.54" r="23.32" fill="#45818e" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(620.9 443.6) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="native-multiplier-13">
+        <polygon points="697.600,477.480 683.600,482.680 683.600,472.280" fill="#674ea7" />
+        <polyline points="577.530,477.480 684.600,477.480" fill="none" stroke="#674ea7" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="769.700,476.590 755.700,481.790 755.700,471.390" fill="#674ea7" />
+        <polyline points="734.000,476.590 756.700,476.590" fill="none" stroke="#674ea7" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="577.53" cy="477.7" r="23.32" fill="#8e7cc3" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(578.6 477.0) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="native-multiplier-14">
+        <polygon points="697.600,510.079 683.642,515.391 683.559,504.991" fill="#674ea7" />
+        <polyline points="620.570,510.695 684.600,510.183" fill="none" stroke="#674ea7" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="769.700,508.660 755.700,513.860 755.700,503.460" fill="#674ea7" />
+        <polyline points="734.000,508.660 756.700,508.660" fill="none" stroke="#674ea7" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="620.5699999999999" cy="510.49" r="23.32" fill="#8e7cc3" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(620.8 510.6) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="native-multiplier-15">
+        <polygon points="697.600,544.020 683.600,549.220 683.600,538.820" fill="#674ea7" />
+        <polyline points="577.520,544.020 684.600,544.020" fill="none" stroke="#674ea7" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="769.700,540.720 755.700,545.920 755.700,535.520" fill="#674ea7" />
+        <polyline points="734.000,540.720 756.700,540.720" fill="none" stroke="#674ea7" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="577.52" cy="544.2099999999999" r="23.32" fill="#8e7cc3" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(577.9 544.3000000000001) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+      <g id="native-multiplier-16">
+        <polygon points="697.600,576.619 683.642,581.931 683.559,571.531" fill="#674ea7" />
+        <polyline points="620.560,577.236 684.600,576.723" fill="none" stroke="#674ea7" stroke-width="2.1" stroke-linejoin="round" />
+        <polygon points="769.700,578.380 755.700,583.580 755.700,573.180" fill="#674ea7" />
+        <polyline points="734.000,578.380 756.700,578.380" fill="none" stroke="#674ea7" stroke-width="2.1" stroke-linejoin="round" />
+        <circle cx="620.56" cy="576.99" r="23.32" fill="#8e7cc3" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+        <g transform="translate(620.9 576.7) rotate(45)">
+          <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+          <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+        </g>
+      </g>
+    </g>
+    <g id="exponent-alignment">
+      <rect x="697.9" y="70.1" width="36.4" height="527" fill="#efefef" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <text x="725" y="333.8" text-anchor="middle" font-family="Liberation Sans" font-size="26.1" fill="#000000" font-weight="bold" transform="rotate(-90 725 333.8)">Align Barrel Shifters</text>
+      <text x="573" y="37" text-anchor="middle" font-family="Liberation Sans" font-size="23.3" fill="#000000" font-weight="normal">Element Exp.</text>
+      <polygon points="715.600,70.500 710.400,56.500 720.800,56.500" fill="#000000" />
+      <polyline points="654.000,29.200 715.600,29.900 715.600,57.500" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+    </g>
+    <g id="native-output-selection">
+      <polygon points="984.200,295.200 970.200,300.400 970.200,290.000" fill="#000000" />
+      <polyline points="815.000,198.100 950.000,198.100 950.000,295.200 971.200,295.200" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <polygon points="871.000,354.300 865.800,340.300 876.200,340.300" fill="#000000" />
+      <polyline points="871.000,198.100 871.000,341.300" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <polygon points="907.500,507.000 902.300,493.000 912.700,493.000" fill="#000000" />
+      <polyline points="907.500,376.500 907.500,494.000" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <polygon points="847.300,376.500 833.300,381.700 833.300,371.300" fill="#000000" />
+      <polyline points="815.000,398.000 825.000,398.000 825.000,376.500 834.300,376.500" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <polygon points="985.200,376.500 971.200,381.700 971.200,371.300" fill="#000000" />
+      <polyline points="871.000,376.500 972.200,376.500" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <polygon points="883.800,529.200 869.800,534.400 869.800,524.000" fill="#000000" />
+      <polyline points="815.000,529.200 870.800,529.200" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <polygon points="983.200,457.000 969.200,462.200 969.200,451.800" fill="#000000" />
+      <polyline points="907.500,529.200 950.000,529.200 950.000,457.000 970.200,457.000" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <ellipse cx="871" cy="377.25" rx="23.4" ry="22.4" fill="#ededed" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <g transform="translate(871 377.25) rotate(0)">
+        <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+        <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+      </g>
+      <ellipse cx="907.5" cy="529.2" rx="23.4" ry="22.4" fill="#ededed" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <g transform="translate(907.5 529.2) rotate(0)">
+        <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+        <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+      </g>
+      <polygon points="985.200,281.500 1021.300,319.500 1021.300,433.500 985.200,471.200" fill="#ededed" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <polygon points="1056.600,376.500 1042.600,381.700 1042.600,371.300" fill="#000000" />
+      <polyline points="1021.300,376.500 1043.600,376.500" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+    </g>
+    <g id="native-reduction-1">
+      <rect x="770.4" y="70.6" width="45.8" height="254.9" fill="#ea9999" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <g transform="translate(793.3 198.05) rotate(0)">
+        <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+        <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+      </g>
+    </g>
+    <g id="native-reduction-2">
+      <rect x="769.3" y="336.2" width="45.7" height="123.3" fill="url(#mix-native)" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <g transform="translate(792.15 397.84999999999997) rotate(0)">
+        <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+        <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+      </g>
+    </g>
+    <g id="native-reduction-3">
+      <rect x="769.3" y="467.6" width="45.7" height="123.5" fill="#8e7cc3" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" />
+      <g transform="translate(792.15 529.35) rotate(0)">
+        <rect x="-18.15" y="-3.65" width="36.3" height="7.3" rx="1" fill="#000000" />
+        <rect x="-3.65" y="-17.45" width="7.3" height="34.9" rx="1" fill="#000000" />
+      </g>
+    </g>
+    <g id="native-labels">
+      <text x="642.4" y="74.6" text-anchor="middle" font-family="Liberation Sans" font-size="25.6" fill="#cc0000" font-weight="bold">16</text>
+      <polyline points="640.500,89.000 647.500,79.000" fill="none" stroke="#cc0000" stroke-width="1" stroke-linejoin="round" />
+      <text x="656.2" y="403.8" text-anchor="middle" font-family="Liberation Sans" font-size="25.6" fill="#134e5b" font-weight="bold">14</text>
+      <polyline points="637.500,415.000 644.500,405.000" fill="none" stroke="#134e5b" stroke-width="1" stroke-linejoin="round" />
+      <text x="651" y="472" text-anchor="middle" font-family="Liberation Sans" font-size="25.6" fill="#674ea7" font-weight="bold">4</text>
+      <polyline points="638.500,482.000 645.500,472.000" fill="none" stroke="#674ea7" stroke-width="1" stroke-linejoin="round" />
+      <text x="545.8" y="234.2" text-anchor="middle" font-family="Liberation Sans" font-size="26.1" fill="#cc0000" font-weight="bold" transform="rotate(-90 545.8 234.2)">10 x 8x8</text>
+      <text x="541.8" y="411.8" text-anchor="middle" font-family="Liberation Sans" font-size="26.1" fill="#134e5b" font-weight="bold" transform="rotate(-90 541.8 411.8)">2x 4x4</text>
+      <text x="543" y="530.8" text-anchor="middle" font-family="Liberation Sans" font-size="26.1" fill="#674ea7" font-weight="bold" transform="rotate(-90 543 530.8)">4x 2x2</text>
+      <text x="922.7" y="162.4" text-anchor="middle" font-family="Liberation Sans" font-size="23.3" fill="#000000" font-weight="normal">MXFP8</text>
+      <text x="922.7" y="190.4" text-anchor="middle" font-family="Liberation Sans" font-size="23.3" fill="#000000" font-weight="normal">dot-8</text>
+      <text x="937.2" y="340.8" text-anchor="middle" font-family="Liberation Sans" font-size="23.3" fill="#000000" font-weight="normal">MXFP6</text>
+      <text x="937.2" y="368.8" text-anchor="middle" font-family="Liberation Sans" font-size="23.3" fill="#000000" font-weight="normal">dot-12</text>
+      <text x="973" y="551.7" text-anchor="middle" font-family="Liberation Sans" font-size="23.3" fill="#000000" font-weight="normal">MXFP4</text>
+      <text x="973" y="579.7" text-anchor="middle" font-family="Liberation Sans" font-size="23.3" fill="#000000" font-weight="normal">dot-16</text>
+    </g>
+  </g>
+</svg>

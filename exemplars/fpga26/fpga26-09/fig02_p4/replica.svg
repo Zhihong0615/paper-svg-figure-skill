@@ -1,0 +1,194 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="963" height="788" viewBox="0 0 963 788">
+  <rect x="0" y="0" width="963" height="788" fill="#ffffff" />
+  <g id="cycle-grid">
+    <line x1="327.863" y1="62.850" x2="327.863" y2="767.700" stroke="#959595" stroke-width="3.850" />
+    <line x1="379.126" y1="62.850" x2="379.126" y2="767.700" stroke="#959595" stroke-width="3.850" />
+    <line x1="430.389" y1="62.850" x2="430.389" y2="767.700" stroke="#959595" stroke-width="3.850" />
+    <line x1="481.652" y1="62.850" x2="481.652" y2="767.700" stroke="#959595" stroke-width="3.850" />
+    <line x1="532.915" y1="62.850" x2="532.915" y2="767.700" stroke="#959595" stroke-width="3.850" />
+    <line x1="584.178" y1="62.850" x2="584.178" y2="767.700" stroke="#959595" stroke-width="3.850" />
+    <line x1="635.441" y1="62.850" x2="635.441" y2="767.700" stroke="#959595" stroke-width="3.850" />
+    <line x1="686.704" y1="62.850" x2="686.704" y2="767.700" stroke="#959595" stroke-width="3.850" />
+    <line x1="737.967" y1="62.850" x2="737.967" y2="767.700" stroke="#959595" stroke-width="3.850" />
+    <line x1="789.230" y1="62.850" x2="789.230" y2="767.700" stroke="#959595" stroke-width="3.850" />
+    <line x1="238.150" y1="62.850" x2="238.150" y2="767.700" stroke="#000000" stroke-width="3.850" />
+    <line x1="276.600" y1="24.400" x2="276.600" y2="767.700" stroke="#000000" stroke-width="3.850" />
+    <line x1="276.600" y1="24.400" x2="891.800" y2="22.500" stroke="#000000" stroke-width="3.850" />
+    <text x="300.400" y="52.100" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">1</text>
+    <text x="351.780" y="52.100" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">2</text>
+    <text x="403.160" y="52.100" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">3</text>
+    <text x="454.540" y="52.100" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">4</text>
+    <text x="505.920" y="52.100" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">5</text>
+    <text x="557.300" y="52.100" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">6</text>
+    <text x="608.680" y="52.100" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">7</text>
+    <text x="660.060" y="52.100" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">8</text>
+    <text x="711.440" y="52.100" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">9</text>
+    <text x="762.820" y="52.100" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">10</text>
+    <text x="814.200" y="52.100" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">11</text>
+    <text x="865.580" y="52.100" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">12</text>
+    <line x1="20.400" y1="62.850" x2="891.800" y2="62.850" stroke="#000000" stroke-width="3.850" />
+    <line x1="20.400" y1="229.500" x2="891.800" y2="229.500" stroke="#000000" stroke-width="3.850" />
+    <line x1="20.400" y1="473" x2="891.800" y2="473" stroke="#000000" stroke-width="3.850" />
+  </g>
+  <g id="circuit-2A">
+    <rect x="70.800" y="76.500" width="115.200" height="26.500" fill="#fafafa" />
+    <text x="128.400" y="97" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">Circuit 2A</text>
+    <text x="128.400" y="126" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="20.500">Throughput: 0.25</text>
+    <g id="circuit-2A-iteration-1">
+      <rect x="247.800" y="74" width="14" height="27" fill="#fafafa" />
+      <text x="254.800" y="94" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">1</text>
+      <rect x="276.600" y="62.850" width="205.052" height="25.640" fill="#d5e7d4" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="378.626" y="81.100" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i &lt; a[i]</text>
+      <rect x="276.600" y="88.490" width="51.263" height="25.640" fill="#ffffff" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="301.732" y="106.740" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i + 1</text>
+    </g>
+    <g id="circuit-2A-iteration-2">
+      <rect x="248.500" y="128" width="14" height="27" fill="#fafafa" />
+      <text x="255.500" y="148" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">2</text>
+      <rect x="481.652" y="114.130" width="205.052" height="25.640" fill="#d5e7d4" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="583.678" y="132.380" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i &lt; a[i]</text>
+      <rect x="481.652" y="139.770" width="51.263" height="25.640" fill="#ffffff" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="506.784" y="158.020" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i + 1</text>
+    </g>
+    <g id="circuit-2A-iteration-3">
+      <rect x="248.600" y="181" width="14" height="27" fill="#fafafa" />
+      <text x="255.600" y="201" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">3</text>
+      <rect x="686.704" y="165.410" width="205.052" height="25.640" fill="#d5e7d4" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="788.730" y="183.660" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i &lt; a[i]</text>
+      <rect x="686.704" y="191.050" width="51.263" height="25.640" fill="#ffffff" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="711.835" y="209.300" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i + 1</text>
+    </g>
+    <g id="foreground-gridlines">
+      <line x1="840.493" y1="64.800" x2="840.493" y2="767.700" stroke="#959595" stroke-width="3.850" />
+      <line x1="890.500" y1="64.800" x2="890.500" y2="767.700" stroke="#959595" stroke-width="3.850" />
+    </g>
+    <g id="output-2A">
+      <line x1="737.967" y1="203.870" x2="929.300" y2="203.870" stroke="#d69a00" stroke-width="3.850" />
+      <polygon points="943.3,203.87 925.3,194.87 925.3,212.87" fill="#d69a00" />
+      <circle cx="737.967" cy="203.870" r="5.800" fill="#d69a00" />
+    </g>
+    <g id="dependencies-2A">
+      <polyline points="507.29200000000003,139.76999999999998 507.29200000000003,75.67 496.65200000000004,75.67" fill="none" stroke="#6b8ebe" stroke-width="3.850" />
+      <polygon points="481.65200000000004,75.67 499.65200000000004,66.67 499.65200000000004,84.67" fill="#6b8ebe" />
+      <circle cx="507.292" cy="139.770" r="10.250" fill="#6b8ebe" />
+      <polyline points="712.3439999999999,191.05 712.3439999999999,126.94999999999999 701.7040000000001,126.94999999999999" fill="none" stroke="#6b8ebe" stroke-width="3.850" />
+      <polygon points="686.7040000000001,126.94999999999999 704.7040000000001,117.94999999999999 704.7040000000001,135.95" fill="#6b8ebe" />
+      <circle cx="712.344" cy="191.050" r="10.250" fill="#6b8ebe" />
+    </g>
+  </g>
+  <g id="circuit-2B">
+    <rect x="58.100" y="250.500" width="115.200" height="26.500" fill="#fafafa" />
+    <text x="115.700" y="271" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">Circuit 2B</text>
+    <text x="115.700" y="301" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="20.500">Throughput: 0.5</text>
+    <g id="circuit-2B-iteration-1">
+      <rect x="248.700" y="238" width="14" height="27" fill="#fafafa" />
+      <text x="255.700" y="258" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">1</text>
+      <rect x="276.600" y="229.500" width="205.052" height="25.640" fill="#d5e7d4" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="378.626" y="247.750" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i &lt; a[i]</text>
+      <rect x="276.600" y="255.140" width="51.263" height="25.640" fill="#ffffff" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="301.732" y="273.390" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i + 1</text>
+    </g>
+    <g id="circuit-2B-iteration-2">
+      <rect x="250" y="296" width="14" height="27" fill="#fafafa" />
+      <text x="257" y="316" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">2</text>
+      <rect x="327.863" y="280.780" width="205.052" height="25.640" fill="#d5e7d4" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="429.889" y="299.030" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i &lt; a[i]</text>
+      <rect x="327.863" y="306.420" width="51.263" height="25.640" fill="#ffffff" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="352.995" y="324.670" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i + 1</text>
+    </g>
+    <g id="circuit-2B-iteration-3">
+      <rect x="248.600" y="352" width="14" height="27" fill="#fafafa" />
+      <text x="255.600" y="372" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">3</text>
+      <rect x="481.652" y="344.880" width="205.052" height="25.640" fill="#d5e7d4" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="583.678" y="363.130" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i &lt; a[i]</text>
+      <rect x="481.652" y="370.520" width="51.263" height="25.640" fill="#ffffff" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="506.784" y="388.770" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i + 1</text>
+    </g>
+    <g id="circuit-2B-iteration-4">
+      <rect x="248.600" y="410" width="14" height="27" fill="#fafafa" />
+      <text x="255.600" y="430" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">4</text>
+      <rect x="532.915" y="396.160" width="205.052" height="25.640" fill="#d5e7d4" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="634.941" y="414.410" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i &lt; a[i]</text>
+      <rect x="532.915" y="421.800" width="51.263" height="25.640" fill="#ffffff" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="558.046" y="440.050" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i + 1</text>
+    </g>
+    <g id="output-2B">
+      <line x1="534.915" y1="383.340" x2="929.300" y2="383.340" stroke="#d69a00" stroke-width="3.850" />
+      <polygon points="943.3,383.34 925.3,374.34 925.3,392.34" fill="#d69a00" />
+      <path d="M 534.9150000000001 377.94 a 5.8 5.8 0 0 1 0 10.8 Z" fill="#d69a00" />
+    </g>
+    <g id="dependencies-2B">
+      <polyline points="507.29200000000003,370.52 507.29200000000003,242.32 496.65200000000004,242.32" fill="none" stroke="#6b8ebe" stroke-width="3.850" />
+      <polygon points="481.65200000000004,242.32 499.65200000000004,233.32 499.65200000000004,251.32" fill="#6b8ebe" />
+      <circle cx="507.292" cy="370.520" r="10.250" fill="#6b8ebe" />
+      <polyline points="558.555,421.79999999999995 558.555,293.59999999999997 547.915,293.59999999999997" fill="none" stroke="#6b8ebe" stroke-width="3.850" />
+      <polygon points="532.915,293.59999999999997 550.915,284.59999999999997 550.915,302.59999999999997" fill="#6b8ebe" />
+      <circle cx="558.555" cy="421.800" r="10.250" fill="#6b8ebe" />
+    </g>
+    <line x1="520.115" y1="408.430" x2="763.567" y2="408.430" stroke="#b8534f" stroke-width="6.400" />
+    <line x1="520.115" y1="434.120" x2="596.978" y2="434.120" stroke="#b8534f" stroke-width="6.400" />
+  </g>
+  <g id="circuit-2C">
+    <rect x="70.800" y="494.500" width="115.200" height="26.500" fill="#fafafa" />
+    <text x="128.400" y="515" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">Circuit 2C</text>
+    <text x="128.400" y="544" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="20.500">Throughput: 0.75</text>
+    <g id="circuit-2C-iteration-1">
+      <rect x="250.200" y="491" width="14" height="27" fill="#fafafa" />
+      <text x="257.200" y="511" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">1</text>
+      <rect x="276.600" y="473.000" width="205.052" height="25.640" fill="#d5e7d4" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="378.626" y="491.250" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i &lt; a[i]</text>
+      <rect x="276.600" y="498.640" width="51.263" height="25.640" fill="#ffffff" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="301.732" y="516.890" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i + 1</text>
+    </g>
+    <g id="circuit-2C-iteration-2">
+      <rect x="250" y="540" width="14" height="27" fill="#fafafa" />
+      <text x="257" y="560" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">2</text>
+      <rect x="327.863" y="524.280" width="205.052" height="25.640" fill="#d5e7d4" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="429.889" y="542.530" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i &lt; a[i]</text>
+      <rect x="327.863" y="549.920" width="51.263" height="25.640" fill="#ffffff" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="352.995" y="568.170" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i + 1</text>
+    </g>
+    <g id="circuit-2C-iteration-3">
+      <rect x="248.600" y="590" width="14" height="27" fill="#fafafa" />
+      <text x="255.600" y="610" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">3</text>
+      <rect x="379.126" y="575.560" width="205.052" height="25.640" fill="#d5e7d4" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="481.152" y="593.810" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i &lt; a[i]</text>
+      <rect x="379.126" y="601.200" width="51.263" height="25.640" fill="#ffffff" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="404.258" y="619.450" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i + 1</text>
+    </g>
+    <g id="circuit-2C-iteration-4">
+      <rect x="248.600" y="643" width="14" height="27" fill="#fafafa" />
+      <text x="255.600" y="663" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">4</text>
+      <rect x="481.652" y="626.840" width="205.052" height="25.640" fill="#d5e7d4" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="583.678" y="645.090" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i &lt; a[i]</text>
+      <rect x="481.652" y="652.480" width="51.263" height="25.640" fill="#ffffff" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="506.784" y="670.730" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i + 1</text>
+    </g>
+    <g id="circuit-2C-iteration-5">
+      <rect x="248.600" y="695" width="14" height="27" fill="#fafafa" />
+      <text x="255.600" y="715" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="24.360">5</text>
+      <rect x="532.915" y="678.120" width="205.052" height="25.640" fill="#d5e7d4" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="634.941" y="696.370" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i &lt; a[i]</text>
+      <rect x="532.915" y="703.760" width="51.263" height="25.640" fill="#ffffff" rx="3.650" stroke="#000000" stroke-width="3.850" />
+      <text x="558.046" y="722.010" text-anchor="middle" font-family="Liberation Sans" font-weight="normal" font-size="19.200">i + 1</text>
+    </g>
+    <g id="output-2C">
+      <line x1="432.389" y1="614.020" x2="929.300" y2="614.020" stroke="#d69a00" stroke-width="3.850" />
+      <polygon points="943.3,614.02 925.3,605.02 925.3,623.02" fill="#d69a00" />
+      <path d="M 432.389 608.62 a 5.8 5.8 0 0 1 0 10.8 Z" fill="#d69a00" />
+    </g>
+    <g id="dependencies-2C">
+      <polyline points="507.29200000000003,652.48 507.29200000000003,485.82 496.65200000000004,485.82" fill="none" stroke="#6b8ebe" stroke-width="3.850" />
+      <polygon points="481.65200000000004,485.82 499.65200000000004,476.82 499.65200000000004,494.82" fill="#6b8ebe" />
+      <circle cx="507.292" cy="652.480" r="10.250" fill="#6b8ebe" />
+      <polyline points="558.555,703.76 558.555,537.1 547.915,537.1" fill="none" stroke="#6b8ebe" stroke-width="3.850" />
+      <polygon points="532.915,537.1 550.915,528.1 550.915,546.1" fill="#6b8ebe" />
+      <circle cx="558.555" cy="703.760" r="10.250" fill="#6b8ebe" />
+    </g>
+    <line x1="468.852" y1="639.110" x2="712.304" y2="639.110" stroke="#b8534f" stroke-width="6.400" />
+    <line x1="468.852" y1="664.800" x2="545.715" y2="664.800" stroke="#b8534f" stroke-width="6.400" />
+    <line x1="513.715" y1="690.390" x2="757.167" y2="690.390" stroke="#b8534f" stroke-width="6.400" />
+    <line x1="520.115" y1="716.080" x2="596.978" y2="716.080" stroke="#b8534f" stroke-width="6.400" />
+  </g>
+</svg>

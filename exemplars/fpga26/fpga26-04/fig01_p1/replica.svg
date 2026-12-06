@@ -1,0 +1,1080 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2129" height="1161" viewBox="0 0 2129 1161">
+  <title>KANELÉ — from the representation theorem to FPGA inference</title>
+  <rect x="0" y="0" width="2129" height="1161" fill="#FFFFFF" stroke="none" stroke-width="0" />
+  <rect x="13.2" y="470" width="2101.6" height="678.6" fill="#FEFFFF" stroke="none" stroke-width="0" />
+  <g id="paper-heading" transform="translate(0 0)">
+    <g aria-label="KANELÉ: Kolmogorov–Arnold Networks for Efficient LUT-based">
+      <text transform="translate(16.031 81.259) scale(0.9614 0.9007)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">K</text>
+      <text transform="translate(69.203 77.429) scale(0.8176 0.8296)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">A</text>
+      <text transform="translate(115.289 80.642) scale(0.8555 0.8785)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">N</text>
+      <text transform="translate(171.120 81.001) scale(0.9656 0.9069)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">E</text>
+      <text transform="translate(214.024 81.001) scale(1.0157 0.8907)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">L</text>
+      <text transform="translate(256.333 81.001) scale(0.9556 0.8994)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">É</text>
+      <text transform="translate(298.204 80.441) scale(0.8996 0.8256)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">:</text>
+      <text transform="translate(334.521 81.259) scale(0.9614 0.9007)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">K</text>
+      <text transform="translate(383.326 80.771) scale(0.8317 0.8111)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">o</text>
+      <text transform="translate(426.523 81.360) scale(0.8745 0.9356)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="900">l</text>
+      <text transform="translate(445.815 80.915) scale(0.9559 0.8143)" font-family="Liberation Sans" font-size="71.73" font-style="normal" font-weight="700">m</text>
+      <text transform="translate(509.716 80.771) scale(0.8317 0.8111)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">o</text>
+      <text transform="translate(550.610 86.065) scale(1.0055 1.0224)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">g</text>
+      <text transform="translate(590.556 80.771) scale(0.8317 0.8111)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">o</text>
+      <text transform="translate(631.601 81.467) scale(1.0443 0.8243)" font-family="Liberation Sans" font-size="71.73" font-style="normal" font-weight="700">r</text>
+      <text transform="translate(660.786 80.771) scale(0.8317 0.8111)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">o</text>
+      <text transform="translate(701.460 80.800) scale(0.839 0.8211)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">v</text>
+      <text transform="translate(737.366 74.301) scale(1.0641 0.5439)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="900">–</text>
+      <text transform="translate(779.913 77.429) scale(0.8176 0.8296)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">A</text>
+      <text transform="translate(827.721 81.467) scale(1.0443 0.8243)" font-family="Liberation Sans" font-size="71.73" font-style="normal" font-weight="700">r</text>
+      <text transform="translate(858.377 80.836) scale(0.9058 0.8103)" font-family="Liberation Sans" font-size="71.73" font-style="normal" font-weight="700">n</text>
+      <text transform="translate(900.506 80.771) scale(0.8317 0.8111)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">o</text>
+      <text transform="translate(943.703 81.360) scale(0.8745 0.9356)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="900">l</text>
+      <text transform="translate(963.533 80.872) scale(1.0367 0.922)" font-family="Nimbus Roman" font-size="71.73" font-style="normal" font-weight="700">d</text>
+      <text transform="translate(1021.969 80.642) scale(0.8555 0.8785)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">N</text>
+      <text transform="translate(1077.032 81.022) scale(1.0856 0.9104)" font-family="Nimbus Roman" font-size="71.73" font-style="normal" font-weight="700">e</text>
+      <text transform="translate(1114.190 80.829) scale(0.7037 0.8165)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">t</text>
+      <text transform="translate(1140.699 81.173) scale(0.9408 0.8374)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">w</text>
+      <text transform="translate(1196.326 80.771) scale(0.8317 0.8111)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">o</text>
+      <text transform="translate(1237.371 81.467) scale(1.0443 0.8243)" font-family="Liberation Sans" font-size="71.73" font-style="normal" font-weight="700">r</text>
+      <text transform="translate(1268.733 81.345) scale(0.9966 0.8708)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">k</text>
+      <text transform="translate(1310.727 80.771) scale(0.6431 0.8111)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">s</text>
+      <text transform="translate(1355.446 81.410) scale(1.0404 0.9275)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">f</text>
+      <text transform="translate(1383.116 80.771) scale(0.8317 0.8111)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">o</text>
+      <text transform="translate(1424.161 81.467) scale(1.0443 0.8243)" font-family="Liberation Sans" font-size="71.73" font-style="normal" font-weight="700">r</text>
+      <text transform="translate(1472.750 81.001) scale(0.9656 0.9069)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">E</text>
+      <text transform="translate(1513.036 81.410) scale(1.0404 0.9275)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">f</text>
+      <text transform="translate(1538.096 81.410) scale(1.0404 0.9275)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">f</text>
+      <text transform="translate(1564.905 81.001) scale(1.0634 0.9043)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">i</text>
+      <text transform="translate(1586.934 80.771) scale(0.7635 0.8111)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">c</text>
+      <text transform="translate(1621.135 81.001) scale(1.0634 0.9043)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">i</text>
+      <text transform="translate(1642.482 81.022) scale(1.0856 0.9104)" font-family="Nimbus Roman" font-size="71.73" font-style="normal" font-weight="700">e</text>
+      <text transform="translate(1679.697 80.836) scale(0.9058 0.8103)" font-family="Liberation Sans" font-size="71.73" font-style="normal" font-weight="700">n</text>
+      <text transform="translate(1722.680 80.829) scale(0.7037 0.8165)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">t</text>
+      <text transform="translate(1766.354 81.001) scale(1.0157 0.8907)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">L</text>
+      <text transform="translate(1805.227 80.334) scale(0.8342 0.8655)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">U</text>
+      <text transform="translate(1859.626 80.642) scale(1.0628 0.8929)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">T</text>
+      <text transform="translate(1899.114 77.472) scale(0.9948 0.6899)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">-</text>
+      <text transform="translate(1925.652 80.922) scale(1.0232 0.924)" font-family="Nimbus Roman" font-size="71.73" font-style="normal" font-weight="700">b</text>
+      <text transform="translate(1967.625 80.922) scale(0.7743 0.8011)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">a</text>
+      <text transform="translate(2006.087 80.771) scale(0.6431 0.8111)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">s</text>
+      <text transform="translate(2034.422 81.022) scale(1.0856 0.9104)" font-family="Nimbus Roman" font-size="71.73" font-style="normal" font-weight="700">e</text>
+      <text transform="translate(2071.843 80.872) scale(1.0367 0.922)" font-family="Nimbus Roman" font-size="71.73" font-style="normal" font-weight="700">d</text>
+    </g>
+    <g aria-label="Evaluation">
+      <text transform="translate(889.470 164.021) scale(0.9656 0.9069)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">E</text>
+      <text transform="translate(931.750 163.820) scale(0.839 0.8211)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">v</text>
+      <text transform="translate(971.035 163.942) scale(0.7743 0.8011)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">a</text>
+      <text transform="translate(1010.233 164.380) scale(0.8745 0.9356)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="900">l</text>
+      <text transform="translate(1029.984 164.143) scale(0.9058 0.8121)" font-family="Liberation Sans" font-size="71.73" font-style="normal" font-weight="700">u</text>
+      <text transform="translate(1072.245 163.942) scale(0.7743 0.8011)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">a</text>
+      <text transform="translate(1109.710 163.849) scale(0.7037 0.8165)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">t</text>
+      <text transform="translate(1135.415 164.021) scale(1.0634 0.9043)" font-family="Lato" font-size="71.73" font-style="normal" font-weight="700">i</text>
+      <text transform="translate(1156.626 163.791) scale(0.8317 0.8111)" font-family="DejaVu Serif" font-size="71.73" font-style="normal" font-weight="700">o</text>
+      <text transform="translate(1198.137 163.856) scale(0.9058 0.8103)" font-family="Liberation Sans" font-size="71.73" font-style="normal" font-weight="700">n</text>
+    </g>
+    <g aria-label="Duc Hoang">
+      <text transform="translate(258.712 247.164) scale(0.9708 0.9908)" font-family="Liberation Serif" font-size="49.81" font-style="normal" font-weight="400">D</text>
+      <text transform="translate(294.025 246.392) scale(0.8536 0.7947)" font-family="DejaVu Serif" font-size="49.81" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(321.686 247.009) scale(0.9401 0.9838)" font-family="Nimbus Roman" font-size="49.81" font-style="normal" font-weight="400">c</text>
+      <text transform="translate(353.000 247.184) scale(0.8881 0.8901)" font-family="DejaVu Serif" font-size="49.81" font-style="normal" font-weight="400">H</text>
+      <text transform="translate(391.323 246.561) scale(0.959 0.9438)" font-family="Nimbus Roman" font-size="49.81" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(415.765 246.954) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="49.81" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(438.042 246.775) scale(0.8769 0.8288)" font-family="DejaVu Serif" font-size="49.81" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(465.630 247.816) scale(0.9499 0.9785)" font-family="Liberation Serif" font-size="49.81" font-style="normal" font-weight="400">g</text>
+    </g>
+    <g aria-label="∗">
+      <text transform="translate(492.060 229.895) scale(0.4044 0.4395)" font-family="DejaVu Serif" font-size="36.53" font-style="normal" font-weight="400">*</text>
+    </g>
+    <g aria-label="dhoang@mit.edu">
+      <text transform="translate(236.795 297.074) scale(0.9662 0.9936)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">d</text>
+      <text transform="translate(257.139 296.597) scale(1.0659 0.9493)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">h</text>
+      <text transform="translate(280.052 296.414) scale(0.959 0.9438)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(300.416 296.742) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(318.983 296.593) scale(0.8769 0.8288)" font-family="DejaVu Serif" font-size="41.51" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(341.973 297.460) scale(0.9499 0.9785)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">g</text>
+      <text transform="translate(359.452 302.807) scale(1.1059 1.1172)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">@</text>
+      <text transform="translate(400.023 296.348) scale(1.0143 0.9287)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">m</text>
+      <text transform="translate(432.785 296.352) scale(0.9674 0.9325)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(444.766 296.435) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(456.577 296.958) scale(0.949 0.936)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">.</text>
+      <text transform="translate(467.149 296.808) scale(0.9616 0.9638)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(485.565 297.074) scale(0.9662 0.9936)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">d</text>
+      <text transform="translate(505.903 296.273) scale(0.8536 0.7947)" font-family="DejaVu Serif" font-size="41.51" font-style="normal" font-weight="400">u</text>
+    </g>
+    <g aria-label="Massachusetts Institute of Technology">
+      <text transform="translate(65.157 346.095) scale(0.9497 0.9868)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">M</text>
+      <text transform="translate(99.127 346.551) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(118.921 346.169) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(134.791 346.169) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(149.447 346.551) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(169.002 346.596) scale(0.9401 0.9838)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">c</text>
+      <text transform="translate(185.440 346.407) scale(1.0659 0.9493)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">h</text>
+      <text transform="translate(207.304 346.087) scale(0.8536 0.7947)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(230.141 346.169) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(245.858 346.617) scale(0.9616 0.9638)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(263.907 346.247) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(276.767 346.247) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(289.901 346.169) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(312.845 346.000) scale(0.8879 0.9001)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">I</text>
+      <text transform="translate(325.808 346.403) scale(0.8769 0.8288)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(349.461 346.169) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(365.037 346.247) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(377.174 346.165) scale(0.9674 0.9325)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(388.917 346.247) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(400.824 346.087) scale(0.8536 0.7947)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(423.377 346.247) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(436.368 346.617) scale(0.9616 0.9638)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(463.567 346.226) scale(0.959 0.9438)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(483.628 346.000) scale(0.8935 0.9671)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">f</text>
+      <text transform="translate(505.744 345.865) scale(0.9748 0.9932)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">T</text>
+      <text transform="translate(528.428 346.617) scale(0.9616 0.9638)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(546.812 346.596) scale(0.9401 0.9838)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">c</text>
+      <text transform="translate(563.240 346.407) scale(1.0659 0.9493)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">h</text>
+      <text transform="translate(584.738 346.403) scale(0.8769 0.8288)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(607.737 346.226) scale(0.959 0.9438)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(627.465 346.181) scale(0.852 0.9086)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">l</text>
+      <text transform="translate(638.977 346.226) scale(0.959 0.9438)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(659.023 347.262) scale(0.9499 0.9785)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">g</text>
+      <text transform="translate(679.663 346.337) scale(0.9736 0.9595)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">y</text>
+    </g>
+    <g aria-label="Cambridge, MA, USA">
+      <text transform="translate(200.463 395.744) scale(0.9395 0.9667)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">C</text>
+      <text transform="translate(227.016 396.362) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(246.223 395.968) scale(1.0143 0.9287)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">m</text>
+      <text transform="translate(279.745 395.943) scale(0.921 0.943)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">b</text>
+      <text transform="translate(300.450 396.067) scale(0.972 0.9427)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(314.895 395.972) scale(0.9674 0.9325)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(326.575 396.694) scale(0.9662 0.9936)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">d</text>
+      <text transform="translate(347.033 397.080) scale(0.9499 0.9785)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">g</text>
+      <text transform="translate(368.759 396.428) scale(0.9616 0.9638)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(387.036 396.142) scale(0.8286 0.9163)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">,</text>
+      <text transform="translate(405.928 395.901) scale(0.9497 0.9868)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">M</text>
+      <text transform="translate(441.472 395.864) scale(0.9401 0.9536)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">A</text>
+      <text transform="translate(470.226 396.142) scale(0.8286 0.9163)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">,</text>
+      <text transform="translate(488.612 396.038) scale(0.9493 0.9856)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">U</text>
+      <text transform="translate(516.018 396.030) scale(0.9041 0.9876)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">S</text>
+      <text transform="translate(537.402 395.864) scale(0.9401 0.9536)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">A</text>
+    </g>
+    <g aria-label="Aarush Gupta">
+      <text transform="translate(916.236 246.357) scale(0.9401 0.9536)" font-family="Liberation Serif" font-size="49.81" font-style="normal" font-weight="400">A</text>
+      <text transform="translate(949.205 246.954) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="49.81" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(973.420 246.601) scale(0.972 0.9427)" font-family="Nimbus Roman" font-size="49.81" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(990.465 246.392) scale(0.8536 0.7947)" font-family="DejaVu Serif" font-size="49.81" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(1018.415 246.491) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="49.81" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(1036.365 246.780) scale(1.0659 0.9493)" font-family="Liberation Serif" font-size="49.81" font-style="normal" font-weight="400">h</text>
+      <text transform="translate(1075.675 246.845) scale(0.8719 0.8915)" font-family="DejaVu Serif" font-size="49.81" font-style="normal" font-weight="400">G</text>
+      <text transform="translate(1109.715 246.392) scale(0.8536 0.7947)" font-family="DejaVu Serif" font-size="49.81" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(1136.126 247.468) scale(1.0222 0.9879)" font-family="Nimbus Roman" font-size="49.81" font-style="normal" font-weight="400">p</text>
+      <text transform="translate(1163.171 246.586) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="49.81" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1177.805 246.954) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="49.81" font-style="normal" font-weight="400">a</text>
+    </g>
+    <g aria-label="∗">
+      <text transform="translate(1202.190 229.895) scale(0.4044 0.4395)" font-family="DejaVu Serif" font-size="36.53" font-style="normal" font-weight="400">*</text>
+    </g>
+    <g aria-label="aarushg@mit.edu">
+      <text transform="translate(915.996 296.742) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(934.966 296.742) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(955.150 296.447) scale(0.972 0.9427)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(969.353 296.273) scale(0.8536 0.7947)" font-family="DejaVu Serif" font-size="41.51" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(992.642 296.356) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(1007.599 296.597) scale(1.0659 0.9493)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">h</text>
+      <text transform="translate(1030.033 297.460) scale(0.9499 0.9785)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">g</text>
+      <text transform="translate(1047.522 302.807) scale(1.1059 1.1172)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">@</text>
+      <text transform="translate(1088.093 296.348) scale(1.0143 0.9287)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">m</text>
+      <text transform="translate(1120.845 296.352) scale(0.9674 0.9325)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1132.826 296.435) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1144.647 296.958) scale(0.949 0.936)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">.</text>
+      <text transform="translate(1155.209 296.808) scale(0.9616 0.9638)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(1173.635 297.074) scale(0.9662 0.9936)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">d</text>
+      <text transform="translate(1193.963 296.273) scale(0.8536 0.7947)" font-family="DejaVu Serif" font-size="41.51" font-style="normal" font-weight="400">u</text>
+    </g>
+    <g aria-label="Massachusetts Institute of Technology">
+      <text transform="translate(749.107 346.095) scale(0.9497 0.9868)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">M</text>
+      <text transform="translate(783.087 346.551) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(802.881 346.169) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(818.741 346.169) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(833.407 346.551) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(852.962 346.596) scale(0.9401 0.9838)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">c</text>
+      <text transform="translate(869.390 346.407) scale(1.0659 0.9493)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">h</text>
+      <text transform="translate(891.264 346.087) scale(0.8536 0.7947)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(914.101 346.169) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(929.808 346.617) scale(0.9616 0.9638)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(947.867 346.247) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(960.717 346.247) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(973.861 346.169) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(996.795 346.000) scale(0.8879 0.9001)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">I</text>
+      <text transform="translate(1009.758 346.403) scale(0.8769 0.8288)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(1033.411 346.169) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(1048.997 346.247) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1061.124 346.165) scale(0.9674 0.9325)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1072.877 346.247) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1084.774 346.087) scale(0.8536 0.7947)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(1107.327 346.247) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1120.318 346.617) scale(0.9616 0.9638)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(1147.517 346.226) scale(0.959 0.9438)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(1167.588 346.000) scale(0.8935 0.9671)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">f</text>
+      <text transform="translate(1189.704 345.865) scale(0.9748 0.9932)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">T</text>
+      <text transform="translate(1212.378 346.617) scale(0.9616 0.9638)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(1230.762 346.596) scale(0.9401 0.9838)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">c</text>
+      <text transform="translate(1247.190 346.407) scale(1.0659 0.9493)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">h</text>
+      <text transform="translate(1268.698 346.403) scale(0.8769 0.8288)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(1291.697 346.226) scale(0.959 0.9438)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(1311.425 346.181) scale(0.852 0.9086)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">l</text>
+      <text transform="translate(1322.937 346.226) scale(0.959 0.9438)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(1342.973 347.262) scale(0.9499 0.9785)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">g</text>
+      <text transform="translate(1363.613 346.337) scale(0.9736 0.9595)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">y</text>
+    </g>
+    <g aria-label="Cambridge, MA, USA">
+      <text transform="translate(884.423 395.744) scale(0.9395 0.9667)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">C</text>
+      <text transform="translate(910.976 396.362) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(930.183 395.968) scale(1.0143 0.9287)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">m</text>
+      <text transform="translate(963.705 395.943) scale(0.921 0.943)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">b</text>
+      <text transform="translate(984.410 396.067) scale(0.972 0.9427)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(998.845 395.972) scale(0.9674 0.9325)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1010.535 396.694) scale(0.9662 0.9936)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">d</text>
+      <text transform="translate(1030.993 397.080) scale(0.9499 0.9785)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">g</text>
+      <text transform="translate(1052.719 396.428) scale(0.9616 0.9638)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(1070.996 396.142) scale(0.8286 0.9163)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">,</text>
+      <text transform="translate(1089.888 395.901) scale(0.9497 0.9868)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">M</text>
+      <text transform="translate(1125.432 395.864) scale(0.9401 0.9536)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">A</text>
+      <text transform="translate(1154.186 396.142) scale(0.8286 0.9163)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">,</text>
+      <text transform="translate(1172.572 396.038) scale(0.9493 0.9856)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">U</text>
+      <text transform="translate(1199.968 396.030) scale(0.9041 0.9876)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">S</text>
+      <text transform="translate(1221.362 395.864) scale(0.9401 0.9536)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">A</text>
+    </g>
+    <g aria-label="Philip Harris">
+      <text transform="translate(1618.163 247.004) scale(0.8196 0.8941)" font-family="DejaVu Serif" font-size="49.81" font-style="normal" font-weight="400">P</text>
+      <text transform="translate(1646.535 246.780) scale(1.0659 0.9493)" font-family="Liberation Serif" font-size="49.81" font-style="normal" font-weight="400">h</text>
+      <text transform="translate(1673.594 246.486) scale(0.9674 0.9325)" font-family="Nimbus Roman" font-size="49.81" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1686.586 246.506) scale(0.852 0.9086)" font-family="DejaVu Serif" font-size="49.81" font-style="normal" font-weight="400">l</text>
+      <text transform="translate(1700.244 246.486) scale(0.9674 0.9325)" font-family="Nimbus Roman" font-size="49.81" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1713.426 247.468) scale(1.0222 0.9879)" font-family="Nimbus Roman" font-size="49.81" font-style="normal" font-weight="400">p</text>
+      <text transform="translate(1750.510 247.184) scale(0.8881 0.8901)" font-family="DejaVu Serif" font-size="49.81" font-style="normal" font-weight="400">H</text>
+      <text transform="translate(1788.175 246.954) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="49.81" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(1812.380 246.601) scale(0.972 0.9427)" font-family="Nimbus Roman" font-size="49.81" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(1830.910 246.601) scale(0.972 0.9427)" font-family="Nimbus Roman" font-size="49.81" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(1848.234 246.486) scale(0.9674 0.9325)" font-family="Nimbus Roman" font-size="49.81" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1862.955 246.491) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="49.81" font-style="normal" font-weight="400">s</text>
+    </g>
+    <g aria-label="pcharris@mit.edu">
+      <text transform="translate(1597.630 297.170) scale(1.0222 0.9879)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">p</text>
+      <text transform="translate(1620.502 296.788) scale(0.9401 0.9838)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">c</text>
+      <text transform="translate(1637.279 296.597) scale(1.0659 0.9493)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">h</text>
+      <text transform="translate(1659.626 296.742) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(1679.800 296.447) scale(0.972 0.9427)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(1695.250 296.447) scale(0.972 0.9427)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(1709.685 296.352) scale(0.9674 0.9325)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1721.952 296.356) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(1733.742 302.807) scale(1.1059 1.1172)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">@</text>
+      <text transform="translate(1774.313 296.348) scale(1.0143 0.9287)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">m</text>
+      <text transform="translate(1807.065 296.352) scale(0.9674 0.9325)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1819.046 296.435) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1830.867 296.958) scale(0.949 0.936)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">.</text>
+      <text transform="translate(1841.429 296.808) scale(0.9616 0.9638)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(1859.855 297.074) scale(0.9662 0.9936)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">d</text>
+      <text transform="translate(1880.183 296.273) scale(0.8536 0.7947)" font-family="DejaVu Serif" font-size="41.51" font-style="normal" font-weight="400">u</text>
+    </g>
+    <g aria-label="Massachusetts Institute of Technology">
+      <text transform="translate(1433.067 346.095) scale(0.9497 0.9868)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">M</text>
+      <text transform="translate(1467.037 346.551) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(1486.831 346.169) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(1502.701 346.169) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(1517.357 346.551) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(1536.912 346.596) scale(0.9401 0.9838)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">c</text>
+      <text transform="translate(1553.340 346.407) scale(1.0659 0.9493)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">h</text>
+      <text transform="translate(1575.214 346.087) scale(0.8536 0.7947)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(1598.051 346.169) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(1613.768 346.617) scale(0.9616 0.9638)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(1631.817 346.247) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1644.677 346.247) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1657.811 346.169) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(1680.755 346.000) scale(0.8879 0.9001)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">I</text>
+      <text transform="translate(1693.718 346.403) scale(0.8769 0.8288)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(1717.371 346.169) scale(0.8991 0.9486)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(1732.947 346.247) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1745.084 346.165) scale(0.9674 0.9325)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1756.827 346.247) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1768.734 346.087) scale(0.8536 0.7947)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(1791.287 346.247) scale(0.9382 0.9612)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1804.268 346.617) scale(0.9616 0.9638)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(1831.477 346.226) scale(0.959 0.9438)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(1851.538 346.000) scale(0.8935 0.9671)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">f</text>
+      <text transform="translate(1873.654 345.865) scale(0.9748 0.9932)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">T</text>
+      <text transform="translate(1896.328 346.617) scale(0.9616 0.9638)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(1914.712 346.596) scale(0.9401 0.9838)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">c</text>
+      <text transform="translate(1931.140 346.407) scale(1.0659 0.9493)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">h</text>
+      <text transform="translate(1952.648 346.403) scale(0.8769 0.8288)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(1975.647 346.226) scale(0.959 0.9438)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(1995.375 346.181) scale(0.852 0.9086)" font-family="DejaVu Serif" font-size="41.09" font-style="normal" font-weight="400">l</text>
+      <text transform="translate(2006.887 346.226) scale(0.959 0.9438)" font-family="Nimbus Roman" font-size="41.09" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(2026.923 347.262) scale(0.9499 0.9785)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">g</text>
+      <text transform="translate(2047.573 346.337) scale(0.9736 0.9595)" font-family="Liberation Serif" font-size="41.09" font-style="normal" font-weight="400">y</text>
+    </g>
+    <g aria-label="Cambridge, MA, USA">
+      <text transform="translate(1568.373 395.744) scale(0.9395 0.9667)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">C</text>
+      <text transform="translate(1594.936 396.362) scale(1.0104 0.948)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(1614.143 395.968) scale(1.0143 0.9287)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">m</text>
+      <text transform="translate(1647.655 395.943) scale(0.921 0.943)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">b</text>
+      <text transform="translate(1668.370 396.067) scale(0.972 0.9427)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(1682.805 395.972) scale(0.9674 0.9325)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1694.495 396.694) scale(0.9662 0.9936)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">d</text>
+      <text transform="translate(1714.943 397.080) scale(0.9499 0.9785)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">g</text>
+      <text transform="translate(1736.679 396.428) scale(0.9616 0.9638)" font-family="Nimbus Roman" font-size="41.51" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(1754.946 396.142) scale(0.8286 0.9163)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">,</text>
+      <text transform="translate(1773.838 395.901) scale(0.9497 0.9868)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">M</text>
+      <text transform="translate(1809.382 395.864) scale(0.9401 0.9536)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">A</text>
+      <text transform="translate(1838.136 396.142) scale(0.8286 0.9163)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">,</text>
+      <text transform="translate(1856.522 396.038) scale(0.9493 0.9856)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">U</text>
+      <text transform="translate(1883.928 396.030) scale(0.9041 0.9876)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">S</text>
+      <text transform="translate(1905.312 395.864) scale(0.9401 0.9536)" font-family="Liberation Serif" font-size="41.51" font-style="normal" font-weight="400">A</text>
+    </g>
+  </g>
+  <g id="theorem" transform="translate(0 0)">
+    <path d="M78.54 0 L423.3 0 C446.35 0 460.18 0 469.4 3.85 C482.69 8.69 493.16 19.16 497.99 32.45 C501.84 41.67 501.84 55.5 501.84 78.54 L501.84 576.68 C501.84 599.73 501.84 613.56 497.99 622.78 C493.16 636.07 482.69 646.53 469.4 651.37 C460.18 655.22 446.35 655.22 423.3 655.22 L78.54 655.22 C55.5 655.22 41.67 655.22 32.45 651.37 C19.16 646.53 8.69 636.07 3.85 622.78 C0 613.56 0 599.73 0 576.68 L0 78.54 C0 55.5 0 41.67 3.85 32.45 C8.69 19.16 19.16 8.69 32.45 3.85 C41.67 0 55.5 0 78.54 0 Z" fill="#FEFFFE" stroke="#000000" stroke-width="7.66" transform="translate(25.9 481.7)" />
+    <rect x="39.8" y="583.4" width="478.8" height="115.7" fill="none" stroke="#000000" stroke-width="5.47" stroke-dasharray="5.47 5.47" />
+    <path d="M299.22 783.55 C288.36 791.2 284.66 806.14 284.66 818.74 L284.66 825.35 L289.82 825.35 L289.82 815.41 C289.82 804.85 292.06 792.99 299.22 784.8 L299.22 783.55 M289.82 897.36 L289.82 825.35 L284.66 825.35 L284.66 897.36 L289.82 897.36 M299.22 937.92 C292.06 929.72 289.82 917.87 289.82 907.3 L289.82 897.36 L284.66 897.36 L284.66 903.97 C284.66 916.58 288.36 931.51 299.22 939.16 L299.22 937.92" fill="#000000" stroke="none" stroke-width="0" />
+    <path d="M506.64 825.35 L506.64 818.74 C506.64 806.14 502.94 791.2 492.09 783.55 L492.09 784.8 C499.24 792.99 501.49 804.85 501.49 815.41 L501.49 825.35 L506.64 825.35 M506.64 897.36 L506.64 825.35 L501.49 825.35 L501.49 897.36 L506.64 897.36 L501.49 897.36 L501.49 907.3 C501.49 917.87 499.24 929.72 492.09 937.92 L492.09 939.16 C502.94 931.51 506.64 916.58 506.64 903.97 L506.64 897.36" fill="#000000" stroke="none" stroke-width="0" />
+    <g aria-label="Kolmogorov-Arnold">
+      <text transform="translate(121.515 525.696) scale(1.0547 0.971)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">K</text>
+      <text transform="translate(145.180 526.159) scale(0.9991 0.9645)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(165.465 526.001) scale(0.9688 0.981)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">l</text>
+      <text transform="translate(172.944 526.131) scale(1.0133 0.9433)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">m</text>
+      <text transform="translate(202.940 526.159) scale(0.9991 0.9645)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(222.983 526.232) scale(0.9778 0.9628)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">g</text>
+      <text transform="translate(243.160 526.159) scale(0.9991 0.9645)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(262.937 525.280) scale(1.0186 0.8673)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(274.300 526.159) scale(0.9991 0.9645)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(294.540 526.320) scale(0.9335 0.9551)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">v</text>
+      <text transform="translate(312.112 527.900) scale(0.8953 1.0681)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">-</text>
+      <text transform="translate(324.871 525.595) scale(1.0259 0.947)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">A</text>
+      <text transform="translate(347.917 525.280) scale(1.0186 0.8673)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(360.579 526.334) scale(0.9885 0.9584)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(380.010 526.159) scale(0.9991 0.9645)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(400.295 526.001) scale(0.9688 0.981)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">l</text>
+      <text transform="translate(407.837 526.054) scale(1.0206 0.9605)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">d</text>
+    </g>
+    <g aria-label="Representation Theorem">
+      <text transform="translate(82.228 563.149) scale(1.1235 0.961)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">R</text>
+      <text transform="translate(106.568 563.888) scale(0.9746 0.9453)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(125.287 564.151) scale(1.0156 0.9586)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">p</text>
+      <text transform="translate(145.787 562.820) scale(1.0186 0.8673)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(157.178 563.888) scale(0.9746 0.9453)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(175.515 563.800) scale(1.0337 0.9509)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(193.508 563.888) scale(0.9746 0.9453)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(212.329 563.874) scale(0.9885 0.9584)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(232.759 563.937) scale(0.8944 0.9612)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(242.870 563.860) scale(0.9947 0.9538)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(262.609 563.937) scale(0.8944 0.9612)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(272.787 563.867) scale(0.9451 0.9531)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(280.410 563.699) scale(0.9991 0.9645)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(300.559 563.874) scale(0.9885 0.9584)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(328.335 563.461) scale(1.0503 0.957)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">T</text>
+      <text transform="translate(350.012 564.088) scale(0.9816 0.9492)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">h</text>
+      <text transform="translate(369.348 563.888) scale(0.9746 0.9453)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(388.120 563.699) scale(0.9991 0.9645)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(407.897 562.820) scale(1.0186 0.8673)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(419.298 563.888) scale(0.9746 0.9453)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(437.954 563.671) scale(1.0133 0.9433)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">m</text>
+    </g>
+    <g aria-label="f">
+      <text transform="translate(47.960 751.882) scale(1.0 1.0)" font-family="Nimbus Roman" font-size="41.6" font-style="italic" font-weight="400">f</text>
+    </g>
+    <g aria-label="(">
+      <text transform="translate(61.609 751.778) scale(0.976 0.99)" font-family="Nimbus Roman" font-size="41.6" font-style="normal" font-weight="400">(</text>
+    </g>
+    <g aria-label="x">
+      <text transform="translate(75.619 751.998) scale(0.9881 0.9929)" font-family="Nimbus Roman" font-size="41.6" font-style="normal" font-weight="700">x</text>
+    </g>
+    <g aria-label=") =">
+      <text transform="translate(96.172 751.986) scale(0.986 0.99)" font-family="Nimbus Roman" font-size="41.6" font-style="normal" font-weight="400">)</text>
+      <text transform="translate(122.039 752.140) scale(1.1528 0.9922)" font-family="Nimbus Roman" font-size="41.6" font-style="normal" font-weight="400">=</text>
+    </g>
+    <g aria-label=" f">
+      <text transform="translate(161.540 751.882) scale(1.0 1.0)" font-family="Nimbus Roman" font-size="41.6" font-style="italic" font-weight="400">f</text>
+    </g>
+    <g aria-label="(">
+      <text transform="translate(175.189 751.778) scale(0.976 0.99)" font-family="Nimbus Roman" font-size="41.6" font-style="normal" font-weight="400">(</text>
+    </g>
+    <g aria-label="x">
+      <text transform="translate(188.947 752.090) scale(0.99 1.0)" font-family="Nimbus Roman" font-size="41.6" font-style="italic" font-weight="400">x</text>
+    </g>
+    <g aria-label="1">
+      <text transform="translate(205.731 762.136) scale(1.0419 1.001)" font-family="Nimbus Roman" font-size="29.53" font-style="normal" font-weight="400">1</text>
+    </g>
+    <g aria-label=", ⋯,">
+      <text transform="translate(220.503 752.098) scale(0.986 0.99)" font-family="Nimbus Roman" font-size="41.6" font-style="normal" font-weight="400">,</text>
+      <text transform="translate(239.538 752.535) scale(0.9335 0.9646)" font-family="DejaVu Math TeX Gyre" font-size="41.6" font-style="normal" font-weight="400">⋯</text>
+      <text transform="translate(276.353 752.098) scale(0.986 0.99)" font-family="Nimbus Roman" font-size="41.6" font-style="normal" font-weight="400">,</text>
+    </g>
+    <g aria-label=" x">
+      <text transform="translate(293.907 752.090) scale(0.99 1.0)" font-family="Nimbus Roman" font-size="41.6" font-style="italic" font-weight="400">x</text>
+    </g>
+    <g aria-label="n">
+      <text transform="translate(311.051 762.177) scale(0.99 1.03)" font-family="Nimbus Roman" font-size="29.53" font-style="italic" font-weight="400">n</text>
+    </g>
+    <g aria-label=")">
+      <text transform="translate(325.682 751.986) scale(0.986 0.99)" font-family="Nimbus Roman" font-size="41.6" font-style="normal" font-weight="400">)</text>
+    </g>
+    <g aria-label="=">
+      <text transform="translate(122.039 871.930) scale(1.1528 0.9922)" font-family="Nimbus Roman" font-size="41.6" font-style="normal" font-weight="400">=</text>
+    </g>
+    <g aria-label="2">
+      <text transform="translate(161.688 824.374) scale(0.98 1.01)" font-family="Nimbus Roman" font-size="29.53" font-style="normal" font-weight="400">2</text>
+    </g>
+    <g aria-label="n">
+      <text transform="translate(176.521 824.167) scale(0.99 1.03)" font-family="Nimbus Roman" font-size="29.53" font-style="italic" font-weight="400">n</text>
+    </g>
+    <g aria-label="+1">
+      <text transform="translate(190.019 823.319) scale(0.9415 0.8398)" font-family="DejaVu Math TeX Gyre" font-size="29.53" font-style="normal" font-weight="400">+</text>
+      <text transform="translate(211.161 824.126) scale(1.0419 1.001)" font-family="Nimbus Roman" font-size="29.53" font-style="normal" font-weight="400">1</text>
+    </g>
+    <g aria-label="∑">
+      <text transform="translate(167.404 877.060) scale(1.3411 1.3636)" font-family="DejaVu Math TeX Gyre" font-size="41.6" font-style="normal" font-weight="400">∑</text>
+    </g>
+    <g aria-label="q">
+      <text transform="translate(168.843 922.663) scale(1.01 0.986)" font-family="Nimbus Roman" font-size="29.53" font-style="italic" font-weight="400">q</text>
+    </g>
+    <g aria-label="=1">
+      <text transform="translate(184.080 922.745) scale(1.1528 0.9922)" font-family="Nimbus Roman" font-size="29.53" font-style="normal" font-weight="400">=</text>
+      <text transform="translate(203.781 922.356) scale(1.0419 1.001)" font-family="Nimbus Roman" font-size="29.53" font-style="normal" font-weight="400">1</text>
+    </g>
+    <g aria-label="Φ">
+      <text transform="translate(232.975 870.674) scale(1.0422 0.915)" font-family="Nimbus Roman" font-size="41.6" font-style="normal" font-weight="400">Φ</text>
+    </g>
+    <g aria-label="q">
+      <text transform="translate(264.663 882.233) scale(1.01 0.986)" font-family="Nimbus Roman" font-size="29.53" font-style="italic" font-weight="400">q</text>
+    </g>
+    <g aria-label="n">
+      <text transform="translate(326.711 824.167) scale(0.99 1.03)" font-family="Nimbus Roman" font-size="29.53" font-style="italic" font-weight="400">n</text>
+    </g>
+    <g aria-label="∑">
+      <text transform="translate(307.474 877.060) scale(1.3411 1.3636)" font-family="DejaVu Math TeX Gyre" font-size="41.6" font-style="normal" font-weight="400">∑</text>
+    </g>
+    <g aria-label="p">
+      <text transform="translate(309.078 922.627) scale(1.0 0.976)" font-family="Nimbus Roman" font-size="29.53" font-style="italic" font-weight="400">p</text>
+    </g>
+    <g aria-label="=1">
+      <text transform="translate(324.210 922.745) scale(1.1528 0.9922)" font-family="Nimbus Roman" font-size="29.53" font-style="normal" font-weight="400">=</text>
+      <text transform="translate(343.911 922.356) scale(1.0419 1.001)" font-family="Nimbus Roman" font-size="29.53" font-style="normal" font-weight="400">1</text>
+    </g>
+    <g aria-label="ϕ">
+      <text transform="translate(367.314 872.583) scale(1.1281 0.9849)" font-family="Nimbus Roman" font-size="41.6" font-style="italic" font-weight="400">ϕ</text>
+    </g>
+    <g aria-label="q">
+      <text transform="translate(392.223 882.233) scale(1.01 0.986)" font-family="Nimbus Roman" font-size="29.53" font-style="italic" font-weight="400">q</text>
+    </g>
+    <g aria-label=",">
+      <text transform="translate(406.963 882.286) scale(0.986 0.99)" font-family="Nimbus Roman" font-size="29.53" font-style="normal" font-weight="400">,</text>
+    </g>
+    <g aria-label="p">
+      <text transform="translate(414.598 882.197) scale(1.0 0.976)" font-family="Nimbus Roman" font-size="29.53" font-style="italic" font-weight="400">p</text>
+    </g>
+    <g aria-label="(">
+      <text transform="translate(429.509 871.568) scale(0.976 0.99)" font-family="Nimbus Roman" font-size="41.6" font-style="normal" font-weight="400">(</text>
+    </g>
+    <g aria-label="x">
+      <text transform="translate(443.267 871.880) scale(0.99 1.0)" font-family="Nimbus Roman" font-size="41.6" font-style="italic" font-weight="400">x</text>
+    </g>
+    <g aria-label="p">
+      <text transform="translate(460.338 882.197) scale(1.0 0.976)" font-family="Nimbus Roman" font-size="29.53" font-style="italic" font-weight="400">p</text>
+    </g>
+    <g aria-label=")">
+      <text transform="translate(475.162 871.776) scale(0.986 0.99)" font-family="Nimbus Roman" font-size="41.6" font-style="normal" font-weight="400">)</text>
+    </g>
+    <g aria-label="Where">
+      <text transform="translate(65.863 1029.634) scale(0.9735 0.9721)" font-family="Inter" font-size="36.12" font-style="normal" font-weight="400">W</text>
+      <text transform="translate(99.804 1029.833) scale(0.9816 0.9492)" font-family="Inter" font-size="36.12" font-style="normal" font-weight="400">h</text>
+      <text transform="translate(119.736 1029.627) scale(0.9746 0.9453)" font-family="Inter" font-size="36.12" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(138.764 1028.525) scale(1.0186 0.8673)" font-family="Inter" font-size="36.12" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(150.516 1029.627) scale(0.9746 0.9453)" font-family="Inter" font-size="36.12" font-style="normal" font-weight="400">e</text>
+    </g>
+    <g aria-label="and">
+      <text transform="translate(66.250 1084.188) scale(0.9947 0.9538)" font-family="Inter" font-size="36.12" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(85.617 1084.202) scale(0.9885 0.9584)" font-family="Inter" font-size="36.12" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(105.592 1083.913) scale(1.0206 0.9605)" font-family="Inter" font-size="36.12" font-style="normal" font-weight="400">d</text>
+    </g>
+    <g aria-label="ϕ">
+      <text transform="translate(179.966 1030.407) scale(1.1281 0.9849)" font-family="Nimbus Roman" font-size="43.63" font-style="italic" font-weight="400">ϕ</text>
+    </g>
+    <g aria-label="q">
+      <text transform="translate(206.099 1040.530) scale(1.01 0.986)" font-family="Nimbus Roman" font-size="30.98" font-style="italic" font-weight="400">q</text>
+    </g>
+    <g aria-label=",">
+      <text transform="translate(221.568 1040.586) scale(0.986 0.99)" font-family="Nimbus Roman" font-size="30.98" font-style="normal" font-weight="400">,</text>
+    </g>
+    <g aria-label="p">
+      <text transform="translate(229.565 1040.493) scale(1.0 0.976)" font-family="Nimbus Roman" font-size="30.98" font-style="italic" font-weight="400">p</text>
+    </g>
+    <g aria-label=": [0,1] →ℝ">
+      <text transform="translate(257.300 1029.670) scale(0.976 1.0)" font-family="Nimbus Roman" font-size="43.63" font-style="normal" font-weight="400">:</text>
+      <text transform="translate(281.625 1029.975) scale(0.976 1.0)" font-family="Nimbus Roman" font-size="43.63" font-style="normal" font-weight="400">[</text>
+      <text transform="translate(295.841 1029.775) scale(1.01 0.986)" font-family="Nimbus Roman" font-size="43.63" font-style="normal" font-weight="400">0</text>
+      <text transform="translate(317.616 1029.679) scale(0.986 0.99)" font-family="Nimbus Roman" font-size="43.63" font-style="normal" font-weight="400">,</text>
+      <text transform="translate(328.465 1029.146) scale(1.0419 1.001)" font-family="Nimbus Roman" font-size="43.63" font-style="normal" font-weight="400">1</text>
+      <text transform="translate(350.490 1029.975) scale(1.0 1.0)" font-family="Nimbus Roman" font-size="43.63" font-style="normal" font-weight="400">]</text>
+      <text transform="translate(378.030 1028.719) scale(0.8591 0.8344)" font-family="DejaVu Math TeX Gyre" font-size="43.63" font-style="normal" font-weight="400">→</text>
+      <text transform="translate(433.252 1029.408) scale(0.6473 0.9105)" font-family="DejaVu Math TeX Gyre" font-size="43.63" font-style="normal" font-weight="400">ℝ</text>
+    </g>
+    <g aria-label="Φ">
+      <text transform="translate(137.524 1082.995) scale(1.0422 0.915)" font-family="Nimbus Roman" font-size="43.63" font-style="normal" font-weight="400">Φ</text>
+    </g>
+    <g aria-label="q">
+      <text transform="translate(170.759 1095.120) scale(1.01 0.986)" font-family="Nimbus Roman" font-size="30.98" font-style="italic" font-weight="400">q</text>
+    </g>
+    <g aria-label=": ℝ→ℝ">
+      <text transform="translate(198.600 1084.260) scale(0.976 1.0)" font-family="Nimbus Roman" font-size="43.63" font-style="normal" font-weight="400">:</text>
+      <text transform="translate(226.302 1083.998) scale(0.6473 0.9105)" font-family="DejaVu Math TeX Gyre" font-size="43.63" font-style="normal" font-weight="400">ℝ</text>
+      <text transform="translate(268.320 1083.309) scale(0.8591 0.8344)" font-family="DejaVu Math TeX Gyre" font-size="43.63" font-style="normal" font-weight="400">→</text>
+      <text transform="translate(323.542 1083.998) scale(0.6473 0.9105)" font-family="DejaVu Math TeX Gyre" font-size="43.63" font-style="normal" font-weight="400">ℝ</text>
+    </g>
+    <g aria-label="Any multivariate continuous function can">
+      <text transform="translate(50.267 622.638) scale(1.0259 0.947)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">A</text>
+      <text transform="translate(67.093 623.170) scale(0.9885 0.9584)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(81.088 623.079) scale(0.9484 0.9568)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">y</text>
+      <text transform="translate(100.715 623.024) scale(1.0133 0.9433)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">m</text>
+      <text transform="translate(122.230 623.215) scale(0.9929 0.9725)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(136.394 622.931) scale(0.9688 0.981)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">l</text>
+      <text transform="translate(142.583 623.215) scale(0.8944 0.9612)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(149.901 623.165) scale(0.9451 0.9531)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(155.479 623.160) scale(0.9335 0.9551)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">v</text>
+      <text transform="translate(168.026 623.160) scale(0.9947 0.9538)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(181.256 622.412) scale(1.0186 0.8673)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(189.981 623.165) scale(0.9451 0.9531)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(195.516 623.160) scale(0.9947 0.9538)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(209.703 623.215) scale(0.8944 0.9612)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(216.936 623.180) scale(0.9746 0.9453)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(237.568 622.986) scale(0.9886 0.9538)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">c</text>
+      <text transform="translate(251.108 623.044) scale(0.9991 0.9645)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(265.593 623.170) scale(0.9885 0.9584)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(280.283 623.215) scale(0.8944 0.9612)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(287.601 623.165) scale(0.9451 0.9531)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(293.103 623.170) scale(0.9885 0.9584)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(307.020 623.215) scale(0.9929 0.9725)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(321.068 623.044) scale(0.9991 0.9645)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(335.470 623.215) scale(0.9929 0.9725)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(349.206 623.117) scale(1.0337 0.9509)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(369.386 623.744) scale(0.9018 0.9646)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">f</text>
+      <text transform="translate(376.660 623.215) scale(0.9929 0.9725)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(390.743 623.170) scale(0.9885 0.9584)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(404.688 622.986) scale(0.9886 0.9538)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">c</text>
+      <text transform="translate(418.953 623.215) scale(0.8944 0.9612)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(426.271 623.165) scale(0.9451 0.9531)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(431.748 623.044) scale(0.9991 0.9645)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(446.233 623.170) scale(0.9885 0.9584)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(467.328 622.986) scale(0.9886 0.9538)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">c</text>
+      <text transform="translate(480.926 623.160) scale(0.9947 0.9538)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(494.423 623.170) scale(0.9885 0.9584)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">n</text>
+    </g>
+    <g aria-label="be represented by a finite composition">
+      <text transform="translate(50.589 651.034) scale(1.0186 0.956)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">b</text>
+      <text transform="translate(65.706 650.840) scale(0.9746 0.9453)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(91.116 650.072) scale(1.0186 0.8673)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(99.306 650.840) scale(0.9746 0.9453)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(112.760 651.029) scale(1.0156 0.9586)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">p</text>
+      <text transform="translate(127.496 650.072) scale(1.0186 0.8673)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(135.686 650.840) scale(0.9746 0.9453)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(148.866 650.777) scale(1.0337 0.9509)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(161.796 650.840) scale(0.9746 0.9453)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(175.323 650.830) scale(0.9885 0.9584)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(190.013 650.875) scale(0.8944 0.9612)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(197.246 650.840) scale(0.9746 0.9453)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(210.700 650.628) scale(1.0206 0.9605)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">d</text>
+      <text transform="translate(237.669 651.034) scale(1.0186 0.956)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">b</text>
+      <text transform="translate(252.788 650.739) scale(0.9484 0.9568)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">y</text>
+      <text transform="translate(277.556 650.820) scale(0.9947 0.9538)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(303.306 651.404) scale(0.9018 0.9646)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">f</text>
+      <text transform="translate(311.261 650.825) scale(0.9451 0.9531)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(316.253 650.830) scale(0.9885 0.9584)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(330.331 650.825) scale(0.9451 0.9531)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(336.533 650.875) scale(0.8944 0.9612)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(343.766 650.840) scale(0.9746 0.9453)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(369.398 650.646) scale(0.9886 0.9538)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">c</text>
+      <text transform="translate(382.938 650.704) scale(0.9991 0.9645)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(397.305 650.684) scale(1.0133 0.9433)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">m</text>
+      <text transform="translate(418.820 651.029) scale(1.0156 0.9586)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">p</text>
+      <text transform="translate(433.788 650.704) scale(0.9991 0.9645)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(447.926 650.777) scale(1.0337 0.9509)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(460.941 650.825) scale(0.9451 0.9531)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(467.143 650.875) scale(0.8944 0.9612)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(474.461 650.825) scale(0.9451 0.9531)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(479.938 650.704) scale(0.9991 0.9645)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(494.423 650.830) scale(0.9885 0.9584)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">n</text>
+    </g>
+    <g aria-label="of univariate functions and additions.">
+      <text transform="translate(50.748 678.354) scale(0.9991 0.9645)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(65.326 679.054) scale(0.9018 0.9646)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">f</text>
+      <text transform="translate(79.600 678.525) scale(0.9929 0.9725)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(93.683 678.480) scale(0.9885 0.9584)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(107.761 678.475) scale(0.9451 0.9531)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(113.329 678.470) scale(0.9335 0.9551)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">v</text>
+      <text transform="translate(125.876 678.470) scale(0.9947 0.9538)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(139.106 677.722) scale(1.0186 0.8673)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(147.841 678.475) scale(0.9451 0.9531)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(153.376 678.470) scale(0.9947 0.9538)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(167.563 678.525) scale(0.8944 0.9612)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(174.796 678.490) scale(0.9746 0.9453)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(195.406 679.054) scale(0.9018 0.9646)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">f</text>
+      <text transform="translate(202.690 678.525) scale(0.9929 0.9725)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(216.763 678.480) scale(0.9885 0.9584)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(230.708 678.296) scale(0.9886 0.9538)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">c</text>
+      <text transform="translate(244.973 678.525) scale(0.8944 0.9612)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(252.291 678.475) scale(0.9451 0.9531)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(257.768 678.354) scale(0.9991 0.9645)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(272.253 678.480) scale(0.9885 0.9584)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(285.906 678.427) scale(1.0337 0.9509)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(305.866 678.470) scale(0.9947 0.9538)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(319.363 678.480) scale(0.9885 0.9584)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(333.290 678.278) scale(1.0206 0.9605)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">d</text>
+      <text transform="translate(355.316 678.470) scale(0.9947 0.9538)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(368.740 678.278) scale(1.0206 0.9605)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">d</text>
+      <text transform="translate(383.660 678.278) scale(1.0206 0.9605)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">d</text>
+      <text transform="translate(398.741 678.475) scale(0.9451 0.9531)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(404.943 678.525) scale(0.8944 0.9612)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(412.261 678.475) scale(0.9451 0.9531)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(417.738 678.354) scale(0.9991 0.9645)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(432.223 678.480) scale(0.9885 0.9584)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(445.876 678.427) scale(1.0337 0.9509)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(458.934 678.976) scale(0.9765 0.9765)" font-family="Inter" font-size="25.18" font-style="normal" font-weight="400">.</text>
+    </g>
+  </g>
+  <g id="learned-network" transform="translate(0 0)">
+    <path d="M78.54 0 L423.3 0 C446.35 0 460.18 0 469.4 3.85 C482.69 8.69 493.16 19.16 497.99 32.45 C501.84 41.67 501.84 55.5 501.84 78.54 L501.84 576.68 C501.84 599.73 501.84 613.56 497.99 622.78 C493.16 636.07 482.69 646.53 469.4 651.37 C460.18 655.22 446.35 655.22 423.3 655.22 L78.54 655.22 C55.5 655.22 41.67 655.22 32.45 651.37 C19.16 646.53 8.69 636.07 3.85 622.78 C0 613.56 0 599.73 0 576.68 L0 78.54 C0 55.5 0 41.67 3.85 32.45 C8.69 19.16 19.16 8.69 32.45 3.85 C41.67 0 55.5 0 78.54 0 Z" fill="#FEFFFE" stroke="#000000" stroke-width="7.66" transform="translate(551.8 481.7)" />
+    <g id="learned-network-edges" transform="translate(0 0)">
+      <line x1="978.0" y1="711.66" x2="939.87" y2="669.97" stroke="#000000" stroke-width="5.47" />
+      <line x1="900.35" y1="831.55" x2="714.91" y2="770.03" stroke="#000000" stroke-width="5.47" />
+      <line x1="615.12" y1="710.32" x2="653.05" y2="670.36" stroke="#000000" stroke-width="5.47" />
+      <line x1="718.22" y1="710.85" x2="689.95" y2="670.1" stroke="#000000" stroke-width="5.47" />
+      <line x1="874.61" y1="710.48" x2="912.53" y2="670.52" stroke="#000000" stroke-width="5.47" />
+      <line x1="655.08" y1="813.59" x2="621.09" y2="771.89" stroke="#000000" stroke-width="5.47" />
+      <line x1="700.8" y1="829.51" x2="882.64" y2="771.15" stroke="#000000" stroke-width="5.47" />
+      <line x1="944.41" y1="811.86" x2="984.25" y2="772.78" stroke="#000000" stroke-width="5.47" />
+      <line x1="672.37" y1="892.23" x2="672.37" y2="854.58" stroke="#000000" stroke-width="5.47" />
+      <line x1="924.74" y1="892.23" x2="924.74" y2="854.58" stroke="#000000" stroke-width="5.47" />
+      <line x1="775.41" y1="1027.99" x2="673.62" y2="951.33" stroke="#000000" stroke-width="5.47" />
+      <line x1="829.14" y1="1026.0" x2="925.78" y2="951.05" stroke="#000000" stroke-width="5.47" />
+    </g>
+    <g id="learned-network-function-1" transform="translate(591.86 712.44)">
+      <rect x="0" y="0" width="58.44" height="58.44" fill="none" stroke="#000000" stroke-width="7.66" />
+      <path d="M1.93 40.48 C10.49 41.62 18.49 36.03 20.35 27.6 C21.83 20.9 21.97 12.4 28.43 12.68 C35.95 13.01 33.45 23.24 35.54 30.08 C36.84 34.33 40.36 37.11 44.21 38.71 C48.77 40.61 53.86 40.93 58.7 39.54" fill="none" stroke="#000000" stroke-width="4.38" />
+    </g>
+    <g id="learned-network-function-2" transform="translate(686.28 712.44)">
+      <rect x="0" y="0" width="58.44" height="58.44" fill="none" stroke="#000000" stroke-width="7.66" />
+      <path d="M3.32 35.03 C7.27 35.68 10.71 38.13 12.62 41.65 C14.29 44.74 15.58 48.92 19.28 48.55 C22.25 48.26 23.12 44.81 24.12 42 C25.25 38.85 27.35 36.1 30.18 34.2 C33.08 32.37 35.13 29.5 35.96 26.21 C36.95 22.31 37.9 17.58 41.62 17.99 C45.29 18.4 45.32 22.93 46.37 26.34 C47.82 31.04 52.47 33.99 57.34 33.28" fill="none" stroke="#000000" stroke-width="4.38" />
+    </g>
+    <g id="learned-network-function-3" transform="translate(850.81 712.44)">
+      <rect x="0" y="0" width="58.44" height="58.44" fill="none" stroke="#000000" stroke-width="7.66" />
+      <path d="M1.29 4.23 C4.44 15.27 7.88 26.23 11.74 37.05 C14.86 45.8 19.5 54.99 28.61 55.34 C39.44 55.76 44.54 43.76 47.54 32.51 C50.25 22.32 53.53 12.3 57.36 2.47" fill="none" stroke="#000000" stroke-width="4.38" />
+    </g>
+    <g id="learned-network-function-4" transform="translate(952.12 712.44)">
+      <rect x="0" y="0" width="58.44" height="58.44" fill="none" stroke="#000000" stroke-width="7.66" />
+      <path d="M5.02 57.62 C3.32 49.54 6.6 41.23 13.36 36.5 C19.07 32.49 26.32 31.84 32.8 29.33 C45.11 24.56 53.97 13.63 56.1 0.61" fill="none" stroke="#000000" stroke-width="4.38" />
+    </g>
+    <g id="learned-network-function-5" transform="translate(643.15 891.76)">
+      <rect x="0" y="0" width="58.44" height="58.44" fill="none" stroke="#000000" stroke-width="7.66" />
+      <path d="M3.48 3.71 C9.6 8.98 13.18 16.6 13.44 24.67 C13.89 39.2 13.7 56.47 26.14 54.69 C33.54 53.63 35.14 44.91 39.56 39.58 C44.16 34.02 51.79 32 58.54 34.57" fill="none" stroke="#000000" stroke-width="4.38" />
+    </g>
+    <g id="learned-network-function-6" transform="translate(895.52 891.76)">
+      <rect x="0" y="0" width="58.44" height="58.44" fill="none" stroke="#000000" stroke-width="7.66" />
+      <path d="M3.35 59.12 C6.28 48.61 8.69 38.14 10.65 27.42 C11.33 23.72 12.46 20.05 13.4 16.95 C14.34 13.87 15.61 11.17 18.78 10.56 C24.37 9.49 26.84 16.36 28.17 22.86 C28.8 25.98 29.87 29.03 31.89 31.5 C33.3 33.23 35.2 34.62 37.42 34.7 C40.89 34.82 43.11 32.55 44.83 29.59 C46.46 26.8 47.87 23.32 49.1 20.01 C51.62 13.19 55.21 6.84 59.71 1.13" fill="none" stroke="#000000" stroke-width="3.28" />
+    </g>
+    <g id="learned-network-nodes" transform="translate(0 0)">
+      <circle cx="672.37" cy="655.85" r="25.23" fill="#000000" />
+      <circle cx="924.74" cy="655.85" r="25.23" fill="#000000" />
+      <circle cx="672.37" cy="831.35" r="25.23" fill="#FEFFFE" stroke="#000000" stroke-width="7.66" />
+      <line x1="654.17" y1="831.35" x2="690.57" y2="831.35" stroke="#000000" stroke-width="4" />
+      <line x1="672.37" y1="813.15" x2="672.37" y2="849.5500000000001" stroke="#000000" stroke-width="4" />
+      <circle cx="924.74" cy="830.67" r="25.23" fill="#FEFFFE" stroke="#000000" stroke-width="7.66" />
+      <line x1="906.54" y1="830.67" x2="942.94" y2="830.67" stroke="#000000" stroke-width="4" />
+      <line x1="924.74" y1="812.4699999999999" x2="924.74" y2="848.87" stroke="#000000" stroke-width="4" />
+      <circle cx="801.22" cy="1027.52" r="25.23" fill="#FEFFFE" stroke="#000000" stroke-width="7.66" />
+      <line x1="783.02" y1="1027.52" x2="819.4200000000001" y2="1027.52" stroke="#000000" stroke-width="4" />
+      <line x1="801.22" y1="1009.3199999999999" x2="801.22" y2="1045.72" stroke="#000000" stroke-width="4" />
+    </g>
+    <g aria-label="Kolmogorov-Arnold">
+      <text transform="translate(647.455 525.696) scale(1.0547 0.971)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">K</text>
+      <text transform="translate(671.130 526.159) scale(0.9991 0.9645)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(691.405 526.001) scale(0.9688 0.981)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">l</text>
+      <text transform="translate(698.894 526.131) scale(1.0133 0.9433)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">m</text>
+      <text transform="translate(728.890 526.159) scale(0.9991 0.9645)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(748.923 526.232) scale(0.9778 0.9628)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">g</text>
+      <text transform="translate(769.100 526.159) scale(0.9991 0.9645)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(788.887 525.280) scale(1.0186 0.8673)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(800.240 526.159) scale(0.9991 0.9645)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(820.490 526.320) scale(0.9335 0.9551)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">v</text>
+      <text transform="translate(838.052 527.900) scale(0.8953 1.0681)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">-</text>
+      <text transform="translate(850.821 525.595) scale(1.0259 0.947)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">A</text>
+      <text transform="translate(873.857 525.280) scale(1.0186 0.8673)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(886.529 526.334) scale(0.9885 0.9584)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(905.960 526.159) scale(0.9991 0.9645)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(926.235 526.001) scale(0.9688 0.981)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">l</text>
+      <text transform="translate(933.787 526.054) scale(1.0206 0.9605)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">d</text>
+    </g>
+    <g aria-label="Network (KAN)">
+      <text transform="translate(685.539 564.000) scale(0.9886 0.981)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">N</text>
+      <text transform="translate(711.078 563.888) scale(0.9746 0.9453)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(730.859 563.937) scale(0.8944 0.9612)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(741.110 564.095) scale(0.9616 0.9528)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">w</text>
+      <text transform="translate(767.440 563.699) scale(0.9991 0.9645)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(787.217 562.820) scale(1.0186 0.8673)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(799.528 562.925) scale(0.946 0.897)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">k</text>
+      <text transform="translate(825.312 565.801) scale(1.0147 1.0121)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">(</text>
+      <text transform="translate(835.895 563.236) scale(1.0547 0.971)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">K</text>
+      <text transform="translate(858.891 563.135) scale(1.0259 0.947)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">A</text>
+      <text transform="translate(882.049 564.000) scale(0.9886 0.981)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">N</text>
+      <text transform="translate(906.362 565.611) scale(0.9916 0.9912)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">)</text>
+    </g>
+    <g aria-label="f">
+      <text transform="translate(729.680 1093.950) scale(1.0 1.0)" font-family="Nimbus Roman" font-size="45.97" font-style="italic" font-weight="400">f</text>
+    </g>
+    <g aria-label="(">
+      <text transform="translate(744.508 1093.835) scale(0.976 0.99)" font-family="Nimbus Roman" font-size="45.97" font-style="normal" font-weight="400">(</text>
+    </g>
+    <g aria-label="x">
+      <text transform="translate(759.717 1094.180) scale(0.99 1.0)" font-family="Nimbus Roman" font-size="45.97" font-style="italic" font-weight="400">x</text>
+    </g>
+    <g aria-label="1">
+      <text transform="translate(778.267 1105.278) scale(1.0419 1.001)" font-family="Nimbus Roman" font-size="32.64" font-style="normal" font-weight="400">1</text>
+    </g>
+    <g aria-label=",">
+      <text transform="translate(794.588 1094.189) scale(0.986 0.99)" font-family="Nimbus Roman" font-size="45.97" font-style="normal" font-weight="400">,</text>
+    </g>
+    <g aria-label=" x">
+      <text transform="translate(813.987 1094.180) scale(0.99 1.0)" font-family="Nimbus Roman" font-size="45.97" font-style="italic" font-weight="400">x</text>
+    </g>
+    <g aria-label="2">
+      <text transform="translate(833.293 1105.552) scale(0.98 1.01)" font-family="Nimbus Roman" font-size="32.64" font-style="normal" font-weight="400">2</text>
+    </g>
+    <g aria-label=")">
+      <text transform="translate(849.551 1094.065) scale(0.986 0.99)" font-family="Nimbus Roman" font-size="45.97" font-style="normal" font-weight="400">)</text>
+    </g>
+    <g aria-label="x">
+      <text transform="translate(657.187 606.750) scale(0.99 1.0)" font-family="Nimbus Roman" font-size="45.97" font-style="italic" font-weight="400">x</text>
+    </g>
+    <g aria-label="1">
+      <text transform="translate(675.737 617.858) scale(1.0419 1.001)" font-family="Nimbus Roman" font-size="32.64" font-style="normal" font-weight="400">1</text>
+    </g>
+    <g aria-label="x">
+      <text transform="translate(907.807 606.750) scale(0.99 1.0)" font-family="Nimbus Roman" font-size="45.97" font-style="italic" font-weight="400">x</text>
+    </g>
+    <g aria-label="2">
+      <text transform="translate(927.113 618.132) scale(0.98 1.01)" font-family="Nimbus Roman" font-size="32.64" font-style="normal" font-weight="400">2</text>
+    </g>
+  </g>
+  <g id="quantized-network" transform="translate(0 0)">
+    <path d="M78.54 0 L423.3 0 C446.35 0 460.18 0 469.4 3.85 C482.69 8.69 493.16 19.16 497.99 32.45 C501.84 41.67 501.84 55.5 501.84 78.54 L501.84 576.68 C501.84 599.73 501.84 613.56 497.99 622.78 C493.16 636.07 482.69 646.53 469.4 651.37 C460.18 655.22 446.35 655.22 423.3 655.22 L78.54 655.22 C55.5 655.22 41.67 655.22 32.45 651.37 C19.16 646.53 8.69 636.07 3.85 622.78 C0 613.56 0 599.73 0 576.68 L0 78.54 C0 55.5 0 41.67 3.85 32.45 C8.69 19.16 19.16 8.69 32.45 3.85 C41.67 0 55.5 0 78.54 0 Z" fill="#FEFFFE" stroke="#000000" stroke-width="7.66" transform="translate(1075.5 481.7)" />
+    <g id="quantized-network-edges" transform="translate(534.97 -14.55)">
+      <line x1="978.0" y1="711.66" x2="939.87" y2="669.97" stroke="#000000" stroke-width="5.47" />
+      <line x1="615.12" y1="710.32" x2="653.05" y2="670.36" stroke="#000000" stroke-width="5.47" />
+      <line x1="874.61" y1="710.48" x2="912.53" y2="670.52" stroke="#000000" stroke-width="5.47" />
+      <line x1="655.08" y1="813.59" x2="621.09" y2="771.89" stroke="#000000" stroke-width="5.47" />
+      <line x1="700.8" y1="829.51" x2="882.64" y2="771.15" stroke="#000000" stroke-width="5.47" />
+      <line x1="944.41" y1="811.86" x2="984.25" y2="772.78" stroke="#000000" stroke-width="5.47" />
+      <line x1="672.37" y1="892.23" x2="672.37" y2="854.58" stroke="#000000" stroke-width="5.47" />
+      <line x1="924.74" y1="892.23" x2="924.74" y2="854.58" stroke="#000000" stroke-width="5.47" />
+      <line x1="775.41" y1="1027.99" x2="673.62" y2="951.33" stroke="#000000" stroke-width="5.47" />
+      <line x1="829.14" y1="1026.0" x2="925.78" y2="951.05" stroke="#000000" stroke-width="5.47" />
+    </g>
+    <g id="quantized-network-function-1" transform="translate(1126.83 697.8900000000001)">
+      <rect x="0" y="0" width="58.44" height="58.44" fill="none" stroke="#000000" stroke-width="7.66" />
+    </g>
+    <g id="quantized-network-function-3" transform="translate(1385.78 697.8900000000001)">
+      <rect x="0" y="0" width="58.44" height="58.44" fill="none" stroke="#000000" stroke-width="7.66" />
+    </g>
+    <g id="quantized-network-function-4" transform="translate(1487.0900000000001 697.8900000000001)">
+      <rect x="0" y="0" width="58.44" height="58.44" fill="none" stroke="#000000" stroke-width="7.66" />
+    </g>
+    <g id="quantized-network-function-5" transform="translate(1178.12 877.21)">
+      <rect x="0" y="0" width="58.44" height="58.44" fill="none" stroke="#000000" stroke-width="7.66" />
+    </g>
+    <g id="quantized-network-function-6" transform="translate(1430.49 877.21)">
+      <rect x="0" y="0" width="58.44" height="58.44" fill="none" stroke="#000000" stroke-width="7.66" />
+    </g>
+    <path d="M1128.65 733.76 L1147.06 726.94 L1156.67 711.32 L1166.41 726.18 L1187.06 733.76" fill="none" stroke="#000000" stroke-width="4.38" stroke-linecap="round" stroke-dasharray=".004 13.14" stroke-dashoffset=".55" />
+    <circle cx="1133.5" cy="734.75" r="8.0" fill="#F27100" />
+    <circle cx="1155.1" cy="711.5" r="8.0" fill="#F27100" />
+    <circle cx="1183.6" cy="734.75" r="8.0" fill="#F27100" />
+    <path d="M1387.06 702.12 L1397.51 734.94 L1414.39 753.23 L1433.31 730.4 L1443.14 700.36" fill="none" stroke="#000000" stroke-width="4.38" stroke-linecap="round" stroke-dasharray=".004 13.14" stroke-dashoffset=".55" />
+    <circle cx="1390.15" cy="711.1" r="8.0" fill="#F27100" />
+    <circle cx="1412.55" cy="747.3" r="8.0" fill="#F27100" />
+    <circle cx="1441.9" cy="710.65" r="8.0" fill="#F27100" />
+    <path d="M1492.1 755.51 L1500.44 734.39 L1510.16 730.8 L1519.88 727.22 L1533.97 716.54 L1543.19 698.5" fill="none" stroke="#000000" stroke-width="4.38" stroke-linecap="round" stroke-dasharray=".004 13.14" stroke-dashoffset=".55" />
+    <circle cx="1492.4" cy="747.3" r="8.0" fill="#F27100" />
+    <circle cx="1515.9" cy="728.2" r="8.0" fill="#F27100" />
+    <circle cx="1543.5" cy="704.35" r="8.0" fill="#F27100" />
+    <path d="M1181.59 880.93 L1194.43 900.7 L1204.25 931.9 L1217.07 915.92 L1236.65 911.79" fill="none" stroke="#000000" stroke-width="4.38" stroke-linecap="round" stroke-dasharray=".004 13.14" stroke-dashoffset=".55" />
+    <circle cx="1183.6" cy="884.5" r="8.0" fill="#F27100" />
+    <circle cx="1204" cy="926.7" r="8.0" fill="#F27100" />
+    <circle cx="1233.1" cy="912.6" r="8.0" fill="#F27100" />
+    <path d="M1433.83 936.34 L1441.13 904.63 C1441.04 900.86 1442.3 897.15 1443.89 894.16 C1445.25 891.59 1446.95 889.62 1449.26 887.78 L1458.65 900.08 L1462.37 908.72 L1467.9 911.91 L1475.32 906.81 L1479.58 897.23 L1490.19 878.35" fill="none" stroke="#000000" stroke-width="3.28" stroke-linecap="round" stroke-dasharray=".004 9.84" stroke-dashoffset=".55" />
+    <circle cx="1435" cy="926.7" r="8.0" fill="#F27100" />
+    <circle cx="1460.4" cy="899.75" r="8.0" fill="#F27100" />
+    <circle cx="1484.9" cy="881.6" r="8.0" fill="#F27100" />
+    <g id="quantized-network-nodes" transform="translate(534.97 -14.55)">
+      <circle cx="672.37" cy="655.85" r="25.23" fill="#000000" />
+      <circle cx="924.74" cy="655.85" r="25.23" fill="#000000" />
+      <circle cx="672.37" cy="831.35" r="25.23" fill="#FEFFFE" stroke="#000000" stroke-width="7.66" />
+      <line x1="654.17" y1="831.35" x2="690.57" y2="831.35" stroke="#000000" stroke-width="4" />
+      <line x1="672.37" y1="813.15" x2="672.37" y2="849.5500000000001" stroke="#000000" stroke-width="4" />
+      <circle cx="924.74" cy="830.67" r="25.23" fill="#FEFFFE" stroke="#000000" stroke-width="7.66" />
+      <line x1="906.54" y1="830.67" x2="942.94" y2="830.67" stroke="#000000" stroke-width="4" />
+      <line x1="924.74" y1="812.4699999999999" x2="924.74" y2="848.87" stroke="#000000" stroke-width="4" />
+      <circle cx="801.22" cy="1027.52" r="25.23" fill="#FEFFFE" stroke="#000000" stroke-width="7.66" />
+      <line x1="783.02" y1="1027.52" x2="819.4200000000001" y2="1027.52" stroke="#000000" stroke-width="4" />
+      <line x1="801.22" y1="1009.3199999999999" x2="801.22" y2="1045.72" stroke="#000000" stroke-width="4" />
+    </g>
+    <g aria-label="f">
+      <text transform="translate(1264.640 1079.400) scale(1.0 1.0)" font-family="Nimbus Roman" font-size="45.97" font-style="italic" font-weight="400">f</text>
+    </g>
+    <g aria-label="(">
+      <text transform="translate(1279.468 1079.285) scale(0.976 0.99)" font-family="Nimbus Roman" font-size="45.97" font-style="normal" font-weight="400">(</text>
+    </g>
+    <g aria-label="x">
+      <text transform="translate(1294.677 1079.630) scale(0.99 1.0)" font-family="Nimbus Roman" font-size="45.97" font-style="italic" font-weight="400">x</text>
+    </g>
+    <g aria-label="1">
+      <text transform="translate(1313.227 1090.728) scale(1.0419 1.001)" font-family="Nimbus Roman" font-size="32.64" font-style="normal" font-weight="400">1</text>
+    </g>
+    <g aria-label=",">
+      <text transform="translate(1329.548 1079.639) scale(0.986 0.99)" font-family="Nimbus Roman" font-size="45.97" font-style="normal" font-weight="400">,</text>
+    </g>
+    <g aria-label=" x">
+      <text transform="translate(1348.947 1079.630) scale(0.99 1.0)" font-family="Nimbus Roman" font-size="45.97" font-style="italic" font-weight="400">x</text>
+    </g>
+    <g aria-label="2">
+      <text transform="translate(1368.263 1091.002) scale(0.98 1.01)" font-family="Nimbus Roman" font-size="32.64" font-style="normal" font-weight="400">2</text>
+    </g>
+    <g aria-label=")">
+      <text transform="translate(1384.521 1079.515) scale(0.986 0.99)" font-family="Nimbus Roman" font-size="45.97" font-style="normal" font-weight="400">)</text>
+    </g>
+    <g aria-label="x">
+      <text transform="translate(1192.147 592.200) scale(0.99 1.0)" font-family="Nimbus Roman" font-size="45.97" font-style="italic" font-weight="400">x</text>
+    </g>
+    <g aria-label="1">
+      <text transform="translate(1210.697 603.308) scale(1.0419 1.001)" font-family="Nimbus Roman" font-size="32.64" font-style="normal" font-weight="400">1</text>
+    </g>
+    <g aria-label="x">
+      <text transform="translate(1442.767 592.200) scale(0.99 1.0)" font-family="Nimbus Roman" font-size="45.97" font-style="italic" font-weight="400">x</text>
+    </g>
+    <g aria-label="2">
+      <text transform="translate(1462.073 603.582) scale(0.98 1.01)" font-family="Nimbus Roman" font-size="32.64" font-style="normal" font-weight="400">2</text>
+    </g>
+    <g aria-label="Quantization &amp; Pruning">
+      <text transform="translate(1145.591 536.193) scale(1.0622 1.0039)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">Q</text>
+      <text transform="translate(1172.813 536.407) scale(0.9929 0.9725)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(1192.440 536.330) scale(0.9947 0.9538)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(1211.219 536.344) scale(0.9885 0.9584)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(1231.649 536.407) scale(0.8944 0.9612)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1241.827 536.337) scale(0.9451 0.9531)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1248.486 536.095) scale(0.9958 0.9528)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">z</text>
+      <text transform="translate(1266.340 536.330) scale(0.9947 0.9538)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(1286.079 536.407) scale(0.8944 0.9612)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1296.267 536.337) scale(0.9451 0.9531)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1303.880 536.169) scale(0.9991 0.9645)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(1324.039 536.344) scale(0.9885 0.9584)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(1353.228 535.664) scale(1.0026 0.958)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">&amp;</text>
+      <text transform="translate(1384.940 535.149) scale(1.0662 0.961)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">P</text>
+      <text transform="translate(1407.387 535.290) scale(1.0186 0.8673)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">r</text>
+      <text transform="translate(1419.303 536.407) scale(0.9929 0.9725)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">u</text>
+      <text transform="translate(1438.899 536.344) scale(0.9885 0.9584)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(1458.477 536.337) scale(0.9451 0.9531)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1466.149 536.344) scale(0.9885 0.9584)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(1485.503 536.242) scale(0.9778 0.9628)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">g</text>
+    </g>
+  </g>
+  <g id="lookup-network" transform="translate(0 0)">
+    <path d="M78.54 0 L423.3 0 C446.35 0 460.18 0 469.4 3.85 C482.69 8.69 493.16 19.16 497.99 32.45 C501.84 41.67 501.84 55.5 501.84 78.54 L501.84 576.68 C501.84 599.73 501.84 613.56 497.99 622.78 C493.16 636.07 482.69 646.53 469.4 651.37 C460.18 655.22 446.35 655.22 423.3 655.22 L78.54 655.22 C55.5 655.22 41.67 655.22 32.45 651.37 C19.16 646.53 8.69 636.07 3.85 622.78 C0 613.56 0 599.73 0 576.68 L0 78.54 C0 55.5 0 41.67 3.85 32.45 C8.69 19.16 19.16 8.69 32.45 3.85 C41.67 0 55.5 0 78.54 0 Z" fill="#FEFFFE" stroke="#000000" stroke-width="7.66" transform="translate(1600.3 481.7)" />
+    <line x1="1647.2" y1="655.8" x2="1722" y2="655.8" stroke="#000000" stroke-width="4.38" />
+    <line x1="1649.2" y1="653.8" x2="1649.2" y2="698.104" stroke="#000000" stroke-width="4.38" />
+    <path d="M1640.002 697.104h18.396l-9.198 18.396Z" fill="#000000" stroke="none" stroke-width="0" />
+    <line x1="1911.3" y1="655" x2="1974" y2="655" stroke="#000000" stroke-width="4.38" />
+    <line x1="1913.3" y1="653" x2="1913.3" y2="695.3040000000001" stroke="#000000" stroke-width="4.38" />
+    <path d="M1904.1019999999999 694.3040000000001h18.396l-9.198 18.396Z" fill="#000000" stroke="none" stroke-width="0" />
+    <line x1="2069.2" y1="655.8" x2="1974" y2="655.8" stroke="#000000" stroke-width="4.38" />
+    <line x1="2071.2" y1="653.8" x2="2071.2" y2="695.3040000000001" stroke="#000000" stroke-width="4.38" />
+    <path d="M2062.002 694.3040000000001h18.396l-9.198 18.396Z" fill="#000000" stroke="none" stroke-width="0" />
+    <line x1="1651.4" y1="755" x2="1704.3" y2="813.6" stroke="#000000" stroke-width="4.38" />
+    <line x1="1750" y1="829.5" x2="1918.9" y2="757.2" stroke="#000000" stroke-width="5.47" />
+    <line x1="1993.6" y1="811.9" x2="2074.3" y2="755.1" stroke="#000000" stroke-width="5.47" />
+    <line x1="1723" y1="933.5" x2="1824.6" y2="1028" stroke="#000000" stroke-width="5.47" />
+    <line x1="1878.3" y1="1026" x2="1976.2" y2="934.4" stroke="#000000" stroke-width="5.47" />
+    <line x1="1721.5" y1="854.6" x2="1721.5" y2="879.4240000000001" stroke="#000000" stroke-width="3.28" />
+    <path d="M1714.612 878.4240000000001h13.776l-6.888 13.776Z" fill="#000000" stroke="none" stroke-width="0" />
+    <line x1="1973.9" y1="854.6" x2="1973.9" y2="879.4240000000001" stroke="#000000" stroke-width="3.28" />
+    <path d="M1967.0120000000002 878.4240000000001h13.776l-6.888 13.776Z" fill="#000000" stroke="none" stroke-width="0" />
+    <g id="lookup-table-1" transform="translate(1651 735.15)">
+      <rect x="-37" y="-20.449999999999932" width="75.5" height="40.55" fill="none" stroke="#000000" stroke-width="3.28" />
+      <rect x="-12.72" y="-19.25" width="25.44" height="38.5" fill="#FFFFFF" stroke="#ED220B" stroke-width="5.47" />
+      <path d="M-2.58 14.47 L-4.17 14.01 L-6.44 12.24 L-8.73 11.5 L-9.58 8.6 L-10.9 8.2 L-10.9 -3.15 C-10.78 -5.76 -10.08 -6.52 -9.72 -6.75 L-9.56 -7.75 C-9.3 -9.79 -7.34 -10.07 -6.63 -10.1 C-6.45 -11.35 -5.49 -12.03 -3.9 -12.03 C-3.38 -12.03 -2.92 -11.96 -2.7 -11.91 C-1.87 -12.61 -1.06 -12.92 -0.29 -12.81 C0.48 -12.92 1.3 -12.61 2.12 -11.91 C2.35 -11.95 2.8 -12.03 3.33 -12.03 C4.92 -12.03 5.88 -11.35 6.06 -10.1 C6.76 -10.07 8.72 -9.79 8.98 -7.73 L9.15 -6.75 C9.51 -6.52 10.2 -5.76 10.32 -3.15 L10.63 8.16 L9.29 8.86 L8.14 11.5 L6.02 12.31 L3.58 14.01 L2 14.47 L-0.29 14.13 L-2.58 14.47 M-0.29 13.55 L1.97 13.88 L3.34 13.49 L5.75 11.8 L7.71 11.05 L8.85 8.45 L10.05 7.82 L9.75 -3.13 C9.62 -5.9 8.83 -6.28 8.82 -6.28 L8.64 -6.32 L8.42 -7.65 C8.2 -9.4 6.43 -9.54 5.89 -9.54 C5.84 -9.54 5.82 -9.53 5.81 -9.53 L5.53 -9.52 L5.51 -9.8 C5.45 -10.9 4.72 -11.46 3.33 -11.46 C2.67 -11.46 2.12 -11.33 2.11 -11.32 L1.97 -11.29 L1.85 -11.39 C1.11 -12.05 0.4 -12.34 -0.24 -12.24 L-0.29 -12.24 L-0.33 -12.24 C-0.97 -12.34 -1.68 -12.05 -2.43 -11.39 L-2.54 -11.29 L-2.69 -11.32 C-2.69 -11.33 -3.24 -11.46 -3.9 -11.46 C-5.29 -11.46 -6.03 -10.9 -6.09 -9.8 L-6.1 -9.52 L-6.39 -9.53 C-6.39 -9.53 -6.42 -9.54 -6.46 -9.54 C-7 -9.54 -8.77 -9.4 -8.99 -7.66 L-9.22 -6.3 L-9.39 -6.28 C-9.47 -6.24 -10.2 -5.79 -10.33 -3.13 L-10.33 7.78 L-9.12 8.14 L-8.27 11.05 L-6.16 11.72 L-3.9 13.49 L-2.54 13.88 L-0.29 13.55" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-9.06 8.38 L-9.63 8.36 L-9.06 -3.62 L-9.04 -3.67 C-9 -3.76 -8.1 -5.82 -6.22 -6.39 C-5.14 -6.72 -3.97 -6.47 -2.74 -5.67 L-3.06 -5.19 C-4.13 -5.9 -5.14 -6.12 -6.06 -5.84 C-7.55 -5.39 -8.36 -3.78 -8.5 -3.49 L-9.06 8.38" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-6.02 11.99 L-6.58 11.97 L-6.12 -1.65 L-6.12 -1.66 C-6.11 -1.75 -5.81 -3.78 -4.33 -4.64 C-3.48 -5.13 -2.44 -5.13 -1.24 -4.65 L-1.45 -4.12 C-2.49 -4.54 -3.36 -4.55 -4.04 -4.15 C-5.23 -3.46 -5.53 -1.76 -5.56 -1.59 L-6.02 11.99" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-0.57 13.85 L-0.92 -4.38 L-0.35 -4.39 L0 13.84 L-0.57 13.85" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-9.31 -6.32 L-9.63 -6.79 C-6.47 -8.92 -2.92 -7.03 -2.77 -6.95 L-3.04 -6.45 L-2.9 -6.7 L-3.04 -6.45 C-3.07 -6.47 -6.45 -8.25 -9.31 -6.32" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-2.87 -7.25 C-3.41 -8.3 -5.7 -9.27 -6.54 -9.55 L-6.36 -10.09 C-6.22 -10.05 -3.12 -8.97 -2.36 -7.51 L-2.87 -7.25" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-1.62 -7.96 C-1.9 -9.92 -2.85 -11.43 -2.86 -11.45 L-2.38 -11.75 C-2.34 -11.69 -1.35 -10.12 -1.06 -8.04 L-1.62 -7.96" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M8.6 9.1 L7.92 -3.47 C7.73 -3.78 6.67 -5.34 5.03 -5.74 C4.03 -5.97 2.98 -5.74 1.92 -5.04 L1.6 -5.52 C2.81 -6.31 4.01 -6.57 5.17 -6.29 C7.23 -5.8 8.4 -3.79 8.45 -3.7 L8.48 -3.64 L8.49 -3.57 L9.17 9.06 L8.6 9.1" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M5.44 12.17 L4.98 -1.6 C4.96 -1.77 4.64 -3.66 3.39 -4.4 C2.72 -4.79 1.87 -4.78 0.87 -4.38 L0.66 -4.91 C1.83 -5.38 2.85 -5.37 3.68 -4.89 C5.23 -3.98 5.54 -1.75 5.55 -1.66 L5.55 -1.63 L6.01 12.15 L5.44 12.17" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M2.14 -6.3 L1.87 -6.81 C2.03 -6.89 5.9 -8.91 9.05 -6.79 L8.73 -6.32 C5.86 -8.25 2.17 -6.32 2.14 -6.3" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M2.01 -7.25 L1.51 -7.51 C2.26 -8.98 5.57 -10.05 5.71 -10.09 L5.88 -9.55 C4.99 -9.26 2.55 -8.29 2.01 -7.25" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M1.05 -7.66 L0.49 -7.74 C0.77 -9.81 1.75 -11.66 1.79 -11.74 L2.3 -11.47 C2.29 -11.45 1.32 -9.63 1.05 -7.66" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-0.56 -4.1 C-2.15 -4.1 -3.45 -5.06 -3.45 -6.24 C-3.45 -7.42 -2.15 -8.37 -0.56 -8.37 C1.03 -8.37 2.33 -7.42 2.33 -6.24 C2.33 -5.06 1.03 -4.1 -0.56 -4.1 M-0.56 -7.8 C-1.84 -7.8 -2.88 -7.1 -2.88 -6.24 C-2.88 -5.37 -1.84 -4.67 -0.56 -4.67 C0.72 -4.67 1.76 -5.37 1.76 -6.24 C1.76 -7.1 0.72 -7.8 -0.56 -7.8" fill="#ED220B" stroke="none" stroke-width="0" />
+    </g>
+    <g id="lookup-table-2" transform="translate(1917.9 734.75)">
+      <rect x="-40.80000000000018" y="-20.25" width="83.1" height="40.55" fill="none" stroke="#000000" stroke-width="3.28" />
+      <rect x="-12.72" y="-19.25" width="25.44" height="38.5" fill="#FFFFFF" stroke="#ED220B" stroke-width="5.47" />
+      <path d="M-2.58 14.47 L-4.17 14.01 L-6.44 12.24 L-8.73 11.5 L-9.58 8.6 L-10.9 8.2 L-10.9 -3.15 C-10.78 -5.76 -10.08 -6.52 -9.72 -6.75 L-9.56 -7.75 C-9.3 -9.79 -7.34 -10.07 -6.63 -10.1 C-6.45 -11.35 -5.49 -12.03 -3.9 -12.03 C-3.38 -12.03 -2.92 -11.96 -2.7 -11.91 C-1.87 -12.61 -1.06 -12.92 -0.29 -12.81 C0.48 -12.92 1.3 -12.61 2.12 -11.91 C2.35 -11.95 2.8 -12.03 3.33 -12.03 C4.92 -12.03 5.88 -11.35 6.06 -10.1 C6.76 -10.07 8.72 -9.79 8.98 -7.73 L9.15 -6.75 C9.51 -6.52 10.2 -5.76 10.32 -3.15 L10.63 8.16 L9.29 8.86 L8.14 11.5 L6.02 12.31 L3.58 14.01 L2 14.47 L-0.29 14.13 L-2.58 14.47 M-0.29 13.55 L1.97 13.88 L3.34 13.49 L5.75 11.8 L7.71 11.05 L8.85 8.45 L10.05 7.82 L9.75 -3.13 C9.62 -5.9 8.83 -6.28 8.82 -6.28 L8.64 -6.32 L8.42 -7.65 C8.2 -9.4 6.43 -9.54 5.89 -9.54 C5.84 -9.54 5.82 -9.53 5.81 -9.53 L5.53 -9.52 L5.51 -9.8 C5.45 -10.9 4.72 -11.46 3.33 -11.46 C2.67 -11.46 2.12 -11.33 2.11 -11.32 L1.97 -11.29 L1.85 -11.39 C1.11 -12.05 0.4 -12.34 -0.24 -12.24 L-0.29 -12.24 L-0.33 -12.24 C-0.97 -12.34 -1.68 -12.05 -2.43 -11.39 L-2.54 -11.29 L-2.69 -11.32 C-2.69 -11.33 -3.24 -11.46 -3.9 -11.46 C-5.29 -11.46 -6.03 -10.9 -6.09 -9.8 L-6.1 -9.52 L-6.39 -9.53 C-6.39 -9.53 -6.42 -9.54 -6.46 -9.54 C-7 -9.54 -8.77 -9.4 -8.99 -7.66 L-9.22 -6.3 L-9.39 -6.28 C-9.47 -6.24 -10.2 -5.79 -10.33 -3.13 L-10.33 7.78 L-9.12 8.14 L-8.27 11.05 L-6.16 11.72 L-3.9 13.49 L-2.54 13.88 L-0.29 13.55" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-9.06 8.38 L-9.63 8.36 L-9.06 -3.62 L-9.04 -3.67 C-9 -3.76 -8.1 -5.82 -6.22 -6.39 C-5.14 -6.72 -3.97 -6.47 -2.74 -5.67 L-3.06 -5.19 C-4.13 -5.9 -5.14 -6.12 -6.06 -5.84 C-7.55 -5.39 -8.36 -3.78 -8.5 -3.49 L-9.06 8.38" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-6.02 11.99 L-6.58 11.97 L-6.12 -1.65 L-6.12 -1.66 C-6.11 -1.75 -5.81 -3.78 -4.33 -4.64 C-3.48 -5.13 -2.44 -5.13 -1.24 -4.65 L-1.45 -4.12 C-2.49 -4.54 -3.36 -4.55 -4.04 -4.15 C-5.23 -3.46 -5.53 -1.76 -5.56 -1.59 L-6.02 11.99" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-0.57 13.85 L-0.92 -4.38 L-0.35 -4.39 L0 13.84 L-0.57 13.85" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-9.31 -6.32 L-9.63 -6.79 C-6.47 -8.92 -2.92 -7.03 -2.77 -6.95 L-3.04 -6.45 L-2.9 -6.7 L-3.04 -6.45 C-3.07 -6.47 -6.45 -8.25 -9.31 -6.32" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-2.87 -7.25 C-3.41 -8.3 -5.7 -9.27 -6.54 -9.55 L-6.36 -10.09 C-6.22 -10.05 -3.12 -8.97 -2.36 -7.51 L-2.87 -7.25" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-1.62 -7.96 C-1.9 -9.92 -2.85 -11.43 -2.86 -11.45 L-2.38 -11.75 C-2.34 -11.69 -1.35 -10.12 -1.06 -8.04 L-1.62 -7.96" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M8.6 9.1 L7.92 -3.47 C7.73 -3.78 6.67 -5.34 5.03 -5.74 C4.03 -5.97 2.98 -5.74 1.92 -5.04 L1.6 -5.52 C2.81 -6.31 4.01 -6.57 5.17 -6.29 C7.23 -5.8 8.4 -3.79 8.45 -3.7 L8.48 -3.64 L8.49 -3.57 L9.17 9.06 L8.6 9.1" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M5.44 12.17 L4.98 -1.6 C4.96 -1.77 4.64 -3.66 3.39 -4.4 C2.72 -4.79 1.87 -4.78 0.87 -4.38 L0.66 -4.91 C1.83 -5.38 2.85 -5.37 3.68 -4.89 C5.23 -3.98 5.54 -1.75 5.55 -1.66 L5.55 -1.63 L6.01 12.15 L5.44 12.17" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M2.14 -6.3 L1.87 -6.81 C2.03 -6.89 5.9 -8.91 9.05 -6.79 L8.73 -6.32 C5.86 -8.25 2.17 -6.32 2.14 -6.3" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M2.01 -7.25 L1.51 -7.51 C2.26 -8.98 5.57 -10.05 5.71 -10.09 L5.88 -9.55 C4.99 -9.26 2.55 -8.29 2.01 -7.25" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M1.05 -7.66 L0.49 -7.74 C0.77 -9.81 1.75 -11.66 1.79 -11.74 L2.3 -11.47 C2.29 -11.45 1.32 -9.63 1.05 -7.66" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-0.56 -4.1 C-2.15 -4.1 -3.45 -5.06 -3.45 -6.24 C-3.45 -7.42 -2.15 -8.37 -0.56 -8.37 C1.03 -8.37 2.33 -7.42 2.33 -6.24 C2.33 -5.06 1.03 -4.1 -0.56 -4.1 M-0.56 -7.8 C-1.84 -7.8 -2.88 -7.1 -2.88 -6.24 C-2.88 -5.37 -1.84 -4.67 -0.56 -4.67 C0.72 -4.67 1.76 -5.37 1.76 -6.24 C1.76 -7.1 0.72 -7.8 -0.56 -7.8" fill="#ED220B" stroke="none" stroke-width="0" />
+    </g>
+    <g id="lookup-table-3" transform="translate(2073.9 734.85)">
+      <rect x="-68.20000000000005" y="-20.350000000000023" width="83.1" height="40.55" fill="none" stroke="#000000" stroke-width="3.28" />
+      <line x1="-39.600000000000136" y1="-20" x2="-39.600000000000136" y2="20" stroke="#000000" stroke-width="3.28" />
+      <rect x="-12.72" y="-19.25" width="25.44" height="38.5" fill="#FFFFFF" stroke="#ED220B" stroke-width="5.47" />
+      <path d="M-2.58 14.47 L-4.17 14.01 L-6.44 12.24 L-8.73 11.5 L-9.58 8.6 L-10.9 8.2 L-10.9 -3.15 C-10.78 -5.76 -10.08 -6.52 -9.72 -6.75 L-9.56 -7.75 C-9.3 -9.79 -7.34 -10.07 -6.63 -10.1 C-6.45 -11.35 -5.49 -12.03 -3.9 -12.03 C-3.38 -12.03 -2.92 -11.96 -2.7 -11.91 C-1.87 -12.61 -1.06 -12.92 -0.29 -12.81 C0.48 -12.92 1.3 -12.61 2.12 -11.91 C2.35 -11.95 2.8 -12.03 3.33 -12.03 C4.92 -12.03 5.88 -11.35 6.06 -10.1 C6.76 -10.07 8.72 -9.79 8.98 -7.73 L9.15 -6.75 C9.51 -6.52 10.2 -5.76 10.32 -3.15 L10.63 8.16 L9.29 8.86 L8.14 11.5 L6.02 12.31 L3.58 14.01 L2 14.47 L-0.29 14.13 L-2.58 14.47 M-0.29 13.55 L1.97 13.88 L3.34 13.49 L5.75 11.8 L7.71 11.05 L8.85 8.45 L10.05 7.82 L9.75 -3.13 C9.62 -5.9 8.83 -6.28 8.82 -6.28 L8.64 -6.32 L8.42 -7.65 C8.2 -9.4 6.43 -9.54 5.89 -9.54 C5.84 -9.54 5.82 -9.53 5.81 -9.53 L5.53 -9.52 L5.51 -9.8 C5.45 -10.9 4.72 -11.46 3.33 -11.46 C2.67 -11.46 2.12 -11.33 2.11 -11.32 L1.97 -11.29 L1.85 -11.39 C1.11 -12.05 0.4 -12.34 -0.24 -12.24 L-0.29 -12.24 L-0.33 -12.24 C-0.97 -12.34 -1.68 -12.05 -2.43 -11.39 L-2.54 -11.29 L-2.69 -11.32 C-2.69 -11.33 -3.24 -11.46 -3.9 -11.46 C-5.29 -11.46 -6.03 -10.9 -6.09 -9.8 L-6.1 -9.52 L-6.39 -9.53 C-6.39 -9.53 -6.42 -9.54 -6.46 -9.54 C-7 -9.54 -8.77 -9.4 -8.99 -7.66 L-9.22 -6.3 L-9.39 -6.28 C-9.47 -6.24 -10.2 -5.79 -10.33 -3.13 L-10.33 7.78 L-9.12 8.14 L-8.27 11.05 L-6.16 11.72 L-3.9 13.49 L-2.54 13.88 L-0.29 13.55" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-9.06 8.38 L-9.63 8.36 L-9.06 -3.62 L-9.04 -3.67 C-9 -3.76 -8.1 -5.82 -6.22 -6.39 C-5.14 -6.72 -3.97 -6.47 -2.74 -5.67 L-3.06 -5.19 C-4.13 -5.9 -5.14 -6.12 -6.06 -5.84 C-7.55 -5.39 -8.36 -3.78 -8.5 -3.49 L-9.06 8.38" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-6.02 11.99 L-6.58 11.97 L-6.12 -1.65 L-6.12 -1.66 C-6.11 -1.75 -5.81 -3.78 -4.33 -4.64 C-3.48 -5.13 -2.44 -5.13 -1.24 -4.65 L-1.45 -4.12 C-2.49 -4.54 -3.36 -4.55 -4.04 -4.15 C-5.23 -3.46 -5.53 -1.76 -5.56 -1.59 L-6.02 11.99" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-0.57 13.85 L-0.92 -4.38 L-0.35 -4.39 L0 13.84 L-0.57 13.85" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-9.31 -6.32 L-9.63 -6.79 C-6.47 -8.92 -2.92 -7.03 -2.77 -6.95 L-3.04 -6.45 L-2.9 -6.7 L-3.04 -6.45 C-3.07 -6.47 -6.45 -8.25 -9.31 -6.32" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-2.87 -7.25 C-3.41 -8.3 -5.7 -9.27 -6.54 -9.55 L-6.36 -10.09 C-6.22 -10.05 -3.12 -8.97 -2.36 -7.51 L-2.87 -7.25" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-1.62 -7.96 C-1.9 -9.92 -2.85 -11.43 -2.86 -11.45 L-2.38 -11.75 C-2.34 -11.69 -1.35 -10.12 -1.06 -8.04 L-1.62 -7.96" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M8.6 9.1 L7.92 -3.47 C7.73 -3.78 6.67 -5.34 5.03 -5.74 C4.03 -5.97 2.98 -5.74 1.92 -5.04 L1.6 -5.52 C2.81 -6.31 4.01 -6.57 5.17 -6.29 C7.23 -5.8 8.4 -3.79 8.45 -3.7 L8.48 -3.64 L8.49 -3.57 L9.17 9.06 L8.6 9.1" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M5.44 12.17 L4.98 -1.6 C4.96 -1.77 4.64 -3.66 3.39 -4.4 C2.72 -4.79 1.87 -4.78 0.87 -4.38 L0.66 -4.91 C1.83 -5.38 2.85 -5.37 3.68 -4.89 C5.23 -3.98 5.54 -1.75 5.55 -1.66 L5.55 -1.63 L6.01 12.15 L5.44 12.17" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M2.14 -6.3 L1.87 -6.81 C2.03 -6.89 5.9 -8.91 9.05 -6.79 L8.73 -6.32 C5.86 -8.25 2.17 -6.32 2.14 -6.3" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M2.01 -7.25 L1.51 -7.51 C2.26 -8.98 5.57 -10.05 5.71 -10.09 L5.88 -9.55 C4.99 -9.26 2.55 -8.29 2.01 -7.25" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M1.05 -7.66 L0.49 -7.74 C0.77 -9.81 1.75 -11.66 1.79 -11.74 L2.3 -11.47 C2.29 -11.45 1.32 -9.63 1.05 -7.66" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-0.56 -4.1 C-2.15 -4.1 -3.45 -5.06 -3.45 -6.24 C-3.45 -7.42 -2.15 -8.37 -0.56 -8.37 C1.03 -8.37 2.33 -7.42 2.33 -6.24 C2.33 -5.06 1.03 -4.1 -0.56 -4.1 M-0.56 -7.8 C-1.84 -7.8 -2.88 -7.1 -2.88 -6.24 C-2.88 -5.37 -1.84 -4.67 -0.56 -4.67 C0.72 -4.67 1.76 -5.37 1.76 -6.24 C1.76 -7.1 0.72 -7.8 -0.56 -7.8" fill="#ED220B" stroke="none" stroke-width="0" />
+    </g>
+    <g id="lookup-table-4" transform="translate(1723.65 912.15)">
+      <rect x="-39.65000000000009" y="-19.75" width="80.9" height="40.55" fill="none" stroke="#000000" stroke-width="3.28" />
+      <rect x="-12.72" y="-19.25" width="25.44" height="38.5" fill="#FFFFFF" stroke="#ED220B" stroke-width="5.47" />
+      <path d="M-2.58 14.47 L-4.17 14.01 L-6.44 12.24 L-8.73 11.5 L-9.58 8.6 L-10.9 8.2 L-10.9 -3.15 C-10.78 -5.76 -10.08 -6.52 -9.72 -6.75 L-9.56 -7.75 C-9.3 -9.79 -7.34 -10.07 -6.63 -10.1 C-6.45 -11.35 -5.49 -12.03 -3.9 -12.03 C-3.38 -12.03 -2.92 -11.96 -2.7 -11.91 C-1.87 -12.61 -1.06 -12.92 -0.29 -12.81 C0.48 -12.92 1.3 -12.61 2.12 -11.91 C2.35 -11.95 2.8 -12.03 3.33 -12.03 C4.92 -12.03 5.88 -11.35 6.06 -10.1 C6.76 -10.07 8.72 -9.79 8.98 -7.73 L9.15 -6.75 C9.51 -6.52 10.2 -5.76 10.32 -3.15 L10.63 8.16 L9.29 8.86 L8.14 11.5 L6.02 12.31 L3.58 14.01 L2 14.47 L-0.29 14.13 L-2.58 14.47 M-0.29 13.55 L1.97 13.88 L3.34 13.49 L5.75 11.8 L7.71 11.05 L8.85 8.45 L10.05 7.82 L9.75 -3.13 C9.62 -5.9 8.83 -6.28 8.82 -6.28 L8.64 -6.32 L8.42 -7.65 C8.2 -9.4 6.43 -9.54 5.89 -9.54 C5.84 -9.54 5.82 -9.53 5.81 -9.53 L5.53 -9.52 L5.51 -9.8 C5.45 -10.9 4.72 -11.46 3.33 -11.46 C2.67 -11.46 2.12 -11.33 2.11 -11.32 L1.97 -11.29 L1.85 -11.39 C1.11 -12.05 0.4 -12.34 -0.24 -12.24 L-0.29 -12.24 L-0.33 -12.24 C-0.97 -12.34 -1.68 -12.05 -2.43 -11.39 L-2.54 -11.29 L-2.69 -11.32 C-2.69 -11.33 -3.24 -11.46 -3.9 -11.46 C-5.29 -11.46 -6.03 -10.9 -6.09 -9.8 L-6.1 -9.52 L-6.39 -9.53 C-6.39 -9.53 -6.42 -9.54 -6.46 -9.54 C-7 -9.54 -8.77 -9.4 -8.99 -7.66 L-9.22 -6.3 L-9.39 -6.28 C-9.47 -6.24 -10.2 -5.79 -10.33 -3.13 L-10.33 7.78 L-9.12 8.14 L-8.27 11.05 L-6.16 11.72 L-3.9 13.49 L-2.54 13.88 L-0.29 13.55" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-9.06 8.38 L-9.63 8.36 L-9.06 -3.62 L-9.04 -3.67 C-9 -3.76 -8.1 -5.82 -6.22 -6.39 C-5.14 -6.72 -3.97 -6.47 -2.74 -5.67 L-3.06 -5.19 C-4.13 -5.9 -5.14 -6.12 -6.06 -5.84 C-7.55 -5.39 -8.36 -3.78 -8.5 -3.49 L-9.06 8.38" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-6.02 11.99 L-6.58 11.97 L-6.12 -1.65 L-6.12 -1.66 C-6.11 -1.75 -5.81 -3.78 -4.33 -4.64 C-3.48 -5.13 -2.44 -5.13 -1.24 -4.65 L-1.45 -4.12 C-2.49 -4.54 -3.36 -4.55 -4.04 -4.15 C-5.23 -3.46 -5.53 -1.76 -5.56 -1.59 L-6.02 11.99" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-0.57 13.85 L-0.92 -4.38 L-0.35 -4.39 L0 13.84 L-0.57 13.85" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-9.31 -6.32 L-9.63 -6.79 C-6.47 -8.92 -2.92 -7.03 -2.77 -6.95 L-3.04 -6.45 L-2.9 -6.7 L-3.04 -6.45 C-3.07 -6.47 -6.45 -8.25 -9.31 -6.32" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-2.87 -7.25 C-3.41 -8.3 -5.7 -9.27 -6.54 -9.55 L-6.36 -10.09 C-6.22 -10.05 -3.12 -8.97 -2.36 -7.51 L-2.87 -7.25" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-1.62 -7.96 C-1.9 -9.92 -2.85 -11.43 -2.86 -11.45 L-2.38 -11.75 C-2.34 -11.69 -1.35 -10.12 -1.06 -8.04 L-1.62 -7.96" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M8.6 9.1 L7.92 -3.47 C7.73 -3.78 6.67 -5.34 5.03 -5.74 C4.03 -5.97 2.98 -5.74 1.92 -5.04 L1.6 -5.52 C2.81 -6.31 4.01 -6.57 5.17 -6.29 C7.23 -5.8 8.4 -3.79 8.45 -3.7 L8.48 -3.64 L8.49 -3.57 L9.17 9.06 L8.6 9.1" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M5.44 12.17 L4.98 -1.6 C4.96 -1.77 4.64 -3.66 3.39 -4.4 C2.72 -4.79 1.87 -4.78 0.87 -4.38 L0.66 -4.91 C1.83 -5.38 2.85 -5.37 3.68 -4.89 C5.23 -3.98 5.54 -1.75 5.55 -1.66 L5.55 -1.63 L6.01 12.15 L5.44 12.17" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M2.14 -6.3 L1.87 -6.81 C2.03 -6.89 5.9 -8.91 9.05 -6.79 L8.73 -6.32 C5.86 -8.25 2.17 -6.32 2.14 -6.3" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M2.01 -7.25 L1.51 -7.51 C2.26 -8.98 5.57 -10.05 5.71 -10.09 L5.88 -9.55 C4.99 -9.26 2.55 -8.29 2.01 -7.25" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M1.05 -7.66 L0.49 -7.74 C0.77 -9.81 1.75 -11.66 1.79 -11.74 L2.3 -11.47 C2.29 -11.45 1.32 -9.63 1.05 -7.66" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-0.56 -4.1 C-2.15 -4.1 -3.45 -5.06 -3.45 -6.24 C-3.45 -7.42 -2.15 -8.37 -0.56 -8.37 C1.03 -8.37 2.33 -7.42 2.33 -6.24 C2.33 -5.06 1.03 -4.1 -0.56 -4.1 M-0.56 -7.8 C-1.84 -7.8 -2.88 -7.1 -2.88 -6.24 C-2.88 -5.37 -1.84 -4.67 -0.56 -4.67 C0.72 -4.67 1.76 -5.37 1.76 -6.24 C1.76 -7.1 0.72 -7.8 -0.56 -7.8" fill="#ED220B" stroke="none" stroke-width="0" />
+    </g>
+    <g id="lookup-table-5" transform="translate(1975.05 912.65)">
+      <rect x="-40.450000000000045" y="-20.25" width="82.9" height="40.55" fill="none" stroke="#000000" stroke-width="3.28" />
+      <rect x="-12.72" y="-19.25" width="25.44" height="38.5" fill="#FFFFFF" stroke="#ED220B" stroke-width="5.47" />
+      <path d="M-2.58 14.47 L-4.17 14.01 L-6.44 12.24 L-8.73 11.5 L-9.58 8.6 L-10.9 8.2 L-10.9 -3.15 C-10.78 -5.76 -10.08 -6.52 -9.72 -6.75 L-9.56 -7.75 C-9.3 -9.79 -7.34 -10.07 -6.63 -10.1 C-6.45 -11.35 -5.49 -12.03 -3.9 -12.03 C-3.38 -12.03 -2.92 -11.96 -2.7 -11.91 C-1.87 -12.61 -1.06 -12.92 -0.29 -12.81 C0.48 -12.92 1.3 -12.61 2.12 -11.91 C2.35 -11.95 2.8 -12.03 3.33 -12.03 C4.92 -12.03 5.88 -11.35 6.06 -10.1 C6.76 -10.07 8.72 -9.79 8.98 -7.73 L9.15 -6.75 C9.51 -6.52 10.2 -5.76 10.32 -3.15 L10.63 8.16 L9.29 8.86 L8.14 11.5 L6.02 12.31 L3.58 14.01 L2 14.47 L-0.29 14.13 L-2.58 14.47 M-0.29 13.55 L1.97 13.88 L3.34 13.49 L5.75 11.8 L7.71 11.05 L8.85 8.45 L10.05 7.82 L9.75 -3.13 C9.62 -5.9 8.83 -6.28 8.82 -6.28 L8.64 -6.32 L8.42 -7.65 C8.2 -9.4 6.43 -9.54 5.89 -9.54 C5.84 -9.54 5.82 -9.53 5.81 -9.53 L5.53 -9.52 L5.51 -9.8 C5.45 -10.9 4.72 -11.46 3.33 -11.46 C2.67 -11.46 2.12 -11.33 2.11 -11.32 L1.97 -11.29 L1.85 -11.39 C1.11 -12.05 0.4 -12.34 -0.24 -12.24 L-0.29 -12.24 L-0.33 -12.24 C-0.97 -12.34 -1.68 -12.05 -2.43 -11.39 L-2.54 -11.29 L-2.69 -11.32 C-2.69 -11.33 -3.24 -11.46 -3.9 -11.46 C-5.29 -11.46 -6.03 -10.9 -6.09 -9.8 L-6.1 -9.52 L-6.39 -9.53 C-6.39 -9.53 -6.42 -9.54 -6.46 -9.54 C-7 -9.54 -8.77 -9.4 -8.99 -7.66 L-9.22 -6.3 L-9.39 -6.28 C-9.47 -6.24 -10.2 -5.79 -10.33 -3.13 L-10.33 7.78 L-9.12 8.14 L-8.27 11.05 L-6.16 11.72 L-3.9 13.49 L-2.54 13.88 L-0.29 13.55" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-9.06 8.38 L-9.63 8.36 L-9.06 -3.62 L-9.04 -3.67 C-9 -3.76 -8.1 -5.82 -6.22 -6.39 C-5.14 -6.72 -3.97 -6.47 -2.74 -5.67 L-3.06 -5.19 C-4.13 -5.9 -5.14 -6.12 -6.06 -5.84 C-7.55 -5.39 -8.36 -3.78 -8.5 -3.49 L-9.06 8.38" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-6.02 11.99 L-6.58 11.97 L-6.12 -1.65 L-6.12 -1.66 C-6.11 -1.75 -5.81 -3.78 -4.33 -4.64 C-3.48 -5.13 -2.44 -5.13 -1.24 -4.65 L-1.45 -4.12 C-2.49 -4.54 -3.36 -4.55 -4.04 -4.15 C-5.23 -3.46 -5.53 -1.76 -5.56 -1.59 L-6.02 11.99" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-0.57 13.85 L-0.92 -4.38 L-0.35 -4.39 L0 13.84 L-0.57 13.85" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-9.31 -6.32 L-9.63 -6.79 C-6.47 -8.92 -2.92 -7.03 -2.77 -6.95 L-3.04 -6.45 L-2.9 -6.7 L-3.04 -6.45 C-3.07 -6.47 -6.45 -8.25 -9.31 -6.32" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-2.87 -7.25 C-3.41 -8.3 -5.7 -9.27 -6.54 -9.55 L-6.36 -10.09 C-6.22 -10.05 -3.12 -8.97 -2.36 -7.51 L-2.87 -7.25" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-1.62 -7.96 C-1.9 -9.92 -2.85 -11.43 -2.86 -11.45 L-2.38 -11.75 C-2.34 -11.69 -1.35 -10.12 -1.06 -8.04 L-1.62 -7.96" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M8.6 9.1 L7.92 -3.47 C7.73 -3.78 6.67 -5.34 5.03 -5.74 C4.03 -5.97 2.98 -5.74 1.92 -5.04 L1.6 -5.52 C2.81 -6.31 4.01 -6.57 5.17 -6.29 C7.23 -5.8 8.4 -3.79 8.45 -3.7 L8.48 -3.64 L8.49 -3.57 L9.17 9.06 L8.6 9.1" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M5.44 12.17 L4.98 -1.6 C4.96 -1.77 4.64 -3.66 3.39 -4.4 C2.72 -4.79 1.87 -4.78 0.87 -4.38 L0.66 -4.91 C1.83 -5.38 2.85 -5.37 3.68 -4.89 C5.23 -3.98 5.54 -1.75 5.55 -1.66 L5.55 -1.63 L6.01 12.15 L5.44 12.17" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M2.14 -6.3 L1.87 -6.81 C2.03 -6.89 5.9 -8.91 9.05 -6.79 L8.73 -6.32 C5.86 -8.25 2.17 -6.32 2.14 -6.3" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M2.01 -7.25 L1.51 -7.51 C2.26 -8.98 5.57 -10.05 5.71 -10.09 L5.88 -9.55 C4.99 -9.26 2.55 -8.29 2.01 -7.25" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M1.05 -7.66 L0.49 -7.74 C0.77 -9.81 1.75 -11.66 1.79 -11.74 L2.3 -11.47 C2.29 -11.45 1.32 -9.63 1.05 -7.66" fill="#ED220B" stroke="none" stroke-width="0" />
+      <path d="M-0.56 -4.1 C-2.15 -4.1 -3.45 -5.06 -3.45 -6.24 C-3.45 -7.42 -2.15 -8.37 -0.56 -8.37 C1.03 -8.37 2.33 -7.42 2.33 -6.24 C2.33 -5.06 1.03 -4.1 -0.56 -4.1 M-0.56 -7.8 C-1.84 -7.8 -2.88 -7.1 -2.88 -6.24 C-2.88 -5.37 -1.84 -4.67 -0.56 -4.67 C0.72 -4.67 1.76 -5.37 1.76 -6.24 C1.76 -7.1 0.72 -7.8 -0.56 -7.8" fill="#ED220B" stroke="none" stroke-width="0" />
+    </g>
+    <g id="lookup-network-nodes" transform="translate(1049.19 0)">
+      <circle cx="672.37" cy="655.85" r="25.23" fill="#000000" />
+      <circle cx="924.74" cy="655.85" r="25.23" fill="#000000" />
+      <circle cx="672.37" cy="831.35" r="25.23" fill="#FEFFFE" stroke="#000000" stroke-width="7.66" />
+      <line x1="654.17" y1="831.35" x2="690.57" y2="831.35" stroke="#000000" stroke-width="4" />
+      <line x1="672.37" y1="813.15" x2="672.37" y2="849.5500000000001" stroke="#000000" stroke-width="4" />
+      <circle cx="924.74" cy="830.67" r="25.23" fill="#FEFFFE" stroke="#000000" stroke-width="7.66" />
+      <line x1="906.54" y1="830.67" x2="942.94" y2="830.67" stroke="#000000" stroke-width="4" />
+      <line x1="924.74" y1="812.4699999999999" x2="924.74" y2="848.87" stroke="#000000" stroke-width="4" />
+      <circle cx="801.22" cy="1027.52" r="25.23" fill="#FEFFFE" stroke="#000000" stroke-width="7.66" />
+      <line x1="783.02" y1="1027.52" x2="819.4200000000001" y2="1027.52" stroke="#000000" stroke-width="4" />
+      <line x1="801.22" y1="1009.3199999999999" x2="801.22" y2="1045.72" stroke="#000000" stroke-width="4" />
+    </g>
+    <g aria-label="Efficient LUT-based">
+      <text transform="translate(1688.283 526.001) scale(1.1205 0.981)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">E</text>
+      <text transform="translate(1710.198 527.133) scale(0.9018 0.9646)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">f</text>
+      <text transform="translate(1719.408 527.133) scale(0.9018 0.9646)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">f</text>
+      <text transform="translate(1728.937 526.327) scale(0.9451 0.9531)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1737.982 526.078) scale(0.9886 0.9538)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">c</text>
+      <text transform="translate(1756.977 526.327) scale(0.9451 0.9531)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1764.638 526.348) scale(0.9746 0.9453)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(1783.459 526.334) scale(0.9885 0.9584)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(1803.889 526.397) scale(0.8944 0.9612)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1823.145 526.001) scale(1.1022 0.981)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">L</text>
+      <text transform="translate(1842.888 526.344) scale(1.0116 0.979)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">U</text>
+      <text transform="translate(1867.025 525.921) scale(1.0503 0.957)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">T</text>
+      <text transform="translate(1884.202 527.900) scale(0.8953 1.0681)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">-</text>
+      <text transform="translate(1897.409 526.618) scale(1.0186 0.956)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">b</text>
+      <text transform="translate(1918.480 526.320) scale(0.9947 0.9538)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(1936.785 526.260) scale(1.0337 0.9509)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">s</text>
+      <text transform="translate(1954.768 526.348) scale(0.9746 0.9453)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(1973.487 526.054) scale(1.0206 0.9605)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">d</text>
+    </g>
+    <g aria-label="implementation">
+      <text transform="translate(1720.917 563.867) scale(0.9451 0.9531)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1728.424 563.671) scale(1.0133 0.9433)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">m</text>
+      <text transform="translate(1758.357 564.151) scale(1.0156 0.9586)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">p</text>
+      <text transform="translate(1779.365 563.541) scale(0.9688 0.981)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">l</text>
+      <text transform="translate(1786.998 563.888) scale(0.9746 0.9453)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(1805.654 563.671) scale(1.0133 0.9433)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">m</text>
+      <text transform="translate(1835.688 563.888) scale(0.9746 0.9453)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">e</text>
+      <text transform="translate(1854.509 563.874) scale(0.9885 0.9584)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">n</text>
+      <text transform="translate(1874.949 563.937) scale(0.8944 0.9612)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1885.050 563.860) scale(0.9947 0.9538)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">a</text>
+      <text transform="translate(1904.789 563.937) scale(0.8944 0.9612)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">t</text>
+      <text transform="translate(1914.967 563.867) scale(0.9451 0.9531)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">i</text>
+      <text transform="translate(1922.590 563.699) scale(0.9991 0.9645)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">o</text>
+      <text transform="translate(1942.749 563.874) scale(0.9885 0.9584)" font-family="Inter" font-size="35.03" font-style="normal" font-weight="400">n</text>
+    </g>
+    <g aria-label="f">
+      <text transform="translate(1778.860 1093.950) scale(1.0 1.0)" font-family="Nimbus Roman" font-size="45.97" font-style="italic" font-weight="400">f</text>
+    </g>
+    <g aria-label="(">
+      <text transform="translate(1793.678 1093.835) scale(0.976 0.99)" font-family="Nimbus Roman" font-size="45.97" font-style="normal" font-weight="400">(</text>
+    </g>
+    <g aria-label="x">
+      <text transform="translate(1808.887 1094.180) scale(0.99 1.0)" font-family="Nimbus Roman" font-size="45.97" font-style="italic" font-weight="400">x</text>
+    </g>
+    <g aria-label="1">
+      <text transform="translate(1827.437 1105.278) scale(1.0419 1.001)" font-family="Nimbus Roman" font-size="32.64" font-style="normal" font-weight="400">1</text>
+    </g>
+    <g aria-label=",">
+      <text transform="translate(1843.758 1094.189) scale(0.986 0.99)" font-family="Nimbus Roman" font-size="45.97" font-style="normal" font-weight="400">,</text>
+    </g>
+    <g aria-label=" x">
+      <text transform="translate(1863.167 1094.180) scale(0.99 1.0)" font-family="Nimbus Roman" font-size="45.97" font-style="italic" font-weight="400">x</text>
+    </g>
+    <g aria-label="2">
+      <text transform="translate(1882.473 1105.552) scale(0.98 1.01)" font-family="Nimbus Roman" font-size="32.64" font-style="normal" font-weight="400">2</text>
+    </g>
+    <g aria-label=")">
+      <text transform="translate(1898.731 1094.065) scale(0.986 0.99)" font-family="Nimbus Roman" font-size="45.97" font-style="normal" font-weight="400">)</text>
+    </g>
+    <g aria-label="x">
+      <text transform="translate(1706.367 606.750) scale(0.99 1.0)" font-family="Nimbus Roman" font-size="45.97" font-style="italic" font-weight="400">x</text>
+    </g>
+    <g aria-label="1">
+      <text transform="translate(1724.907 617.858) scale(1.0419 1.001)" font-family="Nimbus Roman" font-size="32.64" font-style="normal" font-weight="400">1</text>
+    </g>
+    <g aria-label="x">
+      <text transform="translate(1956.977 606.750) scale(0.99 1.0)" font-family="Nimbus Roman" font-size="45.97" font-style="italic" font-weight="400">x</text>
+    </g>
+    <g aria-label="2">
+      <text transform="translate(1976.283 618.132) scale(0.98 1.01)" font-family="Nimbus Roman" font-size="32.64" font-style="normal" font-weight="400">2</text>
+    </g>
+  </g>
+  <g id="stage-transitions" transform="translate(0 0)">
+    <path d="M510.2 811.82h32.1v-15.55l42 21-42 21v-15.5h-32.1Z" fill="#B41700" stroke="none" stroke-width="0" />
+    <path d="M1032.4 811.82h32.1v-15.55l42 21-42 21v-15.5h-32.1Z" fill="#B41700" stroke="none" stroke-width="0" />
+    <path d="M1554.6 811.82h32.1v-15.55l42 21-42 21v-15.5h-32.1Z" fill="#B41700" stroke="none" stroke-width="0" />
+  </g>
+</svg>

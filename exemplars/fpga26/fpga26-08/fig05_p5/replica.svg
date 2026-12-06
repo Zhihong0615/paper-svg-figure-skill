@@ -1,0 +1,182 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="943" height="933" viewBox="0 0 943 933">
+  <rect x="0" y="0" width="943" height="933" fill="#ffffff" />
+  <g id="dependency-circuit" stroke="#000000" stroke-width="2.58">
+    <g id="functional-regions">
+      <rect x="275.6" y="145.9" width="143.7" height="151.2" fill="#e6e6e6" id="address-window-region" rx="6.5" stroke="#676767" stroke-width="1.2" stroke-dasharray="1.6 0.8" />
+      <rect x="674.2" y="145.9" width="225.5" height="151.2" fill="#e6e6e6" id="completion-window-region" rx="6.5" stroke="#676767" stroke-width="1.2" stroke-dasharray="1.6 0.8" />
+      <rect x="223.5" y="410.1" width="257.7" height="144.1" fill="#e6e6e6" id="address-comparators-region" rx="6.5" stroke="#676767" stroke-width="1.2" stroke-dasharray="1.6 0.8" />
+      <rect x="605.9" y="526.7" width="259.6" height="164.7" fill="#e6e6e6" id="skip-region" rx="6.5" stroke="#676767" stroke-width="1.2" stroke-dasharray="1.6 0.8" />
+    </g>
+    <g id="address-channels">
+      <polygon points="536.000,109.200 530.900,95.400 536.000,98.200 541.100,95.400" fill="#000000" stroke="none" />
+      <polyline points="536.000,44.400 536.000,99.200" fill="none" />
+      <polygon points="293.500,222.900 279.700,228.000 282.500,222.900 279.700,217.800" fill="#000000" stroke="none" />
+      <polyline points="536.000,73.050 234.900,73.050 234.900,222.900 283.500,222.900" fill="none" />
+      <polygon points="376.800,221.500 363.000,226.600 365.800,221.500 363.000,216.400" fill="#000000" stroke="none" />
+      <polyline points="322.000,221.500 366.800,221.500" fill="none" />
+      <polygon points="432.800,497.000 427.700,483.200 432.800,486.000 437.900,483.200" fill="#000000" stroke="none" />
+      <polyline points="405.400,221.500 432.800,221.500 432.800,487.000" fill="none" />
+      <polygon points="261.100,497.000 256.000,483.200 261.100,486.000 266.200,483.200" fill="#000000" stroke="none" />
+      <polyline points="261.100,221.500 261.100,487.000" fill="none" />
+      <polygon points="343.600,497.000 338.500,483.200 343.600,486.000 348.700,483.200" fill="#000000" stroke="none" />
+      <polyline points="343.600,221.500 343.600,487.000" fill="none" />
+      <polygon points="708.000,813.300 702.900,799.500 708.000,802.300 713.100,799.500" fill="#000000" stroke="none" />
+      <polyline points="20.500,787.900 708.000,787.900 708.000,803.300" fill="none" />
+      <polygon points="169.800,442.400 156.000,447.500 158.800,442.400 156.000,437.300" fill="#000000" stroke="none" />
+      <polyline points="144.300,787.900 144.300,442.400 159.800,442.400" fill="none" />
+      <polygon points="446.700,497.000 441.600,483.200 446.700,486.000 451.800,483.200" fill="#000000" stroke="none" />
+      <polyline points="198.800,430.400 446.700,430.400 446.700,487.000" fill="none" />
+      <polygon points="274.800,497.000 269.700,483.200 274.800,486.000 279.900,483.200" fill="#000000" stroke="none" />
+      <polyline points="274.800,429.600 274.800,487.000" fill="none" />
+      <polygon points="357.300,497.000 352.200,483.200 357.300,486.000 362.400,483.200" fill="#000000" stroke="none" />
+      <polyline points="357.300,429.600 357.300,487.000" fill="none" />
+      <polygon points="728.600,882.200 723.500,868.400 728.600,871.200 733.700,868.400" fill="#000000" stroke="none" />
+      <polyline points="728.600,843.000 728.600,872.200" fill="none" />
+    </g>
+    <g id="completion-channels">
+      <polygon points="691.900,221.500 678.100,226.600 680.900,221.500 678.100,216.400" fill="#000000" stroke="none" />
+      <polyline points="536.000,139.000 536.000,221.500 681.900,221.500" fill="none" stroke-dasharray="7.8" />
+      <polygon points="774.900,221.500 761.100,226.600 763.900,221.500 761.100,216.400" fill="#000000" stroke="none" />
+      <polyline points="720.500,221.500 764.900,221.500" fill="none" />
+      <polygon points="858.100,221.500 844.300,226.600 847.100,221.500 844.300,216.400" fill="#000000" stroke="none" />
+      <polyline points="803.900,221.500 848.100,221.500" fill="none" />
+      <polygon points="169.800,417.100 156.000,422.200 158.800,417.100 156.000,412.000" fill="#000000" stroke="none" />
+      <polyline points="888.400,221.500 914.300,221.500 914.300,341.200 144.400,341.200 144.400,417.100 159.800,417.100" fill="none" stroke-dasharray="7.8" />
+      <polygon points="660.000,551.400 654.900,537.600 660.000,540.400 665.100,537.600" fill="#000000" stroke="none" />
+      <polyline points="660.000,221.500 660.000,541.400" fill="none" stroke-dasharray="7.8" />
+      <polygon points="660.000,731.400 654.900,717.600 660.000,720.400 665.100,717.600" fill="#000000" stroke="none" />
+      <polyline points="660.000,586.500 660.000,721.400" fill="none" stroke-dasharray="7.8" />
+      <polygon points="742.400,592.700 737.300,578.900 742.400,581.700 747.500,578.900" fill="#000000" stroke="none" />
+      <polyline points="742.400,221.500 742.400,582.700" fill="none" stroke-dasharray="7.8" />
+      <polygon points="742.400,731.400 737.300,717.600 742.400,720.400 747.500,717.600" fill="#000000" stroke="none" />
+      <polyline points="742.400,627.800 742.400,721.400" fill="none" stroke-dasharray="7.8" />
+      <polygon points="824.900,631.900 819.800,618.100 824.900,620.900 830.000,618.100" fill="#000000" stroke="none" />
+      <polyline points="824.900,221.500 824.900,621.900" fill="none" stroke-dasharray="7.8" />
+      <polygon points="824.900,731.400 819.800,717.600 824.900,720.400 830.000,717.600" fill="#000000" stroke="none" />
+      <polyline points="824.900,667.000 824.900,721.400" fill="none" stroke-dasharray="7.8" />
+      <polygon points="742.400,813.300 737.300,799.500 742.400,802.300 747.500,799.500" fill="#000000" stroke="none" />
+      <polyline points="742.400,760.600 742.400,803.300" fill="none" stroke-dasharray="7.8" />
+    </g>
+    <g id="comparison-and-skip">
+      <polygon points="640.800,567.900 627.000,573.000 629.800,567.900 627.000,562.800" fill="#000000" stroke="none" />
+      <polyline points="267.900,538.100 267.900,567.900 630.800,567.900" fill="none" />
+      <g id="compare-1">
+        <rect x="241.7" y="499.0" width="52.4" height="39.1" fill="#ededa1" stroke-linejoin="round" />
+        <text x="267.9" y="526.4309999999999" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="22.2" font-weight="bold" font-style="normal" text-anchor="middle">!=</text>
+      </g>
+      <g id="skip-1">
+        <rect x="641.9" y="554.1" width="36.2" height="32.5" fill="#ededa1" stroke-linejoin="round" />
+        <polyline points="677.600,554.800 642.400,585.900" fill="none" />
+        <polyline points="642.400,554.800 677.600,585.900" fill="none" />
+      </g>
+      <polygon points="723.200,609.200 709.400,614.300 712.200,609.200 709.400,604.100" fill="#000000" stroke="none" />
+      <polyline points="349.200,538.100 349.200,609.200 713.200,609.200" fill="none" />
+      <g id="compare-2">
+        <rect x="323.0" y="499.0" width="52.4" height="39.1" fill="#ededa1" stroke-linejoin="round" />
+        <text x="349.2" y="526.4309999999999" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="22.2" font-weight="bold" font-style="normal" text-anchor="middle">!=</text>
+      </g>
+      <g id="skip-2">
+        <rect x="724.3" y="595.4" width="36.2" height="32.5" fill="#ededa1" stroke-linejoin="round" />
+        <polyline points="760.000,596.100 724.800,627.200" fill="none" />
+        <polyline points="724.800,596.100 760.000,627.200" fill="none" />
+      </g>
+      <polygon points="805.700,650.400 791.900,655.500 794.700,650.400 791.900,645.300" fill="#000000" stroke="none" />
+      <polyline points="439.900,538.100 439.900,650.400 795.700,650.400" fill="none" />
+      <g id="compare-3">
+        <rect x="413.7" y="499.0" width="52.4" height="39.1" fill="#ededa1" stroke-linejoin="round" />
+        <text x="439.9" y="526.4309999999999" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="22.2" font-weight="bold" font-style="normal" text-anchor="middle">!=</text>
+      </g>
+      <g id="skip-3">
+        <rect x="806.8" y="634.6" width="36.2" height="32.5" fill="#ededa1" stroke-linejoin="round" />
+        <polyline points="842.500,635.300 807.300,666.400" fill="none" />
+        <polyline points="807.300,635.300 842.500,666.400" fill="none" />
+      </g>
+    </g>
+    <g id="init-1">
+      <rect x="294.55" y="159.5" width="27.5" height="123.8" fill="#64e6cf" stroke-linejoin="round" />
+      <text x="314.8675" y="221.4" stroke="none" fill="#000000" font-family="DejaVu Sans Mono" font-size="18.5" font-weight="normal" font-style="normal" text-anchor="middle" transform="rotate(-90 314.8675 221.4)">INIT</text>
+    </g>
+    <g id="init-2">
+      <rect x="377.85" y="159.5" width="27.5" height="123.8" fill="#64e6cf" stroke-linejoin="round" />
+      <text x="398.1675" y="221.4" stroke="none" fill="#000000" font-family="DejaVu Sans Mono" font-size="18.5" font-weight="normal" font-style="normal" text-anchor="middle" transform="rotate(-90 398.1675 221.4)">INIT</text>
+    </g>
+    <g id="init-3">
+      <rect x="693.05" y="159.5" width="27.5" height="123.8" fill="#64e6cf" stroke-linejoin="round" />
+      <text x="713.3675" y="221.4" stroke="none" fill="#000000" font-family="DejaVu Sans Mono" font-size="18.5" font-weight="normal" font-style="normal" text-anchor="middle" transform="rotate(-90 713.3675 221.4)">INIT</text>
+    </g>
+    <g id="init-4">
+      <rect x="776.35" y="159.5" width="27.5" height="123.8" fill="#64e6cf" stroke-linejoin="round" />
+      <text x="796.6675" y="221.4" stroke="none" fill="#000000" font-family="DejaVu Sans Mono" font-size="18.5" font-weight="normal" font-style="normal" text-anchor="middle" transform="rotate(-90 796.6675 221.4)">INIT</text>
+    </g>
+    <g id="init-5">
+      <rect x="859.55" y="159.5" width="27.5" height="123.8" fill="#64e6cf" stroke-linejoin="round" />
+      <text x="879.8675" y="221.4" stroke="none" fill="#000000" font-family="DejaVu Sans Mono" font-size="18.5" font-weight="normal" font-style="normal" text-anchor="middle" transform="rotate(-90 879.8675 221.4)">INIT</text>
+    </g>
+    <g id="predecessor">
+      <rect x="474.1" y="111.4" width="123.8" height="27.5" fill="#ffffff" stroke-linejoin="round" />
+      <text x="536.0" y="132.0015" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="19.3" font-weight="normal" font-style="normal" text-anchor="middle">PRED MEM</text>
+    </g>
+    <g id="address-join">
+      <rect x="171.7" y="368.5" width="27.5" height="123.8" fill="#be8dec" stroke-linejoin="round" />
+      <text x="192.30149999999998" y="430.4" stroke="none" fill="#000000" font-family="DejaVu Sans Mono" font-size="19.3" font-weight="normal" font-style="normal" text-anchor="middle" transform="rotate(-90 192.30149999999998 430.4)">JOIN</text>
+    </g>
+    <g id="completion-join">
+      <rect x="640.7" y="733.1" width="205.2" height="27.4" fill="#be8dec" stroke-linejoin="round" />
+      <text x="743.3000000000001" y="753.6515" stroke="none" fill="#000000" font-family="DejaVu Sans Mono" font-size="19.3" font-weight="normal" font-style="normal" text-anchor="middle">JOIN</text>
+    </g>
+    <g id="successor-join">
+      <rect x="666.6" y="815.5" width="123.8" height="27.5" fill="#be8dec" stroke-linejoin="round" />
+      <text x="728.5" y="836.1015" stroke="none" fill="#000000" font-family="DejaVu Sans Mono" font-size="19.3" font-weight="normal" font-style="normal" text-anchor="middle">JOIN</text>
+    </g>
+    <g id="successor">
+      <rect x="666.6" y="884.3" width="123.8" height="27.5" fill="#ffffff" stroke-linejoin="round" />
+      <text x="728.5" y="904.9014999999999" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="19.3" font-weight="normal" font-style="normal" text-anchor="middle">SUCC MEM</text>
+    </g>
+    <g id="forks">
+      <circle cx="536" cy="72" r="6.05" fill="#56b3e8" />
+      <circle cx="144.3" cy="787.5" r="6.05" fill="#56b3e8" />
+      <circle cx="261.1" cy="221.5" r="6.05" fill="#56b3e8" />
+      <circle cx="343.6" cy="221.5" r="6.05" fill="#56b3e8" />
+      <circle cx="660.0" cy="221.5" r="6.05" fill="#56b3e8" />
+      <circle cx="742.4" cy="221.5" r="6.05" fill="#56b3e8" />
+      <circle cx="824.9" cy="221.5" r="6.05" fill="#56b3e8" />
+      <circle cx="274.8" cy="429.5" r="6.05" fill="#56b3e8" />
+      <circle cx="357.3" cy="429.5" r="6.05" fill="#56b3e8" />
+    </g>
+    <g id="channel-annotations">
+      <text x="481.2" y="37.1" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="22.3" font-weight="normal" font-style="normal" text-anchor="start">pred addr</text>
+      <text x="544.6" y="207.2" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="22.3" font-weight="normal" font-style="normal" text-anchor="start">done</text>
+      <text x="19.1" y="777.1" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="22.3" font-weight="normal" font-style="normal" text-anchor="start">succ addr</text>
+      <text x="0" y="0" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.6" font-weight="normal" font-style="normal" text-anchor="start" transform="translate(281 139) skewX(-12)">Delay Generator</text>
+      <text x="0" y="0" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.6" font-weight="normal" font-style="normal" text-anchor="start" transform="translate(678.8 139) skewX(-12)">Delay Generator</text>
+      <text x="0" y="0" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.6" font-weight="normal" font-style="normal" text-anchor="start" transform="translate(488.8 434) skewX(-12)">Address</text>
+      <text x="0" y="0" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.6" font-weight="normal" font-style="normal" text-anchor="start" transform="translate(488.8 455.1) skewX(-12)">Comparators</text>
+      <text x="0" y="0" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.6" font-weight="normal" font-style="normal" text-anchor="start" transform="translate(611.4 518.9) skewX(-12)">Skip</text>
+      <polyline points="357.700,79.500 370.700,66.500" fill="none" stroke-width="1.05" />
+      <text x="345.2" y="67.1" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" font-style="normal" text-anchor="start">32</text>
+      <polyline points="239.900,795.600 252.900,782.600" fill="none" stroke-width="1.05" />
+      <text x="227.1" y="781.2" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" font-style="normal" text-anchor="start">32</text>
+      <polyline points="254.600,388.700 267.600,375.700" fill="none" stroke-width="1.05" />
+      <text x="233.8" y="381.1" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" font-style="normal" text-anchor="start">32</text>
+      <polyline points="337.200,388.700 350.200,375.700" fill="none" stroke-width="1.05" />
+      <text x="316.5" y="381.1" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" font-style="normal" text-anchor="start">32</text>
+      <polyline points="425.300,388.700 438.300,375.700" fill="none" stroke-width="1.05" />
+      <text x="404.4" y="381.1" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" font-style="normal" text-anchor="start">32</text>
+      <polyline points="652.200,388.700 665.200,375.700" fill="none" stroke-width="1.05" />
+      <text x="642.1" y="381.1" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" font-style="normal" text-anchor="start">0</text>
+      <polyline points="737.800,388.700 750.800,375.700" fill="none" stroke-width="1.05" />
+      <text x="727.7" y="381.1" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" font-style="normal" text-anchor="start">0</text>
+      <polyline points="818.200,388.700 831.200,375.700" fill="none" stroke-width="1.05" />
+      <text x="808.2" y="381.1" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" font-style="normal" text-anchor="start">0</text>
+      <polyline points="909.900,330.900 922.900,317.900" fill="none" stroke-width="1.05" />
+      <text x="899.6" y="322.9" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" font-style="normal" text-anchor="start">0</text>
+      <polyline points="543.700,572.600 556.700,559.600" fill="none" stroke-width="1.05" />
+      <text x="539.7" y="561.0" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" font-style="normal" text-anchor="start">1</text>
+      <polyline points="543.700,613.900 556.700,600.900" fill="none" stroke-width="1.05" />
+      <text x="539.7" y="602.3000000000001" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" font-style="normal" text-anchor="start">1</text>
+      <polyline points="543.700,655.100 556.700,642.100" fill="none" stroke-width="1.05" />
+      <text x="539.7" y="643.5" stroke="none" fill="#000000" font-family="DejaVu Sans" font-size="16.5" font-weight="normal" font-style="normal" text-anchor="start">1</text>
+    </g>
+  </g>
+</svg>

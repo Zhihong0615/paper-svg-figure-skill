@@ -1,0 +1,610 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1082" height="492" viewBox="0 0 1082 492">
+  <title>ImageHD — Cluster Merge Unit</title>
+  <defs>
+    <marker id="tip-bus" markerWidth="6" markerHeight="6" refX="5.92" refY="2.96" markerUnits="userSpaceOnUse" orient="auto" overflow="visible">
+      <polygon points="0,0 5.92,2.96 0,5.92" fill="#2e5496" />
+    </marker>
+    <marker id="tip-red" markerWidth="6" markerHeight="6" refX="5.92" refY="2.96" markerUnits="userSpaceOnUse" orient="auto" overflow="visible">
+      <polygon points="0,0 5.92,2.96 0,5.92" fill="#ff0000" />
+    </marker>
+    <marker id="tip-ochre" markerWidth="6" markerHeight="6" refX="5.92" refY="2.96" markerUnits="userSpaceOnUse" orient="auto" overflow="visible">
+      <polygon points="0,0 5.92,2.96 0,5.92" fill="#7e5f00" />
+    </marker>
+    <marker id="tip-purple" markerWidth="6" markerHeight="6" refX="5.92" refY="2.96" markerUnits="userSpaceOnUse" orient="auto" overflow="visible">
+      <polygon points="0,0 5.92,2.96 0,5.92" fill="#6f2f9f" />
+    </marker>
+    <marker id="tip-shift" markerWidth="6" markerHeight="6" refX="5.92" refY="2.96" markerUnits="userSpaceOnUse" orient="auto" overflow="visible">
+      <polygon points="0,0 5.92,2.96 0,5.92" fill="#538235" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1082" height="492" stroke="none" fill="#ffffff" stroke-width="1.48" />
+  <rect x="21.67" y="21.45" width="1039.6" height="449.21" stroke="#172c51" fill="none" stroke-width="1.48" rx="5.47" />
+  <g id="class-hypervectors">
+    <rect x="43.69" y="118.12" width="32.23" height="35.875" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="75.96000000000001" y="118.12" width="32.23" height="35.875" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="108.22" y="118.12" width="32.23" height="35.875" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="140.48000000000002" y="118.12" width="32.23" height="35.875" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="172.47" y="118.12" width="32.23" height="35.875" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="204.57" y="118.12" width="32.23" height="35.875" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="236.82999999999998" y="118.12" width="32.23" height="35.875" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="269.27" y="118.12" width="32.23" height="35.875" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="43.69" y="153.995" width="32.23" height="35.875" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="75.96000000000001" y="153.995" width="32.23" height="35.875" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="108.22" y="153.995" width="32.23" height="35.875" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="140.48000000000002" y="153.995" width="32.23" height="35.875" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="172.47" y="153.995" width="32.23" height="35.875" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="204.57" y="153.995" width="32.23" height="35.875" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="236.82999999999998" y="153.995" width="32.23" height="35.875" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="269.27" y="153.995" width="32.23" height="35.875" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="43.69" y="189.87" width="32.23" height="35.875" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="75.96000000000001" y="189.87" width="32.23" height="35.875" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="108.22" y="189.87" width="32.23" height="35.875" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="140.48000000000002" y="189.87" width="32.23" height="35.875" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="172.47" y="189.87" width="32.23" height="35.875" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="204.57" y="189.87" width="32.23" height="35.875" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="236.82999999999998" y="189.87" width="32.23" height="35.875" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="269.27" y="189.87" width="32.23" height="35.875" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="43.69" y="225.745" width="32.23" height="35.875" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="75.96000000000001" y="225.745" width="32.23" height="35.875" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="108.22" y="225.745" width="32.23" height="35.875" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="140.48000000000002" y="225.745" width="32.23" height="35.875" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="172.47" y="225.745" width="32.23" height="35.875" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="204.57" y="225.745" width="32.23" height="35.875" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="236.82999999999998" y="225.745" width="32.23" height="35.875" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="269.27" y="225.745" width="32.23" height="35.875" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="43.69" y="261.62" width="32.23" height="35.875" stroke="#172c51" fill="#deebf7" stroke-width="1.48" />
+    <rect x="75.96000000000001" y="261.62" width="32.23" height="35.875" stroke="#172c51" fill="#deebf7" stroke-width="1.48" />
+    <rect x="108.22" y="261.62" width="32.23" height="35.875" stroke="#172c51" fill="#deebf7" stroke-width="1.48" />
+    <rect x="140.48000000000002" y="261.62" width="32.23" height="35.875" stroke="#172c51" fill="#deebf7" stroke-width="1.48" />
+    <rect x="172.47" y="261.62" width="32.23" height="35.875" stroke="#172c51" fill="#deebf7" stroke-width="1.48" />
+    <rect x="204.57" y="261.62" width="32.23" height="35.875" stroke="#172c51" fill="#deebf7" stroke-width="1.48" />
+    <rect x="236.82999999999998" y="261.62" width="32.23" height="35.875" stroke="#172c51" fill="#deebf7" stroke-width="1.48" />
+    <rect x="269.27" y="261.62" width="32.23" height="35.875" stroke="#172c51" fill="#deebf7" stroke-width="1.48" />
+    <rect x="43.69" y="297.495" width="32.23" height="35.875" stroke="#172c51" fill="#bcd6ed" stroke-width="1.48" />
+    <rect x="75.96000000000001" y="297.495" width="32.23" height="35.875" stroke="#172c51" fill="#bcd6ed" stroke-width="1.48" />
+    <rect x="108.22" y="297.495" width="32.23" height="35.875" stroke="#172c51" fill="#bcd6ed" stroke-width="1.48" />
+    <rect x="140.48000000000002" y="297.495" width="32.23" height="35.875" stroke="#172c51" fill="#bcd6ed" stroke-width="1.48" />
+    <rect x="172.47" y="297.495" width="32.23" height="35.875" stroke="#172c51" fill="#bcd6ed" stroke-width="1.48" />
+    <rect x="204.57" y="297.495" width="32.23" height="35.875" stroke="#172c51" fill="#bcd6ed" stroke-width="1.48" />
+    <rect x="236.82999999999998" y="297.495" width="32.23" height="35.875" stroke="#172c51" fill="#bcd6ed" stroke-width="1.48" />
+    <rect x="269.27" y="297.495" width="32.23" height="35.875" stroke="#172c51" fill="#bcd6ed" stroke-width="1.48" />
+    <rect x="43.69" y="333.37" width="32.23" height="35.875" stroke="#172c51" fill="#9dc3e6" stroke-width="1.48" />
+    <rect x="75.96000000000001" y="333.37" width="32.23" height="35.875" stroke="#172c51" fill="#9dc3e6" stroke-width="1.48" />
+    <rect x="108.22" y="333.37" width="32.23" height="35.875" stroke="#172c51" fill="#9dc3e6" stroke-width="1.48" />
+    <rect x="140.48000000000002" y="333.37" width="32.23" height="35.875" stroke="#172c51" fill="#9dc3e6" stroke-width="1.48" />
+    <rect x="172.47" y="333.37" width="32.23" height="35.875" stroke="#172c51" fill="#9dc3e6" stroke-width="1.48" />
+    <rect x="204.57" y="333.37" width="32.23" height="35.875" stroke="#172c51" fill="#9dc3e6" stroke-width="1.48" />
+    <rect x="236.82999999999998" y="333.37" width="32.23" height="35.875" stroke="#172c51" fill="#9dc3e6" stroke-width="1.48" />
+    <rect x="269.27" y="333.37" width="32.23" height="35.875" stroke="#172c51" fill="#9dc3e6" stroke-width="1.48" />
+    <rect x="43.69" y="369.245" width="32.23" height="35.875" stroke="#172c51" fill="#2d75b6" stroke-width="1.48" />
+    <rect x="75.96000000000001" y="369.245" width="32.23" height="35.875" stroke="#172c51" fill="#2d75b6" stroke-width="1.48" />
+    <rect x="108.22" y="369.245" width="32.23" height="35.875" stroke="#172c51" fill="#2d75b6" stroke-width="1.48" />
+    <rect x="140.48000000000002" y="369.245" width="32.23" height="35.875" stroke="#172c51" fill="#2d75b6" stroke-width="1.48" />
+    <rect x="172.47" y="369.245" width="32.23" height="35.875" stroke="#172c51" fill="#2d75b6" stroke-width="1.48" />
+    <rect x="204.57" y="369.245" width="32.23" height="35.875" stroke="#172c51" fill="#2d75b6" stroke-width="1.48" />
+    <rect x="236.82999999999998" y="369.245" width="32.23" height="35.875" stroke="#172c51" fill="#2d75b6" stroke-width="1.48" />
+    <rect x="269.27" y="369.245" width="32.23" height="35.875" stroke="#172c51" fill="#2d75b6" stroke-width="1.48" />
+    <rect x="272.52" y="384.08" width="6.505" height="6.65" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="279.025" y="384.08" width="6.505" height="6.65" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="285.53" y="384.08" width="6.505" height="6.65" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="292.03499999999997" y="384.08" width="6.505" height="6.65" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="41.33" y="115.08" width="133.89" height="149.27" stroke="#172c51" fill="none" stroke-width="1.48" stroke-dasharray="4.435 1.478" />
+    <rect x="169.9" y="115.08" width="133.89" height="149.27" stroke="#172c51" fill="none" stroke-width="1.48" stroke-dasharray="4.435 1.478" />
+    <path d="M301.83 261.62 q3.63 0 3.63 3.68 v64.68 q0 3.67 3.66 3.67 q-3.66 0 -3.66 3.68 v64 q0 3.68 -3.63 3.68" fill="none" stroke="#4471c4" stroke-width="1.48" />
+    <path d="M172.72 405.98 q0 3.86 -3.88 3.86 H111.81 q-3.9 0 -3.9 3.87 q0 -3.87 -3.9 -3.87 H47.59 q-3.9 0 -3.9 -3.86" fill="none" stroke="#4471c4" stroke-width="1.48" />
+  </g>
+  <g id="centroid-hypervectors">
+    <rect x="313.21" y="56.14" width="731.59" height="40.33" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="319.26" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="339.15749999999997" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="359.055" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="378.9525" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="398.85" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="418.7475" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="438.645" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="458.5425" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="505.14" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="525.0375" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="544.935" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="564.8325" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="584.73" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="604.6275" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="624.525" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="644.4225" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="691.23" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="711.1275" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="731.025" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="750.9225" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="770.82" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="790.7175" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="810.615" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="830.5125" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="878.04" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="897.9375" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="917.8349999999999" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="937.7325" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="957.63" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="977.5274999999999" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="997.425" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="1017.3225" y="63.95" width="19.8975" height="25.85" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="316.97" y="61.09" width="85.86" height="31.700000000000003" stroke="#172c51" fill="none" stroke-width="1.48" stroke-dasharray="4.435 1.478" />
+    <rect x="395.4" y="60.83" width="85.86" height="31.960000000000008" stroke="#172c51" fill="none" stroke-width="1.48" stroke-dasharray="4.435 1.478" />
+  </g>
+  <g id="distance-engine">
+    <rect x="315.41" y="101.1" width="377.48" height="185" stroke="#7b7b7b" fill="none" stroke-width="2.22" />
+    <rect x="320.31" y="109.74" width="219.27" height="167.8" stroke="#00af50" fill="none" stroke-width="2.22" />
+    <rect x="328.81" y="117.61" width="128.79" height="143.64" stroke="#6fac46" fill="none" stroke-width="1.48" />
+    <rect x="335.21" y="127" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="345.51" cy="137.78" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="341.769,141.330 349.251,134.230" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="341.769,134.230 349.251,141.330" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="367.40999999999997" y="127" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="377.71" cy="137.78" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="373.969,141.330 381.451,134.230" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="373.969,134.230 381.451,141.330" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="399.61" y="127" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="409.91" cy="137.78" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="406.169,141.330 413.651,134.230" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="406.169,134.230 413.651,141.330" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="431.81" y="127" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="442.11" cy="137.78" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="438.369,141.330 445.851,134.230" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="438.369,134.230 445.851,141.330" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="335.21" y="161.23" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="345.51" cy="171.88" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="341.769,175.430 349.251,168.330" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="341.769,168.330 349.251,175.430" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="367.40999999999997" y="161.23" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="377.71" cy="171.88" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="373.969,175.430 381.451,168.330" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="373.969,168.330 381.451,175.430" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="399.61" y="161.23" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="409.91" cy="171.88" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="406.169,175.430 413.651,168.330" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="406.169,168.330 413.651,175.430" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="431.81" y="161.23" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="442.11" cy="171.88" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="438.369,175.430 445.851,168.330" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="438.369,168.330 445.851,175.430" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="335.21" y="197.96" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="345.51" cy="208.38" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="341.769,211.930 349.251,204.830" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="341.769,204.830 349.251,211.930" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="367.40999999999997" y="197.96" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="377.71" cy="208.38" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="373.969,211.930 381.451,204.830" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="373.969,204.830 381.451,211.930" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="399.61" y="197.96" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="409.91" cy="208.38" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="406.169,211.930 413.651,204.830" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="406.169,204.830 413.651,211.930" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="431.81" y="197.96" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="442.11" cy="208.38" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="438.369,211.930 445.851,204.830" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="438.369,204.830 445.851,211.930" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="335.21" y="231.87" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="345.51" cy="242.52" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="341.769,246.070 349.251,238.970" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="341.769,238.970 349.251,246.070" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="367.40999999999997" y="231.87" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="377.71" cy="242.52" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="373.969,246.070 381.451,238.970" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="373.969,238.970 381.451,246.070" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="399.61" y="231.87" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="409.91" cy="242.52" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="406.169,246.070 413.651,238.970" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="406.169,238.970 413.651,246.070" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="431.81" y="231.87" width="20.33" height="20.62" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <ellipse cx="442.11" cy="242.52" rx="5.29" ry="5.02" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="438.369,246.070 445.851,238.970" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="438.369,238.970 445.851,246.070" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="472.19" y="117.18" width="23.47" height="35.87" stroke="#92d050" fill="none" stroke-width="1.48" />
+    <rect x="472.19" y="153.05" width="23.47" height="35.87" stroke="#92d050" fill="none" stroke-width="1.48" />
+    <rect x="472.19" y="188.92000000000002" width="23.47" height="35.87" stroke="#92d050" fill="none" stroke-width="1.48" />
+    <rect x="472.19" y="224.79" width="23.47" height="36.83" stroke="#92d050" fill="none" stroke-width="1.48" />
+    <ellipse cx="483.98" cy="137.28" rx="6.57" ry="6.57" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="477.410,137.280 490.550,137.280" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="483.980,130.710 483.980,143.850" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <ellipse cx="483.98" cy="171.76" rx="6.57" ry="6.57" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="477.410,171.760 490.550,171.760" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="483.980,165.190 483.980,178.330" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <ellipse cx="483.98" cy="207.86" rx="6.57" ry="6.57" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="477.410,207.860 490.550,207.860" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="483.980,201.290 483.980,214.430" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <ellipse cx="483.98" cy="242.79" rx="6.57" ry="6.57" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="477.410,242.790 490.550,242.790" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="483.980,236.220 483.980,249.360" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <rect x="510.38" y="117.78" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="510.38" y="153.655" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="510.38" y="189.53" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="510.38" y="225.405" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="565.98" y="118.12" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="565.98" y="153.995" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="565.98" y="189.87" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="565.98" y="225.745" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="614.84" y="118.12" width="22.25" height="35.875" stroke="#92d050" fill="none" stroke-width="1.48" />
+    <rect x="614.84" y="153.995" width="22.25" height="35.875" stroke="#92d050" fill="none" stroke-width="1.48" />
+    <rect x="614.84" y="189.87" width="22.25" height="35.875" stroke="#92d050" fill="none" stroke-width="1.48" />
+    <rect x="614.84" y="225.745" width="22.25" height="35.875" stroke="#92d050" fill="none" stroke-width="1.48" />
+    <rect x="663.75" y="118.12" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="663.75" y="153.995" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="663.75" y="189.87" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="663.75" y="225.745" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="663.75" y="261.62" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="663.75" y="297.495" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="663.75" y="333.37" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="663.75" y="369.245" width="22.25" height="35.875" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <polyline points="622.060,127.620 628.972,127.620" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="622.060,130.154 628.972,130.154" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="629.260,134.317 622.060,136.579 629.260,138.842" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="629.260,141.195 622.060,143.457 629.260,145.720" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="622.060,164.320 628.972,164.320" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="622.060,166.854 628.972,166.854" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="629.260,171.017 622.060,173.279 629.260,175.542" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="629.260,177.895 622.060,180.157 629.260,182.420" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="622.370,200.380 629.282,200.380" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="622.370,202.914 629.282,202.914" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="629.570,207.077 622.370,209.339 629.570,211.602" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="629.570,213.955 622.370,216.217 629.570,218.480" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="622.680,236.130 629.592,236.130" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="622.680,238.664 629.592,238.664" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="629.880,242.827 622.680,245.089 629.880,247.352" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="629.880,249.705 622.680,251.967 629.880,254.230" fill="none" stroke="#000000" stroke-width="1.48" />
+    <rect x="661.61" y="115.72" width="26.65" height="148.32" stroke="#172c51" fill="none" stroke-width="1.48" stroke-dasharray="4.435 1.478" />
+    <polyline points="301.530,190.000 328.810,190.000" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="457.410,188.900 472.170,188.900" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="495.980,189.230 510.740,189.230" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="538.980,189.880 566.260,189.880" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="588.260,189.880 615.540,189.880" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="663.840,189.880 636.560,189.880" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="359.180,89.800 359.180,118.130" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="438.570,90.140 438.570,105.130 425.780,105.130 425.780,118.130" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="626.250,261.620 626.250,273.960 676.010,273.960 676.010,261.730" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+  </g>
+  <g id="kmeans-initialization">
+    <rect x="720.42" y="100.77" width="246.85" height="179.68" stroke="#c55a11" fill="none" stroke-width="2.22" />
+    <rect x="732.25" y="192.69" width="20.4525" height="16.11" stroke="#c55a11" fill="none" stroke-width="1.48" />
+    <rect x="752.7025" y="192.69" width="20.4525" height="16.11" stroke="#c55a11" fill="none" stroke-width="1.48" />
+    <rect x="773.155" y="192.69" width="20.4525" height="16.11" stroke="#c55a11" fill="none" stroke-width="1.48" />
+    <rect x="793.6075" y="192.69" width="20.4525" height="16.11" stroke="#c55a11" fill="none" stroke-width="1.48" />
+    <rect x="834.9" y="192.69" width="20.45" height="16.11" stroke="#c55a11" fill="none" stroke-width="1.48" />
+    <polyline points="814.060,201.130 835.270,201.130" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <rect x="891.73" y="126.14" width="17.18" height="29.872000000000003" stroke="#92d050" fill="none" stroke-width="1.48" />
+    <rect x="891.73" y="156.012" width="17.18" height="29.872000000000003" stroke="#92d050" fill="none" stroke-width="1.48" />
+    <rect x="891.73" y="185.88400000000001" width="17.18" height="29.872000000000003" stroke="#92d050" fill="none" stroke-width="1.48" />
+    <rect x="891.73" y="215.75600000000003" width="17.18" height="29.872000000000003" stroke="#92d050" fill="none" stroke-width="1.48" />
+    <rect x="891.73" y="245.62800000000001" width="17.18" height="29.872000000000003" stroke="#92d050" fill="none" stroke-width="1.48" />
+    <polyline points="897.430,134.070 902.777,134.070" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="897.430,136.191 902.777,136.191" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="903.000,139.675 897.430,141.569 903.000,143.463" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="903.000,145.433 897.430,147.326 903.000,149.220" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="922.660,141.090 908.910,141.090" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="897.430,164.070 902.777,164.070" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="897.430,166.191 902.777,166.191" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="903.000,169.675 897.430,171.569 903.000,173.463" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="903.000,175.433 897.430,177.326 903.000,179.220" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="922.660,171.000 908.910,171.000" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="897.430,194.070 902.777,194.070" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="897.430,196.191 902.777,196.191" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="903.000,199.675 897.430,201.569 903.000,203.463" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="903.000,205.433 897.430,207.326 903.000,209.220" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="922.660,200.910 908.910,200.910" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="897.430,224.070 902.777,224.070" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="897.430,226.191 902.777,226.191" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="903.000,229.675 897.430,231.569 903.000,233.463" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="903.000,235.433 897.430,237.326 903.000,239.220" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="922.660,230.820 908.910,230.820" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="897.430,254.070 902.777,254.070" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="897.430,256.191 902.777,256.191" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="903.000,259.675 897.430,261.569 903.000,263.463" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="903.000,265.433 897.430,267.326 903.000,269.220" fill="none" stroke="#000000" stroke-width="1.48" />
+    <polyline points="922.660,260.730 908.910,260.730" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <rect x="922.66" y="126.14" width="17.18" height="29.872000000000003" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="922.66" y="156.012" width="17.18" height="29.872000000000003" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="922.66" y="185.88400000000001" width="17.18" height="29.872000000000003" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="922.66" y="215.75600000000003" width="17.18" height="29.872000000000003" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="922.66" y="245.62800000000001" width="17.18" height="29.872000000000003" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <text x="931.25" y="145.07" font-family="Liberation Sans" font-size="11.2" font-weight="bold" fill="#000000" text-anchor="middle">t</text>
+    <text x="931.25" y="174.98" font-family="Liberation Sans" font-size="11.2" font-weight="bold" fill="#000000" text-anchor="middle">o</text>
+    <text x="931.25" y="204.89" font-family="Liberation Sans" font-size="11.2" font-weight="bold" fill="#000000" text-anchor="middle">p</text>
+    <text x="931.25" y="234.8" font-family="Liberation Sans" font-size="11.2" font-weight="bold" fill="#000000" text-anchor="middle">-</text>
+    <text x="931.25" y="264.71" font-family="Liberation Sans" font-size="11.2" font-weight="bold" fill="#000000" text-anchor="middle">M</text>
+    <rect x="997.57" y="126.14" width="17.18" height="29.872000000000003" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="997.57" y="156.012" width="17.18" height="29.872000000000003" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="997.57" y="185.88400000000001" width="17.18" height="29.872000000000003" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="997.57" y="215.75600000000003" width="17.18" height="29.872000000000003" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="997.57" y="245.62800000000001" width="17.18" height="29.872000000000003" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <text x="1006.1600000000001" y="145.07" font-family="Liberation Sans" font-size="11.2" font-weight="bold" fill="#000000" text-anchor="middle">t</text>
+    <text x="1006.1600000000001" y="174.98" font-family="Liberation Sans" font-size="11.2" font-weight="bold" fill="#000000" text-anchor="middle">o</text>
+    <text x="1006.1600000000001" y="204.89" font-family="Liberation Sans" font-size="11.2" font-weight="bold" fill="#000000" text-anchor="middle">p</text>
+    <text x="1006.1600000000001" y="234.8" font-family="Liberation Sans" font-size="11.2" font-weight="bold" fill="#000000" text-anchor="middle">-</text>
+    <text x="1006.1600000000001" y="264.71" font-family="Liberation Sans" font-size="11.2" font-weight="bold" fill="#000000" text-anchor="middle">M</text>
+    <polyline points="877.690,200.670 877.690,170.880 891.730,170.880 891.730,141.090" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="877.690,200.670 877.690,185.835 891.730,185.835 891.730,171.000" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="877.690,200.670 877.690,230.610 891.730,230.610 891.730,260.550" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="877.690,200.670 877.690,229.750 892.040,229.750" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="845.130,192.690 845.130,106.600 931.250,106.600 931.250,126.140" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="854.920,201.130 877.350,201.130" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="946.570,139.360 946.570,265.180" fill="none" stroke="#538235" stroke-width="1.48" marker-end="url(#tip-shift)" />
+    <polyline points="968.010,201.030 997.570,201.030" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="688.250,189.880 710.340,189.880 710.340,200.670 732.250,200.670" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+  </g>
+  <g id="random-selection">
+    <rect x="75.96" y="60.91" width="193.13" height="31.03" stroke="#172c51" fill="none" stroke-width="1.48" rx="5.4" />
+    <polyline points="75.960,76.430 43.690,76.430" fill="none" stroke="#ff0000" stroke-width="1.48" marker-end="url(#tip-red)" />
+    <polyline points="1042.660,230.940 1014.750,230.940" fill="none" stroke="#ff0000" stroke-width="1.48" marker-end="url(#tip-red)" />
+    <polyline points="43.690,171.950 30.070,171.950 30.070,29.430 584.860,29.430 584.860,64.650" fill="none" stroke="#ff0000" stroke-width="1.48" marker-end="url(#tip-red)" />
+  </g>
+  <g id="lloyd-iteration">
+    <rect x="720.67" y="289.2" width="322.46" height="170.99" stroke="#be9000" fill="none" stroke-width="2.22" />
+    <rect x="732.91" y="307.58" width="20.4525" height="16.11" stroke="#c55a11" fill="none" stroke-width="1.48" />
+    <rect x="753.3625" y="307.58" width="20.4525" height="16.11" stroke="#c55a11" fill="none" stroke-width="1.48" />
+    <rect x="773.8149999999999" y="307.58" width="20.4525" height="16.11" stroke="#c55a11" fill="none" stroke-width="1.48" />
+    <rect x="794.2674999999999" y="307.58" width="20.4525" height="16.11" stroke="#c55a11" fill="none" stroke-width="1.48" />
+    <rect x="835.56" y="307.58" width="20.45" height="16.11" stroke="#c55a11" fill="none" stroke-width="1.48" />
+    <polyline points="814.720,316.020 835.930,316.020" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="714.600,200.700 714.600,315.950 732.910,315.950" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="856.350,315.950 875.150,315.950" fill="none" stroke="#7e5f00" stroke-width="1.48" marker-end="url(#tip-ochre)" />
+    <rect x="886.96" y="303.19" width="16.02" height="16.515" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="902.98" y="303.19" width="16.02" height="16.515" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="919.0" y="303.19" width="16.02" height="16.515" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="935.02" y="303.19" width="16.02" height="16.515" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="951.0400000000001" y="303.19" width="16.02" height="16.515" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="967.0600000000001" y="303.19" width="16.02" height="16.515" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="983.08" y="303.19" width="16.02" height="16.515" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="999.1" y="303.19" width="16.02" height="16.515" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="886.96" y="319.705" width="16.02" height="16.515" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="902.98" y="319.705" width="16.02" height="16.515" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="919.0" y="319.705" width="16.02" height="16.515" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="935.02" y="319.705" width="16.02" height="16.515" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="951.0400000000001" y="319.705" width="16.02" height="16.515" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="967.0600000000001" y="319.705" width="16.02" height="16.515" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="983.08" y="319.705" width="16.02" height="16.515" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="999.1" y="319.705" width="16.02" height="16.515" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="886.96" y="336.22" width="16.02" height="16.515" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="902.98" y="336.22" width="16.02" height="16.515" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="919.0" y="336.22" width="16.02" height="16.515" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="935.02" y="336.22" width="16.02" height="16.515" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="951.0400000000001" y="336.22" width="16.02" height="16.515" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="967.0600000000001" y="336.22" width="16.02" height="16.515" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="983.08" y="336.22" width="16.02" height="16.515" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="999.1" y="336.22" width="16.02" height="16.515" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="886.96" y="352.735" width="16.02" height="16.515" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="902.98" y="352.735" width="16.02" height="16.515" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="919.0" y="352.735" width="16.02" height="16.515" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="935.02" y="352.735" width="16.02" height="16.515" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="951.0400000000001" y="352.735" width="16.02" height="16.515" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="967.0600000000001" y="352.735" width="16.02" height="16.515" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="983.08" y="352.735" width="16.02" height="16.515" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="999.1" y="352.735" width="16.02" height="16.515" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="1020.72" y="303.19" width="16.03" height="16.515" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="1020.72" y="319.705" width="16.03" height="16.515" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="1020.72" y="336.22" width="16.03" height="16.515" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="1020.72" y="352.735" width="16.03" height="16.515" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="741.87" y="369.25" width="15.93625" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="757.80625" y="369.25" width="15.93625" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="773.7425" y="369.25" width="15.93625" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="789.67875" y="369.25" width="15.93625" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="805.615" y="369.25" width="15.93625" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="821.55125" y="369.25" width="15.93625" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="837.4875" y="369.25" width="15.93625" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="853.42375" y="369.25" width="15.93625" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="741.99" y="418.27" width="16.02125" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="758.01125" y="418.27" width="16.02125" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="774.0325" y="418.27" width="16.02125" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="790.05375" y="418.27" width="16.02125" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="806.075" y="418.27" width="16.02125" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="822.09625" y="418.27" width="16.02125" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="838.1175000000001" y="418.27" width="16.02125" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <rect x="854.13875" y="418.27" width="16.02125" height="16.51" stroke="#172c51" fill="none" stroke-width="1.48" />
+    <polyline points="43.690,216.320 30.070,216.320 30.070,426.870 741.990,426.870" fill="none" stroke="#7e5f00" stroke-width="1.48" marker-end="url(#tip-ochre)" />
+    <ellipse cx="805.82" cy="401.96" rx="4.72" ry="4.72" stroke="#172c51" stroke-width="1.48" fill="none" />
+    <polyline points="801.100,401.960 810.540,401.960" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="805.820,397.240 805.820,406.680" fill="none" stroke="#172c51" stroke-width="1.48" />
+    <polyline points="886.970,341.960 806.070,341.960 806.070,369.250" fill="none" stroke="#7e5f00" stroke-width="1.48" marker-end="url(#tip-ochre)" />
+    <polyline points="805.820,385.400 805.820,397.910" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="805.820,418.920 805.820,406.410" fill="none" stroke="#2e5496" stroke-width="1.48" marker-end="url(#tip-bus)" />
+    <polyline points="810.550,401.960 874.630,401.960 874.630,347.950 887.280,347.950" fill="none" stroke="#7e5f00" stroke-width="1.48" marker-end="url(#tip-ochre)" />
+    <rect x="918.07" y="401.98" width="10.2675" height="10.5925" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="928.3375000000001" y="401.98" width="10.2675" height="10.5925" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="938.605" y="401.98" width="10.2675" height="10.5925" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="948.8725000000001" y="401.98" width="10.2675" height="10.5925" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="959.1400000000001" y="401.98" width="10.2675" height="10.5925" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="969.4075" y="401.98" width="10.2675" height="10.5925" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="979.6750000000001" y="401.98" width="10.2675" height="10.5925" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="989.9425000000001" y="401.98" width="10.2675" height="10.5925" stroke="#172c51" fill="#dae2f3" stroke-width="1.48" />
+    <rect x="918.07" y="412.5725" width="10.2675" height="10.5925" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="928.3375000000001" y="412.5725" width="10.2675" height="10.5925" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="938.605" y="412.5725" width="10.2675" height="10.5925" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="948.8725000000001" y="412.5725" width="10.2675" height="10.5925" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="959.1400000000001" y="412.5725" width="10.2675" height="10.5925" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="969.4075" y="412.5725" width="10.2675" height="10.5925" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="979.6750000000001" y="412.5725" width="10.2675" height="10.5925" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="989.9425000000001" y="412.5725" width="10.2675" height="10.5925" stroke="#172c51" fill="#b4c6e7" stroke-width="1.48" />
+    <rect x="918.07" y="423.165" width="10.2675" height="10.5925" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="928.3375000000001" y="423.165" width="10.2675" height="10.5925" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="938.605" y="423.165" width="10.2675" height="10.5925" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="948.8725000000001" y="423.165" width="10.2675" height="10.5925" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="959.1400000000001" y="423.165" width="10.2675" height="10.5925" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="969.4075" y="423.165" width="10.2675" height="10.5925" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="979.6750000000001" y="423.165" width="10.2675" height="10.5925" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="989.9425000000001" y="423.165" width="10.2675" height="10.5925" stroke="#172c51" fill="#8faadc" stroke-width="1.48" />
+    <rect x="918.07" y="433.7575" width="10.2675" height="10.5925" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="928.3375000000001" y="433.7575" width="10.2675" height="10.5925" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="938.605" y="433.7575" width="10.2675" height="10.5925" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="948.8725000000001" y="433.7575" width="10.2675" height="10.5925" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="959.1400000000001" y="433.7575" width="10.2675" height="10.5925" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="969.4075" y="433.7575" width="10.2675" height="10.5925" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="979.6750000000001" y="433.7575" width="10.2675" height="10.5925" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="989.9425000000001" y="433.7575" width="10.2675" height="10.5925" stroke="#172c51" fill="#2e5496" stroke-width="1.48" />
+    <rect x="952.41" y="380.01" width="13.46" height="10.62" stroke="#6f2f9f" fill="none" stroke-width="1.48" rx="1.6" />
+    <polyline points="956.150,387.820 959.140,387.820 959.140,382.620 962.140,382.620" fill="none" stroke="#6f2f9f" stroke-width="1.48" />
+    <polyline points="959.170,369.560 959.170,380.010" fill="none" stroke="#6f2f9f" stroke-width="1.48" marker-end="url(#tip-purple)" />
+    <polyline points="959.180,390.730 959.180,402.070" fill="none" stroke="#6f2f9f" stroke-width="1.48" marker-end="url(#tip-purple)" />
+    <polyline points="1028.750,369.250 1028.750,385.320 965.870,385.320" fill="none" stroke="#6f2f9f" stroke-width="1.48" marker-end="url(#tip-purple)" />
+    <polyline points="1000.210,422.920 1052.170,422.920 1052.170,70.760 1044.800,70.760" fill="none" stroke="#6f2f9f" stroke-width="1.48" marker-end="url(#tip-purple)" />
+  </g>
+  <g id="component-labels">
+    <text x="107.96" y="111.36" font-family="Liberation Sans" font-size="13.34" font-weight="bold" fill="#000000">Current Class HVs</text>
+    <text x="634.12" y="51.49" font-family="Liberation Sans" font-size="13.31" font-weight="bold" fill="#000000">Centroid HVs (Merged Class HVs</text>
+    <text x="858.59" y="51.49" font-family="Liberation Sans" font-size="13.31" font-weight="bold" fill="#000000">)</text>
+    <text x="333.93" y="274.76" font-family="Liberation Sans" font-size="13.31" font-weight="bold" fill="#000000">Bitwise XOR Array</text>
+    <text x="465.28" y="274.64" font-family="Liberation Sans" font-size="13.31" font-weight="bold" fill="#000000">Adder</text>
+    <text x="509.17" y="274.79" font-family="Liberation Sans" font-size="12.6" font-weight="bold" fill="#000000">LDB</text>
+    <text x="563.54" y="276.06" font-family="Liberation Sans" font-size="13.34" font-weight="bold" fill="#000000">LDB</text>
+    <text x="616.84" y="113.77" font-family="Liberation Sans" font-size="13.31" font-weight="bold" fill="#000000">MC</text>
+    <text x="661.4" y="113.69" font-family="Liberation Sans" font-size="11.89" font-weight="bold" fill="#000000">GDB</text>
+    <text x="757.49" y="189.88" font-family="Liberation Sans" font-size="13.31" font-weight="bold" fill="#000000">FIFO</text>
+    <text x="890.2" y="120.58" font-family="Liberation Sans" font-size="13.31" font-weight="bold" fill="#000000">MC</text>
+    <text x="786.17" y="155.64" font-family="Liberation Sans" font-size="13.31" font-weight="bold" fill="#000000">Insertion</text>
+    <text x="724.99" y="275.6" font-family="Liberation Sans" font-size="14.76" font-weight="bold" fill="#000000">kMeans++ Initialization</text>
+    <text x="758.95" y="303.92" font-family="Liberation Sans" font-size="13.31" font-weight="bold" fill="#000000">FIFO</text>
+    <text x="896.3" y="301.68" font-family="Liberation Sans" font-size="12.6" font-weight="bold" fill="#000000">Next Centroid Acc</text>
+    <text x="1017.58" y="301.73" font-family="Liberation Sans" font-size="12.6" font-weight="bold" fill="#000000">Cnt</text>
+    <text x="742.2" y="365.02" font-family="Liberation Sans" font-size="13.31" font-weight="bold" fill="#000000">Class HV</text>
+    <text x="741.21" y="415.24" font-family="Liberation Sans" font-size="13.34" font-weight="bold" fill="#000000">Centroid</text>
+    <text x="904.61" y="457.71" font-family="Liberation Sans" font-size="13.31" font-weight="bold" fill="#000000">Next Centroid HV</text>
+    <text x="725.34" y="455.58" font-family="Liberation Sans" font-size="14.73" font-weight="bold" fill="#000000">Lloyd Iteration</text>
+    <text x="315.18" y="302.62" font-family="Liberation Sans" font-size="12.63" font-weight="bold" fill="#000000">LDB/GDB = Local/Global Distance Buffer, MC = Min Comp</text>
+    <text x="247.52" y="453.91" font-family="Liberation Sans" font-size="20.76" font-weight="bold" fill="#000000">Cluster Merge Unit</text>
+    <text x="0" y="0" font-family="Liberation Sans" font-size="13.3" font-weight="bold" fill="#000000" transform="translate(142.84 81.1) scale(.879 1)">LFSR RNG</text>
+    <text x="960.88" y="220.17" font-family="Liberation Sans" font-size="12.6" font-weight="bold" fill="#000000" transform="rotate(-90 960.88 220.17)">SHIFT</text>
+    <text x="228.42" y="111.36" font-family="Liberation Serif" font-size="13.31" font-weight="bold" fill="#000000" font-style="italic">C</text>
+    <text x="846.34" y="51.49" font-family="Liberation Serif" font-size="13.31" font-weight="bold" fill="#000000" font-style="italic">C′</text>
+    <text x="310.68" y="337.63" font-family="Liberation Serif" font-size="13.31" font-weight="bold" fill="#000000" font-style="italic">p</text>
+    <text x="99.97" y="419.99" font-family="Liberation Serif" font-size="13.31" font-weight="bold" fill="#000000" font-style="italic">p</text>
+    <text x="319.02" y="340.29" font-family="Liberation Serif" font-size="9.76" font-weight="bold" fill="#000000" font-style="italic">k</text>
+    <text x="108.31" y="422.65" font-family="Liberation Serif" font-size="9.76" font-weight="bold" fill="#000000" font-style="italic">w</text>
+    <text x="749.65" y="221.36" font-family="Liberation Serif" font-size="12.6" font-weight="normal" fill="#000000">(dist, idx)</text>
+    <text x="731.65" y="335.11" font-family="Liberation Serif" font-size="12.6" font-weight="normal" fill="#000000">(dist, idx, center)</text>
+    <text x="838.46" y="199.81" font-family="Liberation Serif" font-size="5.85" font-weight="normal" fill="#000000">dist,</text>
+    <text x="840.77" y="206.91" font-family="Liberation Serif" font-size="5.85" font-weight="normal" fill="#000000">idx</text>
+    <text x="841.1" y="312.4" font-family="Liberation Serif" font-size="4.44" font-weight="normal" fill="#000000">dist,</text>
+    <text x="841.63" y="317.73" font-family="Liberation Serif" font-size="4.44" font-weight="normal" fill="#000000">idx,</text>
+    <text x="839.32" y="322.87" font-family="Liberation Serif" font-size="4.44" font-weight="normal" fill="#000000">center</text>
+  </g>
+  <g id="numbered-dataflow">
+    <circle cx="549.47" cy="276.68" r="6.99" fill="#00af50" />
+    <text x="549.47" y="279.97" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">1</text>
+    <circle cx="339.42" cy="315.43" r="6.99" fill="#00af50" />
+    <text x="339.42" y="318.72" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">1</text>
+    <circle cx="702.72" cy="285.82" r="6.99" fill="#7b7b7b" />
+    <text x="702.72" y="289.11" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">2</text>
+    <circle cx="339.42" cy="339.28" r="6.99" fill="#7b7b7b" />
+    <text x="339.42" y="342.57" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">2</text>
+    <circle cx="977.53" cy="280.23" r="6.99" fill="#c55a11" />
+    <text x="977.53" y="283.52000000000004" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">3</text>
+    <circle cx="339.42" cy="365.33" r="6.99" fill="#c55a11" />
+    <text x="339.42" y="368.62" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">3</text>
+    <circle cx="63.52" cy="65.61" r="6.99" fill="#ff0000" />
+    <text x="63.52" y="68.9" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">4</text>
+    <circle cx="339.3" cy="387.76" r="6.99" fill="#ff0000" />
+    <text x="339.3" y="391.05" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">4</text>
+    <circle cx="1031.79" cy="220.18" r="6.99" fill="#ff0000" />
+    <text x="1031.79" y="223.47" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">5</text>
+    <circle cx="339.3" cy="402.58" r="6.99" fill="#ff0000" />
+    <text x="339.3" y="405.87" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">5</text>
+    <circle cx="575.68" cy="39.45" r="6.99" fill="#ff0000" />
+    <text x="575.68" y="42.74" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">6</text>
+    <circle cx="339.3" cy="417.59" r="6.99" fill="#ff0000" />
+    <text x="339.3" y="420.88" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">6</text>
+    <circle cx="866.45" cy="327.56" r="6.99" fill="#7e5f00" />
+    <text x="866.45" y="330.85" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">7</text>
+    <circle cx="537.26" cy="330.91" r="6.99" fill="#7e5f00" />
+    <text x="537.26" y="334.20000000000005" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">7</text>
+    <circle cx="220.7" cy="417.23" r="6.99" fill="#7e5f00" />
+    <text x="220.7" y="420.52000000000004" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">8</text>
+    <circle cx="537.38" cy="346" r="6.99" fill="#7e5f00" />
+    <text x="537.38" y="349.29" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">8</text>
+    <circle cx="864.44" cy="351.93" r="6.99" fill="#7e5f00" />
+    <text x="864.44" y="355.22" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">9</text>
+    <circle cx="537.17" cy="361.71" r="6.99" fill="#7e5f00" />
+    <text x="537.17" y="365.0" font-family="Liberation Sans" font-size="9.4" font-weight="normal" fill="#ffffff" text-anchor="middle">9</text>
+    <circle cx="941.9" cy="385.1" r="6.25" fill="#6f2f9f" />
+    <text x="941.9" y="387.725" font-family="Liberation Sans" font-size="7.5" font-weight="normal" fill="#ffffff" text-anchor="middle">10</text>
+    <circle cx="538.37" cy="392.02" r="7.29" fill="#6f2f9f" />
+    <text x="538.37" y="395.0818" font-family="Liberation Sans" font-size="8.748" font-weight="normal" fill="#ffffff" text-anchor="middle">10</text>
+    <path d="M346.94 387.63 q3.1 0 3.1 2.8 v10 q0 2.8 3.05 2.8 q-3.05 0 -3.05 2.8 v10 q0 2.8 -3.1 2.8" fill="none" stroke="#ff0000" stroke-width="1.48" />
+    <path d="M546.53 330.35 q3.1 0 3.1 2.8 v10 q0 2.8 3.05 2.8 q-3.05 0 -3.05 2.8 v10 q0 2.8 -3.1 2.8" fill="none" stroke="#7e5f00" stroke-width="1.48" />
+    <text x="349.54" y="318.69" font-family="Liberation Sans" font-size="10.29" font-weight="bold" fill="#00af50">
+      <tspan x="349.54">Distance </tspan>
+      <tspan x="395.52">to centroid </tspan>
+      <tspan x="452.12">for </tspan>
+    </text>
+    <text x="349.85" y="336.74" font-family="Liberation Sans" font-size="10.29" font-weight="bold" fill="#7b7b7b">
+      <tspan x="349.85">Compute </tspan>
+      <tspan x="397.57">min </tspan>
+      <tspan x="419.04">dist </tspan>
+      <tspan x="440.33">to </tspan>
+      <tspan x="453.11">all </tspan>
+      <tspan x="467.83">centroids </tspan>
+    </text>
+    <text x="349.85" y="349.2" font-family="Liberation Sans" font-size="10.29" font-weight="bold" fill="#7b7b7b">
+      <tspan x="349.85">for </tspan>
+      <tspan x="381.07">class </tspan>
+      <tspan x="409.99">HVs (Lloyd </tspan>
+      <tspan x="466.95">Iteration) </tspan>
+    </text>
+    <text x="349.29" y="363.85" font-family="Liberation Sans" font-size="10.29" font-weight="bold" fill="#c55a11">
+      <tspan x="349.29">Compute </tspan>
+      <tspan x="397.01">current </tspan>
+      <tspan x="435.54">min </tspan>
+      <tspan x="457.01">dist </tspan>
+      <tspan x="478.48">of </tspan>
+      <tspan x="491.25">all </tspan>
+    </text>
+    <text x="349.29" y="376.27" font-family="Liberation Sans" font-size="10.29" font-weight="bold" fill="#c55a11">
+      <tspan x="349.29">class </tspan>
+      <tspan x="378.03">HVs, top-M </tspan>
+      <tspan x="435.19">sort </tspan>
+      <tspan x="457.72">(Initialization) </tspan>
+    </text>
+    <text x="355.81" y="400.19" font-family="Liberation Sans" font-size="10.29" font-weight="bold" fill="#ff0000">
+      <tspan x="355.81">LFSR </tspan>
+      <tspan x="385.66">gen RNG to </tspan>
+      <tspan x="445.45">select </tspan>
+      <tspan x="477.74">next </tspan>
+      <tspan x="502.05">init </tspan>
+    </text>
+    <text x="355.81" y="412.61" font-family="Liberation Sans" font-size="10.29" font-weight="bold" fill="#ff0000">
+      <tspan x="355.81">centroid </tspan>
+      <tspan x="399.67">via </tspan>
+      <tspan x="417.06">top-M </tspan>
+      <tspan x="448.29">sampling </tspan>
+    </text>
+    <text x="555.98" y="336.43" font-family="Liberation Sans" font-size="10.29" font-weight="bold" fill="#7e5f00">
+      <tspan x="555.98">Class </tspan>
+      <tspan x="586.5">HV assigned </tspan>
+    </text>
+    <text x="555.98" y="348.85" font-family="Liberation Sans" font-size="10.29" font-weight="bold" fill="#7e5f00">
+      <tspan x="555.98">to </tspan>
+      <tspan x="568.76">its </tspan>
+      <tspan x="583.84">cluster </tspan>
+      <tspan x="620.95">is acc </tspan>
+    </text>
+    <text x="555.98" y="361.27" font-family="Liberation Sans" font-size="10.29" font-weight="bold" fill="#7e5f00">
+      <tspan x="555.98">to </tspan>
+      <tspan x="568.76">update </tspan>
+      <tspan x="605.51">centroid </tspan>
+    </text>
+    <text x="552.46" y="383.4" font-family="Liberation Sans" font-size="10.29" font-weight="bold" fill="#6f2f9f">
+      <tspan x="552.46">Binarize </tspan>
+      <tspan x="595.75">centroids </tspan>
+    </text>
+    <text x="552.46" y="395.83" font-family="Liberation Sans" font-size="10.29" font-weight="bold" fill="#6f2f9f">
+      <tspan x="552.46">after </tspan>
+      <tspan x="578.01">all </tspan>
+      <tspan x="592.56">class </tspan>
+      <tspan x="621.48">HVs </tspan>
+    </text>
+    <text x="552.46" y="408.28" font-family="Liberation Sans" font-size="10.29" font-weight="bold" fill="#6f2f9f">
+      <tspan x="552.46">clustered, </tspan>
+      <tspan x="604.45">repeat </tspan>
+    </text>
+    <text x="468.97" y="318.69" font-family="Liberation Serif" font-size="10.29" font-weight="bold" fill="#00af50" font-style="italic">p</text>
+    <text x="475.36" y="320.85" font-family="Liberation Serif" font-size="7.63" font-weight="bold" fill="#00af50" font-style="italic">k</text>
+    <text x="366.7" y="349.2" font-family="Liberation Serif" font-size="10.29" font-weight="bold" fill="#7b7b7b" font-style="italic">p</text>
+    <text x="373.09" y="351.36" font-family="Liberation Serif" font-size="7.63" font-weight="bold" fill="#7b7b7b" font-style="italic">k</text>
+  </g>
+</svg>

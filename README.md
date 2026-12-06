@@ -2,26 +2,26 @@
 
 A reusable **Agent Skill** (compatible with **Codex CLI**, **Antigravity**, and **Claude Code**) for designing and generating **publication-grade academic paper vector figures (SVG)** in Python.
 
-Backed by **101 verified 1:1 vector SVG exemplars** replicated from **17 top-venue FPGA / Computer Architecture papers (ACM FPGA, IEEE FCCM, FPL 2026)** — every exemplar includes parameterized Python source (`draw.py`), editable vector output (`replica.svg`), preview (`replica.png`), verification metrics (`metrics.json`), and a **Text-to-Figure design card** (`design_case.md`) mapping the original paper prose to visual design choices.
+Backed by **246 verified 1:1 vector SVG exemplars** replicated from **35 top-venue FPGA / Computer Architecture papers (ACM FPGA, IEEE FCCM, FPL 2026)** — every exemplar includes parameterized Python source (`draw.py`), editable vector output (`replica.svg`), preview (`replica.png`), verification metrics (`metrics.json`), and a **Text-to-Figure design card** (`design_case.md`) mapping the original paper prose to visual design choices.
 
 ## Benchmark Summary
-- **Exemplars**: 101 verified 1:1 templates across 9 visual archetypes
-- **Mean `ink_iou`**: **0.9545** (Median: **0.9594**)
-- **Mean `MAE`**: **2.96** (Median: **2.66**)
+- **Exemplars**: 246 verified 1:1 templates across 9 visual archetypes (35 papers)
+- **Mean `ink_iou`**: **0.9527** (Median: **0.9587**)
+- **Mean `MAE`**: **2.68** (Median: **2.42**)
 - **100% Pure Parametric Vector SVG**: Clean `<g id="...">` groups, editable text, zero raster tracing — opens directly in Inkscape, Adobe Illustrator, or Figma.
 
 ## Archetype Breakdown
 
 | Visual Archetype | Count |
 | :--- | ---: |
-| Hardware Microarchitecture & Datapath | 25 |
-| Evaluation Chart (Line / Bar / Speedup) | 25 |
-| Compiler / System Pipeline & Workflow | 17 |
-| Bit-Level / Quantization / Encoding Diagram | 12 |
-| Pareto / Roofline / Scatter Plot | 8 |
-| Physical Packaging / Floorplan / Board | 6 |
-| System Architecture & Teaser Overview | 6 |
-| Heatmap & Coverage Matrix | 1 |
+| Evaluation Chart (Line / Bar / Speedup) | 79 |
+| Hardware Microarchitecture & Datapath | 53 |
+| Compiler / System Pipeline & Workflow | 45 |
+| Bit-Level / Quantization / Encoding Diagram | 23 |
+| Pareto / Roofline / Scatter Plot | 20 |
+| System Architecture & Teaser Overview | 15 |
+| Physical Packaging / Floorplan / Board | 7 |
+| Heatmap & Coverage Matrix | 3 |
 | Radar & Multi-Dimensional Comparison | 1 |
 
 Browse the full indexed catalog in [references/CATALOG.md](references/CATALOG.md).

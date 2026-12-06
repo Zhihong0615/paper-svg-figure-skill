@@ -1,0 +1,1287 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2043" height="866" viewBox="0 0 2043 866">
+  <title>HACE reconstruction of a control-dataflow graph</title>
+  <rect width="2043" height="866" fill="#FFFFFF" />
+  <g transform="translate(0 0)">
+    <g id="ast">
+      <text x="202.72" y="600" font-family="DejaVu Sans" font-size="17.357" fill="#000000">always</text>
+      <polyline points="270.04,622.8 272.59,613.26" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="270.04,622.8 260.49,620.24" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="180.93" y="838" font-family="DejaVu Sans" font-size="22.09" fill="#000000">a) AST</text>
+      <rect x="197.21" y="579.75" width="70.55" height="28.71" rx="14.355" stroke="#000000" fill="none" stroke-width="2.259" />
+      <polyline points="270.04,622.8 260.95,607.07" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="264.82" y="640" font-family="DejaVu Sans" font-size="17.357" fill="#000000">@(posedge)</text>
+      <rect x="262.48" y="622.82" width="111.1" height="24.74" rx="12.37" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="316.53,666.56 323.52,659.57" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="316.53,666.56 309.55,659.57" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="316.53,666.56 316.53,648.39" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="303.14" y="688" font-family="DejaVu Sans" font-size="17.357" fill="#000000">clk</text>
+      <rect x="298.95" y="667.69" width="32.96" height="29.4" rx="14.7" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="195.24,622.8 192.68,613.26" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="195.24,622.8 204.78,620.24" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="195.24,622.8 204.32,607.07" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="182.74" y="642" font-family="DejaVu Sans" font-size="17.357" fill="#000000">if</text>
+      <ellipse cx="189.31" cy="636.72" rx="14.365" ry="14.705" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="157.3,637.39 164.28,630.4" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="157.3,637.39 164.28,644.38" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="157.3,637.39 175.46,637.39" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="125.29" y="643" font-family="DejaVu Sans" font-size="17.357" fill="#000000">==</text>
+      <rect x="122.0" y="622.29" width="34.89" height="29.41" rx="14.705" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="109.82,656.11 109.82,646.23" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="109.82,656.11 119.7,656.11" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="109.82,656.11 122.66,643.26" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="29.98" y="672" font-family="DejaVu Sans" font-size="17.357" fill="#000000">currState</text>
+      <rect x="28.46" y="651.63" width="84.17" height="29.4" rx="14.7" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="140.02,669.95 133.03,662.96" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="140.02,669.95 147.0,662.96" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="140.02,669.95 140.02,651.79" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="128.85" y="692" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S4</text>
+      <ellipse cx="139.6" cy="686.16" rx="14.365" ry="14.705" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="189.78,670.07 189.78,651.91" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="189.78,670.07 182.79,663.08" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="189.78,670.07 196.77,663.08" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="174.25" y="692" font-family="DejaVu Sans" font-size="17.357" fill="#000000">&lt;=</text>
+      <rect x="171.48" y="671.62" width="34.48" height="29.32" rx="14.66" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="166.66,712.97 175.74,697.24" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="166.66,712.97 164.1,703.43" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="166.66,712.97 176.2,710.42" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="132.91" y="732" font-family="DejaVu Sans" font-size="17.357" fill="#000000">var1</text>
+      <rect x="129.9" y="712.03" width="44.79" height="29.41" rx="14.705" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="210.0,714.23 200.91,698.51" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="210.0,714.23 212.55,704.69" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="210.0,714.23 200.45,711.68" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="196.35" y="60" font-family="DejaVu Sans" font-size="17.357" fill="#000000">always</text>
+      <polyline points="263.67,83.44 266.22,73.9" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="263.67,83.44 254.12,80.88" stroke="#000000" fill="none" stroke-width="2.236" />
+      <rect x="190.84" y="40.39" width="70.55" height="28.71" rx="14.355" stroke="#000000" fill="none" stroke-width="2.259" />
+      <polyline points="263.67,83.44 254.58,67.71" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="258.45" y="101" font-family="DejaVu Sans" font-size="17.357" fill="#000000">@(posedge)</text>
+      <rect x="256.11" y="83.46" width="111.11" height="24.74" rx="12.37" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="310.16,127.2 317.15,120.21" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="310.16,127.2 303.18,120.21" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="310.16,127.2 310.16,109.03" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="296.77" y="149" font-family="DejaVu Sans" font-size="17.357" fill="#000000">clk</text>
+      <rect x="292.58" y="128.33" width="32.96" height="29.4" rx="14.7" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="188.87,83.44 186.31,73.9" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="188.87,83.44 198.41,80.88" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="188.87,83.44 197.95,67.71" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="176.37" y="103" font-family="DejaVu Sans" font-size="17.357" fill="#000000">if</text>
+      <ellipse cx="182.94" cy="97.36" rx="14.365" ry="14.7" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="150.93,98.03 157.91,91.05" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="150.93,98.03 157.91,105.02" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="150.93,98.03 169.09,98.03" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="118.92" y="103" font-family="DejaVu Sans" font-size="17.357" fill="#000000">==</text>
+      <rect x="115.63" y="82.93" width="34.89" height="29.41" rx="14.705" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="103.45,116.75 103.45,106.87" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="103.45,116.75 113.33,116.75" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="103.45,116.75 116.29,103.9" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="23.61" y="133" font-family="DejaVu Sans" font-size="17.357" fill="#000000">currState</text>
+      <rect x="22.09" y="112.27" width="84.17" height="29.41" rx="14.705" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="133.65,130.59 126.66,123.6" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="133.65,130.59 140.63,123.6" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="133.65,130.59 133.65,112.43" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="122.48" y="152" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S1</text>
+      <ellipse cx="133.23" cy="146.8" rx="14.365" ry="14.705" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="183.41,130.71 183.41,112.55" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="183.41,130.71 176.42,123.73" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="183.41,130.71 190.4,123.73" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="167.88" y="153" font-family="DejaVu Sans" font-size="17.357" fill="#000000">&lt;=</text>
+      <rect x="165.11" y="132.26" width="34.48" height="29.32" rx="14.66" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="160.29,173.62 169.37,157.89" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="160.29,173.62 157.73,164.07" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="160.29,173.62 169.83,171.06" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="126.54" y="193" font-family="DejaVu Sans" font-size="17.357" fill="#000000">var2</text>
+      <rect x="123.53" y="172.67" width="44.79" height="29.41" rx="14.705" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="203.63,174.88 194.54,159.15" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="203.63,174.88 206.18,165.33" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="203.63,174.88 194.08,172.32" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="201.34" y="195" font-family="DejaVu Sans" font-size="17.357" fill="#000000">+</text>
+      <ellipse cx="208.59" cy="189.46" rx="14.365" ry="14.705" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="190.17,217.03 199.25,201.3" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="190.17,217.03 187.61,207.49" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="190.17,217.03 199.71,214.47" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="156.42" y="236" font-family="DejaVu Sans" font-size="17.357" fill="#000000">var1</text>
+      <rect x="153.41" y="216.09" width="44.78" height="29.4" rx="14.7" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="226.54,218.02 217.45,202.29" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="226.54,218.02 229.09,208.48" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="226.54,218.02 216.99,215.47" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="225.86" y="238" font-family="DejaVu Sans" font-size="17.357" fill="#000000">1</text>
+      <ellipse cx="231.5" cy="232.61" rx="14.365" ry="14.705" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="197.32" y="346" font-family="DejaVu Sans" font-size="17.357" fill="#000000">always</text>
+      <polyline points="264.63,369.33 267.19,359.78" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="264.63,369.33 255.09,366.77" stroke="#000000" fill="none" stroke-width="2.236" />
+      <rect x="191.8" y="326.28" width="70.55" height="28.71" rx="14.355" stroke="#000000" fill="none" stroke-width="2.259" />
+      <polyline points="264.63,369.33 255.55,353.6" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="259.42" y="387" font-family="DejaVu Sans" font-size="17.357" fill="#000000">@(posedge)</text>
+      <rect x="257.07" y="369.35" width="111.11" height="24.74" rx="12.37" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="311.13,413.08 318.12,406.1" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="311.13,413.08 304.14,406.1" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="311.13,413.08 311.13,394.92" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="297.73" y="435" font-family="DejaVu Sans" font-size="17.357" fill="#000000">clk</text>
+      <rect x="293.54" y="414.22" width="32.97" height="29.4" rx="14.7" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="189.84,369.33 187.28,359.78" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="189.84,369.33 199.38,366.77" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="189.84,369.33 198.92,353.6" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="177.34" y="389" font-family="DejaVu Sans" font-size="17.357" fill="#000000">if</text>
+      <ellipse cx="183.9" cy="383.25" rx="14.365" ry="14.7" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="151.9,383.92 158.88,376.93" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="151.9,383.92 158.88,390.9" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="151.9,383.92 170.06,383.92" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="119.89" y="389" font-family="DejaVu Sans" font-size="17.357" fill="#000000">==</text>
+      <rect x="116.6" y="368.82" width="34.89" height="29.41" rx="14.705" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="104.41,402.64 104.41,392.76" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="104.41,402.64 114.29,402.64" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="104.41,402.64 117.26,389.79" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="24.58" y="418" font-family="DejaVu Sans" font-size="17.357" fill="#000000">currState</text>
+      <rect x="23.05" y="398.16" width="84.17" height="29.4" rx="14.7" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="134.61,416.48 127.63,409.49" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="134.61,416.48 141.6,409.49" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="134.61,416.48 134.61,398.31" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="123.44" y="438" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S0</text>
+      <ellipse cx="134.19" cy="432.68" rx="14.365" ry="14.705" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="184.37,416.6 184.37,398.44" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="184.37,416.6 177.39,409.61" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="184.37,416.6 191.36,409.61" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="168.85" y="438" font-family="DejaVu Sans" font-size="17.357" fill="#000000">&lt;=</text>
+      <rect x="166.07" y="418.14" width="34.48" height="29.33" rx="14.665" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="161.25,459.5 170.34,443.78" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="161.25,459.5 158.7,449.96" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="161.25,459.5 170.8,456.95" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="127.51" y="478" font-family="DejaVu Sans" font-size="17.357" fill="#000000">var1</text>
+      <rect x="124.5" y="458.56" width="44.78" height="29.41" rx="14.705" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="204.59,460.77 195.51,445.03" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="204.59,460.77 207.15,451.22" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="204.59,460.77 195.05,458.21" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="203.91" y="481" font-family="DejaVu Sans" font-size="17.357" fill="#000000">0</text>
+      <ellipse cx="209.55" cy="475.35" rx="14.36" ry="14.705" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="206.07" y="732" font-family="DejaVu Sans" font-size="17.357" fill="#000000">var2</text>
+      <rect x="203.06" y="712.03" width="44.78" height="29.41" rx="14.705" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="88.19" y="49" font-family="DejaVu Sans" font-size="18.935" fill="#000000">T1</text>
+      <text x="85.8" y="335" font-family="DejaVu Sans" font-size="18.935" fill="#000000">T2</text>
+      <text x="85.88" y="594" font-family="DejaVu Sans" font-size="18.935" fill="#000000">T3</text>
+    </g>
+    <g id="assignment-graph">
+      <polyline points="525.66,551.2 465.32,551.2" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="473.97,248.79 430.66,248.79 430.66,123.58 506.17,123.58" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="914.45,99.39 914.45,117.02" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="914.45,117.02 921.44,110.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="914.45,117.02 907.47,110.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="930.75,159.79 930.75,194.54" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="930.75,194.54 937.73,187.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="930.75,194.54 923.76,187.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="930.3" cy="215.07" rx="17.775" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="923.61" y="221" font-family="DejaVu Sans" font-size="17.357" fill="#000000">&lt;</text>
+      <polyline points="950.27,215.4 957.26,222.39" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="950.27,215.4 957.26,208.42" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="950.27,215.4 965.08,215.4" stroke="#000000" fill="none" stroke-width="3.355" />
+      <ellipse cx="876.46" cy="251.9" rx="17.78" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="869.77" y="258" font-family="DejaVu Sans" font-size="17.357" fill="#000000">+</text>
+      <polyline points="856.62,252.23 849.64,259.22" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="856.62,252.23 849.64,245.25" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="876.72,271.18 876.72,305.92" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="876.72,305.92 883.71,298.94" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="876.72,305.92 869.74,298.94" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="930.58,174.48 1002.79,174.48 1002.79,303.03 931.15,303.03 931.15,320.25" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="931.15,320.25 938.13,313.27" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="931.15,320.25 924.16,313.27" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="930.71" cy="339.29" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="924.01" y="345" font-family="DejaVu Sans" font-size="17.357" fill="#000000">+</text>
+      <polyline points="950.46,339.63 957.44,346.61" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="950.46,339.63 957.44,332.64" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="931.15,431.3 931.15,448.1" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="931.56,515.75 938.55,508.76" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="931.56,515.75 924.58,508.76" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="930.71" cy="536.2" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="926.56" y="545" font-family="DejaVu Sans" font-size="17.357" fill="#000000">*</text>
+      <polyline points="950.43,536.54 957.42,543.52" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="950.43,536.54 957.42,529.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="950.43,536.54 976.54,536.54" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="950.02,117.02 957.0,110.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="950.02,117.02 943.03,110.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="950.02,115.99 950.02,85.91 1020.91,85.91 1020.91,446.43 932.6,446.43" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="930.75,234.49 930.75,258.15" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="930.75,258.15 937.73,251.16" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="930.75,258.15 923.76,251.16" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="950.57,412.38 984.11,412.38 984.11,404.93" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="950.57,412.38 957.55,419.37" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="950.57,412.38 957.55,405.4" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="931.15,358.73 931.15,393.47" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="931.15,393.47 938.13,386.49" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="931.15,393.47 924.16,386.49" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="930.71" cy="412.51" rx="17.775" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="924.01" y="418" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <polyline points="854.72,326.01 847.73,332.99" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="854.72,326.01 847.73,319.02" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <ellipse cx="876.53" cy="325.9" rx="17.78" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="869.84" y="332" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="856.27" y="761" font-family="DejaVu Sans" font-size="17.357" fill="#000000">OutAddressA</text>
+      <polyline points="749.93,257.85 749.93,272.87" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="749.93,272.87 756.92,265.88" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="749.93,272.87 742.94,265.88" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="728.45,292.72 721.47,299.7" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="728.45,292.72 721.47,285.73" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <ellipse cx="749.74" cy="292.85" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="743.04" y="298" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="710.47" y="349" font-family="DejaVu Sans" font-size="17.357" fill="#000000">WriteEnA</text>
+      <polyline points="749.93,391.08 749.93,406.1" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="749.93,406.1 756.92,399.11" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="749.93,406.1 742.94,399.11" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="716.06,176.77 693.96,176.77 693.96,425.93 727.83,425.93" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="729.39,425.95 722.41,432.93" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="729.39,425.95 722.41,418.96" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <ellipse cx="749.74" cy="426.07" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="743.04" y="432" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="699.08" y="483" font-family="DejaVu Sans" font-size="17.357" fill="#000000">WriteDataA</text>
+      <text x="576.61" y="841" font-family="DejaVu Sans" font-size="22.09" fill="#000000">b) Assignment graph</text>
+      <polyline points="950.46,339.63 976.56,339.63" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="931.15,555.45 931.15,571.86" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="931.15,571.86 938.13,564.87" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="931.15,571.86 924.16,564.87" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="931.22" cy="591.44" rx="17.78" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="924.53" y="597" font-family="DejaVu Sans" font-size="17.357" fill="#000000">+</text>
+      <polyline points="974.74,646.19 951.08,646.19" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="951.08,646.19 958.07,653.18" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="951.08,646.19 958.07,639.21" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="931.66,610.58 931.66,627.28" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="931.66,627.28 938.65,620.3" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="931.66,627.28 924.67,620.3" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="931.22" cy="646.32" rx="17.78" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="924.53" y="652" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="786.15" y="61" font-family="DejaVu Sans" font-size="17.357" fill="#000000">InAddressA</text>
+      <ellipse cx="876.46" cy="179.72" rx="17.78" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="872.39" y="189" font-family="DejaVu Sans" font-size="17.357" fill="#000000">*</text>
+      <polyline points="896.36,180.05 903.35,187.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="896.36,180.05 903.35,173.06" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="876.72,198.99 876.72,233.74" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="876.72,233.74 883.71,226.75" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="876.72,233.74 869.74,226.75" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="896.36,180.05 930.16,180.05" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="876.72,142.9 876.72,160.53" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="876.72,160.53 883.71,153.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="876.72,160.53 869.74,153.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="870.87" y="139" font-family="DejaVu Sans" font-size="17.357" fill="#000000">4</text>
+      <polyline points="856.62,252.23 835.34,252.23 835.34,65.28" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="835.76,77.33 1035.41,77.33 1035.41,573.51" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="951.21,591.82 958.2,598.81" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="951.21,591.82 958.2,584.83" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="951.14,591.91 1035.41,591.91 1035.41,573.51" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="895.21,680.62 902.2,673.64" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="895.21,680.62 888.23,673.64" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="930.94,680.75 937.93,673.76" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="930.94,680.75 923.96,673.76" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="930.94,665.33 930.94,680.75" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="882.98,658.94 895.21,658.94 895.21,680.62" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="714.56" y="227" font-family="DejaVu Sans" font-size="17.357" fill="#000000">EnableA</text>
+      <polyline points="748.69,190.26 748.69,209.62" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="748.69,209.62 755.68,202.64" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="748.69,209.62 741.71,202.64" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="715.49,160.52 660.42,160.52 660.42,202.41 639.19,202.41" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="715.49,160.52 708.5,153.53" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="715.49,160.52 708.5,167.5" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="734.72,131.45 734.72,146.47" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="734.72,146.47 741.7,139.49" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="734.72,146.47 727.73,139.49" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="729.02" y="128" font-family="DejaVu Sans" font-size="17.357" fill="#000000">1</text>
+      <polyline points="765.49,131.82 765.49,146.84" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="765.49,146.84 772.47,139.85" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="765.49,146.84 758.5,139.85" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="754.8,582.66 761.79,575.67" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="754.8,582.66 747.82,575.67" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="754.36" cy="603.19" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="747.67" y="609" font-family="DejaVu Sans" font-size="17.357" fill="#000000">&lt;</text>
+      <polyline points="734.19,603.53 727.2,610.51" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="734.19,603.53 727.2,596.54" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="734.19,603.53 708.08,603.53" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="754.8,582.66 754.8,556.55" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="754.24,622.42 754.24,646.08" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="754.24,646.08 761.22,639.1" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="754.24,646.08 747.25,639.1" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <text x="710.71" y="551" font-family="DejaVu Sans" font-size="17.357" fill="#000000">ReadDataA</text>
+      <text x="937.74" y="441" font-family="DejaVu Sans" font-size="17.357" fill="#000000">var2</text>
+      <polyline points="527.55,54.95 527.55,72.59" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="527.55,72.59 534.54,65.6" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="527.55,72.59 520.57,65.6" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="516.81" y="52" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S1</text>
+      <polyline points="554.95,60.29 561.94,53.31" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="554.95,60.29 547.97,53.31" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="508.88,91.16 501.89,84.18" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="508.88,91.16 501.89,98.15" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="524.05,141.46 517.07,134.47" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="524.05,141.46 517.07,148.44" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="507.71,123.81 500.72,116.82" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="507.71,123.81 500.72,130.79" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="505.38,106.68 498.4,99.7" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="505.38,106.68 498.4,113.67" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="554.95,44.14 554.95,60.29" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="611.12,43.84 611.12,61.48" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="611.12,61.48 618.11,54.49" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="611.12,61.48 604.14,54.49" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="638.2,72.59 645.19,65.6" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="638.2,72.59 631.22,65.6" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="638.2,54.95 638.2,72.59" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="638.2,54.95 638.2,72.59" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="638.2,72.59 645.19,65.6" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="638.2,72.59 631.22,65.6" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="554.95,60.29 561.94,53.31" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="554.95,60.29 547.97,53.31" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="544.21" y="41" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S2</text>
+      <polyline points="611.12,43.84 611.12,61.48" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="611.12,61.48 618.11,54.49" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="611.12,61.48 604.14,54.49" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="600.38" y="40" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S4</text>
+      <polyline points="638.2,54.95 638.2,72.59" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="638.2,72.59 645.19,65.6" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="638.2,72.59 631.22,65.6" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="627.46" y="52" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S5</text>
+      <polyline points="538.06,247.5 583.01,247.5" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="533.72,311.82 484.36,311.82" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="537.19,247.5 544.17,254.48" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="537.19,247.5 544.17,240.51" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="518.19,286.26 518.19,268.63" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="518.19,268.63 525.18,275.61" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="518.19,268.63 511.21,275.61" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="518.19,268.63 525.18,275.61" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="518.19,268.63 511.21,275.61" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <text x="507.09" y="302" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S3</text>
+      <polyline points="582.59,369.11 521.69,369.11" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="572.33,310.64 579.31,317.62" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="572.33,310.64 579.31,303.65" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="553.33,343.33 553.33,331.77" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="553.33,331.77 560.32,338.75" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="553.33,331.77 546.35,338.75" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="553.33,331.77 560.32,338.75" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="553.33,331.77 546.35,338.75" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <text x="542.23" y="359" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S1</text>
+      <polyline points="584.0,154.02 584.0,552.86" stroke="#000000" fill="none" stroke-width="3.354" />
+      <polyline points="484.36,311.82 491.34,318.8" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="484.36,311.82 491.34,304.83" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="465.36,349.4 465.36,331.77" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="465.36,331.77 472.35,338.75" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="465.36,331.77 458.38,338.75" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="465.36,331.77 472.35,338.75" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="465.36,331.77 458.38,338.75" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <text x="431.71" y="362" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">!Cdata</text>
+      <text x="489.89" y="366" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">0</text>
+      <polyline points="535.3,369.11 542.28,376.09" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="535.3,369.11 542.28,362.12" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="482.04,431.39 530.32,431.39" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="476.6,160.44 476.6,141.46 524.05,141.46" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="502.91,491.14 582.91,491.14" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="524.21,491.14 531.2,498.12" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="524.21,491.14 531.2,484.15" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="562.1,551.2 583.59,551.2" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="569.12,431.39 576.11,438.38" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="569.12,431.39 576.11,424.41" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="506.24,106.8 422.56,106.8 422.56,370.85 496.53,370.85" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="482.04,431.39 489.03,438.38" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="482.04,431.39 489.03,424.41" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="463.05,470.16 463.05,452.52" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="463.05,452.52 470.04,459.51" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="463.05,452.52 456.06,459.51" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="463.05,452.52 470.04,459.51" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="463.05,452.52 456.06,459.51" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <text x="427.68" y="486" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cdata</text>
+      <text x="478.9" y="489" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">0</text>
+      <polyline points="621.61,200.89 582.59,200.89" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="621.61,282.1 582.59,282.1" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="621.61,361.7 582.59,361.7" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="621.61,440.05 582.59,440.05" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="621.61,519.65 582.59,519.65" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="965.78,129.37 990.28,129.37 990.28,120.1" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="965.78,129.37 972.77,122.38" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="965.78,129.37 972.77,136.36" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <ellipse cx="931.75" cy="137.2" rx="32.375" ry="20.985" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <polyline points="965.78,145.2 972.77,138.21" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="965.78,145.2 972.77,152.18" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="972.64,693.13 948.98,693.13" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="948.98,693.13 955.97,686.14" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="948.98,693.13 955.97,700.11" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <ellipse cx="912.73" cy="700.97" rx="32.38" ry="20.985" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <polyline points="972.64,708.96 948.98,708.96" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="948.98,708.96 955.97,701.97" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="948.98,708.96 955.97,715.94" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <ellipse cx="750.34" cy="168.25" rx="32.38" ry="20.985" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <polyline points="562.1,551.2 569.09,558.18" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="562.1,551.2 569.09,544.21" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="486.12,551.2 493.1,558.18" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="486.12,551.2 493.1,544.21" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="467.12,589.96 467.12,572.33" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="467.12,572.33 474.11,579.31" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="467.12,572.33 460.14,579.31" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="467.12,572.33 474.11,579.31" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="467.12,572.33 460.14,579.31" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <text x="432.88" y="605" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">!Cdata</text>
+      <text x="491.05" y="609" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">1</text>
+      <polyline points="600.31,200.89 593.32,207.88" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="600.31,200.89 593.32,193.91" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="619.75" cy="202.38" rx="17.775" ry="17.775" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="633.83" y="207" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="619.31" y="207" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <polyline points="619.3,239.66 619.3,222.02" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="619.3,222.02 612.32,229.01" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="619.3,222.02 626.29,229.01" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="619.3,239.66 619.3,222.02" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="619.3,222.02 612.32,229.01" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="619.3,222.02 626.29,229.01" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="608.35" y="255" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S4</text>
+      <polyline points="600.31,282.1 593.32,289.09" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="600.31,282.1 593.32,275.12" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="619.75" cy="283.6" rx="17.775" ry="17.775" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="633.83" y="288" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="619.31" y="288" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <polyline points="619.3,320.87 619.3,303.24" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="619.3,303.24 612.32,310.22" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="619.3,303.24 626.29,310.22" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="619.3,320.87 619.3,303.24" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="619.3,303.24 612.32,310.22" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="619.3,303.24 626.29,310.22" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="608.35" y="336" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S3</text>
+      <polyline points="600.31,361.7 593.32,368.69" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="600.31,361.7 593.32,354.72" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="619.75" cy="363.2" rx="17.775" ry="17.775" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="633.83" y="368" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="619.31" y="368" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <polyline points="619.3,400.47 619.3,382.83" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="619.3,382.83 612.32,389.82" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="619.3,382.83 626.29,389.82" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="619.3,400.47 619.3,382.83" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="619.3,382.83 612.32,389.82" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="619.3,382.83 626.29,389.82" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="608.35" y="416" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S2</text>
+      <polyline points="638.86,362.58 692.39,362.58" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="600.31,440.05 593.32,447.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="600.31,440.05 593.32,433.06" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="619.75" cy="441.54" rx="17.775" ry="17.78" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="633.83" y="446" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="619.31" y="446" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <polyline points="619.3,478.82 619.3,461.18" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="619.3,461.18 612.32,468.17" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="619.3,461.18 626.29,468.17" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="619.3,478.82 619.3,461.18" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="619.3,461.18 612.32,468.17" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="619.3,461.18 626.29,468.17" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="608.35" y="494" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S1</text>
+      <polyline points="600.31,519.65 593.32,526.63" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="600.31,519.65 593.32,512.66" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="619.75" cy="521.14" rx="17.775" ry="17.775" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="633.83" y="526" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="619.31" y="526" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <polyline points="619.3,558.42 619.3,540.78" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="619.3,540.78 612.32,547.76" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="619.3,540.78 626.29,547.76" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="619.3,558.42 619.3,540.78" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="619.3,540.78 612.32,547.76" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="619.3,540.78 626.29,547.76" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="608.35" y="574" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S0</text>
+      <polyline points="638.86,520.52 662.51,520.52" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="662.51,520.52 655.52,527.51" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="662.51,520.52 655.52,513.54" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="421.36,492.41 428.35,499.4" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="421.36,492.41 428.35,485.43" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="402.37,513.54 409.36,520.53" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="402.37,513.54 395.38,520.53" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="402.37,513.54 409.36,520.53" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="402.37,513.54 395.38,520.53" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="402.37,513.54 402.37,551.6 447.47,551.6" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="484.36,248.92 491.34,255.91" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="484.36,248.92 491.34,241.94" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="465.36,292.71 465.36,270.05" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="465.36,270.05 472.35,277.04" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="465.36,270.05 458.38,277.04" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="465.36,270.05 472.35,277.04" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="465.36,270.05 458.38,277.04" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="484.36,248.92 498.92,248.92" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="876.52,344.38 876.52,652.53" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="876.52,652.53 876.52,658.94 882.98,658.94" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="716.06,176.77 709.08,169.78" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="716.06,176.77 709.08,183.76" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <text x="637.13" y="544" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cfsm</text>
+      <text x="681.31" y="547" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">0</text>
+      <text x="967.33" y="118" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cfsm</text>
+      <text x="1011.51" y="122" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">0</text>
+      <text x="968.81" y="169" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cfsm</text>
+      <text x="1012.99" y="172" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">4</text>
+      <text x="960.62" y="403" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cfsm</text>
+      <text x="1004.8" y="406" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">1</text>
+      <text x="978.26" y="652" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cfsm</text>
+      <text x="1022.44" y="655" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">1</text>
+      <text x="975.52" y="699" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cfsm</text>
+      <text x="1019.7" y="703" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">2</text>
+      <text x="975.52" y="716" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cfsm</text>
+      <text x="1019.7" y="720" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">4</text>
+      <text x="638.49" y="382" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cfsm</text>
+      <text x="682.67" y="386" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">2</text>
+      <text x="638.56" y="460" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cfsm</text>
+      <text x="682.74" y="464" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">1</text>
+      <text x="634.83" y="225" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cfsm</text>
+      <text x="679.01" y="229" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">4</text>
+      <polyline points="931.56,515.75 931.56,492.16 905.1,492.16 905.1,303.0 931.79,303.0" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="728.45,292.72 695.73,292.72" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="638.86,283.29 662.51,283.29" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="662.51,283.29 655.52,290.28" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="662.51,283.29 655.52,276.3" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <text x="636.54" y="307" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cfsm</text>
+      <text x="680.72" y="311" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">3</text>
+      <ellipse cx="904.64" cy="467.94" rx="17.775" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="897.94" y="474" font-family="DejaVu Sans" font-size="17.357" fill="#000000">+</text>
+      <polyline points="924.86,468.42 931.85,475.41" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="924.86,468.42 931.85,461.44" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="924.86,468.42 943.41,468.42" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="904.68" y="275" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cdata</text>
+      <text x="955.89" y="278" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">0</text>
+      <text x="725.9" y="664" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cdata</text>
+      <text x="777.12" y="667" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">1</text>
+      <text x="742.44" y="175" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="924.33" y="142" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="904.8" y="706" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <polyline points="638.71,440.5 692.11,440.5 692.11,510.32 811.78,510.32 811.78,326.08 853.42,326.08" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="749.93,311.94 749.93,331.3" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="749.93,331.3 756.92,324.32" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="749.93,331.3 742.94,324.32" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="749.93,445.17 749.93,464.53" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="749.93,464.53 756.92,457.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="749.93,464.53 742.94,457.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="911.81,723.6 911.81,742.96" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="911.81,742.96 918.8,735.97" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="911.81,742.96 904.82,735.97" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="965.78,145.2 990.28,145.2 990.28,154.46" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="583.28,431.39 569.12,431.39" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="583.53,310.64 572.33,310.64" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="863.68" y="116" font-family="DejaVu Sans" font-size="17.357" fill="#000000">var1</text>
+      <polyline points="476.4,431.87 412.99,431.87 412.99,91.3 507.86,91.3" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="421.36,492.41 485.18,492.41" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <rect x="781.5" y="44.79" width="106.69" height="20.92" rx="0" stroke="#008000" fill="none" stroke-width="2.236" />
+      <rect x="711.69" y="211.1" width="76.54" height="21.24" rx="0" stroke="#008000" fill="none" stroke-width="2.236" />
+      <rect x="707.75" y="332.45" width="85.31" height="21.13" rx="0" stroke="#008000" fill="none" stroke-width="2.236" />
+      <rect x="698.09" y="466.29" width="102.85" height="20.92" rx="0" stroke="#008000" fill="none" stroke-width="2.236" />
+      <rect x="707.56" y="534.63" width="102.85" height="20.92" rx="0" stroke="#008000" fill="none" stroke-width="2.236" />
+      <rect x="853.2" y="744.76" width="118.67" height="20.76" rx="0" stroke="#008000" fill="none" stroke-width="2.236" />
+      <polygon points="651.82,45.82 646.38,55.24 630.28,55.24 624.23,45.9 630.28,36.4 646.38,36.4" stroke="#000000" fill="none" stroke-width="0.592" />
+      <polygon points="624.4,34.6 618.96,44.02 602.86,44.02 596.81,34.68 602.86,25.17 618.96,25.17" stroke="#000000" fill="none" stroke-width="0.592" />
+      <polygon points="568.76,34.6 563.31,44.02 547.21,44.02 541.16,34.68 547.21,25.17 563.31,25.17" stroke="#000000" fill="none" stroke-width="0.592" />
+      <polygon points="541.35,45.86 535.91,55.28 519.8,55.28 513.76,45.94 519.8,36.43 535.91,36.43" stroke="#000000" fill="none" stroke-width="0.592" />
+      <polygon points="531.66,296.0 526.22,305.42 510.12,305.42 504.08,296.08 510.12,286.58 526.22,286.58" stroke="#000000" fill="none" stroke-width="0.592" />
+      <polygon points="632.54,248.97 627.1,258.39 610.99,258.39 604.95,249.05 610.99,239.55 627.1,239.55" stroke="#000000" fill="none" stroke-width="0.592" />
+      <polygon points="632.54,330.14 627.1,339.56 610.99,339.56 604.95,330.22 610.99,320.72 627.1,320.72" stroke="#000000" fill="none" stroke-width="0.592" />
+      <polygon points="632.54,410.05 627.1,419.48 610.99,419.48 604.95,410.13 610.99,400.63 627.1,400.63" stroke="#000000" fill="none" stroke-width="0.592" />
+      <polygon points="632.54,488.29 627.1,497.72 610.99,497.72 604.95,488.38 610.99,478.87 627.1,478.87" stroke="#000000" fill="none" stroke-width="0.592" />
+      <polygon points="632.54,568.21 627.1,577.63 610.99,577.63 604.95,568.29 610.99,558.79 627.1,558.79" stroke="#000000" fill="none" stroke-width="0.592" />
+      <polygon points="566.32,352.92 560.89,362.34 544.78,362.34 538.74,353.0 544.78,343.49 560.89,343.49" stroke="#000000" fill="none" stroke-width="0.592" />
+      <polyline points="550.04,463.78 550.04,452.21" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="550.04,452.21 557.02,459.2" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="550.04,452.21 543.05,459.2" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="550.04,452.21 557.02,459.2" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="550.04,452.21 543.05,459.2" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <text x="538.94" y="479" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S1</text>
+      <polygon points="563.03,473.36 557.59,482.79 541.49,482.79 535.44,473.44 541.49,463.94 557.59,463.94" stroke="#000000" fill="none" stroke-width="0.592" />
+      <polyline points="516.45,401.43 516.45,389.86" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="516.45,389.86 523.44,396.85" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="516.45,389.86 509.46,396.85" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="516.45,389.86 523.44,396.85" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="516.45,389.86 509.46,396.85" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <text x="505.35" y="417" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S2</text>
+      <polygon points="529.44,411.01 524.0,420.43 507.9,420.43 501.85,411.09 507.9,401.59 524.0,401.59" stroke="#000000" fill="none" stroke-width="0.592" />
+      <polyline points="505.32,523.63 505.32,512.07" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="505.32,512.07 512.3,519.05" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="505.32,512.07 498.33,519.05" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="505.32,512.07 512.3,519.05" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="505.32,512.07 498.33,519.05" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <text x="494.22" y="539" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S0</text>
+      <polygon points="518.31,533.22 512.87,542.64 496.77,542.64 490.72,533.3 496.77,523.79 512.87,523.79" stroke="#000000" fill="none" stroke-width="0.592" />
+      <ellipse cx="517.74" cy="248.99" rx="17.775" ry="17.78" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="503.66" y="254" font-family="DejaVu Sans" font-size="17.357" fill="#000000">==</text>
+      <ellipse cx="464.92" cy="312.13" rx="17.775" ry="17.775" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="450.84" y="317" font-family="DejaVu Sans" font-size="17.357" fill="#000000">&amp;&amp;</text>
+      <ellipse cx="464.92" cy="250.41" rx="17.775" ry="17.78" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="459.2" y="255" font-family="DejaVu Sans" font-size="17.357" fill="#000000">||</text>
+      <ellipse cx="552.89" cy="312.13" rx="17.775" ry="17.775" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="538.8" y="317" font-family="DejaVu Sans" font-size="17.357" fill="#000000">==</text>
+      <ellipse cx="515.86" cy="370.6" rx="17.775" ry="17.775" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="501.77" y="375" font-family="DejaVu Sans" font-size="17.357" fill="#000000">==</text>
+      <ellipse cx="462.6" cy="432.89" rx="17.78" ry="17.775" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="448.52" y="438" font-family="DejaVu Sans" font-size="17.357" fill="#000000">&amp;&amp;</text>
+      <ellipse cx="549.68" cy="432.89" rx="17.78" ry="17.775" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="535.6" y="438" font-family="DejaVu Sans" font-size="17.357" fill="#000000">==</text>
+      <ellipse cx="504.77" cy="492.63" rx="17.775" ry="17.78" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="490.69" y="497" font-family="DejaVu Sans" font-size="17.357" fill="#000000">==</text>
+      <polyline points="542.84,583.65 542.84,572.08" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="542.84,572.08 549.82,579.06" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="542.84,572.08 535.85,579.06" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="542.84,572.08 549.82,579.06" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="542.84,572.08 535.85,579.06" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <text x="531.74" y="599" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S4</text>
+      <polygon points="555.83,593.23 550.39,602.65 534.28,602.65 528.24,593.31 534.28,583.81 550.39,583.81" stroke="#000000" fill="none" stroke-width="0.592" />
+      <ellipse cx="542.66" cy="552.69" rx="17.775" ry="17.78" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="528.57" y="557" font-family="DejaVu Sans" font-size="17.357" fill="#000000">==</text>
+      <ellipse cx="466.68" cy="552.69" rx="17.775" ry="17.78" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="452.6" y="557" font-family="DejaVu Sans" font-size="17.357" fill="#000000">&amp;&amp;</text>
+      <polygon points="747.87,122.06 742.43,131.48 726.33,131.48 720.29,122.14 726.33,112.64 742.43,112.64" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="759.74" y="128" font-family="DejaVu Sans" font-size="17.357" fill="#000000">1</text>
+      <polygon points="778.59,122.06 773.15,131.48 757.04,131.48 751.0,122.14 757.04,112.64 773.15,112.64" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="744.25" y="255" font-family="DejaVu Sans" font-size="17.357" fill="#000000">1</text>
+      <polygon points="763.1,248.51 757.66,257.94 741.56,257.94 735.51,248.6 741.56,239.09 757.66,239.09" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="738.98" y="388" font-family="DejaVu Sans" font-size="17.357" fill="#000000">24</text>
+      <polygon points="763.2,381.66 757.76,391.08 741.66,391.08 735.61,381.74 741.66,372.23 757.76,372.23" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="683.86" y="610" font-family="DejaVu Sans" font-size="17.357" fill="#000000">50</text>
+      <polygon points="708.08,603.53 702.64,612.95 686.54,612.95 680.49,603.61 686.54,594.1 702.64,594.1" stroke="#008000" fill="none" stroke-width="0.592" />
+      <polygon points="890.7,133.39 885.26,142.81 869.15,142.81 863.11,133.47 869.15,123.96 885.26,123.96" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="968.33" y="221" font-family="DejaVu Sans" font-size="17.357" fill="#000000">13</text>
+      <polygon points="992.67,215.32 987.23,224.75 971.12,224.75 965.08,215.4 971.12,205.9 987.23,205.9" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="985.3" y="346" font-family="DejaVu Sans" font-size="17.357" fill="#000000">1</text>
+      <polygon points="1004.15,339.55 998.71,348.97 982.61,348.97 976.56,339.63 982.61,330.12 998.71,330.12" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="984.3" y="542" font-family="DejaVu Sans" font-size="17.357" fill="#000000">4</text>
+      <polygon points="1004.13,536.46 998.69,545.88 982.58,545.88 976.54,536.54 982.58,527.03 998.69,527.03" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="952.14" y="475" font-family="DejaVu Sans" font-size="17.357" fill="#000000">1</text>
+      <polygon points="971.0,468.34 965.55,477.77 949.45,477.77 943.41,468.42 949.45,458.92 965.55,458.92" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="909.09" y="96" font-family="DejaVu Sans" font-size="17.357" fill="#000000">0</text>
+      <polygon points="927.94,90.13 922.5,99.56 906.4,99.56 900.35,90.21 906.4,80.71 922.5,80.71" stroke="#008000" fill="none" stroke-width="0.592" />
+      <polyline points="583.46,40.17 583.46,57.81" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="583.46,57.81 590.44,50.82" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="583.46,57.81 576.47,50.82" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="583.46,40.17 583.46,57.81" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="583.46,57.81 590.44,50.82" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="583.46,57.81 576.47,50.82" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="572.71" y="37" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S3</text>
+      <polygon points="596.74,30.93 591.3,40.35 575.19,40.35 569.15,31.01 575.19,21.5 591.3,21.5" stroke="#000000" fill="none" stroke-width="0.592" />
+      <ellipse cx="583.63" cy="105.87" rx="73.23" ry="46.965" stroke="#0000FF" fill="#FFFFFF" stroke-width="3.457" />
+      <text x="577.07" y="113" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <polyline points="536.89,172.77 476.55,172.77" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="573.33,172.77 582.72,172.77" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="573.33,172.77 580.31,179.76" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="573.33,172.77 580.31,165.79" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="497.35,172.77 504.33,179.76" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="497.35,172.77 504.33,165.79" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="478.35,211.54 478.35,193.91" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="478.35,193.91 485.34,200.89" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="478.35,193.91 471.37,200.89" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="478.35,193.91 485.34,200.89" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="478.35,193.91 471.37,200.89" stroke="#D40000" fill="#D40000" stroke-width="2.236" />
+      <text x="447.6" y="227" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cdata</text>
+      <text x="498.81" y="230" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">1</text>
+      <polyline points="554.07,205.22 554.07,193.66" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="554.07,193.66 561.05,200.64" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="554.07,193.66 547.08,200.64" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="554.07,193.66 561.05,200.64" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <polyline points="554.07,193.66 547.08,200.64" stroke="#000000" fill="#D40000" stroke-width="2.236" />
+      <text x="542.97" y="220" font-family="DejaVu Sans" font-size="17.357" fill="#000000">S4</text>
+      <polygon points="567.06,214.81 561.62,224.23 545.51,224.23 539.47,214.89 545.51,205.38 561.62,205.38" stroke="#000000" fill="none" stroke-width="0.592" />
+      <ellipse cx="553.88" cy="174.27" rx="17.775" ry="17.775" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="539.8" y="179" font-family="DejaVu Sans" font-size="17.357" fill="#000000">==</text>
+      <ellipse cx="477.91" cy="174.27" rx="17.775" ry="17.775" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="463.82" y="179" font-family="DejaVu Sans" font-size="17.357" fill="#000000">&amp;&amp;</text>
+      <polyline points="516.22,78.53 509.23,71.54" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="516.22,78.53 509.23,85.51" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="423.71,492.84 402.67,492.84 402.67,79.04 514.45,79.04" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <ellipse cx="401.92" cy="493.75" rx="17.78" ry="17.78" stroke="#000000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="396.12" y="499" font-family="DejaVu Sans" font-size="17.357" fill="#000000">||</text>
+    </g>
+    <g id="fsm-datapath">
+      <polyline points="1348.89,99.39 1348.89,117.02" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1348.89,117.02 1355.87,110.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1348.89,117.02 1341.9,110.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1365.18,159.79 1365.18,194.54" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1365.18,194.54 1372.17,187.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1365.18,194.54 1358.19,187.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1364.74" cy="215.07" rx="17.775" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1358.04" y="221" font-family="DejaVu Sans" font-size="17.357" fill="#000000">&lt;</text>
+      <polyline points="1384.7,215.4 1391.69,222.39" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1384.7,215.4 1391.69,208.42" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1384.7,215.4 1399.93,215.4" stroke="#000000" fill="none" stroke-width="3.355" />
+      <ellipse cx="1309.68" cy="251.9" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1302.98" y="258" font-family="DejaVu Sans" font-size="17.357" fill="#000000">+</text>
+      <polyline points="1289.84,252.23 1282.85,259.22" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1289.84,252.23 1282.85,245.25" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1309.94,271.18 1309.94,305.92" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1309.94,305.92 1316.93,298.94" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1309.94,305.92 1302.96,298.94" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1365.02,174.48 1437.22,174.48 1437.22,303.03 1365.58,303.03 1365.58,320.25" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1365.58,320.25 1372.57,313.27" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1365.58,320.25 1358.6,313.27" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1365.14" cy="339.29" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1358.45" y="345" font-family="DejaVu Sans" font-size="17.357" fill="#000000">+</text>
+      <polyline points="1385.63,339.63 1392.62,346.61" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1385.63,339.63 1392.62,332.64" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1365.58,431.34 1365.58,448.1" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1384.45,117.02 1391.44,110.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1384.45,117.02 1377.47,110.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1384.45,115.99 1384.45,85.91 1455.34,85.91 1455.34,446.43 1367.03,446.43" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1365.18,234.49 1365.18,258.15" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1365.18,258.15 1372.17,251.16" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="1365.18,258.15 1358.19,251.16" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <text x="1337.07" y="274" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cdata</text>
+      <text x="1388.29" y="277" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">0</text>
+      <text x="1386.64" y="419" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S1</text>
+      <text x="1401.54" y="135" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S0</text>
+      <polyline points="1365.58,358.73 1365.58,393.47" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1365.58,393.47 1372.57,386.49" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1365.58,393.47 1358.6,386.49" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1365.14" cy="412.51" rx="17.775" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1358.45" y="418" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="1267.34" y="332" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S1</text>
+      <text x="1303.06" y="332" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <polyline points="1227.01,447.98 1227.01,463.0" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1227.01,463.0 1233.99,456.01" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1227.01,463.0 1220.02,456.01" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="1246.84" y="489" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S2</text>
+      <ellipse cx="1226.81" cy="482.97" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1220.12" y="489" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <polyline points="1105.67,447.14 1105.67,462.16" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1105.67,462.16 1112.65,455.18" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1105.67,462.16 1098.68,455.18" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="1125.51" y="488" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S2</text>
+      <ellipse cx="1105.48" cy="482.14" rx="17.775" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1098.78" y="488" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="1114.16" y="397" font-family="DejaVu Sans" font-size="17.357" fill="#000000">Exit</text>
+      <polyline points="1130.09,268.45 1137.08,261.46" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1130.09,268.45 1123.1,261.46" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1148.9,223.08 1175.24,223.08" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1175.24,223.08 1168.26,230.06" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1175.24,223.08 1168.26,216.09" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1130.01,169.49 1130.01,204.23" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1130.01,204.23 1136.99,197.25" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1130.01,204.23 1123.02,197.25" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1195.44" cy="223.91" rx="17.775" ry="17.775" stroke="#0000FF" fill="#FFFFFF" stroke-width="3.355" />
+      <ellipse cx="1130.1" cy="223.54" rx="17.775" ry="17.78" stroke="#0000FF" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1119.66" y="230" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">S1</text>
+      <text x="1185.15" y="229" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">S2</text>
+      <polyline points="1130.09,268.45 1130.09,242.1" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1194.97,268.45 1201.95,261.46" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1194.97,268.45 1187.98,261.46" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1194.46" cy="288.15" rx="17.775" ry="17.78" stroke="#0000FF" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1183.95" y="294" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">S3</text>
+      <polyline points="1194.97,268.45 1194.97,242.1" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1176.04,288.8 1149.7,288.8" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1149.7,288.8 1156.68,295.78" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1149.7,288.8 1156.68,281.81" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1129.58" cy="287.97" rx="17.78" ry="17.775" stroke="#0000FF" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1119.71" y="294" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">S4</text>
+      <polyline points="1110.16,224.56 1103.17,231.54" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1110.16,224.56 1103.17,217.57" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1110.38,224.61 1093.31,224.61 1093.31,288.55 1110.15,288.55" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="1109.55" y="122" font-family="DejaVu Sans" font-size="17.357" fill="#000000">Entry</text>
+      <polyline points="1163.83,199.72 1158.04,221.32" stroke="#FFB380" fill="#800080" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <text x="1149.91" y="195" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cdata</text>
+      <text x="1201.12" y="199" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">0</text>
+      <text x="1130.03" y="38" font-family="DejaVu Sans" font-size="22.09" fill="#0000FF">FSM</text>
+      <text x="1297.84" y="37" font-family="DejaVu Sans" font-size="22.09" fill="#008000">Datapath</text>
+      <text x="1127.85" y="841" font-family="DejaVu Sans" font-size="22.09" fill="#000000">c) FSM-Datapath graph</text>
+      <ellipse cx="1130.1" cy="149.89" rx="17.775" ry="17.78" stroke="#0000FF" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1119.87" y="156" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">S0</text>
+      <polyline points="1385.63,339.63 1411.74,339.63" stroke="#000000" fill="none" stroke-width="3.355" />
+      <ellipse cx="1309.68" cy="179.72" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1305.61" y="189" font-family="DejaVu Sans" font-size="17.357" fill="#000000">*</text>
+      <polyline points="1329.58,180.05 1336.57,187.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1329.58,180.05 1336.57,173.06" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1309.94,198.99 1309.94,233.74" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1309.94,233.74 1316.93,226.75" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1309.94,233.74 1302.96,226.75" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1329.58,180.05 1364.59,180.05" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1309.94,142.9 1309.94,160.53" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1309.94,160.53 1316.93,153.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1309.94,160.53 1302.96,153.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1289.84,252.23 1268.55,252.23 1268.55,65.28" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1269.01,77.33 1469.84,77.33 1469.84,573.3" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1385.57,591.71 1469.84,591.71 1469.84,573.3" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1329.65,680.62 1336.64,673.64" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1329.65,680.62 1322.67,673.64" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1365.38,680.75 1372.36,673.76" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1365.38,680.75 1358.39,673.76" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="1383.42" y="699" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S2</text>
+      <polyline points="1236.6,654.33 1236.6,673.7" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1236.6,673.7 1243.59,666.71" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1236.6,673.7 1229.62,666.71" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1222.84,596.38 1222.84,611.39" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1222.84,611.39 1229.82,604.41" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1222.84,611.39 1215.85,604.41" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1253.93,596.38 1253.93,611.39" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1253.93,611.39 1260.91,604.41" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1253.93,611.39 1246.94,604.41" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1104.07,625.36 1111.06,618.37" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1104.07,625.36 1097.08,618.37" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1103.63" cy="645.89" rx="17.775" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1096.94" y="651" font-family="DejaVu Sans" font-size="17.357" fill="#000000">&lt;</text>
+      <polyline points="1085.79,634.22 1075.91,634.22" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1085.79,634.22 1085.79,624.34" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1085.79,634.22 1075.81,624.24" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1104.07,625.36 1104.07,599.25" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1103.5,665.12 1103.5,688.78" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1103.5,688.78 1110.49,681.8" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="1103.5,688.78 1096.52,681.8" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <text x="1074.21" y="705" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cdata</text>
+      <text x="1125.43" y="708" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">1</text>
+      <text x="1371.26" y="443" font-family="DejaVu Sans" font-size="17.357" fill="#000000">var2</text>
+      <text x="1139.55" y="334" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cdata</text>
+      <text x="1190.76" y="338" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">1</text>
+      <ellipse cx="1366.27" cy="137.22" rx="32.38" ry="20.99" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1401.54" y="151" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S4</text>
+      <ellipse cx="1347.63" cy="700.97" rx="32.38" ry="20.985" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1383.42" y="716" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S4</text>
+      <text x="1181.59" y="631" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S2</text>
+      <ellipse cx="1237.81" cy="632.43" rx="32.375" ry="20.99" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1181.59" y="648" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S4</text>
+      <polyline points="1317.41,658.94 1329.65,658.94 1329.65,680.62" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1310.95,344.38 1310.95,652.53" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1310.95,652.53 1310.95,658.94 1317.41,658.94" stroke="#000000" fill="none" stroke-width="3.355" />
+      <ellipse cx="1309.75" cy="325.9" rx="17.78" ry="17.78" stroke="#008000" fill="none" stroke-width="3.355" />
+      <text x="1200.23" y="691" font-family="DejaVu Sans" font-size="17.357" fill="#000000">EnableA</text>
+      <text x="1185.58" y="540" font-family="DejaVu Sans" font-size="17.357" fill="#000000">WriteEnA</text>
+      <text x="1054.51" y="538" font-family="DejaVu Sans" font-size="17.357" fill="#000000">WriteDataA</text>
+      <text x="1059.23" y="595" font-family="DejaVu Sans" font-size="17.357" fill="#000000">ReadDataA</text>
+      <text x="1222.66" y="62" font-family="DejaVu Sans" font-size="17.357" fill="#000000">InAddressA</text>
+      <text x="1292.41" y="761" font-family="DejaVu Sans" font-size="17.357" fill="#000000">OutAddressA</text>
+      <polyline points="1366.0,515.75 1366.0,492.16 1339.53,492.16 1339.53,303.0 1367.05,303.0" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1366.0,515.75 1372.99,508.76" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1366.0,515.75 1359.01,508.76" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1365.14" cy="536.2" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1360.99" y="545" font-family="DejaVu Sans" font-size="17.357" fill="#000000">*</text>
+      <polyline points="1384.87,536.54 1391.85,543.52" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1384.87,536.54 1391.85,529.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1384.87,536.54 1410.97,536.54" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1365.58,555.45 1365.58,571.86" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1365.58,571.86 1372.57,564.87" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1365.58,571.86 1358.6,564.87" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1365.65" cy="591.44" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1358.96" y="597" font-family="DejaVu Sans" font-size="17.357" fill="#000000">+</text>
+      <polyline points="1366.09,610.58 1366.09,627.28" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1366.09,627.28 1373.08,620.3" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1366.09,627.28 1359.11,620.3" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1365.65" cy="646.32" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1358.96" y="652" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <polyline points="1385.65,591.82 1392.63,598.81" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1385.65,591.82 1392.63,584.83" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1365.38,665.33 1365.38,680.75" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="1388.27" y="652" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S1</text>
+      <ellipse cx="1339.07" cy="467.94" rx="17.78" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1332.38" y="474" font-family="DejaVu Sans" font-size="17.357" fill="#000000">+</text>
+      <polyline points="1359.3,468.42 1366.28,475.41" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1359.3,468.42 1366.28,461.44" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1359.3,468.42 1377.84,468.42" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="1229.93" y="638" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="1340.53" y="705" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="1358.51" y="142" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <polyline points="1105.67,501.24 1105.67,520.6" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1105.67,520.6 1112.65,513.61" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1105.67,520.6 1098.68,513.61" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1227.01,502.07 1227.01,521.43" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1227.01,521.43 1233.99,514.45" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1227.01,521.43 1220.02,514.45" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1346.24,723.6 1346.24,742.96" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1346.24,742.96 1353.23,735.97" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1346.24,742.96 1339.26,735.97" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1131.65,316.74 1142.56,324.51" stroke="#FFB380" fill="#800080" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <text x="1298.85" y="116" font-family="DejaVu Sans" font-size="17.357" fill="#000000">var1</text>
+      <rect x="1217.88" y="44.79" width="106.69" height="20.92" rx="0" stroke="#008000" fill="none" stroke-width="2.236" />
+      <rect x="1289.58" y="744.46" width="118.67" height="20.77" rx="0" stroke="#008000" fill="none" stroke-width="2.236" />
+      <rect x="1052.87" y="522.15" width="102.84" height="20.92" rx="0" stroke="#008000" fill="none" stroke-width="2.236" />
+      <rect x="1197.4" y="674.95" width="76.54" height="21.24" rx="0" stroke="#008000" fill="none" stroke-width="2.236" />
+      <rect x="1056.08" y="578.41" width="102.84" height="20.93" rx="0" stroke="#008000" fill="none" stroke-width="2.236" />
+      <rect x="1182.93" y="523.13" width="85.31" height="21.12" rx="0" stroke="#008000" fill="none" stroke-width="2.236" />
+      <text x="1303.69" y="139" font-family="DejaVu Sans" font-size="17.357" fill="#000000">4</text>
+      <polygon points="1323.52,133.39 1318.08,142.81 1301.98,142.81 1295.93,133.47 1301.98,123.96 1318.08,123.96" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1403.5" y="221" font-family="DejaVu Sans" font-size="17.357" fill="#000000">13</text>
+      <polygon points="1427.84,215.32 1422.4,224.75 1406.29,224.75 1400.25,215.4 1406.29,205.9 1422.4,205.9" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1420.47" y="346" font-family="DejaVu Sans" font-size="17.357" fill="#000000">1</text>
+      <polygon points="1439.32,339.55 1433.88,348.97 1417.78,348.97 1411.74,339.63 1417.78,330.12 1433.88,330.12" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1419.47" y="542" font-family="DejaVu Sans" font-size="17.357" fill="#000000">4</text>
+      <polygon points="1439.3,536.46 1433.86,545.88 1417.76,545.88 1411.71,536.54 1417.76,527.03 1433.86,527.03" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1387.32" y="475" font-family="DejaVu Sans" font-size="17.357" fill="#000000">1</text>
+      <polygon points="1406.17,468.34 1400.73,477.77 1384.62,477.77 1378.58,468.42 1384.62,458.92 1400.73,458.92" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1343.1" y="96" font-family="DejaVu Sans" font-size="17.357" fill="#000000">0</text>
+      <polygon points="1361.96,90.13 1356.51,99.56 1340.41,99.56 1334.36,90.21 1340.41,80.71 1356.51,80.71" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1217.66" y="593" font-family="DejaVu Sans" font-size="17.357" fill="#000000">1</text>
+      <polygon points="1236.51,587.2 1231.07,596.62 1214.96,596.62 1208.92,587.28 1214.96,577.78 1231.07,577.78" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1248.37" y="593" font-family="DejaVu Sans" font-size="17.357" fill="#000000">1</text>
+      <polygon points="1267.22,587.2 1261.78,596.62 1245.68,596.62 1239.64,587.28 1245.68,577.78 1261.78,577.78" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1057.02" y="621" font-family="DejaVu Sans" font-size="17.357" fill="#000000">50</text>
+      <polygon points="1081.25,614.81 1075.81,624.24 1059.7,624.24 1053.66,614.89 1059.7,605.39 1075.81,605.39" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1221.32" y="445" font-family="DejaVu Sans" font-size="17.357" fill="#000000">1</text>
+      <polygon points="1240.17,438.87 1234.73,448.29 1218.63,448.29 1212.58,438.95 1218.63,429.44 1234.73,429.44" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1094.85" y="444" font-family="DejaVu Sans" font-size="17.357" fill="#000000">24</text>
+      <polygon points="1119.07,437.89 1113.63,447.32 1097.52,447.32 1091.48,437.98 1097.52,428.47 1113.63,428.47" stroke="#008000" fill="none" stroke-width="0.592" />
+      <polyline points="1130.09,307.65 1130.09,342.4" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1130.09,342.4 1137.08,335.41" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1130.09,342.4 1123.1,335.41" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1130.18" cy="361.7" rx="17.775" ry="17.78" stroke="#0000FF" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1119.74" y="368" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">S5</text>
+      <text x="1053.99" y="319" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">!Cdata</text>
+      <text x="1112.16" y="322" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">1</text>
+      <polyline points="1092.47,293.07 1088.68,306.48" stroke="#FFB380" fill="#800080" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1071.55,212.84 1121.89,250.98" stroke="#FFB380" fill="#800080" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <text x="1048.13" y="209" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">!Cdata</text>
+      <text x="1106.3" y="212" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">0</text>
+    </g>
+    <g id="memory-merge">
+      <polyline points="1611.61,584.31 1611.61,619.05" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1611.31,648.07 1611.31,705.1" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="1509.32" y="839" font-family="DejaVu Sans" font-size="22.09" fill="#000000">d) Memory merge</text>
+      <polyline points="1594.41,99.39 1594.41,117.02" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1594.41,117.02 1601.39,110.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1594.41,117.02 1587.42,110.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1610.7,159.79 1610.7,194.54" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1610.7,194.54 1617.68,187.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1610.7,194.54 1603.71,187.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1610.25" cy="215.07" rx="17.775" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1603.56" y="221" font-family="DejaVu Sans" font-size="17.357" fill="#000000">&lt;</text>
+      <polyline points="1630.43,215.4 1637.42,222.39" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1630.43,215.4 1637.42,208.42" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1630.43,215.4 1650.66,215.4" stroke="#000000" fill="none" stroke-width="3.355" />
+      <ellipse cx="1552.91" cy="251.9" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1546.21" y="258" font-family="DejaVu Sans" font-size="17.357" fill="#000000">+</text>
+      <polyline points="1533.07,252.23 1526.08,259.22" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1533.07,252.23 1526.08,245.25" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1553.17,271.18 1553.17,305.92" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1553.17,289.66 1560.16,282.67" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1553.17,289.66 1546.18,282.67" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1610.53,174.48 1682.74,174.48 1682.74,303.03 1611.1,303.03 1611.1,320.25" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1611.1,320.25 1618.09,313.27" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1611.1,320.25 1604.11,313.27" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1610.66" cy="339.29" rx="17.78" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1603.97" y="345" font-family="DejaVu Sans" font-size="17.357" fill="#000000">+</text>
+      <polyline points="1630.99,339.63 1637.97,346.61" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1630.99,339.63 1637.97,332.64" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1611.1,431.21 1611.1,448.1" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1629.97,117.02 1636.96,110.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1629.97,117.02 1622.98,110.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1629.97,115.99 1629.97,85.91 1700.86,85.91 1700.86,446.43 1612.55,446.43" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1610.7,234.49 1610.7,258.15" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1610.7,258.15 1617.68,251.16" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="1610.7,258.15 1603.71,251.16" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <text x="1581.41" y="274" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cdata</text>
+      <text x="1632.62" y="277" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">0</text>
+      <polyline points="1611.1,358.73 1611.1,393.47" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1611.1,393.47 1618.09,386.49" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1611.1,393.47 1604.11,386.49" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1610.66" cy="412.51" rx="17.78" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1603.97" y="418" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <ellipse cx="1552.98" cy="309.63" rx="17.775" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1546.28" y="315" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <polyline points="1553.17,344.72 1553.17,371.54" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1515.76,419.95 1530.78,419.95" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1530.78,419.95 1523.8,426.94" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1530.78,419.95 1523.8,412.97" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1630.99,339.63 1657.09,339.63" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1611.1,561.18 1618.09,554.19" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1611.1,561.18 1604.11,554.19" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1611.17" cy="580.77" rx="17.775" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1604.48" y="586" font-family="DejaVu Sans" font-size="17.357" fill="#000000">+</text>
+      <polyline points="1611.25,609.58 1618.24,602.6" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1611.25,609.58 1604.26,602.6" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1611.17" cy="628.62" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1604.48" y="634" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <ellipse cx="1552.91" cy="179.72" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1548.83" y="189" font-family="DejaVu Sans" font-size="17.357" fill="#000000">*</text>
+      <polyline points="1572.81,180.05 1579.8,187.04" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1572.81,180.05 1579.8,173.06" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1553.17,198.99 1553.17,233.74" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1553.17,233.74 1560.16,226.75" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1553.17,233.74 1546.18,226.75" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1572.81,180.05 1610.11,180.05" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1553.17,142.9 1553.17,160.53" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1553.17,160.53 1560.16,153.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1553.17,160.53 1546.18,153.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1533.07,252.23 1511.78,252.23 1511.78,65.28" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1510.72,77.33 1715.36,77.33 1715.36,562.73" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1631.17,581.14 1638.15,588.13" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1631.17,581.14 1638.15,574.16" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1631.09,581.13 1715.36,581.13 1715.36,562.73" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1611.31,705.1 1618.3,698.11" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1611.31,705.1 1604.33,698.11" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1609.9,752.17 1616.89,745.18" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1609.9,752.17 1602.91,745.18" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1609.9,752.17 1609.9,726.06" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1609.33,778.92 1609.33,802.57" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1609.33,802.57 1616.32,795.59" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="1609.33,802.57 1602.35,795.59" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <text x="1581.23" y="818" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cdata</text>
+      <text x="1632.44" y="822" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">1</text>
+      <text x="1631.36" y="731" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S4</text>
+      <ellipse cx="1610.45" cy="724.56" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1603.13" y="730" font-family="DejaVu Sans" font-size="17.357" fill="#000000">ld</text>
+      <polyline points="1553.17,400.78 1560.16,393.79" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1553.17,400.78 1546.18,393.79" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1553.17,329.13 1553.17,400.78" stroke="#000000" fill="none" stroke-width="3.355" />
+      <ellipse cx="1552.53" cy="420.89" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1543.47" y="424" font-family="DejaVu Sans" font-size="17.357" fill="#000000">st</text>
+      <ellipse cx="1612.41" cy="137.2" rx="32.38" ry="20.985" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1511.19" y="370" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S2</text>
+      <polyline points="1589.91,763.01 1580.03,763.01" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1589.91,763.01 1589.91,753.13" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1589.91,763.01 1579.92,753.03" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="1494.84" y="60" font-family="DejaVu Sans" font-size="17.357" fill="#000000">InAddressA</text>
+      <polyline points="1611.52,505.08 1618.51,498.09" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1611.52,505.08 1604.53,498.09" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1610.66" cy="525.53" rx="17.78" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1606.51" y="534" font-family="DejaVu Sans" font-size="17.357" fill="#000000">*</text>
+      <polyline points="1630.39,525.86 1637.37,532.85" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1630.39,525.86 1637.37,518.88" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1630.39,525.86 1656.49,525.86" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1611.1,544.78 1611.1,561.18" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1611.52,505.08 1611.52,482.67 1585.05,482.67 1585.05,303.0 1611.18,303.0" stroke="#000000" fill="none" stroke-width="3.355" />
+      <ellipse cx="1584.52" cy="459.82" rx="17.78" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1577.83" y="465" font-family="DejaVu Sans" font-size="17.357" fill="#000000">+</text>
+      <polyline points="1604.74,460.31 1611.73,467.3" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1604.74,460.31 1611.73,453.33" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1604.74,460.31 1623.29,460.31" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="1604.54" y="143" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="1631.55" y="419" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S1</text>
+      <text x="1646.46" y="135" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S0</text>
+      <text x="1511.07" y="315" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S1</text>
+      <text x="1646.46" y="151" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S4</text>
+      <text x="1567.45" y="635" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S1</text>
+      <text x="1565.24" y="220" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S1</text>
+      <rect x="1489.84" y="44.79" width="106.69" height="20.92" rx="0" stroke="#008000" fill="none" stroke-width="2.236" />
+      <text x="1547.23" y="139" font-family="DejaVu Sans" font-size="17.357" fill="#000000">4</text>
+      <polygon points="1567.06,133.39 1561.62,142.81 1545.52,142.81 1539.47,133.47 1545.52,123.96 1561.62,123.96" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1653.91" y="221" font-family="DejaVu Sans" font-size="17.357" fill="#000000">13</text>
+      <polygon points="1678.25,215.32 1672.81,224.75 1656.71,224.75 1650.66,215.4 1656.71,205.9 1672.81,205.9" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1665.83" y="346" font-family="DejaVu Sans" font-size="17.357" fill="#000000">1</text>
+      <polygon points="1684.68,339.55 1679.24,348.97 1663.14,348.97 1657.09,339.63 1663.14,330.12 1679.24,330.12" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1664.25" y="532" font-family="DejaVu Sans" font-size="17.357" fill="#000000">4</text>
+      <polygon points="1684.08,525.78 1678.64,535.2 1662.54,535.2 1656.49,525.86 1662.54,516.36 1678.64,516.36" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1632.03" y="466" font-family="DejaVu Sans" font-size="17.357" fill="#000000">1</text>
+      <polygon points="1650.88,460.23 1645.44,469.65 1629.34,469.65 1623.29,460.31 1629.34,450.81 1645.44,450.81" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1589.24" y="96" font-family="DejaVu Sans" font-size="17.357" fill="#000000">0</text>
+      <polygon points="1608.09,90.22 1602.65,99.65 1586.54,99.65 1580.5,90.31 1586.54,80.8 1602.65,80.8" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1561.14" y="750" font-family="DejaVu Sans" font-size="17.357" fill="#000000">50</text>
+      <polygon points="1585.36,743.6 1579.92,753.03 1563.82,753.03 1557.77,743.68 1563.82,734.18 1579.92,734.18" stroke="#008000" fill="none" stroke-width="0.592" />
+      <text x="1491.54" y="426" font-family="DejaVu Sans" font-size="17.357" fill="#000000">24</text>
+      <polygon points="1515.76,419.95 1510.32,429.37 1494.22,429.37 1488.17,420.03 1494.22,410.53 1510.32,410.53" stroke="#008000" fill="none" stroke-width="0.592" />
+      <polyline points="1553.17,344.72 1560.16,337.73" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1553.17,344.72 1546.18,337.73" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1552.73" cy="363.76" rx="17.775" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1546.03" y="369" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="1516.05" y="449" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S2</text>
+      <polyline points="1611.25,656.99 1618.24,650.0" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1611.25,656.99 1604.26,650.0" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1611.17" cy="676.03" rx="17.775" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1604.48" y="682" font-family="DejaVu Sans" font-size="17.357" fill="#000000">=</text>
+      <text x="1567.45" y="682" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">S4</text>
+      <ellipse cx="1609.46" cy="771.52" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1602.76" y="777" font-family="DejaVu Sans" font-size="17.357" fill="#000000">&lt;</text>
+    </g>
+    <g id="cfg">
+      <text x="1841.69" y="142" font-family="DejaVu Sans" font-size="22.09" fill="#000000">e) CFG</text>
+      <text x="1984.64" y="88" font-family="DejaVu Sans" font-size="17.357" fill="#000000">Exit</text>
+      <polyline points="1896.56,80.98 1889.58,74.0" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1896.56,80.98 1889.58,87.97" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1851.19,62.17 1851.19,42.73 1862.48,42.73" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1862.48,42.73 1855.49,49.71" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1862.48,42.73 1855.49,35.74" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1813.08,81.06 1832.35,81.06" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1832.35,81.06 1825.36,74.08" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1832.35,81.06 1825.36,88.05" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1883.82" cy="41.56" rx="17.78" ry="17.78" stroke="#0000FF" fill="#FFFFFF" stroke-width="3.355" />
+      <ellipse cx="1851.65" cy="80.98" rx="17.775" ry="17.775" stroke="#0000FF" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1840.16" y="86" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">B1</text>
+      <text x="1872.47" y="47" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">B2</text>
+      <polyline points="1896.56,80.98 1870.22,80.98" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1916.91,61.38 1923.9,54.39" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1916.91,61.38 1909.93,54.39" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1852.67,100.92 1859.66,107.9" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1852.67,100.92 1845.68,107.9" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1852.51,100.88 1852.51,112.09 1916.89,112.09 1916.89,101.03" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="1735.87" y="86" font-family="DejaVu Sans" font-size="17.357" fill="#000000">Entry</text>
+      <polyline points="1916.91,61.38 1916.91,41.94 1905.62,41.94" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="1767.14" y="45" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cdata</text>
+      <text x="1818.36" y="48" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">0</text>
+      <text x="1938.69" y="51" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">Cdata</text>
+      <text x="1989.91" y="54" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">1</text>
+      <ellipse cx="1803.13" cy="80.98" rx="17.775" ry="17.775" stroke="#0000FF" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1791.64" y="86" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">B0</text>
+      <polyline points="1827.64,43.11 1849.24,48.9" stroke="#FFB380" fill="#800080" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1944.39,52.4 1938.6,74.0" stroke="#FFB380" fill="#800080" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1926.32,80.98 1945.58,80.98" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1945.58,80.98 1938.6,74.0" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1945.58,80.98 1938.6,87.97" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1964.89" cy="80.89" rx="17.775" ry="17.775" stroke="#0000FF" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1953.4" y="86" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">B4</text>
+      <ellipse cx="1916.08" cy="81.49" rx="17.78" ry="17.78" stroke="#0000FF" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1905.35" y="87" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">B3</text>
+      <text x="1940.19" y="123" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">!Cdata</text>
+      <text x="1998.37" y="127" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">1</text>
+      <polyline points="1940.51,115.35 1918.91,109.56" stroke="#FFB380" fill="#800080" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <text x="1770.56" y="124" font-family="DejaVu Sans" font-size="17.357" fill="#D40000">!Cdata</text>
+      <text x="1828.73" y="127" font-family="DejaVu Sans" font-size="11.282" fill="#D40000">0</text>
+      <polyline points="1834.16,115.07 1875.57,85.43" stroke="#FFB380" fill="#800080" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+    </g>
+    <g id="cdfg">
+      <polyline points="1968.57,549.95 1968.57,637.77" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="1833.27" y="839" font-family="DejaVu Sans" font-size="22.09" fill="#000000">f) CDFG</text>
+      <polyline points="1900.85,296.35 1900.85,331.1" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1900.85,331.1 1907.84,324.11" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1900.85,331.1 1893.87,324.11" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1900.41" cy="351.63" rx="17.78" ry="17.775" stroke="#800080" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1893.72" y="357" font-family="DejaVu Sans" font-size="17.357" fill="#800080">&lt;</text>
+      <polyline points="1920.92,351.96 1927.9,358.95" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1920.92,351.96 1927.9,344.98" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1920.92,351.96 1938.4,351.96" stroke="#000000" fill="none" stroke-width="3.355" />
+      <ellipse cx="1814.13" cy="388.66" rx="17.78" ry="17.78" stroke="#800080" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1807.44" y="394" font-family="DejaVu Sans" font-size="17.357" fill="#800080">+</text>
+      <polyline points="1794.29,388.99 1787.31,395.98" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1794.29,388.99 1787.31,382.01" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1949.91,392.38 1956.89,385.39" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1949.91,392.38 1942.92,385.39" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1962.12,398.18 1971.67,400.73" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1962.12,398.18 1964.68,388.64" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1893.55,453.5 1893.55,429.87" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1893.55,453.5 1900.54,446.51" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1893.55,453.5 1886.57,446.51" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="1888.99" y="482" font-family="DejaVu Sans" font-size="17.357" fill="#800080">*</text>
+      <polyline points="1912.54,472.87 1919.53,479.86" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1912.54,472.87 1919.53,465.89" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1912.54,472.87 1938.65,472.87" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1776.47,666.94 1791.49,666.94" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1791.49,666.94 1784.51,673.93" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1791.49,666.94 1784.51,659.96" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1962.12,398.18 1970.96,393.07" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1968.05,526.83 1975.04,519.84" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1968.05,526.83 1961.07,519.84" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1968.12" cy="546.42" rx="17.775" ry="17.775" stroke="#800080" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1961.43" y="552" font-family="DejaVu Sans" font-size="17.357" fill="#800080">+</text>
+      <ellipse cx="1814.13" cy="316.28" rx="17.78" ry="17.775" stroke="#800080" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1810.06" y="325" font-family="DejaVu Sans" font-size="17.357" fill="#800080">*</text>
+      <polyline points="1834.33,316.61 1841.32,323.6" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1834.33,316.61 1841.32,309.62" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1814.4,335.75 1814.4,370.49" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1814.4,370.49 1821.38,363.51" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1814.4,370.49 1807.41,363.51" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1834.33,316.61 1900.27,316.61" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1814.4,279.46 1814.4,297.09" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1814.4,297.09 1821.38,290.11" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1814.4,297.09 1807.41,290.11" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1794.39,388.98 1772.92,388.98 1772.92,216.62" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1771.91,229.45 2005.42,229.45 2005.42,531.4" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1988.12,546.79 1995.1,553.78" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1988.12,546.79 1995.1,539.81" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1989.11,546.61 2005.37,546.61 2005.37,528.21" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1968.57,637.77 1975.55,630.78" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1968.57,637.77 1961.58,630.78" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1967.15,685.77 1974.14,678.78" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1967.15,685.77 1960.17,678.78" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="1960.02" y="712" font-family="DejaVu Sans" font-size="17.357" fill="#ACA793">&lt;</text>
+      <polyline points="1967.15,685.77 1967.15,665.83" stroke="#000000" fill="none" stroke-width="3.355" />
+      <ellipse cx="1967.7" cy="657.23" rx="17.78" ry="17.775" stroke="#ACA793" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1960.38" y="662" font-family="DejaVu Sans" font-size="17.357" fill="#ACA793">ld</text>
+      <polyline points="1814.25,647.77 1821.24,640.78" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1814.25,647.77 1807.26,640.78" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1814.25,408.27 1814.25,647.77" stroke="#000000" fill="none" stroke-width="3.355" />
+      <ellipse cx="1813.61" cy="667.88" rx="17.775" ry="17.775" stroke="#55DDFF" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1804.55" y="671" font-family="DejaVu Sans" font-size="17.357" fill="#55DDFF">st</text>
+      <polyline points="1920.82,286.53 1927.8,293.52" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1920.82,286.53 1927.8,279.55" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1901.05,254.23 1901.05,267.11" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1901.05,267.11 1908.04,260.13" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1901.05,267.11 1894.06,260.13" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1900.41" cy="286.67" rx="17.78" ry="17.775" stroke="#800080" fill="#FFFFFF" stroke-width="3.355" />
+      <polyline points="1900.85,276.62 1900.85,296.35" stroke="#800080" fill="none" stroke-width="2.396" />
+      <ellipse cx="1900.87" cy="285.85" rx="4.375" ry="4.375" stroke="#800080" fill="none" stroke-width="2.431" />
+      <rect x="1745.83" y="222.18" width="275.14" height="347.73" rx="0" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <rect x="1745.88" y="625.62" width="102.28" height="115.97" rx="0" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1906.37,744.31 1906.37,756.02" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1906.37,756.02 1913.35,749.03" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1906.37,756.02 1899.38,749.03" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="1937.62" y="797" font-family="DejaVu Sans" font-size="17.357" fill="#000000">Exit</text>
+      <rect x="1876.92" y="625.54" width="144.41" height="116.13" rx="0" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1925.33,623.4 1925.33,573.05" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1925.33,573.05 1918.34,580.03" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1925.33,573.05 1932.31,580.03" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1901.97,573.33 1901.97,618.33" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1901.97,618.33 1894.98,611.34" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1901.97,618.33 1908.95,611.34" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1837.06,573.33 1837.06,618.33" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1837.06,618.33 1830.08,611.34" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1837.06,618.33 1844.05,611.34" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1853.25,715.43 1874.47,715.43" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1874.47,715.43 1867.49,708.45" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1874.47,715.43 1867.49,722.42" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="1868.77" y="184" font-family="DejaVu Sans" font-size="17.357" fill="#000000">Entry</text>
+      <ellipse cx="1869.67" cy="528.59" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1860.25" y="534" font-family="DejaVu Sans" font-size="17.357" fill="#008000">br</text>
+      <ellipse cx="1893.32" cy="472.95" rx="17.78" ry="17.78" stroke="#800080" fill="none" stroke-width="3.355" />
+      <polyline points="1869.49,507.9 1876.48,500.92" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="1869.49,507.9 1862.51,500.92" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1907.04" cy="706.38" rx="17.775" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1897.63" y="712" font-family="DejaVu Sans" font-size="17.357" fill="#008000">br</text>
+      <polyline points="1927.64,706.76 1934.62,699.78" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="1927.64,706.76 1934.62,713.74" stroke="#D40000" fill="none" stroke-width="2.236" />
+      <polyline points="1948.85,706.76 1927.64,706.76" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <ellipse cx="1966.71" cy="706.3" rx="17.78" ry="17.78" stroke="#ACA793" fill="none" stroke-width="3.355" />
+      <polyline points="1837.06,564.7 1837.06,528.71 1849.85,528.71" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1837.06,564.7 1830.08,557.72" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1837.06,564.7 1844.05,557.72" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1901.96,564.7 1901.96,528.71 1889.18,528.71" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1901.96,564.7 1908.95,557.72" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1901.96,564.7 1894.98,557.72" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1906.37,725.84 1906.37,737.95" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1906.37,737.95 1913.35,730.96" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1906.37,737.95 1899.38,730.96" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1925.33,629.4 1925.33,670.9 1908.37,670.9 1908.37,687.1" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1925.33,629.4 1932.31,636.38" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1925.33,629.4 1918.34,636.38" stroke="#000000" fill="none" stroke-width="2.236" />
+      <ellipse cx="1804.73" cy="715.29" rx="17.775" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1795.32" y="721" font-family="DejaVu Sans" font-size="17.357" fill="#008000">br</text>
+      <polyline points="1824.41,715.43 1845.63,715.43" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1845.63,715.43 1838.65,708.45" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1845.63,715.43 1838.65,722.42" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1985.8,693.69 1995.68,693.69" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1985.8,693.69 1985.8,683.82" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1985.8,693.69 1995.78,683.71" stroke="#000000" fill="none" stroke-width="3.355" />
+      <text x="1752.97" y="214" font-family="DejaVu Sans" font-size="17.357" fill="#000000">InAddressA</text>
+      <polyline points="1869.49,507.9 1869.49,351.84 1880.86,351.84" stroke="#D40000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <text x="1755.14" y="562" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">B1</text>
+      <text x="1755.2" y="734" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">B2</text>
+      <text x="1995.26" y="733" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">B3</text>
+      <polyline points="1893.68,391.42 1900.66,384.44" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1893.68,391.42 1886.69,384.44" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1907.78,397.91 1917.32,400.46" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1907.78,397.91 1910.34,388.36" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1907.78,397.91 1916.62,392.8" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1949.91,392.38 1949.91,373.57" stroke="#000000" fill="none" stroke-width="3.355" />
+      <rect x="1921.0" y="150.98" width="67.49" height="57.79" rx="0" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1965.8,182.96 1965.8,204.18" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1965.8,204.18 1972.78,197.19" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1965.8,204.18 1958.81,197.19" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="1926.98" y="201" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">B0</text>
+      <ellipse cx="1965.86" cy="174.99" rx="17.775" ry="17.78" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1956.44" y="181" font-family="DejaVu Sans" font-size="17.357" fill="#008000">br</text>
+      <polyline points="1965.8,208.68 1965.8,219.97" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <polyline points="1965.8,219.97 1972.78,212.99" stroke="#000000" fill="none" stroke-width="2.236" />
+      <polyline points="1965.8,219.97 1958.81,212.99" stroke="#000000" fill="none" stroke-width="2.236" />
+      <rect x="1749.39" y="196.34" width="106.69" height="20.92" rx="0" stroke="#000000" fill="none" stroke-width="2.236" />
+      <text x="1808.35" y="276" font-family="DejaVu Sans" font-size="17.357" fill="#000000">4</text>
+      <polygon points="1828.18,269.56 1822.74,278.99 1806.64,278.99 1800.59,269.64 1806.64,260.14 1822.74,260.14" stroke="#000000" fill="none" stroke-width="0.592" />
+      <text x="1941.65" y="358" font-family="DejaVu Sans" font-size="17.357" fill="#000000">13</text>
+      <polygon points="1965.99,351.89 1960.55,361.31 1944.44,361.31 1938.4,351.96 1944.44,342.46 1960.55,342.46" stroke="#000000" fill="none" stroke-width="0.592" />
+      <text x="1895.48" y="251" font-family="DejaVu Sans" font-size="17.357" fill="#000000">0</text>
+      <polygon points="1914.33,244.8 1908.89,254.22 1892.78,254.22 1886.74,244.88 1892.78,235.37 1908.89,235.37" stroke="#000000" fill="none" stroke-width="0.592" />
+      <polygon points="1994.67,389.61 1989.23,399.03 1973.13,399.03 1967.08,389.69 1973.13,380.19 1989.23,380.19" stroke="#000000" fill="#FFFFFF" stroke-width="0.592" />
+      <text x="1975.82" y="396" font-family="DejaVu Sans" font-size="17.357" fill="#000000">1</text>
+      <polygon points="1939.98,387.86 1934.54,397.28 1918.44,397.28 1912.39,387.94 1918.44,378.43 1934.54,378.43" stroke="#000000" fill="#FFFFFF" stroke-width="0.592" />
+      <text x="1921.13" y="394" font-family="DejaVu Sans" font-size="17.357" fill="#000000">1</text>
+      <ellipse cx="1893.24" cy="410.46" rx="17.775" ry="17.775" stroke="#800080" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1886.54" y="416" font-family="DejaVu Sans" font-size="17.357" fill="#800080">+</text>
+      <polyline points="1893.68,391.42 1893.68,374.26 1972.5,374.26 1972.5,310.85 1901.56,310.85" stroke="#000000" fill="none" stroke-width="3.355" />
+      <polyline points="1920.82,286.53 1997.58,286.83 1997.58,438.28 1950.54,438.28 1950.54,431.01" stroke="#000000" fill="none" stroke-width="3.355" />
+      <ellipse cx="1949.33" cy="411.69" rx="17.78" ry="17.78" stroke="#800080" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1942.63" y="417" font-family="DejaVu Sans" font-size="17.357" fill="#800080">+</text>
+      <text x="1946.41" y="479" font-family="DejaVu Sans" font-size="17.357" fill="#000000">4</text>
+      <polygon points="1966.24,472.79 1960.8,482.21 1944.69,482.21 1938.65,472.87 1944.69,463.37 1960.8,463.37" stroke="#000000" fill="none" stroke-width="0.592" />
+      <text x="1993.11" y="681" font-family="DejaVu Sans" font-size="17.357" fill="#000000">50</text>
+      <polygon points="2017.33,674.29 2011.89,683.71 1995.78,683.71 1989.74,674.37 1995.78,664.86 2011.89,664.86" stroke="#000000" fill="none" stroke-width="0.592" />
+      <text x="1752.25" y="673" font-family="DejaVu Sans" font-size="17.357" fill="#000000">24</text>
+      <polygon points="1776.47,666.94 1771.03,676.37 1754.93,676.37 1748.89,667.02 1754.93,657.52 1771.03,657.52" stroke="#000000" fill="none" stroke-width="0.592" />
+      <polyline points="1968.05,526.83 1968.05,499.94 1893.11,499.94 1893.11,492.4" stroke="#000000" fill="none" stroke-width="3.355" />
+      <rect x="1864.15" y="759.13" width="67.5" height="57.79" rx="0" stroke="#000000" fill="none" stroke-width="3.355" stroke-dasharray="3.3546 3.3546" />
+      <text x="1870.13" y="809" font-family="DejaVu Sans" font-size="17.357" fill="#0000FF">B4</text>
+      <ellipse cx="1909.01" cy="783.14" rx="17.78" ry="17.775" stroke="#008000" fill="#FFFFFF" stroke-width="3.355" />
+      <text x="1897.27" y="789" font-family="DejaVu Sans" font-size="17.357" fill="#008000">ret</text>
+    </g>
+    <g id="dividers">
+      <polyline points="377.27,23.05 377.27,843.31" stroke="#000000" fill="none" stroke-width="2.236" stroke-dasharray="2.2364 6.7091" />
+      <polyline points="1046.12,23.05 1046.12,843.31" stroke="#000000" fill="none" stroke-width="2.236" stroke-dasharray="2.2364 6.7091" />
+      <polyline points="1482.26,23.05 1482.26,843.31" stroke="#000000" fill="none" stroke-width="2.236" stroke-dasharray="2.2364 6.7091" />
+      <polyline points="1732.17,23.05 1732.17,843.31" stroke="#000000" fill="none" stroke-width="2.236" stroke-dasharray="2.2364 6.7091" />
+      <polyline points="2022.59,146.57 1733.74,146.57" stroke="#000000" fill="none" stroke-width="2.236" stroke-dasharray="2.2364 6.7091" />
+    </g>
+  </g>
+</svg>

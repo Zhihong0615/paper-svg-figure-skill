@@ -1,0 +1,268 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="644" height="345" viewBox="0 0 644 345">
+  <title>Fork–join Fibonacci</title>
+  <defs>
+    <path id="glyph-40" d="M433 -176 478 -134C344 -21 282 110 282 278C282 446 344 577 478 690L433 732C294 624 208 471 208 278C208 85 294 -68 433 -176Z" />
+    <path id="glyph-41" d="M167 -176C306 -68 392 85 392 278C392 471 306 624 167 732L122 690C256 577 318 446 318 278C318 110 256 -21 122 -134Z" />
+    <path id="glyph-43" d="M267 104H333V299H515V361H333V556H267V361H85V299H267Z" />
+    <path id="glyph-45" d="M85 299H515V361H85Z" />
+    <path id="glyph-49" d="M97 0H530V68H363V638H302C261 616 213 601 138 591V538H281V68H97Z" />
+    <path id="glyph-50" d="M73 0H522V71H312C274 71 233 68 193 65C367 223 487 342 487 462C487 575 407 650 279 650C189 650 126 611 69 553L116 506C157 549 209 583 269 583C363 583 408 531 408 458C408 352 289 240 73 49Z" />
+    <path id="glyph-58" d="M300 346C345 346 381 380 381 430C381 481 345 515 300 515C255 515 219 481 219 430C219 380 255 346 300 346ZM300 -12C345 -12 381 22 381 72C381 123 345 157 300 157C255 157 219 123 219 72C219 22 255 -12 300 -12Z" />
+    <path id="glyph-60" d="M493 48V127L192 330V334L493 537V616L120 363V301Z" />
+    <path id="glyph-61" d="M85 406H515V468H85ZM85 192H515V254H85Z" />
+    <path id="glyph-97" d="M246 -12C315 -12 384 24 438 66H441L448 0H515V298C515 419 451 498 318 498C233 498 151 460 102 428L134 372C179 400 241 430 304 430C398 430 431 374 433 308C182 288 81 235 81 126C81 39 155 -12 246 -12ZM268 54C212 54 161 77 161 132C161 196 225 237 433 254V126C378 80 323 54 268 54Z" />
+    <path id="glyph-98" d="M320 -12C436 -12 540 85 540 251C540 401 469 498 338 498C281 498 219 469 175 424H172L175 518V712H93V0H159L166 54H169C215 13 273 -12 320 -12ZM307 57C272 57 221 73 175 114V356C225 406 275 429 318 429C415 429 455 357 455 250C455 130 392 57 307 57Z" />
+    <path id="glyph-101" d="M318 433C401 433 456 384 463 284H153C168 380 238 433 318 433ZM330 -12C408 -12 470 14 518 46L488 100C444 72 398 54 340 54C239 54 161 110 151 220H534C536 233 538 251 538 270C538 407 456 498 316 498C186 498 68 402 68 244C68 82 184 -12 330 -12Z" />
+    <path id="glyph-102" d="M242 0H323V419H527V486H323V530C323 609 359 657 446 657C488 657 519 652 559 634L578 696C532 715 486 724 438 724C304 724 242 646 242 527V486L103 481V419H242Z" />
+    <path id="glyph-105" d="M316 0H398V486H90V419H316ZM348 588C385 588 414 613 414 652C414 690 385 716 348 716C311 716 282 690 282 652C282 613 311 588 348 588Z" />
+    <path id="glyph-106" d="M194 -217C351 -217 398 -132 398 -12V486H90V419H316V-18C316 -101 290 -150 193 -150C156 -150 117 -140 82 -123L55 -184C94 -203 143 -217 194 -217ZM348 588C385 588 414 613 414 652C414 690 385 716 348 716C311 716 282 690 282 652C282 613 311 588 348 588Z" />
+    <path id="glyph-107" d="M106 0H188V132L303 245L482 0H574L354 295L548 486H454L192 230H188V712H106Z" />
+    <path id="glyph-108" d="M407 -12C460 -12 492 -2 537 17L516 78C483 63 453 56 425 56C367 56 329 86 329 157V712H74V645H247V163C247 48 304 -12 407 -12Z" />
+    <path id="glyph-109" d="M58 0H140V352C164 402 186 427 220 427C256 427 270 398 270 342V0H346V352C372 402 390 427 424 427C460 427 476 398 476 342V0H558V348C558 445 518 498 450 498C394 498 364 466 336 414C322 470 292 498 244 498C188 498 158 467 133 422H131L124 486H58Z" />
+    <path id="glyph-110" d="M93 0H175V339C232 398 271 427 329 427C409 427 441 383 441 291V0H523V302C523 430 470 498 355 498C279 498 223 457 172 403H168L161 486H93Z" />
+    <path id="glyph-111" d="M300 -12C428 -12 540 81 540 242C540 405 428 498 300 498C172 498 60 405 60 242C60 81 172 -12 300 -12ZM300 56C207 56 145 131 145 242C145 354 207 430 300 430C393 430 455 354 455 242C455 131 393 56 300 56Z" />
+    <path id="glyph-112" d="M93 -205H175V-41L171 51H174C217 11 274 -12 319 -12C436 -12 540 85 540 250C540 401 470 498 339 498C279 498 216 467 171 424H168L161 486H93ZM305 57C272 57 221 73 175 114V356C225 406 275 429 318 429C415 429 455 357 455 250C455 130 392 57 305 57Z" />
+    <path id="glyph-114" d="M146 0H228V285C286 386 355 424 428 424C466 424 484 419 518 407L537 478C507 493 477 498 441 498C351 498 275 449 224 371H221L214 486H146Z" />
+    <path id="glyph-115" d="M310 -12C449 -12 526 54 526 133C526 207 487 248 325 283C226 304 184 322 184 364C184 401 213 434 296 434C358 434 414 414 459 383L499 436C451 469 377 498 303 498C170 498 101 438 101 360C101 287 165 244 291 218C423 191 443 165 443 128C443 87 402 52 320 52C230 52 165 78 109 118L71 64C130 23 215 -12 310 -12Z" />
+    <path id="glyph-116" d="M394 -12C455 -12 502 1 546 17L528 77C493 64 457 55 411 55C317 55 288 101 288 188V419H527V486H288V642H220L209 486L69 481V419H206V189C206 69 252 -12 394 -12Z" />
+    <path id="glyph-117" d="M246 -12C321 -12 378 28 427 85H431L438 0H505V486H423V149C369 86 328 59 272 59C191 59 160 103 160 195V486H77V184C77 56 130 -12 246 -12Z" />
+    <path id="glyph-119" d="M114 0H220L274 232C282 266 290 314 298 376H302C310 314 318 266 326 232L382 0H488L592 486H516L458 204C449 158 444 116 436 70H432C426 116 413 158 402 204L344 456H262L202 204C191 159 180 116 174 70H170C164 116 157 158 148 204L90 486H8Z" />
+    <path id="glyph-120" d="M64 0H152L232 112C252 143 272 171 292 200H296C317 172 340 140 360 112L445 0H535L349 245L522 486H435L362 381C345 354 325 324 307 297H303C283 324 263 353 246 379L169 486H78L249 252Z" />
+    <path id="glyph-121" d="M131 -209C241 -209 301 -136 337 -40L551 486H473L367 217C351 173 332 122 315 76H311C291 123 270 174 251 217L132 486H49L276 -1L261 -37C237 -97 196 -141 128 -141C113 -141 97 -138 84 -134L67 -199C84 -205 108 -209 131 -209Z" />
+  </defs>
+  <rect width="644" height="345" fill="#FFFFFF" />
+  <g id="fibonacci-listing">
+    <g id="line-1">
+      <title>task fib (int n):</title>
+      <text x="30.32" y="43" text-anchor="end" font-family="Nimbus Roman" font-size="19.51" fill="#7F7F7F">1</text>
+      <g aria-label="task" fill="#000000">
+        <use transform="translate(50.0000 43.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-116" />
+        <use transform="translate(68.5000 43.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-97" />
+        <use transform="translate(87.5000 43.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-115" />
+        <use transform="translate(106.0000 43.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-107" />
+      </g>
+      <g aria-label="fib" fill="#000000">
+        <use transform="translate(143.5000 43.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-102" />
+        <use transform="translate(162.0000 43.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-105" />
+        <use transform="translate(181.0000 43.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-98" />
+      </g>
+      <g aria-label="(" fill="#000000">
+        <use transform="translate(218.5000 43.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-40" />
+      </g>
+      <g aria-label="int" fill="#EC008B">
+        <use transform="translate(237.0000 43.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-105" />
+        <use transform="translate(256.0000 43.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-110" />
+        <use transform="translate(274.5000 43.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-116" />
+      </g>
+      <g aria-label="n" fill="#000000">
+        <use transform="translate(312.0000 43.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-110" />
+      </g>
+      <g aria-label="):" fill="#000000">
+        <use transform="translate(331.0000 43.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-41" />
+        <use transform="translate(349.5000 43.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-58" />
+      </g>
+    </g>
+    <g id="line-2">
+      <title>if(n &lt; 2):</title>
+      <text x="30.32" y="78" text-anchor="end" font-family="Nimbus Roman" font-size="19.51" fill="#7F7F7F">2</text>
+      <g aria-label="if" fill="#EC008B">
+        <use transform="translate(124.5000 78.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-105" />
+        <use transform="translate(143.5000 78.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-102" />
+      </g>
+      <g aria-label="(" fill="#000000">
+        <use transform="translate(162.0000 78.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-40" />
+      </g>
+      <g aria-label="n" fill="#000000">
+        <use transform="translate(181.0000 78.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-110" />
+      </g>
+      <g aria-label="&lt;" fill="#000000">
+        <use transform="translate(218.5000 78.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-60" />
+      </g>
+      <g aria-label="2" fill="#000000">
+        <use transform="translate(256.0000 78.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-50" />
+      </g>
+      <g aria-label="):" fill="#000000">
+        <use transform="translate(274.5000 78.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-41" />
+        <use transform="translate(293.5000 78.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-58" />
+      </g>
+    </g>
+    <g id="line-3">
+      <title>return n</title>
+      <text x="30.32" y="113" text-anchor="end" font-family="Nimbus Roman" font-size="19.51" fill="#7F7F7F">3</text>
+      <g aria-label="return" fill="#EC008B">
+        <use transform="translate(199.5000 113.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-114" />
+        <use transform="translate(218.5000 113.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-101" />
+        <use transform="translate(237.0000 113.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-116" />
+        <use transform="translate(256.0000 113.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-117" />
+        <use transform="translate(274.5000 113.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-114" />
+        <use transform="translate(293.5000 113.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-110" />
+      </g>
+      <g aria-label="n" fill="#000000">
+        <use transform="translate(331.0000 113.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-110" />
+      </g>
+    </g>
+    <g id="line-4">
+      <title>else:</title>
+      <text x="30.32" y="148" text-anchor="end" font-family="Nimbus Roman" font-size="19.51" fill="#7F7F7F">4</text>
+      <g aria-label="else" fill="#EC008B">
+        <use transform="translate(124.5000 148.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-101" />
+        <use transform="translate(143.5000 148.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-108" />
+        <use transform="translate(162.0000 148.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-115" />
+        <use transform="translate(181.0000 148.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-101" />
+      </g>
+      <g aria-label=":" fill="#000000">
+        <use transform="translate(199.5000 148.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-58" />
+      </g>
+    </g>
+    <g id="line-5">
+      <title>int x = spawn(fib(n-1))</title>
+      <text x="30.32" y="183" text-anchor="end" font-family="Nimbus Roman" font-size="19.51" fill="#7F7F7F">5</text>
+      <g aria-label="int" fill="#EC008B">
+        <use transform="translate(199.5000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-105" />
+        <use transform="translate(218.5000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-110" />
+        <use transform="translate(237.0000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-116" />
+      </g>
+      <g aria-label="x" fill="#000000">
+        <use transform="translate(274.5000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-120" />
+      </g>
+      <g aria-label="=" fill="#000000">
+        <use transform="translate(312.0000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-61" />
+      </g>
+      <g aria-label="spawn" fill="#000000">
+        <use transform="translate(349.5000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-115" />
+        <use transform="translate(368.0000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-112" />
+        <use transform="translate(387.0000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-97" />
+        <use transform="translate(405.5000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-119" />
+        <use transform="translate(424.5000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-110" />
+      </g>
+      <g aria-label="(" fill="#000000">
+        <use transform="translate(443.0000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-40" />
+      </g>
+      <g aria-label="fib" fill="#000000">
+        <use transform="translate(462.0000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-102" />
+        <use transform="translate(480.5000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-105" />
+        <use transform="translate(499.5000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-98" />
+      </g>
+      <g aria-label="(" fill="#000000">
+        <use transform="translate(518.0000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-40" />
+      </g>
+      <g aria-label="n" fill="#000000">
+        <use transform="translate(537.0000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-110" />
+      </g>
+      <g aria-label="-" fill="#000000">
+        <use transform="translate(555.5000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-45" />
+      </g>
+      <g aria-label="1" fill="#000000">
+        <use transform="translate(574.0000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-49" />
+      </g>
+      <g aria-label="))" fill="#000000">
+        <use transform="translate(593.0000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-41" />
+        <use transform="translate(611.5000 183.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-41" />
+      </g>
+    </g>
+    <g id="line-6">
+      <title>int y = spawn(fib(n-2))</title>
+      <text x="30.32" y="219" text-anchor="end" font-family="Nimbus Roman" font-size="19.51" fill="#7F7F7F">6</text>
+      <g aria-label="int" fill="#EC008B">
+        <use transform="translate(199.5000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-105" />
+        <use transform="translate(218.5000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-110" />
+        <use transform="translate(237.0000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-116" />
+      </g>
+      <g aria-label="y" fill="#000000">
+        <use transform="translate(274.5000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-121" />
+      </g>
+      <g aria-label="=" fill="#000000">
+        <use transform="translate(312.0000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-61" />
+      </g>
+      <g aria-label="spawn" fill="#000000">
+        <use transform="translate(349.5000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-115" />
+        <use transform="translate(368.0000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-112" />
+        <use transform="translate(387.0000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-97" />
+        <use transform="translate(405.5000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-119" />
+        <use transform="translate(424.5000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-110" />
+      </g>
+      <g aria-label="(" fill="#000000">
+        <use transform="translate(443.0000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-40" />
+      </g>
+      <g aria-label="fib" fill="#000000">
+        <use transform="translate(462.0000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-102" />
+        <use transform="translate(480.5000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-105" />
+        <use transform="translate(499.5000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-98" />
+      </g>
+      <g aria-label="(" fill="#000000">
+        <use transform="translate(518.0000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-40" />
+      </g>
+      <g aria-label="n" fill="#000000">
+        <use transform="translate(537.0000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-110" />
+      </g>
+      <g aria-label="-" fill="#000000">
+        <use transform="translate(555.5000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-45" />
+      </g>
+      <g aria-label="2" fill="#000000">
+        <use transform="translate(574.0000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-50" />
+      </g>
+      <g aria-label="))" fill="#000000">
+        <use transform="translate(593.0000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-41" />
+        <use transform="translate(611.5000 219.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-41" />
+      </g>
+    </g>
+    <g id="line-7">
+      <title>join()</title>
+      <text x="30.32" y="254" text-anchor="end" font-family="Nimbus Roman" font-size="19.51" fill="#7F7F7F">7</text>
+      <g aria-label="join" fill="#000000">
+        <use transform="translate(199.5000 254.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-106" />
+        <use transform="translate(218.5000 254.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-111" />
+        <use transform="translate(237.0000 254.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-105" />
+        <use transform="translate(256.0000 254.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-110" />
+      </g>
+      <g aria-label="()" fill="#000000">
+        <use transform="translate(274.5000 254.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-40" />
+        <use transform="translate(293.5000 254.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-41" />
+      </g>
+    </g>
+    <g id="line-8">
+      <title>int sum = x + y</title>
+      <text x="30.32" y="289" text-anchor="end" font-family="Nimbus Roman" font-size="19.51" fill="#7F7F7F">8</text>
+      <g aria-label="int" fill="#EC008B">
+        <use transform="translate(199.5000 289.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-105" />
+        <use transform="translate(218.5000 289.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-110" />
+        <use transform="translate(237.0000 289.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-116" />
+      </g>
+      <g aria-label="sum" fill="#000000">
+        <use transform="translate(274.5000 289.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-115" />
+        <use transform="translate(293.5000 289.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-117" />
+        <use transform="translate(312.0000 289.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-109" />
+      </g>
+      <g aria-label="=" fill="#000000">
+        <use transform="translate(349.5000 289.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-61" />
+      </g>
+      <g aria-label="x" fill="#000000">
+        <use transform="translate(387.0000 289.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-120" />
+      </g>
+      <g aria-label="+" fill="#000000">
+        <use transform="translate(424.5000 289.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-43" />
+      </g>
+      <g aria-label="y" fill="#000000">
+        <use transform="translate(462.0000 289.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-121" />
+      </g>
+    </g>
+    <g id="line-9">
+      <title>return sum</title>
+      <text x="30.32" y="324" text-anchor="end" font-family="Nimbus Roman" font-size="19.51" fill="#7F7F7F">9</text>
+      <g aria-label="return" fill="#EC008B">
+        <use transform="translate(199.5000 324.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-114" />
+        <use transform="translate(218.5000 324.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-101" />
+        <use transform="translate(237.0000 324.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-116" />
+        <use transform="translate(256.0000 324.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-117" />
+        <use transform="translate(274.5000 324.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-114" />
+        <use transform="translate(293.5000 324.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-110" />
+      </g>
+      <g aria-label="sum" fill="#000000">
+        <use transform="translate(331.0000 324.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-115" />
+        <use transform="translate(349.5000 324.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-117" />
+        <use transform="translate(368.0000 324.0000) scale(0.031216 -0.031216)" xlink:href="#glyph-109" />
+      </g>
+    </g>
+  </g>
+</svg>

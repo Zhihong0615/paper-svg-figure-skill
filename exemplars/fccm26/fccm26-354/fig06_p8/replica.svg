@@ -1,0 +1,283 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1831" height="437" viewBox="0 0 1831 437" font-family="DejaVu Sans">
+  <title>Success rate of placement algorithms by benchmark category</title>
+  <rect x="0" y="0" width="1831" height="437" fill="#ffffff" />
+  <g id="benchmark-categories">
+    <g id="category-1">
+      <g id="category-1-manual">
+        <rect x="205.7150" y="119.1720" width="25.3100" height="194.8880" fill="#1f77b4" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(223.367 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-1-amd">
+        <rect x="231.0250" y="195.1783" width="25.3100" height="118.8817" fill="#ff7e0e" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(248.677 178.085) rotate(-55)">61</text>
+      </g>
+      <g id="category-1-bb">
+        <rect x="256.3350" y="123.0698" width="25.3100" height="190.9902" fill="#2c9f2c" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(273.987 105.976) rotate(-55)">98</text>
+      </g>
+      <g id="category-1-bbcg">
+        <rect x="281.6450" y="123.0698" width="25.3100" height="190.9902" fill="#d52728" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(299.297 105.976) rotate(-55)">98</text>
+      </g>
+      <g id="category-1-sa_milp">
+        <rect x="306.9550" y="158.1496" width="25.3100" height="155.9104" fill="#9367bc" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(324.607 141.056) rotate(-55)">80</text>
+      </g>
+      <g id="category-1-lsmo">
+        <rect x="332.2650" y="123.0698" width="25.3100" height="190.9902" fill="#8b554a" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(349.917 105.976) rotate(-55)">98</text>
+      </g>
+      <g id="category-1-milp">
+        <rect x="357.5750" y="119.1720" width="25.3100" height="194.8880" fill="#e277c2" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(375.227 96.882) rotate(-55)">100</text>
+      </g>
+      <line x1="294.3000" x2="294.3000" y1="314.0600" y2="319.9600" stroke="#000000" stroke-width="1.1500" />
+      <text x="294.3000" y="340.4000" text-anchor="middle" font-size="19.4900">Small Pipeline</text>
+      <text x="294.3000" y="362.0500" text-anchor="middle" font-size="19.4900">Synthetic</text>
+      <text x="294.3000" y="383.7000" text-anchor="middle" font-size="19.4900">(N=56)</text>
+    </g>
+    <g id="category-2">
+      <g id="category-2-manual">
+        <rect x="430.7350" y="119.1720" width="25.3100" height="194.8880" fill="#1f77b4" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(448.387 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-2-amd">
+        <rect x="456.0450" y="255.5936" width="25.3100" height="58.4664" fill="#ff7e0e" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(473.697 238.500) rotate(-55)">30</text>
+      </g>
+      <g id="category-2-bb">
+        <rect x="481.3550" y="142.5586" width="25.3100" height="171.5014" fill="#2c9f2c" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(499.007 125.465) rotate(-55)">88</text>
+      </g>
+      <g id="category-2-bbcg">
+        <rect x="506.6650" y="123.0698" width="25.3100" height="190.9902" fill="#d52728" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(524.317 105.976) rotate(-55)">98</text>
+      </g>
+      <g id="category-2-sa_milp">
+        <rect x="531.9750" y="193.2294" width="25.3100" height="120.8306" fill="#9367bc" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(549.627 176.136) rotate(-55)">62</text>
+      </g>
+      <g id="category-2-lsmo">
+        <rect x="557.2850" y="134.7630" width="25.3100" height="179.2970" fill="#8b554a" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(574.937 117.669) rotate(-55)">92</text>
+      </g>
+      <g id="category-2-milp">
+        <rect x="582.5950" y="185.4339" width="25.3100" height="128.6261" fill="#e277c2" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(600.247 168.340) rotate(-55)">66</text>
+      </g>
+      <line x1="519.3200" x2="519.3200" y1="314.0600" y2="319.9600" stroke="#000000" stroke-width="1.1500" />
+      <text x="519.3200" y="340.4000" text-anchor="middle" font-size="19.4900">Large Pipeline</text>
+      <text x="519.3200" y="362.0500" text-anchor="middle" font-size="19.4900">Synthetic</text>
+      <text x="519.3200" y="383.7000" text-anchor="middle" font-size="19.4900">(N=50)</text>
+    </g>
+    <g id="category-3">
+      <g id="category-3-manual">
+        <rect x="655.7550" y="119.1720" width="25.3100" height="194.8880" fill="#1f77b4" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(673.407 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-3-amd">
+        <rect x="681.0650" y="142.5586" width="25.3100" height="171.5014" fill="#ff7e0e" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(698.717 125.465) rotate(-55)">88</text>
+      </g>
+      <g id="category-3-bb">
+        <rect x="706.3750" y="123.0698" width="25.3100" height="190.9902" fill="#2c9f2c" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(724.027 105.976) rotate(-55)">98</text>
+      </g>
+      <g id="category-3-bbcg">
+        <rect x="731.6850" y="119.1720" width="25.3100" height="194.8880" fill="#d52728" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(749.337 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-3-sa_milp">
+        <rect x="756.9950" y="132.8142" width="25.3100" height="181.2458" fill="#9367bc" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(774.647 115.721) rotate(-55)">93</text>
+      </g>
+      <g id="category-3-lsmo">
+        <rect x="782.3050" y="119.1720" width="25.3100" height="194.8880" fill="#8b554a" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(799.957 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-3-milp">
+        <rect x="807.6150" y="132.8142" width="25.3100" height="181.2458" fill="#e277c2" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(825.267 115.721) rotate(-55)">93</text>
+      </g>
+      <line x1="744.3400" x2="744.3400" y1="314.0600" y2="319.9600" stroke="#000000" stroke-width="1.1500" />
+      <text x="744.3400" y="340.4000" text-anchor="middle" font-size="19.4900">Small Feedback Loop</text>
+      <text x="744.3400" y="362.0500" text-anchor="middle" font-size="19.4900">Synthetic</text>
+      <text x="744.3400" y="383.7000" text-anchor="middle" font-size="19.4900">(N=40)</text>
+    </g>
+    <g id="category-4">
+      <g id="category-4-manual">
+        <rect x="880.7750" y="119.1720" width="25.3100" height="194.8880" fill="#1f77b4" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(898.427 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-4-amd">
+        <rect x="906.0850" y="175.6895" width="25.3100" height="138.3705" fill="#ff7e0e" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(923.737 158.596) rotate(-55)">71</text>
+      </g>
+      <g id="category-4-bb">
+        <rect x="931.3950" y="119.1720" width="25.3100" height="194.8880" fill="#2c9f2c" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(949.047 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-4-bbcg">
+        <rect x="956.7050" y="119.1720" width="25.3100" height="194.8880" fill="#d52728" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(974.357 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-4-sa_milp">
+        <rect x="982.0150" y="142.5586" width="25.3100" height="171.5014" fill="#9367bc" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(999.667 125.465) rotate(-55)">88</text>
+      </g>
+      <g id="category-4-lsmo">
+        <rect x="1007.3250" y="123.0698" width="25.3100" height="190.9902" fill="#8b554a" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1024.977 105.976) rotate(-55)">98</text>
+      </g>
+      <g id="category-4-milp">
+        <rect x="1032.6350" y="175.6895" width="25.3100" height="138.3705" fill="#e277c2" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1050.287 158.596) rotate(-55)">71</text>
+      </g>
+      <line x1="969.3600" x2="969.3600" y1="314.0600" y2="319.9600" stroke="#000000" stroke-width="1.1500" />
+      <text x="969.3600" y="340.4000" text-anchor="middle" font-size="19.4900">Large Feedback Loop</text>
+      <text x="969.3600" y="362.0500" text-anchor="middle" font-size="19.4900">Synthetic</text>
+      <text x="969.3600" y="383.7000" text-anchor="middle" font-size="19.4900">(N=42)</text>
+    </g>
+    <g id="category-5">
+      <g id="category-5-manual">
+        <rect x="1105.7950" y="119.1720" width="25.3100" height="194.8880" fill="#1f77b4" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1123.447 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-5-amd">
+        <rect x="1131.1050" y="119.1720" width="25.3100" height="194.8880" fill="#ff7e0e" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1148.757 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-5-bb">
+        <rect x="1156.4150" y="119.1720" width="25.3100" height="194.8880" fill="#2c9f2c" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1174.067 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-5-bbcg">
+        <rect x="1181.7250" y="119.1720" width="25.3100" height="194.8880" fill="#d52728" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1199.377 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-5-sa_milp">
+        <rect x="1207.0350" y="146.4563" width="25.3100" height="167.6037" fill="#9367bc" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1224.687 129.363) rotate(-55)">86</text>
+      </g>
+      <g id="category-5-lsmo">
+        <rect x="1232.3450" y="119.1720" width="25.3100" height="194.8880" fill="#8b554a" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1249.997 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-5-milp">
+        <rect x="1257.6550" y="119.1720" width="25.3100" height="194.8880" fill="#e277c2" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1275.307 96.882) rotate(-55)">100</text>
+      </g>
+      <line x1="1194.3800" x2="1194.3800" y1="314.0600" y2="319.9600" stroke="#000000" stroke-width="1.1500" />
+      <text x="1194.3800" y="340.4000" text-anchor="middle" font-size="19.4900">Small</text>
+      <text x="1194.3800" y="362.0500" text-anchor="middle" font-size="19.4900">Real World Application</text>
+      <text x="1194.3800" y="383.7000" text-anchor="middle" font-size="19.4900">(N=7)</text>
+    </g>
+    <g id="category-6">
+      <g id="category-6-manual">
+        <rect x="1330.8150" y="119.1720" width="25.3100" height="194.8880" fill="#1f77b4" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1348.467 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-6-amd">
+        <rect x="1356.1250" y="202.9738" width="25.3100" height="111.0862" fill="#ff7e0e" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1373.777 185.880) rotate(-55)">57</text>
+      </g>
+      <g id="category-6-bb">
+        <rect x="1381.4350" y="119.1720" width="25.3100" height="194.8880" fill="#2c9f2c" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1399.087 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-6-bbcg">
+        <rect x="1406.7450" y="119.1720" width="25.3100" height="194.8880" fill="#d52728" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1424.397 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-6-sa_milp">
+        <rect x="1432.0550" y="202.9738" width="25.3100" height="111.0862" fill="#9367bc" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1449.707 185.880) rotate(-55)">57</text>
+      </g>
+      <g id="category-6-lsmo">
+        <rect x="1457.3650" y="146.4563" width="25.3100" height="167.6037" fill="#8b554a" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1475.017 129.363) rotate(-55)">86</text>
+      </g>
+      <g id="category-6-milp">
+        <rect x="1482.6750" y="286.7757" width="25.3100" height="27.2843" fill="#e277c2" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1500.327 269.682) rotate(-55)">14</text>
+      </g>
+      <line x1="1419.4000" x2="1419.4000" y1="314.0600" y2="319.9600" stroke="#000000" stroke-width="1.1500" />
+      <text x="1419.4000" y="340.4000" text-anchor="middle" font-size="19.4900">Large</text>
+      <text x="1419.4000" y="362.0500" text-anchor="middle" font-size="19.4900">Real World Application</text>
+      <text x="1419.4000" y="383.7000" text-anchor="middle" font-size="19.4900">(N=7)</text>
+    </g>
+    <g id="category-7">
+      <g id="category-7-manual">
+        <rect x="1555.8350" y="119.1720" width="25.3100" height="194.8880" fill="#1f77b4" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1573.487 96.882) rotate(-55)">100</text>
+      </g>
+      <g id="category-7-amd">
+        <rect x="1581.1450" y="193.2294" width="25.3100" height="120.8306" fill="#ff7e0e" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1598.797 176.136) rotate(-55)">62</text>
+      </g>
+      <g id="category-7-bb">
+        <rect x="1606.4550" y="126.9675" width="25.3100" height="187.0925" fill="#2c9f2c" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1624.107 109.874) rotate(-55)">96</text>
+      </g>
+      <g id="category-7-bbcg">
+        <rect x="1631.7650" y="121.1209" width="25.3100" height="192.9391" fill="#d52728" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1649.417 104.027) rotate(-55)">99</text>
+      </g>
+      <g id="category-7-sa_milp">
+        <rect x="1657.0750" y="160.0985" width="25.3100" height="153.9615" fill="#9367bc" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1674.727 143.005) rotate(-55)">79</text>
+      </g>
+      <g id="category-7-lsmo">
+        <rect x="1682.3850" y="125.0186" width="25.3100" height="189.0414" fill="#8b554a" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1700.037 107.925) rotate(-55)">97</text>
+      </g>
+      <g id="category-7-milp">
+        <rect x="1707.6950" y="156.2007" width="25.3100" height="157.8593" fill="#e277c2" />
+        <text x="0" y="0" text-anchor="middle" font-size="19.9500" transform="translate(1725.347 139.107) rotate(-55)">81</text>
+      </g>
+      <line x1="1644.4200" x2="1644.4200" y1="314.0600" y2="319.9600" stroke="#000000" stroke-width="1.1500" />
+      <text x="1644.4200" y="340.4000" text-anchor="middle" font-size="19.4900">Total</text>
+      <text x="1644.4200" y="362.0500" text-anchor="middle" font-size="19.4900">(N=202)</text>
+    </g>
+  </g>
+  <g id="axes-and-grid">
+    <line x1="123.6000" x2="129.3000" y1="314.0600" y2="314.0600" stroke="#000000" stroke-width="1.1500" />
+    <text x="118.1000" y="322.5600" text-anchor="end" font-size="22.8000">0</text>
+    <line x1="123.6000" x2="129.3000" y1="265.3380" y2="265.3380" stroke="#000000" stroke-width="1.1500" />
+    <text x="118.1000" y="273.8380" text-anchor="end" font-size="22.8000">25</text>
+    <line x1="129.3000" x2="1809.4200" y1="265.3380" y2="265.3380" stroke="#b0b0b0" stroke-width="1.3000" stroke-dasharray="4.55 2.31" opacity="0.6500" />
+    <line x1="123.6000" x2="129.3000" y1="216.6160" y2="216.6160" stroke="#000000" stroke-width="1.1500" />
+    <text x="118.1000" y="225.1160" text-anchor="end" font-size="22.8000">50</text>
+    <line x1="129.3000" x2="1809.4200" y1="216.6160" y2="216.6160" stroke="#b0b0b0" stroke-width="1.3000" stroke-dasharray="4.55 2.31" opacity="0.6500" />
+    <line x1="123.6000" x2="129.3000" y1="167.8940" y2="167.8940" stroke="#000000" stroke-width="1.1500" />
+    <text x="118.1000" y="176.3940" text-anchor="end" font-size="22.8000">75</text>
+    <line x1="129.3000" x2="1809.4200" y1="167.8940" y2="167.8940" stroke="#b0b0b0" stroke-width="1.3000" stroke-dasharray="4.55 2.31" opacity="0.6500" />
+    <line x1="123.6000" x2="129.3000" y1="119.1720" y2="119.1720" stroke="#000000" stroke-width="1.1500" />
+    <text x="118.1000" y="127.6720" text-anchor="end" font-size="22.8000">100</text>
+    <line x1="129.3000" x2="1809.4200" y1="119.1720" y2="119.1720" stroke="#b0b0b0" stroke-width="1.3000" stroke-dasharray="4.55 2.31" opacity="0.6500" />
+    <line x1="123.6000" x2="129.3000" y1="70.4500" y2="70.4500" stroke="#000000" stroke-width="1.1500" />
+    <text x="118.1000" y="78.9500" text-anchor="end" font-size="22.8000">125</text>
+    <rect x="129.3000" y="70.4500" width="1680.1200" height="243.6100" fill="none" stroke="#000000" stroke-width="1.3000" />
+    <text x="969.3600" y="411.6000" text-anchor="middle" font-size="22.8000" font-weight="bold">Benchmark Categories</text>
+    <text x="0" y="0" text-anchor="middle" font-size="22.8000" font-weight="bold" transform="translate(38 196.2) rotate(-90)">Successfully Solved</text>
+    <text x="0" y="0" text-anchor="middle" font-size="22.8000" font-weight="bold" transform="translate(63.3 191.9) rotate(-90)">Benchmarks (%)</text>
+  </g>
+  <g id="legend">
+    <rect x="204.4000" y="21" width="1530" height="39.9000" fill="#fefefe" rx="4.4000" stroke="#d5d5d5" stroke-width="1.6500" />
+    <rect x="213.4000" y="31.4500" width="45.5500" height="15.7000" fill="#1f77b4" />
+    <text x="276.9500" y="47.2000" text-anchor="start" font-size="22.8000">Manual Placement</text>
+    <rect x="531.7000" y="31.4500" width="45.5500" height="15.7000" fill="#ff7e0e" />
+    <text x="595.2500" y="47.2000" text-anchor="start" font-size="22.8000">AMD Placer</text>
+    <rect x="769.9000" y="31.4500" width="45.5500" height="15.7000" fill="#2c9f2c" />
+    <text x="833.4500" y="47.2000" text-anchor="start" font-size="22.8000">SA + BB</text>
+    <rect x="973.7000" y="31.4500" width="45.5500" height="15.7000" fill="#d52728" />
+    <text x="1037.2500" y="47.2000" text-anchor="start" font-size="22.8000">SA + BBCG</text>
+    <rect x="1210.5000" y="31.4500" width="45.5500" height="15.7000" fill="#9367bc" />
+    <text x="1274.0500" y="47.2000" text-anchor="start" font-size="22.8000">SA + MILP</text>
+    <rect x="1435.8000" y="31.4500" width="45.5500" height="15.7000" fill="#8b554a" />
+    <text x="1499.3500" y="47.2000" text-anchor="start" font-size="22.8000">LSMO</text>
+    <rect x="1609.2000" y="31.4500" width="45.5500" height="15.7000" fill="#e277c2" />
+    <text x="1672.7500" y="47.2000" text-anchor="start" font-size="22.8000">MILP</text>
+  </g>
+</svg>

@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="DejaVu Serif" xmlns="http://www.w3.org/2000/svg" width="1045" height="587" viewBox="0 0 1045 587">
+  <rect x="0" y="0" width="1045" height="587" fill="#ffffff" />
+  <defs>
+    <filter id="print-antialias" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.35" />
+    </filter>
+  </defs>
+  <g id="chart" filter="url(#print-antialias)">
+    <g id="title">
+      <text x="522.75" y="39.25" font-size="25.23" text-anchor="middle">Latency Penalty of Crossing the PL-AIE Boundary</text>
+      <text x="522.75" y="67.45" font-size="25.23" text-anchor="middle">(16 layers, batch=8, int8, VEK280)</text>
+    </g>
+    <g id="grid">
+      <line x1="116.04" y1="109.89" x2="116.04" y2="509.52" stroke="#e3e3e3" stroke-width="1.15" />
+      <line x1="260.27" y1="109.89" x2="260.27" y2="509.52" stroke="#e3e3e3" stroke-width="1.15" />
+      <line x1="403.86" y1="109.89" x2="403.86" y2="509.52" stroke="#e3e3e3" stroke-width="1.15" />
+      <line x1="547.9799999999999" y1="109.89" x2="547.9799999999999" y2="509.52" stroke="#e3e3e3" stroke-width="1.15" />
+      <line x1="692.2099999999999" y1="109.89" x2="692.2099999999999" y2="509.52" stroke="#e3e3e3" stroke-width="1.15" />
+      <line x1="835.8" y1="109.89" x2="835.8" y2="509.52" stroke="#e3e3e3" stroke-width="1.15" />
+      <line x1="979.9199999999998" y1="109.89" x2="979.9199999999998" y2="509.52" stroke="#e3e3e3" stroke-width="1.15" />
+      <line x1="72.73" y1="455.13" x2="1023.51" y2="455.13" stroke="#e3e3e3" stroke-width="1.15" />
+      <line x1="72.73" y1="366.79999999999995" x2="1023.51" y2="366.79999999999995" stroke="#e3e3e3" stroke-width="1.15" />
+      <line x1="72.73" y1="278.2" x2="1023.51" y2="278.2" stroke="#e3e3e3" stroke-width="1.15" />
+      <line x1="72.73" y1="189.87" x2="1023.51" y2="189.87" stroke="#e3e3e3" stroke-width="1.15" />
+    </g>
+    <g id="axis-ticks">
+      <line x1="116.04" y1="509.52" x2="116.04" y2="515.22" stroke="#000000" stroke-width="1.35" />
+      <text x="116.54" y="535.15" font-size="19.1" text-anchor="middle">2</text>
+      <line x1="260.02" y1="509.52" x2="260.02" y2="515.22" stroke="#000000" stroke-width="1.35" />
+      <text x="260.52" y="535.15" font-size="19.1" text-anchor="middle">4</text>
+      <line x1="404.0" y1="509.52" x2="404.0" y2="515.22" stroke="#000000" stroke-width="1.35" />
+      <text x="404.5" y="535.15" font-size="19.1" text-anchor="middle">6</text>
+      <line x1="547.9799999999999" y1="509.52" x2="547.9799999999999" y2="515.22" stroke="#000000" stroke-width="1.35" />
+      <text x="548.4799999999999" y="535.15" font-size="19.1" text-anchor="middle">8</text>
+      <line x1="691.9599999999999" y1="509.52" x2="691.9599999999999" y2="515.22" stroke="#000000" stroke-width="1.35" />
+      <text x="692.4599999999999" y="535.15" font-size="19.1" text-anchor="middle">10</text>
+      <line x1="835.9399999999999" y1="509.52" x2="835.9399999999999" y2="515.22" stroke="#000000" stroke-width="1.35" />
+      <text x="836.4399999999999" y="535.15" font-size="19.1" text-anchor="middle">12</text>
+      <line x1="979.9199999999998" y1="509.52" x2="979.9199999999998" y2="515.22" stroke="#000000" stroke-width="1.35" />
+      <text x="980.4199999999998" y="535.15" font-size="19.1" text-anchor="middle">14</text>
+      <line x1="67.03" y1="455.13" x2="72.73" y2="455.13" stroke="#000000" stroke-width="1.35" />
+      <text x="62.4" y="462.03" font-size="19.1" text-anchor="end">3</text>
+      <line x1="67.03" y1="366.71" x2="72.73" y2="366.71" stroke="#000000" stroke-width="1.35" />
+      <text x="62.4" y="373.60999999999996" font-size="19.1" text-anchor="end">4</text>
+      <line x1="67.03" y1="278.28999999999996" x2="72.73" y2="278.28999999999996" stroke="#000000" stroke-width="1.35" />
+      <text x="62.4" y="285.18999999999994" font-size="19.1" text-anchor="end">5</text>
+      <line x1="67.03" y1="189.87" x2="72.73" y2="189.87" stroke="#000000" stroke-width="1.35" />
+      <text x="62.4" y="196.77" font-size="19.1" text-anchor="end">6</text>
+    </g>
+    <g id="axes-frame">
+      <rect x="72.73" y="109.89" width="950.78" height="399.63" fill="none" stroke="#000000" stroke-width="1.35" />
+    </g>
+    <g id="axis-labels">
+      <text x="548.12" y="561.3" font-size="21.05" text-anchor="middle">Number of PL↔AIE Crossings</text>
+      <text x="0" y="0" font-size="21.05" text-anchor="middle" transform="translate(37.6 310.2) rotate(-90)">Latency (μs)</text>
+    </g>
+    <g id="latency-64">
+      <g id="fit-64">
+        <line x1="116.04" y1="325.6420678571428" x2="979.9199999999998" y2="137.59167499999995" stroke="#2ca02c" stroke-width="2.3" stroke-dasharray="9 4" />
+      </g>
+      <polyline points="116.040,318.963 260.020,293.321 404.000,261.048 547.980,245.132 691.960,206.670 835.940,168.207 979.920,127.976" fill="none" stroke="#2ca02c" stroke-width="4.05" stroke-linejoin="round" />
+      <polygon points="116.04,311.81320000000005 123.19000000000001,326.1132 108.89,326.1132" fill="#2ca02c" />
+      <polygon points="260.02,286.1714 267.16999999999996,300.47139999999996 252.86999999999998,300.47139999999996" fill="#2ca02c" />
+      <polygon points="404.0,253.89809999999997 411.15,268.19809999999995 396.85,268.19809999999995" fill="#2ca02c" />
+      <polygon points="547.9799999999999,237.9825 555.1299999999999,252.2825 540.8299999999999,252.2825" fill="#2ca02c" />
+      <polygon points="691.9599999999999,199.51980000000003 699.1099999999999,213.81980000000004 684.81,213.81980000000004" fill="#2ca02c" />
+      <polygon points="835.9399999999999,161.05709999999996 843.0899999999999,175.35709999999997 828.79,175.35709999999997" fill="#2ca02c" />
+      <polygon points="979.9199999999998,120.826 987.0699999999998,135.126 972.7699999999999,135.126" fill="#2ca02c" />
+    </g>
+    <g id="latency-48">
+      <g id="fit-48">
+        <line x1="116.04" y1="409.78317142857145" x2="979.9199999999998" y2="261.61651428571435" stroke="#ff7f0e" stroke-width="2.3" stroke-dasharray="9 4" />
+      </g>
+      <polyline points="116.040,405.615 260.020,383.952 404.000,358.752 547.980,345.047 691.960,315.868 835.940,285.806 979.920,254.859" fill="none" stroke="#ff7f0e" stroke-width="4.05" stroke-linejoin="round" />
+      <rect x="108.89" y="398.4648" width="14.3" height="14.3" fill="#ff7f0e" />
+      <rect x="252.86999999999998" y="376.8019" width="14.3" height="14.3" fill="#ff7f0e" />
+      <rect x="396.85" y="351.60220000000004" width="14.3" height="14.3" fill="#ff7f0e" />
+      <rect x="540.8299999999999" y="337.8971" width="14.3" height="14.3" fill="#ff7f0e" />
+      <rect x="684.81" y="308.7185" width="14.3" height="14.3" fill="#ff7f0e" />
+      <rect x="828.79" y="278.6557" width="14.3" height="14.3" fill="#ff7f0e" />
+      <rect x="972.7699999999999" y="247.70870000000002" width="14.3" height="14.3" fill="#ff7f0e" />
+    </g>
+    <g id="latency-32">
+      <g id="fit-32">
+        <line x1="116.04" y1="491.47693571428573" x2="979.9199999999998" y2="384.42557857142856" stroke="#1f77b4" stroke-width="2.3" stroke-dasharray="9 4" />
+      </g>
+      <polyline points="116.040,489.614 260.020,473.256 404.000,453.804 547.980,442.751 691.960,423.299 835.940,402.520 979.920,380.415" fill="none" stroke="#1f77b4" stroke-width="4.05" stroke-linejoin="round" />
+      <circle cx="116.04" cy="489.6138" r="7.15" fill="#1f77b4" />
+      <circle cx="260.02" cy="473.2561" r="7.15" fill="#1f77b4" />
+      <circle cx="404.0" cy="453.8037" r="7.15" fill="#1f77b4" />
+      <circle cx="547.9799999999999" cy="442.7512" r="7.15" fill="#1f77b4" />
+      <circle cx="691.9599999999999" cy="423.2988" r="7.15" fill="#1f77b4" />
+      <circle cx="835.9399999999999" cy="402.52009999999996" r="7.15" fill="#1f77b4" />
+      <circle cx="979.9199999999998" cy="380.4151" r="7.15" fill="#1f77b4" />
+    </g>
+    <g id="legend">
+      <rect x="82.6" y="119.2" width="201.0" height="88.5" rx="3.6" fill="#ffffff" stroke="#cccccc" opacity="0.8" stroke-width="1.5" />
+      <line x1="88.9" y1="135.1" x2="131.6" y2="135.1" stroke="#2ca02c" stroke-width="4.05" />
+      <polygon points="110.25,127.94999999999999 117.4,142.25 103.1,142.25" fill="#2ca02c" />
+      <text x="144.7" y="141.15" font-size="19.4" text-anchor="start">64×64 layers</text>
+      <line x1="88.9" y1="162.54" x2="131.6" y2="162.54" stroke="#ff7f0e" stroke-width="4.05" />
+      <rect x="103.1" y="155.39" width="14.3" height="14.3" fill="#ff7f0e" />
+      <text x="144.7" y="168.59" font-size="19.4" text-anchor="start">48×48 layers</text>
+      <line x1="88.9" y1="189.98" x2="131.6" y2="189.98" stroke="#1f77b4" stroke-width="4.05" />
+      <circle cx="110.25" cy="189.98" r="7.15" fill="#1f77b4" />
+      <text x="144.7" y="196.03" font-size="19.4" text-anchor="start">32×32 layers</text>
+    </g>
+    <g id="crossing-penalties">
+      <rect x="575.45" y="423.46" width="425.0" height="72.1" rx="5.2" fill="#ffffff" stroke="#000000" opacity="0.8" stroke-width="1.6" />
+      <text x="581.25" y="443.55" font-size="19.4" text-anchor="start" xml:space="preserve">64×64:  177 ns/crossing  (3.9% overhead)</text>
+      <text x="581.25" y="464.90000000000003" font-size="19.4" text-anchor="start" xml:space="preserve">48×48:  139 ns/crossing  (3.9% overhead)</text>
+      <text x="581.25" y="486.25" font-size="19.4" text-anchor="start" xml:space="preserve">32×32:  101 ns/crossing  (3.9% overhead)</text>
+    </g>
+  </g>
+</svg>

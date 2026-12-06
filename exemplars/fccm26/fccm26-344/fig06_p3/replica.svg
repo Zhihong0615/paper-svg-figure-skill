@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="995" height="542" viewBox="0 0 995 542">
+  <title>HardCilk scheduler</title>
+  <rect x="0" y="0" width="995" height="542" fill="#FFFFFF" stroke="none" stroke-width="4.34" />
+  <g id="scheduler">
+    <rect x="20" y="20.2" width="468.65" height="501.35" fill="#D5E8D4" stroke="none" stroke-width="4.34" />
+    <text x="401.3" y="61.0" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="bold">Scheduler</text>
+    <g id="local-network">
+      <rect x="45" y="30" width="189.7" height="477.4" fill="none" stroke="#000000" stroke-width="4.34" />
+      <text x="139.8" y="57.1" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Local Network</text>
+      <g id="local-ring">
+        <polyline points="135.5,94.9 135.5,76.85 61.4,76.85 61.4,493.15 135.5,493.15 135.5,463.87" fill="none" stroke="#000000" stroke-width="2.17" />
+        <polygon points="135.5,463.87 126.1,482.47 144.9,482.47" fill="#000000" />
+        <polyline points="135.5,229.6 135.5,193.17" fill="none" stroke="#000000" stroke-width="2.17" />
+        <polygon points="135.5,193.17 126.1,211.76999999999998 144.9,211.76999999999998" fill="#000000" />
+        <polyline points="135.5,365.55 135.5,327.92" fill="none" stroke="#000000" stroke-width="2.17" />
+        <polygon points="135.5,327.92 126.1,346.52000000000004 144.9,346.52000000000004" fill="#000000" />
+      </g>
+      <g id="task-unit-1">
+        <rect x="82.1" y="94.9" width="104.5" height="96.1" fill="#FFFFFF" stroke="#000000" stroke-width="4.34" />
+        <text x="134.4" y="136.15" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Task</text>
+        <text x="134.4" y="168.1" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Unit</text>
+      </g>
+      <g id="task-unit-2">
+        <rect x="82.1" y="229.6" width="104.5" height="96.15" fill="#FFFFFF" stroke="#000000" stroke-width="4.34" />
+        <text x="134.4" y="271.05" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Task</text>
+        <text x="134.4" y="303.0" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Unit</text>
+      </g>
+      <g id="task-unit-3">
+        <rect x="82.1" y="365.55" width="104.5" height="96.15" fill="#FFFFFF" stroke="#000000" stroke-width="4.34" />
+        <text x="134.4" y="408.05" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Task</text>
+        <text x="134.4" y="441.05" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Unit</text>
+      </g>
+    </g>
+    <g id="task-queue-1">
+      <rect x="322.16" y="108.45" width="126.24" height="69.0" fill="#FFFFFF" stroke="#000000" stroke-width="4.34" />
+      <text x="385.1" y="136.15" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Task</text>
+      <text x="385.1" y="168.1" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Queue</text>
+    </g>
+    <g id="task-queue-2">
+      <rect x="322" y="241.44" width="126.23" height="70.73" fill="#FFFFFF" stroke="#000000" stroke-width="4.34" />
+      <text x="385.1" y="271.05" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Task</text>
+      <text x="385.1" y="303.0" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Queue</text>
+    </g>
+    <g id="scheduler-server">
+      <rect x="321.87" y="364.52" width="130.79" height="96.15" fill="#FFFFFF" stroke="#000000" stroke-width="4.34" />
+      <text x="387.2" y="406.05" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Scheduler</text>
+      <text x="387.2" y="439.0" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Server</text>
+    </g>
+  </g>
+  <g id="processing-elements">
+    <g id="task-pe-1">
+      <rect x="546.1" y="94.1" width="112.3" height="97.8" fill="#FFFFFF" stroke="#000000" stroke-width="4.34" />
+      <text x="603.0" y="136.15" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Task</text>
+      <text x="603.0" y="168.1" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">PE</text>
+    </g>
+    <g id="task-pe-2">
+      <rect x="545.94" y="228" width="112.29" height="97.75" fill="#FFFFFF" stroke="#000000" stroke-width="4.34" />
+      <text x="603.0" y="271.05" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Task</text>
+      <text x="603.0" y="303.0" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">PE</text>
+    </g>
+  </g>
+  <g id="memory-hierarchy">
+    <rect x="843.95" y="32.17" width="128.7" height="475.19" fill="#FFFFFF" stroke="#000000" stroke-width="4.34" />
+    <text x="909.2" y="264.15" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Memory</text>
+    <text x="909.2" y="297.1" text-anchor="middle" font-family="Liberation Sans" font-size="26.2" font-weight="normal">Hierarchy</text>
+  </g>
+  <g id="task-transfers">
+    <polyline points="188.76999999999998,144.12 322.76000000000005,144.12" fill="none" stroke="#000000" stroke-width="2.17" />
+    <polygon points="322.76000000000005,144.12 304.16,134.72 304.16,153.52" fill="#000000" />
+    <polygon points="188.76999999999998,144.12 207.36999999999998,153.52 207.36999999999998,134.72" fill="#000000" />
+    <polyline points="449.7,144.12 547.1,144.12" fill="none" stroke="#000000" stroke-width="2.17" />
+    <polygon points="547.1,144.12 528.5,134.72 528.5,153.52" fill="#000000" />
+    <polygon points="449.7,144.12 468.3,153.52 468.3,134.72" fill="#000000" />
+    <polyline points="659.6999999999999,144.12 845.5500000000001,144.47" fill="none" stroke="#000000" stroke-width="2.17" />
+    <polygon points="845.5500000000001,144.47 826.9677354000166,135.0349884824553 826.9323305663779,153.83495514460006" fill="#000000" />
+    <polygon points="659.6999999999999,144.12 678.2822645999834,153.5550115175447 678.3176694336221,134.75504485539994" fill="#000000" />
+    <text x="752.45" y="122" text-anchor="middle" font-family="Liberation Sans" font-size="21.8" font-weight="normal">Access task data</text>
+    <polyline points="188.76999999999998,278.24 322.6,277.85" fill="none" stroke="#000000" stroke-width="2.17" />
+    <polygon points="322.6,277.85 303.9726861324224,268.50424277659914 304.02747182223516,287.30416295005176" fill="#000000" />
+    <polygon points="188.76999999999998,278.24 207.3973138675776,287.5857572234009 207.34252817776482,268.78583704994827" fill="#000000" />
+    <polyline points="449.53000000000003,277.85 546.94,277.85" fill="none" stroke="#000000" stroke-width="2.17" />
+    <polygon points="546.94,277.85 528.34,268.45000000000005 528.34,287.25" fill="#000000" />
+    <polygon points="449.53000000000003,277.85 468.13000000000005,287.25 468.13000000000005,268.45000000000005" fill="#000000" />
+    <polyline points="659.53,277.85 845.5500000000001,278.20000000000005" fill="none" stroke="#000000" stroke-width="2.17" />
+    <polygon points="845.5500000000001,278.20000000000005 826.9677191619276,268.7650204634562 826.9323466839517,287.5649871865066" fill="#000000" />
+    <polygon points="659.53,277.85 678.1122808380725,287.28497953654386 678.1476533160484,268.4850128134935" fill="#000000" />
+    <text x="752.45" y="255.1" text-anchor="middle" font-family="Liberation Sans" font-size="21.8" font-weight="normal">Access task data</text>
+    <polyline points="188.76999999999998,414.55 322.47,413.82" fill="none" stroke="#000000" stroke-width="2.17" />
+    <polygon points="322.47,413.82 303.81895414577735,404.5216943186576 303.921600334547,423.3214140974184" fill="#000000" />
+    <polygon points="188.76999999999998,414.55 207.42104585422263,423.8483056813424 207.31839966545303,405.0485859025816" fill="#000000" />
+    <polyline points="453.96000000000004,413.82 844.95,414.75" fill="none" stroke="#000000" stroke-width="2.17" />
+    <polygon points="844.95,414.75 826.3724111805922,405.3057851751978 826.3276940508928,424.1057319936947" fill="#000000" />
+    <polygon points="453.96000000000004,413.82 472.53758881940786,423.2642148248022 472.58230594910736,404.4642680063053" fill="#000000" />
+    <text x="652.0" y="399.05" text-anchor="middle" font-family="Liberation Sans" font-size="21.8" font-weight="normal">Offloading tasks from BRAM</text>
+  </g>
+</svg>

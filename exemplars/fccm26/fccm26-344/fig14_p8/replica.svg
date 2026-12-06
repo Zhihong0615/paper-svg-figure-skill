@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="DejaVu Sans" xmlns="http://www.w3.org/2000/svg" width="995" height="501" viewBox="0 0 995 501">
+  <title>Multi-FPGA scalability comparison</title>
+  <rect width="995" height="501" fill="#ffffff" />
+  <g id="grid" stroke-width="1.09" stroke-dasharray="4.05 1.742">
+    <line x1="147.38" y1="437.93" x2="147.38" y2="21.21" stroke="#f7f7f7" />
+    <line x1="394.4" y1="437.93" x2="394.4" y2="21.21" stroke="#f7f7f7" />
+    <line x1="641.42" y1="437.93" x2="641.42" y2="21.21" stroke="#f7f7f7" />
+    <line x1="888.44" y1="437.93" x2="888.44" y2="21.21" stroke="#f7f7f7" />
+    <line x1="61.38" y1="418.7" x2="974.39" y2="418.7" stroke="#e7e7e7" />
+    <line x1="61.38" y1="292.05" x2="974.39" y2="292.05" stroke="#e7e7e7" />
+    <line x1="61.38" y1="217.8645" x2="974.39" y2="217.8645" stroke="#e7e7e7" />
+    <line x1="61.38" y1="165.4" x2="974.39" y2="165.4" stroke="#e7e7e7" />
+    <line x1="61.38" y1="38.75" x2="974.39" y2="38.75" stroke="#e7e7e7" />
+  </g>
+  <g id="axes">
+    <g id="tick-marks" stroke="#000000" stroke-width="1.09">
+      <line x1="147.38" y1="437.93" x2="147.38" y2="442.93" />
+      <line x1="394.4" y1="437.93" x2="394.4" y2="442.93" />
+      <line x1="641.42" y1="437.93" x2="641.42" y2="442.93" />
+      <line x1="888.44" y1="437.93" x2="888.44" y2="442.93" />
+      <line x1="56.08" y1="418.7" x2="61.38" y2="418.7" />
+      <line x1="56.08" y1="292.05" x2="61.38" y2="292.05" />
+      <line x1="56.08" y1="217.9645" x2="61.38" y2="217.9645" />
+      <line x1="56.08" y1="165.4" x2="61.38" y2="165.4" />
+      <line x1="56.08" y1="38.75" x2="61.38" y2="38.75" />
+    </g>
+    <g id="tick-labels">
+      <text x="147.38" y="458.1" font-size="13.4" text-anchor="middle">2</text>
+      <text x="394.4" y="458.1" font-size="13.4" text-anchor="middle">3</text>
+      <text x="641.42" y="458.1" font-size="13.4" text-anchor="middle">4</text>
+      <text x="888.44" y="458.1" font-size="13.4" text-anchor="middle">8</text>
+      <text x="51.68" y="423.9" font-size="13.4" text-anchor="end">1</text>
+      <text x="51.68" y="297.25" font-size="13.4" text-anchor="end">2</text>
+      <text x="51.68" y="223.1645" font-size="13.4" text-anchor="end">3</text>
+      <text x="51.68" y="170.6" font-size="13.4" text-anchor="end">4</text>
+      <text x="51.68" y="43.95" font-size="13.4" text-anchor="end">8</text>
+    </g>
+    <rect x="61.38" y="21.21" width="913.01" height="416.72" fill="none" stroke="#000000" stroke-width="1.09" />
+    <text x="517.885" y="480.1" font-size="17.8" text-anchor="middle">Number of FPGAs</text>
+    <text x="0" y="0" font-size="17.8" text-anchor="middle" transform="translate(34.1 229.57) rotate(-90)">Speedup</text>
+  </g>
+  <g id="speedup-measurements">
+    <g id="series-ruiz">
+      <line x1="806.914" y1="38.75" x2="821.754" y2="38.75" stroke="#4477a9" stroke-width="1.4" />
+      <line x1="806.914" y1="44.55104" x2="821.754" y2="44.55104" stroke="#4477a9" stroke-width="1.4" />
+      <line x1="806.914" y1="59.53022" x2="821.754" y2="59.53022" stroke="#4477a9" stroke-width="1.4" />
+    </g>
+    <g id="series-nepomuceno">
+      <line x1="95.4964" y1="300.46303" x2="110.3364" y2="300.46303" stroke="#ee6677" stroke-width="1.4" />
+      <line x1="95.4964" y1="303.35571" x2="110.3364" y2="303.35571" stroke="#ee6677" stroke-width="1.4" />
+      <line x1="342.5164" y1="223.52992" x2="357.3564" y2="223.52992" stroke="#ee6677" stroke-width="1.4" />
+      <line x1="342.5164" y1="236.54021" x2="357.3564" y2="236.54021" stroke="#ee6677" stroke-width="1.4" />
+      <line x1="589.5364" y1="176.2204" x2="604.3764" y2="176.2204" stroke="#ee6677" stroke-width="1.4" />
+      <line x1="589.5364" y1="190.3213" x2="604.3764" y2="190.3213" stroke="#ee6677" stroke-width="1.4" />
+    </g>
+    <g id="series-tapa">
+      <line x1="125.1388" y1="320.67337" x2="139.9788" y2="320.67337" stroke="#218733" stroke-width="1.4" />
+      <line x1="125.1388" y1="324.99824" x2="139.9788" y2="324.99824" stroke="#218733" stroke-width="1.4" />
+      <line x1="125.1388" y1="352.07339" x2="139.9788" y2="352.07339" stroke="#218733" stroke-width="1.4" />
+      <line x1="125.1388" y1="362.51722" x2="139.9788" y2="362.51722" stroke="#218733" stroke-width="1.4" />
+      <line x1="125.1388" y1="373.59439" x2="139.9788" y2="373.59439" stroke="#218733" stroke-width="1.4" />
+      <line x1="372.1588" y1="231.8805" x2="386.9988" y2="231.8805" stroke="#218733" stroke-width="1.4" />
+      <line x1="372.1588" y1="272.16041" x2="386.9988" y2="272.16041" stroke="#218733" stroke-width="1.4" />
+      <line x1="372.1588" y1="309.2822" x2="386.9988" y2="309.2822" stroke="#218733" stroke-width="1.4" />
+      <line x1="372.1588" y1="308.281" x2="386.9988" y2="308.281" stroke="#218733" stroke-width="1.4" />
+      <line x1="619.1788" y1="170.49511" x2="634.0188" y2="170.49511" stroke="#218733" stroke-width="1.4" />
+      <line x1="619.1788" y1="202.77797" x2="634.0188" y2="202.77797" stroke="#218733" stroke-width="1.4" />
+      <line x1="619.1788" y1="203.90238" x2="634.0188" y2="203.90238" stroke="#218733" stroke-width="1.4" />
+      <line x1="619.1788" y1="245.52245" x2="634.0188" y2="245.52245" stroke="#218733" stroke-width="1.4" />
+      <line x1="619.1788" y1="267.30923" x2="634.0188" y2="267.30923" stroke="#218733" stroke-width="1.4" />
+    </g>
+    <g id="series-fpga">
+      <line x1="154.7812" y1="301.30637" x2="169.6212" y2="286.46637" stroke="#ccba44" stroke-width="1.4" />
+      <line x1="154.7812" y1="286.46637" x2="169.6212" y2="301.30637" stroke="#ccba44" stroke-width="1.4" />
+      <line x1="154.7812" y1="302.23152" x2="169.6212" y2="287.39152" stroke="#ccba44" stroke-width="1.4" />
+      <line x1="154.7812" y1="287.39152" x2="169.6212" y2="302.23152" stroke="#ccba44" stroke-width="1.4" />
+      <line x1="154.7812" y1="305.03542" x2="169.6212" y2="290.19542" stroke="#ccba44" stroke-width="1.4" />
+      <line x1="154.7812" y1="290.19542" x2="169.6212" y2="305.03542" stroke="#ccba44" stroke-width="1.4" />
+    </g>
+    <g id="series-simulation">
+      <line x1="184.4236" y1="304.096" x2="199.2636" y2="289.256" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="184.4236" y1="289.256" x2="199.2636" y2="304.096" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="184.4236" y1="306.92889" x2="199.2636" y2="292.08889" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="184.4236" y1="292.08889" x2="199.2636" y2="306.92889" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="184.4236" y1="308.84217" x2="199.2636" y2="294.00217" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="184.4236" y1="294.00217" x2="199.2636" y2="308.84217" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="678.4636" y1="176.04586" x2="693.3036" y2="161.20586" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="678.4636" y1="161.20586" x2="693.3036" y2="176.04586" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="678.4636" y1="177.446" x2="693.3036" y2="162.606" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="678.4636" y1="162.606" x2="693.3036" y2="177.446" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="678.4636" y1="187.06492" x2="693.3036" y2="172.22492" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="678.4636" y1="172.22492" x2="693.3036" y2="187.06492" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="925.4836" y1="49.86138" x2="940.3236" y2="35.02138" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="925.4836" y1="35.02138" x2="940.3236" y2="49.86138" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="925.4836" y1="51.03041" x2="940.3236" y2="36.19041" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="925.4836" y1="36.19041" x2="940.3236" y2="51.03041" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="925.4836" y1="58.20609" x2="940.3236" y2="43.36609" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="925.4836" y1="43.36609" x2="940.3236" y2="58.20609" stroke="#66ccee" stroke-width="1.4" />
+    </g>
+  </g>
+  <g id="legend">
+    <rect x="70.45" y="30.1" width="292.6" height="135.45" rx="3.6" fill="#ffffff" fill-opacity="0.8" stroke="#d2d2d2" stroke-width="1" />
+    <g id="legend-ruiz">
+      <line x1="87.77" y1="46" x2="102.61" y2="46" stroke="#4477a9" stroke-width="1.4" />
+      <text x="127.07" y="50.62" font-size="17.8" text-anchor="start">De Haro Ruiz et al.</text>
+    </g>
+    <g id="legend-nepomuceno">
+      <line x1="87.77" y1="72.06" x2="102.61" y2="72.06" stroke="#ee6677" stroke-width="1.4" />
+      <text x="127.07" y="76.68" font-size="17.8" text-anchor="start">Nepomuceno et al.</text>
+    </g>
+    <g id="legend-tapa">
+      <line x1="87.77" y1="98.12" x2="102.61" y2="98.12" stroke="#218733" stroke-width="1.4" />
+      <text x="127.07" y="102.74" font-size="17.8" text-anchor="start">TAPA-CS</text>
+    </g>
+    <g id="legend-fpga">
+      <line x1="87.77" y1="131.6" x2="102.61" y2="116.76" stroke="#ccba44" stroke-width="1.4" />
+      <line x1="87.77" y1="116.76" x2="102.61" y2="131.6" stroke="#ccba44" stroke-width="1.4" />
+      <text x="127.07" y="128.8" font-size="17.8" text-anchor="start">Ours, NetCilk (FPGA)</text>
+    </g>
+    <g id="legend-simulation">
+      <line x1="87.77" y1="157.66" x2="102.61" y2="142.82" stroke="#66ccee" stroke-width="1.4" />
+      <line x1="87.77" y1="142.82" x2="102.61" y2="157.66" stroke="#66ccee" stroke-width="1.4" />
+      <text x="127.07" y="154.86" font-size="17.8" text-anchor="start">Ours, NetCilk (simulation)</text>
+    </g>
+  </g>
+</svg>

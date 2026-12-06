@@ -1,0 +1,783 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2090" height="511" viewBox="0 0 2090 511">
+  <title>Memory Dependency Graphs</title>
+  <rect width="2090" height="511" fill="#FFFFFF" />
+  <defs>
+    <marker id="tip-ink" refX="0" refY="0" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" viewBox="-11 -5 12 10" orient="auto">
+      <path d="M -10.2 -3.75 L 0 0 L -10.2 3.75 Q -7.6 0 -10.2 -3.75 Z" fill="#000000" stroke="#000000" stroke-width="0.5" />
+    </marker>
+    <marker id="tip-extra" refX="0" refY="0" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" viewBox="-11 -5 12 10" orient="auto">
+      <path d="M -10.2 -3.75 L 0 0 L -10.2 3.75 Q -7.6 0 -10.2 -3.75 Z" fill="#FF0000" stroke="#FF0000" stroke-width="0.5" />
+    </marker>
+  </defs>
+  <g id="example-code">
+    <g id="line-1" aria-label="a = 0, mid = N / 2;">
+      <g aria-label="a">
+        <text transform="translate(19.21 39.79) scale(0.935 0.911)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">a</text>
+      </g>
+      <g aria-label="=">
+        <text transform="translate(54.05 38.78) scale(0.923 0.923)" font-family="Liberation Mono" font-size="26" fill="#000000">=</text>
+      </g>
+      <g aria-label="0">
+        <text transform="translate(89.39 39.47) scale(0.897 1.026)" font-family="Liberation Mono" font-size="26" fill="#000000">0</text>
+      </g>
+      <g aria-label=",">
+        <text transform="translate(105.18 41.05) scale(1.038 0.981)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">,</text>
+      </g>
+      <g aria-label="m">
+        <text transform="translate(141.63 39.76) scale(0.978 0.962)" font-family="Liberation Mono" font-size="26" fill="#000000">m</text>
+      </g>
+      <g aria-label="i">
+        <text transform="translate(159.84 39.64) scale(0.741 0.977)" font-family="Liberation Mono" font-size="26" fill="#000000">i</text>
+      </g>
+      <g aria-label="d">
+        <text transform="translate(174.94 39.78) scale(0.999 0.923)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">d</text>
+      </g>
+      <g aria-label="=">
+        <text transform="translate(210.97 38.78) scale(0.923 0.923)" font-family="Liberation Mono" font-size="26" fill="#000000">=</text>
+      </g>
+      <g aria-label="N">
+        <text transform="translate(244.95 39.48) scale(1.019 1.0)" font-family="Liberation Mono" font-size="26" fill="#000000">N</text>
+      </g>
+      <g aria-label="/">
+        <text transform="translate(280.37 40.54) scale(0.889 1.034)" font-family="Liberation Mono" font-size="26" fill="#000000">/</text>
+      </g>
+      <g aria-label="2">
+        <text transform="translate(316.08 39.68) scale(0.923 0.94)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">2</text>
+      </g>
+      <g aria-label=";">
+        <text transform="translate(333.22 40.76) scale(0.885 1.01)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">;</text>
+      </g>
+    </g>
+    <g id="line-2" aria-label="b = x[0];            // load  1">
+      <g aria-label="b">
+        <text transform="translate(18.27 85.03) scale(0.985 0.933)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">b</text>
+      </g>
+      <g aria-label="=">
+        <text transform="translate(54.05 84.44) scale(0.923 0.923)" font-family="Liberation Mono" font-size="26" fill="#000000">=</text>
+      </g>
+      <g aria-label="x">
+        <text transform="translate(88.97 85.11) scale(0.889 0.942)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">x</text>
+      </g>
+      <g aria-label="[">
+        <text transform="translate(105.09 82.68) scale(0.983 0.894)" font-family="Liberation Mono" font-size="26" fill="#000000">[</text>
+      </g>
+      <g aria-label="0">
+        <text transform="translate(124.26 85.13) scale(0.897 1.026)" font-family="Liberation Mono" font-size="26" fill="#000000">0</text>
+      </g>
+      <g aria-label="]">
+        <text transform="translate(140.62 82.68) scale(1.096 0.894)" font-family="Liberation Mono" font-size="26" fill="#000000">]</text>
+      </g>
+      <g aria-label=";">
+        <text transform="translate(158.87 86.42) scale(0.885 1.01)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">;</text>
+      </g>
+      <g aria-label="/">
+        <text transform="translate(384.98 86.20) scale(0.889 1.034)" font-family="Liberation Mono" font-size="26" fill="#218C21">/</text>
+      </g>
+      <g aria-label="/">
+        <text transform="translate(402.42 86.20) scale(0.889 1.034)" font-family="Liberation Mono" font-size="26" fill="#218C21">/</text>
+      </g>
+      <g aria-label="l">
+        <text transform="translate(438.25 85.35) scale(0.916 1.05)" font-family="Liberation Mono" font-size="26" fill="#218C21">l</text>
+      </g>
+      <g aria-label="o">
+        <text transform="translate(454.77 85.22) scale(0.971 0.94)" font-family="Liberation Mono" font-size="26" fill="#218C21">o</text>
+      </g>
+      <g aria-label="a">
+        <text transform="translate(472.52 85.45) scale(0.935 0.911)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">a</text>
+      </g>
+      <g aria-label="d">
+        <text transform="translate(488.77 85.44) scale(0.999 0.923)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">d</text>
+      </g>
+      <g aria-label="1">
+        <text transform="translate(544.74 85.48) scale(0.594 0.954)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">1</text>
+      </g>
+    </g>
+    <g id="line-3" aria-label="for (i = 2; i &lt; mid; i++) {">
+      <g aria-label="f">
+        <text transform="translate(19.40 131.66) scale(1.0 1.012)" font-family="Liberation Mono" font-size="26" fill="#0000FF">f</text>
+      </g>
+      <g aria-label="o">
+        <text transform="translate(36.33 130.88) scale(0.971 0.94)" font-family="Liberation Mono" font-size="26" fill="#0000FF">o</text>
+      </g>
+      <g aria-label="r">
+        <text transform="translate(51.62 131.26) scale(1.017 0.94)" font-family="DejaVu Sans Mono" font-size="26" fill="#0000FF">r</text>
+      </g>
+      <g aria-label="(">
+        <text transform="translate(88.64 129.60) scale(1.0 0.868)" font-family="Liberation Mono" font-size="26" fill="#000000">(</text>
+      </g>
+      <g aria-label="i">
+        <text transform="translate(107.54 130.96) scale(0.741 0.977)" font-family="Liberation Mono" font-size="26" fill="#000000">i</text>
+      </g>
+      <g aria-label="=">
+        <text transform="translate(141.22 130.10) scale(0.923 0.923)" font-family="Liberation Mono" font-size="26" fill="#000000">=</text>
+      </g>
+      <g aria-label="2">
+        <text transform="translate(176.60 131.01) scale(0.923 0.94)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">2</text>
+      </g>
+      <g aria-label=";">
+        <text transform="translate(193.74 132.08) scale(0.885 1.01)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">;</text>
+      </g>
+      <g aria-label="i">
+        <text transform="translate(229.58 130.96) scale(0.741 0.977)" font-family="Liberation Mono" font-size="26" fill="#000000">i</text>
+      </g>
+      <g aria-label="&lt;">
+        <text transform="translate(264.13 131.80) scale(0.897 1.137)" font-family="Liberation Mono" font-size="26" fill="#000000">&lt;</text>
+      </g>
+      <g aria-label="m">
+        <text transform="translate(298.54 131.08) scale(0.978 0.962)" font-family="Liberation Mono" font-size="26" fill="#000000">m</text>
+      </g>
+      <g aria-label="i">
+        <text transform="translate(316.76 130.96) scale(0.741 0.977)" font-family="Liberation Mono" font-size="26" fill="#000000">i</text>
+      </g>
+      <g aria-label="d">
+        <text transform="translate(331.86 131.10) scale(0.999 0.923)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">d</text>
+      </g>
+      <g aria-label=";">
+        <text transform="translate(350.65 132.08) scale(0.885 1.01)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">;</text>
+      </g>
+      <g aria-label="i">
+        <text transform="translate(386.50 130.96) scale(0.741 0.977)" font-family="Liberation Mono" font-size="26" fill="#000000">i</text>
+      </g>
+      <g aria-label="+">
+        <text transform="translate(403.63 129.14) scale(0.894 0.899)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">+</text>
+      </g>
+      <g aria-label="+">
+        <text transform="translate(421.06 129.14) scale(0.894 0.899)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">+</text>
+      </g>
+      <g aria-label=")">
+        <text transform="translate(434.50 130.00) scale(1.163 0.885)" font-family="Liberation Mono" font-size="26" fill="#000000">)</text>
+      </g>
+      <g aria-label="{">
+        <text transform="translate(470.89 130.47) scale(0.978 0.935)" font-family="Liberation Mono" font-size="26" fill="#000000">{</text>
+      </g>
+    </g>
+    <g id="line-4" aria-label="x[i - 1] = 5;      // store 1">
+      <g aria-label="x">
+        <text transform="translate(54.10 176.44) scale(0.889 0.942)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">x</text>
+      </g>
+      <g aria-label="[">
+        <text transform="translate(70.22 174.00) scale(0.983 0.894)" font-family="Liberation Mono" font-size="26" fill="#000000">[</text>
+      </g>
+      <g aria-label="i">
+        <text transform="translate(90.10 176.62) scale(0.741 0.977)" font-family="Liberation Mono" font-size="26" fill="#000000">i</text>
+      </g>
+      <g aria-label="-">
+        <text transform="translate(120.00 174.19) scale(1.481 0.942)" font-family="Liberation Mono" font-size="26" fill="#000000">-</text>
+      </g>
+      <g aria-label="1">
+        <text transform="translate(161.17 176.80) scale(0.594 0.954)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">1</text>
+      </g>
+      <g aria-label="]">
+        <text transform="translate(175.49 174.00) scale(1.096 0.894)" font-family="Liberation Mono" font-size="26" fill="#000000">]</text>
+      </g>
+      <g aria-label="=">
+        <text transform="translate(210.97 175.77) scale(0.923 0.923)" font-family="Liberation Mono" font-size="26" fill="#000000">=</text>
+      </g>
+      <g aria-label="5">
+        <text transform="translate(246.50 176.99) scale(0.89 1.058)" font-family="Liberation Mono" font-size="26" fill="#000000">5</text>
+      </g>
+      <g aria-label=";">
+        <text transform="translate(263.48 177.74) scale(0.885 1.01)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">;</text>
+      </g>
+      <g aria-label="/">
+        <text transform="translate(384.98 177.52) scale(0.889 1.034)" font-family="Liberation Mono" font-size="26" fill="#218C21">/</text>
+      </g>
+      <g aria-label="/">
+        <text transform="translate(402.42 177.52) scale(0.889 1.034)" font-family="Liberation Mono" font-size="26" fill="#218C21">/</text>
+      </g>
+      <g aria-label="s">
+        <text transform="translate(438.58 176.75) scale(0.935 0.976)" font-family="Liberation Mono" font-size="26" fill="#218C21">s</text>
+      </g>
+      <g aria-label="t">
+        <text transform="translate(455.68 176.79) scale(0.894 0.939)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">t</text>
+      </g>
+      <g aria-label="o">
+        <text transform="translate(472.21 176.55) scale(0.971 0.94)" font-family="Liberation Mono" font-size="26" fill="#218C21">o</text>
+      </g>
+      <g aria-label="r">
+        <text transform="translate(487.50 176.92) scale(1.017 0.94)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">r</text>
+      </g>
+      <g aria-label="e">
+        <text transform="translate(506.53 176.62) scale(0.903 0.921)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">e</text>
+      </g>
+      <g aria-label="1">
+        <text transform="translate(544.74 176.80) scale(0.594 0.954)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">1</text>
+      </g>
+    </g>
+    <g id="line-5" aria-label="a = x[i + 1];      // load  2">
+      <g aria-label="a">
+        <text transform="translate(54.08 222.44) scale(0.935 0.911)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">a</text>
+      </g>
+      <g aria-label="=">
+        <text transform="translate(88.92 221.43) scale(0.923 0.923)" font-family="Liberation Mono" font-size="26" fill="#000000">=</text>
+      </g>
+      <g aria-label="x">
+        <text transform="translate(123.84 222.10) scale(0.889 0.942)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">x</text>
+      </g>
+      <g aria-label="[">
+        <text transform="translate(139.96 219.67) scale(0.983 0.894)" font-family="Liberation Mono" font-size="26" fill="#000000">[</text>
+      </g>
+      <g aria-label="i">
+        <text transform="translate(159.84 222.28) scale(0.741 0.977)" font-family="Liberation Mono" font-size="26" fill="#000000">i</text>
+      </g>
+      <g aria-label="+">
+        <text transform="translate(194.41 220.46) scale(0.894 0.899)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">+</text>
+      </g>
+      <g aria-label="1">
+        <text transform="translate(230.91 222.46) scale(0.594 0.954)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">1</text>
+      </g>
+      <g aria-label="]">
+        <text transform="translate(245.23 219.67) scale(1.096 0.894)" font-family="Liberation Mono" font-size="26" fill="#000000">]</text>
+      </g>
+      <g aria-label=";">
+        <text transform="translate(263.48 223.41) scale(0.885 1.01)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">;</text>
+      </g>
+      <g aria-label="/">
+        <text transform="translate(384.98 223.19) scale(0.889 1.034)" font-family="Liberation Mono" font-size="26" fill="#218C21">/</text>
+      </g>
+      <g aria-label="/">
+        <text transform="translate(402.42 223.19) scale(0.889 1.034)" font-family="Liberation Mono" font-size="26" fill="#218C21">/</text>
+      </g>
+      <g aria-label="l">
+        <text transform="translate(438.25 222.34) scale(0.916 1.05)" font-family="Liberation Mono" font-size="26" fill="#218C21">l</text>
+      </g>
+      <g aria-label="o">
+        <text transform="translate(454.77 222.21) scale(0.971 0.94)" font-family="Liberation Mono" font-size="26" fill="#218C21">o</text>
+      </g>
+      <g aria-label="a">
+        <text transform="translate(472.52 222.44) scale(0.935 0.911)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">a</text>
+      </g>
+      <g aria-label="d">
+        <text transform="translate(488.77 222.43) scale(0.999 0.923)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">d</text>
+      </g>
+      <g aria-label="2">
+        <text transform="translate(542.74 222.33) scale(0.923 0.94)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">2</text>
+      </g>
+    </g>
+    <g id="line-6" aria-label="x[i - 2] = a + b;} // store 2">
+      <g aria-label="x">
+        <text transform="translate(54.10 267.76) scale(0.889 0.942)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">x</text>
+      </g>
+      <g aria-label="[">
+        <text transform="translate(70.22 265.33) scale(0.983 0.894)" font-family="Liberation Mono" font-size="26" fill="#000000">[</text>
+      </g>
+      <g aria-label="i">
+        <text transform="translate(90.10 267.95) scale(0.741 0.977)" font-family="Liberation Mono" font-size="26" fill="#000000">i</text>
+      </g>
+      <g aria-label="-">
+        <text transform="translate(120.00 265.52) scale(1.481 0.942)" font-family="Liberation Mono" font-size="26" fill="#000000">-</text>
+      </g>
+      <g aria-label="2">
+        <text transform="translate(159.17 267.99) scale(0.923 0.94)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">2</text>
+      </g>
+      <g aria-label="]">
+        <text transform="translate(175.49 265.33) scale(1.096 0.894)" font-family="Liberation Mono" font-size="26" fill="#000000">]</text>
+      </g>
+      <g aria-label="=">
+        <text transform="translate(210.97 267.09) scale(0.923 0.923)" font-family="Liberation Mono" font-size="26" fill="#000000">=</text>
+      </g>
+      <g aria-label="a">
+        <text transform="translate(245.86 268.10) scale(0.935 0.911)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">a</text>
+      </g>
+      <g aria-label="+">
+        <text transform="translate(281.58 266.12) scale(0.894 0.899)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">+</text>
+      </g>
+      <g aria-label="b">
+        <text transform="translate(314.67 267.68) scale(0.985 0.933)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">b</text>
+      </g>
+      <g aria-label=";">
+        <text transform="translate(333.22 269.07) scale(0.885 1.01)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">;</text>
+      </g>
+      <g aria-label="}">
+        <text transform="translate(350.63 267.36) scale(0.975 0.94)" font-family="Liberation Mono" font-size="26" fill="#000000">}</text>
+      </g>
+      <g aria-label="/">
+        <text transform="translate(384.98 268.85) scale(0.889 1.034)" font-family="Liberation Mono" font-size="26" fill="#218C21">/</text>
+      </g>
+      <g aria-label="/">
+        <text transform="translate(402.42 268.85) scale(0.889 1.034)" font-family="Liberation Mono" font-size="26" fill="#218C21">/</text>
+      </g>
+      <g aria-label="s">
+        <text transform="translate(438.58 268.07) scale(0.935 0.976)" font-family="Liberation Mono" font-size="26" fill="#218C21">s</text>
+      </g>
+      <g aria-label="t">
+        <text transform="translate(455.68 268.11) scale(0.894 0.939)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">t</text>
+      </g>
+      <g aria-label="o">
+        <text transform="translate(472.21 267.87) scale(0.971 0.94)" font-family="Liberation Mono" font-size="26" fill="#218C21">o</text>
+      </g>
+      <g aria-label="r">
+        <text transform="translate(487.50 268.24) scale(1.017 0.94)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">r</text>
+      </g>
+      <g aria-label="e">
+        <text transform="translate(506.53 267.94) scale(0.903 0.921)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">e</text>
+      </g>
+      <g aria-label="2">
+        <text transform="translate(542.74 267.99) scale(0.923 0.94)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">2</text>
+      </g>
+    </g>
+    <g id="line-7" aria-label="for (j = mid; j &lt; N - 1; j++) {">
+      <g aria-label="f">
+        <text transform="translate(19.40 314.31) scale(1.0 1.012)" font-family="Liberation Mono" font-size="26" fill="#0000FF">f</text>
+      </g>
+      <g aria-label="o">
+        <text transform="translate(36.33 313.53) scale(0.971 0.94)" font-family="Liberation Mono" font-size="26" fill="#0000FF">o</text>
+      </g>
+      <g aria-label="r">
+        <text transform="translate(51.62 313.91) scale(1.017 0.94)" font-family="DejaVu Sans Mono" font-size="26" fill="#0000FF">r</text>
+      </g>
+      <g aria-label="(">
+        <text transform="translate(88.64 312.25) scale(1.0 0.868)" font-family="Liberation Mono" font-size="26" fill="#000000">(</text>
+      </g>
+      <g aria-label="j">
+        <text transform="translate(106.98 313.76) scale(0.923 0.952)" font-family="Liberation Mono" font-size="26" fill="#000000">j</text>
+      </g>
+      <g aria-label="=">
+        <text transform="translate(141.22 312.75) scale(0.923 0.923)" font-family="Liberation Mono" font-size="26" fill="#000000">=</text>
+      </g>
+      <g aria-label="m">
+        <text transform="translate(176.50 313.73) scale(0.978 0.962)" font-family="Liberation Mono" font-size="26" fill="#000000">m</text>
+      </g>
+      <g aria-label="i">
+        <text transform="translate(194.71 313.61) scale(0.741 0.977)" font-family="Liberation Mono" font-size="26" fill="#000000">i</text>
+      </g>
+      <g aria-label="d">
+        <text transform="translate(209.81 313.75) scale(0.999 0.923)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">d</text>
+      </g>
+      <g aria-label=";">
+        <text transform="translate(228.61 314.73) scale(0.885 1.01)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">;</text>
+      </g>
+      <g aria-label="j">
+        <text transform="translate(263.90 313.76) scale(0.923 0.952)" font-family="Liberation Mono" font-size="26" fill="#000000">j</text>
+      </g>
+      <g aria-label="&lt;">
+        <text transform="translate(299.00 314.45) scale(0.897 1.137)" font-family="Liberation Mono" font-size="26" fill="#000000">&lt;</text>
+      </g>
+      <g aria-label="N">
+        <text transform="translate(332.13 313.45) scale(1.019 1.0)" font-family="Liberation Mono" font-size="26" fill="#000000">N</text>
+      </g>
+      <g aria-label="-">
+        <text transform="translate(364.09 311.18) scale(1.481 0.942)" font-family="Liberation Mono" font-size="26" fill="#000000">-</text>
+      </g>
+      <g aria-label="1">
+        <text transform="translate(405.26 313.79) scale(0.594 0.954)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">1</text>
+      </g>
+      <g aria-label=";">
+        <text transform="translate(420.39 314.73) scale(0.885 1.01)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">;</text>
+      </g>
+      <g aria-label="j">
+        <text transform="translate(455.68 313.76) scale(0.923 0.952)" font-family="Liberation Mono" font-size="26" fill="#000000">j</text>
+      </g>
+      <g aria-label="+">
+        <text transform="translate(473.37 311.79) scale(0.894 0.899)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">+</text>
+      </g>
+      <g aria-label="+">
+        <text transform="translate(490.80 311.79) scale(0.894 0.899)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">+</text>
+      </g>
+      <g aria-label=")">
+        <text transform="translate(504.24 312.65) scale(1.163 0.885)" font-family="Liberation Mono" font-size="26" fill="#000000">)</text>
+      </g>
+      <g aria-label="{">
+        <text transform="translate(540.63 313.11) scale(0.978 0.935)" font-family="Liberation Mono" font-size="26" fill="#000000">{</text>
+      </g>
+    </g>
+    <g id="line-8" aria-label="c = x[j - 1];      // load  3">
+      <g aria-label="c">
+        <text transform="translate(53.39 358.93) scale(0.928 0.904)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">c</text>
+      </g>
+      <g aria-label="=">
+        <text transform="translate(88.92 358.41) scale(0.923 0.923)" font-family="Liberation Mono" font-size="26" fill="#000000">=</text>
+      </g>
+      <g aria-label="x">
+        <text transform="translate(123.84 359.09) scale(0.889 0.942)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">x</text>
+      </g>
+      <g aria-label="[">
+        <text transform="translate(139.96 356.65) scale(0.983 0.894)" font-family="Liberation Mono" font-size="26" fill="#000000">[</text>
+      </g>
+      <g aria-label="j">
+        <text transform="translate(159.29 359.43) scale(0.923 0.952)" font-family="Liberation Mono" font-size="26" fill="#000000">j</text>
+      </g>
+      <g aria-label="-">
+        <text transform="translate(189.75 356.84) scale(1.481 0.942)" font-family="Liberation Mono" font-size="26" fill="#000000">-</text>
+      </g>
+      <g aria-label="1">
+        <text transform="translate(230.91 359.45) scale(0.594 0.954)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">1</text>
+      </g>
+      <g aria-label="]">
+        <text transform="translate(245.23 356.65) scale(1.096 0.894)" font-family="Liberation Mono" font-size="26" fill="#000000">]</text>
+      </g>
+      <g aria-label=";">
+        <text transform="translate(263.48 360.39) scale(0.885 1.01)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">;</text>
+      </g>
+      <g aria-label="/">
+        <text transform="translate(384.98 360.17) scale(0.889 1.034)" font-family="Liberation Mono" font-size="26" fill="#218C21">/</text>
+      </g>
+      <g aria-label="/">
+        <text transform="translate(402.42 360.17) scale(0.889 1.034)" font-family="Liberation Mono" font-size="26" fill="#218C21">/</text>
+      </g>
+      <g aria-label="l">
+        <text transform="translate(438.25 359.32) scale(0.916 1.05)" font-family="Liberation Mono" font-size="26" fill="#218C21">l</text>
+      </g>
+      <g aria-label="o">
+        <text transform="translate(454.77 359.20) scale(0.971 0.94)" font-family="Liberation Mono" font-size="26" fill="#218C21">o</text>
+      </g>
+      <g aria-label="a">
+        <text transform="translate(472.52 359.43) scale(0.935 0.911)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">a</text>
+      </g>
+      <g aria-label="d">
+        <text transform="translate(488.77 359.41) scale(0.999 0.923)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">d</text>
+      </g>
+      <g aria-label="3">
+        <text transform="translate(543.37 358.96) scale(0.79 0.928)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">3</text>
+      </g>
+    </g>
+    <g id="line-9" aria-label="x[j] = a + c;}     // store 3">
+      <g aria-label="x">
+        <text transform="translate(54.10 404.75) scale(0.889 0.942)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">x</text>
+      </g>
+      <g aria-label="[">
+        <text transform="translate(70.22 402.31) scale(0.983 0.894)" font-family="Liberation Mono" font-size="26" fill="#000000">[</text>
+      </g>
+      <g aria-label="j">
+        <text transform="translate(89.55 405.09) scale(0.923 0.952)" font-family="Liberation Mono" font-size="26" fill="#000000">j</text>
+      </g>
+      <g aria-label="]">
+        <text transform="translate(105.75 402.31) scale(1.096 0.894)" font-family="Liberation Mono" font-size="26" fill="#000000">]</text>
+      </g>
+      <g aria-label="=">
+        <text transform="translate(141.22 404.08) scale(0.923 0.923)" font-family="Liberation Mono" font-size="26" fill="#000000">=</text>
+      </g>
+      <g aria-label="a">
+        <text transform="translate(176.12 405.09) scale(0.935 0.911)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">a</text>
+      </g>
+      <g aria-label="+">
+        <text transform="translate(211.84 403.11) scale(0.894 0.899)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">+</text>
+      </g>
+      <g aria-label="c">
+        <text transform="translate(245.17 404.59) scale(0.928 0.904)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">c</text>
+      </g>
+      <g aria-label=";">
+        <text transform="translate(263.48 406.05) scale(0.885 1.01)" font-family="DejaVu Sans Mono" font-size="26" fill="#000000">;</text>
+      </g>
+      <g aria-label="}">
+        <text transform="translate(280.89 404.35) scale(0.975 0.94)" font-family="Liberation Mono" font-size="26" fill="#000000">}</text>
+      </g>
+      <g aria-label="/">
+        <text transform="translate(384.98 405.83) scale(0.889 1.034)" font-family="Liberation Mono" font-size="26" fill="#218C21">/</text>
+      </g>
+      <g aria-label="/">
+        <text transform="translate(402.42 405.83) scale(0.889 1.034)" font-family="Liberation Mono" font-size="26" fill="#218C21">/</text>
+      </g>
+      <g aria-label="s">
+        <text transform="translate(438.58 405.06) scale(0.935 0.976)" font-family="Liberation Mono" font-size="26" fill="#218C21">s</text>
+      </g>
+      <g aria-label="t">
+        <text transform="translate(455.68 405.10) scale(0.894 0.939)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">t</text>
+      </g>
+      <g aria-label="o">
+        <text transform="translate(472.21 404.86) scale(0.971 0.94)" font-family="Liberation Mono" font-size="26" fill="#218C21">o</text>
+      </g>
+      <g aria-label="r">
+        <text transform="translate(487.50 405.23) scale(1.017 0.94)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">r</text>
+      </g>
+      <g aria-label="e">
+        <text transform="translate(506.53 404.93) scale(0.903 0.921)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">e</text>
+      </g>
+      <g aria-label="3">
+        <text transform="translate(543.37 404.62) scale(0.79 0.928)" font-family="DejaVu Sans Mono" font-size="26" fill="#218C21">3</text>
+      </g>
+    </g>
+  </g>
+  <g id="initial-analysis">
+    <g transform="translate(0 0)">
+      <line x1="727" y1="115.23" x2="761.42" y2="80.67" stroke="#000000" stroke-width="0.85" marker-end="url(#tip-ink)" />
+      <line x1="839.4" y1="60.1" x2="879.89" y2="60.1" stroke="#000000" stroke-width="0.85" marker-end="url(#tip-ink)" />
+      <line x1="839.4" y1="222.1" x2="879.89" y2="222.1" stroke="#000000" stroke-width="0.85" marker-end="url(#tip-ink)" />
+      <line x1="727" y1="165.85" x2="761.42" y2="200.39" stroke="#000000" stroke-width="0.85" marker-end="url(#tip-ink)" />
+      <line x1="757.41" y1="142.95" x2="913.58" y2="87.1" stroke="#000000" stroke-width="0.85" marker-end="url(#tip-ink)" />
+      <line x1="994.64" y1="115.22" x2="960.06" y2="80.68" stroke="#000000" stroke-width="0.85" marker-end="url(#tip-ink)" />
+      <g aria-label="store 1">
+        <ellipse cx="794.05" cy="60.09" rx="45.28" ry="25.03" fill="#FFFFFF" stroke="#000000" stroke-width="0.85" />
+        <g aria-label="store 1">
+          <text transform="translate(759.17 65.95) scale(1.0 0.977)" font-family="DejaVu Sans Mono" font-size="16.5">s</text>
+          <text transform="translate(768.20 65.93) scale(1.113 0.985)" font-family="DejaVu Sans Mono" font-size="16.5">t</text>
+          <text transform="translate(778.70 65.52) scale(1.072 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">o</text>
+          <text transform="translate(787.50 65.89) scale(1.046 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">r</text>
+          <text transform="translate(798.84 65.84) scale(0.977 0.958)" font-family="DejaVu Sans Mono" font-size="16.5">e</text>
+          <text transform="translate(817.94 65.64) scale(1.08 0.913)" font-family="DejaVu Sans Mono" font-size="16.5">1</text>
+        </g>
+      </g>
+      <g aria-label="store 2">
+        <ellipse cx="929.05" cy="60.09" rx="45.28" ry="25.03" fill="#FFFFFF" stroke="#000000" stroke-width="0.85" />
+        <g aria-label="store 2">
+          <text transform="translate(894.17 65.95) scale(1.0 0.977)" font-family="DejaVu Sans Mono" font-size="16.5">s</text>
+          <text transform="translate(903.20 65.93) scale(1.113 0.985)" font-family="DejaVu Sans Mono" font-size="16.5">t</text>
+          <text transform="translate(913.70 65.52) scale(1.072 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">o</text>
+          <text transform="translate(922.50 65.89) scale(1.046 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">r</text>
+          <text transform="translate(933.84 65.84) scale(0.977 0.958)" font-family="DejaVu Sans Mono" font-size="16.5">e</text>
+          <text transform="translate(953.88 65.50) scale(0.944 0.943)" font-family="DejaVu Sans Mono" font-size="16.5">2</text>
+        </g>
+      </g>
+      <g aria-label="load 2">
+        <ellipse cx="710.86" cy="141.09" rx="45.28" ry="25.03" fill="#FFFFFF" stroke="#000000" stroke-width="0.85" />
+        <g aria-label="load 2">
+          <text transform="translate(680.74 147.08) scale(1.041 1.041)" font-family="Liberation Mono" font-size="16.5">l</text>
+          <text transform="translate(690.59 146.91) scale(1.072 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">o</text>
+          <text transform="translate(700.94 146.96) scale(0.966 0.965)" font-family="DejaVu Sans Mono" font-size="16.5">a</text>
+          <text transform="translate(710.78 146.67) scale(1.0 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">d</text>
+          <text transform="translate(730.77 146.89) scale(0.944 0.943)" font-family="DejaVu Sans Mono" font-size="16.5">2</text>
+        </g>
+      </g>
+      <g aria-label="load 1">
+        <ellipse cx="1012.91" cy="141.09" rx="45.28" ry="25.03" fill="#FFFFFF" stroke="#000000" stroke-width="0.85" />
+        <g aria-label="load 1">
+          <text transform="translate(982.79 147.08) scale(1.041 1.041)" font-family="Liberation Mono" font-size="16.5">l</text>
+          <text transform="translate(992.64 146.91) scale(1.072 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">o</text>
+          <text transform="translate(1002.99 146.96) scale(0.966 0.965)" font-family="DejaVu Sans Mono" font-size="16.5">a</text>
+          <text transform="translate(1012.83 146.67) scale(1.0 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">d</text>
+          <text transform="translate(1031.88 147.03) scale(1.08 0.913)" font-family="DejaVu Sans Mono" font-size="16.5">1</text>
+        </g>
+      </g>
+      <g aria-label="store 3">
+        <ellipse cx="794.05" cy="222.09" rx="45.28" ry="25.03" fill="#FFFFFF" stroke="#000000" stroke-width="0.85" />
+        <g aria-label="store 3">
+          <text transform="translate(759.17 227.95) scale(1.0 0.977)" font-family="DejaVu Sans Mono" font-size="16.5">s</text>
+          <text transform="translate(768.20 227.93) scale(1.113 0.985)" font-family="DejaVu Sans Mono" font-size="16.5">t</text>
+          <text transform="translate(778.70 227.52) scale(1.072 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">o</text>
+          <text transform="translate(787.50 227.89) scale(1.046 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">r</text>
+          <text transform="translate(798.84 227.84) scale(0.977 0.958)" font-family="DejaVu Sans Mono" font-size="16.5">e</text>
+          <text transform="translate(818.94 227.73) scale(0.909 0.939)" font-family="DejaVu Sans Mono" font-size="16.5">3</text>
+        </g>
+      </g>
+      <g aria-label="load 3">
+        <ellipse cx="929.05" cy="222.09" rx="45.28" ry="25.03" fill="#FFFFFF" stroke="#000000" stroke-width="0.85" />
+        <g aria-label="load 3">
+          <text transform="translate(898.93 228.08) scale(1.041 1.041)" font-family="Liberation Mono" font-size="16.5">l</text>
+          <text transform="translate(908.78 227.91) scale(1.072 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">o</text>
+          <text transform="translate(919.13 227.96) scale(0.966 0.965)" font-family="DejaVu Sans Mono" font-size="16.5">a</text>
+          <text transform="translate(928.97 227.67) scale(1.0 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">d</text>
+          <text transform="translate(949.02 228.12) scale(0.909 0.939)" font-family="DejaVu Sans Mono" font-size="16.5">3</text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="advanced-analysis">
+    <path id="lsq-1" d="M 1293.62 110.32 C 1330.23 107.58 1391.52 107.58 1425.78 111.19 C 1460.04 114.81 1471.77 126.54 1475.39 138.3 C 1479 150.06 1479 166.35 1475.42 177.63 C 1471.83 188.91 1460.21 199.09 1437.16 199.63 C 1414.1 200.17 1375.16 194.98 1349.99 194.84 C 1324.81 194.69 1306.32 202.66 1293.54 214.9 C 1280.77 227.16 1266.62 246.75 1253.86 258.86 C 1241.1 270.97 1222.69 278.47 1204.04 278.52 C 1185.4 278.58 1159.48 274.07 1145.31 268.45 C 1131.14 262.83 1127.22 251.92 1142.83 228.94 C 1158.44 205.95 1192.07 166.7 1214.86 144.34 C 1237.65 121.97 1257.01 113.07 1293.62 110.32 Z" fill="none" stroke="#44E6CA" stroke-width="4.25" />
+    <path id="lsq-2" d="M 1389.94 360.7 C 1342.13 362.58 1267.13 364.45 1237.13 346.7 C 1207.13 328.94 1222.13 291.55 1244 281.24 C 1265.88 270.93 1294.63 287.69 1335.88 288.63 C 1377.13 289.56 1430.88 274.67 1456.82 283.12 C 1482.75 291.55 1480.88 323.31 1469.63 340.14 C 1458.38 356.95 1437.75 358.83 1389.94 360.7 Z" fill="none" stroke="#44E6CA" stroke-width="4.25" />
+    <path id="memory-controller" d="M 1449 234.51 C 1454.63 222.33 1469.63 211.08 1491.19 205.45 C 1512.75 199.83 1540.88 199.83 1556.82 203.58 C 1572.75 207.33 1576.5 214.83 1574.63 227.01 C 1572.75 239.2 1565.25 256.08 1543.69 264.51 C 1522.13 272.95 1486.5 272.95 1466.82 266.39 C 1447.13 259.83 1443.38 246.7 1449 234.51 Z" fill="none" stroke="#808080" stroke-width="2.125" />
+    <g aria-label="LSQ 1">
+      <text transform="translate(1322.20 130.33) scale(1.0 1.0)" font-family="DejaVu Sans" font-size="18">L</text>
+      <text transform="translate(1332.17 130.33) scale(1.083 1.0)" font-family="DejaVu Sans" font-size="18">S</text>
+      <text transform="translate(1344.48 130.48) scale(1.0 1.024)" font-family="DejaVu Sans" font-size="18">Q</text>
+      <text transform="translate(1365.66 130.09) scale(0.896 0.924)" font-family="DejaVu Sans" font-size="18">1</text>
+    </g>
+    <g aria-label="LSQ 2">
+      <text transform="translate(1321.85 350.70) scale(1.0 1.0)" font-family="DejaVu Sans" font-size="18">L</text>
+      <text transform="translate(1331.81 350.70) scale(1.083 1.0)" font-family="DejaVu Sans" font-size="18">S</text>
+      <text transform="translate(1344.13 350.85) scale(1.0 1.024)" font-family="DejaVu Sans" font-size="18">Q</text>
+      <text transform="translate(1364.86 350.95) scale(1.014 1.0)" font-family="DejaVu Sans" font-size="18">2</text>
+    </g>
+    <g aria-label="MC">
+      <text transform="translate(1539.62 224.39) scale(0.958 0.955)" font-family="DejaVu Sans" font-size="18">M</text>
+      <text transform="translate(1554.80 224.94) scale(1.0 0.993)" font-family="DejaVu Sans" font-size="18">C</text>
+    </g>
+    <g transform="translate(487.74 99.22)">
+      <line x1="727" y1="115.23" x2="761.42" y2="80.67" stroke="#000000" stroke-width="0.85" marker-end="url(#tip-ink)" />
+      <line x1="839.4" y1="60.1" x2="879.89" y2="60.1" stroke="#000000" stroke-width="0.85" marker-end="url(#tip-ink)" />
+      <line x1="839.4" y1="222.1" x2="879.89" y2="222.1" stroke="#000000" stroke-width="0.85" marker-end="url(#tip-ink)" />
+      <line x1="727" y1="165.85" x2="761.42" y2="200.39" stroke="#000000" stroke-width="0.85" marker-end="url(#tip-ink)" stroke-dasharray="3.4 3.4" />
+      <line x1="757.81" y1="143.7" x2="913.98" y2="87.35" stroke="#000000" stroke-width="0.85" marker-end="url(#tip-ink)" stroke-dasharray="3.4 3.4" />
+      <line x1="994.64" y1="115.22" x2="960.06" y2="80.68" stroke="#000000" stroke-width="0.85" marker-end="url(#tip-ink)" stroke-dasharray="3.4 3.4" />
+      <g aria-label="store 1">
+        <ellipse cx="794.05" cy="60.09" rx="45.28" ry="25.03" fill="#FFFFFF" stroke="#000000" stroke-width="0.85" />
+        <g aria-label="store 1">
+          <text transform="translate(759.17 65.95) scale(1.0 0.977)" font-family="DejaVu Sans Mono" font-size="16.5">s</text>
+          <text transform="translate(768.20 65.93) scale(1.113 0.985)" font-family="DejaVu Sans Mono" font-size="16.5">t</text>
+          <text transform="translate(778.70 65.52) scale(1.072 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">o</text>
+          <text transform="translate(787.50 65.89) scale(1.046 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">r</text>
+          <text transform="translate(798.84 65.84) scale(0.977 0.958)" font-family="DejaVu Sans Mono" font-size="16.5">e</text>
+          <text transform="translate(817.94 65.64) scale(1.08 0.913)" font-family="DejaVu Sans Mono" font-size="16.5">1</text>
+        </g>
+      </g>
+      <g aria-label="store 2">
+        <ellipse cx="929.05" cy="60.09" rx="45.28" ry="25.03" fill="#FFFFFF" stroke="#000000" stroke-width="0.85" />
+        <g aria-label="store 2">
+          <text transform="translate(894.17 65.95) scale(1.0 0.977)" font-family="DejaVu Sans Mono" font-size="16.5">s</text>
+          <text transform="translate(903.20 65.93) scale(1.113 0.985)" font-family="DejaVu Sans Mono" font-size="16.5">t</text>
+          <text transform="translate(913.70 65.52) scale(1.072 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">o</text>
+          <text transform="translate(922.50 65.89) scale(1.046 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">r</text>
+          <text transform="translate(933.84 65.84) scale(0.977 0.958)" font-family="DejaVu Sans Mono" font-size="16.5">e</text>
+          <text transform="translate(953.88 65.50) scale(0.944 0.943)" font-family="DejaVu Sans Mono" font-size="16.5">2</text>
+        </g>
+      </g>
+      <g aria-label="load 2">
+        <ellipse cx="710.86" cy="141.09" rx="45.28" ry="25.03" fill="#FFFFFF" stroke="#000000" stroke-width="0.85" />
+        <g aria-label="load 2">
+          <text transform="translate(680.74 147.08) scale(1.041 1.041)" font-family="Liberation Mono" font-size="16.5">l</text>
+          <text transform="translate(690.59 146.91) scale(1.072 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">o</text>
+          <text transform="translate(700.94 146.96) scale(0.966 0.965)" font-family="DejaVu Sans Mono" font-size="16.5">a</text>
+          <text transform="translate(710.78 146.67) scale(1.0 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">d</text>
+          <text transform="translate(730.77 146.89) scale(0.944 0.943)" font-family="DejaVu Sans Mono" font-size="16.5">2</text>
+        </g>
+      </g>
+      <g aria-label="load 1">
+        <ellipse cx="1012.91" cy="141.09" rx="45.28" ry="25.03" fill="#FFFFFF" stroke="#000000" stroke-width="0.85" />
+        <g aria-label="load 1">
+          <text transform="translate(982.79 147.08) scale(1.041 1.041)" font-family="Liberation Mono" font-size="16.5">l</text>
+          <text transform="translate(992.64 146.91) scale(1.072 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">o</text>
+          <text transform="translate(1002.99 146.96) scale(0.966 0.965)" font-family="DejaVu Sans Mono" font-size="16.5">a</text>
+          <text transform="translate(1012.83 146.67) scale(1.0 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">d</text>
+          <text transform="translate(1031.88 147.03) scale(1.08 0.913)" font-family="DejaVu Sans Mono" font-size="16.5">1</text>
+        </g>
+      </g>
+      <g aria-label="store 3">
+        <ellipse cx="794.05" cy="222.09" rx="45.28" ry="25.03" fill="#FFFFFF" stroke="#000000" stroke-width="0.85" />
+        <g aria-label="store 3">
+          <text transform="translate(759.17 227.95) scale(1.0 0.977)" font-family="DejaVu Sans Mono" font-size="16.5">s</text>
+          <text transform="translate(768.20 227.93) scale(1.113 0.985)" font-family="DejaVu Sans Mono" font-size="16.5">t</text>
+          <text transform="translate(778.70 227.52) scale(1.072 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">o</text>
+          <text transform="translate(787.50 227.89) scale(1.046 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">r</text>
+          <text transform="translate(798.84 227.84) scale(0.977 0.958)" font-family="DejaVu Sans Mono" font-size="16.5">e</text>
+          <text transform="translate(818.94 227.73) scale(0.909 0.939)" font-family="DejaVu Sans Mono" font-size="16.5">3</text>
+        </g>
+      </g>
+      <g aria-label="load 3">
+        <ellipse cx="929.05" cy="222.09" rx="45.28" ry="25.03" fill="#FFFFFF" stroke="#000000" stroke-width="0.85" />
+        <g aria-label="load 3">
+          <text transform="translate(898.93 228.08) scale(1.041 1.041)" font-family="Liberation Mono" font-size="16.5">l</text>
+          <text transform="translate(908.78 227.91) scale(1.072 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">o</text>
+          <text transform="translate(919.13 227.96) scale(0.966 0.965)" font-family="DejaVu Sans Mono" font-size="16.5">a</text>
+          <text transform="translate(928.97 227.67) scale(1.0 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">d</text>
+          <text transform="translate(949.02 228.12) scale(0.909 0.939)" font-family="DejaVu Sans Mono" font-size="16.5">3</text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="lsq-1-checks">
+    <path id="lsq-1-detail" d="M 1823.14 256.91 C 1861.63 254.17 1926.67 254.17 1962.43 257.76 C 1998.19 261.36 2008.7 273.02 2010.93 286.23 C 2013.16 299.44 2011.15 318.65 2006.16 332.08 C 2001.17 345.51 1988.24 357.9 1970.5 362.58 C 1952.77 367.25 1925.29 368.96 1904.78 371.82 C 1884.28 374.68 1862.36 381.17 1844.84 389.27 C 1827.32 397.35 1805.8 409.52 1788.33 416.74 C 1770.86 423.96 1749.11 427.63 1729.98 426.51 C 1710.86 425.38 1686.01 420.87 1672.39 415.22 C 1658.76 409.56 1654.86 398.57 1670.47 375.55 C 1686.08 352.53 1719.72 313.29 1742.5 290.93 C 1765.3 268.56 1784.66 259.66 1823.14 256.91 Z" fill="none" stroke="#44E6CA" stroke-width="4.25" />
+    <g aria-label="LSQ 1">
+      <text transform="translate(1855.50 281.24) scale(1.0 1.0)" font-family="DejaVu Sans" font-size="18">L</text>
+      <text transform="translate(1865.47 281.24) scale(1.083 1.0)" font-family="DejaVu Sans" font-size="18">S</text>
+      <text transform="translate(1877.78 281.39) scale(1.0 1.024)" font-family="DejaVu Sans" font-size="18">Q</text>
+      <text transform="translate(1898.96 281.00) scale(0.896 0.924)" font-family="DejaVu Sans" font-size="18">1</text>
+    </g>
+    <g transform="translate(1021.01 249.01)">
+      <line x1="727" y1="115.23" x2="761.42" y2="80.67" stroke="#000000" stroke-width="0.85" marker-end="url(#tip-ink)" />
+      <line x1="839.4" y1="60.1" x2="879.89" y2="60.1" stroke="#000000" stroke-width="0.85" marker-end="url(#tip-ink)" />
+      <g aria-label="load 2">
+        <ellipse cx="710.86" cy="141.09" rx="45.28" ry="25.03" fill="#FFFFFF" stroke="#000000" stroke-width="0.85" />
+        <g aria-label="load 2">
+          <text transform="translate(680.74 147.08) scale(1.041 1.041)" font-family="Liberation Mono" font-size="16.5">l</text>
+          <text transform="translate(690.59 146.91) scale(1.072 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">o</text>
+          <text transform="translate(700.94 146.96) scale(0.966 0.965)" font-family="DejaVu Sans Mono" font-size="16.5">a</text>
+          <text transform="translate(710.78 146.67) scale(1.0 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">d</text>
+          <text transform="translate(730.77 146.89) scale(0.944 0.943)" font-family="DejaVu Sans Mono" font-size="16.5">2</text>
+        </g>
+      </g>
+      <g aria-label="store 1">
+        <ellipse cx="794.05" cy="60.09" rx="45.28" ry="25.03" fill="#FFFFFF" stroke="#000000" stroke-width="0.85" />
+        <g aria-label="store 1">
+          <text transform="translate(759.17 65.95) scale(1.0 0.977)" font-family="DejaVu Sans Mono" font-size="16.5">s</text>
+          <text transform="translate(768.20 65.93) scale(1.113 0.985)" font-family="DejaVu Sans Mono" font-size="16.5">t</text>
+          <text transform="translate(778.70 65.52) scale(1.072 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">o</text>
+          <text transform="translate(787.50 65.89) scale(1.046 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">r</text>
+          <text transform="translate(798.84 65.84) scale(0.977 0.958)" font-family="DejaVu Sans Mono" font-size="16.5">e</text>
+          <text transform="translate(817.94 65.64) scale(1.08 0.913)" font-family="DejaVu Sans Mono" font-size="16.5">1</text>
+        </g>
+      </g>
+      <g aria-label="store 2">
+        <ellipse cx="929.05" cy="60.09" rx="45.28" ry="25.03" fill="#FFFFFF" stroke="#000000" stroke-width="0.85" />
+        <g aria-label="store 2">
+          <text transform="translate(894.17 65.95) scale(1.0 0.977)" font-family="DejaVu Sans Mono" font-size="16.5">s</text>
+          <text transform="translate(903.20 65.93) scale(1.113 0.985)" font-family="DejaVu Sans Mono" font-size="16.5">t</text>
+          <text transform="translate(913.70 65.52) scale(1.072 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">o</text>
+          <text transform="translate(922.50 65.89) scale(1.046 0.947)" font-family="DejaVu Sans Mono" font-size="16.5">r</text>
+          <text transform="translate(933.84 65.84) scale(0.977 0.958)" font-family="DejaVu Sans Mono" font-size="16.5">e</text>
+          <text transform="translate(953.88 65.50) scale(0.944 0.943)" font-family="DejaVu Sans Mono" font-size="16.5">2</text>
+        </g>
+      </g>
+    </g>
+    <line x1="1905.62" y1="317.0" x2="1859.49" y2="317.0" stroke="#FF0000" stroke-width="0.85" marker-end="url(#tip-extra)" />
+    <line x1="1792.9" y1="331.62" x2="1756.1" y2="367.4" stroke="#FF0000" stroke-width="0.85" marker-end="url(#tip-extra)" />
+    <line x1="1777.15" y1="385.62" x2="1924.45" y2="331.2" stroke="#FF0000" stroke-width="0.85" marker-end="url(#tip-extra)" />
+    <line x1="1943.65" y1="334.04" x2="1777.22" y2="395.04" stroke="#FF0000" stroke-width="0.85" marker-end="url(#tip-extra)" />
+  </g>
+  <g id="panel-captions">
+    <g aria-label="(a) Example code">
+      <text transform="translate(176.48 484.09) scale(1.026 1.088)" font-family="Nimbus Roman" font-size="33" font-weight="bold">(</text>
+      <text transform="translate(187.31 482.84) scale(0.928 0.915)" font-family="Nimbus Roman" font-size="33" font-weight="bold">a</text>
+      <text transform="translate(202.11 484.21) scale(1.118 1.098)" font-family="Nimbus Roman" font-size="33" font-weight="bold">)</text>
+      <text transform="translate(222.70 483.07) scale(0.892 1.0)" font-family="Liberation Serif" font-size="33" font-weight="bold">E</text>
+      <text transform="translate(242.99 483.07) scale(1.082 0.956)" font-family="Liberation Serif" font-size="33" font-weight="bold">x</text>
+      <text transform="translate(261.73 482.84) scale(0.928 0.915)" font-family="Nimbus Roman" font-size="33" font-weight="bold">a</text>
+      <text transform="translate(278.54 482.89) scale(1.059 0.931)" font-family="Nimbus Roman" font-size="33" font-weight="bold">m</text>
+      <text transform="translate(308.44 483.71) scale(1.004 0.991)" font-family="Nimbus Roman" font-size="33" font-weight="bold">p</text>
+      <text transform="translate(328.12 482.89) scale(1.004 0.985)" font-family="Liberation Serif" font-size="33" font-weight="bold">l</text>
+      <text transform="translate(338.34 482.66) scale(1.044 0.911)" font-family="Nimbus Roman" font-size="33" font-weight="bold">e</text>
+      <text transform="translate(363.12 482.81) scale(0.953 0.924)" font-family="Nimbus Roman" font-size="33" font-weight="bold">c</text>
+      <text transform="translate(378.00 482.81) scale(1.076 0.924)" font-family="Nimbus Roman" font-size="33" font-weight="bold">o</text>
+      <text transform="translate(396.48 482.78) scale(0.972 0.958)" font-family="Liberation Serif" font-size="33" font-weight="bold">d</text>
+      <text transform="translate(415.19 482.66) scale(1.044 0.911)" font-family="Nimbus Roman" font-size="33" font-weight="bold">e</text>
+    </g>
+    <g aria-label="(b) Initial">
+      <text transform="translate(790.10 484.09) scale(1.026 1.088)" font-family="Nimbus Roman" font-size="33" font-weight="bold">(</text>
+      <text transform="translate(801.50 482.88) scale(0.955 0.962)" font-family="Liberation Serif" font-size="33" font-weight="bold">b</text>
+      <text transform="translate(817.73 484.21) scale(1.118 1.098)" font-family="Nimbus Roman" font-size="33" font-weight="bold">)</text>
+      <text transform="translate(837.49 483.07) scale(1.015 1.0)" font-family="Liberation Serif" font-size="33" font-weight="bold">I</text>
+      <text transform="translate(850.23 483.12) scale(0.848 0.826)" font-family="DejaVu Serif" font-size="33" font-weight="bold">n</text>
+      <text transform="translate(871.17 482.93) scale(1.034 0.955)" font-family="Liberation Serif" font-size="33" font-weight="bold">i</text>
+      <text transform="translate(881.60 483.13) scale(0.966 0.962)" font-family="Nimbus Roman" font-size="33" font-weight="bold">t</text>
+      <text transform="translate(893.75 482.93) scale(1.034 0.955)" font-family="Liberation Serif" font-size="33" font-weight="bold">i</text>
+      <text transform="translate(904.40 482.84) scale(0.928 0.915)" font-family="Nimbus Roman" font-size="33" font-weight="bold">a</text>
+      <text transform="translate(921.46 482.89) scale(1.004 0.985)" font-family="Liberation Serif" font-size="33" font-weight="bold">l</text>
+    </g>
+    <g aria-label="(c) Advanced analysis">
+      <text transform="translate(1193.36 484.09) scale(1.026 1.088)" font-family="Nimbus Roman" font-size="33" font-weight="bold">(</text>
+      <text transform="translate(1203.95 482.81) scale(0.953 0.924)" font-family="Nimbus Roman" font-size="33" font-weight="bold">c</text>
+      <text transform="translate(1217.17 484.21) scale(1.118 1.098)" font-family="Nimbus Roman" font-size="33" font-weight="bold">)</text>
+      <text transform="translate(1239.11 482.89) scale(0.917 0.974)" font-family="Liberation Serif" font-size="33" font-weight="bold">A</text>
+      <text transform="translate(1261.70 482.78) scale(0.972 0.958)" font-family="Liberation Serif" font-size="33" font-weight="bold">d</text>
+      <text transform="translate(1280.86 483.00) scale(0.939 0.951)" font-family="Liberation Serif" font-size="33" font-weight="bold">v</text>
+      <text transform="translate(1298.30 482.84) scale(0.928 0.915)" font-family="Nimbus Roman" font-size="33" font-weight="bold">a</text>
+      <text transform="translate(1314.66 483.12) scale(0.848 0.826)" font-family="DejaVu Serif" font-size="33" font-weight="bold">n</text>
+      <text transform="translate(1335.48 482.81) scale(0.953 0.924)" font-family="Nimbus Roman" font-size="33" font-weight="bold">c</text>
+      <text transform="translate(1350.38 482.66) scale(1.044 0.911)" font-family="Nimbus Roman" font-size="33" font-weight="bold">e</text>
+      <text transform="translate(1366.77 482.78) scale(0.972 0.958)" font-family="Liberation Serif" font-size="33" font-weight="bold">d</text>
+      <text transform="translate(1394.11 482.84) scale(0.928 0.915)" font-family="Nimbus Roman" font-size="33" font-weight="bold">a</text>
+      <text transform="translate(1410.46 483.12) scale(0.848 0.826)" font-family="DejaVu Serif" font-size="33" font-weight="bold">n</text>
+      <text transform="translate(1431.37 482.84) scale(0.928 0.915)" font-family="Nimbus Roman" font-size="33" font-weight="bold">a</text>
+      <text transform="translate(1448.41 482.89) scale(1.004 0.985)" font-family="Liberation Serif" font-size="33" font-weight="bold">l</text>
+      <text transform="translate(1458.67 483.56) scale(1.064 0.988)" font-family="Liberation Serif" font-size="33" font-weight="bold">y</text>
+      <text transform="translate(1478.24 482.87) scale(0.636 0.826)" font-family="DejaVu Serif" font-size="33" font-weight="bold">s</text>
+      <text transform="translate(1491.71 482.93) scale(1.034 0.955)" font-family="Liberation Serif" font-size="33" font-weight="bold">i</text>
+      <text transform="translate(1503.11 482.87) scale(0.636 0.826)" font-family="DejaVu Serif" font-size="33" font-weight="bold">s</text>
+    </g>
+    <g aria-label="(d) Edges considered by LSQ 1">
+      <text transform="translate(1626.72 484.09) scale(1.026 1.088)" font-family="Nimbus Roman" font-size="33" font-weight="bold">(</text>
+      <text transform="translate(1636.97 482.78) scale(0.972 0.958)" font-family="Liberation Serif" font-size="33" font-weight="bold">d</text>
+      <text transform="translate(1654.01 484.21) scale(1.118 1.098)" font-family="Nimbus Roman" font-size="33" font-weight="bold">)</text>
+      <text transform="translate(1674.61 483.07) scale(0.892 1.0)" font-family="Liberation Serif" font-size="33" font-weight="bold">E</text>
+      <text transform="translate(1694.59 482.78) scale(0.972 0.958)" font-family="Liberation Serif" font-size="33" font-weight="bold">d</text>
+      <text transform="translate(1712.78 483.39) scale(1.0 0.985)" font-family="Liberation Serif" font-size="33" font-weight="bold">g</text>
+      <text transform="translate(1730.61 482.66) scale(1.044 0.911)" font-family="Nimbus Roman" font-size="33" font-weight="bold">e</text>
+      <text transform="translate(1747.91 482.87) scale(0.636 0.826)" font-family="DejaVu Serif" font-size="33" font-weight="bold">s</text>
+      <text transform="translate(1769.57 482.81) scale(0.953 0.924)" font-family="Nimbus Roman" font-size="33" font-weight="bold">c</text>
+      <text transform="translate(1784.43 482.81) scale(1.076 0.924)" font-family="Nimbus Roman" font-size="33" font-weight="bold">o</text>
+      <text transform="translate(1802.64 483.12) scale(0.848 0.826)" font-family="DejaVu Serif" font-size="33" font-weight="bold">n</text>
+      <text transform="translate(1824.29 482.87) scale(0.636 0.826)" font-family="DejaVu Serif" font-size="33" font-weight="bold">s</text>
+      <text transform="translate(1837.76 482.93) scale(1.034 0.955)" font-family="Liberation Serif" font-size="33" font-weight="bold">i</text>
+      <text transform="translate(1848.01 482.78) scale(0.972 0.958)" font-family="Liberation Serif" font-size="33" font-weight="bold">d</text>
+      <text transform="translate(1866.73 482.66) scale(1.044 0.911)" font-family="Nimbus Roman" font-size="33" font-weight="bold">e</text>
+      <text transform="translate(1883.02 482.64) scale(0.97 0.898)" font-family="Nimbus Roman" font-size="33" font-weight="bold">r</text>
+      <text transform="translate(1896.92 482.66) scale(1.044 0.911)" font-family="Nimbus Roman" font-size="33" font-weight="bold">e</text>
+      <text transform="translate(1913.30 482.78) scale(0.972 0.958)" font-family="Liberation Serif" font-size="33" font-weight="bold">d</text>
+      <text transform="translate(1940.41 482.88) scale(0.955 0.962)" font-family="Liberation Serif" font-size="33" font-weight="bold">b</text>
+      <text transform="translate(1958.34 483.56) scale(1.064 0.988)" font-family="Liberation Serif" font-size="33" font-weight="bold">y</text>
+      <text transform="translate(1985.36 482.88) scale(0.943 0.957)" font-family="Nimbus Roman" font-size="33" font-weight="bold">L</text>
+      <text transform="translate(2004.23 482.66) scale(0.873 0.932)" font-family="Nimbus Roman" font-size="33" font-weight="bold">S</text>
+      <text transform="translate(2020.97 483.69) scale(0.941 0.989)" font-family="Nimbus Roman" font-size="33" font-weight="bold">Q</text>
+      <text transform="translate(2054.51 483.05) scale(0.742 0.803)" font-family="DejaVu Serif" font-size="33" font-weight="bold">1</text>
+    </g>
+  </g>
+</svg>

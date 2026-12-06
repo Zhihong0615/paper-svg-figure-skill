@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1058" height="480" viewBox="0 0 1058 480">
+  <title>End-to-end inference latency by graph size, batch size 1</title>
+  <rect width="1058" height="480" fill="#FFFFFF" />
+  <g id="latency-chart" font-family="DejaVu Sans">
+    <g id="panel-nodes">
+      <g id="nodes-axes">
+        <line x1="151.4380" x2="151.4380" y1="409.0020" y2="117.8970" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="151.4380" x2="151.4380" y1="409.0020" y2="415.9520" stroke="#000000" stroke-width="1.5890" />
+        <text x="151.4380" y="432.9600" font-size="13.9040" text-anchor="middle">20</text>
+        <line x1="231.8280" x2="231.8280" y1="409.0020" y2="117.8970" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="231.8280" x2="231.8280" y1="409.0020" y2="415.9520" stroke="#000000" stroke-width="1.5890" />
+        <text x="231.8280" y="432.9600" font-size="13.9040" text-anchor="middle">30</text>
+        <line x1="312.2180" x2="312.2180" y1="409.0020" y2="117.8970" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="312.2180" x2="312.2180" y1="409.0020" y2="415.9520" stroke="#000000" stroke-width="1.5890" />
+        <text x="312.2180" y="432.9600" font-size="13.9040" text-anchor="middle">40</text>
+        <line x1="392.6080" x2="392.6080" y1="409.0020" y2="117.8970" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="392.6080" x2="392.6080" y1="409.0020" y2="415.9520" stroke="#000000" stroke-width="1.5890" />
+        <text x="392.6080" y="432.9600" font-size="13.9040" text-anchor="middle">50</text>
+        <line x1="472.9980" x2="472.9980" y1="409.0020" y2="117.8970" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="472.9980" x2="472.9980" y1="409.0020" y2="415.9520" stroke="#000000" stroke-width="1.5890" />
+        <text x="472.9980" y="432.9600" font-size="13.9040" text-anchor="middle">60</text>
+        <line x1="553.3880" x2="553.3880" y1="409.0020" y2="117.8970" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="553.3880" x2="553.3880" y1="409.0020" y2="415.9520" stroke="#000000" stroke-width="1.5890" />
+        <text x="553.3880" y="432.9600" font-size="13.9040" text-anchor="middle">70</text>
+        <line x1="110.8910" x2="114.8610" y1="375.1744" y2="375.1744" stroke="#000000" stroke-width="1.1920" />
+        <text x="44.5510" y="379.9444" font-size="13.9040" text-anchor="start">3</text>
+        <text x="56.1010" y="379.9444" font-size="13.9040" text-anchor="start">×</text>
+        <text x="70.4610" y="379.9444" font-size="13.9040" text-anchor="start">10</text>
+        <text x="88.2910" y="374.6244" font-size="9.7300" text-anchor="start">−1</text>
+        <line x1="110.8910" x2="114.8610" y1="333.2908" y2="333.2908" stroke="#000000" stroke-width="1.1920" />
+        <text x="44.5510" y="338.0608" font-size="13.9040" text-anchor="start">4</text>
+        <text x="56.1010" y="338.0608" font-size="13.9040" text-anchor="start">×</text>
+        <text x="70.4610" y="338.0608" font-size="13.9040" text-anchor="start">10</text>
+        <text x="88.2910" y="332.7408" font-size="9.7300" text-anchor="start">−1</text>
+        <line x1="110.8910" x2="114.8610" y1="300.8033" y2="300.8033" stroke="#000000" stroke-width="1.1920" />
+        <line x1="110.8910" x2="114.8610" y1="274.2591" y2="274.2591" stroke="#000000" stroke-width="1.1920" />
+        <text x="44.5510" y="279.0291" font-size="13.9040" text-anchor="start">6</text>
+        <text x="56.1010" y="279.0291" font-size="13.9040" text-anchor="start">×</text>
+        <text x="70.4610" y="279.0291" font-size="13.9040" text-anchor="start">10</text>
+        <text x="88.2910" y="273.7091" font-size="9.7300" text-anchor="start">−1</text>
+        <line x1="110.8910" x2="114.8610" y1="251.8163" y2="251.8163" stroke="#000000" stroke-width="1.1920" />
+        <line x1="110.8910" x2="114.8610" y1="232.3755" y2="232.3755" stroke="#000000" stroke-width="1.1920" />
+        <line x1="110.8910" x2="114.8610" y1="215.2274" y2="215.2274" stroke="#000000" stroke-width="1.1920" />
+        <line x1="114.8610" x2="565.8480" y1="199.8880" y2="199.8880" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="107.9110" x2="114.8610" y1="199.8880" y2="199.8880" stroke="#000000" stroke-width="1.5890" />
+        <text x="75.1410" y="204.7880" font-size="13.9040" text-anchor="start">10</text>
+        <text x="92.9610" y="199.4680" font-size="9.7300" text-anchor="start">0</text>
+      </g>
+      <g id="nodes-latency-series">
+        <polyline id="nodes-cpu-opt-p50" points="135.360,246.395 167.516,243.944 191.633,242.116 215.750,239.141 239.867,231.382 263.984,229.660 280.062,227.486 304.179,225.074 336.335,222.294 376.530,219.681 432.803,215.216 545.349,204.204" fill="none" stroke="#E45756" stroke-width="3.3770" stroke-linecap="square" stroke-linejoin="round" />
+        <polyline id="nodes-cpu-opt-mean" points="135.360,245.422 167.516,242.137 191.633,240.042 215.750,236.552 239.867,232.375 263.984,229.416 280.062,227.489 304.179,224.662 336.335,221.360 376.530,218.642 432.803,213.910 545.349,201.463" fill="none" stroke="#E45756" stroke-width="3.3770" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="12.495 5.403" />
+        <polyline id="nodes-gpu-opt-p50" points="135.360,208.525 167.516,208.976 191.633,208.931 215.750,209.011 239.867,208.991 263.984,208.981 280.062,208.877 304.179,208.872 336.335,208.708 376.530,208.713 432.803,208.557 545.349,208.066" fill="none" stroke="#1F9E89" stroke-width="3.3770" stroke-linecap="square" stroke-linejoin="round" />
+        <polyline id="nodes-gpu-opt-mean" points="135.360,208.388 167.516,208.753 191.633,208.766 215.750,208.873 239.867,208.846 263.984,208.772 280.062,208.716 304.179,208.563 336.335,208.446 376.530,208.157 432.803,208.219 545.349,207.851" fill="none" stroke="#1F9E89" stroke-width="3.3770" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="12.495 5.403" />
+        <polyline id="nodes-cpu-base-p50" points="135.360,175.891 167.516,174.534 191.633,173.615 215.750,171.607 239.867,168.171 263.984,167.087 280.062,165.935 304.179,164.481 336.335,162.347 376.530,160.114 432.803,156.139 545.349,142.829" fill="none" stroke="#F58518" stroke-width="3.3770" stroke-linecap="square" stroke-linejoin="round" />
+        <polyline id="nodes-cpu-base-mean" points="135.360,174.595 167.516,172.878 191.633,171.855 215.750,169.552 239.867,167.939 263.984,165.982 280.062,165.185 304.179,163.719 336.335,160.876 376.530,158.517 432.803,153.786 545.349,141.242" fill="none" stroke="#F58518" stroke-width="3.3770" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="12.495 5.403" />
+        <polyline id="nodes-gpu-base-p50" points="135.360,133.026 167.516,133.279 191.633,133.285 215.750,133.288 239.867,133.300 263.984,133.278 280.062,133.261 304.179,133.214 336.335,133.232 376.530,133.191 432.803,133.073 545.349,132.564" fill="none" stroke="#4C78A8" stroke-width="3.3770" stroke-linecap="square" stroke-linejoin="round" />
+        <polyline id="nodes-gpu-base-mean" points="135.360,132.915 167.516,133.165 191.633,133.261 215.750,133.285 239.867,133.231 263.984,133.187 280.062,133.262 304.179,133.202 336.335,133.213 376.530,133.135 432.803,133.030 545.349,131.170" fill="none" stroke="#4C78A8" stroke-width="3.3770" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="12.495 5.403" />
+        <polyline id="nodes-fpga-p50" points="135.360,395.104 167.516,385.899 191.633,380.141 215.750,374.369 239.867,367.931 263.984,362.659 280.062,358.240 304.179,352.319 336.335,343.262 376.530,332.532 432.803,318.475 545.349,283.573" fill="none" stroke="#54A24B" stroke-width="3.7740" stroke-linecap="square" stroke-linejoin="round" />
+        <polyline id="nodes-fpga-mean" points="135.360,390.107 167.516,383.856 191.633,378.238 215.750,372.336 239.867,366.202 263.984,360.876 280.062,356.812 304.179,350.534 336.335,341.554 376.530,331.414 432.803,315.514 545.349,275.626" fill="none" stroke="#54A24B" stroke-width="3.7740" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="13.964 6.038" />
+      </g>
+      <rect x="114.8610" y="117.8970" width="450.9870" height="291.1050" fill="none" stroke="#000000" stroke-width="1.5890" />
+      <text x="340.1045" y="102.0100" font-size="19.0680" text-anchor="middle">Latency vs N (Batch=1)</text>
+      <text x="340.3545" y="456.1100" font-size="15.8900" text-anchor="middle">Nodes per graph (N)</text>
+    </g>
+    <g id="panel-edges">
+      <g id="edges-axes">
+        <line x1="627.9370" x2="627.9370" y1="409.0020" y2="117.8970" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="627.9370" x2="627.9370" y1="409.0020" y2="415.9520" stroke="#000000" stroke-width="1.5890" />
+        <text x="627.9370" y="432.9600" font-size="13.9040" text-anchor="middle">100</text>
+        <line x1="684.7220" x2="684.7220" y1="409.0020" y2="117.8970" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="684.7220" x2="684.7220" y1="409.0020" y2="415.9520" stroke="#000000" stroke-width="1.5890" />
+        <text x="684.7220" y="432.9600" font-size="13.9040" text-anchor="middle">200</text>
+        <line x1="741.5070" x2="741.5070" y1="409.0020" y2="117.8970" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="741.5070" x2="741.5070" y1="409.0020" y2="415.9520" stroke="#000000" stroke-width="1.5890" />
+        <text x="741.5070" y="432.9600" font-size="13.9040" text-anchor="middle">300</text>
+        <line x1="798.2920" x2="798.2920" y1="409.0020" y2="117.8970" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="798.2920" x2="798.2920" y1="409.0020" y2="415.9520" stroke="#000000" stroke-width="1.5890" />
+        <text x="798.2920" y="432.9600" font-size="13.9040" text-anchor="middle">400</text>
+        <line x1="855.0770" x2="855.0770" y1="409.0020" y2="117.8970" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="855.0770" x2="855.0770" y1="409.0020" y2="415.9520" stroke="#000000" stroke-width="1.5890" />
+        <text x="855.0770" y="432.9600" font-size="13.9040" text-anchor="middle">500</text>
+        <line x1="911.8620" x2="911.8620" y1="409.0020" y2="117.8970" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="911.8620" x2="911.8620" y1="409.0020" y2="415.9520" stroke="#000000" stroke-width="1.5890" />
+        <text x="911.8620" y="432.9600" font-size="13.9040" text-anchor="middle">600</text>
+        <line x1="968.6470" x2="968.6470" y1="409.0020" y2="117.8970" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="968.6470" x2="968.6470" y1="409.0020" y2="415.9520" stroke="#000000" stroke-width="1.5890" />
+        <text x="968.6470" y="432.9600" font-size="13.9040" text-anchor="middle">700</text>
+        <line x1="1025.4320" x2="1025.4320" y1="409.0020" y2="117.8970" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="1025.4320" x2="1025.4320" y1="409.0020" y2="415.9520" stroke="#000000" stroke-width="1.5890" />
+        <text x="1025.4320" y="432.9600" font-size="13.9040" text-anchor="middle">800</text>
+        <line x1="572.8030" x2="576.7730" y1="375.1744" y2="375.1744" stroke="#000000" stroke-width="1.1920" />
+        <line x1="572.8030" x2="576.7730" y1="333.2908" y2="333.2908" stroke="#000000" stroke-width="1.1920" />
+        <line x1="572.8030" x2="576.7730" y1="300.8033" y2="300.8033" stroke="#000000" stroke-width="1.1920" />
+        <line x1="572.8030" x2="576.7730" y1="274.2591" y2="274.2591" stroke="#000000" stroke-width="1.1920" />
+        <line x1="572.8030" x2="576.7730" y1="251.8163" y2="251.8163" stroke="#000000" stroke-width="1.1920" />
+        <line x1="572.8030" x2="576.7730" y1="232.3755" y2="232.3755" stroke="#000000" stroke-width="1.1920" />
+        <line x1="572.8030" x2="576.7730" y1="215.2274" y2="215.2274" stroke="#000000" stroke-width="1.1920" />
+        <line x1="576.7730" x2="1027.7600" y1="199.8880" y2="199.8880" stroke="#B0B0B0" stroke-width="1.1920" stroke-dasharray="1.192 1.966" />
+        <line x1="569.8230" x2="576.7730" y1="199.8880" y2="199.8880" stroke="#000000" stroke-width="1.5890" />
+      </g>
+      <g id="edges-latency-series">
+        <polyline id="edges-cpu-opt-p50" points="597.273,246.544 614.309,244.278 626.801,242.656 639.294,240.010 652.922,231.110 667.687,229.159 684.722,226.942 705.165,224.348 732.421,221.626 769.899,218.501 832.363,213.885 1007.261,202.301" fill="none" stroke="#E45756" stroke-width="3.3770" stroke-linecap="square" stroke-linejoin="round" />
+        <polyline id="edges-cpu-opt-mean" points="597.273,245.820 614.309,243.345 626.801,242.283 639.294,238.253 652.922,230.574 667.687,228.294 684.722,226.533 705.165,223.884 732.421,220.749 769.899,217.678 832.363,213.337 1007.261,199.599" fill="none" stroke="#E45756" stroke-width="3.3770" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="12.495 5.403" />
+        <polyline id="edges-gpu-opt-p50" points="597.273,208.798 614.309,208.733 626.801,208.867 639.294,209.055 652.922,209.085 667.687,208.936 684.722,208.842 705.165,208.867 732.421,208.753 769.899,208.733 832.363,208.501 1007.261,208.147" fill="none" stroke="#1F9E89" stroke-width="3.3770" stroke-linecap="square" stroke-linejoin="round" />
+        <polyline id="edges-gpu-opt-mean" points="597.273,208.604 614.309,208.474 626.801,208.770 639.294,208.886 652.922,208.869 667.687,208.581 684.722,208.695 705.165,208.683 732.421,208.468 769.899,208.259 832.363,208.086 1007.261,207.924" fill="none" stroke="#1F9E89" stroke-width="3.3770" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="12.495 5.403" />
+        <polyline id="edges-cpu-base-p50" points="597.273,176.090 614.309,174.826 626.801,173.829 639.294,172.141 652.922,168.028 667.687,166.830 684.722,165.626 705.165,164.046 732.421,161.942 769.899,159.090 832.363,154.862 1007.261,141.476" fill="none" stroke="#F58518" stroke-width="3.3770" stroke-linecap="square" stroke-linejoin="round" />
+        <polyline id="edges-cpu-base-mean" points="597.273,175.219 614.309,173.534 626.801,172.466 639.294,170.627 652.922,166.556 667.687,165.680 684.722,164.900 705.165,163.440 732.421,160.787 769.899,157.930 832.363,153.661 1007.261,139.206" fill="none" stroke="#F58518" stroke-width="3.3770" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="12.495 5.403" />
+        <polyline id="edges-gpu-base-p50" points="597.273,133.177 614.309,133.035 626.801,133.273 639.294,133.376 652.922,133.309 667.687,133.309 684.722,133.261 705.165,133.275 732.421,133.211 769.899,133.138 832.363,133.058 1007.261,132.597" fill="none" stroke="#4C78A8" stroke-width="3.3770" stroke-linecap="square" stroke-linejoin="round" />
+        <polyline id="edges-gpu-base-mean" points="597.273,133.147 614.309,132.900 626.801,133.159 639.294,133.302 652.922,133.314 667.687,133.273 684.722,133.192 705.165,133.254 732.421,133.201 769.899,133.121 832.363,133.026 1007.261,131.127" fill="none" stroke="#4C78A8" stroke-width="3.3770" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="12.495 5.403" />
+        <polyline id="edges-fpga-p50" points="597.273,395.774 614.309,387.030 626.801,381.116 639.294,375.584 652.922,368.119 667.687,364.351 684.722,358.424 705.165,353.240 732.421,344.233 769.899,331.225 832.363,314.890 1007.261,279.446" fill="none" stroke="#54A24B" stroke-width="3.7740" stroke-linecap="square" stroke-linejoin="round" />
+        <polyline id="edges-fpga-mean" points="597.273,391.184 614.309,384.338 626.801,378.413 639.294,372.255 652.922,366.019 667.687,361.930 684.722,356.401 705.165,350.113 732.421,341.608 769.899,330.488 832.363,313.636 1007.261,270.855" fill="none" stroke="#54A24B" stroke-width="3.7740" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="13.964 6.038" />
+      </g>
+      <rect x="576.7730" y="117.8970" width="450.9870" height="291.1050" fill="none" stroke="#000000" stroke-width="1.5890" />
+      <text x="802.0165" y="102.0100" font-size="19.0680" text-anchor="middle">Latency vs E (Batch=1)</text>
+      <text x="802.2665" y="456.1100" font-size="15.8900" text-anchor="middle">Edges per graph (E)</text>
+    </g>
+    <text x="0" y="0" font-size="15.8900" text-anchor="start" transform="translate(33.03 361.94) rotate(-90)">E2E latency (ms / graph)</text>
+    <g id="implementation-legend">
+      <line x1="296.8900" x2="327.4800" y1="26.1400" y2="26.1400" stroke="#E45756" stroke-width="3.7740" stroke-linecap="square" />
+      <text x="338.6000" y="30.7550" font-size="13.9040" text-anchor="start" stroke="#000000" stroke-width="0.2800">CPU (Optimized SW)</text>
+      <line x1="296.8900" x2="327.4800" y1="46.5300" y2="46.5300" stroke="#1F9E89" stroke-width="3.7740" stroke-linecap="square" />
+      <text x="338.6000" y="51.1450" font-size="13.9040" text-anchor="start" stroke="#000000" stroke-width="0.2800">GPU (Optimized SW)</text>
+      <line x1="498.0500" x2="528.6400" y1="26.1400" y2="26.1400" stroke="#F58518" stroke-width="3.7740" stroke-linecap="square" />
+      <text x="539.7600" y="30.7550" font-size="13.9040" text-anchor="start" stroke="#000000" stroke-width="0.2800">CPU (Baseline SW)</text>
+      <line x1="498.0500" x2="528.6400" y1="46.5300" y2="46.5300" stroke="#4C78A8" stroke-width="3.7740" stroke-linecap="square" />
+      <text x="539.7600" y="51.1450" font-size="13.9040" text-anchor="start" stroke="#000000" stroke-width="0.2800">GPU (Baseline SW)</text>
+      <line x1="687.0000" x2="717.5900" y1="26.1400" y2="26.1400" stroke="#54A24B" stroke-width="3.7740" stroke-linecap="square" />
+      <text x="728.7100" y="30.7550" font-size="13.9040" text-anchor="start" stroke="#000000" stroke-width="0.2800">FPGA</text>
+    </g>
+    <g id="statistic-legend">
+      <line x1="449.5000" x2="477.3100" y1="71.6100" y2="71.6100" stroke="#000000" stroke-width="3.3770" stroke-linecap="square" />
+      <text x="488.4300" y="75.9800" font-size="13.9040" text-anchor="start">p50</text>
+      <line x1="534.4000" x2="562.2100" y1="71.6100" y2="71.6100" stroke="#000000" stroke-width="3.3770" stroke-dasharray="12.49 5.40" />
+      <text x="573.3300" y="75.9800" font-size="13.9040" text-anchor="start">mean</text>
+    </g>
+  </g>
+</svg>

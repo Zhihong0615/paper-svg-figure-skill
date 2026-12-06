@@ -1,0 +1,511 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="914" height="457" viewBox="0 0 914 457" font-family="Liberation Sans" fill="#000000">
+  <rect id="background" width="914" height="457" fill="#ffffff" />
+  <defs>
+    <filter id="print-softness" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation=".39" />
+    </filter>
+  </defs>
+  <g id="plots">
+    <g id="perp">
+      <g id="perp-grid">
+        <line x1="73.685" x2="73.685" y1="39.92" y2="403.25" stroke="url(#perp-dots-v)" stroke-width="0.94" stroke-opacity="1" />
+        <line x1="161.435" x2="161.435" y1="39.92" y2="403.25" stroke="url(#perp-dots-v)" stroke-width="1" stroke-opacity="1" />
+        <line x1="248.185" x2="248.185" y1="39.92" y2="403.25" stroke="url(#perp-dots-v)" stroke-width="1.04" stroke-opacity="0.97" />
+        <line x1="335.435" x2="335.435" y1="39.92" y2="403.25" stroke="url(#perp-dots-v)" stroke-width="1" stroke-opacity="0.93" />
+        <line x1="57.08" x2="422.33" y1="386.425" y2="386.425" stroke="url(#perp-dots-h)" stroke-width="1.04" stroke-opacity="1" />
+        <line x1="57.08" x2="422.33" y1="340.185" y2="340.185" stroke="url(#perp-dots-h)" stroke-width="1.04" stroke-opacity="1" />
+        <line x1="57.08" x2="422.33" y1="292.92" y2="292.92" stroke="url(#perp-dots-h)" stroke-width="1.04" stroke-opacity="0.93" />
+        <line x1="57.08" x2="422.33" y1="245.93" y2="245.93" stroke="url(#perp-dots-h)" stroke-width="1" stroke-opacity="0.93" />
+        <line x1="57.08" x2="422.33" y1="198.665" y2="198.665" stroke="url(#perp-dots-h)" stroke-width="1" stroke-opacity="0.89" />
+        <line x1="57.08" x2="422.33" y1="152.425" y2="152.425" stroke="url(#perp-dots-h)" stroke-width="1" stroke-opacity="0.97" />
+        <line x1="57.08" x2="422.33" y1="105.185" y2="105.185" stroke="url(#perp-dots-h)" stroke-width="1.04" stroke-opacity="1" />
+        <line x1="57.08" x2="422.33" y1="57.92" y2="57.92" stroke="url(#perp-dots-h)" stroke-width="1.04" stroke-opacity="0.97" />
+      </g>
+      <g id="perp-axes">
+        <g id="perp-ticks">
+          <line x1="73.61" y1="39.92" x2="73.61" y2="47.92" stroke="#888888" stroke-width="1" />
+          <line x1="73.61" y1="403.25" x2="73.61" y2="395.25" stroke="#888888" stroke-width="1" />
+          <line x1="91.075" y1="39.92" x2="91.075" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="91.075" y1="403.25" x2="91.075" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="108.53999999999999" y1="39.92" x2="108.53999999999999" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="108.53999999999999" y1="403.25" x2="108.53999999999999" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="126.005" y1="39.92" x2="126.005" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="126.005" y1="403.25" x2="126.005" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="143.47" y1="39.92" x2="143.47" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="143.47" y1="403.25" x2="143.47" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="160.935" y1="39.92" x2="160.935" y2="47.92" stroke="#888888" stroke-width="1" />
+          <line x1="160.935" y1="403.25" x2="160.935" y2="395.25" stroke="#888888" stroke-width="1" />
+          <line x1="178.39999999999998" y1="39.92" x2="178.39999999999998" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="178.39999999999998" y1="403.25" x2="178.39999999999998" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="195.865" y1="39.92" x2="195.865" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="195.865" y1="403.25" x2="195.865" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="213.32999999999998" y1="39.92" x2="213.32999999999998" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="213.32999999999998" y1="403.25" x2="213.32999999999998" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="230.79500000000002" y1="39.92" x2="230.79500000000002" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="230.79500000000002" y1="403.25" x2="230.79500000000002" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="248.26" y1="39.92" x2="248.26" y2="47.92" stroke="#888888" stroke-width="1" />
+          <line x1="248.26" y1="403.25" x2="248.26" y2="395.25" stroke="#888888" stroke-width="1" />
+          <line x1="265.725" y1="39.92" x2="265.725" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="265.725" y1="403.25" x2="265.725" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="283.19" y1="39.92" x2="283.19" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="283.19" y1="403.25" x2="283.19" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="300.655" y1="39.92" x2="300.655" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="300.655" y1="403.25" x2="300.655" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="318.12" y1="39.92" x2="318.12" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="318.12" y1="403.25" x2="318.12" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="335.58500000000004" y1="39.92" x2="335.58500000000004" y2="47.92" stroke="#888888" stroke-width="1" />
+          <line x1="335.58500000000004" y1="403.25" x2="335.58500000000004" y2="395.25" stroke="#888888" stroke-width="1" />
+          <line x1="353.05" y1="39.92" x2="353.05" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="353.05" y1="403.25" x2="353.05" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="370.515" y1="39.92" x2="370.515" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="370.515" y1="403.25" x2="370.515" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="387.98" y1="39.92" x2="387.98" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="387.98" y1="403.25" x2="387.98" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="405.445" y1="39.92" x2="405.445" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="405.445" y1="403.25" x2="405.445" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="57.08" y1="396.118" x2="60.879999999999995" y2="396.118" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="396.118" x2="418.53" y2="396.118" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="386.73" x2="65.08" y2="386.73" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="386.73" x2="414.33" y2="386.73" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="377.34200000000004" x2="60.879999999999995" y2="377.34200000000004" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="377.34200000000004" x2="418.53" y2="377.34200000000004" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="367.954" x2="60.879999999999995" y2="367.954" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="367.954" x2="418.53" y2="367.954" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="358.56600000000003" x2="60.879999999999995" y2="358.56600000000003" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="358.56600000000003" x2="418.53" y2="358.56600000000003" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="349.178" x2="60.879999999999995" y2="349.178" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="349.178" x2="418.53" y2="349.178" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="339.79" x2="65.08" y2="339.79" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="339.79" x2="414.33" y2="339.79" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="330.40200000000004" x2="60.879999999999995" y2="330.40200000000004" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="330.40200000000004" x2="418.53" y2="330.40200000000004" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="321.014" x2="60.879999999999995" y2="321.014" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="321.014" x2="418.53" y2="321.014" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="311.62600000000003" x2="60.879999999999995" y2="311.62600000000003" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="311.62600000000003" x2="418.53" y2="311.62600000000003" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="302.23800000000006" x2="60.879999999999995" y2="302.23800000000006" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="302.23800000000006" x2="418.53" y2="302.23800000000006" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="292.85" x2="65.08" y2="292.85" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="292.85" x2="414.33" y2="292.85" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="283.46200000000005" x2="60.879999999999995" y2="283.46200000000005" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="283.46200000000005" x2="418.53" y2="283.46200000000005" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="274.074" x2="60.879999999999995" y2="274.074" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="274.074" x2="418.53" y2="274.074" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="264.68600000000004" x2="60.879999999999995" y2="264.68600000000004" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="264.68600000000004" x2="418.53" y2="264.68600000000004" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="255.298" x2="60.879999999999995" y2="255.298" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="255.298" x2="418.53" y2="255.298" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="245.91" x2="65.08" y2="245.91" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="245.91" x2="414.33" y2="245.91" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="236.522" x2="60.879999999999995" y2="236.522" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="236.522" x2="418.53" y2="236.522" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="227.134" x2="60.879999999999995" y2="227.134" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="227.134" x2="418.53" y2="227.134" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="217.746" x2="60.879999999999995" y2="217.746" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="217.746" x2="418.53" y2="217.746" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="208.358" x2="60.879999999999995" y2="208.358" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="208.358" x2="418.53" y2="208.358" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="198.97" x2="65.08" y2="198.97" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="198.97" x2="414.33" y2="198.97" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="189.582" x2="60.879999999999995" y2="189.582" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="189.582" x2="418.53" y2="189.582" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="180.19400000000002" x2="60.879999999999995" y2="180.19400000000002" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="180.19400000000002" x2="418.53" y2="180.19400000000002" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="170.806" x2="60.879999999999995" y2="170.806" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="170.806" x2="418.53" y2="170.806" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="161.418" x2="60.879999999999995" y2="161.418" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="161.418" x2="418.53" y2="161.418" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="152.03" x2="65.08" y2="152.03" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="152.03" x2="414.33" y2="152.03" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="142.64199999999997" x2="60.879999999999995" y2="142.64199999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="142.64199999999997" x2="418.53" y2="142.64199999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="133.25400000000002" x2="60.879999999999995" y2="133.25400000000002" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="133.25400000000002" x2="418.53" y2="133.25400000000002" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="123.86600000000003" x2="60.879999999999995" y2="123.86600000000003" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="123.86600000000003" x2="418.53" y2="123.86600000000003" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="114.478" x2="60.879999999999995" y2="114.478" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="114.478" x2="418.53" y2="114.478" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="105.09000000000002" x2="65.08" y2="105.09000000000002" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="105.09000000000002" x2="414.33" y2="105.09000000000002" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="95.70200000000004" x2="60.879999999999995" y2="95.70200000000004" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="95.70200000000004" x2="418.53" y2="95.70200000000004" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="86.31400000000001" x2="60.879999999999995" y2="86.31400000000001" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="86.31400000000001" x2="418.53" y2="86.31400000000001" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="76.92600000000003" x2="60.879999999999995" y2="76.92600000000003" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="76.92600000000003" x2="418.53" y2="76.92600000000003" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="67.538" x2="60.879999999999995" y2="67.538" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="67.538" x2="418.53" y2="67.538" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="58.15000000000001" x2="65.08" y2="58.15000000000001" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="58.15000000000001" x2="414.33" y2="58.15000000000001" stroke="#888888" stroke-width="0.93" />
+          <line x1="57.08" y1="48.762000000000036" x2="60.879999999999995" y2="48.762000000000036" stroke="#888888" stroke-width="0.93" />
+          <line x1="422.33" y1="48.762000000000036" x2="418.53" y2="48.762000000000036" stroke="#888888" stroke-width="0.93" />
+        </g>
+        <g transform="translate(73.17 417) scale(0.9825 0.988) translate(-73.61 -417)">
+          <text x="73.61" y="417" text-anchor="middle" font-size="14" filter="url(#print-softness)">0</text>
+        </g>
+        <g transform="translate(160.495 417) scale(0.9825 0.988) translate(-160.935 -417)">
+          <text x="160.935" y="417" text-anchor="middle" font-size="14" filter="url(#print-softness)">100</text>
+        </g>
+        <g transform="translate(247.82 417) scale(0.9825 0.988) translate(-248.26 -417)">
+          <text x="248.26" y="417" text-anchor="middle" font-size="14" filter="url(#print-softness)">200</text>
+        </g>
+        <g transform="translate(335.14500000000004 417) scale(0.9825 0.988) translate(-335.58500000000004 -417)">
+          <text x="335.58500000000004" y="417" text-anchor="middle" font-size="14" filter="url(#print-softness)">300</text>
+        </g>
+        <g transform="translate(54.23 391.47499999999997) scale(0.979 0.984) translate(-54.58 -391.65)">
+          <text x="54.58" y="391.65" text-anchor="end" font-size="14" filter="url(#print-softness)">0</text>
+        </g>
+        <g transform="translate(54.23 344.53499999999997) scale(0.979 0.984) translate(-54.58 -344.71)">
+          <text x="54.58" y="344.71" text-anchor="end" font-size="14" filter="url(#print-softness)">10</text>
+        </g>
+        <g transform="translate(54.23 297.59499999999997) scale(0.979 0.984) translate(-54.58 -297.77)">
+          <text x="54.58" y="297.77" text-anchor="end" font-size="14" filter="url(#print-softness)">20</text>
+        </g>
+        <g transform="translate(54.23 250.655) scale(0.979 0.984) translate(-54.58 -250.83)">
+          <text x="54.58" y="250.83" text-anchor="end" font-size="14" filter="url(#print-softness)">30</text>
+        </g>
+        <g transform="translate(54.23 203.715) scale(0.979 0.984) translate(-54.58 -203.89000000000001)">
+          <text x="54.58" y="203.89000000000001" text-anchor="end" font-size="14" filter="url(#print-softness)">40</text>
+        </g>
+        <g transform="translate(54.23 156.775) scale(0.979 0.984) translate(-54.58 -156.95000000000002)">
+          <text x="54.58" y="156.95000000000002" text-anchor="end" font-size="14" filter="url(#print-softness)">50</text>
+        </g>
+        <g transform="translate(54.23 109.83500000000002) scale(0.979 0.984) translate(-54.58 -110.01000000000002)">
+          <text x="54.58" y="110.01000000000002" text-anchor="end" font-size="14" filter="url(#print-softness)">60</text>
+        </g>
+        <g transform="translate(54.23 62.89500000000002) scale(0.979 0.984) translate(-54.58 -63.070000000000014)">
+          <text x="54.58" y="63.070000000000014" text-anchor="end" font-size="14" filter="url(#print-softness)">70</text>
+        </g>
+        <rect x="55.98" y="39.92" width="3.1000000000000014" height="363.33" fill="url(#perp-left-tone)" />
+        <rect x="420.53" y="39.92" width="2.5" height="363.33" fill="url(#perp-right-tone)" />
+        <rect x="56.129999999999995" y="37.92" width="366.85" height="3.5" fill="url(#perp-top-tone)" />
+        <rect x="56.129999999999995" y="401.75" width="366.85" height="2.25" fill="url(#perp-bottom-tone)" />
+        <g transform="translate(421.97999999999996 435.45) scale(1 0.97) translate(-422.33 -435.8)">
+          <text x="422.33" y="435.8" text-anchor="end" font-size="17" filter="url(#print-softness)">Bin center</text>
+        </g>
+        <g transform="translate(-0.35 -0.2625) scale(1 1) translate(0 0)">
+          <text x="0" y="0" text-anchor="end" font-size="17" filter="url(#print-softness)" transform="translate(33.8 42) rotate(-90)">Resolution</text>
+        </g>
+      </g>
+      <defs>
+        <linearGradient id="perp-dots-h" gradientUnits="userSpaceOnUse" spreadMethod="repeat" x1="70.5" x2="73.4367" y1="0" y2="0">
+          <stop offset="0" stop-color="#000000" stop-opacity="0.05639999999999999" />
+          <stop offset="0.15" stop-color="#000000" stop-opacity="0.05301599999999999" />
+          <stop offset="0.33" stop-color="#000000" stop-opacity="0.038352" />
+          <stop offset="0.5" stop-color="#000000" stop-opacity="0.015792" />
+          <stop offset="0.67" stop-color="#000000" stop-opacity="0.032712" />
+          <stop offset="0.85" stop-color="#000000" stop-opacity="0.051324" />
+          <stop offset="1" stop-color="#000000" stop-opacity="0.05639999999999999" />
+        </linearGradient>
+        <linearGradient id="perp-dots-v" gradientUnits="userSpaceOnUse" spreadMethod="repeat" x1="0" x2="0" y1="110.41" y2="113.351">
+          <stop offset="0" stop-color="#000000" stop-opacity="0.054" />
+          <stop offset="0.15" stop-color="#000000" stop-opacity="0.05075999999999999" />
+          <stop offset="0.33" stop-color="#000000" stop-opacity="0.03672" />
+          <stop offset="0.5" stop-color="#000000" stop-opacity="0.015120000000000003" />
+          <stop offset="0.67" stop-color="#000000" stop-opacity="0.03132" />
+          <stop offset="0.85" stop-color="#000000" stop-opacity="0.04914" />
+          <stop offset="1" stop-color="#000000" stop-opacity="0.054" />
+        </linearGradient>
+        <linearGradient id="perp-left-tone" gradientUnits="userSpaceOnUse" x1="55.98" x2="59.08" y1="0" y2="0">
+          <stop offset="0.0" stop-color="rgb(107,107,107)" />
+          <stop offset="0.5161290322580647" stop-color="rgb(107,107,107)" />
+          <stop offset="0.8387096774193549" stop-color="rgb(231,231,231)" />
+          <stop offset="1.0" stop-color="rgb(255,255,255)" />
+        </linearGradient>
+        <linearGradient id="perp-right-tone" gradientUnits="userSpaceOnUse" x1="420.53" x2="423.03" y1="0" y2="0">
+          <stop offset="0.0" stop-color="rgb(255,255,255)" />
+          <stop offset="0.4" stop-color="rgb(140,140,140)" />
+          <stop offset="0.8" stop-color="rgb(38,38,38)" />
+          <stop offset="1.0" stop-color="rgb(38,38,38)" />
+        </linearGradient>
+        <linearGradient id="perp-top-tone" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="37.92" y2="41.42">
+          <stop offset="0.0" stop-color="rgb(255,255,255)" />
+          <stop offset="0.16571428571428523" stop-color="rgb(228,228,228)" />
+          <stop offset="0.45142857142857096" stop-color="rgb(105,105,105)" />
+          <stop offset="0.7371428571428567" stop-color="rgb(112,112,112)" />
+          <stop offset="1.0" stop-color="rgb(255,255,255)" />
+        </linearGradient>
+        <linearGradient id="perp-bottom-tone" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="401.75" y2="404.0">
+          <stop offset="0.0" stop-color="rgb(255,255,255)" />
+          <stop offset="0.3333333333333333" stop-color="rgb(152,152,152)" />
+          <stop offset="0.7777777777777778" stop-color="rgb(22,22,22)" />
+          <stop offset="1.0" stop-color="rgb(22,22,22)" />
+        </linearGradient>
+        <filter id="perp-line-softness" color-interpolation-filters="sRGB">
+          <feGaussianBlur stdDeviation="0.372" />
+        </filter>
+      </defs>
+      <g transform="translate(239.265 35.474999999999994) scale(1.0035 0.974) translate(-239.70499999999998 -35.3)">
+        <text x="239.70499999999998" y="35.3" text-anchor="middle" font-size="20.35" filter="url(#print-softness)">u_perp scaled resolution</text>
+      </g>
+      <g id="perp-series" filter="url(#perp-line-softness)" transform="translate(-0.12 0)">
+        <polyline id="perp-graph" points="73.610,346.7 91.075,285.6 108.540,248.6 126.005,223.6 143.470,219 160.935,212.4 178.400,193.2 195.865,192.5 213.330,201.9 230.795,177.4 248.260,168.6 265.725,182.4 283.190,225.1 300.655,210.9 318.120,162.6 335.585,173.1 353.050,164.4 370.515,268.5 387.980,124.7 405.445,386.6" fill="none" stroke="#ff4fff" stroke-width="1.15" stroke-linejoin="round" />
+        <polyline id="perp-puppi" points="73.610,351.9 91.075,285.6 108.540,242.2 126.005,205.7 143.470,187.7 160.935,186.3 178.400,169.6 195.865,172.2 213.330,163.1 230.795,163.8 248.260,170.7 265.725,121.2 283.190,182.4 300.655,169.2 318.120,86.9 335.585,155.1 353.050,55.9 370.515,195.6 387.980,149.7 405.445,386.6" fill="none" stroke="#ff2f0c" stroke-width="1.04" stroke-linejoin="round" />
+      </g>
+      <g id="perp-legend">
+        <line x1="70.48" y1="59.55" x2="92.58" y2="59.55" stroke="#ff4fff" stroke-width="0.95" />
+        <g transform="translate(103.38 64.44) scale(1 1.02) translate(-103.72999999999999 -64.7)">
+          <text x="103.72999999999999" y="64.7" text-anchor="start" font-size="14.2" filter="url(#print-softness)">Graph MET</text>
+        </g>
+        <line x1="70.48" y1="79.67999999999999" x2="92.58" y2="79.67999999999999" stroke="#ff2f0c" stroke-width="0.95" />
+        <g transform="translate(103.38 84.57) scale(1 1.02) translate(-103.72999999999999 -84.83)">
+          <text x="103.72999999999999" y="84.83" text-anchor="start" font-size="14.2" filter="url(#print-softness)">PUPPI MET</text>
+        </g>
+      </g>
+    </g>
+    <g id="par">
+      <g id="par-grid">
+        <line x1="544.725" x2="544.725" y1="39.92" y2="403.25" stroke="url(#par-dots-v)" stroke-width="1.04" stroke-opacity="1" />
+        <line x1="632.475" x2="632.475" y1="39.92" y2="403.25" stroke="url(#par-dots-v)" stroke-width="1" stroke-opacity="1" />
+        <line x1="719.225" x2="719.225" y1="39.92" y2="403.25" stroke="url(#par-dots-v)" stroke-width="1.04" stroke-opacity="0.89" />
+        <line x1="806.475" x2="806.475" y1="39.92" y2="403.25" stroke="url(#par-dots-v)" stroke-width="1" stroke-opacity="0.89" />
+        <line x1="528.12" x2="893.37" y1="386.425" y2="386.425" stroke="url(#par-dots-h)" stroke-width="1.04" stroke-opacity="1" />
+        <line x1="528.12" x2="893.37" y1="342.185" y2="342.185" stroke="url(#par-dots-h)" stroke-width="1.04" stroke-opacity="1" />
+        <line x1="528.12" x2="893.37" y1="297.67" y2="297.67" stroke="url(#par-dots-h)" stroke-width="1.04" stroke-opacity="0.85" />
+        <line x1="528.12" x2="893.37" y1="253.43" y2="253.43" stroke="url(#par-dots-h)" stroke-width="1.04" stroke-opacity="1" />
+        <line x1="528.12" x2="893.37" y1="209.165" y2="209.165" stroke="url(#par-dots-h)" stroke-width="1" stroke-opacity="0.97" />
+        <line x1="528.12" x2="893.37" y1="165.425" y2="165.425" stroke="url(#par-dots-h)" stroke-width="1" stroke-opacity="0.85" />
+        <line x1="528.12" x2="893.37" y1="121.185" y2="121.185" stroke="url(#par-dots-h)" stroke-width="1.04" stroke-opacity="1" />
+        <line x1="528.12" x2="893.37" y1="76.67" y2="76.67" stroke="url(#par-dots-h)" stroke-width="1.04" stroke-opacity="0.85" />
+      </g>
+      <g id="par-axes">
+        <g id="par-ticks">
+          <line x1="544.65" y1="39.92" x2="544.65" y2="47.92" stroke="#888888" stroke-width="1" />
+          <line x1="544.65" y1="403.25" x2="544.65" y2="395.25" stroke="#888888" stroke-width="1" />
+          <line x1="562.115" y1="39.92" x2="562.115" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="562.115" y1="403.25" x2="562.115" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="579.5799999999999" y1="39.92" x2="579.5799999999999" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="579.5799999999999" y1="403.25" x2="579.5799999999999" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="597.045" y1="39.92" x2="597.045" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="597.045" y1="403.25" x2="597.045" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="614.51" y1="39.92" x2="614.51" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="614.51" y1="403.25" x2="614.51" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="631.975" y1="39.92" x2="631.975" y2="47.92" stroke="#888888" stroke-width="1" />
+          <line x1="631.975" y1="403.25" x2="631.975" y2="395.25" stroke="#888888" stroke-width="1" />
+          <line x1="649.4399999999999" y1="39.92" x2="649.4399999999999" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="649.4399999999999" y1="403.25" x2="649.4399999999999" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="666.905" y1="39.92" x2="666.905" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="666.905" y1="403.25" x2="666.905" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="684.37" y1="39.92" x2="684.37" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="684.37" y1="403.25" x2="684.37" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="701.835" y1="39.92" x2="701.835" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="701.835" y1="403.25" x2="701.835" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="719.3" y1="39.92" x2="719.3" y2="47.92" stroke="#888888" stroke-width="1" />
+          <line x1="719.3" y1="403.25" x2="719.3" y2="395.25" stroke="#888888" stroke-width="1" />
+          <line x1="736.765" y1="39.92" x2="736.765" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="736.765" y1="403.25" x2="736.765" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="754.23" y1="39.92" x2="754.23" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="754.23" y1="403.25" x2="754.23" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="771.6949999999999" y1="39.92" x2="771.6949999999999" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="771.6949999999999" y1="403.25" x2="771.6949999999999" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="789.16" y1="39.92" x2="789.16" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="789.16" y1="403.25" x2="789.16" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="806.625" y1="39.92" x2="806.625" y2="47.92" stroke="#888888" stroke-width="1" />
+          <line x1="806.625" y1="403.25" x2="806.625" y2="395.25" stroke="#888888" stroke-width="1" />
+          <line x1="824.0899999999999" y1="39.92" x2="824.0899999999999" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="824.0899999999999" y1="403.25" x2="824.0899999999999" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="841.555" y1="39.92" x2="841.555" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="841.555" y1="403.25" x2="841.555" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="859.02" y1="39.92" x2="859.02" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="859.02" y1="403.25" x2="859.02" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="876.4849999999999" y1="39.92" x2="876.4849999999999" y2="43.72" stroke="#888888" stroke-width="1" />
+          <line x1="876.4849999999999" y1="403.25" x2="876.4849999999999" y2="399.45" stroke="#888888" stroke-width="1" />
+          <line x1="528.12" y1="395.168" x2="531.92" y2="395.168" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="395.168" x2="889.57" y2="395.168" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="386.32" x2="536.12" y2="386.32" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="386.32" x2="885.37" y2="386.32" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="377.472" x2="531.92" y2="377.472" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="377.472" x2="889.57" y2="377.472" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="368.62399999999997" x2="531.92" y2="368.62399999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="368.62399999999997" x2="889.57" y2="368.62399999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="359.776" x2="531.92" y2="359.776" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="359.776" x2="889.57" y2="359.776" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="350.928" x2="531.92" y2="350.928" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="350.928" x2="889.57" y2="350.928" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="342.08" x2="536.12" y2="342.08" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="342.08" x2="885.37" y2="342.08" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="333.23199999999997" x2="531.92" y2="333.23199999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="333.23199999999997" x2="889.57" y2="333.23199999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="324.384" x2="531.92" y2="324.384" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="324.384" x2="889.57" y2="324.384" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="315.536" x2="531.92" y2="315.536" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="315.536" x2="889.57" y2="315.536" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="306.688" x2="531.92" y2="306.688" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="306.688" x2="889.57" y2="306.688" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="297.84" x2="536.12" y2="297.84" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="297.84" x2="885.37" y2="297.84" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="288.992" x2="531.92" y2="288.992" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="288.992" x2="889.57" y2="288.992" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="280.144" x2="531.92" y2="280.144" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="280.144" x2="889.57" y2="280.144" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="271.296" x2="531.92" y2="271.296" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="271.296" x2="889.57" y2="271.296" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="262.448" x2="531.92" y2="262.448" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="262.448" x2="889.57" y2="262.448" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="253.6" x2="536.12" y2="253.6" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="253.6" x2="885.37" y2="253.6" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="244.75199999999998" x2="531.92" y2="244.75199999999998" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="244.75199999999998" x2="889.57" y2="244.75199999999998" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="235.904" x2="531.92" y2="235.904" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="235.904" x2="889.57" y2="235.904" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="227.05599999999998" x2="531.92" y2="227.05599999999998" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="227.05599999999998" x2="889.57" y2="227.05599999999998" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="218.20799999999997" x2="531.92" y2="218.20799999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="218.20799999999997" x2="889.57" y2="218.20799999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="209.35999999999999" x2="536.12" y2="209.35999999999999" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="209.35999999999999" x2="885.37" y2="209.35999999999999" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="200.51199999999997" x2="531.92" y2="200.51199999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="200.51199999999997" x2="889.57" y2="200.51199999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="191.664" x2="531.92" y2="191.664" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="191.664" x2="889.57" y2="191.664" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="182.81599999999997" x2="531.92" y2="182.81599999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="182.81599999999997" x2="889.57" y2="182.81599999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="173.968" x2="531.92" y2="173.968" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="173.968" x2="889.57" y2="173.968" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="165.12" x2="536.12" y2="165.12" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="165.12" x2="885.37" y2="165.12" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="156.272" x2="531.92" y2="156.272" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="156.272" x2="889.57" y2="156.272" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="147.42399999999998" x2="531.92" y2="147.42399999999998" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="147.42399999999998" x2="889.57" y2="147.42399999999998" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="138.576" x2="531.92" y2="138.576" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="138.576" x2="889.57" y2="138.576" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="129.728" x2="531.92" y2="129.728" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="129.728" x2="889.57" y2="129.728" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="120.88" x2="536.12" y2="120.88" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="120.88" x2="885.37" y2="120.88" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="112.03199999999998" x2="531.92" y2="112.03199999999998" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="112.03199999999998" x2="889.57" y2="112.03199999999998" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="103.18399999999997" x2="531.92" y2="103.18399999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="103.18399999999997" x2="889.57" y2="103.18399999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="94.33599999999996" x2="531.92" y2="94.33599999999996" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="94.33599999999996" x2="889.57" y2="94.33599999999996" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="85.488" x2="531.92" y2="85.488" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="85.488" x2="889.57" y2="85.488" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="76.63999999999999" x2="536.12" y2="76.63999999999999" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="76.63999999999999" x2="885.37" y2="76.63999999999999" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="67.79199999999997" x2="531.92" y2="67.79199999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="67.79199999999997" x2="889.57" y2="67.79199999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="58.94399999999997" x2="531.92" y2="58.94399999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="58.94399999999997" x2="889.57" y2="58.94399999999997" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="50.095999999999954" x2="531.92" y2="50.095999999999954" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="50.095999999999954" x2="889.57" y2="50.095999999999954" stroke="#888888" stroke-width="0.93" />
+          <line x1="528.12" y1="41.248" x2="531.92" y2="41.248" stroke="#888888" stroke-width="0.93" />
+          <line x1="893.37" y1="41.248" x2="889.57" y2="41.248" stroke="#888888" stroke-width="0.93" />
+        </g>
+        <g transform="translate(544.2099999999999 417) scale(0.9825 0.988) translate(-544.65 -417)">
+          <text x="544.65" y="417" text-anchor="middle" font-size="14" filter="url(#print-softness)">0</text>
+        </g>
+        <g transform="translate(631.535 417) scale(0.9825 0.988) translate(-631.975 -417)">
+          <text x="631.975" y="417" text-anchor="middle" font-size="14" filter="url(#print-softness)">100</text>
+        </g>
+        <g transform="translate(718.8599999999999 417) scale(0.9825 0.988) translate(-719.3 -417)">
+          <text x="719.3" y="417" text-anchor="middle" font-size="14" filter="url(#print-softness)">200</text>
+        </g>
+        <g transform="translate(806.185 417) scale(0.9825 0.988) translate(-806.625 -417)">
+          <text x="806.625" y="417" text-anchor="middle" font-size="14" filter="url(#print-softness)">300</text>
+        </g>
+        <g transform="translate(525.27 391.47499999999997) scale(0.979 0.984) translate(-525.62 -391.65)">
+          <text x="525.62" y="391.65" text-anchor="end" font-size="14" filter="url(#print-softness)">0</text>
+        </g>
+        <g transform="translate(525.27 347.23499999999996) scale(0.979 0.984) translate(-525.62 -347.40999999999997)">
+          <text x="525.62" y="347.40999999999997" text-anchor="end" font-size="14" filter="url(#print-softness)">25</text>
+        </g>
+        <g transform="translate(525.27 302.99499999999995) scale(0.979 0.984) translate(-525.62 -303.16999999999996)">
+          <text x="525.62" y="303.16999999999996" text-anchor="end" font-size="14" filter="url(#print-softness)">50</text>
+        </g>
+        <g transform="translate(525.27 258.755) scale(0.979 0.984) translate(-525.62 -258.93)">
+          <text x="525.62" y="258.93" text-anchor="end" font-size="14" filter="url(#print-softness)">75</text>
+        </g>
+        <g transform="translate(525.27 214.515) scale(0.979 0.984) translate(-525.62 -214.69)">
+          <text x="525.62" y="214.69" text-anchor="end" font-size="14" filter="url(#print-softness)">100</text>
+        </g>
+        <g transform="translate(525.27 170.275) scale(0.979 0.984) translate(-525.62 -170.45000000000002)">
+          <text x="525.62" y="170.45000000000002" text-anchor="end" font-size="14" filter="url(#print-softness)">125</text>
+        </g>
+        <g transform="translate(525.27 126.03500000000001) scale(0.979 0.984) translate(-525.62 -126.21000000000001)">
+          <text x="525.62" y="126.21000000000001" text-anchor="end" font-size="14" filter="url(#print-softness)">150</text>
+        </g>
+        <g transform="translate(525.27 81.795) scale(0.979 0.984) translate(-525.62 -81.97)">
+          <text x="525.62" y="81.97" text-anchor="end" font-size="14" filter="url(#print-softness)">175</text>
+        </g>
+        <rect x="527.02" y="39.92" width="3.1000000000000227" height="363.33" fill="url(#par-left-tone)" />
+        <rect x="891.57" y="39.92" width="2.5" height="363.33" fill="url(#par-right-tone)" />
+        <rect x="527.17" y="37.92" width="366.85" height="3.5" fill="url(#par-top-tone)" />
+        <rect x="527.17" y="401.75" width="366.85" height="2.25" fill="url(#par-bottom-tone)" />
+        <g transform="translate(893.02 435.45) scale(1 0.97) translate(-893.37 -435.8)">
+          <text x="893.37" y="435.8" text-anchor="end" font-size="17" filter="url(#print-softness)">Bin center</text>
+        </g>
+        <g transform="translate(-0.35 -0.2625) scale(1 1) translate(0 0)">
+          <text x="0" y="0" text-anchor="end" font-size="17" filter="url(#print-softness)" transform="translate(497.15 42) rotate(-90)">Resolution</text>
+        </g>
+      </g>
+      <defs>
+        <linearGradient id="par-dots-h" gradientUnits="userSpaceOnUse" spreadMethod="repeat" x1="541.54" x2="544.4766999999999" y1="0" y2="0">
+          <stop offset="0" stop-color="#000000" stop-opacity="0.06861999999999999" />
+          <stop offset="0.15" stop-color="#000000" stop-opacity="0.06450279999999999" />
+          <stop offset="0.33" stop-color="#000000" stop-opacity="0.0466616" />
+          <stop offset="0.5" stop-color="#000000" stop-opacity="0.019213599999999997" />
+          <stop offset="0.67" stop-color="#000000" stop-opacity="0.03979959999999999" />
+          <stop offset="0.85" stop-color="#000000" stop-opacity="0.0624442" />
+          <stop offset="1" stop-color="#000000" stop-opacity="0.06861999999999999" />
+        </linearGradient>
+        <linearGradient id="par-dots-v" gradientUnits="userSpaceOnUse" spreadMethod="repeat" x1="0" x2="0" y1="110.41" y2="113.351">
+          <stop offset="0" stop-color="#000000" stop-opacity="0.0657" />
+          <stop offset="0.15" stop-color="#000000" stop-opacity="0.061757999999999987" />
+          <stop offset="0.33" stop-color="#000000" stop-opacity="0.04467600000000001" />
+          <stop offset="0.5" stop-color="#000000" stop-opacity="0.018396" />
+          <stop offset="0.67" stop-color="#000000" stop-opacity="0.038105999999999994" />
+          <stop offset="0.85" stop-color="#000000" stop-opacity="0.05978700000000001" />
+          <stop offset="1" stop-color="#000000" stop-opacity="0.0657" />
+        </linearGradient>
+        <linearGradient id="par-left-tone" gradientUnits="userSpaceOnUse" x1="527.02" x2="530.12" y1="0" y2="0">
+          <stop offset="0.0" stop-color="rgb(107,107,107)" />
+          <stop offset="0.516129032258068" stop-color="rgb(107,107,107)" />
+          <stop offset="0.838709677419356" stop-color="rgb(231,231,231)" />
+          <stop offset="1.0" stop-color="rgb(255,255,255)" />
+        </linearGradient>
+        <linearGradient id="par-right-tone" gradientUnits="userSpaceOnUse" x1="891.57" x2="894.07" y1="0" y2="0">
+          <stop offset="0.0" stop-color="rgb(255,255,255)" />
+          <stop offset="0.4" stop-color="rgb(140,140,140)" />
+          <stop offset="0.8" stop-color="rgb(38,38,38)" />
+          <stop offset="1.0" stop-color="rgb(38,38,38)" />
+        </linearGradient>
+        <linearGradient id="par-top-tone" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="37.92" y2="41.42">
+          <stop offset="0.0" stop-color="rgb(255,255,255)" />
+          <stop offset="0.16571428571428523" stop-color="rgb(228,228,228)" />
+          <stop offset="0.45142857142857096" stop-color="rgb(105,105,105)" />
+          <stop offset="0.7371428571428567" stop-color="rgb(112,112,112)" />
+          <stop offset="1.0" stop-color="rgb(255,255,255)" />
+        </linearGradient>
+        <linearGradient id="par-bottom-tone" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="401.75" y2="404.0">
+          <stop offset="0.0" stop-color="rgb(255,255,255)" />
+          <stop offset="0.3333333333333333" stop-color="rgb(152,152,152)" />
+          <stop offset="0.7777777777777778" stop-color="rgb(22,22,22)" />
+          <stop offset="1.0" stop-color="rgb(22,22,22)" />
+        </linearGradient>
+        <filter id="par-line-softness" color-interpolation-filters="sRGB">
+          <feGaussianBlur stdDeviation="0.348" />
+        </filter>
+      </defs>
+      <g transform="translate(710.305 35.474999999999994) scale(1.0035 0.974) translate(-710.745 -35.3)">
+        <text x="710.745" y="35.3" text-anchor="middle" font-size="20.35" filter="url(#print-softness)">u_par scaled resolution</text>
+      </g>
+      <g id="par-series" filter="url(#par-line-softness)" transform="translate(-0.18 0)">
+        <polyline id="par-graph" points="544.650,372.2 562.115,346.2 579.580,322 597.045,299.6 614.510,285.3 631.975,268.2 649.440,245.5 666.905,243.7 684.370,227.3 701.835,208.1 719.300,198.2 736.765,207.2 754.230,176.7 771.695,197.7 789.160,105.6 806.625,188.4 824.090,133.3 841.555,55.9 859.020,145.6 876.485,386.6" fill="none" stroke="#ff25ff" stroke-width="1.1" stroke-linejoin="round" />
+        <polyline id="par-puppi" points="544.650,373.5 562.115,347.7 579.580,324.2 597.045,301.1 614.510,287.4 631.975,271.9 649.440,255.5 666.905,238.9 684.370,232.1 701.835,194.3 719.300,200.5 736.765,187.4 754.230,117.2 771.695,180.7 789.160,137.3 806.625,170.2 824.090,81.1 841.555,182.9 859.020,145.4 876.485,386.6" fill="none" stroke="#ff0e0e" stroke-width="1.01" stroke-linejoin="round" />
+      </g>
+      <g id="par-legend">
+        <line x1="541.52" y1="59.55" x2="563.62" y2="59.55" stroke="#ff25ff" stroke-width="0.95" />
+        <g transform="translate(574.42 64.44) scale(1 1.02) translate(-574.77 -64.7)">
+          <text x="574.77" y="64.7" text-anchor="start" font-size="14.2" filter="url(#print-softness)">Graph MET</text>
+        </g>
+        <line x1="541.52" y1="79.67999999999999" x2="563.62" y2="79.67999999999999" stroke="#ff0e0e" stroke-width="0.95" />
+        <g transform="translate(574.42 84.57) scale(1 1.02) translate(-574.77 -84.83)">
+          <text x="574.77" y="84.83" text-anchor="start" font-size="14.2" filter="url(#print-softness)">PUPPI MET</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

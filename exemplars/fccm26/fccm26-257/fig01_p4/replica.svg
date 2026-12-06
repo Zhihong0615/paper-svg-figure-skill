@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="634" viewBox="0 0 930 634">
+  <title>Overview of ImageHD accelerator</title>
+  <rect width="930" height="634" fill="#FFFFFF" />
+  <g id="host-system">
+    <rect x="79.6" y="23.1" width="758.1" height="87.7" rx="14.5" fill="#FFFFFF" stroke="#000000" stroke-width="6.2" />
+    <g id="processor">
+      <rect x="101.8" y="40.4" width="362.1" height="50.6" rx="15.1" fill="#C6D9F1" stroke="#000000" stroke-width="4.2" />
+      <g transform="translate(282.2 76.1) rotate(0) scale(0.979 1)">
+        <text x="0" y="0.0" text-anchor="middle" font-family="Liberation Sans" font-size="28.5">Host Processor</text>
+      </g>
+    </g>
+    <g id="host_ddr">
+      <rect x="573.7" y="41.1" width="239.4" height="50.5" rx="15" fill="#8EB4E3" stroke="#000000" stroke-width="4.2" />
+      <g transform="translate(692.8 76.4) rotate(0) scale(0.979 1)">
+        <text x="0" y="0.0" text-anchor="middle" font-family="Liberation Sans" font-size="28.5">Host DDR</text>
+      </g>
+    </g>
+    <g id="host-memory-bus" transform="translate(519 66.3) rotate(0)">
+      <polygon points="-53.35,0 -37.75,-15.5 -37.75,-7.7 37.75,-7.7 37.75,-15.5 53.35,0 37.75,15.5 37.75,7.7 -37.75,7.7 -37.75,15.5" stroke="#000000" stroke-width="5.5" stroke-linejoin="round" fill="#D9D9D9" />
+    </g>
+  </g>
+  <g id="pcie-link" transform="translate(483.9 138.4) rotate(90)">
+    <polygon points="-22.5,0 -7.300000000000001,-15.2 -7.300000000000001,-6 7.300000000000001,-6 7.300000000000001,-15.2 22.5,0 7.300000000000001,15.2 7.300000000000001,6 -7.300000000000001,6 -7.300000000000001,15.2" stroke="#000000" stroke-width="5.5" stroke-linejoin="round" fill="#D9D9D9" />
+  </g>
+  <g transform="translate(428.1 146.5) rotate(0) scale(0.979 1)">
+    <text x="0" y="0.0" text-anchor="middle" font-family="Liberation Sans" font-size="28.5">PCIe</text>
+  </g>
+  <g id="accelerator">
+    <rect x="23.1" y="162" width="884" height="448.9" rx="24.5" fill="#FFFFFF" stroke="#000000" stroke-width="6.2" />
+    <g id="fpga-platform">
+      <rect x="44.6" y="187.2" width="708.8" height="404" rx="22" fill="#E8FEE9" stroke="#000000" stroke-width="0" />
+      <path d="M0 0 h664.8 a22 22 0 0 1 22 22" transform="translate(66.6 187.2) rotate(0)" fill="none" stroke="#000000" stroke-width="4.18" stroke-dasharray="16.7 12.55" stroke-dashoffset="5.05" />
+      <path d="M0 0 h360 a22 22 0 0 1 22 22" transform="translate(753.4 209.2) rotate(90)" fill="none" stroke="#000000" stroke-width="4.18" stroke-dasharray="16.7 12.55" stroke-dashoffset="1.4" />
+      <path d="M0 0 h664.8 a22 22 0 0 1 22 22" transform="translate(731.4 591.2) rotate(180)" fill="none" stroke="#000000" stroke-width="4.18" stroke-dasharray="16.7 12.55" stroke-dashoffset="14.65" />
+      <path d="M0 0 h360 a22 22 0 0 1 22 22" transform="translate(44.6 569.2) rotate(270)" fill="none" stroke="#000000" stroke-width="4.18" stroke-dasharray="16.7 12.55" stroke-dashoffset="11.0" />
+      <g transform="translate(82.3 223.3) rotate(0) scale(1 1)">
+        <text x="0" y="0.0" text-anchor="start" font-family="Liberation Sans" font-size="25.1" dx="0 1.8 0 0 0 0 0 0 0 0 0 0 1.6">Target FPGA Platform</text>
+      </g>
+      <g id="compute-engine">
+        <rect x="60.4" y="239" width="618" height="327.3" rx="17.6" fill="#E8FEE9" stroke="#000000" stroke-width="0" />
+        <path d="M0 0 h582.8 a17.6 17.6 0 0 1 17.6 17.6" transform="translate(78.0 239) rotate(0)" fill="none" stroke="#000000" stroke-width="4.18" stroke-dasharray="4.18 4.18" stroke-dashoffset="2.45" />
+        <path d="M0 0 h292.1 a17.6 17.6 0 0 1 17.6 17.6" transform="translate(678.4 256.6) rotate(90)" fill="none" stroke="#000000" stroke-width="4.18" stroke-dasharray="4.18 4.18" stroke-dashoffset="2.1" />
+        <path d="M0 0 h582.8 a17.6 17.6 0 0 1 17.6 17.6" transform="translate(660.8 566.3) rotate(180)" fill="none" stroke="#000000" stroke-width="4.18" stroke-dasharray="4.18 4.18" stroke-dashoffset="3.5" />
+        <path d="M0 0 h292.1 a17.6 17.6 0 0 1 17.6 17.6" transform="translate(60.4 548.6999999999999) rotate(270)" fill="none" stroke="#000000" stroke-width="4.18" stroke-dasharray="4.18 4.18" stroke-dashoffset="2.7" />
+        <g transform="translate(80.8 272.1) rotate(0) scale(1 1)">
+          <text x="0" y="0.0" text-anchor="start" font-family="Liberation Sans" font-size="25.1">Compute Engine</text>
+        </g>
+        <g id="pcu">
+          <rect x="88.7" y="288.7" width="214.3" height="110.3" rx="18.4" fill="#D3FBD5" stroke="#92D050" stroke-width="8.4" />
+          <g transform="translate(195.45000000000002 322.75) rotate(0) scale(1 1)">
+            <text x="0" y="0.0" text-anchor="middle" font-family="Liberation Sans" font-size="25.1">Pointwise</text>
+            <text x="0" y="30.1" text-anchor="middle" font-family="Liberation Sans" font-size="25.1">Convolution</text>
+            <text x="0" y="60.2" text-anchor="middle" font-family="Liberation Sans" font-size="25.1">Unit (PCU)</text>
+          </g>
+        </g>
+        <g id="heu">
+          <rect x="329.1" y="288.7" width="214.3" height="110.3" rx="18.4" fill="#D3FBD5" stroke="#92D050" stroke-width="8.4" />
+          <g transform="translate(436.25 322.75) rotate(0) scale(1 1)">
+            <text x="0" y="0.0" text-anchor="middle" font-family="Liberation Sans" font-size="25.1">Hyperdimensi</text>
+            <text x="0" y="30.1" text-anchor="middle" font-family="Liberation Sans" font-size="25.1">onal Encoder</text>
+            <text x="0" y="60.2" text-anchor="middle" font-family="Liberation Sans" font-size="25.1">Unit (HEU)</text>
+          </g>
+        </g>
+        <g id="dcu">
+          <rect x="88.7" y="432.6" width="214.3" height="110.3" rx="18.4" fill="#D3FBD5" stroke="#92D050" stroke-width="8.4" />
+          <g transform="translate(195.45000000000002 467.20000000000005) rotate(0) scale(1 1)">
+            <text x="0" y="0.0" text-anchor="middle" font-family="Liberation Sans" font-size="25.1">Depthwise</text>
+            <text x="0" y="30.1" text-anchor="middle" font-family="Liberation Sans" font-size="25.1">Convolution</text>
+            <text x="0" y="60.2" text-anchor="middle" font-family="Liberation Sans" font-size="25.1">Unit (DCU)</text>
+          </g>
+        </g>
+        <g id="hlu">
+          <rect x="328.6" y="432.6" width="214.3" height="110.3" rx="18.4" fill="#D3FBD5" stroke="#92D050" stroke-width="8.4" />
+          <g transform="translate(435.75 467.20000000000005) rotate(0) scale(1 1)">
+            <text x="0" y="0.0" text-anchor="middle" font-family="Liberation Sans" font-size="25.1">Hyperdimensi</text>
+            <text x="0" y="30.1" text-anchor="middle" font-family="Liberation Sans" font-size="25.1">onal Learning</text>
+            <text x="0" y="60.2" text-anchor="middle" font-family="Liberation Sans" font-size="25.1">Unit (HLU)</text>
+          </g>
+        </g>
+        <g id="cmu">
+          <rect x="564.5" y="288.7" width="93" height="254" rx="15.5" fill="#D3FBD5" stroke="#92D050" stroke-width="8.4" />
+          <g transform="translate(616.8 415.7) rotate(90) scale(1 1)">
+            <text x="0" y="0.0" text-anchor="middle" font-family="Liberation Sans" font-size="25.1">Cluster Merge</text>
+            <text x="0" y="30.1" text-anchor="middle" font-family="Liberation Sans" font-size="25.1">Unit (CMU)</text>
+          </g>
+        </g>
+      </g>
+      <g id="sram">
+        <rect x="692.8" y="240" width="39.5" height="325.8" rx="6.5" fill="#D3FBD5" stroke="#92D050" stroke-width="8.4" />
+        <g transform="translate(723.2 402.9) rotate(-90) scale(0.979 1)">
+          <text x="0" y="0.0" text-anchor="middle" font-family="Liberation Sans" font-size="28.5">On Chip Memory</text>
+        </g>
+      </g>
+    </g>
+    <g id="ddr">
+      <rect x="807.2" y="222.2" width="79.2" height="341.1" rx="13.2" fill="#D3FBD5" stroke="#92D050" stroke-width="8.4" />
+      <g transform="translate(857.1 392.9) rotate(-90) scale(0.979 1)">
+        <text x="0" y="0.0" text-anchor="middle" font-family="Liberation Sans" font-size="28.5">Device Memory (DDR)</text>
+      </g>
+    </g>
+    <g id="device-memory-bus" transform="translate(780.8 393.8) rotate(0)">
+      <polygon points="-24.75,0 -12.95,-12.6 -12.95,-6.3 12.95,-6.3 12.95,-12.6 24.75,0 12.95,12.6 12.95,6.3 -12.95,6.3 -12.95,12.6" stroke="#000000" stroke-width="5.5" stroke-linejoin="round" fill="#D9D9D9" />
+    </g>
+  </g>
+</svg>

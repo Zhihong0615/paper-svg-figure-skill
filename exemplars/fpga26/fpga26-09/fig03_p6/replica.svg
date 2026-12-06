@@ -1,0 +1,416 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2112" height="1027" viewBox="0 0 2112 1027" font-family="Liberation Sans">
+  <title>Elastic circuit rewrites for eager execution</title>
+  <rect width="2112" height="1027" fill="#FFFFFF" />
+  <defs>
+    <marker id="signal-head" markerUnits="userSpaceOnUse" orient="auto" markerWidth="18.816" markerHeight="18.816" refX="0" refY="0" overflow="visible">
+      <path d="M9.408 0 L0 4.704 V-4.704 Z" stroke="#000000" stroke-width="4.032" />
+    </marker>
+  </defs>
+  <g id="column-dividers">
+    <line x1="614.72" x2="614.72" y1="1003.82" y2="20.1" stroke="#000000" stroke-width="5.376" stroke-dasharray="16.127" />
+    <line x1="1039.39" x2="1039.39" y1="1003.82" y2="22.79" stroke="#000000" stroke-width="5.376" stroke-dasharray="16.127" />
+    <line x1="1595.76" x2="1595.76" y1="1003.82" y2="22.79" stroke="#000000" stroke-width="5.376" stroke-dasharray="16.127" />
+  </g>
+  <g id="rewrite-A">
+    <g id="A-before">
+      <rect x="151.75" y="25.47" width="276.84" height="297.67" rx="41.53" fill="#FFFFFF" stroke="#000000" stroke-width="4.032" />
+      <path d="M212.99 264.01 L212.99 274.97" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M293.63 264.01 L293.63 274.97" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="A-before-Unit-X-3" aria-label="Unit X">
+        <rect x="172.01" y="223.02" width="161.27" height="40.32" rx="6.05" fill="#FFF1CC" stroke="#000000" stroke-width="2.688" />
+        <text x="229.91" y="249" font-size="16.127" font-weight="bold">Unit X</text>
+      </g>
+      <path d="M212.99 154.49 L213.03 196.82 L213.02 209.79" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M212.99 69.82 L213.03 73.85 L213.01 100.26" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="A-before-Supp-6" aria-label="Supp.">
+        <rect x="185.44" y="113.5" width="53.76" height="40.32" rx="6.05" fill="#E3ABE7" stroke="#000000" stroke-width="2.688" />
+        <text x="190.49" y="140" font-size="16.127" font-weight="bold">Supp.</text>
+      </g>
+      <path d="M293.63 201.52 L293.67 172.63 L293.64 209.79" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M293.63 68.48 L294.34 115.51 L293.84 147.3" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="A-before-Supp-9" aria-label="Supp.">
+        <rect x="266.08" y="160.53" width="53.76" height="40.32" rx="6.05" fill="#E3ABE7" stroke="#000000" stroke-width="2.688" />
+        <text x="271.13" y="187" font-size="16.127" font-weight="bold">Supp.</text>
+      </g>
+      <circle cx="245.92" cy="136.34" r="6.72" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+      <path d="M374.26 65.79 L374.3 73.85 L374.3 76.07" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M360.82 130.3 L360.86 137.02 L302.36 137.02 C302.36 125.66 284.89 125.66 284.89 137.02 L267.22 137.02" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M387.7 130.3 L387.74 181.36 L347.85 181.36" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="A-before-Fork-14" aria-label="Fork">
+        <rect x="346.71" y="89.31" width="53.76" height="40.32" rx="6.05" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+        <text x="356.67" y="116" font-size="16.127" font-weight="bold">Fork</text>
+      </g>
+      <circle cx="326.55" cy="180.69" r="6.72" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+      <text x="204.65" y="60" font-size="22.846" font-weight="bold">A</text>
+      <text x="365.91" y="60" font-size="22.846" font-weight="bold">C</text>
+      <text x="285.28" y="60" font-size="22.846" font-weight="bold">B</text>
+      <text x="204.65" y="305" font-size="22.846" font-weight="bold">D</text>
+      <text x="285.91" y="305" font-size="22.846" font-weight="bold">E</text>
+    </g>
+    <g id="A-transition">
+      <path d="M295.19 327.87 V351.106" fill="none" stroke="#000000" stroke-width="8.064" />
+      <path d="M295.19 359.17 l-6.72 -13.44 l6.72 3.36 l6.72 -3.36 Z" stroke="#000000" stroke-width="8.064" />
+    </g>
+    <g id="A-after">
+      <rect x="145.03" y="376.55" width="290.28" height="287.59" rx="43.14" fill="#FFFFFF" stroke="#000000" stroke-width="4.032" />
+      <path d="M294.2 492.12 L294.2 549.44" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M213.57 492.12 L213.57 518.95 L213.57 489.38 L213.57 502.41" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M214.34 422.24 L213.93 437.9" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M294.43 422.24 L294.31 437.9" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="A-after-Unit-X-5" aria-label="Unit X">
+        <rect x="172.58" y="451.14" width="161.27" height="40.32" rx="6.05" fill="#FFF1CC" stroke="#000000" stroke-width="2.688" />
+        <text x="229.91" y="477" font-size="16.127" font-weight="bold">Unit X</text>
+      </g>
+      <path d="M379.64 422.24 L379.94 437.9" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M366.77 492.12 L366.77 536.42 L302.94 536.45 C302.94 525.09 285.47 525.1 285.47 536.46 L267.8 536.47" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M393.65 492.12 L393.65 583.46 L348.43 583.5" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="A-after-Fork-9" aria-label="Fork">
+        <rect x="352.66" y="451.14" width="53.76" height="40.32" rx="6.05" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+        <text x="362.05" y="477" font-size="16.127" font-weight="bold">Fork</text>
+      </g>
+      <path d="M294.2 603.67 L292.32 603.61 L292.31 609.92" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="A-after-Supp-11" aria-label="Supp.">
+        <rect x="266.66" y="562.68" width="53.76" height="40.32" rx="6.05" fill="#E3ABE7" stroke="#000000" stroke-width="2.688" />
+        <text x="271.13" y="589" font-size="16.127" font-weight="bold">Supp.</text>
+      </g>
+      <circle cx="327.13" cy="582.84" r="6.72" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+      <path d="M213.57 556.63 L213.57 590.17 L213.24 609.92" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="A-after-Supp-14" aria-label="Supp.">
+        <rect x="186.02" y="515.64" width="53.76" height="40.32" rx="6.05" fill="#E3ABE7" stroke="#000000" stroke-width="2.688" />
+        <text x="190.49" y="542" font-size="16.127" font-weight="bold">Supp.</text>
+      </g>
+      <circle cx="246.5" cy="535.8" r="6.72" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+      <text x="205.99" y="413" font-size="22.846" font-weight="bold">A</text>
+      <text x="372.63" y="413" font-size="22.846" font-weight="bold">C</text>
+      <text x="286.62" y="413" font-size="22.846" font-weight="bold">B</text>
+      <text x="204.65" y="641" font-size="22.846" font-weight="bold">D</text>
+      <text x="284.57" y="641" font-size="22.846" font-weight="bold">E</text>
+    </g>
+    <g id="A-notes">
+      <text x="246.24" y="692" font-size="24.19" font-weight="bold">Rewrite A</text>
+      <text x="167.1" y="722" font-size="24.19" font-weight="normal">Context: #A == #B == #C</text>
+      <text x="116.24" y="750" font-size="24.19" font-weight="normal">Requires Unit X be side-effect-free</text>
+      <text x="18.52" y="779" font-size="24.19" font-weight="normal">Requires Unit X to consume one token on each input</text>
+      <text x="104.55" y="808" font-size="24.19" font-weight="normal">to produce one token on each output</text>
+      <text x="60.87" y="865" font-size="24.19" font-weight="normal">Allows eager execution of straight data paths</text>
+    </g>
+  </g>
+  <g id="rewrite-B">
+    <g id="B-before">
+      <rect x="682.59" y="23.46" width="295.66" height="335.97" rx="44.35" fill="#FFFFFF" stroke="#000000" stroke-width="4.032" />
+      <path d="M911.05 68.48 L911.05 81.45" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M790.1 287.53 L790.1 300.5" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="B-before-Mux-3" aria-label="Mux">
+        <rect x="708.79" y="246.54" width="161.27" height="40.32" rx="6.05" fill="#FFE6CC" stroke="#000000" stroke-width="2.688" />
+        <text x="773.3" y="273" font-size="16.127" font-weight="bold">Mux</text>
+      </g>
+      <path d="M749.78 162.55 L749.78 233.31" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M749.78 68.48 L750.45 96.7 L750.15 108.32" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="B-before-Supp-6" aria-label="Supp.">
+        <rect x="722.23" y="121.56" width="53.76" height="40.32" rx="6.05" fill="#E3ABE7" stroke="#000000" stroke-width="2.688" />
+        <text x="726.71" y="148" font-size="16.127" font-weight="bold">Supp.</text>
+      </g>
+      <path d="M830.42 227.06 L830.42 233.31" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M830.42 68.48 L831.09 128.28 L830.58 172.83" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="B-before-Supp-9" aria-label="Supp.">
+        <rect x="802.87" y="186.07" width="53.76" height="40.32" rx="6.05" fill="#E3ABE7" stroke="#000000" stroke-width="2.688" />
+        <text x="807.34" y="212" font-size="16.127" font-weight="bold">Supp.</text>
+      </g>
+      <circle cx="782.71" cy="141.72" r="6.72" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+      <path d="M897.61 132.98 L897.61 142.39 L804.01 142.39" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M911.05 132.98 L911.39 147.3" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M924.49 132.98 L924.49 143.74 L951.37 143.74 L951.37 267.37 L884.64 267.37" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="B-before-Fork-14" aria-label="Fork">
+        <rect x="883.5" y="92.0" width="53.76" height="40.32" rx="6.05" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+        <text x="892.89" y="118" font-size="16.127" font-weight="bold">Fork</text>
+      </g>
+      <circle cx="863.34" cy="206.23" r="6.72" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+      <path d="M911.72 194.8 L911.72 206.9 L897.61 206.9 L884.64 206.9" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="B-before-NOT-17" aria-label="NOT">
+        <rect x="887.53" y="160.53" width="47.04" height="33.6" rx="5.04" fill="#D5E7D4" stroke="#000000" stroke-width="2.688" />
+        <text x="894.02" y="183" font-size="16.127" font-weight="bold">NOT</text>
+      </g>
+      <text x="902.12" y="58" font-size="22.846" font-weight="bold">C</text>
+      <text x="740.86" y="58" font-size="22.846" font-weight="bold">A</text>
+      <text x="821.49" y="58" font-size="22.846" font-weight="bold">B</text>
+      <text x="781.18" y="339" font-size="22.846" font-weight="bold">D</text>
+      <text x="758.52" y="245" font-size="16.127" font-weight="bold">T</text>
+      <text x="808.24" y="245" font-size="16.127" font-weight="bold">F</text>
+    </g>
+    <g id="B-transition">
+      <path d="M829.74 362.79 V386.02599999999995" fill="none" stroke="#000000" stroke-width="8.064" />
+      <path d="M829.74 394.09 l-6.72 -13.44 l6.72 3.36 l6.72 -3.36 Z" stroke="#000000" stroke-width="8.064" />
+    </g>
+    <g id="B-after">
+      <rect x="642.27" y="415.52" width="376.29" height="430.04" rx="56.44" fill="#FFFFFF" stroke="#000000" stroke-width="4.032" />
+      <path d="M696.03 631.07 L696.03 650.08" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M722.91 704.31 L722.91 715.94" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M749.78 631.07 L749.78 650.08" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="B-after-Mux-4" aria-label="Mux">
+        <rect x="668.48" y="663.32" width="107.51" height="40.32" rx="6.05" fill="#FFE6CC" stroke="#000000" stroke-width="2.688" />
+        <text x="706.11" y="689" font-size="16.127" font-weight="bold">Mux</text>
+      </g>
+      <path d="M813.95 538.0 L813.95 610.78" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M850.91 538.0 L851.34 548.29" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M832.3 473.5 L832.35 483.78" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="B-after-Fork-8" aria-label="Fork">
+        <rect x="794.8" y="497.02" width="73.91" height="40.32" rx="6.05" fill="#D5E7D4" stroke="#000000" stroke-width="2.688" />
+        <text x="814.27" y="523" font-size="16.127" font-weight="bold">Fork</text>
+      </g>
+      <path d="M832.43 665.0 L832.43 749.29 L778.47 749.32" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="B-after-Mux-10" aria-label="Mux">
+        <rect x="794.8" y="624.01" width="73.91" height="40.32" rx="6.05" fill="#D5E7D4" stroke="#000000" stroke-width="2.688" />
+        <text x="815.63" y="649" font-size="16.127" font-weight="bold">Mux</text>
+      </g>
+      <path d="M722.91 770.16 V789.18" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="B-after-Supp-12" aria-label="Supp.">
+        <rect x="695.36" y="729.17" width="53.76" height="40.32" rx="6.05" fill="#E3ABE7" stroke="#000000" stroke-width="2.688" />
+        <text x="699.83" y="755" font-size="16.127" font-weight="bold">Supp.</text>
+      </g>
+      <path d="M851.92 595.79 L851.39 610.78" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="B-after-NOT-14" aria-label="NOT">
+        <rect x="824.37" y="561.52" width="53.76" height="33.6" rx="5.04" fill="#D5E7D4" stroke="#000000" stroke-width="2.688" />
+        <text x="834.22" y="583" font-size="16.127" font-weight="bold">NOT</text>
+      </g>
+      <circle cx="757.17" cy="748.66" r="6.72" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+      <path d="M911.05 631.07 L911.05 644.87 L883.3 644.86" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M924.49 631.07 L924.49 684.11 L841.17 684.14 C841.17 672.78 823.7 672.78 823.7 684.14 L790.57 684.15" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M937.93 631.07 L937.93 645.01 L970.18 645.01 L970.18 442.08 L925.16 442.08 L925.16 453.72" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="B-after-Fork-19" aria-label="Fork">
+        <rect x="896.94" y="590.08" width="53.76" height="40.32" rx="6.05" fill="#F7CDCC" stroke="#000000" stroke-width="2.688" />
+        <text x="906.32" y="615" font-size="16.127" font-weight="bold">Fork</text>
+      </g>
+      <path d="M924.49 569.25 L924.49 576.84" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="B-after-Init.-F-21" aria-label="Init. F">
+        <rect x="896.94" y="528.26" width="53.76" height="40.32" rx="6.05" fill="#F7CDCC" stroke="#000000" stroke-width="2.688" />
+        <text x="902.31" y="554" font-size="16.127" font-weight="bold">Init. F</text>
+      </g>
+      <path d="M925.16 501.22 L924.82 515.02" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="B-after-NOT-23" aria-label="NOT">
+        <rect x="900.97" y="466.95" width="47.04" height="33.6" rx="5.04" fill="#F7CDCC" stroke="#000000" stroke-width="2.688" />
+        <text x="907.46" y="489" font-size="16.127" font-weight="bold">NOT</text>
+      </g>
+      <text x="687.1" y="621" font-size="22.846" font-weight="bold">A</text>
+      <text x="742.2" y="621" font-size="22.846" font-weight="bold">B</text>
+      <text x="713.98" y="821" font-size="22.846" font-weight="bold">D</text>
+      <text x="824.18" y="465" font-size="22.846" font-weight="bold">C</text>
+      <text x="706.11" y="661" font-size="16.127" font-weight="bold">T</text>
+      <text x="728.95" y="661" font-size="16.127" font-weight="bold">F</text>
+      <text x="821.68" y="622" font-size="16.127" font-weight="bold">T</text>
+      <text x="833.78" y="622" font-size="16.127" font-weight="bold">F</text>
+    </g>
+    <g id="B-notes">
+      <text x="769.23" y="872" font-size="24.19" font-weight="bold">Rewrite B</text>
+      <text x="690.55" y="902" font-size="24.19" font-weight="normal">Context: #A == #B == #C</text>
+      <text x="672.4" y="941" font-size="24.19" font-weight="normal">Allows both paths to eagerly</text>
+      <text x="718.81" y="970" font-size="24.19" font-weight="normal">execute past a mux</text>
+    </g>
+  </g>
+  <g id="rewrite-C">
+    <g id="C-before">
+      <rect x="1162.38" y="23.46" width="295.66" height="295.66" rx="44.35" fill="#FFFFFF" stroke="#000000" stroke-width="4.032" />
+      <path d="M1396.22 74.52 L1396.22 87.49" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1271.24 242.51 L1271.24 255.48" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1311.55 77.21 L1312.2 140.38 L1311.7 188.28" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="C-before-Mux-4" aria-label="Mux">
+        <rect x="1189.93" y="201.52" width="161.27" height="40.32" rx="6.05" fill="#FFE6CC" stroke="#000000" stroke-width="2.688" />
+        <text x="1254.41" y="227" font-size="16.127" font-weight="bold">Mux</text>
+      </g>
+      <path d="M1231.69 171.28 L1231.27 188.28" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1232.27 77.21 L1232.91 105.43 L1232.36 117.07" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="C-before-Supp-7" aria-label="Supp.">
+        <rect x="1204.14" y="130.3" width="53.76" height="40.32" rx="6.05" fill="#E3ABE7" stroke="#000000" stroke-width="2.688" />
+        <text x="1209.16" y="156" font-size="16.127" font-weight="bold">Supp.</text>
+      </g>
+      <circle cx="1264.61" cy="150.45" r="6.72" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+      <path d="M1382.78 139.03 L1382.75 151.13 L1320.29 151.13 C1320.29 139.77 1302.82 139.77 1302.82 151.13 L1285.91 151.13" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1409.66 139.03 L1409.63 222.35 L1365.78 222.35" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="C-before-Fork-11" aria-label="Fork">
+        <rect x="1368.67" y="98.04" width="53.76" height="40.32" rx="6.05" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+        <text x="1378.03" y="124" font-size="16.127" font-weight="bold">Fork</text>
+      </g>
+      <text x="1387.27" y="63" font-size="22.846" font-weight="bold">C</text>
+      <text x="1223.31" y="63" font-size="22.846" font-weight="bold">A</text>
+      <text x="1302.6" y="63" font-size="22.846" font-weight="bold">B</text>
+      <text x="1262.29" y="293" font-size="22.846" font-weight="bold">D</text>
+      <text x="1242.32" y="197" font-size="16.127" font-weight="bold">T</text>
+      <text x="1290.7" y="199" font-size="16.127" font-weight="bold">F</text>
+    </g>
+    <g id="C-transition">
+      <path d="M1310.88 333.36 V356.596" fill="none" stroke="#000000" stroke-width="8.064" />
+      <path d="M1310.88 364.66 l-6.72 -13.44 l6.72 3.36 l6.72 -3.36 Z" stroke="#000000" stroke-width="8.064" />
+    </g>
+    <g id="C-after">
+      <rect x="1056.89" y="380.55" width="509.33" height="472.22" rx="56.67" fill="#FFFFFF" stroke="#000000" stroke-width="4.032" />
+      <path d="M1110.32 633.21 L1110.54 659.61" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1164.08 633.21 L1164.29 659.61" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1137.52 713.84 L1137.52 721.43" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="C-after-Mux-4" aria-label="Mux">
+        <rect x="1083.09" y="672.85" width="107.51" height="40.32" rx="6.05" fill="#FFE6CC" stroke="#000000" stroke-width="2.688" />
+        <text x="1121.37" y="699" font-size="16.127" font-weight="bold">Mux</text>
+      </g>
+      <path d="M1288.0 427.75 L1288.05 438.03" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1306.61 492.26 L1306.56 505.64 L1365.69 505.64 L1365.7 519.0" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1269.65 492.26 L1269.6 505.64 L1224.58 505.64 L1224.54 619.46" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="C-after-Fork-8" aria-label="Fork">
+        <rect x="1250.5" y="451.27" width="73.91" height="40.32" rx="6.05" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+        <text x="1269.85" y="477" font-size="16.127" font-weight="bold">Fork</text>
+      </g>
+      <path d="M1243.02 673.68 L1242.99 755.47 L1191.75 755.5" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="C-after-Mux-10" aria-label="Mux">
+        <rect x="1205.39" y="632.7" width="73.91" height="40.32" rx="6.05" fill="#D5E7D4" stroke="#000000" stroke-width="2.688" />
+        <text x="1226.86" y="658" font-size="16.127" font-weight="bold">Mux</text>
+      </g>
+      <path d="M1479.54 540.64 L1479.51 553.08 L1435.07 553.07" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="C-after-Init.-F-12" aria-label="Init. F">
+        <rect x="1441.91" y="499.65" width="73.91" height="40.32" rx="6.05" fill="#F7CDCC" stroke="#000000" stroke-width="2.688" />
+        <text x="1458.01" y="525" font-size="16.127" font-weight="bold">Init. F</text>
+      </g>
+      <path d="M1384.21 573.23 L1384.22 586.21" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="C-after-Mux-14" aria-label="Mux">
+        <rect x="1346.58" y="532.24" width="73.91" height="40.32" rx="6.05" fill="#F7CDCC" stroke="#000000" stroke-width="2.688" />
+        <text x="1367.97" y="558" font-size="16.127" font-weight="bold">Mux</text>
+      </g>
+      <path d="M1429.82 492.26 L1429.79 505.64 L1402.64 505.64 L1402.66 519.0" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="C-after-True-16" aria-label="True">
+        <rect x="1392.19" y="451.27" width="73.91" height="40.32" rx="6.05" fill="#F7CDCC" stroke="#000000" stroke-width="2.688" stroke-dasharray="8.064" />
+        <text x="1412.76" y="477" font-size="16.127" font-weight="bold">True</text>
+      </g>
+      <path d="M1402.01 640.42 L1401.97 652.13 L1531.25 652.13 L1531.25 474.73 L1479.51 474.73 L1479.53 486.41" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1365.05 640.42 L1365.01 653.47 L1293.88 653.51" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1383.53 640.42 L1383.56 693.65 L1251.75 693.67 C1251.74 682.31 1234.27 682.32 1234.28 693.68 L1205.19 693.68" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="C-after-Fork-20" aria-label="Fork">
+        <rect x="1345.9" y="599.43" width="73.91" height="40.32" rx="6.05" fill="#F7CDCC" stroke="#000000" stroke-width="2.688" />
+        <text x="1365.26" y="625" font-size="16.127" font-weight="bold">Fork</text>
+      </g>
+      <path d="M1288.13 600.11 L1288.14 613.15 L1261.54 613.15 L1261.52 619.46" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="C-after-True-22" aria-label="True">
+        <rect x="1250.5" y="559.12" width="73.91" height="40.32" rx="6.05" fill="#D5E7D4" stroke="#000000" stroke-width="2.688" stroke-dasharray="8.064" />
+        <text x="1270.31" y="585" font-size="16.127" font-weight="bold">True</text>
+      </g>
+      <path d="M1137.52 775.66 L1137.13 802.07" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="C-after-Supp-24" aria-label="Supp.">
+        <rect x="1109.97" y="734.67" width="53.76" height="40.32" rx="6.05" fill="#E3ABE7" stroke="#000000" stroke-width="2.688" />
+        <text x="1115.09" y="761" font-size="16.127" font-weight="bold">Supp.</text>
+      </g>
+      <circle cx="1170.45" cy="754.83" r="6.72" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+      <text x="1102.36" y="622" font-size="22.846" font-weight="bold">A</text>
+      <text x="1156.12" y="622" font-size="22.846" font-weight="bold">B</text>
+      <text x="1279.76" y="419" font-size="22.846" font-weight="bold">C</text>
+      <text x="1129.24" y="834" font-size="22.846" font-weight="bold">D</text>
+      <text x="1121.37" y="669" font-size="16.127" font-weight="bold">T</text>
+      <text x="1144.21" y="669" font-size="16.127" font-weight="bold">F</text>
+      <text x="1231.57" y="632" font-size="16.127" font-weight="bold">T</text>
+      <text x="1243.66" y="632" font-size="16.127" font-weight="bold">F</text>
+      <text x="1372.67" y="531" font-size="16.127" font-weight="bold">T</text>
+      <text x="1384.77" y="531" font-size="16.127" font-weight="bold">F</text>
+    </g>
+    <g id="C-notes">
+      <text x="1274.55" y="876" font-size="24.19" font-weight="bold">Rewrite C</text>
+      <text x="1231.5" y="906" font-size="24.19" font-weight="normal">Context: #A == #C</text>
+      <text x="1172.35" y="934" font-size="24.19" font-weight="normal">Context: #B == #(C == False)</text>
+      <text x="1203.26" y="973" font-size="24.19" font-weight="normal">Allows only one path to</text>
+      <text x="1179.74" y="1002" font-size="24.19" font-weight="normal">eagerly execute past a mux</text>
+    </g>
+  </g>
+  <g id="rewrite-D">
+    <g id="D-before">
+      <rect x="1706.63" y="23.46" width="295.66" height="295.66" rx="44.35" fill="#FFFFFF" stroke="#000000" stroke-width="4.032" />
+      <path d="M1937.11 73.85 L1937.11 86.82" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1812.13 241.84 L1812.13 254.81" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1852.44 76.54 L1853.11 139.7 L1852.59 187.61" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="D-before-Mux-4" aria-label="Mux">
+        <rect x="1730.82" y="200.85" width="161.27" height="40.32" rx="6.05" fill="#FFE6CC" stroke="#000000" stroke-width="2.688" />
+        <text x="1796.0" y="227" font-size="16.127" font-weight="bold">Mux</text>
+      </g>
+      <path d="M1772.58 170.61 L1772.16 187.61" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1773.15 76.54 L1773.83 104.76 L1773.26 116.4" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="D-before-Supp-7" aria-label="Supp.">
+        <rect x="1745.03" y="129.62" width="53.76" height="40.32" rx="6.05" fill="#E3ABE7" stroke="#000000" stroke-width="2.688" />
+        <text x="1749.4" y="156" font-size="16.127" font-weight="bold">Supp.</text>
+      </g>
+      <circle cx="1805.5" cy="149.78" r="6.72" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+      <path d="M1923.67 138.36 L1923.67 150.45 L1861.18 150.45 C1861.18 139.1 1843.71 139.1 1843.71 150.45 L1826.8 150.45" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1950.55 138.36 L1950.55 152.67" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="D-before-Fork-11" aria-label="Fork">
+        <rect x="1909.56" y="97.37" width="53.76" height="40.32" rx="6.05" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+        <text x="1919.62" y="124" font-size="16.127" font-weight="bold">Fork</text>
+      </g>
+      <path d="M1950.55 206.9 L1950.55 221.68 L1906.67 221.68" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="D-before-Init.-F-13" aria-label="Init. F">
+        <rect x="1923.0" y="165.91" width="53.76" height="40.32" rx="6.05" fill="#FFE6CC" stroke="#000000" stroke-width="2.688" />
+        <text x="1929.04" y="192" font-size="16.127" font-weight="bold">Init. F</text>
+      </g>
+      <text x="1928.86" y="63" font-size="22.846" font-weight="bold">C</text>
+      <text x="1764.9" y="63" font-size="22.846" font-weight="bold">A</text>
+      <text x="1844.19" y="63" font-size="22.846" font-weight="bold">B</text>
+      <text x="1803.87" y="293" font-size="22.846" font-weight="bold">D</text>
+      <text x="1782.56" y="197" font-size="16.127" font-weight="bold">T</text>
+      <text x="1832.28" y="199" font-size="16.127" font-weight="bold">F</text>
+    </g>
+    <g id="D-transition">
+      <path d="M1853.11 327.1 V350.32599999999996" fill="none" stroke="#000000" stroke-width="8.064" />
+      <path d="M1853.11 358.39 l-6.72 -13.44 l6.72 3.36 l6.72 -3.36 Z" stroke="#000000" stroke-width="8.064" />
+    </g>
+    <g id="D-after">
+      <rect x="1619.28" y="386.31" width="470.36" height="458.27" rx="54.99" fill="#FFFFFF" stroke="#000000" stroke-width="4.032" />
+      <path d="M1685.5 615.6 L1685.72 642.01" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1739.26 615.6 L1739.48 642.01" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1712.71 696.23 L1712.71 703.83" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="D-after-Mux-4" aria-label="Mux">
+        <rect x="1658.28" y="655.25" width="107.51" height="40.32" rx="6.05" fill="#FFE6CC" stroke="#000000" stroke-width="2.688" />
+        <text x="1696.55" y="681" font-size="16.127" font-weight="bold">Mux</text>
+      </g>
+      <path d="M1980.81 494.65 L1980.78 507.12 L1936.34 507.1" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="D-after-Init.-F-6" aria-label="Init. F">
+        <rect x="1943.18" y="453.66" width="73.91" height="40.32" rx="6.05" fill="#F7CDCC" stroke="#000000" stroke-width="2.688" />
+        <text x="1959.28" y="480" font-size="16.127" font-weight="bold">Init. F</text>
+      </g>
+      <path d="M1840.02 445.76 L1839.82 473.01" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1867.29 527.24 L1867.29 535.84" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="D-after-Mux-9" aria-label="Mux">
+        <rect x="1811.48" y="486.25" width="110.28" height="40.32" rx="6.05" fill="#F7CDCC" stroke="#000000" stroke-width="2.688" />
+        <text x="1851.1" y="512" font-size="16.127" font-weight="bold">Mux</text>
+      </g>
+      <path d="M1931.09 446.27 L1931.06 459.15 L1894.91 459.15 L1894.88 473.01" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="D-after-True-11" aria-label="True">
+        <rect x="1893.46" y="405.28" width="73.91" height="40.32" rx="6.05" fill="#F7CDCC" stroke="#000000" stroke-width="2.688" stroke-dasharray="8.064" />
+        <text x="1914.03" y="431" font-size="16.127" font-weight="bold">True</text>
+      </g>
+      <path d="M1885.77 590.07 L1885.77 599.45 L2032.52 599.45 L2032.52 430.12 L1980.78 430.12 L1980.8 440.43" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1848.81 590.07 L1848.81 599.45 L1825.56 599.45 L1825.56 610.09" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <path d="M1867.29 590.07 L1867.36 737.87 L1766.93 737.89" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="D-after-Fork-15" aria-label="Fork">
+        <rect x="1829.66" y="549.08" width="73.91" height="40.32" rx="6.05" fill="#F7CDCC" stroke="#000000" stroke-width="2.688" />
+        <text x="1849.06" y="575" font-size="16.127" font-weight="bold">Fork</text>
+      </g>
+      <path d="M1712.71 758.05 L1712.32 784.46" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="D-after-Supp-17" aria-label="Supp.">
+        <rect x="1685.16" y="717.06" width="53.76" height="40.32" rx="6.05" fill="#E3ABE7" stroke="#000000" stroke-width="2.688" />
+        <text x="1690.27" y="743" font-size="16.127" font-weight="bold">Supp.</text>
+      </g>
+      <circle cx="1745.63" cy="737.22" r="6.72" fill="#FFFFFF" stroke="#000000" stroke-width="2.688" />
+      <path d="M1825.59 664.32 L1825.56 676.05 L1780.37 676.08" fill="none" stroke="#000000" stroke-width="4.032" marker-end="url(#signal-head)" />
+      <g id="D-after-Init.-F-20" aria-label="Init. F">
+        <rect x="1798.04" y="623.33" width="53.76" height="40.32" rx="6.05" fill="#FFE6CC" stroke="#000000" stroke-width="2.688" />
+        <text x="1804.06" y="649" font-size="16.127" font-weight="bold">Init. F</text>
+      </g>
+      <text x="1677.55" y="605" font-size="22.846" font-weight="bold">A</text>
+      <text x="1731.3" y="605" font-size="22.846" font-weight="bold">B</text>
+      <text x="1832.1" y="437" font-size="22.846" font-weight="bold">C</text>
+      <text x="1704.43" y="818" font-size="22.846" font-weight="bold">D</text>
+      <text x="1849.75" y="481" font-size="16.127" font-weight="bold">T</text>
+      <text x="1872.6" y="481" font-size="16.127" font-weight="bold">F</text>
+      <text x="1695.21" y="652" font-size="16.127" font-weight="bold">T</text>
+      <text x="1718.05" y="652" font-size="16.127" font-weight="bold">F</text>
+    </g>
+    <g id="D-notes">
+      <text x="1795.31" y="869" font-size="24.19" font-weight="bold">Rewrite D</text>
+      <text x="1752.26" y="899" font-size="24.19" font-weight="normal">Context: #A == #C</text>
+      <text x="1693.11" y="927" font-size="24.19" font-weight="normal">Context: #B == #(C == False)</text>
+      <text x="1713.48" y="969" font-size="24.19" font-weight="normal">Allows eager loop reentry,</text>
+      <text x="1693.09" y="998" font-size="24.19" font-weight="normal">which can multiply throughput</text>
+    </g>
+  </g>
+</svg>

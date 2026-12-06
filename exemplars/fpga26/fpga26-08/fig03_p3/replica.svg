@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="675" height="381" viewBox="0 0 675 381">
+  <title>Dataflow components</title>
+  <rect width="675" height="381" fill="#FFFFFF" />
+  <g id="mux" transform="translate(157.05 67.08)">
+    <g id="mux-ports">
+      <g transform="translate(-29.376 -46.75) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="23.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,31.35 -3.75,21.55 0,23.0 3.75,21.55" />
+      </g>
+      <g transform="translate(28.016 -46.75) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="23.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,31.35 -3.75,21.55 0,23.0 3.75,21.55" />
+      </g>
+      <g transform="translate(0.0 14.4) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="24.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,32.35 -3.75,22.55 0,24.0 3.75,22.55" />
+      </g>
+      <g transform="translate(-87.98 1.55) rotate(-90)">
+        <line x1="0" x2="0" y1="0" y2="22.7000" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,30.7 -3.75,20.9 0,22.349999999999998 3.75,20.9" />
+      </g>
+      <text x="-115.2800" y="7.0500" text-anchor="middle" font-family="DejaVu Sans" font-size="19.4000">cond</text>
+      <text x="-42.1000" y="-25.1000" text-anchor="middle" font-family="DejaVu Sans" font-size="19.4000">F</text>
+      <text x="41" y="-25.1000" text-anchor="middle" font-family="DejaVu Sans" font-size="19.4000">T</text>
+    </g>
+    <polygon points="-64.68,-14.4 64.68,-14.4 49.68000000000001,14.4 -49.68000000000001,14.4" fill="#76C1EB" stroke="#000000" stroke-width="2.6600" stroke-linejoin="round" />
+    <text x="-0.8000" y="7.0500" text-anchor="middle" font-family="DejaVu Sans" font-size="19.4000">MUX</text>
+  </g>
+  <g id="branch" transform="translate(374.38 67.08)">
+    <g id="branch-ports">
+      <g transform="translate(0.0 -46.75) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="23.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,31.35 -3.75,21.55 0,23.0 3.75,21.55" />
+      </g>
+      <g transform="translate(-29.376 14.4) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="24.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,32.35 -3.75,22.55 0,24.0 3.75,22.55" />
+      </g>
+      <g transform="translate(28.016 14.4) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="24.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,32.35 -3.75,22.55 0,24.0 3.75,22.55" />
+      </g>
+      <g transform="translate(-87.88000000000001 1.55) rotate(-90)">
+        <line x1="0" x2="0" y1="0" y2="22.7000" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,30.7 -3.75,20.9 0,22.349999999999998 3.75,20.9" />
+      </g>
+      <text x="-115.1800" y="7.0500" text-anchor="middle" font-family="DejaVu Sans" font-size="19.4000">cond</text>
+      <text x="-42.1000" y="36.9000" text-anchor="middle" font-family="DejaVu Sans" font-size="19.4000">F</text>
+      <text x="41" y="36.9000" text-anchor="middle" font-family="DejaVu Sans" font-size="19.4000">T</text>
+    </g>
+    <polygon points="-49.68000000000001,-14.4 49.68000000000001,-14.4 64.68,14.4 -64.68,14.4" fill="#76C1EB" stroke="#000000" stroke-width="2.6600" stroke-linejoin="round" />
+    <text x="0" y="7.0500" text-anchor="middle" font-family="DejaVu Sans" font-size="19.4000">BRANCH</text>
+  </g>
+  <g id="source" transform="translate(588.68 67.08)">
+    <g id="source-ports">
+      <g transform="translate(0.0 14.4) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="24.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,32.35 -3.75,22.55 0,24.0 3.75,22.55" />
+      </g>
+    </g>
+    <rect x="-64.6800" y="-14.4000" width="129.3600" height="28.8000" rx="0.4200" fill="#D5D5D5" stroke="#000000" stroke-width="2.6600" stroke-linejoin="round" />
+    <text x="0" y="7.0500" text-anchor="middle" font-family="DejaVu Sans" font-size="19.4000">SOURCE</text>
+  </g>
+  <g id="fork" transform="translate(157.05 190.57)">
+    <g id="fork-ports">
+      <g transform="translate(0.0 -46.75) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="23.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,31.35 -3.75,21.55 0,23.0 3.75,21.55" />
+      </g>
+      <g transform="translate(-27.2 14.4) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="24.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,32.35 -3.75,22.55 0,24.0 3.75,22.55" />
+      </g>
+      <g transform="translate(0.0 14.4) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="24.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,32.35 -3.75,22.55 0,24.0 3.75,22.55" />
+      </g>
+      <g transform="translate(27.2 14.4) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="24.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,32.35 -3.75,22.55 0,24.0 3.75,22.55" />
+      </g>
+    </g>
+    <rect x="-64.6800" y="-14.4000" width="129.3600" height="28.8000" rx="0.4200" fill="#EC968D" stroke="#000000" stroke-width="2.6600" stroke-linejoin="round" />
+    <text x="-0.9000" y="7.3000" text-anchor="middle" font-family="DejaVu Sans" font-size="19.4000">FORK</text>
+  </g>
+  <g id="join" transform="translate(374.38 190.57)">
+    <g id="join-ports">
+      <g transform="translate(-27.2 -46.75) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="23.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,31.35 -3.75,21.55 0,23.0 3.75,21.55" />
+      </g>
+      <g transform="translate(0.0 -46.75) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="23.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,31.35 -3.75,21.55 0,23.0 3.75,21.55" />
+      </g>
+      <g transform="translate(27.2 -46.75) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="23.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,31.35 -3.75,21.55 0,23.0 3.75,21.55" />
+      </g>
+      <g transform="translate(0.0 14.4) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="24.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,32.35 -3.75,22.55 0,24.0 3.75,22.55" />
+      </g>
+    </g>
+    <rect x="-64.6800" y="-14.4000" width="129.3600" height="28.8000" rx="0.4200" fill="#BE8DEC" stroke="#000000" stroke-width="2.6600" stroke-linejoin="round" />
+    <text x="0" y="7.3000" text-anchor="middle" font-family="DejaVu Sans" font-size="19.4000"><tspan font-family="DejaVu Sans Mono">J</tspan><tspan>O</tspan><tspan font-family="DejaVu Serif">I</tspan><tspan>N</tspan></text>
+  </g>
+  <g id="sink" transform="translate(588.68 190.57)">
+    <g id="sink-ports">
+      <g transform="translate(0.0 -46.75) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="23.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,31.35 -3.75,21.55 0,23.0 3.75,21.55" />
+      </g>
+    </g>
+    <rect x="-64.6800" y="-14.4000" width="129.3600" height="28.8000" rx="0.4200" fill="#D5D5D5" stroke="#000000" stroke-width="2.6600" stroke-linejoin="round" />
+    <text x="0" y="7.3000" text-anchor="middle" font-family="DejaVu Sans" font-size="19.4000"><tspan>S</tspan><tspan font-family="DejaVu Serif">I</tspan><tspan>N</tspan><tspan>K</tspan></text>
+  </g>
+  <g id="buffer" transform="translate(157.05 314.05)">
+    <g id="buffer-ports">
+      <g transform="translate(0.0 -46.75) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="23.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,31.35 -3.75,21.55 0,23.0 3.75,21.55" />
+      </g>
+      <g transform="translate(0.0 14.4) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="24.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,32.35 -3.75,22.55 0,24.0 3.75,22.55" />
+      </g>
+    </g>
+    <rect x="-64.6800" y="-14.4000" width="129.3600" height="28.8000" rx="0.4200" fill="#68BAAC" stroke="#000000" stroke-width="2.6600" stroke-linejoin="round" />
+    <text x="0" y="7.0500" text-anchor="middle" font-family="DejaVu Sans" font-size="20.0500">BUFFER</text>
+  </g>
+  <g id="init" transform="translate(374.38 314.05)">
+    <g id="init-ports">
+      <g transform="translate(0.0 -46.75) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="23.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,31.35 -3.75,21.55 0,23.0 3.75,21.55" />
+      </g>
+      <g transform="translate(0.0 14.4) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="24.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,32.35 -3.75,22.55 0,24.0 3.75,22.55" />
+      </g>
+    </g>
+    <rect x="-64.6800" y="-14.4000" width="129.3600" height="28.8000" rx="0.4200" fill="#68EAD3" stroke="#000000" stroke-width="2.6600" stroke-linejoin="round" />
+    <text x="0" y="7.0500" text-anchor="middle" font-family="DejaVu Sans" font-size="19.4000"><tspan font-family="DejaVu Serif">I</tspan><tspan>N</tspan><tspan font-family="DejaVu Serif">I</tspan><tspan>T</tspan></text>
+  </g>
+  <g id="initialized-buffer" transform="translate(588.68 314.05)">
+    <g id="initialized-buffer-ports">
+      <g transform="translate(0.0 -46.75) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="23.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,31.35 -3.75,21.55 0,23.0 3.75,21.55" />
+      </g>
+      <g transform="translate(0.0 14.4) rotate(0)">
+        <line x1="0" x2="0" y1="0" y2="24.3500" stroke="#000000" stroke-width="2.6600" />
+        <polygon points="0,32.35 -3.75,22.55 0,24.0 3.75,22.55" />
+      </g>
+    </g>
+    <rect x="-64.6800" y="-14.4000" width="129.3600" height="28.8000" rx="0.4200" fill="#68BAAC" stroke="#000000" stroke-width="2.6600" stroke-linejoin="round" />
+    <text x="-10.2000" y="7.0500" text-anchor="middle" font-family="DejaVu Sans" font-size="20.0500">BUFFER</text>
+    <g id="initial-token">
+      <circle cx="44.6000" cy="0" r="10.8500" fill="#CCCCCC" stroke="#000000" stroke-width="1.1500" />
+      <text x="44.6000" y="7.9000" text-anchor="middle" font-family="DejaVu Sans" font-size="22.5000">X</text>
+    </g>
+  </g>
+  <g id="equivalence">
+    <text x="481.5300" y="323.7500" text-anchor="middle" font-family="DejaVu Sans" font-size="32.3000">=</text>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+# Paper Context — Figure 8
+- **Paper**: Out with LSQs: Custom Circuits for Memory Access Reordering in Dynamic HLS
+- **Venue**: fpga26
+- **PDF**: `pdf/fpga26/fpga26-08.pdf`
+
+## Caption
+> Figure 8: General Circuit to Enforce a Potential Dependency. Example shown for 𝑁= 3. This circuit differs from that of Figure 5 in only one aspect: the tokens produced by the Pred Mem circuitry are delivered to the Succ Mem circuitry through a suppression and replication network implemented using fast token delivery [14].
+
+## Citing Paragraphs in Paper
+- **[p.6]** A General Solution. This is a key issue in the generation of dataflow circuits from high-level code. Several approaches exist to address it, but the most efficient one we know is fast token delivery [14]. We therefore modify our circuit as shown in Figure 8: we mark all components above the FTD black box as belonging to the same basic block as Pred Mem (as if they assigned a value to fence_state) and all those below as belonging to the basic block of Succ Mem (as if they consumed the value of fence_state as wait() does), and we let a standard implementation of fast token delivery manage the connections between the producer and consumer circuitry. The standard fast token delivery algorithm takes care of detecting the execution conditions and suppressing or replicating token sets as appropriate. (It is worth noting that there is also the case where a set of tokens must be created if the predecessor has never executed before the first execution of the successor; for this we use the same solution proposed by the authors of fast token delivery in a similar situation [16, Figure 5d].) With this, our circuit to implement the conditional dependence between two arbitrary memory accesses is complete.
+- **[p.7]** Finally, one could note that our design lacks, compared to the classic behavior of an LSQ, a store-to-load forwarding path. While not conceptually difficult to implement (one could imagine a similar architecture to that of Figure 8), we chose instead to develop a single circuit that conditionally enforces all types of dependencies. Of course, store-to-load forwarding circuitry could be added, but our results suggest that it is not particularly important in practice.

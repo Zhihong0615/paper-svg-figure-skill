@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1083" height="505" viewBox="0 0 1083 505" font-family="Liberation Serif">
+  <rect x="0" y="0" width="1083" height="505" fill="#FFFFFF" />
+  <defs>
+    <clipPath id="paragraph-crop">
+      <rect x="20" y="20" width="1043" height="60" fill="#FFFFFF" />
+    </clipPath>
+  </defs>
+  <g id="paragraph-fragment" clip-path="url(#paragraph-crop)" font-family="Nimbus Roman">
+    <text x="20" y="20.55" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">against</text>
+    <text x="150.36" y="20.55" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">the</text>
+    <text x="214" y="20.55" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">marginal</text>
+    <text x="373.77" y="20.55" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">per-frame</text>
+    <text x="549.49" y="20.55" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">cost</text>
+    <text x="629.31" y="20.55" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">alone</text>
+    <text x="732.18" y="20.55" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">(29 s)</text>
+    <text x="837.32" y="20.55" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">the</text>
+    <text x="901" y="20.55" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">ratio</text>
+    <text x="990" y="20.55" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">rises</text>
+    <text x="20" y="70.62" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">to</text>
+    <text x="67.1" y="70.62" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">40</text>
+    <text x="108.5" y="70.62" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">.</text>
+    <text x="120.1" y="70.62" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">6</text>
+    <text x="187.47" y="70.62" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">and</text>
+    <text x="262.2" y="70.62" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">63</text>
+    <text x="303.6" y="70.62" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">.</text>
+    <text x="315.2" y="70.62" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">9</text>
+    <text x="368.04" y="70.62" font-size="41.511" text-anchor="start" fill="#000000" font-weight="normal">.</text>
+    <line x1="146.8" y1="50" x2="165.8" y2="69" stroke="#000000" stroke-width="1.75" />
+    <line x1="146.8" y1="69" x2="165.8" y2="50" stroke="#000000" stroke-width="1.75" />
+    <line x1="341.9" y1="50" x2="360.9" y2="69" stroke="#000000" stroke-width="1.75" />
+    <line x1="341.9" y1="69" x2="360.9" y2="50" stroke="#000000" stroke-width="1.75" />
+  </g>
+  <g id="legend">
+    <g id="key-synth">
+      <rect x="96.12" y="122.28" width="53.496" height="23.405" fill="#4C78A8" />
+      <text x="176.36" y="145.935" font-size="33.435" text-anchor="start" fill="#000000" font-weight="normal">Synth</text>
+    </g>
+    <g id="key-implementation">
+      <rect x="96.12" y="169.64" width="53.496" height="23.405" fill="#F58518" />
+      <text x="176.36" y="193.295" font-size="33.435" text-anchor="start" fill="#000000" font-weight="normal">Implementation</text>
+    </g>
+    <g id="key-export">
+      <rect x="428.03" y="122.28" width="53.496" height="23.405" fill="#54A24B" />
+      <text x="508.27" y="145.935" font-size="33.435" text-anchor="start" fill="#000000" font-weight="normal">Bitstream export</text>
+    </g>
+    <g id="key-other">
+      <rect x="428.03" y="169.64" width="53.496" height="23.405" fill="#B6B7B6" />
+      <text x="508.27" y="193.295" font-size="33.435" text-anchor="start" fill="#000000" font-weight="normal">Other</text>
+    </g>
+    <g id="key-build">
+      <rect x="772.06" y="122.28" width="53.496" height="23.405" fill="#E45756" />
+      <text x="852.3" y="145.935" font-size="33.435" text-anchor="start" fill="#000000" font-weight="normal">Verilator build</text>
+    </g>
+    <g id="key-frame">
+      <rect x="772.06" y="169.64" width="53.496" height="23.405" fill="#00A6A6" />
+      <text x="852.3" y="193.295" font-size="33.435" text-anchor="start" fill="#000000" font-weight="normal">1 frame (avg)</text>
+    </g>
+  </g>
+  <g id="tick-labels">
+    <text x="131.205" y="247.44299999999998" font-size="35.664" text-anchor="end" fill="#000000" font-weight="normal" font-family="Nimbus Roman">Z1</text>
+    <text x="131.205" y="303.945" font-size="35.664" text-anchor="end" fill="#000000" font-weight="normal" font-family="Nimbus Roman">KV260</text>
+    <text x="131.205" y="360.447" font-size="35.664" text-anchor="end" fill="#000000" font-weight="normal" font-family="Nimbus Roman">Sim</text>
+    <text x="160.455" y="422.98" font-size="35.664" text-anchor="middle" fill="#000000" font-weight="normal" font-family="Nimbus Roman">0</text>
+    <text x="278.094" y="422.98" font-size="35.664" text-anchor="middle" fill="#000000" font-weight="normal" font-family="Nimbus Roman">5</text>
+    <text x="395.733" y="422.98" font-size="35.664" text-anchor="middle" fill="#000000" font-weight="normal" font-family="Nimbus Roman">10</text>
+    <text x="513.372" y="422.98" font-size="35.664" text-anchor="middle" fill="#000000" font-weight="normal" font-family="Nimbus Roman">15</text>
+    <text x="631.011" y="422.98" font-size="35.664" text-anchor="middle" fill="#000000" font-weight="normal" font-family="Nimbus Roman">20</text>
+    <text x="748.65" y="422.98" font-size="35.664" text-anchor="middle" fill="#000000" font-weight="normal" font-family="Nimbus Roman">25</text>
+    <text x="866.289" y="422.98" font-size="35.664" text-anchor="middle" fill="#000000" font-weight="normal" font-family="Nimbus Roman">30</text>
+  </g>
+  <g id="elapsed-times">
+    <g id="row-Z1">
+      <rect x="160.455" y="220.7075" width="100.77740999999999" height="28.251" fill="#4C78A8" />
+      <rect x="261.23241" y="220.7075" width="257.62940999999995" height="28.251" fill="#F58518" />
+      <rect x="518.86182" y="220.7075" width="34.899570000000004" height="28.251" fill="#54A24B" />
+      <rect x="553.76139" y="220.7075" width="67.83849" height="28.251" fill="#B6B7B6" />
+      <text x="210.843705" y="242.003" font-size="28.977" text-anchor="middle" fill="#FFFFFF" font-weight="normal" font-family="Nimbus Roman">4.3m</text>
+      <text x="390.04711499999996" y="242.003" font-size="28.977" text-anchor="middle" fill="#FFFFFF" font-weight="normal" font-family="Nimbus Roman">10.9m</text>
+      <text x="536.311605" y="242.003" font-size="28.977" text-anchor="middle" fill="#FFFFFF" font-weight="normal" font-family="Nimbus Roman">1.5m</text>
+      <text x="587.680635" y="242.003" font-size="28.977" text-anchor="middle" fill="#000000" font-weight="normal" font-family="Nimbus Roman">2.9m</text>
+      <text x="628.59988" y="243.063" font-size="35.664" text-anchor="start" fill="#000000" font-weight="bold" font-family="Nimbus Roman">19.6m</text>
+    </g>
+    <g id="row-KV260">
+      <rect x="160.455" y="277.2095" width="131.36355" height="28.251" fill="#4C78A8" />
+      <rect x="291.81855" y="277.2095" width="447.42033" height="28.251" fill="#F58518" />
+      <rect x="739.23888" y="277.2095" width="69.01487999999999" height="28.251" fill="#54A24B" />
+      <rect x="808.2537599999999" y="277.2095" width="79.60239" height="28.251" fill="#B6B7B6" />
+      <text x="226.136775" y="298.505" font-size="28.977" text-anchor="middle" fill="#FFFFFF" font-weight="normal" font-family="Nimbus Roman">5.6m</text>
+      <text x="515.528715" y="298.505" font-size="28.977" text-anchor="middle" fill="#FFFFFF" font-weight="normal" font-family="Nimbus Roman">19.0m</text>
+      <text x="773.74632" y="298.505" font-size="28.977" text-anchor="middle" fill="#FFFFFF" font-weight="normal" font-family="Nimbus Roman">2.9m</text>
+      <text x="848.054955" y="298.505" font-size="28.977" text-anchor="middle" fill="#000000" font-weight="normal" font-family="Nimbus Roman">3.4m</text>
+      <text x="894.85615" y="299.565" font-size="35.664" text-anchor="start" fill="#000000" font-weight="bold" font-family="Nimbus Roman">30.9m</text>
+    </g>
+    <g id="row-Sim">
+      <rect x="160.455" y="333.7115" width="15.802838999999999" height="28.251" fill="#E45756" />
+      <rect x="176.25783900000002" y="333.7115" width="11.332557" height="28.251" fill="#00A6A6" />
+      <text x="194.59039600000003" y="356.067" font-size="35.664" text-anchor="start" fill="#000000" font-weight="bold" font-family="Nimbus Roman">1.2m</text>
+    </g>
+  </g>
+  <g id="axes">
+    <line x1="147.08100000000002" y1="234.833" x2="160.455" y2="234.833" stroke="#000000" stroke-width="2.229" />
+    <line x1="147.08100000000002" y1="291.335" x2="160.455" y2="291.335" stroke="#000000" stroke-width="2.229" />
+    <line x1="147.08100000000002" y1="347.837" x2="160.455" y2="347.837" stroke="#000000" stroke-width="2.229" />
+    <line x1="160.455" y1="212.5" x2="160.455" y2="369.0" stroke="#000000" stroke-width="2.229" />
+    <line x1="160.455" y1="369.0" x2="982.97" y2="369.0" stroke="#000000" stroke-width="2.229" />
+    <line x1="160.455" y1="369.0" x2="160.455" y2="382.374" stroke="#000000" stroke-width="2.229" />
+    <line x1="278.094" y1="369.0" x2="278.094" y2="382.374" stroke="#000000" stroke-width="2.229" />
+    <line x1="395.733" y1="369.0" x2="395.733" y2="382.374" stroke="#000000" stroke-width="2.229" />
+    <line x1="513.372" y1="369.0" x2="513.372" y2="382.374" stroke="#000000" stroke-width="2.229" />
+    <line x1="631.011" y1="369.0" x2="631.011" y2="382.374" stroke="#000000" stroke-width="2.229" />
+    <line x1="748.65" y1="369.0" x2="748.65" y2="382.374" stroke="#000000" stroke-width="2.229" />
+    <line x1="866.289" y1="369.0" x2="866.289" y2="382.374" stroke="#000000" stroke-width="2.229" />
+  </g>
+  <text x="571.4625" y="476.12" font-size="40.122" text-anchor="middle" fill="#000000" font-weight="normal">Wall-clock time (minutes)</text>
+</svg>

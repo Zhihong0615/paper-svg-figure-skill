@@ -1,0 +1,213 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1062" height="579" viewBox="0 0 1062 579">
+  <title>Area–delay trade-offs of TransDot reconfigurable datapath components</title>
+  <rect width="1062" height="579" fill="#ffffff" />
+  <g id="shifters" font-family="DejaVu Sans" font-size="21.9055">
+    <g id="shifters-grid" stroke="#d7d7d7" stroke-width="1.4604" stroke-dasharray="5.4033639685 2.3365939685">
+      <line x1="139.6589" y1="424.4430" x2="139.6589" y2="134.7790" />
+      <line x1="223.7587" y1="424.4430" x2="223.7587" y2="134.7790" />
+      <line x1="307.8585" y1="424.4430" x2="307.8585" y2="134.7790" />
+      <line x1="391.9583" y1="424.4430" x2="391.9583" y2="134.7790" />
+      <line x1="476.0581" y1="424.4430" x2="476.0581" y2="134.7790" />
+      <line x1="123.7220" y1="424.4430" x2="492.8360" y2="424.4430" />
+      <line x1="123.7220" y1="366.5102" x2="492.8360" y2="366.5102" />
+      <line x1="123.7220" y1="308.5774" x2="492.8360" y2="308.5774" />
+      <line x1="123.7220" y1="250.6446" x2="492.8360" y2="250.6446" />
+      <line x1="123.7220" y1="192.7118" x2="492.8360" y2="192.7118" />
+      <line x1="123.7220" y1="134.7790" x2="492.8360" y2="134.7790" />
+    </g>
+    <g id="shifters-ticks">
+      <line x1="139.6589" y1="424.4430" x2="139.6589" y2="430.8321" stroke="#000000" stroke-width="1.4604" />
+      <text x="139.6589" y="453.8785" text-anchor="middle">200</text>
+      <line x1="223.7587" y1="424.4430" x2="223.7587" y2="430.8321" stroke="#000000" stroke-width="1.4604" />
+      <text x="223.7587" y="453.8785" text-anchor="middle">300</text>
+      <line x1="307.8585" y1="424.4430" x2="307.8585" y2="430.8321" stroke="#000000" stroke-width="1.4604" />
+      <text x="307.8585" y="453.8785" text-anchor="middle">400</text>
+      <line x1="391.9583" y1="424.4430" x2="391.9583" y2="430.8321" stroke="#000000" stroke-width="1.4604" />
+      <text x="391.9583" y="453.8785" text-anchor="middle">500</text>
+      <line x1="476.0581" y1="424.4430" x2="476.0581" y2="430.8321" stroke="#000000" stroke-width="1.4604" />
+      <text x="476.0581" y="453.8785" text-anchor="middle">600</text>
+      <line x1="123.7220" y1="424.4430" x2="117.3329" y2="424.4430" stroke="#000000" stroke-width="1.4604" />
+      <text x="110.9438" y="432.7715" text-anchor="end">0</text>
+      <line x1="123.7220" y1="366.5102" x2="117.3329" y2="366.5102" stroke="#000000" stroke-width="1.4604" />
+      <text x="110.9438" y="374.8387" text-anchor="end">200</text>
+      <line x1="123.7220" y1="308.5774" x2="117.3329" y2="308.5774" stroke="#000000" stroke-width="1.4604" />
+      <text x="110.9438" y="316.9059" text-anchor="end">400</text>
+      <line x1="123.7220" y1="250.6446" x2="117.3329" y2="250.6446" stroke="#000000" stroke-width="1.4604" />
+      <text x="110.9438" y="258.9731" text-anchor="end">600</text>
+      <line x1="123.7220" y1="192.7118" x2="117.3329" y2="192.7118" stroke="#000000" stroke-width="1.4604" />
+      <text x="110.9438" y="201.0403" text-anchor="end">800</text>
+      <line x1="123.7220" y1="134.7790" x2="117.3329" y2="134.7790" stroke="#000000" stroke-width="1.4604" />
+      <text x="110.9438" y="143.1075" text-anchor="end">1000</text>
+    </g>
+    <rect x="123.7220" y="134.7790" width="369.1140" height="289.6640" fill="none" stroke="#000000" stroke-width="1.4604" />
+    <g id="shifters-axis-labels">
+      <text x="308.2790" y="481.9050" text-anchor="middle">Delay (ps)</text>
+      <g transform="translate(42.06 340.76) rotate(-90)">
+        <text x="0" y="0">Area (</text>
+        <g transform="translate(66.3955705 0) skewX(-11)">
+          <text x="0" y="0">μm</text>
+        </g>
+        <text x="102.6930" y="-8.3898" font-size="15.3338">2</text>
+        <text x="113.0543" y="0">)</text>
+      </g>
+    </g>
+    <g id="shifters-legend">
+      <rect x="21.1600" y="20.7300" width="460.7300" height="103.0900" rx="4.3811" fill="#ffffff" stroke="#d5d5d5" stroke-width="1.8255" />
+      <line x1="29.9222" y1="38.4822" x2="73.7332" y2="38.4822" stroke="#1f77b4" stroke-width="2.7380" stroke-linecap="square" />
+      <circle cx="51.8277" cy="38.4822" r="6.3891" fill="#1f77b4" />
+      <text x="91.2576" y="45.8991">Base shifter (synthesized with &gt;&gt;)</text>
+      <line x1="29.9222" y1="70.6559" x2="73.7332" y2="70.6559" stroke="#ff7f0e" stroke-width="2.7380" stroke-linecap="square" />
+      <circle cx="51.8277" cy="70.6559" r="6.3891" fill="#ff7f0e" />
+      <text x="91.2576" y="78.0728">Base Multi-Lane shifter</text>
+      <line x1="29.9222" y1="102.8296" x2="73.7332" y2="102.8296" stroke="#2ca02c" stroke-width="2.7380" stroke-linecap="square" />
+      <circle cx="51.8277" cy="102.8296" r="6.3891" fill="#2ca02c" />
+      <text x="91.2576" y="110.2465">Reconfigurable Barrel shifter</text>
+    </g>
+    <g id="shifters-single">
+      <polyline points="140.500,254.535 181.709,343.589 223.759,359.799 265.809,375.658 307.859,377.037 349.908,375.203 391.958,373.697 434.008,372.703 476.058,372.726" fill="none" stroke="#1f77b4" stroke-width="2.7380" stroke-linejoin="round" />
+      <circle cx="140.4999" cy="254.5348" r="6.3891" fill="#1f77b4" />
+      <circle cx="181.7088" cy="343.5891" r="6.3891" fill="#1f77b4" />
+      <circle cx="223.7587" cy="359.7987" r="6.3891" fill="#1f77b4" />
+      <circle cx="265.8086" cy="375.6578" r="6.3891" fill="#1f77b4" />
+      <circle cx="307.8585" cy="377.0366" r="6.3891" fill="#1f77b4" />
+      <circle cx="349.9084" cy="375.2030" r="6.3891" fill="#1f77b4" />
+      <circle cx="391.9583" cy="373.6968" r="6.3891" fill="#1f77b4" />
+      <circle cx="434.0082" cy="372.7032" r="6.3891" fill="#1f77b4" />
+      <circle cx="476.0581" cy="372.7264" r="6.3891" fill="#1f77b4" />
+    </g>
+    <g id="shifters-multi-lane">
+      <polyline points="164.048,151.580 181.709,220.453 223.759,294.080 265.809,317.789 307.859,337.981 349.908,340.901 391.958,340.049 434.008,337.457 476.058,336.382" fill="none" stroke="#ff7f0e" stroke-width="2.7380" stroke-linejoin="round" />
+      <circle cx="164.0479" cy="151.5795" r="6.3891" fill="#ff7f0e" />
+      <circle cx="181.7088" cy="220.4529" r="6.3891" fill="#ff7f0e" />
+      <circle cx="223.7587" cy="294.0797" r="6.3891" fill="#ff7f0e" />
+      <circle cx="265.8086" cy="317.7887" r="6.3891" fill="#ff7f0e" />
+      <circle cx="307.8585" cy="337.9812" r="6.3891" fill="#ff7f0e" />
+      <circle cx="349.9084" cy="340.9010" r="6.3891" fill="#ff7f0e" />
+      <circle cx="391.9583" cy="340.0494" r="6.3891" fill="#ff7f0e" />
+      <circle cx="434.0082" cy="337.4569" r="6.3891" fill="#ff7f0e" />
+      <circle cx="476.0581" cy="336.3822" r="6.3891" fill="#ff7f0e" />
+    </g>
+    <g id="shifters-barrel">
+      <polyline points="214.508,278.452 223.759,294.068 265.809,339.453 307.859,360.792 349.908,369.949 391.958,371.701 434.008,372.411 476.058,371.736" fill="none" stroke="#2ca02c" stroke-width="2.7380" stroke-linejoin="round" />
+      <circle cx="214.5077" cy="278.4523" r="6.3891" fill="#2ca02c" />
+      <circle cx="223.7587" cy="294.0681" r="6.3891" fill="#2ca02c" />
+      <circle cx="265.8086" cy="339.4527" r="6.3891" fill="#2ca02c" />
+      <circle cx="307.8585" cy="360.7922" r="6.3891" fill="#2ca02c" />
+      <circle cx="349.9084" cy="369.9485" r="6.3891" fill="#2ca02c" />
+      <circle cx="391.9583" cy="371.7010" r="6.3891" fill="#2ca02c" />
+      <circle cx="434.0082" cy="372.4107" r="6.3891" fill="#2ca02c" />
+      <circle cx="476.0581" cy="371.7357" r="6.3891" fill="#2ca02c" />
+    </g>
+    <text x="75.0300" y="550.9170" id="shifters-caption" font-family="Nimbus Roman" font-size="33.2090" word-spacing="3.3200">(a) Reconfigurable shifters.</text>
+  </g>
+  <g id="multipliers" font-family="DejaVu Sans" font-size="21.0375">
+    <g id="multipliers-grid" stroke="#d7d7d7" stroke-width="1.4025" stroke-dasharray="5.189257012500001 2.2440070125">
+      <line x1="742.5291" y1="427.4410" x2="742.5291" y2="182.4950" />
+      <line x1="873.4198" y1="427.4410" x2="873.4198" y2="182.4950" />
+      <line x1="1004.3104" y1="427.4410" x2="1004.3104" y2="182.4950" />
+      <line x1="691.3980" y1="427.4410" x2="1019.2110" y2="427.4410" />
+      <line x1="691.3980" y1="369.1205" x2="1019.2110" y2="369.1205" />
+      <line x1="691.3980" y1="310.8000" x2="1019.2110" y2="310.8000" />
+      <line x1="691.3980" y1="252.4796" x2="1019.2110" y2="252.4796" />
+      <line x1="691.3980" y1="194.1591" x2="1019.2110" y2="194.1591" />
+    </g>
+    <g id="multipliers-ticks">
+      <line x1="742.5291" y1="427.4410" x2="742.5291" y2="433.5769" stroke="#000000" stroke-width="1.4025" />
+      <text x="742.5291" y="455.9601" text-anchor="middle">1000</text>
+      <line x1="873.4198" y1="427.4410" x2="873.4198" y2="433.5769" stroke="#000000" stroke-width="1.4025" />
+      <text x="873.4198" y="455.9601" text-anchor="middle">1500</text>
+      <line x1="1004.3104" y1="427.4410" x2="1004.3104" y2="433.5769" stroke="#000000" stroke-width="1.4025" />
+      <text x="1004.3104" y="455.9601" text-anchor="middle">2000</text>
+      <line x1="691.3980" y1="427.4410" x2="685.2621" y2="427.4410" stroke="#000000" stroke-width="1.4025" />
+      <text x="679.1261" y="435.4395" text-anchor="end">1000</text>
+      <line x1="691.3980" y1="369.1205" x2="685.2621" y2="369.1205" stroke="#000000" stroke-width="1.4025" />
+      <text x="679.1261" y="377.1190" text-anchor="end">1500</text>
+      <line x1="691.3980" y1="310.8000" x2="685.2621" y2="310.8000" stroke="#000000" stroke-width="1.4025" />
+      <text x="679.1261" y="318.7985" text-anchor="end">2000</text>
+      <line x1="691.3980" y1="252.4796" x2="685.2621" y2="252.4796" stroke="#000000" stroke-width="1.4025" />
+      <text x="679.1261" y="260.4780" text-anchor="end">2500</text>
+      <line x1="691.3980" y1="194.1591" x2="685.2621" y2="194.1591" stroke="#000000" stroke-width="1.4025" />
+      <text x="679.1261" y="202.1576" text-anchor="end">3000</text>
+    </g>
+    <rect x="691.3980" y="182.4950" width="327.8130" height="244.9460" fill="none" stroke="#000000" stroke-width="1.4025" />
+    <g id="multipliers-axis-labels">
+      <text x="855.3045" y="483.1062" text-anchor="middle">Delay (ps)</text>
+      <g transform="translate(612.97 386.49) rotate(-90)">
+        <text x="0" y="0">Cell Area (</text>
+        <g transform="translate(109.77367500000001 0) skewX(-11)">
+          <text x="0" y="0">μm</text>
+        </g>
+        <text x="144.6328" y="-8.0574" font-size="14.7263">2</text>
+        <text x="154.5836" y="0">)</text>
+      </g>
+    </g>
+    <g id="multipliers-legend">
+      <rect x="564.6000" y="42.0700" width="476.8750" height="129.9000" rx="4.2075" fill="#ffffff" stroke="#d5d5d5" stroke-width="1.7531" />
+      <line x1="573.0150" y1="59.1188" x2="615.0900" y2="59.1188" stroke="#ff7f0e" stroke-width="3.1560" stroke-linecap="square" />
+      <circle cx="594.0525" cy="59.1188" r="6.1359" fill="#ff7f0e" />
+      <text x="631.9200" y="66.2319">Mutiplier+DP path</text>
+      <line x1="573.0150" y1="90.0176" x2="615.0900" y2="90.0176" stroke="#ffbb78" stroke-width="3.1560" stroke-linecap="square" />
+      <polygon points="594.053,84.758 588.793,95.277 599.312,95.277" fill="#ffbb78" stroke="#ffbb78" stroke-width="1.7531" stroke-linejoin="miter" />
+      <text x="631.9200" y="97.1307">Mutiplier+DP path (Piped)</text>
+      <line x1="573.0150" y1="120.9164" x2="615.0900" y2="120.9164" stroke="#2ca02c" stroke-width="3.1560" stroke-linecap="square" />
+      <circle cx="594.0525" cy="120.9164" r="6.1359" fill="#2ca02c" />
+      <text x="631.9200" y="128.0296">Transdot Multi-mode Multiplier</text>
+      <line x1="573.0150" y1="151.8153" x2="615.0900" y2="151.8153" stroke="#98df8a" stroke-width="3.1560" stroke-linecap="square" />
+      <polygon points="594.053,146.556 588.793,157.075 599.312,157.075" fill="#98df8a" stroke="#98df8a" stroke-width="1.7531" stroke-linejoin="miter" />
+      <text x="631.9200" y="158.9284">Transdot Multi-mode Multiplier (Piped)</text>
+    </g>
+    <g id="multipliers-separated">
+      <polyline points="873.682,251.205 899.598,300.172 925.776,322.559 951.954,361.315 978.132,396.188 1004.310,395.628" fill="none" stroke="#ff7f0e" stroke-width="3.1560" stroke-linejoin="round" />
+      <circle cx="873.6815" cy="251.2047" r="6.1359" fill="#ff7f0e" />
+      <circle cx="899.5979" cy="300.1717" r="6.1359" fill="#ff7f0e" />
+      <circle cx="925.7760" cy="322.5586" r="6.1359" fill="#ff7f0e" />
+      <circle cx="951.9542" cy="361.3149" r="6.1359" fill="#ff7f0e" />
+      <circle cx="978.1323" cy="396.1882" r="6.1359" fill="#ff7f0e" />
+      <circle cx="1004.3104" cy="395.6283" r="6.1359" fill="#ff7f0e" />
+    </g>
+    <g id="multipliers-separated-piped">
+      <polyline points="711.691,190.193 716.351,268.253 742.529,291.744 768.707,346.637 794.885,368.064 821.064,348.039 847.215,392.501 873.420,384.073 899.598,376.680 925.776,373.905 951.928,395.948 978.132,389.035 1004.310,400.294" fill="none" stroke="#ffbb78" stroke-width="3.1560" stroke-linejoin="round" />
+      <polygon points="711.691,184.934 706.432,195.453 716.951,195.453" fill="#ffbb78" stroke="#ffbb78" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="716.351,262.994 711.092,273.512 721.610,273.512" fill="#ffbb78" stroke="#ffbb78" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="742.529,286.485 737.270,297.004 747.788,297.004" fill="#ffbb78" stroke="#ffbb78" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="768.707,341.377 763.448,351.896 773.967,351.896" fill="#ffbb78" stroke="#ffbb78" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="794.885,362.804 789.626,373.323 800.145,373.323" fill="#ffbb78" stroke="#ffbb78" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="821.064,342.779 815.804,353.298 826.323,353.298" fill="#ffbb78" stroke="#ffbb78" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="847.215,387.242 841.956,397.761 852.475,397.761" fill="#ffbb78" stroke="#ffbb78" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="873.420,378.813 868.160,389.332 878.679,389.332" fill="#ffbb78" stroke="#ffbb78" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="899.598,371.421 894.339,381.939 904.857,381.939" fill="#ffbb78" stroke="#ffbb78" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="925.776,368.646 920.517,379.165 931.035,379.165" fill="#ffbb78" stroke="#ffbb78" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="951.928,390.689 946.669,401.207 957.187,401.207" fill="#ffbb78" stroke="#ffbb78" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="978.132,383.775 972.873,394.294 983.392,394.294" fill="#ffbb78" stroke="#ffbb78" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="1004.310,395.035 999.051,405.553 1009.570,405.553" fill="#ffbb78" stroke="#ffbb78" stroke-width="1.7531" stroke-linejoin="miter" />
+    </g>
+    <g id="multipliers-array">
+      <polyline points="842.399,231.293 873.420,296.132 899.598,337.612 925.776,356.053 951.954,368.783 978.132,385.310 1004.310,403.750" fill="none" stroke="#2ca02c" stroke-width="3.1560" stroke-linejoin="round" />
+      <circle cx="842.3987" cy="231.2929" r="6.1359" fill="#2ca02c" />
+      <circle cx="873.4198" cy="296.1324" r="6.1359" fill="#2ca02c" />
+      <circle cx="899.5979" cy="337.6123" r="6.1359" fill="#2ca02c" />
+      <circle cx="925.7760" cy="356.0532" r="6.1359" fill="#2ca02c" />
+      <circle cx="951.9542" cy="368.7834" r="6.1359" fill="#2ca02c" />
+      <circle cx="978.1323" cy="385.3103" r="6.1359" fill="#2ca02c" />
+      <circle cx="1004.3104" cy="403.7501" r="6.1359" fill="#2ca02c" />
+    </g>
+    <g id="multipliers-array-piped">
+      <polyline points="706.299,226.604 716.351,265.258 742.529,331.701 768.707,333.897 794.885,358.757 821.064,370.905 847.215,381.327 873.420,389.548 899.598,390.347 925.776,400.195 951.954,401.780 978.132,404.333 1004.310,406.849" fill="none" stroke="#98df8a" stroke-width="3.1560" stroke-linejoin="round" />
+      <polygon points="706.299,221.345 701.039,231.863 711.558,231.863" fill="#98df8a" stroke="#98df8a" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="716.351,259.998 711.092,270.517 721.610,270.517" fill="#98df8a" stroke="#98df8a" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="742.529,326.442 737.270,336.960 747.788,336.960" fill="#98df8a" stroke="#98df8a" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="768.707,328.638 763.448,339.157 773.967,339.157" fill="#98df8a" stroke="#98df8a" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="794.885,353.498 789.626,364.016 800.145,364.016" fill="#98df8a" stroke="#98df8a" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="821.064,365.646 815.804,376.165 826.323,376.165" fill="#98df8a" stroke="#98df8a" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="847.215,376.068 841.956,386.586 852.475,386.586" fill="#98df8a" stroke="#98df8a" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="873.420,384.288 868.160,394.807 878.679,394.807" fill="#98df8a" stroke="#98df8a" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="899.598,385.087 894.339,395.606 904.857,395.606" fill="#98df8a" stroke="#98df8a" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="925.776,394.935 920.517,405.454 931.035,405.454" fill="#98df8a" stroke="#98df8a" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="951.954,396.521 946.695,407.039 957.214,407.039" fill="#98df8a" stroke="#98df8a" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="978.132,399.074 972.873,409.593 983.392,409.593" fill="#98df8a" stroke="#98df8a" stroke-width="1.7531" stroke-linejoin="miter" />
+      <polygon points="1004.310,401.590 999.051,412.109 1009.570,412.109" fill="#98df8a" stroke="#98df8a" stroke-width="1.7531" stroke-linejoin="miter" />
+    </g>
+    <text x="576.4400" y="550.9170" id="multipliers-caption" font-family="Nimbus Roman" font-size="33.2090" word-spacing="3.3200">(b) Multi-mode array multipliers.</text>
+  </g>
+</svg>

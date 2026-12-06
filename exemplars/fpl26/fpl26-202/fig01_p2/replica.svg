@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="DejaVu Sans" xmlns="http://www.w3.org/2000/svg" width="853" height="778" viewBox="0 0 853 778">
+  <defs>
+    <filter id="print-softness" x="-2%" y="-2%" width="104%" height="104%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation=".63" />
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="853" height="778" fill="#ffffff" />
+  <g id="chart" filter="url(#print-softness)">
+    <g id="feasibility-regions">
+      <polygon points="103.5,651.5 103.500,102.711 206.043,102.711 308.586,102.711 411.129,173.820 513.671,203.404 616.214,309.525 718.757,352.950 821.300,399.632 821.3,651.5" fill="#fee7e7" />
+      <polygon points="103.5,651.5 103.500,368.420 206.043,368.420 308.586,368.420 411.129,368.420 513.671,497.340 616.214,570.620 718.757,604.546 821.300,626.259 821.3,651.5" fill="#e2eefe" />
+    </g>
+    <g id="major-grid">
+      <line x1="103.5" y1="54.4" x2="103.5" y2="651.5" stroke="#b0b0b0" stroke-width="1.35" opacity="0.32" />
+      <line x1="206.04285714285714" y1="54.4" x2="206.04285714285714" y2="651.5" stroke="#b0b0b0" stroke-width="1.35" opacity="0.32" />
+      <line x1="308.5857142857143" y1="54.4" x2="308.5857142857143" y2="651.5" stroke="#b0b0b0" stroke-width="1.35" opacity="0.32" />
+      <line x1="411.1285714285714" y1="54.4" x2="411.1285714285714" y2="651.5" stroke="#b0b0b0" stroke-width="1.35" opacity="0.32" />
+      <line x1="513.6714285714286" y1="54.4" x2="513.6714285714286" y2="651.5" stroke="#b0b0b0" stroke-width="1.35" opacity="0.32" />
+      <line x1="616.2142857142857" y1="54.4" x2="616.2142857142857" y2="651.5" stroke="#b0b0b0" stroke-width="1.35" opacity="0.32" />
+      <line x1="718.7571428571428" y1="54.4" x2="718.7571428571428" y2="651.5" stroke="#b0b0b0" stroke-width="1.35" opacity="0.32" />
+      <line x1="821.3" y1="54.4" x2="821.3" y2="651.5" stroke="#b0b0b0" stroke-width="1.35" opacity="0.32" />
+      <line x1="103.5" y1="651.5" x2="821.3" y2="651.5" stroke="#b0b0b0" stroke-width="1.35" opacity="0.32" />
+      <line x1="103.5" y1="542.9363636363636" x2="821.3" y2="542.9363636363636" stroke="#b0b0b0" stroke-width="1.35" opacity="0.32" />
+      <line x1="103.5" y1="434.3727272727273" x2="821.3" y2="434.3727272727273" stroke="#b0b0b0" stroke-width="1.35" opacity="0.32" />
+      <line x1="103.5" y1="325.8090909090909" x2="821.3" y2="325.8090909090909" stroke="#b0b0b0" stroke-width="1.35" opacity="0.32" />
+      <line x1="103.5" y1="217.2454545454545" x2="821.3" y2="217.2454545454545" stroke="#b0b0b0" stroke-width="1.35" opacity="0.32" />
+      <line x1="103.5" y1="108.68181818181813" x2="821.3" y2="108.68181818181813" stroke="#b0b0b0" stroke-width="1.35" opacity="0.32" />
+    </g>
+    <g id="frontier-curves">
+      <polyline points="103.500,102.711 206.043,102.711 308.586,102.711 411.129,173.820 513.671,203.404 616.214,309.525 718.757,352.950 821.300,399.632" fill="none" stroke="#8c0303" stroke-width="2.25" stroke-linejoin="round" />
+      <polyline points="103.500,368.420 206.043,368.420 308.586,368.420 411.129,368.420 513.671,497.340 616.214,570.620 718.757,604.546 821.300,626.259" fill="none" stroke="#1f77b4" stroke-width="2.25" stroke-linejoin="round" />
+    </g>
+    <g id="lhc-trigger-requirement">
+      <line x1="103.5" y1="434.3727272727273" x2="821.3" y2="434.3727272727273" stroke="#d62728" stroke-width="2.6" stroke-dasharray="9 3.4" />
+      <text x="461" y="411.5" font-size="21.7" text-anchor="start" fill="#d62728">LHC Trigger Frequency: 40 MHz</text>
+    </g>
+    <g id="workload-markers">
+      <rect x="204.43325913506618" y="426.5727272727273" width="17.6" height="16.8" fill="none" stroke="#fe7f0e" stroke-width="4.1" stroke-linejoin="round" />
+      <rect x="423.8533659456439" y="426.5727272727273" width="17.6" height="16.8" fill="none" stroke="#17becf" stroke-width="4.1" stroke-linejoin="round" />
+      <rect x="513.7721163343592" y="426.5727272727273" width="17.6" height="16.8" fill="none" stroke="#2ca02c" stroke-width="4.1" stroke-linejoin="round" />
+      <rect x="643.2518429526173" y="426.5727272727273" width="17.6" height="16.8" fill="none" stroke="#d62728" stroke-width="4.1" stroke-linejoin="round" />
+      <rect x="692.7755780670046" y="426.5727272727273" width="17.6" height="16.8" fill="none" stroke="#9467bd" stroke-width="4.1" stroke-linejoin="round" />
+    </g>
+    <g id="axes">
+      <rect x="103.5" y="54.4" width="717.8" height="597.1" fill="none" stroke="#000000" stroke-width="1.65" />
+      <line x1="103.5" y1="651.5" x2="103.5" y2="659.0" stroke="#000000" stroke-width="1.55" />
+      <text x="100.0" y="677.5" font-size="19.6" text-anchor="end" transform="rotate(-45 100.0 677.5)">2.0K</text>
+      <line x1="206.04285714285714" y1="651.5" x2="206.04285714285714" y2="659.0" stroke="#000000" stroke-width="1.55" />
+      <text x="202.54285714285714" y="677.5" font-size="19.6" text-anchor="end" transform="rotate(-45 202.54285714285714 677.5)">4.1K</text>
+      <line x1="308.5857142857143" y1="651.5" x2="308.5857142857143" y2="659.0" stroke="#000000" stroke-width="1.55" />
+      <text x="305.0857142857143" y="677.5" font-size="19.6" text-anchor="end" transform="rotate(-45 305.0857142857143 677.5)">8.2K</text>
+      <line x1="411.1285714285714" y1="651.5" x2="411.1285714285714" y2="659.0" stroke="#000000" stroke-width="1.55" />
+      <text x="407.6285714285714" y="677.5" font-size="19.6" text-anchor="end" transform="rotate(-45 407.6285714285714 677.5)">16.4K</text>
+      <line x1="513.6714285714286" y1="651.5" x2="513.6714285714286" y2="659.0" stroke="#000000" stroke-width="1.55" />
+      <text x="510.1714285714286" y="677.5" font-size="19.6" text-anchor="end" transform="rotate(-45 510.1714285714286 677.5)">32.8K</text>
+      <line x1="616.2142857142857" y1="651.5" x2="616.2142857142857" y2="659.0" stroke="#000000" stroke-width="1.55" />
+      <text x="612.7142857142857" y="677.5" font-size="19.6" text-anchor="end" transform="rotate(-45 612.7142857142857 677.5)">65.5K</text>
+      <line x1="718.7571428571428" y1="651.5" x2="718.7571428571428" y2="659.0" stroke="#000000" stroke-width="1.55" />
+      <text x="715.2571428571428" y="677.5" font-size="19.6" text-anchor="end" transform="rotate(-45 715.2571428571428 677.5)">131.1K</text>
+      <line x1="821.3" y1="651.5" x2="821.3" y2="659.0" stroke="#000000" stroke-width="1.55" />
+      <text x="817.8" y="677.5" font-size="19.6" text-anchor="end" transform="rotate(-45 817.8 677.5)">262.1K</text>
+      <line x1="159.97514893544172" y1="651.5" x2="159.97514893544172" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="202.53427993292087" y1="651.5" x2="202.53427993292087" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="235.54570657722783" y1="651.5" x2="235.54570657722783" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="262.51800607829887" y1="651.5" x2="262.51800607829887" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="285.32276036905637" y1="651.5" x2="285.32276036905637" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="305.07713707577796" y1="651.5" x2="305.07713707577796" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="322.50173222367687" y1="651.5" x2="322.50173222367687" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="338.08856372008495" y1="651.5" x2="338.08856372008495" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="440.6314208629421" y1="651.5" x2="440.6314208629421" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="500.6151470083201" y1="651.5" x2="500.6151470083201" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="543.1742780057992" y1="651.5" x2="543.1742780057992" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="576.1857046501062" y1="651.5" x2="576.1857046501062" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="603.1580041511772" y1="651.5" x2="603.1580041511772" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="625.9627584419347" y1="651.5" x2="625.9627584419347" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="645.7171351486564" y1="651.5" x2="645.7171351486564" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="663.1417302965552" y1="651.5" x2="663.1417302965552" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="678.7285617929633" y1="651.5" x2="678.7285617929633" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="781.2714189358205" y1="651.5" x2="781.2714189358205" y2="656.3" stroke="#000000" stroke-width="1" />
+      <line x1="96.0" y1="651.5" x2="103.5" y2="651.5" stroke="#000000" stroke-width="1.55" />
+      <text x="88.5" y="658.5" font-size="19.6" text-anchor="end">0</text>
+      <line x1="96.0" y1="542.9363636363636" x2="103.5" y2="542.9363636363636" stroke="#000000" stroke-width="1.55" />
+      <text x="88.5" y="549.9363636363636" font-size="19.6" text-anchor="end">20</text>
+      <line x1="96.0" y1="434.3727272727273" x2="103.5" y2="434.3727272727273" stroke="#000000" stroke-width="1.55" />
+      <text x="88.5" y="441.3727272727273" font-size="19.6" text-anchor="end">40</text>
+      <line x1="96.0" y1="325.8090909090909" x2="103.5" y2="325.8090909090909" stroke="#000000" stroke-width="1.55" />
+      <text x="88.5" y="332.8090909090909" font-size="19.6" text-anchor="end">60</text>
+      <line x1="96.0" y1="217.2454545454545" x2="103.5" y2="217.2454545454545" stroke="#000000" stroke-width="1.55" />
+      <text x="88.5" y="224.2454545454545" font-size="19.6" text-anchor="end">80</text>
+      <line x1="96.0" y1="108.68181818181813" x2="103.5" y2="108.68181818181813" stroke="#000000" stroke-width="1.55" />
+      <text x="88.5" y="115.68181818181813" font-size="19.6" text-anchor="end">100</text>
+      <text x="462.4" y="42.3" font-size="27.6" text-anchor="middle">AIEs Expand the Extreme-Edge Scientific NN Frontiers</text>
+      <text x="462.4" y="752.9" font-size="23.5" text-anchor="middle">Total MACs in NN (log scale)</text>
+      <text x="37.8" y="352.95" font-size="23.5" text-anchor="middle" transform="rotate(-90 37.8 352.95)">Inferences per second (MHz)</text>
+    </g>
+    <g id="feasibility-legend">
+      <rect x="450" y="64" width="361.4" height="65.3" fill="#ffffff" rx="4" fill-opacity="0.8" stroke="#cccccc" stroke-width="1.5" />
+      <rect x="458.1" y="73.4" width="39.5" height="14.3" fill="#fee2e2" />
+      <text x="513.4" y="87.60000000000001" font-size="19.6" text-anchor="start">AIE Feasible Implementations</text>
+      <rect x="458.1" y="103.2" width="39.5" height="14.3" fill="#dbeafe" />
+      <text x="513.4" y="117.4" font-size="19.6" text-anchor="start">PL Feasible Implementations</text>
+    </g>
+    <g id="workload-legend">
+      <rect x="113.2" y="457.6" width="258" height="184" fill="#ffffff" rx="4" fill-opacity="0.8" stroke="#cccccc" stroke-width="1.5" />
+      <text x="242.2" y="480.9" font-size="19.6" text-anchor="middle">Extreme Edge NNs</text>
+      <rect x="132.2" y="497.20000000000005" width="17.6" height="16.8" fill="none" stroke="#fe7f0e" stroke-width="4.1" stroke-linejoin="round" />
+      <text x="175.1" y="510.6" font-size="19.6" text-anchor="start">Jet-Tagger</text>
+      <rect x="132.2" y="526.9000000000001" width="17.6" height="16.8" fill="none" stroke="#17becf" stroke-width="4.1" stroke-linejoin="round" />
+      <text x="175.1" y="540.3000000000001" font-size="19.6" text-anchor="start">τ Event Selection</text>
+      <rect x="132.2" y="556.6" width="17.6" height="16.8" fill="none" stroke="#2ca02c" stroke-width="4.1" stroke-linejoin="round" />
+      <text x="175.1" y="570.0" font-size="19.6" text-anchor="start">VAE at LHC (Large)</text>
+      <rect x="132.2" y="586.3000000000001" width="17.6" height="16.8" fill="none" stroke="#d62728" stroke-width="4.1" stroke-linejoin="round" />
+      <text x="175.1" y="599.7" font-size="19.6" text-anchor="start">QBit Readout</text>
+      <rect x="132.2" y="616.0" width="17.6" height="16.8" fill="none" stroke="#9467bd" stroke-width="4.1" stroke-linejoin="round" />
+      <text x="175.1" y="629.4" font-size="19.6" text-anchor="start">Deep Autoencoder</text>
+    </g>
+  </g>
+</svg>

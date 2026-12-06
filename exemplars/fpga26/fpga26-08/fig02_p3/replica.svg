@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1957" height="367" viewBox="0 0 1957 367">
+  <defs>
+    <marker id="arrowhead" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="10" refX="12" refY="5" orient="auto">
+      <path d="M0 0.4 L12 5 L0 9.6 Q2.4 5 0 0.4 Z" fill="#000000" />
+    </marker>
+  </defs>
+  <rect width="1957" height="367" fill="#ffffff" />
+  <g id="naive">
+    <g id="naive-connections">
+      <path d="M177.4 71 L265.0 71" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M269.3 83.5 L180.9 83.5" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M164.9 239.8 L265.0 239.8" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M269.3 252.25 L169.6 252.25" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M99.9 21.1 L144.20000000000002 58.7" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M50.0 154.8 L132.8 231" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+    </g>
+    <g id="naive-P">
+      <circle cx="159.9" cy="77.3" r="20" fill="#000000" />
+      <text x="159.9" y="84.85" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#ffffff">P</text>
+    </g>
+    <g id="naive-S">
+      <circle cx="147.4" cy="248.6" r="20" fill="#000000" />
+      <text x="147.4" y="256.15" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#ffffff">S</text>
+    </g>
+    <g id="naive-controller">
+      <rect x="269.3" y="45.4" width="112.5" height="238.7" rx="19" fill="#e6e6e6" stroke="#000000" stroke-width="1.2" />
+      <text x="324.8" y="159" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#000000">Memory</text>
+      <text x="324.8" y="184" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#000000">Controller</text>
+    </g>
+    <text x="17.74 27.85 44.04 53.97 61.93 85.52 101.72 112.02 127.93 143.10 151.06 167.25 185.32 203.39 217.16 234.48 250.67 264.91 282.79 290.37 298.33 322.77 336.53 353.85 372.01" y="339" font-family="Nimbus Roman" font-size="31.5" text-anchor="start" fill="#000000" transform="scale(1.06 1)" font-weight="bold">(a) Naive approach, wrong</text>
+  </g>
+  <g id="queued">
+    <g id="queued-connections">
+      <path d="M679.9 71 L710.6 71" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M713 83.5 L683.4 83.5" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M764.4 71 L791.7 71" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M794.2 83.5 L766.6 83.5" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M667.4 239.8 L710.6 239.8" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M713 252.25 L672.1 252.25" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M764.4 239.8 L791.7 239.8" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M794.2 252.25 L766.6 252.25" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M602.4 21.1 L646.6999999999999 58.7" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M552.5 154.8 L635.3 231" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+    </g>
+    <g id="load-store-queue">
+      <rect x="713" y="57.9" width="51.3" height="213.7" rx="6.6" fill="#44e6ca" stroke="#000000" stroke-width="1.2" />
+      <text x="738.6" y="170.1" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#000000">LSQ</text>
+    </g>
+    <g id="queued-P">
+      <circle cx="662.4" cy="77.3" r="20" fill="#000000" />
+      <text x="662.4" y="84.85" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#ffffff">P</text>
+    </g>
+    <g id="queued-S">
+      <circle cx="649.9" cy="248.6" r="20" fill="#000000" />
+      <text x="649.9" y="256.15" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#ffffff">S</text>
+    </g>
+    <g id="queued-controller">
+      <rect x="794.2" y="45.4" width="112.5" height="238.7" rx="19" fill="#e6e6e6" stroke="#000000" stroke-width="1.2" />
+      <text x="849.7" y="159" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#000000">Memory</text>
+      <text x="849.7" y="184" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#000000">Controller</text>
+    </g>
+    <text x="492.08 502.30 519.34 529.38 537.43 560.91 573.98 584.39 602.76 619.42 627.47 643.85 662.22 670.27 688.07 704.92 727.46 735.13 743.17 758.51 775.74 794.02 809.36 827.73 840.79 851.21 867.30" y="339" font-family="Nimbus Roman" font-size="31.5" text-anchor="start" fill="#000000" transform="scale(1.06 1)" font-weight="bold">(b) Using an LSQ, expensive</text>
+  </g>
+  <g id="sequential">
+    <g id="sequential-connections">
+      <path d="M1207.4 71 L1295.1000000000001 71" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1299.4 83.5 L1210.9 83.5" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1194.9 239.8 L1295.1000000000001 239.8" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1299.4 252.25 L1199.6000000000001 252.25" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1129.9 21.1 L1174.2 58.7" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+    </g>
+    <g id="completion-routing">
+      <path d="M1193.5 96 L1202 113.6" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1193.7 155.1 L1169.4 172.2" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1056.1 132.1 L1100.2 170" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1142.7 201.1 L1161.2 230.2" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <g id="fast-token-delivery">
+        <path d="M1174.5 120.9 C1180 115.4 1189 113.8 1197.5 118.5 C1208 107.5 1229.8 112.4 1229 128.1 C1245.2 131 1246.2 147.3 1233.8 153 Q1226 156.7 1217.2 153.4 C1205.2 162.2 1188.7 158 1180.6 147 C1154.6 154.2 1144.1 122 1174.5 120.9 Z" fill="#54ddff" stroke="black" stroke-width="2.4" />
+        <text x="1198.8" y="143" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#000000">FTD</text>
+      </g>
+      <g id="sequential-join">
+        <ellipse cx="1136.6" cy="182.5" rx="36" ry="19" fill="#be8dec" stroke="black" stroke-width="2.3" />
+        <text x="1136.6" y="188.0" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#000000">join</text>
+      </g>
+    </g>
+    <g id="sequential-P">
+      <circle cx="1189.9" cy="77.3" r="20" fill="#000000" />
+      <text x="1189.9" y="84.85" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#ffffff">P</text>
+    </g>
+    <g id="sequential-S">
+      <circle cx="1177.4" cy="248.6" r="20" fill="#000000" />
+      <text x="1177.4" y="256.15" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#ffffff">S</text>
+    </g>
+    <g id="sequential-controller">
+      <rect x="1299.4" y="45.4" width="112.5" height="238.7" rx="19" fill="#e6e6e6" stroke="#000000" stroke-width="1.2" />
+      <text x="1354.9" y="159" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#000000">Memory</text>
+      <text x="1354.9" y="184" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#000000">Controller</text>
+    </g>
+    <text x="991.13 1001.32 1015.67 1025.67 1033.69 1050.49 1065.78 1083.61 1101.82 1117.11 1135.42 1147.21 1157.59 1173.92 1184.11 1194.49 1209.21 1219.59 1237.90 1254.51 1262.15 1270.17 1283.19 1293.38 1310.84" y="339" font-family="Nimbus Roman" font-size="31.5" text-anchor="start" fill="#000000" transform="scale(1.06 1)" font-weight="bold">(c) Sequentializing, slow</text>
+  </g>
+  <g id="selective">
+    <g id="selective-connections">
+      <path d="M1731.3 71 L1818.9 71" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1823.2 83.5 L1734.8 83.5" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1718.8 239.8 L1818.9 239.8" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1823.2 252.25 L1723.5 252.25" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1653.8 21.1 L1700.2 60.9" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+    </g>
+    <g id="address-decision">
+      <path d="M1660.2 115.3 C1678 93 1723.5 97 1748 107.8 C1773.5 100.4 1806.4 110.5 1805.3 128.1 Q1808.7 148.3 1776.2 154.2 C1775.3 172 1721.9 178 1698.9 160.1 C1679.1 167.6 1656.4 163.4 1645 155.3 C1619.4 155.9 1594.4 143.3 1603.8 126.7 C1612 113.3 1640 109.2 1660.2 115.3 Z" fill="#f1f1a5" stroke="#b3b3b3" stroke-width="2.4" />
+      <path d="M1660.2 115.3 C1678 93 1723.5 97 1748 107.8 C1773.5 100.4 1806.4 110.5 1805.3 128.1 Q1808.7 148.3 1776.2 154.2 C1775.3 172 1721.9 178 1698.9 160.1 C1679.1 167.6 1656.4 163.4 1645 155.3 C1619.4 155.9 1594.4 143.3 1603.8 126.7 C1612 113.3 1640 109.2 1660.2 115.3 Z" transform="translate(1704 135) scale(.977 .945) translate(-1704 -135)" fill="none" stroke="#e3e396" stroke-width="2" />
+      <path d="M1560 108.5 L1638.7 182" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1573.5 120 C1587 110.5 1595.5 90 1603.2 89.7 Q1616 88.4 1625.8 119.6" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1667.4 32.1 Q1640.5 58.3 1638 119.6" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1724.3 92.3 C1743.8 100.3 1751.6 96.6 1746.1 119.6" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <circle cx="1573.5" cy="120" r="2.1" />
+      <circle cx="1667.4" cy="32.1" r="2.1" />
+      <rect x="1614.5" y="120.4" width="38.7" height="26.2" rx="1" fill="#e8e8d9" stroke="#000000" stroke-width="1.2" />
+      <rect x="1684.5" y="120.4" width="107.3" height="26.2" rx="1" fill="#e8e8d9" stroke="#000000" stroke-width="1.2" />
+      <text x="1633.8" y="141" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#000000">=?</text>
+      <text x="1738" y="139.2" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#000000">seq / skip</text>
+      <path d="M1653.2 133.5 L1679.4 133.5" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1741 147 Q1735.5 167.8 1706.3 179.7" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <path d="M1679.8 208.4 L1688.1 231.5" fill="none" stroke="#000000" stroke-width="0.96" marker-end="url(#arrowhead)" />
+      <g id="selective-join">
+        <ellipse cx="1673.8" cy="189.8" rx="36" ry="19" fill="#be8dec" stroke="black" stroke-width="2.3" />
+        <text x="1673.8" y="195.3" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#000000">join</text>
+      </g>
+    </g>
+    <g id="selective-P">
+      <circle cx="1713.8" cy="77.3" r="20" fill="#000000" />
+      <text x="1713.8" y="84.85" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#ffffff">P</text>
+    </g>
+    <g id="selective-S">
+      <circle cx="1701.3" cy="248.6" r="20" fill="#000000" />
+      <text x="1701.3" y="256.15" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#ffffff">S</text>
+    </g>
+    <g id="selective-controller">
+      <rect x="1823.2" y="45.4" width="112.5" height="238.7" rx="19" fill="#e6e6e6" stroke="#000000" stroke-width="1.2" />
+      <text x="1878.7" y="159" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#000000">Memory</text>
+      <text x="1878.7" y="184" font-family="DejaVu Sans" font-size="20" text-anchor="middle" fill="#000000">Controller</text>
+    </g>
+    <text x="1528.40 1538.51 1555.65 1565.57 1573.53 1597.41 1615.48 1629.25 1637.21 1653.41 1671.48 1689.55 1703.32 1720.64 1736.84 1751.08" y="339" font-family="Nimbus Roman" font-size="31.5" text-anchor="start" fill="#000000" transform="scale(1.06 1)" font-weight="bold">(d) Our approach</text>
+  </g>
+</svg>

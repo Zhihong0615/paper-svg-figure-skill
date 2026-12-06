@@ -1,0 +1,215 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1651" height="586" viewBox="0 0 1651 586">
+  <title>ARMOR model–hardware co-design framework</title>
+  <rect x="0" y="0" width="1651" height="586" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0" />
+  <g id="framework-panels">
+    <g id="user-panel">
+      <rect x="71" y="70.5" width="141.3" height="123.8" rx="0" fill="#ffffff" stroke="#032333" stroke-width="2.4" />
+    </g>
+    <g id="training-panel">
+      <rect x="70" y="280.4" width="210.8" height="171.9" rx="0" fill="#caedfb" stroke="#000000" stroke-width="1.55" />
+    </g>
+    <g id="compression-panel">
+      <rect x="328.3" y="74.4" width="329.5" height="377.9" rx="0" fill="#dbe9f6" stroke="#000000" stroke-width="1.55" />
+    </g>
+    <g id="performance-panel">
+      <rect x="738.5" y="74.4" width="208.4" height="278.2" rx="0" fill="#f2cfed" stroke="#000000" stroke-width="1.55" />
+    </g>
+    <g id="generation-panel">
+      <rect x="738.8" y="371.3" width="208.1" height="71.1" rx="0" fill="#e49edd" stroke="#000000" stroke-width="1.55" />
+    </g>
+    <g id="design-panel">
+      <rect x="1023.3" y="74.4" width="318.2" height="180.8" rx="0" fill="#fbe2d6" stroke="#000000" stroke-width="1.55" />
+    </g>
+    <g id="implementation-panel">
+      <rect x="1023.7" y="292.3" width="318.5" height="149.8" rx="0" fill="#f6c6ac" stroke="#000000" stroke-width="1.55" />
+    </g>
+    <g id="platform-panel">
+      <rect x="1380.3" y="73.6" width="249.7" height="367.7" rx="0" fill="#d8d8d8" stroke="#000000" stroke-width="1.55" />
+    </g>
+  </g>
+  <g id="framework-inputs">
+    <path d="M212.5,132.4 L338.6,132.4" fill="none" stroke="#156082" stroke-width="3.1" stroke-dasharray="12.2 9.15" />
+    <path d="M348,132.4 L338.6,137.2 L338.6,127.6Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <path d="M110.2,195 L110.2,268.1" fill="none" stroke="#156082" stroke-width="3.1" stroke-dasharray="12.2 9.15" />
+    <path d="M110.2,277.5 L105.4,268.1 L115,268.1Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <path d="M199.8,195 L199.8,268.1" fill="none" stroke="#156082" stroke-width="3.1" stroke-dasharray="12.2 9.15" />
+    <path d="M199.8,277.5 L195,268.1 L204.6,268.1Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <path d="M69.6,137.2 L22.3,137.2 L22.3,478.5 L302.8,478.5 L302.8,313 L363.6,313" fill="none" stroke="#156082" stroke-width="3.1" stroke-dasharray="12.2 9.15" />
+    <path d="M373,313 L363.6,317.8 L363.6,308.2Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <path d="M1505.1,73 L1505.1,45.8 L493,45.8 L493,65.4" fill="none" stroke="#156082" stroke-width="3.1" stroke-dasharray="12.2 9.15" />
+    <path d="M493,74.8 L488.2,65.4 L497.8,65.4Z" fill="#156082" stroke="none" stroke-width="1.5" />
+  </g>
+  <g id="workflow">
+    <path d="M239.1,280 L239.1,154.7 L334.6,154.7" fill="none" stroke="#156082" stroke-width="4.7" />
+    <path d="M348.4,154.7 L334.6,161.6 L334.6,147.8Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <path d="M637.6,134.3 L724.8,134.3" fill="none" stroke="#156082" stroke-width="4.7" />
+    <path d="M738.6,134.3 L724.8,141.2 L724.8,127.4Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <path d="M759,304.1 L698.1,304.1 L698.1,153.1 L651.5,153.1" fill="none" stroke="#156082" stroke-width="4.7" />
+    <path d="M637.7,153.1 L651.5,146.2 L651.5,160Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <path d="M1023,160.6 L961,160.6" fill="none" stroke="#156082" stroke-width="4.7" />
+    <path d="M947.2,160.6 L961,153.7 L961,167.5Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <path d="M493,261.3 L493,276.2" fill="none" stroke="#156082" stroke-width="4.7" />
+    <path d="M493,290 L486.1,276.2 L499.9,276.2Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <path d="M422.4,336.4 L422.4,349.4" fill="none" stroke="#156082" stroke-width="4.7" />
+    <path d="M422.4,363.2 L415.5,349.4 L429.3,349.4Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <path d="M502,399.8 L513.9,399.8" fill="none" stroke="#156082" stroke-width="4.7" />
+    <path d="M527.7,399.8 L513.9,406.7 L513.9,392.9Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <path d="M643,400.1 L723.5,400.1" fill="none" stroke="#156082" stroke-width="4.7" />
+    <path d="M737.3,400.1 L723.5,407 L723.5,393.2Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <path d="M947.5,400.1 L1009.9,400.1" fill="none" stroke="#156082" stroke-width="4.7" />
+    <path d="M1023.7,400.1 L1009.9,407 L1009.9,393.2Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <path d="M1182.4,255.6 L1182.4,278.5" fill="none" stroke="#156082" stroke-width="4.7" />
+    <path d="M1182.4,292.3 L1175.5,278.5 L1189.3,278.5Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <path d="M698 219.1H759" fill="none" stroke="#156082" stroke-width="4.7" />
+    <g transform="translate(493.3 172.4) rotate(90)">
+      <path d="M0,-6 L26,-6 L26,-12 L38,0 L26,12 L26,6 L0,6Z" fill="#79b56e" stroke="#3b7c23" stroke-width="2.2" />
+    </g>
+    <g transform="translate(1325.4 379.3) rotate(0)">
+      <path d="M0,-6 L41.7,-6 L41.7,-12 L53.7,0 L41.7,12 L41.7,6 L0,6Z" fill="#79b56e" stroke="#3b7c23" stroke-width="2.2" />
+    </g>
+  </g>
+  <g id="selected-model-details">
+    <path d="M340 476L531 425 M710 477L640 425" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3 1.4" />
+    <rect x="340" y="476" width="369.4" height="70.4" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1" stroke-dasharray="5 3" />
+  </g>
+  <g id="training-processes">
+    <rect x="89.8" y="363" width="170.9" height="74.2" rx="12" fill="#ffffff" stroke="#000000" stroke-width="1.55" />
+  </g>
+  <g id="compression-processes">
+    <rect x="347.9" y="115.8" width="289.7" height="55.1" rx="9.2" fill="#ffffff" stroke="#000000" stroke-width="1.55" />
+    <rect x="348.6" y="212.7" width="289.3" height="48.8" rx="8" fill="#fff2cc" stroke="#000000" stroke-width="1.55" />
+    <rect x="372.7" y="290.3" width="240.9" height="45.8" rx="7.5" fill="#ffffff" stroke="#000000" stroke-width="1.55" />
+    <rect x="342.8" y="363" width="158.7" height="68.4" rx="11.5" fill="#ffffff" stroke="#000000" stroke-width="1.55" />
+    <rect x="526.9" y="368.5" width="116" height="63" rx="10.5" fill="#fff2cc" stroke="#000000" stroke-width="1.55" />
+  </g>
+  <g id="performance-processes">
+    <rect x="758.6" y="185" width="166.4" height="68" rx="11.5" fill="#ffffff" stroke="#000000" stroke-width="1.55" />
+    <rect x="760" y="269.2" width="165" height="68" rx="11.6" fill="#ffffff" stroke="#000000" stroke-width="1.55" />
+  </g>
+  <g id="design-processes">
+    <rect x="1041.5" y="120.8" width="281.4" height="59.3" rx="10" fill="#ffffff" stroke="#000000" stroke-width="1.55" />
+    <rect x="1040.5" y="193.5" width="284.8" height="49" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.55" />
+  </g>
+  <g id="implementation-processes">
+    <rect x="1041.3" y="338.6" width="283.7" height="81.1" rx="14" fill="#ffffff" stroke="#000000" stroke-width="1.55" />
+  </g>
+  <g id="developer-icon">
+    <path d="M144 134V101C144 89 152 79 163 79Q168 78 170 82Q172 78 177 84Q185 91 185 100V134" fill="none" stroke="#000000" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M153 100H177Q180 100 180 103V111Q180 125 165 127Q149 126 149 112V104Q149 100 153 100Z" fill="none" stroke="#000000" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M155 124V130Q152 132 145 134Q132 138 130 145L127.5 166Q127 171 137.5 175 M175 124V130Q178 132 186 135Q198 140 199 146L202 166Q202 171 192 175" fill="none" stroke="#000000" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M151 132Q164 139 179 132" fill="none" stroke="#000000" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M139 179V150Q139 146 143 146H186Q190 146 190 150V179H198Q198 184 194 184H135Q131 184 131 179Z" fill="none" stroke="#000000" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M157 158L151.5 164L157 169 M168 158L162 170 M172 158L177 164L172 169" fill="none" stroke="#000000" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="fpga-platform">
+    <path d="M1407.6 136v8 M1407.6 209.1v8" fill="none" stroke="#000000" stroke-width="3.5" />
+    <path d="M1421.6999999999998 136v8 M1421.6999999999998 209.1v8" fill="none" stroke="#000000" stroke-width="3.5" />
+    <path d="M1435.8 136v8 M1435.8 209.1v8" fill="none" stroke="#000000" stroke-width="3.5" />
+    <path d="M1449.8999999999999 136v8 M1449.8999999999999 209.1v8" fill="none" stroke="#000000" stroke-width="3.5" />
+    <path d="M1464.0 136v8 M1464.0 209.1v8" fill="none" stroke="#000000" stroke-width="3.5" />
+    <path d="M1388.6 153.5h10 M1473.5 153.5h10" fill="none" stroke="#000000" stroke-width="3.6" />
+    <path d="M1388.6 168.9h10 M1473.5 168.9h10" fill="none" stroke="#000000" stroke-width="3.6" />
+    <path d="M1388.6 184.3h10 M1473.5 184.3h10" fill="none" stroke="#000000" stroke-width="3.6" />
+    <path d="M1388.6 199.7h10 M1473.5 199.7h10" fill="none" stroke="#000000" stroke-width="3.6" />
+    <rect x="1398.6" y="144" width="74.9" height="65.1" rx="0" fill="#a5a5a5" stroke="#032333" stroke-width="3.6" />
+    <path d="M1548.0 136.9v8 M1548.0 208.2v8" fill="none" stroke="#000000" stroke-width="3.5" />
+    <path d="M1562.1 136.9v8 M1562.1 208.2v8" fill="none" stroke="#000000" stroke-width="3.5" />
+    <path d="M1576.2 136.9v8 M1576.2 208.2v8" fill="none" stroke="#000000" stroke-width="3.5" />
+    <path d="M1590.3 136.9v8 M1590.3 208.2v8" fill="none" stroke="#000000" stroke-width="3.5" />
+    <path d="M1604.4 136.9v8 M1604.4 208.2v8" fill="none" stroke="#000000" stroke-width="3.5" />
+    <path d="M1529 154.4h10 M1612.1 154.4h10" fill="none" stroke="#000000" stroke-width="3.6" />
+    <path d="M1529 169.8h10 M1612.1 169.8h10" fill="none" stroke="#000000" stroke-width="3.6" />
+    <path d="M1529 185.20000000000002h10 M1612.1 185.20000000000002h10" fill="none" stroke="#000000" stroke-width="3.6" />
+    <path d="M1529 200.60000000000002h10 M1612.1 200.60000000000002h10" fill="none" stroke="#000000" stroke-width="3.6" />
+    <rect x="1539" y="144.9" width="73.1" height="63.3" rx="0" fill="#a5a5a5" stroke="#032333" stroke-width="3.6" />
+    <path d="M-19 0L-5 -12V-6H5V-12L19 0L5 12V6H-5V12Z" fill="#ffffff" stroke="#032333" stroke-width="2.4" transform="translate(1505.8 177.8)" />
+    <path d="M1506.1 217L1518.8 230.8H1512.5V250.4H1518.8L1506.1 264.1L1493.4 250.4H1499.7V230.8H1493.4Z" fill="#ffffff" stroke="#032333" stroke-width="2.3" />
+    <rect x="1408.8" y="283.1" width="192.3" height="138" rx="0" fill="#a5a5a5" stroke="#000000" stroke-width="1.55" />
+    <rect x="1421.4" y="321.3" width="169.9" height="39.1" rx="6.7" fill="#fbe2d6" stroke="#000000" stroke-width="1.55" />
+    <rect x="1421.4" y="370.5" width="169.9" height="40.8" rx="6.7" fill="#fbe2d6" stroke="#000000" stroke-width="1.55" />
+  </g>
+  <g id="legend-symbols">
+    <rect x="1023.3" y="466.1" width="593.1" height="98.6" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.55" stroke-dasharray="6.3 4.4" />
+    <path d="M1058.2,484.6 L1103.9,484.6" fill="none" stroke="#156082" stroke-width="3.1" stroke-dasharray="12.2 9.15" />
+    <path d="M1113.3,484.6 L1103.9,489.4 L1103.9,479.8Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <path d="M1058.2,514.1 L1099.5,514.1" fill="none" stroke="#156082" stroke-width="4.7" />
+    <path d="M1113.3,514.1 L1099.5,521 L1099.5,507.2Z" fill="#156082" stroke="none" stroke-width="1.5" />
+    <g transform="translate(1058.9 542.6) rotate(0)">
+      <path d="M0,-6 L42.8,-6 L42.8,-12 L54.8,0 L42.8,12 L42.8,6 L0,6Z" fill="#79b56e" stroke="#3b7c23" stroke-width="2.2" />
+    </g>
+    <rect x="1347.4" y="482.1" width="78.4" height="26.8" rx="4.5" fill="#ffffff" stroke="#000000" stroke-width="1.55" />
+    <rect x="1347.4" y="523.1" width="78.4" height="26.8" rx="4.5" fill="#fff2cc" stroke="#000000" stroke-width="1.55" />
+  </g>
+  <g id="user-labels">
+    <text x="0 15.47 25.95 37.93" y="0" font-family="Lato" font-size="21.49" font-weight="700" transform="translate(80 99.82) scale(1.00176 1)">User</text>
+    <text x="0 13.43 24.28 30.48 35.13 51.15 55.8 63.55 73.88 80.08 84.73 95.58" y="0" font-family="DejaVu Sans" font-size="16.91" font-weight="400" transform="translate(219 94.99) scale(0.96778 1)">Optimization</text>
+    <text x="0 10.13 20.76 25.31 35.44 44.55 50.12 54.68 63.79" y="0" font-family="DejaVu Sans" font-size="16.61" font-weight="400" transform="translate(234 118.83) scale(0.98759 1)">objective</text>
+    <text x="0 13.78 22.79 30.21 40.27 48.22 58.29" y="0" font-family="Lato" font-size="17.4" font-weight="400" transform="translate(40.5 221.86) scale(0.94352 1)">Dataset</text>
+    <text x="0 16.62 26.88 36.66 46.43" y="0" font-family="Lato" font-size="17.38" font-weight="400" transform="translate(141.5 220.86) scale(1.02298 1)">Model</text>
+    <text x="0 7.44 17.19 26.02 34.39" y="0" font-family="Lato" font-size="17.5" font-weight="400" transform="translate(141 245.02) scale(1.07595 1)">spec.</text>
+  </g>
+  <g id="training-labels">
+    <text x="0 12.52 26 38.52 51.04 60.19 71.15 73.68 94.39 107.39 119.43 131.95" y="0" font-family="Lato" font-size="21.16" font-weight="700" transform="translate(103 314.82) scale(1.0383 1)">Robust Model</text>
+    <text x="0 11.58 19.78 31.35 36.66 49.69 55.47 67.53" y="0" font-family="Lato" font-size="22.5" font-weight="700" transform="translate(132.5 345.14) scale(1.03653 1)">Training</text>
+    <text x="0 14.21 26.46 37.24 49.49 57.33 66.64 77.91 86.24 92.12 102.9" y="0" font-family="Lato" font-size="21.39" font-weight="400" transform="translate(120 393.82) scale(1.02044 1)">Adversarial</text>
+    <text x="0 11.41 19.84 30.76 36.21 48.61 54.07 66.97" y="0" font-family="Lato" font-size="21.88" font-weight="400" transform="translate(135.5 423.0) scale(1.00796 1)">Training</text>
+  </g>
+  <g id="compression-labels">
+    <text x="0 13.09 26.19 39.28 51.85 61.28 69.66 82.23 94.27 104.22 113.13 120.46 135.65 153.98 164.98 173.88 187.88 190.64 203.74 216.83 236.21 248.78 257.16 269.2 278.63 288.58 294.34 307.44" y="0" font-family="Lato" font-size="21.67" font-weight="700" transform="translate(339.5 102.55) scale(0.95467 1)">Robustness-Aware Compression</text>
+    <text x="0 12.35 21.1 29.85 42.71 53.01 62.27 74.62 83.37 96.24 111.93 115.28 136.38 149.76 163.65 175.49 183.78 186.81 200.19 209.45 221.81 235.19 240.33 253.71" y="0" font-family="Lato" font-size="22.6" font-weight="400" transform="translate(363.5 152.04) scale(0.97157 1)">Structured Model Pruning</text>
+    <text x="0 13.21 24.96 36.71 49.43 54.81 68.03 78.8 86.14 101.08 103.76 116.48 124.8 137.04 149.27 161.02 176.3 179.13 200.17 212.41 225.13 236.88 242.26" y="0" font-family="Lato" font-size="21.39" font-weight="400" transform="translate(364.5 244.82) scale(1.02162 1)">Candidate Pruned Models</text>
+    <text x="0 19.97 32.63 44.8 56.97 64.82 67.2 78.4 90.58 95.93 107.62 117.85 125.64 130.99 143.65" y="0" font-family="Lato" font-size="21.39" font-weight="400" transform="translate(413.5 321.82) scale(1.02677 1)">Model Selection</text>
+    <text x="0 20.3 32.86 44.94 57.02" y="0" font-family="Lato" font-size="21.39" font-weight="400" transform="translate(390 390.82) scale(1.03472 1)">Model</text>
+    <text x="0 16.45 28.2 39.47 50.75 58.74 63.91 72.84 83.18 90.7 96.34 108.55" y="0" font-family="Lato" font-size="20.53" font-weight="400" transform="translate(358 419.1) scale(1.06399 1)">Quantization</text>
+    <text x="0 12.13 24.77 30.34 42.47 53.09 60.67 73.31" y="0" font-family="DejaVu Sans" font-size="20.48" font-weight="400" transform="translate(541.5 393.82) scale(0.98895 1)">Selected</text>
+    <text x="0 18.42 30.4 42.37 53.43" y="0" font-family="Liberation Sans" font-size="21.39" font-weight="400" transform="translate(553.5 422.82) scale(1.08561 1)">Model</text>
+  </g>
+  <g id="performance-labels">
+    <text x="0 17.12 30.33 39.14 54.79 73.87 87.08 95.89" y="0" font-family="Liberation Sans" font-size="23.8" font-weight="700" transform="translate(786.5 104.8) scale(1.02203 1)">Hardware</text>
+    <text x="0 14.39 28.27 37.2 46.13 61.01 70.44 92.26 105.66 120.04 131.45" y="0" font-family="Lato" font-size="24.32" font-weight="700" transform="translate(769.5 137.79) scale(1.00799 1)">Performance</text>
+    <text x="0 23.25 37.01 51.25 64.53" y="0" font-family="Lato" font-size="24.81" font-weight="700" transform="translate(805 170.8) scale(1.0537 1)">Model</text>
+    <text x="0 11.35 22.7 30.95 43.85 56.23 67.06" y="0" font-family="Lato" font-size="22.3" font-weight="400" transform="translate(804 213.2) scale(0.9693 1)">Latency</text>
+    <text x="0 11.85 20.73 28.63 35.54 53.8 64.66 73.05 78.98 91.81" y="0" font-family="Lato" font-size="21.51" font-weight="400" transform="translate(789.5 241.82) scale(1.01297 1)">Estimation</text>
+    <text x="0 13.04 25.09 35.12 48.17 60.71 68.74 79.27" y="0" font-family="Lato" font-size="21.74" font-weight="400" transform="translate(797 296.82) scale(0.99657 1)">Resource</text>
+    <text x="0 10.64 19.44 26.84 32.39 49.98 60.62 68.49 73.58 85.61" y="0" font-family="Lato" font-size="21.51" font-weight="400" transform="translate(790 325.82) scale(1.0805 1)">Estimation</text>
+    <text x="0 10.39 20.24 31.17 42.66" y="0" font-family="Lato" font-size="20.8" font-weight="400" transform="translate(675 99.6) scale(0.91421 1)">Layer</text>
+    <text x="0 9.74 21.63 32.99 44.89 56.25" y="0" font-family="Lato" font-size="20.62" font-weight="400" transform="translate(668 125.63) scale(0.92448 1)">shapes</text>
+    <text x="0 11.61 22.21 28.77 33.82 44.92 56.03" y="0" font-family="Lato" font-size="19.51" font-weight="400" transform="translate(953 144.84) scale(0.99062 1)">defines</text>
+  </g>
+  <g id="generation-labels">
+    <text x="0 15.57 28.03 35.81 49.31 68.51 79.41 87.71 99.65 115.01 116.78 132.35 144.29 154.15 159.86 171.79" y="0" font-family="Lato" font-size="21.38" font-weight="700" transform="translate(755 402.34) scale(0.96337 1)">Automated Design</text>
+    <text x="0 15.11 27.2 39.29 50.87 58.93 69.5 77.56 83.61 96.2 110 113.32 123.4 129.44 142.03" y="0" font-family="Lato" font-size="20.68" font-weight="700" transform="translate(765 429.84) scale(0.99274 1)">Generation Flow</text>
+  </g>
+  <g id="design-labels">
+    <text x="0 16.96 29.29 37.51 51.9 70.4 82.22 91.47 105.52 107.91 125.38 137.2 147.48 153.13 165.46" y="0" font-family="Lato" font-size="22.5" font-weight="700" transform="translate(1095 108.14) scale(0.97304 1)">Hardware Design</text>
+    <text x="0 11.83 24.68 30.34 36 46.79 55.54 67.88 74.05 86.9 99.25 104.9 111.07 123.93 136.78 153.05 154.78 167.12 175.87 184.61 197.46 209.29 228.83 234.49 247.86" y="0" font-family="Lato" font-size="22.6" font-weight="400" transform="translate(1056 144.04) scale(0.97233 1)">Fully-pipelined Streaming</text>
+    <text x="0 14.57 22.11 33.17 45.73 51.76 59.3 71.36 81.92 89.96 103.02 111.57" y="0" font-family="DejaVu Sans" font-size="20.48" font-weight="400" transform="translate(1120.5 172.82) scale(0.99491 1)">Architecture</text>
+    <text x="0 15.47 27.84 36.1 50.02 67.03 79.41 87.66 103.39 106.22 122.72 136.65 143.86 150.05 169.65 175.32 185.63 197.49 205.74 211.41 224.82" y="0" font-family="DejaVu Sans" font-size="21.04" font-weight="400" transform="translate(1067.5 226.26) scale(0.96966 1)">Hardware Optimization</text>
+  </g>
+  <g id="implementation-labels">
+    <text x="0 16.08 28.53 37.35 51.88 70.03 82.48 91.3 106.95 109.46 116.2 136.96 150.44 156.67 169.12 190.39 202.32 216.85 225.15 237.6 245.9 252.12 265.61" y="0" font-family="Liberation Sans" font-size="22.81" font-weight="700" transform="translate(1047 326.36) scale(0.96382 1)">Hardware Implementation</text>
+    <text x="0 12.65 24.3 32.9 44.54 64.28 76.94 84.53 96.68 105.28 109.84 119.96 132.62 148.07 150.84 166.02 171.59 183.74 196.39 203.98 209.05 221.7 232.33 245.49" y="0" font-family="DejaVu Sans" font-size="20.76" font-weight="400" transform="translate(1059 373.04) scale(0.98782 1)">Parameterized High-level</text>
+    <text x="0 11.63 23.77 35.41 44.51 57.16 69.3 78.91 84.47 97.36 100.15 106.73 122.92 132.53 145.68 154.88 157.31 167.43 180.08 199.8 212.45 218.52 229.65 237.74" y="0" font-family="Lato" font-size="22.16" font-weight="400" transform="translate(1059 402.22) scale(0.98847 1)">Synthesis (HLS) Template</text>
+  </g>
+  <g id="platform-labels">
+    <text x="0 10.56 21.12 34.7 50.13 51.79 68.89 80.46 86.49 97.05 108.12 118.68 125.21" y="0" font-family="DejaVu Sans" font-size="17.92" font-weight="400" transform="translate(931.5 34.84) scale(0.99431 1)">FPGA metadata</text>
+    <text x="0 15.59 27.28 35.56 49.2 66.24 77.45 85.73 100.91 103.26 115.93 121.28 133.46 141.25 148.56 161.71 169.99" y="0" font-family="Liberation Sans" font-size="21.52" font-weight="700" transform="translate(1411 106.81) scale(1.02652 1)">Hardware Platform</text>
+    <text x="0 10.98 23.6 37.87" y="0" font-family="Lato" font-size="19.2" font-weight="400" transform="translate(1413 183.83) scale(0.91091 1)">FPGA</text>
+    <text x="0 13.96 24.82 34.13" y="0" font-family="DejaVu Sans" font-size="18.04" font-weight="400" transform="translate(1555.5 183.84) scale(0.96703 1)">Host</text>
+    <text x="0 11.37 21.8 29.39 41.23 48.82 61.14 71.57 79.96 82.47 102.85 114.7 132.71 145.03 152.61" y="0" font-family="Lato" font-size="22.09" font-weight="400" transform="translate(1418.5 309.07) scale(1.05495 1)">External Memory</text>
+    <text x="0 10.34 23.26 37.96 40.32 47.04 64.1 74.43 84.77 95.63" y="0" font-family="Lato" font-size="19.75" font-weight="400" transform="translate(1455.5 348.23) scale(0.96729 1)">SAR Images</text>
+    <text x="0 19.56 31.72 43.35 54.46 61.84 63.97 84.06 95.7 100.45 111.56 123.19 130.59" y="0" font-family="Lato" font-size="20.34" font-weight="400" transform="translate(1440.5 398.43) scale(0.94571 1)">Model Weights</text>
+  </g>
+  <g id="annotation-labels">
+    <text x="0 21.03 33.25 45.97 58.2 66.07 68.47 77.76 86.07 94.38 106.61 116.88 124.7 136.93 145.24 157.47 165.84 168.72 178.5 189.26 200.02 212.24 222.97 225.93 238.65 244.03 263.1 274.35 287.06 296.84 302.22 314.45 326.68 336.46" y="0" font-family="Lato" font-size="22.91" font-weight="400" transform="translate(350.5 505.26) scale(1.02242 1)">Model structure, Layer dimensions,</text>
+    <text x="0 21.69 34.6 47.51 60.42 68.5 71.78 89.85 102.25 107.93 120.32 132.72 140.98 151.31 159.44 163.18 176.09 184.87 197.27 208.11 213.79 223.6 229.28 242.71 255.62 265.95 273.51 277.31" y="0" font-family="Lato" font-size="22.6" font-weight="400" transform="translate(351.5 534.04) scale(0.96823 1)">Model weights, Precisions, …</text>
+  </g>
+  <g id="legend-labels">
+    <text x="0 10.79 18.34 30.2 48 59.32 75.5 87.91 96 108.49 111.1 116.49 128.9 140.76 152.62 160.71" y="0" font-family="Lato" font-size="20.62" font-weight="400" transform="translate(1135 492.63) scale(0.92711 1)">Framework inputs</text>
+    <text x="0 5.58 16.73 23.83 34.48 42.08 53.75 63.89 71.48 74.03 89.24 100.39 108 118.14 124.73 129.8 140.96" y="0" font-family="Lato" font-size="19.51" font-weight="400" transform="translate(1135 520.84) scale(0.98613 1)">Internal workflow</text>
+    <text x="0 10.66 17.26 28.43 45.18 55.84 71.07 82.75 89.86 102.45 104.58 116.25 127.42 135.04 146.2 157.37 164.99" y="0" font-family="Lato" font-size="19.47" font-weight="400" transform="translate(1136 550.82) scale(0.98492 1)">Framework outputs</text>
+    <text x="0 11.44 21.8 31.06 38.69 50.68 70.85 73.57 86.1 93.73 106.26 116.07 127.51 136.78" y="0" font-family="Lato" font-size="20.93" font-weight="400" transform="translate(1440.5 502.43) scale(0.91755 1)">System process</text>
+    <text x="0 15.4 28.05 35.76 41.26 59.96 64.91 74.26 86.36 100.98 102.87 122.67 134.77 146.87 158.98 164.48" y="0" font-family="DejaVu Sans" font-size="19.78" font-weight="400" transform="translate(1442 545.63) scale(0.90894 1)">Optimized models</text>
+  </g>
+</svg>

@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="809" height="350" viewBox="0 0 809 350" font-family="Liberation Sans" font-size="23.2">
+  <title>Peak Agilex-5 throughput by MXFP format</title>
+  <rect x="0" y="0" width="809" height="350" fill="#ffffff" />
+  <g id="horizontal-grid">
+    <line x1="88.56" y1="252.46" x2="788.42" y2="252.46" stroke="#cccccc" stroke-width="1.13" stroke-dasharray="3.5 3.5" />
+    <line x1="88.56" y1="210.5" x2="788.42" y2="210.5" stroke="#cccccc" stroke-width="1.13" stroke-dasharray="3.5 3.5" />
+    <line x1="88.56" y1="168.54" x2="788.42" y2="168.54" stroke="#cccccc" stroke-width="1.13" stroke-dasharray="3.5 3.5" />
+    <line x1="88.56" y1="126.58" x2="788.42" y2="126.58" stroke="#cccccc" stroke-width="1.13" stroke-dasharray="3.5 3.5" />
+    <line x1="88.56" y1="84.62" x2="788.42" y2="84.62" stroke="#cccccc" stroke-width="1.13" stroke-dasharray="3.5 3.5" />
+    <line x1="88.56" y1="42.66" x2="788.42" y2="42.66" stroke="#cccccc" stroke-width="1.13" stroke-dasharray="3.5 3.5" />
+  </g>
+  <g id="performance-bars">
+    <g id="E5M2">
+      <rect x="96.1466" y="290.91634" width="25.15176" height="3.50366" fill="#ffe2ff" id="E5M2-baseline" stroke="#000000" stroke-width="1.18" />
+      <rect x="121.29836" y="259.4883" width="25.15176" height="34.9317" fill="#e66a86" id="E5M2-optimized" stroke="#000000" stroke-width="1.18" />
+      <rect x="146.45012" y="249.6277" width="25.15176" height="44.7923" fill="#16627d" id="E5M2-packed" stroke="#000000" stroke-width="1.18" />
+      <rect x="171.60188" y="261.901" width="25.15176" height="32.519" fill="#d9cfbd" id="E5M2-vector" stroke="#000000" stroke-width="1.18" />
+    </g>
+    <g id="E4M3">
+      <rect x="235.8786" y="289.3848" width="25.15176" height="5.0352" fill="#ffe2ff" id="E4M3-baseline" stroke="#000000" stroke-width="1.18" />
+      <rect x="261.03036" y="245.57856" width="25.15176" height="48.84144" fill="#e66a86" id="E4M3-optimized" stroke="#000000" stroke-width="1.18" />
+      <rect x="286.18212" y="223.8223" width="25.15176" height="70.5977" fill="#16627d" id="E4M3-packed" stroke="#000000" stroke-width="1.18" />
+      <rect x="311.33388" y="262.3206" width="25.15176" height="32.0994" fill="#d9cfbd" id="E4M3-vector" stroke="#000000" stroke-width="1.18" />
+    </g>
+    <g id="E3M2">
+      <rect x="375.6106" y="282.58728" width="25.15176" height="11.83272" fill="#ffe2ff" id="E3M2-baseline" stroke="#000000" stroke-width="1.18" />
+      <rect x="400.76236" y="186.77162" width="25.15176" height="107.64838" fill="#e66a86" id="E3M2-optimized" stroke="#000000" stroke-width="1.18" />
+      <rect x="425.91412" y="157.3157" width="25.15176" height="137.1043" fill="#16627d" id="E3M2-packed" stroke="#000000" stroke-width="1.18" />
+      <rect x="451.06588" y="262.1108" width="25.15176" height="32.3092" fill="#d9cfbd" id="E3M2-vector" stroke="#000000" stroke-width="1.18" />
+    </g>
+    <g id="E2M3">
+      <rect x="515.3426" y="279.734" width="25.15176" height="14.686" fill="#ffe2ff" id="E2M3-baseline" stroke="#000000" stroke-width="1.18" />
+      <rect x="540.49436" y="170.4282" width="25.15176" height="123.9918" fill="#e66a86" id="E2M3-optimized" stroke="#000000" stroke-width="1.18" />
+      <rect x="565.64612" y="175.37948" width="25.15176" height="119.04052" fill="#16627d" id="E2M3-packed" stroke="#000000" stroke-width="1.18" />
+      <rect x="590.79788" y="262.88706" width="25.15176" height="31.53294" fill="#d9cfbd" id="E2M3-vector" stroke="#000000" stroke-width="1.18" />
+      <rect x="615.94964" y="35.2121" width="25.15176" height="259.2079" fill="#cc94e3" id="E2M3-tensor" stroke="#000000" stroke-width="1.18" />
+    </g>
+    <g id="E2M1">
+      <rect x="655.0746" y="260.7471" width="25.15176" height="33.6729" fill="#ffe2ff" id="E2M1-baseline" stroke="#000000" stroke-width="1.18" />
+      <rect x="680.22636" y="54.199" width="25.15176" height="240.221" fill="#e66a86" id="E2M1-optimized" stroke="#000000" stroke-width="1.18" />
+      <rect x="705.37812" y="36.2611" width="25.15176" height="258.1589" fill="#16627d" id="E2M1-packed" stroke="#000000" stroke-width="1.18" />
+      <rect x="730.52988" y="261.901" width="25.15176" height="32.519" fill="#d9cfbd" id="E2M1-vector" stroke="#000000" stroke-width="1.18" />
+      <rect x="755.68164" y="35.2121" width="25.15176" height="259.2079" fill="#cc94e3" id="E2M1-tensor" stroke="#000000" stroke-width="1.18" />
+    </g>
+  </g>
+  <g id="axes">
+    <rect x="88.56" y="20.96" width="699.86" height="273.69" fill="none" stroke="#000000" stroke-width="1.18" />
+    <line x1="82.16" y1="294.42" x2="88.56" y2="294.42" stroke="#000000" stroke-width="0.75" />
+    <text x="77.36" y="302.62" text-anchor="end">0</text>
+    <line x1="82.16" y1="252.46" x2="88.56" y2="252.46" stroke="#000000" stroke-width="0.75" />
+    <text x="77.36" y="260.66" text-anchor="end">2</text>
+    <line x1="82.16" y1="210.5" x2="88.56" y2="210.5" stroke="#000000" stroke-width="0.75" />
+    <text x="77.36" y="218.7" text-anchor="end">4</text>
+    <line x1="82.16" y1="168.54" x2="88.56" y2="168.54" stroke="#000000" stroke-width="0.75" />
+    <text x="77.36" y="176.74" text-anchor="end">6</text>
+    <line x1="82.16" y1="126.58" x2="88.56" y2="126.58" stroke="#000000" stroke-width="0.75" />
+    <text x="77.36" y="134.78" text-anchor="end">8</text>
+    <line x1="82.16" y1="84.62" x2="88.56" y2="84.62" stroke="#000000" stroke-width="0.75" />
+    <text x="77.36" y="92.82" text-anchor="end">10</text>
+    <line x1="82.16" y1="42.66" x2="88.56" y2="42.66" stroke="#000000" stroke-width="0.75" />
+    <text x="77.36" y="50.86" text-anchor="end">12</text>
+    <line x1="159.026" y1="294.42" x2="159.026" y2="300.92" stroke="#000000" stroke-width="0.85" />
+    <text x="159.026" y="329.07" text-anchor="middle">E5M2</text>
+    <line x1="298.758" y1="294.42" x2="298.758" y2="300.92" stroke="#000000" stroke-width="0.85" />
+    <text x="298.758" y="329.07" text-anchor="middle">E4M3</text>
+    <line x1="438.49" y1="294.42" x2="438.49" y2="300.92" stroke="#000000" stroke-width="0.85" />
+    <text x="438.49" y="329.07" text-anchor="middle">E3M2</text>
+    <line x1="578.222" y1="294.42" x2="578.222" y2="300.92" stroke="#000000" stroke-width="0.85" />
+    <text x="578.222" y="329.07" text-anchor="middle">E2M3</text>
+    <line x1="717.954" y1="294.42" x2="717.954" y2="300.92" stroke="#000000" stroke-width="0.85" />
+    <text x="717.954" y="329.07" text-anchor="middle">E2M1</text>
+    <text x="0" y="0" text-anchor="middle" transform="translate(40.15 157.9) rotate(-90)" font-size="27.8">TFLOPS</text>
+  </g>
+  <g id="legend">
+    <rect x="96.45" y="24.45" width="443" height="114.35" fill="#ffffff" stroke="#cccccc" stroke-width="0.7" />
+    <g id="legend-baseline">
+      <rect x="112.35" y="41.16" width="13.9" height="13.9" fill="#ffe2ff" stroke="#000000" stroke-width="1.18" />
+      <text x="142.7" y="57.11" text-anchor="start">Baseline SL</text>
+    </g>
+    <g id="legend-optimized">
+      <rect x="112.35" y="74.94" width="13.9" height="13.9" fill="#e66a86" stroke="#000000" stroke-width="1.18" />
+      <text x="142.7" y="90.89" text-anchor="start">Optimized SL</text>
+    </g>
+    <g id="legend-packed">
+      <rect x="112.35" y="108.72" width="13.9" height="13.9" fill="#16627d" stroke="#000000" stroke-width="1.18" />
+      <text x="142.7" y="124.67" text-anchor="start">Packed DSPs</text>
+    </g>
+    <g id="legend-vector">
+      <rect x="308.52" y="41.16" width="13.9" height="13.9" fill="#d9cfbd" stroke="#000000" stroke-width="1.18" />
+      <text x="338.87" y="57.11" text-anchor="start">FP16 Vector Mode</text>
+    </g>
+    <g id="legend-tensor">
+      <rect x="308.52" y="74.94" width="13.9" height="13.9" fill="#cc94e3" stroke="#000000" stroke-width="1.18" />
+      <text x="338.87" y="90.89" text-anchor="start">Tensor Mode</text>
+    </g>
+  </g>
+</svg>

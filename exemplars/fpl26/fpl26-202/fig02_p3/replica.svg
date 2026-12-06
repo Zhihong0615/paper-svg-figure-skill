@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="951" height="687" viewBox="0 0 951 687" font-family="DejaVu Sans">
+  <title>Scaling Comparison of hls4ml and AIE on Synthetic workloads</title>
+  <rect x="0" y="0" width="951" height="687" fill="#ffffff" />
+  <defs>
+    <filter id="print-softening" filterUnits="userSpaceOnUse" x="0" y="0" width="951" height="687" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation=".65" />
+    </filter>
+  </defs>
+  <g id="chart" filter="url(#print-softening)">
+    <g id="resource-regimes">
+      <rect x="95.3" y="51.9" width="323.7277777777777" height="479.9" fill="#dff0d8" />
+      <rect x="419.0277777777777" y="51.9" width="370.48888888888894" height="479.9" fill="#fdebd0" />
+      <rect x="789.5166666666667" y="51.9" width="139.38333333333333" height="479.9" fill="#f8d7da" />
+    </g>
+    <g id="grid">
+      <line x1="95.3" y1="531.8" x2="928.9" y2="531.8" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="475.1612063158219" x2="928.9" y2="475.1612063158219" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="442.02963592449544" x2="928.9" y2="442.02963592449544" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="418.5224126316438" x2="928.9" y2="418.5224126316438" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="400.288793684178" x2="928.9" y2="400.288793684178" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="385.3908422403174" x2="928.9" y2="385.3908422403174" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="372.79480377131756" x2="928.9" y2="372.79480377131756" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="361.8836189474658" x2="928.9" y2="361.8836189474658" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="352.259271848991" x2="928.9" y2="352.259271848991" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="343.65" x2="928.9" y2="343.65" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="287.0112063158219" x2="928.9" y2="287.0112063158219" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="253.87963592449546" x2="928.9" y2="253.87963592449546" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="230.37241263164378" x2="928.9" y2="230.37241263164378" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="212.13879368417804" x2="928.9" y2="212.13879368417804" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="197.24084224031742" x2="928.9" y2="197.24084224031742" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="184.64480377131753" x2="928.9" y2="184.64480377131753" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="173.73361894746574" x2="928.9" y2="173.73361894746574" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="164.109271848991" x2="928.9" y2="164.109271848991" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="155.49999999999994" x2="928.9" y2="155.49999999999994" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="98.86120631582185" x2="928.9" y2="98.86120631582185" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="95.3" y1="65.72963592449543" x2="928.9" y2="65.72963592449543" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="141.1611111111111" y1="51.9" x2="141.1611111111111" y2="531.8" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="233.78333333333333" y1="51.9" x2="233.78333333333333" y2="531.8" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="326.40555555555557" y1="51.9" x2="326.40555555555557" y2="531.8" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="419.0277777777777" y1="51.9" x2="419.0277777777777" y2="531.8" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="511.65" y1="51.9" x2="511.65" y2="531.8" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="604.2722222222222" y1="51.9" x2="604.2722222222222" y2="531.8" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="696.8944444444445" y1="51.9" x2="696.8944444444445" y2="531.8" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="789.5166666666667" y1="51.9" x2="789.5166666666667" y2="531.8" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+      <line x1="882.1388888888889" y1="51.9" x2="882.1388888888889" y2="531.8" stroke="#b0b0b0" stroke-width="1.4" opacity="0.3" />
+    </g>
+    <g id="axis-ticks">
+      <line x1="88.3" y1="531.8" x2="95.3" y2="531.8" stroke="#000000" stroke-width="1" />
+      <text x="60.599999999999994" y="539.6999999999999" font-size="18.25" text-anchor="middle">10</text>
+      <text x="72.3" y="532.8" font-size="12.5" text-anchor="start">2</text>
+      <line x1="91.3" y1="475.1612063158219" x2="95.3" y2="475.1612063158219" stroke="#000000" stroke-width="1" />
+      <line x1="91.3" y1="442.02963592449544" x2="95.3" y2="442.02963592449544" stroke="#000000" stroke-width="1" />
+      <line x1="91.3" y1="418.5224126316438" x2="95.3" y2="418.5224126316438" stroke="#000000" stroke-width="1" />
+      <line x1="91.3" y1="400.288793684178" x2="95.3" y2="400.288793684178" stroke="#000000" stroke-width="1" />
+      <line x1="91.3" y1="385.3908422403174" x2="95.3" y2="385.3908422403174" stroke="#000000" stroke-width="1" />
+      <line x1="91.3" y1="372.79480377131756" x2="95.3" y2="372.79480377131756" stroke="#000000" stroke-width="1" />
+      <line x1="91.3" y1="361.8836189474658" x2="95.3" y2="361.8836189474658" stroke="#000000" stroke-width="1" />
+      <line x1="91.3" y1="352.259271848991" x2="95.3" y2="352.259271848991" stroke="#000000" stroke-width="1" />
+      <line x1="88.3" y1="343.65" x2="95.3" y2="343.65" stroke="#000000" stroke-width="1" />
+      <text x="60.599999999999994" y="351.54999999999995" font-size="18.25" text-anchor="middle">10</text>
+      <text x="72.3" y="344.65" font-size="12.5" text-anchor="start">3</text>
+      <line x1="91.3" y1="287.0112063158219" x2="95.3" y2="287.0112063158219" stroke="#000000" stroke-width="1" />
+      <line x1="91.3" y1="253.87963592449546" x2="95.3" y2="253.87963592449546" stroke="#000000" stroke-width="1" />
+      <line x1="91.3" y1="230.37241263164378" x2="95.3" y2="230.37241263164378" stroke="#000000" stroke-width="1" />
+      <line x1="91.3" y1="212.13879368417804" x2="95.3" y2="212.13879368417804" stroke="#000000" stroke-width="1" />
+      <line x1="91.3" y1="197.24084224031742" x2="95.3" y2="197.24084224031742" stroke="#000000" stroke-width="1" />
+      <line x1="91.3" y1="184.64480377131753" x2="95.3" y2="184.64480377131753" stroke="#000000" stroke-width="1" />
+      <line x1="91.3" y1="173.73361894746574" x2="95.3" y2="173.73361894746574" stroke="#000000" stroke-width="1" />
+      <line x1="91.3" y1="164.109271848991" x2="95.3" y2="164.109271848991" stroke="#000000" stroke-width="1" />
+      <line x1="88.3" y1="155.49999999999994" x2="95.3" y2="155.49999999999994" stroke="#000000" stroke-width="1" />
+      <text x="60.599999999999994" y="163.39999999999995" font-size="18.25" text-anchor="middle">10</text>
+      <text x="72.3" y="156.49999999999994" font-size="12.5" text-anchor="start">4</text>
+      <line x1="91.3" y1="98.86120631582185" x2="95.3" y2="98.86120631582185" stroke="#000000" stroke-width="1" />
+      <line x1="91.3" y1="65.72963592449543" x2="95.3" y2="65.72963592449543" stroke="#000000" stroke-width="1" />
+      <line x1="141.1611111111111" y1="531.8" x2="141.1611111111111" y2="538.8" stroke="#000000" stroke-width="1.2" />
+      <text x="0" y="0" font-size="18.25" text-anchor="end" transform="translate(137.0611111111111 555.9) rotate(-45)">1x64x64</text>
+      <line x1="233.78333333333333" y1="531.8" x2="233.78333333333333" y2="538.8" stroke="#000000" stroke-width="1.2" />
+      <text x="0" y="0" font-size="18.25" text-anchor="end" transform="translate(229.68333333333334 555.9) rotate(-45)">1x64x128</text>
+      <line x1="326.40555555555557" y1="531.8" x2="326.40555555555557" y2="538.8" stroke="#000000" stroke-width="1.2" />
+      <text x="0" y="0" font-size="18.25" text-anchor="end" transform="translate(322.30555555555554 555.9) rotate(-45)">1x128x128</text>
+      <line x1="419.0277777777777" y1="531.8" x2="419.0277777777777" y2="538.8" stroke="#000000" stroke-width="1.2" />
+      <text x="0" y="0" font-size="18.25" text-anchor="end" transform="translate(414.9277777777777 555.9) rotate(-45)">2x128x128</text>
+      <line x1="511.65" y1="531.8" x2="511.65" y2="538.8" stroke="#000000" stroke-width="1.2" />
+      <text x="0" y="0" font-size="18.25" text-anchor="end" transform="translate(507.54999999999995 555.9) rotate(-45)">4x128x128</text>
+      <line x1="604.2722222222222" y1="531.8" x2="604.2722222222222" y2="538.8" stroke="#000000" stroke-width="1.2" />
+      <text x="0" y="0" font-size="18.25" text-anchor="end" transform="translate(600.1722222222222 555.9) rotate(-45)">8x128x128</text>
+      <line x1="696.8944444444445" y1="531.8" x2="696.8944444444445" y2="538.8" stroke="#000000" stroke-width="1.2" />
+      <text x="0" y="0" font-size="18.25" text-anchor="end" transform="translate(692.7944444444445 555.9) rotate(-45)">16x128x128</text>
+      <line x1="789.5166666666667" y1="531.8" x2="789.5166666666667" y2="538.8" stroke="#000000" stroke-width="1.2" />
+      <text x="0" y="0" font-size="18.25" text-anchor="end" transform="translate(785.4166666666666 555.9) rotate(-45)">32x128x128</text>
+      <line x1="882.1388888888889" y1="531.8" x2="882.1388888888889" y2="538.8" stroke="#000000" stroke-width="1.2" />
+      <text x="0" y="0" font-size="18.25" text-anchor="end" transform="translate(878.0388888888889 555.9) rotate(-45)">64x128x128</text>
+    </g>
+    <g id="plot-frame">
+      <rect x="95.3" y="51.9" width="833.6" height="479.9" fill="none" stroke="#000000" stroke-width="1.35" />
+    </g>
+    <g id="interval-series">
+      <g id="latency">
+        <polyline points="141.16,509.11 233.78,509.11 326.41,509.11 419.03,494.42 511.65,72.84" fill="none" stroke="#1f77b4" stroke-width="3.65" stroke-linejoin="round" />
+        <circle cx="141.1611111111111" cy="509.1140148436193" r="6.35" fill="#1f77b4" />
+        <circle cx="233.78333333333333" cy="509.1140148436193" r="6.35" fill="#1f77b4" />
+        <circle cx="326.40555555555557" cy="509.1140148436193" r="6.35" fill="#1f77b4" />
+        <circle cx="419.0277777777777" cy="494.42266908952536" r="6.35" fill="#1f77b4" />
+        <circle cx="511.65" cy="72.83955365583597" r="6.35" fill="#1f77b4" />
+      </g>
+      <g id="resource">
+        <polyline points="141.16,494.42 233.78,494.42 326.41,494.42 419.03,445.08 511.65,392.50 604.27,349.58 696.89,295.62 789.52,243.65 882.14,131.89" fill="none" stroke="#ff7f0e" stroke-width="3.65" stroke-linejoin="round" />
+        <circle cx="141.1611111111111" cy="494.42266908952536" r="6.35" fill="#ff7f0e" />
+        <circle cx="233.78333333333333" cy="494.42266908952536" r="6.35" fill="#ff7f0e" />
+        <circle cx="326.40555555555557" cy="494.42266908952536" r="6.35" fill="#ff7f0e" />
+        <circle cx="419.0277777777777" cy="445.08207088535545" r="6.35" fill="#ff7f0e" />
+        <circle cx="511.65" cy="392.500759971658" r="6.35" fill="#ff7f0e" />
+        <circle cx="604.2722222222222" cy="349.579933229577" r="6.35" fill="#ff7f0e" />
+        <circle cx="696.8944444444445" cy="295.6204781648129" r="6.35" fill="#ff7f0e" />
+        <circle cx="789.5166666666667" cy="243.65224175849966" r="6.35" fill="#ff7f0e" />
+        <circle cx="882.1388888888889" cy="131.89069985843315" r="6.35" fill="#ff7f0e" />
+      </g>
+      <g id="aie">
+        <polyline points="141.16,480.65 233.78,439.88 326.41,397.87 419.03,389.44 511.65,389.44 604.27,389.44 696.89,389.44 789.52,389.44 882.14,389.44" fill="none" stroke="#8b0000" stroke-width="3.65" stroke-linejoin="round" />
+        <circle cx="141.1611111111111" cy="480.65300173015765" r="6.35" fill="#8b0000" />
+        <circle cx="233.78333333333333" cy="439.8791826904414" r="6.35" fill="#8b0000" />
+        <circle cx="326.40555555555557" cy="397.8734698558999" r="6.35" fill="#8b0000" />
+        <circle cx="419.0277777777777" cy="389.43891623354364" r="6.35" fill="#8b0000" />
+        <circle cx="511.65" cy="389.43891623354364" r="6.35" fill="#8b0000" />
+        <circle cx="604.2722222222222" cy="389.43891623354364" r="6.35" fill="#8b0000" />
+        <circle cx="696.8944444444445" cy="389.43891623354364" r="6.35" fill="#8b0000" />
+        <circle cx="789.5166666666667" cy="389.43891623354364" r="6.35" fill="#8b0000" />
+        <circle cx="882.1388888888889" cy="389.43891623354364" r="6.35" fill="#8b0000" />
+      </g>
+    </g>
+    <g id="regime-boundaries">
+      <line x1="419.0277777777777" y1="51.9" x2="419.0277777777777" y2="531.8" stroke="#808080" stroke-width="2.4" stroke-dasharray="3.5 3.8" />
+      <line x1="789.5166666666667" y1="51.9" x2="789.5166666666667" y2="531.8" stroke="#808080" stroke-width="2.4" stroke-dasharray="3.5 3.8" />
+    </g>
+    <g id="titles">
+      <text x="510.70000000000005" y="40.6" font-size="25.5" text-anchor="middle">Scaling Comparison of hls4ml and AIE on Synthetic workloads</text>
+      <text x="512.1" y="662.5" font-size="21.9" text-anchor="middle">Network Size: Layers x In x Out</text>
+      <text x="0" y="0" font-size="21.9" text-anchor="middle" transform="translate(36.8 292.3) rotate(-90)">Interval (ns)</text>
+    </g>
+    <g id="legend">
+      <rect x="104.3" y="60.9" width="338" height="185.3" rx="4" fill="#ffffff" fill-opacity="0.8" stroke="#cccccc" stroke-width="1.4" />
+      <g id="legend-latency">
+        <line x1="110.6" y1="78.3" x2="154.3" y2="78.3" stroke="#1f77b4" stroke-width="3.65" />
+        <circle cx="133.0" cy="78.3" r="6.35" fill="#1f77b4" />
+        <text x="167.6" y="85.3" font-size="20.13" text-anchor="start">hls4ml Latency Strategy</text>
+      </g>
+      <g id="legend-resource">
+        <line x1="110.6" y1="107.94999999999999" x2="154.3" y2="107.94999999999999" stroke="#ff7f0e" stroke-width="3.65" />
+        <circle cx="133.0" cy="107.94999999999999" r="6.35" fill="#ff7f0e" />
+        <text x="167.6" y="114.94999999999999" font-size="20.13" text-anchor="start">hls4ml Resource Strategy</text>
+      </g>
+      <g id="legend-aie">
+        <line x1="110.6" y1="137.6" x2="154.3" y2="137.6" stroke="#8b0000" stroke-width="3.65" />
+        <circle cx="133.0" cy="137.6" r="6.35" fill="#8b0000" />
+        <text x="167.6" y="144.6" font-size="20.13" text-anchor="start">Naive AIE (1 layer per tile)</text>
+      </g>
+      <g id="legend-ample">
+        <rect x="111.5" y="160.15" width="40.8" height="14.3" fill="#dff0d8" />
+        <text x="167.6" y="174.25" font-size="20.13" text-anchor="start">Ample PL resource</text>
+      </g>
+      <g id="legend-latency_wall">
+        <rect x="111.5" y="189.79999999999998" width="40.8" height="14.3" fill="#fdebd0" />
+        <text x="167.6" y="203.89999999999998" font-size="20.13" text-anchor="start">Latency Strategy Wall</text>
+      </g>
+      <g id="legend-resource_wall">
+        <rect x="111.5" y="219.45000000000002" width="40.8" height="14.3" fill="#f8d7da" />
+        <text x="167.6" y="233.55" font-size="20.13" text-anchor="start">Resource Strategy wall</text>
+      </g>
+    </g>
+  </g>
+</svg>

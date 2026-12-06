@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1037" height="1226" viewBox="0 0 1037 1226">
+  <rect width="1037" height="1226" fill="#ffffff" />
+  <g id="section-dividers">
+    <line x1="340.8" y1="21.6" x2="340.8" y2="1205.6" stroke="#000000" stroke-width="5.12" stroke-dasharray="15.36 15.36" />
+    <line x1="677.8" y1="21.6" x2="677.8" y2="1205.6" stroke="#000000" stroke-width="5.12" stroke-dasharray="15.36 15.36" />
+    <line x1="340.8" y1="500.8" x2="20.4" y2="500.8" stroke="#000000" stroke-width="5.12" stroke-dasharray="15.36 15.36" />
+    <line x1="1013" y1="982.8" x2="692" y2="982.8" stroke="#000000" stroke-width="5.12" stroke-dasharray="15.36 15.36" />
+  </g>
+  <g id="E-before">
+    <rect x="47.25" y="22.15" width="270.44" height="238.38" rx="28.8" fill="#ffffff" stroke="#000000" stroke-width="3.84" />
+    <g id="E-before-edges">
+      <polygon points="106.7,71.5 99.02000000000001,56.14 114.38,56.14" />
+      <polyline points="106.7,47.8 106.7,57.14" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="181,108.3 173.14280689785906,93.02988158016878 188.50177887458042,92.85217446638852" />
+      <polyline points="180.3,47.8 180.83386235977315,93.94096109467978" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="149.8,188.1 134.44,195.78 134.44,180.42" />
+      <polyline points="94.1,109 94.1,188.1 135.44,188.1" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="142.3,128.1 126.94000000000001,135.78 126.94000000000001,120.41999999999999" />
+      <polyline points="119.6,109 119.6,128.1 127.94000000000001,128.1" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="181.5,169 173.3562925264962,153.8807398135359 188.70918366506896,153.4134779093185" />
+      <polyline points="180.8,146 181.06315879267174,154.64664604492802" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="245.8,169 238.12,153.64 253.48000000000002,153.64" />
+      <polyline points="245.8,134 245.8,154.64" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="214.1,232.6 206.12152162888128,217.39290024752938 221.47859277930525,217.09295745162268" />
+      <polyline points="213.6,207 213.81958472986844,218.2427381692651" fill="none" stroke="#000000" stroke-width="3.84" />
+    </g>
+    <g id="E-before-nodes">
+      <g id="E-before-Fork-1">
+        <rect x="80.7" y="70.7" width="51.3" height="38.5" rx="5.5" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+        <text x="106.35" y="95.15" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Fork</text>
+      </g>
+      <g id="E-before-Supp-2">
+        <rect x="154.5" y="107.4" width="51.3" height="38.5" rx="5.5" fill="#e3abe7" stroke="#000000" stroke-width="2.56" />
+        <text x="180.15" y="131.85" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="148" cy="127.5" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+      <g id="E-before-False-3">
+        <rect x="221" y="95.6" width="51.2" height="38.4" rx="5.5" fill="#ffffff" stroke="#000000" stroke-width="2.56" stroke-dasharray="7.68 7.68" />
+        <text x="246.6" y="120.0" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">False</text>
+      </g>
+      <g id="E-before-Mux-4">
+        <rect x="149.1" y="168.3" width="128.2" height="38.4" rx="5.5" fill="#ffe6cc" stroke="#000000" stroke-width="2.56" />
+        <text x="213.2" y="192.1" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Mux</text>
+      </g>
+    </g>
+    <g id="E-before-labels">
+      <text x="106.5" y="43" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">A</text>
+      <text x="180.4" y="43" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">B</text>
+      <text x="213.8" y="248" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">C</text>
+      <text x="197" y="165" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">T</text>
+      <text x="230.5" y="165" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">F</text>
+    </g>
+  </g>
+  <g id="E-after">
+    <rect x="47.25" y="311.78" width="271.71" height="133.19" rx="16" fill="#ffffff" stroke="#000000" stroke-width="3.84" />
+    <g id="E-after-edges">
+      <polygon points="150.4,362.3 142.4188891429176,347.09428168461085 157.7759081380619,346.7916803251006" />
+      <polyline points="150,342 150.11709924983288,347.9427869290187" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="214.1,362.3 206.42,346.94 221.78,346.94" />
+      <polyline points="214.1,342 214.1,347.94" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="182.4,419.3 174.72,403.94 190.08,403.94" />
+      <polyline points="182.4,400 182.4,404.94" fill="none" stroke="#000000" stroke-width="3.84" />
+    </g>
+    <g id="E-after-nodes">
+      <g id="E-after-AND-1">
+        <rect x="117.8" y="361.6" width="128.0" height="38.4" rx="5.5" fill="#d5e7d4" stroke="#000000" stroke-width="2.56" />
+        <text x="181.8" y="385.40000000000003" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">AND</text>
+      </g>
+    </g>
+    <g id="E-after-labels">
+      <text x="149.9" y="335.2" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">A</text>
+      <text x="214.2" y="337" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">B</text>
+      <text x="182" y="435.2" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">C</text>
+    </g>
+  </g>
+  <g id="F-before">
+    <rect x="38.29" y="512.61" width="284.52" height="248.08" rx="29" fill="#ffffff" stroke="#000000" stroke-width="3.84" />
+    <g id="F-before-edges">
+      <polygon points="93,606.3 85.08895561865022,591.0577109069433 100.44720464563547,590.8257910390861" />
+      <polyline points="92.1,546.7 92.78317908187313,591.9416369773757" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="183.4,567.8 175.6472908589835,552.4765701954556 191.0071183590256,552.4037748044601" />
+      <polyline points="183.3,546.7 183.33194389227248,553.4401612694918" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="262.4,606.3 254.412357134849,591.0977119663255 269.769244707849,590.7885128876744" />
+      <polyline points="261.2,546.7 262.11093106969867,591.9429097950338" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="130.3,625.5 145.66000000000003,617.82 145.66000000000003,633.18" />
+      <polyline points="170.9,605 170.9,625.5 144.66000000000003,625.5" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="223.5,625.5 208.14,633.18 208.14,617.82" />
+      <polyline points="196.6,605 196.6,625.5 209.14,625.5" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="92.2,665.3 84.52000000000001,649.9399999999999 99.88,649.9399999999999" />
+      <polyline points="92.2,644 92.2,650.9399999999999" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="130.4,685.9 145.76,678.22 145.76,693.5799999999999" />
+      <polyline points="262.5,644 262.5,685.9 144.76,685.9" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="92.2,727.9 84.52000000000001,712.54 99.88,712.54" />
+      <polyline points="92.2,703 92.2,713.54" fill="none" stroke="#000000" stroke-width="3.84" />
+    </g>
+    <g id="F-before-nodes">
+      <g id="F-before-Fork-1">
+        <rect x="157.6" y="567" width="51.2" height="38.5" rx="5.5" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+        <text x="183.2" y="591.45" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Fork</text>
+      </g>
+      <g id="F-before-Supp-2">
+        <rect x="66" y="605.6" width="51.2" height="38.4" rx="5.5" fill="#e3abe7" stroke="#000000" stroke-width="2.56" />
+        <text x="91.6" y="630.0" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="123.8" cy="625.1" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+      <g id="F-before-Supp-3">
+        <rect x="236.4" y="605.6" width="51.2" height="38.4" rx="5.5" fill="#e3abe7" stroke="#000000" stroke-width="2.56" />
+        <text x="262.0" y="630.0" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="229.9" cy="625.1" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+      <g id="F-before-Supp-4">
+        <rect x="66" y="664.6" width="51.2" height="38.5" rx="5.5" fill="#d9e7fb" stroke="#000000" stroke-width="2.56" />
+        <text x="91.6" y="688.45" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="123.8" cy="685.6" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+    </g>
+    <g id="F-before-labels">
+      <text x="92" y="541.1" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">A</text>
+      <text x="184" y="541.1" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">B</text>
+      <text x="262.6" y="541.1" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">C</text>
+      <text x="92.3" y="748" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">D</text>
+    </g>
+  </g>
+  <g id="F-after">
+    <rect x="44.71" y="807.81" width="257.58" height="205.04" rx="25" fill="#ffffff" stroke="#000000" stroke-width="3.84" />
+    <g id="F-after-edges">
+      <polygon points="84.3,919.7 76.37909236984237,904.4628341771014 91.73718808022434,904.2209744021349" />
+      <polyline points="83.1,843.5 84.07388630413274,905.3417803124295" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="175.8,862 167.9906578078002,846.7053547107124 183.3501109161102,846.5757390726675" />
+      <polyline points="175.6,838.3 175.67882288005708,847.6405112867623" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="252.5,862 244.62620040732347,846.7384378265406 259.9849699831616,846.5440230217832" />
+      <polyline points="252.2,838.3 252.31824240909393,847.6411503184222" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="122.6,940.1 137.95999999999998,932.4200000000001 137.95999999999998,947.78" />
+      <polyline points="214.4,900 214.4,940.1 136.95999999999998,940.1" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="84.4,982.2 76.59588336110166,966.9026877038328 91.9553798535948,966.778319311181" />
+      <polyline points="84.2,957.5 84.28372850791149,967.8404707270703" fill="none" stroke="#000000" stroke-width="3.84" />
+    </g>
+    <g id="F-after-nodes">
+      <g id="F-after-AND-1">
+        <rect x="137" y="861.4" width="153.7" height="38.4" rx="5.5" fill="#d5e7d4" stroke="#000000" stroke-width="2.56" />
+        <text x="213.85" y="885.1999999999999" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">AND</text>
+      </g>
+      <g id="F-after-Supp-2">
+        <rect x="58.1" y="919" width="51.3" height="38.5" rx="5.5" fill="#d5e7d4" stroke="#000000" stroke-width="2.56" />
+        <text x="83.75" y="943.45" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="116" cy="939.5" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+    </g>
+    <g id="F-after-labels">
+      <text x="84.2" y="830" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">A</text>
+      <text x="175.4" y="830" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">B</text>
+      <text x="251.3" y="830" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">C</text>
+      <text x="85" y="998" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">D</text>
+    </g>
+  </g>
+  <g id="G-before">
+    <rect x="360.56" y="22.15" width="299.88" height="491.88" rx="24" fill="#ffffff" stroke="#000000" stroke-width="3.84" />
+    <g id="G-before-edges">
+      <polygon points="411.7,111.8 403.7460083620938,96.58007828456012 419.10354238960815,96.30485366041113" />
+      <polyline points="410.7,56 411.44269364565235,97.44230542740192" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="488.7,150.3 480.87376046021285,135.01399415589958 496.23306095140805,134.86740486171004" />
+      <polyline points="487.8,56 488.5629542796509,135.940653967867" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="565.3,198.3 557.5337699531182,182.98341843429444 572.8935272244354,182.89706702307132" />
+      <polyline points="564.5,56 565.219270425445,183.94022692603426" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="622.9,79.7 615.22,64.34 630.5799999999999,64.34" />
+      <polyline points="622.9,56 622.9,65.34" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polyline points="610.1,117.5 610.1,129.8 572.6,129.8" fill="none" stroke="#000000" stroke-width="3.84" />
+      <path d="M557.1999999999999 129.8 a7.7 7.7 0 0 1 15.4 0" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polyline points="557.3,129.8 495.8,129.8" fill="none" stroke="#000000" stroke-width="3.84" />
+      <path d="M480.40000000000003 129.8 a7.7 7.7 0 0 1 15.4 0" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="449.3,129.8 464.66,122.12 464.66,137.48000000000002" />
+      <polyline points="480.4,129.8 463.66,129.8" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polyline points="622.9,117.5 622.9,169.5 572.6,169.5" fill="none" stroke="#000000" stroke-width="3.84" />
+      <path d="M557.1999999999999 169.5 a7.7 7.7 0 0 1 15.4 0" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="526.3,169.5 541.66,161.82 541.66,177.18" />
+      <polyline points="557.2,169.5 540.66,169.5" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="603,217.6 618.36,209.92 618.36,225.28" />
+      <polyline points="635.8,117.5 635.8,217.6 617.36,217.6" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="411,286.9 403.32,271.53999999999996 418.68,271.53999999999996" />
+      <polyline points="411,149.6 411.0,272.53999999999996" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="487.8,348.3 480.12,332.94 495.48,332.94" />
+      <polyline points="487.8,188.1 487.8,333.94" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="565,258.6 557.32,243.24 572.68,243.24" />
+      <polyline points="565,236.1 565.0,244.24" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="565.0,323.79999999999995 557.2084969626451,308.4962592671305 572.5680907638825,308.3845531303943" />
+      <polyline points="564.8000000000001,296.29999999999995 564.8955663982076,309.44037975353046" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="526.3000000000001,367.59999999999997 541.6600000000001,359.91999999999996 541.6600000000001,375.28" />
+      <polyline points="565.2,355.2 565.2,367.59999999999997 540.6600000000001,367.59999999999997" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="449.20000000000005,306.4 464.56000000000006,298.71999999999997 464.56000000000006,314.08" />
+      <polyline points="551.8000000000001,296.29999999999995 551.8000000000001,306.4 463.56000000000006,306.4" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="525.9,425.2 541.26,417.52 541.26,432.88" />
+      <polyline points="577.4,296.29999999999995 577.4,307.29999999999995 603.4,307.29999999999995 603.4,425.2 540.26,425.2" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="411,405.9 403.32,390.53999999999996 418.68,390.53999999999996" />
+      <polyline points="411,324.7 411.0,391.53999999999996" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="487.8,405.9 480.12,390.53999999999996 495.48,390.53999999999996" />
+      <polyline points="487.8,386.1 487.8,391.53999999999996" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="449.2,470.1 441.52,454.74 456.88,454.74" />
+      <polyline points="449.2,443.7 449.2,455.74" fill="none" stroke="#000000" stroke-width="3.84" />
+    </g>
+    <g id="G-before-nodes">
+      <g id="G-before-Supp-1">
+        <rect x="384.6" y="111.2" width="51.2" height="38.4" rx="5.5" fill="#e3abe7" stroke="#000000" stroke-width="2.56" />
+        <text x="410.20000000000005" y="135.6" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="442.6" cy="129.5" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+      <g id="G-before-Supp-2">
+        <rect x="461.6" y="149.7" width="51.2" height="38.4" rx="5.5" fill="#e3abe7" stroke="#000000" stroke-width="2.56" />
+        <text x="487.2" y="174.09999999999997" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="519.6" cy="168.8" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+      <g id="G-before-Supp-3">
+        <rect x="538.4" y="197.6" width="51.3" height="38.5" rx="5.5" fill="#e3abe7" stroke="#000000" stroke-width="2.56" />
+        <text x="564.05" y="222.04999999999998" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="596.4" cy="217" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+      <g id="G-before-Fork-4">
+        <rect x="596.7" y="79" width="51.2" height="38.4" rx="5.5" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+        <text x="622.3" y="103.4" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Fork</text>
+      </g>
+      <g id="G-before-Supp-5">
+        <rect x="384.6" y="286.3" width="51.2" height="38.4" rx="5.5" fill="#d9e7fb" stroke="#000000" stroke-width="2.56" />
+        <text x="410.20000000000005" y="310.1" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="442.6" cy="305.6" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+      <g id="G-before-Supp-6">
+        <rect x="461.6" y="347.6" width="51.2" height="38.5" rx="5.5" fill="#d9e7fb" stroke="#000000" stroke-width="2.56" />
+        <text x="487.2" y="371.45000000000005" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="519.6" cy="366.8" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+      <g id="G-before-Mux-7">
+        <rect x="371.8" y="405.2" width="154.0" height="38.5" rx="5.5" fill="#ffe6cc" stroke="#000000" stroke-width="2.56" />
+        <text x="448.79999999999995" y="429.05" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Mux</text>
+      </g>
+      <g id="G-before-Fork-8">
+        <rect x="538.6" y="257.9" width="51.2" height="38.4" rx="5.5" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+        <text x="564.2" y="282.29999999999995" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Fork</text>
+      </g>
+      <g id="G-before-NOT-9">
+        <rect x="542.4" y="323.09999999999997" width="45.0" height="32.1" rx="5.5" fill="#d9e7fb" stroke="#000000" stroke-width="2.56" />
+        <text x="564.9" y="343.75" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">NOT</text>
+      </g>
+    </g>
+    <g id="G-before-labels">
+      <text x="409.8" y="50.1" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">A</text>
+      <text x="487" y="50.1" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">B</text>
+      <text x="563.8" y="50.1" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">C</text>
+      <text x="622.9" y="50.1" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">D</text>
+      <text x="448.5" y="492" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">D</text>
+      <text x="425.1" y="403.2" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">T</text>
+      <text x="472.7" y="403.2" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">F</text>
+    </g>
+  </g>
+  <g id="G-after">
+    <rect x="356.77" y="573.5" width="299.85" height="384.47" rx="24" fill="#ffffff" stroke="#000000" stroke-width="3.84" />
+    <g id="G-after-edges">
+      <polygon points="411.4,664.8 403.71999999999997,649.4399999999999 419.08,649.4399999999999" />
+      <polyline points="411.4,621.3 411.4,650.4399999999999" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="488.6,726.3 480.8323553890809,710.9841357671706 496.192104619712,710.896365771567" />
+      <polyline points="488,621.3 488.5179441968185,711.9402344432381" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="565.2,636.6 557.3878764855224,621.3067751538616 572.7473057682241,621.174366280735" />
+      <polyline points="565,613.4 565.0762114962174,622.2405335612242" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="565.3,701.6999999999999 557.508496962645,686.3962592671305 572.8680907638825,686.2845531303942" />
+      <polyline points="565.1,674.1999999999999 565.1955663982076,687.3403797535304" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="526.6,745.5 541.96,737.82 541.96,753.18" />
+      <polyline points="565.5,733.0999999999999 565.5,745.5 540.96,745.5" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="449.6,684.3 464.96000000000004,676.62 464.96000000000004,691.9799999999999" />
+      <polyline points="552.1,674.1999999999999 552.1,684.3 463.96000000000004,684.3" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="526.3,803.1 541.66,795.4200000000001 541.66,810.78" />
+      <polyline points="577.6999999999999,674.1999999999999 577.6999999999999,685.1999999999999 603.6999999999999,685.1999999999999 603.6999999999999,803.1 540.66,803.1" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="411.4,783.8 403.71999999999997,768.4399999999999 419.08,768.4399999999999" />
+      <polyline points="411.4,702.6 411.4,769.4399999999999" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="488.4,783.8 480.71999999999997,768.4399999999999 496.08,768.4399999999999" />
+      <polyline points="488.4,764.1 488.4,769.4399999999999" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="449.7,848.7 442.02,833.34 457.38,833.34" />
+      <polyline points="449.7,821.6 449.7,834.34" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="488.2,868.2 503.56,860.5200000000001 503.56,875.88" />
+      <polyline points="626.6,614.5 626.6,868.2 502.56,868.2" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="449.7,916 442.02,900.64 457.38,900.64" />
+      <polyline points="449.7,886.4 449.7,901.64" fill="none" stroke="#000000" stroke-width="3.84" />
+    </g>
+    <g id="G-after-nodes">
+      <g id="G-after-Supp-1">
+        <rect x="385" y="664.1" width="51.3" height="38.5" rx="5.5" fill="#d9e7fb" stroke="#000000" stroke-width="2.56" />
+        <text x="410.65" y="687.95" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="443" cy="683.4" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+      <g id="G-after-Supp-2">
+        <rect x="461.9" y="725.6" width="51.3" height="38.5" rx="5.5" fill="#d9e7fb" stroke="#000000" stroke-width="2.56" />
+        <text x="487.55" y="749.45" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="520" cy="744.8" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+      <g id="G-after-Mux-3">
+        <rect x="372.2" y="783.1" width="154.0" height="38.5" rx="5.5" fill="#ffe6cc" stroke="#000000" stroke-width="2.56" />
+        <text x="449.20000000000005" y="806.95" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Mux</text>
+      </g>
+      <g id="G-after-Supp-4">
+        <rect x="423.6" y="848" width="51.2" height="38.4" rx="5.5" fill="#e3abe7" stroke="#000000" stroke-width="2.56" />
+        <text x="449.20000000000005" y="872.4000000000001" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="481.5" cy="868" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+      <g id="G-after-Fork-5">
+        <rect x="538.9" y="635.8" width="51.2" height="38.4" rx="5.5" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+        <text x="564.5" y="660.2" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Fork</text>
+      </g>
+      <g id="G-after-NOT-6">
+        <rect x="542.6999999999999" y="701.0" width="45.0" height="32.1" rx="5.5" fill="#d9e7fb" stroke="#000000" stroke-width="2.56" />
+        <text x="565.1999999999999" y="721.65" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">NOT</text>
+      </g>
+    </g>
+    <g id="G-after-labels">
+      <text x="411.5" y="603.2" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">A</text>
+      <text x="488.5" y="603.2" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">B</text>
+      <text x="565.3" y="603.2" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">C</text>
+      <text x="626.8" y="603.2" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">D</text>
+      <text x="449.7" y="938" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">D</text>
+      <text x="427.3" y="781.1" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">T</text>
+      <text x="470.8" y="781.1" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">F</text>
+    </g>
+  </g>
+  <g id="H-before">
+    <rect x="692.53" y="25.67" width="321.66" height="321.94" rx="23" fill="#ffffff" stroke="#000000" stroke-width="3.84" />
+    <g id="H-before-edges">
+      <polygon points="736.3,133.2 728.494565765908,117.90335996314012 743.8540514890326,117.77766859061045" />
+      <polyline points="735.8,72.1 736.182491659536,118.84048079530788" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="822.2,180.4 814.4483089314433,165.0760551561402 829.8081412339538,165.00428023883873" />
+      <polyline points="821.7,73.4 822.132897928877,166.04015677968417" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="885.9,97.7 878.0405396477877,82.43104839970981 893.3994850689048,82.25106075805611" />
+      <polyline points="885.6,72.1 885.7317303037664,83.3409859214036" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polyline points="869.4,135.4 869.4,153.8 829.8,153.8" fill="none" stroke="#000000" stroke-width="3.84" />
+      <path d="M814.4 153.8 a7.7 7.7 0 0 1 15.4 0" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="774.3,153.8 789.66,146.12 789.66,161.48000000000002" />
+      <polyline points="814.4,153.8 788.66,153.8" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="860,199.6 875.36,191.92 875.36,207.28" />
+      <polyline points="902.9,135.4 902.9,199.6 874.36,199.6" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="735.8,241.5 728.12,226.14 743.4799999999999,226.14" />
+      <polyline points="735.8,171 735.8,227.14" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="821.9,241.5 814.22,226.14 829.5799999999999,226.14" />
+      <polyline points="821.9,218.1 821.9,227.14" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="952.6,155.3 944.9200000000001,139.94 960.28,139.94" />
+      <polyline points="952.6,128.4 952.6,140.94" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="952.6,214.1 944.9200000000001,198.74 960.28,198.74" />
+      <polyline points="952.6,193.0 952.6,199.74" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="952.6,97.0 944.9200000000001,81.64 960.28,81.64" />
+      <polyline points="965.3000000000001,251.8 965.3000000000001,266.0 995.7,266.0 995.7,72.5 952.6,72.5 952.6,82.64" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="847.4,263 862.76,255.32 862.76,270.68" />
+      <polyline points="939.4,251.8 939.4,263 861.76,263.0" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="777.3,305.7 769.62,290.34 784.9799999999999,290.34" />
+      <polyline points="777.3,281.6 777.3,291.34" fill="none" stroke="#000000" stroke-width="3.84" />
+    </g>
+    <g id="H-before-nodes">
+      <g id="H-before-Supp-1">
+        <rect x="709.6" y="132.5" width="51.2" height="38.5" rx="5.5" fill="#e3abe7" stroke="#000000" stroke-width="2.56" />
+        <text x="735.2" y="156.95" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="767.6" cy="153.5" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+      <g id="H-before-Supp-2">
+        <rect x="795.3" y="179.7" width="51.3" height="38.4" rx="5.5" fill="#e3abe7" stroke="#000000" stroke-width="2.56" />
+        <text x="820.95" y="204.09999999999997" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="853.3" cy="199.1" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+      <g id="H-before-Fork-3">
+        <rect x="852.1" y="97" width="66.6" height="38.4" rx="5.5" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+        <text x="885.4000000000001" y="121.4" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Fork</text>
+      </g>
+      <g id="H-before-Mux-4">
+        <rect x="707" y="243.2" width="139.7" height="38.4" rx="5.5" fill="#ffe6cc" stroke="#000000" stroke-width="2.56" />
+        <text x="776.85" y="267.0" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Mux</text>
+      </g>
+      <g id="H-before-NOT-5">
+        <rect x="929.7" y="96.3" width="44.9" height="32.1" rx="5.5" fill="#f7cdcc" stroke="#000000" stroke-width="2.56" />
+        <text x="952.1500000000001" y="117.55" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">NOT</text>
+      </g>
+      <g id="H-before-Init.-F-6">
+        <rect x="925.9000000000001" y="154.6" width="51.3" height="38.4" rx="5.5" fill="#f7cdcc" stroke="#000000" stroke-width="2.56" />
+        <text x="951.5500000000001" y="179.0" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Init. F</text>
+      </g>
+      <g id="H-before-Fork-7">
+        <rect x="925.9000000000001" y="213.39999999999998" width="51.3" height="38.4" rx="5.5" fill="#f7cdcc" stroke="#000000" stroke-width="2.56" />
+        <text x="951.5500000000001" y="237.79999999999998" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Fork</text>
+      </g>
+    </g>
+    <g id="H-before-labels">
+      <text x="735.5" y="61" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">A</text>
+      <text x="822.4" y="61" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">B</text>
+      <text x="885.3" y="61" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">C</text>
+      <text x="775.3" y="325" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">E</text>
+      <text x="750.4" y="241" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">T</text>
+      <text x="805.4" y="241" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">F</text>
+    </g>
+  </g>
+  <g id="H-after">
+    <rect x="689.35" y="403.5" width="319.09" height="381.89" rx="19" fill="#ffffff" stroke="#000000" stroke-width="3.84" />
+    <g id="H-after-edges">
+      <polygon points="855.1,531.8 847.2419265689447,516.5303345828357 862.6008882750983,516.3517420048571" />
+      <polyline points="854.8,506 854.9330345429837,517.4409706965907" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="838.5,595.9 830.82,580.54 846.18,580.54" />
+      <polyline points="838.5,569.6 838.5,581.54" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="871.8,595.9 864.12,580.54 879.4799999999999,580.54" />
+      <polyline points="871.8,569.6 871.8,581.54" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="725,633.2 717.2276109072177,617.8865429183872 732.5873322096209,617.7940144768065" />
+      <polyline points="724.8,600 724.9134955455014,618.8402605532222" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="772,633.2 764.3692699637904,617.8154636366743 779.7291910689348,617.864694153037" />
+      <polyline points="772.1,602 772.0460254046203,618.8400737584718" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="950.4,500.7 942.72,485.34 958.0799999999999,485.34" />
+      <polyline points="950.4,473.8 950.4,486.34" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="950.4,559.5 942.72,544.14 958.0799999999999,544.14" />
+      <polyline points="950.4,538.4 950.4,545.14" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="950.4,442.4 942.72,427.03999999999996 958.0799999999999,427.03999999999996" />
+      <polyline points="963.1,597.2 963.1,611.6 993.4,611.6 993.4,418.1 950.4,418.1 950.4,428.03999999999996" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="887.1,614.9 902.46,607.22 902.46,622.5799999999999" />
+      <polyline points="937.1,597.2 937.1,614.9 901.46,614.9" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polyline points="949.8,597.2 949.8,652.5 862.6,652.5" fill="none" stroke="#000000" stroke-width="3.84" />
+      <path d="M847.3 652.5 a7.7 7.7 0 0 1 15.4 0" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="794.7,652.5 810.0600000000001,644.82 810.0600000000001,660.18" />
+      <polyline points="847.3,652.5 809.0600000000001,652.5" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="790,713.6 805.36,705.9200000000001 805.36,721.28" />
+      <polyline points="854.9,633.6 854.9,713.6 804.36,713.6" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="750,694.6 742.32,679.24 757.68,679.24" />
+      <polyline points="750,671 750.0,680.24" fill="none" stroke="#000000" stroke-width="3.84" />
+      <polygon points="750,757.6 742.32,742.24 757.68,742.24" />
+      <polyline points="750,732.4 750.0,743.24" fill="none" stroke="#000000" stroke-width="3.84" />
+    </g>
+    <g id="H-after-nodes">
+      <g id="H-after-Fork-1">
+        <rect x="821" y="531.1" width="66.6" height="38.5" rx="5.5" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+        <text x="854.3" y="555.5500000000001" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Fork</text>
+      </g>
+      <g id="H-after-Mux-2">
+        <rect x="822.3" y="595.2" width="64.1" height="38.4" rx="5.5" fill="#e3abe7" stroke="#000000" stroke-width="2.56" />
+        <text x="854.3499999999999" y="619.0000000000001" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Mux</text>
+      </g>
+      <g id="H-after-Mux-3">
+        <rect x="700.5" y="632.5" width="93.5" height="38.5" rx="5.5" fill="#ffe6cc" stroke="#000000" stroke-width="2.56" />
+        <text x="747.25" y="656.35" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Mux</text>
+      </g>
+      <g id="H-after-Supp-4">
+        <rect x="723.5" y="693.9" width="51.3" height="38.5" rx="5.5" fill="#e3abe7" stroke="#000000" stroke-width="2.56" />
+        <text x="749.15" y="718.35" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Supp.</text>
+        <circle cx="783.1" cy="713.2" r="6.6" fill="#ffffff" stroke="#000000" stroke-width="2.56" />
+      </g>
+      <g id="H-after-NOT-5">
+        <rect x="927.5" y="441.7" width="44.9" height="32.1" rx="5.5" fill="#f7cdcc" stroke="#000000" stroke-width="2.56" />
+        <text x="949.95" y="462.95" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">NOT</text>
+      </g>
+      <g id="H-after-Init.-F-6">
+        <rect x="923.7" y="500.0" width="51.3" height="38.4" rx="5.5" fill="#f7cdcc" stroke="#000000" stroke-width="2.56" />
+        <text x="949.35" y="524.4000000000001" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Init. F</text>
+      </g>
+      <g id="H-after-Fork-7">
+        <rect x="923.7" y="558.8" width="51.3" height="38.4" rx="5.5" fill="#f7cdcc" stroke="#000000" stroke-width="2.56" />
+        <text x="949.35" y="583.2" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">Fork</text>
+      </g>
+    </g>
+    <g id="H-after-labels">
+      <text x="854.5" y="496.2" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">C</text>
+      <text x="723.9" y="592.1" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">A</text>
+      <text x="774.1" y="592.1" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">B</text>
+      <text x="749.9" y="775.1" font-family="Liberation Sans" font-size="21.95" text-anchor="middle" font-weight="bold">D</text>
+      <text x="849.5" y="594.3" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">T</text>
+      <text x="860.5" y="594.3" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">F</text>
+      <text x="737.5" y="630.4" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">T</text>
+      <text x="757.3" y="630.4" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold">F</text>
+    </g>
+  </g>
+  <g id="rewrite-arrows">
+    <path d="M179.85999999999999 265 h7.68 v14.1 l11.2 -5.7 l-15.04 30.2 l-15.04 -30.2 l11.2 5.7Z" />
+    <path d="M169.76 765.5 h7.68 v14.1 l11.2 -5.7 l-15.04 30.2 l-15.04 -30.2 l11.2 5.7Z" />
+    <path d="M505.16 519.6 h7.68 v14.1 l11.2 -5.7 l-15.04 30.2 l-15.04 -30.2 l11.2 5.7Z" />
+    <path d="M844.4599999999999 354.1 h7.68 v14.1 l11.2 -5.7 l-15.04 30.2 l-15.04 -30.2 l11.2 5.7Z" />
+  </g>
+  <g id="captions">
+    <g id="caption-E">
+      <text x="182.5" y="466.1" font-family="Liberation Sans" font-size="25.65" text-anchor="middle" font-weight="bold">Rewrite E</text>
+      <text x="166.55" y="489" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">Context: #A == #B</text>
+    </g>
+    <g id="caption-F">
+      <text x="177.9" y="1044.1" font-family="Liberation Sans" font-size="25.65" text-anchor="middle" font-weight="bold">Rewrite F</text>
+      <text x="176.15" y="1065.95" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">Context: #A == #C</text>
+    </g>
+    <g id="caption-G">
+      <text x="506.65" y="989.05" font-family="Liberation Sans" font-size="25.65" text-anchor="middle" font-weight="bold">Rewrite G</text>
+      <text x="510" y="1015.1" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">Context:#A == #B == #C == #D</text>
+      <text x="508.55" y="1050.95" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">Allows eager execution to</text>
+      <text x="508.55" y="1079.05" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">continue past an unrelated</text>
+      <text x="508.55" y="1106.05" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">non-eagerly-executed mux</text>
+    </g>
+    <g id="caption-H">
+      <text x="847.4" y="819.1" font-family="Liberation Sans" font-size="25.65" text-anchor="middle" font-weight="bold">Rewrite H</text>
+      <text x="847.65" y="847" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">Context: #A == #B == #C</text>
+      <text x="845.6" y="888.1" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">Allows eager execution to</text>
+      <text x="845.6" y="915.9" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">continue past an unrelated</text>
+      <text x="845.6" y="942.9" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">eager-executed mux</text>
+    </g>
+    <text x="854.65" y="1029.85" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">Rewrite F and Rewrite G</text>
+    <text x="854.65" y="1057.95" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">increase the</text>
+    <text x="854.65" y="1084.95" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">applicability of Rewrite D</text>
+    <text x="853.4" y="1126.1" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">Allows eager execution of</text>
+    <text x="853.4" y="1154.05" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">loop re-entry, even if the loop</text>
+    <text x="853.4" y="1181.05" font-family="Liberation Sans" font-size="23.07" text-anchor="middle" font-weight="normal">has multiple exits</text>
+  </g>
+</svg>

@@ -1,0 +1,1147 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2030" height="1074" viewBox="0 0 2030 1074" font-family="DejaVu Sans" font-size="18.6433">
+  <title>NetCilk scheduler efficiency across stealing policies</title>
+  <defs>
+    <clipPath id="panel-a-clip">
+      <rect x="94.7230" y="49.3550" width="393.2500" height="262.6000" />
+    </clipPath>
+    <clipPath id="panel-b-clip">
+      <rect x="593.0700" y="49.3550" width="393.2500" height="262.6000" />
+    </clipPath>
+    <clipPath id="panel-c-clip">
+      <rect x="1091.4170" y="49.3550" width="393.2500" height="262.6000" />
+    </clipPath>
+    <clipPath id="panel-d-clip">
+      <rect x="1589.7640" y="49.3550" width="393.2500" height="262.6000" />
+    </clipPath>
+    <clipPath id="panel-e-clip">
+      <rect x="94.7230" y="392.1650" width="393.2500" height="262.6000" />
+    </clipPath>
+    <clipPath id="panel-f-clip">
+      <rect x="593.0700" y="392.1650" width="393.2500" height="262.6000" />
+    </clipPath>
+    <clipPath id="panel-g-clip">
+      <rect x="1091.4170" y="392.1650" width="393.2500" height="262.6000" />
+    </clipPath>
+    <clipPath id="panel-h-clip">
+      <rect x="1589.7640" y="392.1650" width="393.2500" height="262.6000" />
+    </clipPath>
+    <clipPath id="panel-i-clip">
+      <rect x="94.7230" y="734.9750" width="393.2500" height="262.6000" />
+    </clipPath>
+    <clipPath id="panel-j-clip">
+      <rect x="593.0700" y="734.9750" width="393.2500" height="262.6000" />
+    </clipPath>
+    <clipPath id="panel-k-clip">
+      <rect x="1091.4170" y="734.9750" width="393.2500" height="262.6000" />
+    </clipPath>
+    <clipPath id="panel-l-clip">
+      <rect x="1589.7640" y="734.9750" width="393.2500" height="262.6000" />
+    </clipPath>
+  </defs>
+  <rect width="2030" height="1074" fill="#ffffff" />
+  <g id="panel-a">
+    <g id="panel-a-grid" stroke="#a5a6a5" stroke-width="1.8643" stroke-dasharray="6.898 2.983">
+      <line x1="94.7230" y1="311.9550" x2="94.7230" y2="49.3550" />
+      <line x1="171.5296" y1="311.9550" x2="171.5296" y2="49.3550" />
+      <line x1="248.3363" y1="311.9550" x2="248.3363" y2="49.3550" />
+      <line x1="325.1429" y1="311.9550" x2="325.1429" y2="49.3550" />
+      <line x1="401.9496" y1="311.9550" x2="401.9496" y2="49.3550" />
+      <line x1="478.7562" y1="311.9550" x2="478.7562" y2="49.3550" />
+      <line x1="94.7230" y1="311.9550" x2="487.9730" y2="311.9550" />
+      <line x1="94.7230" y1="247.1155" x2="487.9730" y2="247.1155" />
+      <line x1="94.7230" y1="182.2760" x2="487.9730" y2="182.2760" />
+      <line x1="94.7230" y1="117.4365" x2="487.9730" y2="117.4365" />
+      <line x1="94.7230" y1="52.5970" x2="487.9730" y2="52.5970" />
+    </g>
+    <g id="panel-a-axes">
+      <line x1="94.7230" y1="311.9550" x2="94.7230" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="171.5296" y1="311.9550" x2="171.5296" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="248.3363" y1="311.9550" x2="248.3363" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="325.1429" y1="311.9550" x2="325.1429" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="401.9496" y1="311.9550" x2="401.9496" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="478.7562" y1="311.9550" x2="478.7562" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="94.7230" y1="311.9550" x2="88.1980" y2="311.9550" stroke="#000000" stroke-width="1.4915" />
+      <text x="81.6680" y="319.0350" text-anchor="end">20</text>
+      <line x1="94.7230" y1="247.1155" x2="88.1980" y2="247.1155" stroke="#000000" stroke-width="1.4915" />
+      <text x="81.6680" y="254.1955" text-anchor="end">40</text>
+      <line x1="94.7230" y1="182.2760" x2="88.1980" y2="182.2760" stroke="#000000" stroke-width="1.4915" />
+      <text x="81.6680" y="189.3560" text-anchor="end">60</text>
+      <line x1="94.7230" y1="117.4365" x2="88.1980" y2="117.4365" stroke="#000000" stroke-width="1.4915" />
+      <text x="81.6680" y="124.5165" text-anchor="end">80</text>
+      <line x1="94.7230" y1="52.5970" x2="88.1980" y2="52.5970" stroke="#000000" stroke-width="1.4915" />
+      <text x="81.6680" y="59.6770" text-anchor="end">100</text>
+      <text x="291.3480" y="340.0960" text-anchor="middle">Task Delay (Cycles)</text>
+      <text x="0" y="0" text-anchor="middle" transform="translate(34.923 180.655) rotate(-90)">Efficiency (%)</text>
+    </g>
+    <text x="291.3480" y="38.0200" text-anchor="middle" font-size="22.3720">(a) Benchmark 1, 16 tasks per request</text>
+    <g id="panel-a-curves" clip-path="url(#panel-a-clip)">
+      <g id="panel-a-1-fpga">
+        <polyline points="107.0121,181.8189 119.3011,110.0772 143.8793,67.2896 193.0355,54.9053 291.3480,53.4788 487.9730,53.2616" fill="none" stroke="#1f77b3" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <circle cx="107.0121" cy="181.8189" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="119.3011" cy="110.0772" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="143.8793" cy="67.2896" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="193.0355" cy="54.9053" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="291.3480" cy="53.4788" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="487.9730" cy="53.2616" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-a-2-fpga">
+        <polyline points="107.0121,216.8711 119.3011,181.8059 143.8793,157.3452 193.0355,120.5358 291.3480,87.3218 487.9730,58.9221" fill="none" stroke="#ff7e0e" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <rect x="101.4191" y="211.2781" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="113.7081" y="176.2129" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="138.2863" y="151.7522" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="187.4425" y="114.9428" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="285.7550" y="81.7288" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="482.3800" y="53.3291" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-a-4-fpga">
+        <polyline points="107.0121,254.1473 119.3011,226.7105 143.8793,174.5374 193.0355,131.0009 291.3480,74.2599 487.9730,55.2068" fill="none" stroke="#2c9f2c" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <polygon points="107.0120625,248.55433827160496 101.4190625,259.74033827160497 112.6050625,259.74033827160497" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="119.301125,221.11750123456795 113.708125,232.30350123456793 124.894125,232.30350123456793" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="143.87925,168.94439259259264 138.28625000000002,180.1303925925926 149.47225,180.1303925925926" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="193.0355,125.40790617283953 187.44250000000002,136.59390617283952 198.6285,136.59390617283952" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="291.348,68.66685432098767 285.755,79.85285432098767 296.94100000000003,79.85285432098767" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="487.973,49.61376543209879 482.38,60.799765432098795 493.56600000000003,60.799765432098795" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-a-8-fpga">
+        <polyline points="107.0121,277.5058 119.3011,238.3622 143.8793,174.5893 193.0355,108.2390 291.3480,65.4741 487.9730,54.8242" fill="none" stroke="#d62728" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <path d="M101.4190625,283.0987703703704l11.186,-11.186 M101.4190625,271.91277037037037l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M113.708125,243.95516049382718l11.186,-11.186 M113.708125,232.7691604938272l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M138.28625000000002,180.18226419753088l11.186,-11.186 M138.28625000000002,168.9962641975309l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M187.44250000000002,113.83199753086423l11.186,-11.186 M187.44250000000002,102.64599753086422l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M285.755,71.06710123456791l11.186,-11.186 M285.755,59.88110123456791l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M482.38,60.41721234567903l11.186,-11.186 M482.38,49.231212345679026l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      </g>
+    </g>
+    <rect x="94.7230" y="49.3550" width="393.2500" height="262.6000" fill="none" stroke="#000000" stroke-width="1.4915" />
+    <g id="panel-a-legend" transform="translate(344.568 187.62800000000004)">
+      <rect width="134.0870" height="115.0050" rx="3.7290" fill="#ffffff" fill-opacity="0.8000" stroke="#d6d6d6" stroke-width="1.4600" />
+      <line x1="7.4530" y1="15.0870" x2="44.7440" y2="15.0870" stroke="#1f77b3" stroke-width="2.7965" stroke-linecap="square" />
+      <circle cx="26.1000" cy="15.0870" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="21.6120" text-anchor="start">1 FPGA</text>
+      <line x1="7.4530" y1="42.4410" x2="44.7440" y2="42.4410" stroke="#ff7e0e" stroke-width="2.7965" stroke-linecap="square" />
+      <rect x="20.5070" y="36.8480" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="48.9660" text-anchor="start">2 FPGA</text>
+      <line x1="7.4530" y1="69.7950" x2="44.7440" y2="69.7950" stroke="#2c9f2c" stroke-width="2.7965" stroke-linecap="square" />
+      <polygon points="26.1,64.202 20.507,75.388 31.693,75.388" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="76.3200" text-anchor="start">4 FPGA</text>
+      <line x1="7.4530" y1="97.1490" x2="44.7440" y2="97.1490" stroke="#d62728" stroke-width="2.7965" stroke-linecap="square" />
+      <path d="M20.507,102.742l11.186,-11.186 M20.507,91.556l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      <text x="59.6580" y="103.6740" text-anchor="start">8 FPGA</text>
+    </g>
+  </g>
+  <g id="panel-b">
+    <g id="panel-b-grid" stroke="#a5a6a5" stroke-width="1.8643" stroke-dasharray="6.898 2.983">
+      <line x1="593.0700" y1="311.9550" x2="593.0700" y2="49.3550" />
+      <line x1="669.8766" y1="311.9550" x2="669.8766" y2="49.3550" />
+      <line x1="746.6833" y1="311.9550" x2="746.6833" y2="49.3550" />
+      <line x1="823.4899" y1="311.9550" x2="823.4899" y2="49.3550" />
+      <line x1="900.2966" y1="311.9550" x2="900.2966" y2="49.3550" />
+      <line x1="977.1032" y1="311.9550" x2="977.1032" y2="49.3550" />
+      <line x1="593.0700" y1="311.9550" x2="986.3200" y2="311.9550" />
+      <line x1="593.0700" y1="247.1155" x2="986.3200" y2="247.1155" />
+      <line x1="593.0700" y1="182.2760" x2="986.3200" y2="182.2760" />
+      <line x1="593.0700" y1="117.4365" x2="986.3200" y2="117.4365" />
+      <line x1="593.0700" y1="52.5970" x2="986.3200" y2="52.5970" />
+    </g>
+    <g id="panel-b-axes">
+      <line x1="593.0700" y1="311.9550" x2="593.0700" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="669.8766" y1="311.9550" x2="669.8766" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="746.6833" y1="311.9550" x2="746.6833" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="823.4899" y1="311.9550" x2="823.4899" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="900.2966" y1="311.9550" x2="900.2966" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="977.1032" y1="311.9550" x2="977.1032" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="593.0700" y1="311.9550" x2="586.5450" y2="311.9550" stroke="#000000" stroke-width="1.4915" />
+      <text x="580.0150" y="319.0350" text-anchor="end">20</text>
+      <line x1="593.0700" y1="247.1155" x2="586.5450" y2="247.1155" stroke="#000000" stroke-width="1.4915" />
+      <text x="580.0150" y="254.1955" text-anchor="end">40</text>
+      <line x1="593.0700" y1="182.2760" x2="586.5450" y2="182.2760" stroke="#000000" stroke-width="1.4915" />
+      <text x="580.0150" y="189.3560" text-anchor="end">60</text>
+      <line x1="593.0700" y1="117.4365" x2="586.5450" y2="117.4365" stroke="#000000" stroke-width="1.4915" />
+      <text x="580.0150" y="124.5165" text-anchor="end">80</text>
+      <line x1="593.0700" y1="52.5970" x2="586.5450" y2="52.5970" stroke="#000000" stroke-width="1.4915" />
+      <text x="580.0150" y="59.6770" text-anchor="end">100</text>
+      <text x="789.6950" y="340.0960" text-anchor="middle">Task Delay (Cycles)</text>
+      <text x="0" y="0" text-anchor="middle" transform="translate(533.27 180.655) rotate(-90)">Efficiency (%)</text>
+    </g>
+    <text x="789.6950" y="38.0200" text-anchor="middle" font-size="22.3720">(b) Benchmark 1, 32 tasks per request</text>
+    <g id="panel-b-curves" clip-path="url(#panel-b-clip)">
+      <g id="panel-b-1-fpga">
+        <polyline points="605.3591,181.8189 617.6481,110.0772 642.2262,67.2896 691.3825,54.9053 789.6950,53.4788 986.3200,53.2616" fill="none" stroke="#1f77b3" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <circle cx="605.3591" cy="181.8189" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="617.6481" cy="110.0772" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="642.2262" cy="67.2896" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="691.3825" cy="54.9053" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="789.6950" cy="53.4788" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="986.3200" cy="53.2616" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-b-2-fpga">
+        <polyline points="605.3591,192.5141 617.6481,156.8232 642.2262,112.9204 691.3825,88.5861 789.6950,59.9627 986.3200,53.3329" fill="none" stroke="#ff7e0e" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <rect x="599.7661" y="186.9211" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="612.0551" y="151.2302" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="636.6332" y="107.3274" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="685.7895" y="82.9931" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="784.1020" y="54.3697" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="980.7270" y="47.7399" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-b-4-fpga">
+        <polyline points="605.3591,224.6551 617.6481,186.1469 642.2262,132.8456 691.3825,77.7450 789.6950,55.2327 986.3200,53.8808" fill="none" stroke="#2c9f2c" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <polygon points="605.3590624999999,219.06208888888895 599.7660625,230.24808888888893 610.9520624999999,230.24808888888893" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="617.6481249999999,180.55390617283956 612.055125,191.73990617283954 623.2411249999999,191.73990617283954" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="642.2262499999999,127.25259012345681 636.63325,138.4385901234568 647.8192499999999,138.4385901234568" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="691.3824999999999,72.15197777777782 685.7895,83.33797777777782 696.9754999999999,83.33797777777782" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="789.6949999999999,49.639701234567966 784.102,60.82570123456797 795.2879999999999,60.82570123456797" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="986.3199999999999,48.28779753086418 980.727,59.47379753086419 991.9129999999999,59.47379753086419" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-b-8-fpga">
+        <polyline points="605.3591,228.6654 617.6481,149.7979 642.2262,95.7606 691.3825,66.2392 789.6950,56.3285 986.3200,54.2958" fill="none" stroke="#d62728" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <path d="M599.7660625,234.25841234567903l11.186,-11.186 M599.7660625,223.07241234567906l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M612.055125,155.3908790123457l11.186,-11.186 M612.055125,144.2048790123457l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M636.63325,101.35363456790127l11.186,-11.186 M636.63325,90.16763456790126l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M685.7895,71.83220740740744l11.186,-11.186 M685.7895,60.64620740740743l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M784.102,61.921488888888874l11.186,-11.186 M784.102,50.73548888888887l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M980.727,59.88877037037041l11.186,-11.186 M980.727,48.7027703703704l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      </g>
+    </g>
+    <rect x="593.0700" y="49.3550" width="393.2500" height="262.6000" fill="none" stroke="#000000" stroke-width="1.4915" />
+    <g id="panel-b-legend" transform="translate(842.915 187.62800000000004)">
+      <rect width="134.0870" height="115.0050" rx="3.7290" fill="#ffffff" fill-opacity="0.8000" stroke="#d6d6d6" stroke-width="1.4600" />
+      <line x1="7.4530" y1="15.0870" x2="44.7440" y2="15.0870" stroke="#1f77b3" stroke-width="2.7965" stroke-linecap="square" />
+      <circle cx="26.1000" cy="15.0870" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="21.6120" text-anchor="start">1 FPGA</text>
+      <line x1="7.4530" y1="42.4410" x2="44.7440" y2="42.4410" stroke="#ff7e0e" stroke-width="2.7965" stroke-linecap="square" />
+      <rect x="20.5070" y="36.8480" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="48.9660" text-anchor="start">2 FPGA</text>
+      <line x1="7.4530" y1="69.7950" x2="44.7440" y2="69.7950" stroke="#2c9f2c" stroke-width="2.7965" stroke-linecap="square" />
+      <polygon points="26.1,64.202 20.507,75.388 31.693,75.388" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="76.3200" text-anchor="start">4 FPGA</text>
+      <line x1="7.4530" y1="97.1490" x2="44.7440" y2="97.1490" stroke="#d62728" stroke-width="2.7965" stroke-linecap="square" />
+      <path d="M20.507,102.742l11.186,-11.186 M20.507,91.556l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      <text x="59.6580" y="103.6740" text-anchor="start">8 FPGA</text>
+    </g>
+  </g>
+  <g id="panel-c">
+    <g id="panel-c-grid" stroke="#a5a6a5" stroke-width="1.8643" stroke-dasharray="6.898 2.983">
+      <line x1="1091.4170" y1="311.9550" x2="1091.4170" y2="49.3550" />
+      <line x1="1168.2236" y1="311.9550" x2="1168.2236" y2="49.3550" />
+      <line x1="1245.0303" y1="311.9550" x2="1245.0303" y2="49.3550" />
+      <line x1="1321.8369" y1="311.9550" x2="1321.8369" y2="49.3550" />
+      <line x1="1398.6436" y1="311.9550" x2="1398.6436" y2="49.3550" />
+      <line x1="1475.4502" y1="311.9550" x2="1475.4502" y2="49.3550" />
+      <line x1="1091.4170" y1="311.9550" x2="1484.6670" y2="311.9550" />
+      <line x1="1091.4170" y1="247.1155" x2="1484.6670" y2="247.1155" />
+      <line x1="1091.4170" y1="182.2760" x2="1484.6670" y2="182.2760" />
+      <line x1="1091.4170" y1="117.4365" x2="1484.6670" y2="117.4365" />
+      <line x1="1091.4170" y1="52.5970" x2="1484.6670" y2="52.5970" />
+    </g>
+    <g id="panel-c-axes">
+      <line x1="1091.4170" y1="311.9550" x2="1091.4170" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1168.2236" y1="311.9550" x2="1168.2236" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1245.0303" y1="311.9550" x2="1245.0303" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1321.8369" y1="311.9550" x2="1321.8369" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1398.6436" y1="311.9550" x2="1398.6436" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1475.4502" y1="311.9550" x2="1475.4502" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1091.4170" y1="311.9550" x2="1084.8920" y2="311.9550" stroke="#000000" stroke-width="1.4915" />
+      <text x="1078.3620" y="319.0350" text-anchor="end">20</text>
+      <line x1="1091.4170" y1="247.1155" x2="1084.8920" y2="247.1155" stroke="#000000" stroke-width="1.4915" />
+      <text x="1078.3620" y="254.1955" text-anchor="end">40</text>
+      <line x1="1091.4170" y1="182.2760" x2="1084.8920" y2="182.2760" stroke="#000000" stroke-width="1.4915" />
+      <text x="1078.3620" y="189.3560" text-anchor="end">60</text>
+      <line x1="1091.4170" y1="117.4365" x2="1084.8920" y2="117.4365" stroke="#000000" stroke-width="1.4915" />
+      <text x="1078.3620" y="124.5165" text-anchor="end">80</text>
+      <line x1="1091.4170" y1="52.5970" x2="1084.8920" y2="52.5970" stroke="#000000" stroke-width="1.4915" />
+      <text x="1078.3620" y="59.6770" text-anchor="end">100</text>
+      <text x="1288.0420" y="340.0960" text-anchor="middle">Task Delay (Cycles)</text>
+      <text x="0" y="0" text-anchor="middle" transform="translate(1031.617 180.655) rotate(-90)">Efficiency (%)</text>
+    </g>
+    <text x="1288.0420" y="38.0200" text-anchor="middle" font-size="22.3720">(c) Benchmark 1, 64 tasks per request</text>
+    <g id="panel-c-curves" clip-path="url(#panel-c-clip)">
+      <g id="panel-c-1-fpga">
+        <polyline points="1103.7061,181.8189 1115.9951,110.0772 1140.5732,67.2896 1189.7295,54.9053 1288.0420,53.4788 1484.6670,53.2616" fill="none" stroke="#1f77b3" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <circle cx="1103.7061" cy="181.8189" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1115.9951" cy="110.0772" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1140.5732" cy="67.2896" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1189.7295" cy="54.9053" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1288.0420" cy="53.4788" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1484.6670" cy="53.2616" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-c-2-fpga">
+        <polyline points="1103.7061,175.7110 1115.9951,129.3248 1140.5732,88.6996 1189.7295,61.6680 1288.0420,53.8581 1484.6670,53.3167" fill="none" stroke="#ff7e0e" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <rect x="1098.1131" y="170.1180" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1110.4021" y="123.7318" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1134.9802" y="83.1066" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1184.1365" y="56.0750" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1282.4490" y="48.2651" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1479.0740" y="47.7237" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-c-4-fpga">
+        <polyline points="1103.7061,190.1929 1115.9951,138.8238 1140.5732,80.1084 1189.7295,58.4163 1288.0420,54.2925 1484.6670,53.3394" fill="none" stroke="#2c9f2c" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <polygon points="1103.7060625,184.59989135802473 1098.1130624999998,195.7858913580247 1109.2990625,195.7858913580247" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1115.995125,133.23079259259262 1110.4021249999998,144.4167925925926 1121.588125,144.4167925925926" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1140.57325,74.5153777777778 1134.9802499999998,85.70137777777781 1146.16625,85.70137777777781" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1189.7295,52.82332098765433 1184.1364999999998,64.00932098765433 1195.3225,64.00932098765433" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1288.042,48.69952839506176 1282.4489999999998,59.88552839506177 1293.635,59.88552839506177" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1484.667,47.746387654321 1479.0739999999998,58.932387654321005 1490.26,58.932387654321005" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-c-8-fpga">
+        <polyline points="1103.7061,163.3266 1115.9951,110.9882 1140.5732,76.8988 1189.7295,57.8490 1288.0420,55.9557 1484.6670,54.3541" fill="none" stroke="#d62728" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <path d="M1098.1130624999998,168.91964197530865l11.186,-11.186 M1098.1130624999998,157.73364197530867l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1110.4021249999998,116.58119259259261l11.186,-11.186 M1110.4021249999998,105.39519259259261l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1134.9802499999998,82.49182222222221l11.186,-11.186 M1134.9802499999998,71.3058222222222l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1184.1364999999998,63.44197530864203l11.186,-11.186 M1184.1364999999998,52.25597530864202l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1282.4489999999998,61.54866172839509l11.186,-11.186 M1282.4489999999998,50.36266172839508l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1479.0739999999998,59.94712592592599l11.186,-11.186 M1479.0739999999998,48.76112592592598l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      </g>
+    </g>
+    <rect x="1091.4170" y="49.3550" width="393.2500" height="262.6000" fill="none" stroke="#000000" stroke-width="1.4915" />
+    <g id="panel-c-legend" transform="translate(1341.262 187.62800000000004)">
+      <rect width="134.0870" height="115.0050" rx="3.7290" fill="#ffffff" fill-opacity="0.8000" stroke="#d6d6d6" stroke-width="1.4600" />
+      <line x1="7.4530" y1="15.0870" x2="44.7440" y2="15.0870" stroke="#1f77b3" stroke-width="2.7965" stroke-linecap="square" />
+      <circle cx="26.1000" cy="15.0870" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="21.6120" text-anchor="start">1 FPGA</text>
+      <line x1="7.4530" y1="42.4410" x2="44.7440" y2="42.4410" stroke="#ff7e0e" stroke-width="2.7965" stroke-linecap="square" />
+      <rect x="20.5070" y="36.8480" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="48.9660" text-anchor="start">2 FPGA</text>
+      <line x1="7.4530" y1="69.7950" x2="44.7440" y2="69.7950" stroke="#2c9f2c" stroke-width="2.7965" stroke-linecap="square" />
+      <polygon points="26.1,64.202 20.507,75.388 31.693,75.388" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="76.3200" text-anchor="start">4 FPGA</text>
+      <line x1="7.4530" y1="97.1490" x2="44.7440" y2="97.1490" stroke="#d62728" stroke-width="2.7965" stroke-linecap="square" />
+      <path d="M20.507,102.742l11.186,-11.186 M20.507,91.556l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      <text x="59.6580" y="103.6740" text-anchor="start">8 FPGA</text>
+    </g>
+  </g>
+  <g id="panel-d">
+    <g id="panel-d-grid" stroke="#a5a6a5" stroke-width="1.8643" stroke-dasharray="6.898 2.983">
+      <line x1="1589.7640" y1="311.9550" x2="1589.7640" y2="49.3550" />
+      <line x1="1666.5706" y1="311.9550" x2="1666.5706" y2="49.3550" />
+      <line x1="1743.3773" y1="311.9550" x2="1743.3773" y2="49.3550" />
+      <line x1="1820.1839" y1="311.9550" x2="1820.1839" y2="49.3550" />
+      <line x1="1896.9906" y1="311.9550" x2="1896.9906" y2="49.3550" />
+      <line x1="1973.7972" y1="311.9550" x2="1973.7972" y2="49.3550" />
+      <line x1="1589.7640" y1="311.9550" x2="1983.0140" y2="311.9550" />
+      <line x1="1589.7640" y1="247.1155" x2="1983.0140" y2="247.1155" />
+      <line x1="1589.7640" y1="182.2760" x2="1983.0140" y2="182.2760" />
+      <line x1="1589.7640" y1="117.4365" x2="1983.0140" y2="117.4365" />
+      <line x1="1589.7640" y1="52.5970" x2="1983.0140" y2="52.5970" />
+    </g>
+    <g id="panel-d-axes">
+      <line x1="1589.7640" y1="311.9550" x2="1589.7640" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1666.5706" y1="311.9550" x2="1666.5706" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1743.3773" y1="311.9550" x2="1743.3773" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1820.1839" y1="311.9550" x2="1820.1839" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1896.9906" y1="311.9550" x2="1896.9906" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1973.7972" y1="311.9550" x2="1973.7972" y2="318.4800" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1589.7640" y1="311.9550" x2="1583.2390" y2="311.9550" stroke="#000000" stroke-width="1.4915" />
+      <text x="1576.7090" y="319.0350" text-anchor="end">20</text>
+      <line x1="1589.7640" y1="247.1155" x2="1583.2390" y2="247.1155" stroke="#000000" stroke-width="1.4915" />
+      <text x="1576.7090" y="254.1955" text-anchor="end">40</text>
+      <line x1="1589.7640" y1="182.2760" x2="1583.2390" y2="182.2760" stroke="#000000" stroke-width="1.4915" />
+      <text x="1576.7090" y="189.3560" text-anchor="end">60</text>
+      <line x1="1589.7640" y1="117.4365" x2="1583.2390" y2="117.4365" stroke="#000000" stroke-width="1.4915" />
+      <text x="1576.7090" y="124.5165" text-anchor="end">80</text>
+      <line x1="1589.7640" y1="52.5970" x2="1583.2390" y2="52.5970" stroke="#000000" stroke-width="1.4915" />
+      <text x="1576.7090" y="59.6770" text-anchor="end">100</text>
+      <text x="1786.3890" y="340.0960" text-anchor="middle">Task Delay (Cycles)</text>
+      <text x="0" y="0" text-anchor="middle" transform="translate(1529.964 180.655) rotate(-90)">Efficiency (%)</text>
+    </g>
+    <text x="1786.3890" y="38.0200" text-anchor="middle" font-size="22.3720">(d) Benchmark 1, 128 tasks per request</text>
+    <g id="panel-d-curves" clip-path="url(#panel-d-clip)">
+      <g id="panel-d-1-fpga">
+        <polyline points="1602.0531,181.8189 1614.3421,110.0772 1638.9202,67.2896 1688.0765,54.9053 1786.3890,53.4788 1983.0140,53.2616" fill="none" stroke="#1f77b3" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <circle cx="1602.0531" cy="181.8189" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1614.3421" cy="110.0772" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1638.9202" cy="67.2896" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1688.0765" cy="54.9053" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1786.3890" cy="53.4788" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1983.0140" cy="53.2616" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-d-2-fpga">
+        <polyline points="1602.0531,151.5032 1614.3421,100.8959 1638.9202,66.4435 1688.0765,54.9247 1786.3890,53.5339 1983.0140,53.1578" fill="none" stroke="#ff7e0e" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <rect x="1596.4601" y="145.9102" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1608.7491" y="95.3029" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1633.3272" y="60.8505" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1682.4835" y="49.3317" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1780.7960" y="47.9409" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1977.4210" y="47.5648" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-d-4-fpga">
+        <polyline points="1602.0531,119.0996 1614.3421,95.8417 1638.9202,63.3571 1688.0765,55.3008 1786.3890,53.8160 1983.0140,53.1740" fill="none" stroke="#2c9f2c" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <polygon points="1602.0530625,113.50661481481485 1596.4600624999998,124.69261481481486 1607.6460625,124.69261481481486" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1614.342125,90.24868395061729 1608.7491249999998,101.4346839506173 1619.935125,101.4346839506173" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1638.92025,57.76409135802474 1633.3272499999998,68.95009135802475 1644.51325,68.95009135802475" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1688.0765,49.70778271604941 1682.4834999999998,60.893782716049415 1693.6695,60.893782716049415" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1786.389,48.22295802469138 1780.7959999999998,59.40895802469139 1791.982,59.40895802469139" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1983.014,47.58104691358024 1977.4209999999998,58.767046913580245 1988.607,58.767046913580245" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-d-8-fpga">
+        <polyline points="1602.0531,129.4966 1614.3421,81.6840 1638.9202,63.8693 1688.0765,57.9073 1786.3890,54.9506 1983.0140,58.0727" fill="none" stroke="#d62728" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <path d="M1596.4600624999998,135.08962962962963l11.186,-11.186 M1596.4600624999998,123.90362962962963l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1608.7491249999998,87.27697777777779l11.186,-11.186 M1608.7491249999998,76.09097777777778l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1633.3272499999998,69.46232345679017l11.186,-11.186 M1633.3272499999998,58.276323456790166l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1682.4834999999998,63.50033086419758l11.186,-11.186 M1682.4834999999998,52.31433086419757l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1780.7959999999998,60.543649382716055l11.186,-11.186 M1780.7959999999998,49.35764938271605l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1977.4209999999998,63.66567160493828l11.186,-11.186 M1977.4209999999998,52.479671604938275l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      </g>
+    </g>
+    <rect x="1589.7640" y="49.3550" width="393.2500" height="262.6000" fill="none" stroke="#000000" stroke-width="1.4915" />
+    <g id="panel-d-legend" transform="translate(1839.609 187.62800000000004)">
+      <rect width="134.0870" height="115.0050" rx="3.7290" fill="#ffffff" fill-opacity="0.8000" stroke="#d6d6d6" stroke-width="1.4600" />
+      <line x1="7.4530" y1="15.0870" x2="44.7440" y2="15.0870" stroke="#1f77b3" stroke-width="2.7965" stroke-linecap="square" />
+      <circle cx="26.1000" cy="15.0870" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="21.6120" text-anchor="start">1 FPGA</text>
+      <line x1="7.4530" y1="42.4410" x2="44.7440" y2="42.4410" stroke="#ff7e0e" stroke-width="2.7965" stroke-linecap="square" />
+      <rect x="20.5070" y="36.8480" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="48.9660" text-anchor="start">2 FPGA</text>
+      <line x1="7.4530" y1="69.7950" x2="44.7440" y2="69.7950" stroke="#2c9f2c" stroke-width="2.7965" stroke-linecap="square" />
+      <polygon points="26.1,64.202 20.507,75.388 31.693,75.388" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="76.3200" text-anchor="start">4 FPGA</text>
+      <line x1="7.4530" y1="97.1490" x2="44.7440" y2="97.1490" stroke="#d62728" stroke-width="2.7965" stroke-linecap="square" />
+      <path d="M20.507,102.742l11.186,-11.186 M20.507,91.556l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      <text x="59.6580" y="103.6740" text-anchor="start">8 FPGA</text>
+    </g>
+  </g>
+  <g id="panel-e">
+    <g id="panel-e-grid" stroke="#a5a6a5" stroke-width="1.8643" stroke-dasharray="6.898 2.983">
+      <line x1="94.7230" y1="654.7650" x2="94.7230" y2="392.1650" />
+      <line x1="171.5296" y1="654.7650" x2="171.5296" y2="392.1650" />
+      <line x1="248.3363" y1="654.7650" x2="248.3363" y2="392.1650" />
+      <line x1="325.1429" y1="654.7650" x2="325.1429" y2="392.1650" />
+      <line x1="401.9496" y1="654.7650" x2="401.9496" y2="392.1650" />
+      <line x1="478.7562" y1="654.7650" x2="478.7562" y2="392.1650" />
+      <line x1="94.7230" y1="654.7650" x2="487.9730" y2="654.7650" />
+      <line x1="94.7230" y1="589.9255" x2="487.9730" y2="589.9255" />
+      <line x1="94.7230" y1="525.0860" x2="487.9730" y2="525.0860" />
+      <line x1="94.7230" y1="460.2465" x2="487.9730" y2="460.2465" />
+      <line x1="94.7230" y1="395.4070" x2="487.9730" y2="395.4070" />
+    </g>
+    <g id="panel-e-axes">
+      <line x1="94.7230" y1="654.7650" x2="94.7230" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="171.5296" y1="654.7650" x2="171.5296" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="248.3363" y1="654.7650" x2="248.3363" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="325.1429" y1="654.7650" x2="325.1429" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="401.9496" y1="654.7650" x2="401.9496" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="478.7562" y1="654.7650" x2="478.7562" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="94.7230" y1="654.7650" x2="88.1980" y2="654.7650" stroke="#000000" stroke-width="1.4915" />
+      <text x="81.6680" y="661.8450" text-anchor="end">20</text>
+      <line x1="94.7230" y1="589.9255" x2="88.1980" y2="589.9255" stroke="#000000" stroke-width="1.4915" />
+      <text x="81.6680" y="597.0055" text-anchor="end">40</text>
+      <line x1="94.7230" y1="525.0860" x2="88.1980" y2="525.0860" stroke="#000000" stroke-width="1.4915" />
+      <text x="81.6680" y="532.1660" text-anchor="end">60</text>
+      <line x1="94.7230" y1="460.2465" x2="88.1980" y2="460.2465" stroke="#000000" stroke-width="1.4915" />
+      <text x="81.6680" y="467.3265" text-anchor="end">80</text>
+      <line x1="94.7230" y1="395.4070" x2="88.1980" y2="395.4070" stroke="#000000" stroke-width="1.4915" />
+      <text x="81.6680" y="402.4870" text-anchor="end">100</text>
+      <text x="291.3480" y="682.9060" text-anchor="middle">Task Delay (Cycles)</text>
+      <text x="0" y="0" text-anchor="middle" transform="translate(34.923 523.465) rotate(-90)">Efficiency (%)</text>
+    </g>
+    <text x="291.3480" y="380.9800" text-anchor="middle" font-size="22.3720">(e) Benchmark 2, 16 tasks per request</text>
+    <g id="panel-e-curves" clip-path="url(#panel-e-clip)">
+      <g id="panel-e-1-fpga">
+        <polyline points="107.0121,581.1333 119.3011,509.6088 143.8793,428.3098 193.0355,398.5290 291.3480,395.7085 487.9730,395.6469" fill="none" stroke="#1f77b3" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <circle cx="107.0121" cy="581.1333" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="119.3011" cy="509.6088" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="143.8793" cy="428.3098" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="193.0355" cy="398.5290" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="291.3480" cy="395.7085" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="487.9730" cy="395.6469" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-e-2-fpga">
+        <polyline points="107.0121,609.0272 119.3011,535.7586 143.8793,493.3406 193.0355,456.2070 291.3480,444.4321 487.9730,411.7725" fill="none" stroke="#ff7e0e" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <rect x="101.4191" y="603.4342" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="113.7081" y="530.1656" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="138.2863" y="487.7476" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="187.4425" y="450.6140" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="285.7550" y="438.8391" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="482.3800" y="406.1795" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-e-4-fpga">
+        <polyline points="107.0121,608.1648 119.3011,549.5921 143.8793,543.0011 193.0355,496.9554 291.3480,437.5916 487.9730,401.8844" fill="none" stroke="#2c9f2c" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <polygon points="107.0120625,602.5718469135803 101.4190625,613.7578469135802 112.6050625,613.7578469135802" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="119.301125,543.9990790123458 113.708125,555.1850790123457 124.894125,555.1850790123457" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="143.87925,537.4081432098767 138.28625000000002,548.5941432098766 149.47225,548.5941432098766" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="193.0355,491.3623679012346 187.44250000000002,502.54836790123466 198.6285,502.54836790123466" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="291.348,431.9985580246915 285.755,443.1845580246915 296.94100000000003,443.1845580246915" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="487.973,396.2914419753087 482.38,407.47744197530875 493.56600000000003,407.47744197530875" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-e-8-fpga">
+        <polyline points="107.0121,632.0225 119.3011,588.1586 143.8793,542.6964 193.0355,467.8943 291.3480,418.4282 487.9730,398.3021" fill="none" stroke="#d62728" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <path d="M101.4190625,637.6155432098766l11.186,-11.186 M101.4190625,626.4295432098767l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M113.708125,593.7516172839506l11.186,-11.186 M113.708125,582.5656172839507l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M138.28625000000002,548.2893975308642l11.186,-11.186 M138.28625000000002,537.1033975308643l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M187.44250000000002,473.48730123456795l11.186,-11.186 M187.44250000000002,462.3013012345679l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M285.755,424.0212419753087l11.186,-11.186 M285.755,412.8352419753087l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M482.38,403.89505925925937l11.186,-11.186 M482.38,392.70905925925933l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      </g>
+    </g>
+    <rect x="94.7230" y="392.1650" width="393.2500" height="262.6000" fill="none" stroke="#000000" stroke-width="1.4915" />
+    <g id="panel-e-legend" transform="translate(344.568 530.4380000000001)">
+      <rect width="134.0870" height="115.0050" rx="3.7290" fill="#ffffff" fill-opacity="0.8000" stroke="#d6d6d6" stroke-width="1.4600" />
+      <line x1="7.4530" y1="15.0870" x2="44.7440" y2="15.0870" stroke="#1f77b3" stroke-width="2.7965" stroke-linecap="square" />
+      <circle cx="26.1000" cy="15.0870" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="21.6120" text-anchor="start">1 FPGA</text>
+      <line x1="7.4530" y1="42.4410" x2="44.7440" y2="42.4410" stroke="#ff7e0e" stroke-width="2.7965" stroke-linecap="square" />
+      <rect x="20.5070" y="36.8480" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="48.9660" text-anchor="start">2 FPGA</text>
+      <line x1="7.4530" y1="69.7950" x2="44.7440" y2="69.7950" stroke="#2c9f2c" stroke-width="2.7965" stroke-linecap="square" />
+      <polygon points="26.1,64.202 20.507,75.388 31.693,75.388" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="76.3200" text-anchor="start">4 FPGA</text>
+      <line x1="7.4530" y1="97.1490" x2="44.7440" y2="97.1490" stroke="#d62728" stroke-width="2.7965" stroke-linecap="square" />
+      <path d="M20.507,102.742l11.186,-11.186 M20.507,91.556l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      <text x="59.6580" y="103.6740" text-anchor="start">8 FPGA</text>
+    </g>
+  </g>
+  <g id="panel-f">
+    <g id="panel-f-grid" stroke="#a5a6a5" stroke-width="1.8643" stroke-dasharray="6.898 2.983">
+      <line x1="593.0700" y1="654.7650" x2="593.0700" y2="392.1650" />
+      <line x1="669.8766" y1="654.7650" x2="669.8766" y2="392.1650" />
+      <line x1="746.6833" y1="654.7650" x2="746.6833" y2="392.1650" />
+      <line x1="823.4899" y1="654.7650" x2="823.4899" y2="392.1650" />
+      <line x1="900.2966" y1="654.7650" x2="900.2966" y2="392.1650" />
+      <line x1="977.1032" y1="654.7650" x2="977.1032" y2="392.1650" />
+      <line x1="593.0700" y1="654.7650" x2="986.3200" y2="654.7650" />
+      <line x1="593.0700" y1="589.9255" x2="986.3200" y2="589.9255" />
+      <line x1="593.0700" y1="525.0860" x2="986.3200" y2="525.0860" />
+      <line x1="593.0700" y1="460.2465" x2="986.3200" y2="460.2465" />
+      <line x1="593.0700" y1="395.4070" x2="986.3200" y2="395.4070" />
+    </g>
+    <g id="panel-f-axes">
+      <line x1="593.0700" y1="654.7650" x2="593.0700" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="669.8766" y1="654.7650" x2="669.8766" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="746.6833" y1="654.7650" x2="746.6833" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="823.4899" y1="654.7650" x2="823.4899" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="900.2966" y1="654.7650" x2="900.2966" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="977.1032" y1="654.7650" x2="977.1032" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="593.0700" y1="654.7650" x2="586.5450" y2="654.7650" stroke="#000000" stroke-width="1.4915" />
+      <text x="580.0150" y="661.8450" text-anchor="end">20</text>
+      <line x1="593.0700" y1="589.9255" x2="586.5450" y2="589.9255" stroke="#000000" stroke-width="1.4915" />
+      <text x="580.0150" y="597.0055" text-anchor="end">40</text>
+      <line x1="593.0700" y1="525.0860" x2="586.5450" y2="525.0860" stroke="#000000" stroke-width="1.4915" />
+      <text x="580.0150" y="532.1660" text-anchor="end">60</text>
+      <line x1="593.0700" y1="460.2465" x2="586.5450" y2="460.2465" stroke="#000000" stroke-width="1.4915" />
+      <text x="580.0150" y="467.3265" text-anchor="end">80</text>
+      <line x1="593.0700" y1="395.4070" x2="586.5450" y2="395.4070" stroke="#000000" stroke-width="1.4915" />
+      <text x="580.0150" y="402.4870" text-anchor="end">100</text>
+      <text x="789.6950" y="682.9060" text-anchor="middle">Task Delay (Cycles)</text>
+      <text x="0" y="0" text-anchor="middle" transform="translate(533.27 523.465) rotate(-90)">Efficiency (%)</text>
+    </g>
+    <text x="789.6950" y="380.9800" text-anchor="middle" font-size="22.3720">(f) Benchmark 2, 32 tasks per request</text>
+    <g id="panel-f-curves" clip-path="url(#panel-f-clip)">
+      <g id="panel-f-1-fpga">
+        <polyline points="605.3591,581.1333 617.6481,509.6088 642.2262,428.3098 691.3825,398.5290 789.6950,395.7085 986.3200,395.6469" fill="none" stroke="#1f77b3" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <circle cx="605.3591" cy="581.1333" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="617.6481" cy="509.6088" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="642.2262" cy="428.3098" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="691.3825" cy="398.5290" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="789.6950" cy="395.7085" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="986.3200" cy="395.6469" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-f-2-fpga">
+        <polyline points="605.3591,603.0944 617.6481,515.2369 642.2262,471.0520 691.3825,442.5550 789.6950,408.7380 986.3200,396.7394" fill="none" stroke="#ff7e0e" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <rect x="599.7661" y="597.5014" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="612.0551" y="509.6439" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="636.6332" y="465.4590" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="685.7895" y="436.9620" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="784.1020" y="403.1450" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="980.7270" y="391.1464" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-f-4-fpga">
+        <polyline points="605.3591,580.5076 617.6481,517.8467 642.2262,494.0441 691.3825,437.4943 789.6950,404.3127 986.3200,395.9905" fill="none" stroke="#2c9f2c" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <polygon points="605.3590624999999,574.9145555555557 599.7660625,586.1005555555556 610.9520624999999,586.1005555555556" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="617.6481249999999,512.2536567901236 612.055125,523.4396567901235 623.2411249999999,523.4396567901235" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="642.2262499999999,488.45107407407414 636.63325,499.6370740740742 647.8192499999999,499.6370740740742" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="691.3824999999999,431.90129876543216 685.7895,443.0872987654322 696.9754999999999,443.0872987654322" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="789.6949999999999,398.7196814814816 784.102,409.9056814814816 795.2879999999999,409.9056814814816" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="986.3199999999999,390.3975308641976 980.727,401.58353086419766 991.9129999999999,401.58353086419766" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-f-8-fpga">
+        <polyline points="605.3591,564.2653 617.6481,521.7111 642.2262,447.8848 691.3825,415.0339 789.6950,399.3752 986.3200,396.1105" fill="none" stroke="#d62728" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <path d="M599.7660625,569.8582592592593l11.186,-11.186 M599.7660625,558.6722592592594l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M612.055125,527.3040913580247l11.186,-11.186 M612.055125,516.1180913580248l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M636.63325,453.4778296296297l11.186,-11.186 M636.63325,442.29182962962966l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M685.7895,420.6268938271606l11.186,-11.186 M685.7895,409.44089382716055l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M784.102,404.9681530864199l11.186,-11.186 M784.102,393.78215308641984l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M980.727,401.7034839506174l11.186,-11.186 M980.727,390.51748395061736l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      </g>
+    </g>
+    <rect x="593.0700" y="392.1650" width="393.2500" height="262.6000" fill="none" stroke="#000000" stroke-width="1.4915" />
+    <g id="panel-f-legend" transform="translate(842.915 530.4380000000001)">
+      <rect width="134.0870" height="115.0050" rx="3.7290" fill="#ffffff" fill-opacity="0.8000" stroke="#d6d6d6" stroke-width="1.4600" />
+      <line x1="7.4530" y1="15.0870" x2="44.7440" y2="15.0870" stroke="#1f77b3" stroke-width="2.7965" stroke-linecap="square" />
+      <circle cx="26.1000" cy="15.0870" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="21.6120" text-anchor="start">1 FPGA</text>
+      <line x1="7.4530" y1="42.4410" x2="44.7440" y2="42.4410" stroke="#ff7e0e" stroke-width="2.7965" stroke-linecap="square" />
+      <rect x="20.5070" y="36.8480" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="48.9660" text-anchor="start">2 FPGA</text>
+      <line x1="7.4530" y1="69.7950" x2="44.7440" y2="69.7950" stroke="#2c9f2c" stroke-width="2.7965" stroke-linecap="square" />
+      <polygon points="26.1,64.202 20.507,75.388 31.693,75.388" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="76.3200" text-anchor="start">4 FPGA</text>
+      <line x1="7.4530" y1="97.1490" x2="44.7440" y2="97.1490" stroke="#d62728" stroke-width="2.7965" stroke-linecap="square" />
+      <path d="M20.507,102.742l11.186,-11.186 M20.507,91.556l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      <text x="59.6580" y="103.6740" text-anchor="start">8 FPGA</text>
+    </g>
+  </g>
+  <g id="panel-g">
+    <g id="panel-g-grid" stroke="#a5a6a5" stroke-width="1.8643" stroke-dasharray="6.898 2.983">
+      <line x1="1091.4170" y1="654.7650" x2="1091.4170" y2="392.1650" />
+      <line x1="1168.2236" y1="654.7650" x2="1168.2236" y2="392.1650" />
+      <line x1="1245.0303" y1="654.7650" x2="1245.0303" y2="392.1650" />
+      <line x1="1321.8369" y1="654.7650" x2="1321.8369" y2="392.1650" />
+      <line x1="1398.6436" y1="654.7650" x2="1398.6436" y2="392.1650" />
+      <line x1="1475.4502" y1="654.7650" x2="1475.4502" y2="392.1650" />
+      <line x1="1091.4170" y1="654.7650" x2="1484.6670" y2="654.7650" />
+      <line x1="1091.4170" y1="589.9255" x2="1484.6670" y2="589.9255" />
+      <line x1="1091.4170" y1="525.0860" x2="1484.6670" y2="525.0860" />
+      <line x1="1091.4170" y1="460.2465" x2="1484.6670" y2="460.2465" />
+      <line x1="1091.4170" y1="395.4070" x2="1484.6670" y2="395.4070" />
+    </g>
+    <g id="panel-g-axes">
+      <line x1="1091.4170" y1="654.7650" x2="1091.4170" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1168.2236" y1="654.7650" x2="1168.2236" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1245.0303" y1="654.7650" x2="1245.0303" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1321.8369" y1="654.7650" x2="1321.8369" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1398.6436" y1="654.7650" x2="1398.6436" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1475.4502" y1="654.7650" x2="1475.4502" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1091.4170" y1="654.7650" x2="1084.8920" y2="654.7650" stroke="#000000" stroke-width="1.4915" />
+      <text x="1078.3620" y="661.8450" text-anchor="end">20</text>
+      <line x1="1091.4170" y1="589.9255" x2="1084.8920" y2="589.9255" stroke="#000000" stroke-width="1.4915" />
+      <text x="1078.3620" y="597.0055" text-anchor="end">40</text>
+      <line x1="1091.4170" y1="525.0860" x2="1084.8920" y2="525.0860" stroke="#000000" stroke-width="1.4915" />
+      <text x="1078.3620" y="532.1660" text-anchor="end">60</text>
+      <line x1="1091.4170" y1="460.2465" x2="1084.8920" y2="460.2465" stroke="#000000" stroke-width="1.4915" />
+      <text x="1078.3620" y="467.3265" text-anchor="end">80</text>
+      <line x1="1091.4170" y1="395.4070" x2="1084.8920" y2="395.4070" stroke="#000000" stroke-width="1.4915" />
+      <text x="1078.3620" y="402.4870" text-anchor="end">100</text>
+      <text x="1288.0420" y="682.9060" text-anchor="middle">Task Delay (Cycles)</text>
+      <text x="0" y="0" text-anchor="middle" transform="translate(1031.617 523.465) rotate(-90)">Efficiency (%)</text>
+    </g>
+    <text x="1288.0420" y="380.9800" text-anchor="middle" font-size="22.3720">(g) Benchmark 2, 64 tasks per request</text>
+    <g id="panel-g-curves" clip-path="url(#panel-g-clip)">
+      <g id="panel-g-1-fpga">
+        <polyline points="1103.7061,581.1333 1115.9951,509.6088 1140.5732,428.3098 1189.7295,398.5290 1288.0420,395.7085 1484.6670,395.6469" fill="none" stroke="#1f77b3" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <circle cx="1103.7061" cy="581.1333" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1115.9951" cy="509.6088" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1140.5732" cy="428.3098" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1189.7295" cy="398.5290" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1288.0420" cy="395.7085" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1484.6670" cy="395.6469" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-g-2-fpga">
+        <polyline points="1103.7061,588.9788 1115.9951,485.3491 1140.5732,442.6652 1189.7295,410.3784 1288.0420,397.0571 1484.6670,395.6858" fill="none" stroke="#ff7e0e" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <rect x="1098.1131" y="583.3858" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1110.4021" y="479.7561" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1134.9802" y="437.0722" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1184.1365" y="404.7854" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1282.4490" y="391.4641" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1479.0740" y="390.0928" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-g-4-fpga">
+        <polyline points="1103.7061,534.6887 1115.9951,475.2828 1140.5732,438.2205 1189.7295,406.8382 1288.0420,396.1397 1484.6670,395.7085" fill="none" stroke="#2c9f2c" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <polygon points="1103.7060625,529.0957185185187 1098.1130624999998,540.2817185185186 1109.2990625,540.2817185185186" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1115.995125,469.689762962963 1110.4021249999998,480.87576296296305 1121.588125,480.87576296296305" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1140.57325,432.627501234568 1134.9802499999998,443.81350123456804 1146.16625,443.81350123456804" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1189.7295,401.24518024691366 1184.1364999999998,412.4311802469137 1195.3225,412.4311802469137" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1288.042,390.5466617283951 1282.4489999999998,401.73266172839516 1293.635,401.73266172839516" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1484.667,390.11547901234576 1479.0739999999998,401.3014790123458 1490.26,401.3014790123458" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-g-8-fpga">
+        <polyline points="1103.7061,536.6631 1115.9951,452.7705 1140.5732,416.9596 1189.7295,402.1049 1288.0420,396.1461 1484.6670,395.9549" fill="none" stroke="#d62728" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <path d="M1098.1130624999998,542.2560814814815l11.186,-11.186 M1098.1130624999998,531.0700814814816l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1110.4021249999998,458.3634864197532l11.186,-11.186 M1110.4021249999998,447.17748641975317l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1134.9802499999998,422.5526271604939l11.186,-11.186 M1134.9802499999998,411.36662716049386l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1184.1364999999998,407.6978962962964l11.186,-11.186 M1184.1364999999998,396.51189629629636l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1282.4489999999998,401.73914567901244l11.186,-11.186 M1282.4489999999998,390.5531456790124l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1479.0739999999998,401.54786913580256l11.186,-11.186 M1479.0739999999998,390.3618691358025l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      </g>
+    </g>
+    <rect x="1091.4170" y="392.1650" width="393.2500" height="262.6000" fill="none" stroke="#000000" stroke-width="1.4915" />
+    <g id="panel-g-legend" transform="translate(1341.262 530.4380000000001)">
+      <rect width="134.0870" height="115.0050" rx="3.7290" fill="#ffffff" fill-opacity="0.8000" stroke="#d6d6d6" stroke-width="1.4600" />
+      <line x1="7.4530" y1="15.0870" x2="44.7440" y2="15.0870" stroke="#1f77b3" stroke-width="2.7965" stroke-linecap="square" />
+      <circle cx="26.1000" cy="15.0870" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="21.6120" text-anchor="start">1 FPGA</text>
+      <line x1="7.4530" y1="42.4410" x2="44.7440" y2="42.4410" stroke="#ff7e0e" stroke-width="2.7965" stroke-linecap="square" />
+      <rect x="20.5070" y="36.8480" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="48.9660" text-anchor="start">2 FPGA</text>
+      <line x1="7.4530" y1="69.7950" x2="44.7440" y2="69.7950" stroke="#2c9f2c" stroke-width="2.7965" stroke-linecap="square" />
+      <polygon points="26.1,64.202 20.507,75.388 31.693,75.388" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="76.3200" text-anchor="start">4 FPGA</text>
+      <line x1="7.4530" y1="97.1490" x2="44.7440" y2="97.1490" stroke="#d62728" stroke-width="2.7965" stroke-linecap="square" />
+      <path d="M20.507,102.742l11.186,-11.186 M20.507,91.556l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      <text x="59.6580" y="103.6740" text-anchor="start">8 FPGA</text>
+    </g>
+  </g>
+  <g id="panel-h">
+    <g id="panel-h-grid" stroke="#a5a6a5" stroke-width="1.8643" stroke-dasharray="6.898 2.983">
+      <line x1="1589.7640" y1="654.7650" x2="1589.7640" y2="392.1650" />
+      <line x1="1666.5706" y1="654.7650" x2="1666.5706" y2="392.1650" />
+      <line x1="1743.3773" y1="654.7650" x2="1743.3773" y2="392.1650" />
+      <line x1="1820.1839" y1="654.7650" x2="1820.1839" y2="392.1650" />
+      <line x1="1896.9906" y1="654.7650" x2="1896.9906" y2="392.1650" />
+      <line x1="1973.7972" y1="654.7650" x2="1973.7972" y2="392.1650" />
+      <line x1="1589.7640" y1="654.7650" x2="1983.0140" y2="654.7650" />
+      <line x1="1589.7640" y1="589.9255" x2="1983.0140" y2="589.9255" />
+      <line x1="1589.7640" y1="525.0860" x2="1983.0140" y2="525.0860" />
+      <line x1="1589.7640" y1="460.2465" x2="1983.0140" y2="460.2465" />
+      <line x1="1589.7640" y1="395.4070" x2="1983.0140" y2="395.4070" />
+    </g>
+    <g id="panel-h-axes">
+      <line x1="1589.7640" y1="654.7650" x2="1589.7640" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1666.5706" y1="654.7650" x2="1666.5706" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1743.3773" y1="654.7650" x2="1743.3773" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1820.1839" y1="654.7650" x2="1820.1839" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1896.9906" y1="654.7650" x2="1896.9906" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1973.7972" y1="654.7650" x2="1973.7972" y2="661.2900" stroke="#000000" stroke-width="1.4915" />
+      <line x1="1589.7640" y1="654.7650" x2="1583.2390" y2="654.7650" stroke="#000000" stroke-width="1.4915" />
+      <text x="1576.7090" y="661.8450" text-anchor="end">20</text>
+      <line x1="1589.7640" y1="589.9255" x2="1583.2390" y2="589.9255" stroke="#000000" stroke-width="1.4915" />
+      <text x="1576.7090" y="597.0055" text-anchor="end">40</text>
+      <line x1="1589.7640" y1="525.0860" x2="1583.2390" y2="525.0860" stroke="#000000" stroke-width="1.4915" />
+      <text x="1576.7090" y="532.1660" text-anchor="end">60</text>
+      <line x1="1589.7640" y1="460.2465" x2="1583.2390" y2="460.2465" stroke="#000000" stroke-width="1.4915" />
+      <text x="1576.7090" y="467.3265" text-anchor="end">80</text>
+      <line x1="1589.7640" y1="395.4070" x2="1583.2390" y2="395.4070" stroke="#000000" stroke-width="1.4915" />
+      <text x="1576.7090" y="402.4870" text-anchor="end">100</text>
+      <text x="1786.3890" y="682.9060" text-anchor="middle">Task Delay (Cycles)</text>
+      <text x="0" y="0" text-anchor="middle" transform="translate(1529.964 523.465) rotate(-90)">Efficiency (%)</text>
+    </g>
+    <text x="1786.3890" y="380.9800" text-anchor="middle" font-size="22.3720">(h) Benchmark 2, 128 tasks per request</text>
+    <g id="panel-h-curves" clip-path="url(#panel-h-clip)">
+      <g id="panel-h-1-fpga">
+        <polyline points="1602.0531,581.1333 1614.3421,509.6088 1638.9202,428.3098 1688.0765,398.5290 1786.3890,395.7085 1983.0140,395.6469" fill="none" stroke="#1f77b3" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <circle cx="1602.0531" cy="581.1333" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1614.3421" cy="509.6088" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1638.9202" cy="428.3098" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1688.0765" cy="398.5290" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1786.3890" cy="395.7085" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1983.0140" cy="395.6469" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-h-2-fpga">
+        <polyline points="1602.0531,573.0932 1614.3421,456.5215 1638.9202,418.1883 1688.0765,398.4642 1786.3890,395.8349 1983.0140,395.7474" fill="none" stroke="#ff7e0e" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <rect x="1596.4601" y="567.5002" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1608.7491" y="450.9285" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1633.3272" y="412.5953" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1682.4835" y="392.8712" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1780.7960" y="390.2419" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1977.4210" y="390.1544" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-h-4-fpga">
+        <polyline points="1602.0531,548.4120 1614.3421,442.5680 1638.9202,410.0348 1688.0765,397.6083 1786.3890,395.9127 1983.0140,395.7085" fill="none" stroke="#2c9f2c" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <polygon points="1602.0530625,542.8190000000001 1596.4600624999998,554.005 1607.6460625,554.005" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1614.342125,436.97499012345685 1608.7491249999998,448.1609901234569 1619.935125,448.1609901234569" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1638.92025,404.44176790123464 1633.3272499999998,415.6277679012347 1644.51325,415.6277679012347" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1688.0765,392.01527654320995 1682.4834999999998,403.20127654321 1693.6695,403.20127654321" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1786.389,390.3197234567902 1780.7959999999998,401.50572345679024 1791.982,401.50572345679024" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1983.014,390.11547901234576 1977.4209999999998,401.3014790123458 1988.607,401.3014790123458" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-h-8-fpga">
+        <polyline points="1602.0531,525.8154 1614.3421,432.8615 1638.9202,405.0486 1688.0765,398.8013 1786.3890,396.4250 1983.0140,395.7830" fill="none" stroke="#d62728" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <path d="M1596.4600624999998,531.4084320987655l11.186,-11.186 M1596.4600624999998,520.2224320987656l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1608.7491249999998,438.4545160493828l11.186,-11.186 M1608.7491249999998,427.26851604938275l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1633.3272499999998,410.6416098765433l11.186,-11.186 M1633.3272499999998,399.4556098765433l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1682.4834999999998,404.39432345679023l11.186,-11.186 M1682.4834999999998,393.2083234567902l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1780.7959999999998,402.0179555555556l11.186,-11.186 M1780.7959999999998,390.83195555555557l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1977.4209999999998,401.3760444444446l11.186,-11.186 M1977.4209999999998,390.19004444444454l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      </g>
+    </g>
+    <rect x="1589.7640" y="392.1650" width="393.2500" height="262.6000" fill="none" stroke="#000000" stroke-width="1.4915" />
+    <g id="panel-h-legend" transform="translate(1839.609 530.4380000000001)">
+      <rect width="134.0870" height="115.0050" rx="3.7290" fill="#ffffff" fill-opacity="0.8000" stroke="#d6d6d6" stroke-width="1.4600" />
+      <line x1="7.4530" y1="15.0870" x2="44.7440" y2="15.0870" stroke="#1f77b3" stroke-width="2.7965" stroke-linecap="square" />
+      <circle cx="26.1000" cy="15.0870" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="21.6120" text-anchor="start">1 FPGA</text>
+      <line x1="7.4530" y1="42.4410" x2="44.7440" y2="42.4410" stroke="#ff7e0e" stroke-width="2.7965" stroke-linecap="square" />
+      <rect x="20.5070" y="36.8480" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="48.9660" text-anchor="start">2 FPGA</text>
+      <line x1="7.4530" y1="69.7950" x2="44.7440" y2="69.7950" stroke="#2c9f2c" stroke-width="2.7965" stroke-linecap="square" />
+      <polygon points="26.1,64.202 20.507,75.388 31.693,75.388" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="76.3200" text-anchor="start">4 FPGA</text>
+      <line x1="7.4530" y1="97.1490" x2="44.7440" y2="97.1490" stroke="#d62728" stroke-width="2.7965" stroke-linecap="square" />
+      <path d="M20.507,102.742l11.186,-11.186 M20.507,91.556l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      <text x="59.6580" y="103.6740" text-anchor="start">8 FPGA</text>
+    </g>
+  </g>
+  <g id="panel-i">
+    <g id="panel-i-grid" stroke="#a5a6a5" stroke-width="1.8643" stroke-dasharray="6.898 2.983">
+      <line x1="94.7230" y1="997.5750" x2="94.7230" y2="734.9750" />
+      <line x1="171.5296" y1="997.5750" x2="171.5296" y2="734.9750" />
+      <line x1="248.3363" y1="997.5750" x2="248.3363" y2="734.9750" />
+      <line x1="325.1429" y1="997.5750" x2="325.1429" y2="734.9750" />
+      <line x1="401.9496" y1="997.5750" x2="401.9496" y2="734.9750" />
+      <line x1="478.7562" y1="997.5750" x2="478.7562" y2="734.9750" />
+      <line x1="94.7230" y1="982.3076" x2="487.9730" y2="982.3076" />
+      <line x1="94.7230" y1="921.2378" x2="487.9730" y2="921.2378" />
+      <line x1="94.7230" y1="860.1680" x2="487.9730" y2="860.1680" />
+      <line x1="94.7230" y1="799.0983" x2="487.9730" y2="799.0983" />
+      <line x1="94.7230" y1="738.0285" x2="487.9730" y2="738.0285" />
+    </g>
+    <g id="panel-i-axes">
+      <line x1="94.7230" y1="997.5750" x2="94.7230" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="94.7230" y="1024.7790" text-anchor="middle">0</text>
+      <line x1="171.5296" y1="997.5750" x2="171.5296" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="171.5296" y="1024.7790" text-anchor="middle">100</text>
+      <line x1="248.3363" y1="997.5750" x2="248.3363" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="248.3363" y="1024.7790" text-anchor="middle">200</text>
+      <line x1="325.1429" y1="997.5750" x2="325.1429" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="325.1429" y="1024.7790" text-anchor="middle">300</text>
+      <line x1="401.9496" y1="997.5750" x2="401.9496" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="401.9496" y="1024.7790" text-anchor="middle">400</text>
+      <line x1="478.7562" y1="997.5750" x2="478.7562" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="478.7562" y="1024.7790" text-anchor="middle">500</text>
+      <line x1="94.7230" y1="982.3076" x2="88.1980" y2="982.3076" stroke="#000000" stroke-width="1.4915" />
+      <text x="81.6680" y="989.3876" text-anchor="end">20</text>
+      <line x1="94.7230" y1="921.2378" x2="88.1980" y2="921.2378" stroke="#000000" stroke-width="1.4915" />
+      <text x="81.6680" y="928.3178" text-anchor="end">40</text>
+      <line x1="94.7230" y1="860.1680" x2="88.1980" y2="860.1680" stroke="#000000" stroke-width="1.4915" />
+      <text x="81.6680" y="867.2480" text-anchor="end">60</text>
+      <line x1="94.7230" y1="799.0983" x2="88.1980" y2="799.0983" stroke="#000000" stroke-width="1.4915" />
+      <text x="81.6680" y="806.1783" text-anchor="end">80</text>
+      <line x1="94.7230" y1="738.0285" x2="88.1980" y2="738.0285" stroke="#000000" stroke-width="1.4915" />
+      <text x="81.6680" y="745.1085" text-anchor="end">100</text>
+      <text x="291.3480" y="1050.2690" text-anchor="middle">Task Delay (Cycles)</text>
+      <text x="0" y="0" text-anchor="middle" transform="translate(34.923 866.2750000000001) rotate(-90)">Efficiency (%)</text>
+    </g>
+    <text x="291.3480" y="723.9400" text-anchor="middle" font-size="22.3720">(i) Benchmark 3, 16 tasks per request</text>
+    <g id="panel-i-curves" clip-path="url(#panel-i-clip)">
+      <g id="panel-i-1-fpga">
+        <polyline points="107.0121,975.1716 119.3011,907.5521 143.8793,775.3299 193.0355,749.4821 291.3480,748.0164 487.9730,746.5172" fill="none" stroke="#1f77b3" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <circle cx="107.0121" cy="975.1716" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="119.3011" cy="907.5521" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="143.8793" cy="775.3299" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="193.0355" cy="749.4821" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="291.3480" cy="748.0164" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="487.9730" cy="746.5172" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-i-2-fpga">
+        <polyline points="107.0121,985.7397 119.3011,925.0363 143.8793,787.3576 193.0355,753.6898 291.3480,752.2700 487.9730,750.5936" fill="none" stroke="#ff7e0e" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <rect x="101.4191" y="980.1467" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="113.7081" y="919.4433" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="138.2863" y="781.7646" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="187.4425" y="748.0968" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="285.7550" y="746.6770" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="482.3800" y="745.0006" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-i-4-fpga">
+        <polyline points="107.0121,982.8511 119.3011,932.7464 143.8793,778.0475 193.0355,755.0975 291.3480,751.8394 487.9730,751.0699" fill="none" stroke="#2c9f2c" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <polygon points="107.0120625,977.2580790697675 101.4190625,988.4440790697674 112.6050625,988.4440790697674" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="119.301125,927.1533883720931 113.708125,938.339388372093 124.894125,938.339388372093" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="143.87925,772.4545069767443 138.28625000000002,783.6405069767442 149.47225,783.6405069767442" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="193.0355,749.5044883720931 187.44250000000002,760.690488372093 198.6285,760.690488372093" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="291.348,746.2464162790698 285.755,757.4324162790697 296.94100000000003,757.4324162790697" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="487.973,745.4769372093024 482.38,756.6629372093023 493.56600000000003,756.6629372093023" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-i-8-fpga">
+        <polyline points="107.0121,992.5825 119.3011,930.4990 143.8793,783.4705 193.0355,757.0426 291.3480,750.1569 487.9730,750.3035" fill="none" stroke="#d62728" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <path d="M101.4190625,998.1755465116279l11.186,-11.186 M101.4190625,986.989546511628l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M113.708125,936.0920209302326l11.186,-11.186 M113.708125,924.9060209302327l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M138.28625000000002,789.0635023255815l11.186,-11.186 M138.28625000000002,777.8775023255815l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M187.44250000000002,762.6355604651163l11.186,-11.186 M187.44250000000002,751.4495604651164l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M285.755,755.7499441860465l11.186,-11.186 M285.755,744.5639441860466l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M482.38,755.896511627907l11.186,-11.186 M482.38,744.7105116279071l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      </g>
+    </g>
+    <rect x="94.7230" y="734.9750" width="393.2500" height="262.6000" fill="none" stroke="#000000" stroke-width="1.4915" />
+    <g id="panel-i-legend" transform="translate(344.568 873.248)">
+      <rect width="134.0870" height="115.0050" rx="3.7290" fill="#ffffff" fill-opacity="0.8000" stroke="#d6d6d6" stroke-width="1.4600" />
+      <line x1="7.4530" y1="15.0870" x2="44.7440" y2="15.0870" stroke="#1f77b3" stroke-width="2.7965" stroke-linecap="square" />
+      <circle cx="26.1000" cy="15.0870" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="21.6120" text-anchor="start">1 FPGA</text>
+      <line x1="7.4530" y1="42.4410" x2="44.7440" y2="42.4410" stroke="#ff7e0e" stroke-width="2.7965" stroke-linecap="square" />
+      <rect x="20.5070" y="36.8480" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="48.9660" text-anchor="start">2 FPGA</text>
+      <line x1="7.4530" y1="69.7950" x2="44.7440" y2="69.7950" stroke="#2c9f2c" stroke-width="2.7965" stroke-linecap="square" />
+      <polygon points="26.1,64.202 20.507,75.388 31.693,75.388" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="76.3200" text-anchor="start">4 FPGA</text>
+      <line x1="7.4530" y1="97.1490" x2="44.7440" y2="97.1490" stroke="#d62728" stroke-width="2.7965" stroke-linecap="square" />
+      <path d="M20.507,102.742l11.186,-11.186 M20.507,91.556l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      <text x="59.6580" y="103.6740" text-anchor="start">8 FPGA</text>
+    </g>
+  </g>
+  <g id="panel-j">
+    <g id="panel-j-grid" stroke="#a5a6a5" stroke-width="1.8643" stroke-dasharray="6.898 2.983">
+      <line x1="593.0700" y1="997.5750" x2="593.0700" y2="734.9750" />
+      <line x1="669.8766" y1="997.5750" x2="669.8766" y2="734.9750" />
+      <line x1="746.6833" y1="997.5750" x2="746.6833" y2="734.9750" />
+      <line x1="823.4899" y1="997.5750" x2="823.4899" y2="734.9750" />
+      <line x1="900.2966" y1="997.5750" x2="900.2966" y2="734.9750" />
+      <line x1="977.1032" y1="997.5750" x2="977.1032" y2="734.9750" />
+      <line x1="593.0700" y1="982.3076" x2="986.3200" y2="982.3076" />
+      <line x1="593.0700" y1="921.2378" x2="986.3200" y2="921.2378" />
+      <line x1="593.0700" y1="860.1680" x2="986.3200" y2="860.1680" />
+      <line x1="593.0700" y1="799.0983" x2="986.3200" y2="799.0983" />
+      <line x1="593.0700" y1="738.0285" x2="986.3200" y2="738.0285" />
+    </g>
+    <g id="panel-j-axes">
+      <line x1="593.0700" y1="997.5750" x2="593.0700" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="593.0700" y="1024.7790" text-anchor="middle">0</text>
+      <line x1="669.8766" y1="997.5750" x2="669.8766" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="669.8766" y="1024.7790" text-anchor="middle">100</text>
+      <line x1="746.6833" y1="997.5750" x2="746.6833" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="746.6833" y="1024.7790" text-anchor="middle">200</text>
+      <line x1="823.4899" y1="997.5750" x2="823.4899" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="823.4899" y="1024.7790" text-anchor="middle">300</text>
+      <line x1="900.2966" y1="997.5750" x2="900.2966" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="900.2966" y="1024.7790" text-anchor="middle">400</text>
+      <line x1="977.1032" y1="997.5750" x2="977.1032" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="977.1032" y="1024.7790" text-anchor="middle">500</text>
+      <line x1="593.0700" y1="982.3076" x2="586.5450" y2="982.3076" stroke="#000000" stroke-width="1.4915" />
+      <text x="580.0150" y="989.3876" text-anchor="end">20</text>
+      <line x1="593.0700" y1="921.2378" x2="586.5450" y2="921.2378" stroke="#000000" stroke-width="1.4915" />
+      <text x="580.0150" y="928.3178" text-anchor="end">40</text>
+      <line x1="593.0700" y1="860.1680" x2="586.5450" y2="860.1680" stroke="#000000" stroke-width="1.4915" />
+      <text x="580.0150" y="867.2480" text-anchor="end">60</text>
+      <line x1="593.0700" y1="799.0983" x2="586.5450" y2="799.0983" stroke="#000000" stroke-width="1.4915" />
+      <text x="580.0150" y="806.1783" text-anchor="end">80</text>
+      <line x1="593.0700" y1="738.0285" x2="586.5450" y2="738.0285" stroke="#000000" stroke-width="1.4915" />
+      <text x="580.0150" y="745.1085" text-anchor="end">100</text>
+      <text x="789.6950" y="1050.2690" text-anchor="middle">Task Delay (Cycles)</text>
+      <text x="0" y="0" text-anchor="middle" transform="translate(533.27 866.2750000000001) rotate(-90)">Efficiency (%)</text>
+    </g>
+    <text x="789.6950" y="723.9400" text-anchor="middle" font-size="22.3720">(j) Benchmark 3, 32 tasks per request</text>
+    <g id="panel-j-curves" clip-path="url(#panel-j-clip)">
+      <g id="panel-j-1-fpga">
+        <polyline points="605.3591,975.1716 617.6481,907.5521 642.2262,775.3299 691.3825,749.4821 789.6950,748.0164 986.3200,746.5172" fill="none" stroke="#1f77b3" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <circle cx="605.3591" cy="975.1716" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="617.6481" cy="907.5521" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="642.2262" cy="775.3299" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="691.3825" cy="749.4821" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="789.6950" cy="748.0164" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="986.3200" cy="746.5172" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-j-2-fpga">
+        <polyline points="605.3591,980.4938 617.6481,911.5002 642.2262,759.9617 691.3825,754.0685 789.6950,750.5478 986.3200,749.6012" fill="none" stroke="#ff7e0e" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <rect x="599.7661" y="974.9008" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="612.0551" y="905.9072" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="636.6332" y="754.3687" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="685.7895" y="748.4755" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="784.1020" y="744.9548" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="980.7270" y="744.0082" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-j-4-fpga">
+        <polyline points="605.3591,985.3458 617.6481,925.0974 642.2262,764.9267 691.3825,754.3494 789.6950,751.4089 986.3200,753.9982" fill="none" stroke="#2c9f2c" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <polygon points="605.3590624999999,979.7527790697675 599.7660625,990.9387790697674 610.9520624999999,990.9387790697674" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="617.6481249999999,919.5044000000001 612.055125,930.6904000000001 623.2411249999999,930.6904000000001" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="642.2262499999999,759.3336674418605 636.63325,770.5196674418604 647.8192499999999,770.5196674418604" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="691.3824999999999,748.7563837209303 685.7895,759.9423837209303 696.9754999999999,759.9423837209303" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="789.6949999999999,745.8158744186047 784.102,757.0018744186046 795.2879999999999,757.0018744186046" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="986.3199999999999,748.4052325581396 980.727,759.5912325581395 991.9129999999999,759.5912325581395" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-j-8-fpga">
+        <polyline points="605.3591,984.8572 617.6481,922.1325 642.2262,774.8444 691.3825,753.4089 789.6950,750.2516 986.3200,748.9966" fill="none" stroke="#d62728" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <path d="M599.7660625,990.4502209302326l11.186,-11.186 M599.7660625,979.2642209302327l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M612.055125,927.7254627906976l11.186,-11.186 M612.055125,916.5394627906977l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M636.63325,780.4373976744185l11.186,-11.186 M636.63325,769.2513976744186l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M685.7895,759.0019093023255l11.186,-11.186 M685.7895,747.8159093023256l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M784.102,755.8446023255814l11.186,-11.186 M784.102,744.6586023255815l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M980.727,754.5896186046512l11.186,-11.186 M980.727,743.4036186046512l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      </g>
+    </g>
+    <rect x="593.0700" y="734.9750" width="393.2500" height="262.6000" fill="none" stroke="#000000" stroke-width="1.4915" />
+    <g id="panel-j-legend" transform="translate(842.915 873.248)">
+      <rect width="134.0870" height="115.0050" rx="3.7290" fill="#ffffff" fill-opacity="0.8000" stroke="#d6d6d6" stroke-width="1.4600" />
+      <line x1="7.4530" y1="15.0870" x2="44.7440" y2="15.0870" stroke="#1f77b3" stroke-width="2.7965" stroke-linecap="square" />
+      <circle cx="26.1000" cy="15.0870" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="21.6120" text-anchor="start">1 FPGA</text>
+      <line x1="7.4530" y1="42.4410" x2="44.7440" y2="42.4410" stroke="#ff7e0e" stroke-width="2.7965" stroke-linecap="square" />
+      <rect x="20.5070" y="36.8480" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="48.9660" text-anchor="start">2 FPGA</text>
+      <line x1="7.4530" y1="69.7950" x2="44.7440" y2="69.7950" stroke="#2c9f2c" stroke-width="2.7965" stroke-linecap="square" />
+      <polygon points="26.1,64.202 20.507,75.388 31.693,75.388" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="76.3200" text-anchor="start">4 FPGA</text>
+      <line x1="7.4530" y1="97.1490" x2="44.7440" y2="97.1490" stroke="#d62728" stroke-width="2.7965" stroke-linecap="square" />
+      <path d="M20.507,102.742l11.186,-11.186 M20.507,91.556l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      <text x="59.6580" y="103.6740" text-anchor="start">8 FPGA</text>
+    </g>
+  </g>
+  <g id="panel-k">
+    <g id="panel-k-grid" stroke="#a5a6a5" stroke-width="1.8643" stroke-dasharray="6.898 2.983">
+      <line x1="1091.4170" y1="997.5750" x2="1091.4170" y2="734.9750" />
+      <line x1="1168.2236" y1="997.5750" x2="1168.2236" y2="734.9750" />
+      <line x1="1245.0303" y1="997.5750" x2="1245.0303" y2="734.9750" />
+      <line x1="1321.8369" y1="997.5750" x2="1321.8369" y2="734.9750" />
+      <line x1="1398.6436" y1="997.5750" x2="1398.6436" y2="734.9750" />
+      <line x1="1475.4502" y1="997.5750" x2="1475.4502" y2="734.9750" />
+      <line x1="1091.4170" y1="982.3076" x2="1484.6670" y2="982.3076" />
+      <line x1="1091.4170" y1="921.2378" x2="1484.6670" y2="921.2378" />
+      <line x1="1091.4170" y1="860.1680" x2="1484.6670" y2="860.1680" />
+      <line x1="1091.4170" y1="799.0983" x2="1484.6670" y2="799.0983" />
+      <line x1="1091.4170" y1="738.0285" x2="1484.6670" y2="738.0285" />
+    </g>
+    <g id="panel-k-axes">
+      <line x1="1091.4170" y1="997.5750" x2="1091.4170" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="1091.4170" y="1024.7790" text-anchor="middle">0</text>
+      <line x1="1168.2236" y1="997.5750" x2="1168.2236" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="1168.2236" y="1024.7790" text-anchor="middle">100</text>
+      <line x1="1245.0303" y1="997.5750" x2="1245.0303" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="1245.0303" y="1024.7790" text-anchor="middle">200</text>
+      <line x1="1321.8369" y1="997.5750" x2="1321.8369" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="1321.8369" y="1024.7790" text-anchor="middle">300</text>
+      <line x1="1398.6436" y1="997.5750" x2="1398.6436" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="1398.6436" y="1024.7790" text-anchor="middle">400</text>
+      <line x1="1475.4502" y1="997.5750" x2="1475.4502" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="1475.4502" y="1024.7790" text-anchor="middle">500</text>
+      <line x1="1091.4170" y1="982.3076" x2="1084.8920" y2="982.3076" stroke="#000000" stroke-width="1.4915" />
+      <text x="1078.3620" y="989.3876" text-anchor="end">20</text>
+      <line x1="1091.4170" y1="921.2378" x2="1084.8920" y2="921.2378" stroke="#000000" stroke-width="1.4915" />
+      <text x="1078.3620" y="928.3178" text-anchor="end">40</text>
+      <line x1="1091.4170" y1="860.1680" x2="1084.8920" y2="860.1680" stroke="#000000" stroke-width="1.4915" />
+      <text x="1078.3620" y="867.2480" text-anchor="end">60</text>
+      <line x1="1091.4170" y1="799.0983" x2="1084.8920" y2="799.0983" stroke="#000000" stroke-width="1.4915" />
+      <text x="1078.3620" y="806.1783" text-anchor="end">80</text>
+      <line x1="1091.4170" y1="738.0285" x2="1084.8920" y2="738.0285" stroke="#000000" stroke-width="1.4915" />
+      <text x="1078.3620" y="745.1085" text-anchor="end">100</text>
+      <text x="1288.0420" y="1050.2690" text-anchor="middle">Task Delay (Cycles)</text>
+      <text x="0" y="0" text-anchor="middle" transform="translate(1031.617 866.2750000000001) rotate(-90)">Efficiency (%)</text>
+    </g>
+    <text x="1288.0420" y="723.9400" text-anchor="middle" font-size="22.3720">(k) Benchmark 3, 64 tasks per request</text>
+    <g id="panel-k-curves" clip-path="url(#panel-k-clip)">
+      <g id="panel-k-1-fpga">
+        <polyline points="1103.7061,975.1716 1115.9951,907.5521 1140.5732,775.3299 1189.7295,749.4821 1288.0420,748.0164 1484.6670,746.5172" fill="none" stroke="#1f77b3" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <circle cx="1103.7061" cy="975.1716" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1115.9951" cy="907.5521" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1140.5732" cy="775.3299" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1189.7295" cy="749.4821" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1288.0420" cy="748.0164" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1484.6670" cy="746.5172" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-k-2-fpga">
+        <polyline points="1103.7061,978.7014 1115.9951,908.3796 1140.5732,759.0579 1189.7295,752.3646 1288.0420,753.3112 1484.6670,749.0668" fill="none" stroke="#ff7e0e" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <rect x="1098.1131" y="973.1084" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1110.4021" y="902.7866" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1134.9802" y="753.4649" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1184.1365" y="746.7716" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1282.4490" y="747.7182" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1479.0740" y="743.4738" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-k-4-fpga">
+        <polyline points="1103.7061,986.9366 1115.9951,928.1020 1140.5732,758.8777 1189.7295,756.6761 1288.0420,754.0196 1484.6670,753.8089" fill="none" stroke="#2c9f2c" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <polygon points="1103.7060625,981.343646511628 1098.1130624999998,992.5296465116279 1109.2990625,992.5296465116279" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1115.995125,922.5090325581397 1110.4021249999998,933.6950325581396 1121.588125,933.6950325581396" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1140.57325,753.2847069767442 1134.9802499999998,764.4707069767442 1146.16625,764.4707069767442" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1189.7295,751.0831418604652 1184.1364999999998,762.2691418604651 1195.3225,762.2691418604651" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1288.042,748.4266069767442 1282.4489999999998,759.6126069767441 1293.635,759.6126069767441" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1484.667,748.2159162790698 1479.0739999999998,759.4019162790697 1490.26,759.4019162790697" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-k-8-fpga">
+        <polyline points="1103.7061,985.4374 1115.9951,922.1996 1140.5732,765.2778 1189.7295,753.1219 1288.0420,749.4333 1484.6670,750.9295" fill="none" stroke="#d62728" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <path d="M1098.1130624999998,991.0303837209302l11.186,-11.186 M1098.1130624999998,979.8443837209303l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1110.4021249999998,927.7926395348837l11.186,-11.186 M1110.4021249999998,916.6066395348838l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1134.9802499999998,770.8708186046512l11.186,-11.186 M1134.9802499999998,759.6848186046512l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1184.1364999999998,758.7148813953488l11.186,-11.186 M1184.1364999999998,747.5288813953489l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1282.4489999999998,755.0262674418605l11.186,-11.186 M1282.4489999999998,743.8402674418605l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1479.0739999999998,756.5224767441861l11.186,-11.186 M1479.0739999999998,745.3364767441861l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      </g>
+    </g>
+    <rect x="1091.4170" y="734.9750" width="393.2500" height="262.6000" fill="none" stroke="#000000" stroke-width="1.4915" />
+    <g id="panel-k-legend" transform="translate(1341.262 873.248)">
+      <rect width="134.0870" height="115.0050" rx="3.7290" fill="#ffffff" fill-opacity="0.8000" stroke="#d6d6d6" stroke-width="1.4600" />
+      <line x1="7.4530" y1="15.0870" x2="44.7440" y2="15.0870" stroke="#1f77b3" stroke-width="2.7965" stroke-linecap="square" />
+      <circle cx="26.1000" cy="15.0870" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="21.6120" text-anchor="start">1 FPGA</text>
+      <line x1="7.4530" y1="42.4410" x2="44.7440" y2="42.4410" stroke="#ff7e0e" stroke-width="2.7965" stroke-linecap="square" />
+      <rect x="20.5070" y="36.8480" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="48.9660" text-anchor="start">2 FPGA</text>
+      <line x1="7.4530" y1="69.7950" x2="44.7440" y2="69.7950" stroke="#2c9f2c" stroke-width="2.7965" stroke-linecap="square" />
+      <polygon points="26.1,64.202 20.507,75.388 31.693,75.388" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="76.3200" text-anchor="start">4 FPGA</text>
+      <line x1="7.4530" y1="97.1490" x2="44.7440" y2="97.1490" stroke="#d62728" stroke-width="2.7965" stroke-linecap="square" />
+      <path d="M20.507,102.742l11.186,-11.186 M20.507,91.556l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      <text x="59.6580" y="103.6740" text-anchor="start">8 FPGA</text>
+    </g>
+  </g>
+  <g id="panel-l">
+    <g id="panel-l-grid" stroke="#a5a6a5" stroke-width="1.8643" stroke-dasharray="6.898 2.983">
+      <line x1="1589.7640" y1="997.5750" x2="1589.7640" y2="734.9750" />
+      <line x1="1666.5706" y1="997.5750" x2="1666.5706" y2="734.9750" />
+      <line x1="1743.3773" y1="997.5750" x2="1743.3773" y2="734.9750" />
+      <line x1="1820.1839" y1="997.5750" x2="1820.1839" y2="734.9750" />
+      <line x1="1896.9906" y1="997.5750" x2="1896.9906" y2="734.9750" />
+      <line x1="1973.7972" y1="997.5750" x2="1973.7972" y2="734.9750" />
+      <line x1="1589.7640" y1="982.3076" x2="1983.0140" y2="982.3076" />
+      <line x1="1589.7640" y1="921.2378" x2="1983.0140" y2="921.2378" />
+      <line x1="1589.7640" y1="860.1680" x2="1983.0140" y2="860.1680" />
+      <line x1="1589.7640" y1="799.0983" x2="1983.0140" y2="799.0983" />
+      <line x1="1589.7640" y1="738.0285" x2="1983.0140" y2="738.0285" />
+    </g>
+    <g id="panel-l-axes">
+      <line x1="1589.7640" y1="997.5750" x2="1589.7640" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="1589.7640" y="1024.7790" text-anchor="middle">0</text>
+      <line x1="1666.5706" y1="997.5750" x2="1666.5706" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="1666.5706" y="1024.7790" text-anchor="middle">100</text>
+      <line x1="1743.3773" y1="997.5750" x2="1743.3773" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="1743.3773" y="1024.7790" text-anchor="middle">200</text>
+      <line x1="1820.1839" y1="997.5750" x2="1820.1839" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="1820.1839" y="1024.7790" text-anchor="middle">300</text>
+      <line x1="1896.9906" y1="997.5750" x2="1896.9906" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="1896.9906" y="1024.7790" text-anchor="middle">400</text>
+      <line x1="1973.7972" y1="997.5750" x2="1973.7972" y2="1004.1000" stroke="#000000" stroke-width="1.4915" />
+      <text x="1973.7972" y="1024.7790" text-anchor="middle">500</text>
+      <line x1="1589.7640" y1="982.3076" x2="1583.2390" y2="982.3076" stroke="#000000" stroke-width="1.4915" />
+      <text x="1576.7090" y="989.3876" text-anchor="end">20</text>
+      <line x1="1589.7640" y1="921.2378" x2="1583.2390" y2="921.2378" stroke="#000000" stroke-width="1.4915" />
+      <text x="1576.7090" y="928.3178" text-anchor="end">40</text>
+      <line x1="1589.7640" y1="860.1680" x2="1583.2390" y2="860.1680" stroke="#000000" stroke-width="1.4915" />
+      <text x="1576.7090" y="867.2480" text-anchor="end">60</text>
+      <line x1="1589.7640" y1="799.0983" x2="1583.2390" y2="799.0983" stroke="#000000" stroke-width="1.4915" />
+      <text x="1576.7090" y="806.1783" text-anchor="end">80</text>
+      <line x1="1589.7640" y1="738.0285" x2="1583.2390" y2="738.0285" stroke="#000000" stroke-width="1.4915" />
+      <text x="1576.7090" y="745.1085" text-anchor="end">100</text>
+      <text x="1786.3890" y="1050.2690" text-anchor="middle">Task Delay (Cycles)</text>
+      <text x="0" y="0" text-anchor="middle" transform="translate(1529.964 866.2750000000001) rotate(-90)">Efficiency (%)</text>
+    </g>
+    <text x="1786.3890" y="723.9400" text-anchor="middle" font-size="22.3720">(l) Benchmark 3, 128 tasks per request</text>
+    <g id="panel-l-curves" clip-path="url(#panel-l-clip)">
+      <g id="panel-l-1-fpga">
+        <polyline points="1602.0531,975.1716 1614.3421,907.5521 1638.9202,775.3299 1688.0765,749.4821 1786.3890,748.0164 1983.0140,746.5172" fill="none" stroke="#1f77b3" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <circle cx="1602.0531" cy="975.1716" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1614.3421" cy="907.5521" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1638.9202" cy="775.3299" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1688.0765" cy="749.4821" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1786.3890" cy="748.0164" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+        <circle cx="1983.0140" cy="746.5172" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-l-2-fpga">
+        <polyline points="1602.0531,975.7945 1614.3421,908.2147 1638.9202,757.0426 1688.0765,750.7371 1786.3890,752.0776 1983.0140,749.9890" fill="none" stroke="#ff7e0e" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <rect x="1596.4601" y="970.2015" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1608.7491" y="902.6217" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1633.3272" y="751.4496" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1682.4835" y="745.1441" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1780.7960" y="746.4846" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+        <rect x="1977.4210" y="744.3960" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-l-4-fpga">
+        <polyline points="1602.0531,986.1824 1614.3421,920.8653 1638.9202,765.1038 1688.0765,756.1235 1786.3890,750.7371 1983.0140,750.3737" fill="none" stroke="#2c9f2c" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <polygon points="1602.0530625,980.589434883721 1596.4600624999998,991.7754348837209 1607.6460625,991.7754348837209" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1614.342125,915.2722651162792 1608.7491249999998,926.4582651162791 1619.935125,926.4582651162791" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1638.92025,759.510769767442 1633.3272499999998,770.6967697674419 1644.51325,770.6967697674419" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1688.0765,750.5304604651163 1682.4834999999998,761.7164604651163 1693.6695,761.7164604651163" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1786.389,745.1441069767443 1780.7959999999998,756.3301069767442 1791.982,756.3301069767442" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+        <polygon points="1983.014,744.7807418604652 1977.4209999999998,755.9667418604652 1988.607,755.9667418604652" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      </g>
+      <g id="panel-l-8-fpga">
+        <polyline points="1602.0531,990.0970 1614.3421,915.0728 1638.9202,758.3281 1688.0765,755.8425 1786.3890,751.1676 1983.0140,748.7249" fill="none" stroke="#d62728" stroke-width="2.7965" stroke-linejoin="round" stroke-linecap="square" />
+        <path d="M1596.4600624999998,995.6900069767441l11.186,-11.186 M1596.4600624999998,984.5040069767442l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1608.7491249999998,920.6657976744186l11.186,-11.186 M1608.7491249999998,909.4797976744187l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1633.3272499999998,763.9210790697674l11.186,-11.186 M1633.3272499999998,752.7350790697675l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1682.4834999999998,761.4355395348837l11.186,-11.186 M1682.4834999999998,750.2495395348838l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1780.7959999999998,756.7606488372093l11.186,-11.186 M1780.7959999999998,745.5746488372093l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+        <path d="M1977.4209999999998,754.3178581395349l11.186,-11.186 M1977.4209999999998,743.131858139535l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      </g>
+    </g>
+    <rect x="1589.7640" y="734.9750" width="393.2500" height="262.6000" fill="none" stroke="#000000" stroke-width="1.4915" />
+    <g id="panel-l-legend" transform="translate(1839.609 873.248)">
+      <rect width="134.0870" height="115.0050" rx="3.7290" fill="#ffffff" fill-opacity="0.8000" stroke="#d6d6d6" stroke-width="1.4600" />
+      <line x1="7.4530" y1="15.0870" x2="44.7440" y2="15.0870" stroke="#1f77b3" stroke-width="2.7965" stroke-linecap="square" />
+      <circle cx="26.1000" cy="15.0870" r="5.5930" fill="#1f77b3" stroke="#1f77b3" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="21.6120" text-anchor="start">1 FPGA</text>
+      <line x1="7.4530" y1="42.4410" x2="44.7440" y2="42.4410" stroke="#ff7e0e" stroke-width="2.7965" stroke-linecap="square" />
+      <rect x="20.5070" y="36.8480" width="11.1860" height="11.1860" fill="#ff7e0e" stroke="#ff7e0e" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="48.9660" text-anchor="start">2 FPGA</text>
+      <line x1="7.4530" y1="69.7950" x2="44.7440" y2="69.7950" stroke="#2c9f2c" stroke-width="2.7965" stroke-linecap="square" />
+      <polygon points="26.1,64.202 20.507,75.388 31.693,75.388" fill="#2c9f2c" stroke="#2c9f2c" stroke-width="1.8643" stroke-linejoin="miter" />
+      <text x="59.6580" y="76.3200" text-anchor="start">4 FPGA</text>
+      <line x1="7.4530" y1="97.1490" x2="44.7440" y2="97.1490" stroke="#d62728" stroke-width="2.7965" stroke-linecap="square" />
+      <path d="M20.507,102.742l11.186,-11.186 M20.507,91.556l11.186,11.186" stroke="#d62728" stroke-width="1.8643" />
+      <text x="59.6580" y="103.6740" text-anchor="start">8 FPGA</text>
+    </g>
+  </g>
+</svg>

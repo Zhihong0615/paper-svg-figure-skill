@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="894" height="589" viewBox="0 0 894 589">
+  <title>Remote task server architecture</title>
+  <rect width="894" height="589" fill="#FFFFFF" />
+  <g id="components" fill="#FFFFFF" stroke="#000000" stroke-width="3.72">
+    <g id="control-fsm">
+      <rect x="74.45" y="89.78" width="148.48" height="86.32" />
+    </g>
+    <g id="request-generator">
+      <rect x="328.78" y="87.93" width="129.83" height="89.1" />
+    </g>
+    <g id="local-writer">
+      <rect x="345.48" y="412.5" width="222.52" height="55.72" />
+    </g>
+    <g id="local-reader">
+      <rect x="345.48" y="510.86" width="222.52" height="55.66" />
+    </g>
+    <g id="demux">
+      <polygon points="141.250,264.230 234.130,227.100 234.130,449.650 141.250,412.560" />
+    </g>
+    <g id="arbiter">
+      <polygon points="657.200,225.430 749.950,262.490 749.950,410.920 657.200,448.050" />
+    </g>
+    <g id="kill">
+      <circle cx="413.12" cy="282.73" r="32.5" fill="#FFFFFF" stroke-width="3.72" />
+    </g>
+    <g id="junction">
+      <circle cx="92" cy="339.37" r="10.4" fill="#000000" stroke-width="0" />
+    </g>
+  </g>
+  <g id="connections">
+    <g id="receive">
+      <polyline points="91.900,338.400 121.450,338.400" fill="none" stroke="#000000" stroke-width="3.72" />
+      <polygon points="141.250,338.400 120.450,348.800 120.450,328.000" fill="#000000" />
+    </g>
+    <g id="observe-input">
+      <polyline points="91.250,339.400 90.635,196.900" fill="none" stroke="#000000" stroke-width="3.72" />
+      <polygon points="90.550,177.100 101.040,197.855 80.240,197.945" fill="#000000" />
+    </g>
+    <g id="select-demux">
+      <polyline points="185.880,176.200 185.880,226.570" fill="none" stroke="#000000" stroke-width="3.72" />
+      <polygon points="185.880,246.370 175.480,225.570 196.280,225.570" fill="#000000" />
+    </g>
+    <g id="generate">
+      <polyline points="223.000,133.050 308.980,132.684" fill="none" stroke="#000000" stroke-width="3.72" />
+      <polygon points="328.780,132.600 308.024,143.088 307.936,122.289" fill="#000000" />
+    </g>
+    <g id="new-request">
+      <polyline points="458.600,132.460 601.450,132.460 601.450,281.000 637.400,281.000" fill="none" stroke="#000000" stroke-width="3.72" />
+      <polygon points="657.200,281.000 636.400,291.400 636.400,270.600" fill="#000000" />
+    </g>
+    <g id="suppress-request">
+      <polyline points="234.130,282.730 362.650,282.730" fill="none" stroke="#000000" stroke-width="3.72" />
+      <polygon points="382.450,282.730 361.650,293.130 361.650,272.330" fill="#000000" />
+    </g>
+    <g id="forward-request">
+      <polyline points="234.130,336.500 637.400,336.643" fill="none" stroke="#000000" stroke-width="3.72" />
+      <polygon points="657.200,336.650 636.396,347.043 636.404,326.243" fill="#000000" />
+    </g>
+    <g id="remote-tasks">
+      <polyline points="234.130,393.920 290.680,394.870 290.680,440.350 325.680,440.350" fill="none" stroke="#000000" stroke-width="3.72" />
+      <polygon points="345.480,440.350 324.680,450.750 324.680,429.950" fill="#000000" />
+    </g>
+    <g id="local-tasks">
+      <polyline points="568.000,538.690 582.980,538.690 582.980,392.280 637.400,392.280" fill="none" stroke="#000000" stroke-width="3.72" />
+      <polygon points="657.200,392.280 636.400,402.680 636.400,381.880" fill="#000000" />
+    </g>
+    <g id="scheduler-status">
+      <polyline points="149.540,20.220 149.540,66.000" fill="none" stroke="#B75350" stroke-width="5.57" />
+      <polygon points="149.540,91.000 136.540,65.000 162.540,65.000" fill="#B75350" />
+    </g>
+    <g id="network-in">
+      <polyline points="27.150,339.370 58.020,339.370" fill="none" stroke="#82B266" stroke-width="5.57" />
+      <polygon points="83.020,339.370 57.020,352.370 57.020,326.370" fill="#82B266" />
+    </g>
+    <g id="network-out">
+      <polyline points="751.800,337.560 800.300,337.560" fill="none" stroke="#9573A5" stroke-width="5.57" />
+      <polygon points="825.300,337.560 799.300,350.560 799.300,324.560" fill="#9573A5" />
+    </g>
+    <g id="scheduler-in">
+      <polyline points="457.740,469.000 457.740,491.350 63.130,493.118" fill="none" stroke="#6C8EBE" stroke-width="5.57" />
+      <polygon points="38.130,493.230 64.071,480.114 64.188,506.113" fill="#6C8EBE" />
+    </g>
+    <g id="scheduler-out">
+      <polyline points="40.150,541.420 321.800,539.794" fill="none" stroke="#D6B555" stroke-width="5.57" />
+      <polygon points="346.800,539.650 320.875,552.800 320.725,526.800" fill="#D6B555" />
+    </g>
+  </g>
+  <g id="labels" text-anchor="middle" fill="#000000" font-family="Liberation Sans" font-size="22.28">
+    <g id="control-fsm-label">
+      <text x="148.75" y="127">Control</text>
+      <text x="148.75" y="154.75">FSM</text>
+    </g>
+    <g id="request-generator-label">
+      <text x="393.7" y="127">Request</text>
+      <text x="393.7" y="155">Generator</text>
+    </g>
+    <g id="demux-label">
+      <text x="187.7" y="346">Demux</text>
+    </g>
+    <g id="arbiter-label">
+      <text x="703.65" y="344.1">Arbiter</text>
+    </g>
+    <g id="kill-label">
+      <text x="413.12" y="289.75">Kill</text>
+    </g>
+    <g id="local-writer-label">
+      <text x="456.75" y="448.1">Local Network Writer</text>
+    </g>
+    <g id="local-reader-label">
+      <text x="456.75" y="533.1">Local Network</text>
+      <text x="456.75" y="561">Reader</text>
+    </g>
+    <g id="scheduler-status-label">
+      <text x="95.85" y="44.95">Steal /</text>
+      <text x="95.85" y="73.1">Serve</text>
+    </g>
+    <g id="generate-label">
+      <text x="274.1" y="112.15">Generate</text>
+    </g>
+    <g id="select-demux-label">
+      <text x="149.7" y="212">Select</text>
+    </g>
+    <g id="new-request-label">
+      <text x="533.85" y="118.95">New Request</text>
+    </g>
+    <g id="suppress-request-label">
+      <text x="301.7" y="273.15">Request</text>
+    </g>
+    <g id="forward-request-label">
+      <text x="508.5" y="303">Request</text>
+      <text x="511.5" y="331.2">Forward</text>
+    </g>
+    <g id="network-in-label">
+      <text x="74.9" y="378.85">Inter-FPGA</text>
+      <text x="77.35" y="407">Slave</text>
+    </g>
+    <g id="network-out-label">
+      <text x="817" y="285.85">Inter-FPGA</text>
+      <text x="819.5" y="314.2">Master</text>
+    </g>
+    <g id="remote-tasks-label">
+      <text x="339" y="375.05">Tasks From</text>
+      <text x="339" y="403">Remote</text>
+    </g>
+    <g id="local-tasks-label">
+      <text x="652.65" y="500.1">Tasks From</text>
+      <text x="652.65" y="528">Local</text>
+    </g>
+    <g id="scheduler-in-label">
+      <text x="184.95" y="513.1">To Local Scheduler</text>
+    </g>
+    <g id="scheduler-out-label">
+      <text x="182.9" y="561.1">From Local Scheduler</text>
+    </g>
+  </g>
+</svg>

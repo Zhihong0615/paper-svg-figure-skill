@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1404" height="350" viewBox="0 0 1404 350">
+  <title>Robustness using different saliency functions</title>
+  <rect x="0" y="0" width="1404" height="350" fill="#FFFFFF" />
+  <g id="robustness-chart" font-family="Nimbus Roman" font-size="41.5">
+    <g id="horizontal-grid">
+      <rect x="151.3" y="243.775" width="1232.3" height="3.25" fill="#D9D9D9" />
+      <rect x="151.3" y="195.105" width="1232.3" height="3.25" fill="#D9D9D9" />
+      <rect x="151.3" y="146.435" width="1232.3" height="3.25" fill="#D9D9D9" />
+      <rect x="151.3" y="97.765" width="1232.3" height="3.25" fill="#D9D9D9" />
+      <rect x="151.3" y="49.095" width="1232.3" height="3.25" fill="#D9D9D9" />
+    </g>
+    <g id="tick-labels">
+      <text stroke="#000000" stroke-width="0.3" x="64.90 85.75 106.50" y="256.3" font-family="Liberation Serif">40%</text>
+      <text stroke="#000000" stroke-width="0.3" x="64.90 85.75 106.50" y="207.63" font-family="Liberation Serif">50%</text>
+      <text stroke="#000000" stroke-width="0.3" x="64.90 85.75 106.50" y="158.96" font-family="Liberation Serif">60%</text>
+      <text stroke="#000000" stroke-width="0.3" x="64.90 85.75 106.50" y="110.29" font-family="Liberation Serif">70%</text>
+      <text stroke="#000000" stroke-width="0.3" x="64.90 85.75 106.50" y="61.62" font-family="Liberation Serif">80%</text>
+      <text stroke="#000000" stroke-width="0.3" x="171.31 191.81 202.11 221.66" y="285.75">1.00</text>
+      <text stroke="#000000" stroke-width="0.3" x="283.34 303.84 314.14 333.69" y="285.75">0.80</text>
+      <text stroke="#000000" stroke-width="0.3" x="395.37 415.87 426.17 445.72" y="285.75">0.64</text>
+      <text stroke="#000000" stroke-width="0.3" x="507.40 527.90 538.20 557.75" y="285.75">0.51</text>
+      <text stroke="#000000" stroke-width="0.3" x="619.42 639.92 650.22 669.77" y="285.75">0.41</text>
+      <text stroke="#000000" stroke-width="0.3" x="731.45 751.95 762.25 781.80" y="285.75">0.33</text>
+      <text stroke="#000000" stroke-width="0.3" x="843.48 863.98 874.28 893.83" y="285.75">0.26</text>
+      <text stroke="#000000" stroke-width="0.3" x="955.50 976.00 986.30 1005.85" y="285.75">0.21</text>
+      <text stroke="#000000" stroke-width="0.3" x="1067.53 1088.03 1098.33 1117.88" y="285.75">0.17</text>
+      <text stroke="#000000" stroke-width="0.3" x="1179.56 1200.06 1210.36 1229.91" y="285.75">0.13</text>
+      <text stroke="#000000" stroke-width="0.3" x="1291.59 1312.09 1322.39 1341.94" y="285.75">0.11</text>
+    </g>
+    <g id="saliency-series">
+      <g id="bars-Random">
+        <rect x="166.2236" y="71.5994" width="13.58" height="172.1756" fill="#DA7842" />
+        <rect x="278.2509" y="83.8643" width="13.58" height="159.9107" fill="#DA7842" />
+        <rect x="390.2782" y="99.098" width="13.58" height="144.677" fill="#DA7842" />
+        <rect x="502.3055" y="116.1812" width="13.58" height="127.5939" fill="#DA7842" />
+        <rect x="614.3327" y="142.0249" width="13.58" height="101.7501" fill="#DA7842" />
+        <rect x="726.36" y="151.7103" width="13.58" height="92.0648" fill="#DA7842" />
+        <rect x="838.3873" y="155.6038" width="13.58" height="88.1712" fill="#DA7842" />
+        <rect x="950.4145" y="163.3911" width="13.58" height="80.3839" fill="#DA7842" />
+        <rect x="1062.4418" y="183.3944" width="13.58" height="60.3806" fill="#DA7842" />
+        <rect x="1174.4691" y="184.0758" width="13.58" height="59.6992" fill="#DA7842" />
+        <rect x="1286.4964" y="192.447" width="13.58" height="51.328" fill="#DA7842" />
+      </g>
+      <g id="bars-L1">
+        <rect x="183.3736" y="71.5994" width="13.58" height="172.1756" fill="#34692E" />
+        <rect x="295.4009" y="107.1285" width="13.58" height="136.6465" fill="#34692E" />
+        <rect x="407.4282" y="114.2343" width="13.58" height="129.5407" fill="#34692E" />
+        <rect x="519.4555" y="120.0747" width="13.58" height="123.7003" fill="#34692E" />
+        <rect x="631.4827" y="125.2338" width="13.58" height="118.5412" fill="#34692E" />
+        <rect x="743.51" y="125.9152" width="13.58" height="117.8598" fill="#34692E" />
+        <rect x="855.5373" y="125.9152" width="13.58" height="117.8598" fill="#34692E" />
+        <rect x="967.5645" y="131.0742" width="13.58" height="112.7008" fill="#34692E" />
+        <rect x="1079.5918" y="131.0742" width="13.58" height="112.7008" fill="#34692E" />
+        <rect x="1191.6191" y="135.6005" width="13.58" height="108.1745" fill="#34692E" />
+        <rect x="1303.6464" y="191.8143" width="13.58" height="51.9607" fill="#34692E" />
+      </g>
+      <g id="bars-L2">
+        <rect x="200.5236" y="71.5994" width="13.58" height="172.1756" fill="#489CD0" />
+        <rect x="312.5509" y="72.8648" width="13.58" height="170.9102" fill="#489CD0" />
+        <rect x="424.5782" y="76.7584" width="13.58" height="167.0166" fill="#489CD0" />
+        <rect x="536.6055" y="78.7053" width="13.58" height="165.0697" fill="#489CD0" />
+        <rect x="648.6327" y="82.5502" width="13.58" height="161.2248" fill="#489CD0" />
+        <rect x="760.66" y="85.1297" width="13.58" height="158.6453" fill="#489CD0" />
+        <rect x="872.6873" y="87.0765" width="13.58" height="156.6985" fill="#489CD0" />
+        <rect x="984.7145" y="86.4438" width="13.58" height="157.3312" fill="#489CD0" />
+        <rect x="1096.7418" y="89.0233" width="13.58" height="154.7517" fill="#489CD0" />
+        <rect x="1208.7691" y="90.9701" width="13.58" height="152.8049" fill="#489CD0" />
+        <rect x="1320.7964" y="216.9767" width="13.58" height="26.7983" fill="#489CD0" />
+      </g>
+      <g id="bars-MeanAct">
+        <rect x="217.6736" y="71.5994" width="13.58" height="172.1756" fill="#93358F" />
+        <rect x="329.7009" y="70.9667" width="13.58" height="172.8083" fill="#93358F" />
+        <rect x="441.7282" y="70.334" width="13.58" height="173.441" fill="#93358F" />
+        <rect x="553.7555" y="78.7053" width="13.58" height="165.0697" fill="#93358F" />
+        <rect x="665.7827" y="82.5988" width="13.58" height="161.1762" fill="#93358F" />
+        <rect x="777.81" y="94.231" width="13.58" height="149.544" fill="#93358F" />
+        <rect x="889.8373" y="98.0759" width="13.58" height="145.6991" fill="#93358F" />
+        <rect x="1001.8645" y="139.4454" width="13.58" height="104.3296" fill="#93358F" />
+        <rect x="1113.8918" y="154.3384" width="13.58" height="89.4366" fill="#93358F" />
+        <rect x="1225.9191" y="173.0764" width="13.58" height="70.6986" fill="#93358F" />
+        <rect x="1337.9464" y="174.3905" width="13.58" height="69.3845" fill="#93358F" />
+      </g>
+      <g id="bars-Taylor">
+        <rect x="234.8236" y="71.5994" width="13.58" height="172.1756" fill="#65A542" />
+        <rect x="346.8509" y="72.9135" width="13.58" height="170.8615" fill="#65A542" />
+        <rect x="458.8782" y="74.1789" width="13.58" height="169.5961" fill="#65A542" />
+        <rect x="570.9055" y="76.7584" width="13.58" height="167.0166" fill="#65A542" />
+        <rect x="682.9327" y="80.0193" width="13.58" height="163.7557" fill="#65A542" />
+        <rect x="794.96" y="78.0725" width="13.58" height="165.7025" fill="#65A542" />
+        <rect x="906.9873" y="81.2848" width="13.58" height="162.4902" fill="#65A542" />
+        <rect x="1019.0145" y="80.0193" width="13.58" height="163.7557" fill="#65A542" />
+        <rect x="1131.0418" y="82.5988" width="13.58" height="161.1762" fill="#65A542" />
+        <rect x="1243.0691" y="92.9169" width="13.58" height="150.8581" fill="#65A542" />
+        <rect x="1355.0964" y="95.4964" width="13.58" height="148.2786" fill="#65A542" />
+      </g>
+    </g>
+    <g id="axis-titles">
+      <text stroke="#000000" stroke-width="0.3" x="562.00 591.50 611.75 625.25 657.25 675.75 686.75 698.50 716.75 734.75 755.50 764.50 786.25 795.75 816.75 830.75 839.75 875.75 905.75 932.75" y="328.6">Normalized # of MACs</text>
+      <text stroke="#000000" stroke-width="0.3" x="10.75 38.00 58.00 79.00 98.75 115.25 126.50 147.00 164.75 181.00" y="49.5" transform="translate(0 250) rotate(-90)">Robustness</text>
+      <rect x="559.4" y="294" width="391.5" height="0.96" fill="#C3C3C3" />
+    </g>
+    <g id="legend">
+      <rect x="650.4" y="22.2" width="729.6" height="47.85" fill="#FFFFFF" stroke="#000000" stroke-width="2.55" stroke-linejoin="round" />
+      <g id="key-Random">
+        <rect x="669.95" y="36.25" width="20.35" height="20.35" fill="#DA7842" />
+        <text stroke="#000000" stroke-width="0.3" x="698.30 725.30 743.55 764.55 784.80 804.05" y="57.15">Random</text>
+      </g>
+      <g id="key-L1">
+        <rect x="855.25" y="36.25" width="20.35" height="20.35" fill="#34692E" />
+        <text stroke="#000000" stroke-width="0.3" x="883.60 907.60" y="57.15">L1</text>
+      </g>
+      <g id="key-L2">
+        <rect x="947.05" y="36.25" width="20.35" height="20.35" fill="#489CD0" />
+        <text stroke="#000000" stroke-width="0.3" x="975.40 999.15" y="57.15">L2</text>
+      </g>
+      <g id="key-MeanAct">
+        <rect x="1039.45" y="36.25" width="20.35" height="20.35" fill="#93358F" />
+        <text stroke="#000000" stroke-width="0.3" x="1067.80 1104.30 1121.80 1140.05 1160.55 1190.80 1208.80" y="57.15">MeanAct</text>
+      </g>
+      <g id="key-Taylor">
+        <rect x="1237.9" y="36.25" width="20.35" height="20.35" fill="#65A542" />
+        <text stroke="#000000" stroke-width="0.3" x="1266.25 1290.50 1309.00 1329.75 1341.25 1362.00" y="57.15">Taylor</text>
+      </g>
+    </g>
+  </g>
+</svg>

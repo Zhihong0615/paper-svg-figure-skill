@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1032" height="326" viewBox="0 0 1032 326">
+  <title>End-to-end latency by number of pyramidal levels</title>
+  <defs>
+    <clipPath id="source-crop">
+      <rect x="20" y="20" width="992" height="286" />
+    </clipPath>
+  </defs>
+  <rect width="1032" height="326" fill="#FFFFFF" />
+  <g id="figure" clip-path="url(#source-crop)">
+    <g id="grid" stroke="#D0D0D0" stroke-width="1.14" stroke-dasharray="4.28 1.88">
+      <line x1="103.42" y1="240.1" x2="103.42" y2="0" />
+      <line x1="250.32999999999998" y1="240.1" x2="250.32999999999998" y2="0" />
+      <line x1="397.24" y1="240.1" x2="397.24" y2="0" />
+      <line x1="544.15" y1="240.1" x2="544.15" y2="0" />
+      <line x1="691.06" y1="240.1" x2="691.06" y2="0" />
+      <line x1="837.9699999999999" y1="240.1" x2="837.9699999999999" y2="0" />
+      <line x1="984.88" y1="240.1" x2="984.88" y2="0" />
+      <line x1="59.36" y1="226.73" x2="1012" y2="226.73" />
+      <line x1="59.36" y1="173.13" x2="1012" y2="173.13" />
+      <line x1="59.36" y1="119.52999999999999" x2="1012" y2="119.52999999999999" />
+      <line x1="59.36" y1="65.92999999999998" x2="1012" y2="65.92999999999998" />
+      <line x1="59.36" y1="12.329999999999984" x2="1012" y2="12.329999999999984" />
+    </g>
+    <g id="single-resolution-baselines">
+      <line x1="59.36" y1="73.91639999999998" x2="1012" y2="73.91639999999998" stroke="#0000FF" stroke-width="2.87" stroke-dasharray="10.83 4.57" />
+      <line x1="59.36" y1="125.15799999999999" x2="1012" y2="125.15799999999999" stroke="#FF0000" stroke-width="2.87" stroke-dasharray="2.87 4.83" />
+    </g>
+    <g id="cool-latencies" fill="#1F77B4" stroke="#000000" stroke-width="2.22">
+      <circle cx="103.42" cy="220.51239999999999" r="10.14" />
+      <circle cx="250.32999999999998" cy="225.2292" r="10.14" />
+      <circle cx="397.24" cy="228.65959999999998" r="10.14" />
+      <circle cx="544.15" cy="203.89639999999997" r="10.14" />
+      <circle cx="691.06" cy="98.41159999999999" r="10.14" />
+      <circle cx="837.9699999999999" cy="34.8956" r="10.14" />
+      <circle cx="984.88" cy="30.285999999999973" r="10.14" />
+    </g>
+    <g id="warm-latencies" fill="#FF7F0E" stroke="#000000" stroke-width="2.22">
+      <circle cx="103.42" cy="189.5852" r="10.14" />
+      <circle cx="250.32999999999998" cy="189.20999999999998" r="10.14" />
+      <circle cx="397.24" cy="184.22519999999997" r="10.14" />
+      <circle cx="544.15" cy="162.78519999999997" r="10.14" />
+      <circle cx="691.06" cy="86.4588" r="10.14" />
+      <circle cx="837.9699999999999" cy="43.203599999999966" r="10.14" />
+    </g>
+    <g id="axes-and-ticks" stroke="#000000" stroke-width="1.15">
+      <line x1="59.36" y1="0" x2="59.36" y2="240.1" />
+      <line x1="58.79" y1="240.1" x2="1012" y2="240.1" />
+      <line x1="103.42" y1="240.1" x2="103.42" y2="245.2" />
+      <line x1="250.32999999999998" y1="240.1" x2="250.32999999999998" y2="245.2" />
+      <line x1="397.24" y1="240.1" x2="397.24" y2="245.2" />
+      <line x1="544.15" y1="240.1" x2="544.15" y2="245.2" />
+      <line x1="691.06" y1="240.1" x2="691.06" y2="245.2" />
+      <line x1="837.9699999999999" y1="240.1" x2="837.9699999999999" y2="245.2" />
+      <line x1="984.88" y1="240.1" x2="984.88" y2="245.2" />
+      <line x1="54.26" y1="226.73" x2="59.36" y2="226.73" />
+      <line x1="54.26" y1="173.13" x2="59.36" y2="173.13" />
+      <line x1="54.26" y1="119.52999999999999" x2="59.36" y2="119.52999999999999" />
+      <line x1="54.26" y1="65.92999999999998" x2="59.36" y2="65.92999999999998" />
+      <line x1="54.26" y1="12.329999999999984" x2="59.36" y2="12.329999999999984" />
+    </g>
+    <g id="axis-labels">
+      <text x="103.42" y="267" text-anchor="middle" font-family="Nimbus Roman" font-size="23.75">2</text>
+      <text x="250.32999999999998" y="267" text-anchor="middle" font-family="Nimbus Roman" font-size="23.75">3</text>
+      <text x="397.24" y="267" text-anchor="middle" font-family="Nimbus Roman" font-size="23.75">4</text>
+      <text x="544.15" y="267" text-anchor="middle" font-family="Nimbus Roman" font-size="23.75">5</text>
+      <text x="691.06" y="267" text-anchor="middle" font-family="Nimbus Roman" font-size="23.75">6</text>
+      <text x="837.9699999999999" y="267" text-anchor="middle" font-family="Nimbus Roman" font-size="23.75">7</text>
+      <text x="984.88" y="267" text-anchor="middle" font-family="Nimbus Roman" font-size="23.75">8</text>
+      <text x="49.3" y="234.92999999999998" text-anchor="end" font-family="Nimbus Roman" font-size="24">2</text>
+      <text x="49.3" y="181.32999999999998" text-anchor="end" font-family="Nimbus Roman" font-size="24">3</text>
+      <text x="49.3" y="127.72999999999999" text-anchor="end" font-family="Nimbus Roman" font-size="24">4</text>
+      <text x="49.3" y="74.12999999999998" text-anchor="end" font-family="Nimbus Roman" font-size="24">5</text>
+      <text x="49.3" y="20.529999999999983" text-anchor="end" font-family="Nimbus Roman" font-size="24">6</text>
+      <text x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-size="25.5" transform="translate(536.88 298) scale(1.132 1)"># Pyramidal levels</text>
+      <text x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-size="28" transform="translate(24 105) rotate(-90)">Execution time</text>
+    </g>
+    <g id="cropped-legend">
+      <rect x="72.1" y="-14" width="483.5" height="37.5" rx="5" fill="#FFFFFF" fill-opacity="0.8" stroke="#D5D6D5" />
+    </g>
+  </g>
+</svg>

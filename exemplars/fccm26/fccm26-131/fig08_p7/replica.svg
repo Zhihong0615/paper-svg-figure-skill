@@ -1,0 +1,338 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="994" height="628" viewBox="0 0 994 628" stroke-linejoin="round">
+  <title>ViM accuracy across weight bit-width and quantization block size</title>
+  <rect x="0" y="0" width="994" height="628" fill="#FFFFFF" stroke="none" stroke-width="0" />
+  <g id="legend">
+    <rect x="78.9000" y="21.9000" width="892.5000" height="24.7500" fill="none" stroke="#000000" stroke-width="2.1500" />
+    <g id="legend-ViM-t">
+      <rect x="246.3000" y="30.1000" width="13.4000" height="13.3000" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+      <text x="0" y="0" font-size="22.5000" font-family="Lato" text-anchor="start" transform=" translate(265.000 44.000) scale(0.995 1)">ViM-t</text>
+    </g>
+    <g id="legend-ViM-s">
+      <rect x="488.6000" y="30.1000" width="13.4000" height="13.3000" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+      <text x="0" y="0" font-size="22.5000" font-family="Lato" text-anchor="start" transform=" translate(507.300 44.000) scale(0.995 1)">ViM-s</text>
+    </g>
+    <g id="legend-ViM-b">
+      <rect x="732.3000" y="30.1000" width="13.4000" height="13.3000" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+      <text x="0" y="0" font-size="22.5000" font-family="Lato" text-anchor="start" transform=" translate(751.000 44.000) scale(0.995 1)">ViM-b</text>
+    </g>
+  </g>
+  <g id="top-1">
+    <text x="0" y="0" font-size="21" font-family="Inter" text-anchor="middle" transform=" translate(528.015 72.000) scale(0.95 1)" font-style="italic" font-weight="bold">Top-1 Accuracy (%)</text>
+    <g id="top-1-axes">
+      <text x="0" y="0" font-size="17" font-family="Lato" text-anchor="end" transform=" translate(62.530 296.130) scale(1.01 1)">50%</text>
+      <text x="0" y="0" font-size="17" font-family="Lato" text-anchor="end" transform=" translate(62.530 244.115) scale(1.01 1)">60%</text>
+      <line x1="80.0300" y1="239.0150" x2="972.4000" y2="239.0150" stroke="#BFBFBF" stroke-width="1.7500" stroke-dasharray="1.75 1.75" />
+      <text x="0" y="0" font-size="17" font-family="Lato" text-anchor="end" transform=" translate(62.530 192.100) scale(1.01 1)">70%</text>
+      <line x1="80.0300" y1="187.0000" x2="972.4000" y2="187.0000" stroke="#BFBFBF" stroke-width="1.7500" stroke-dasharray="1.75 1.75" />
+      <text x="0" y="0" font-size="17" font-family="Lato" text-anchor="end" transform=" translate(62.530 140.085) scale(1.01 1)">80%</text>
+      <line x1="80.0300" y1="134.9850" x2="972.4000" y2="134.9850" stroke="#BFBFBF" stroke-width="1.7500" stroke-dasharray="1.75 1.75" />
+      <text x="0" y="0" font-size="17" font-family="Lato" text-anchor="end" transform=" translate(62.530 88.070) scale(1.01 1)">90%</text>
+    </g>
+    <g id="top-1-B16">
+      <text x="0" y="0" font-size="21.2500" font-family="DejaVu Sans" text-anchor="middle" transform=" translate(232.658 110.000) scale(0.775 1)" font-weight="bold">B = 16</text>
+      <g id="top-1-B16-W3">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(129.846 323.000) scale(0.98 1)">W=3</text>
+        <g id="top-1-B16-W3-ViM-t">
+          <rect x="100.1004" y="201.0440" width="19.8304" height="89.9859" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(105.216 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">67.3%</text>
+        </g>
+        <g id="top-1-B16-W3-ViM-s">
+          <rect x="119.9309" y="145.3880" width="19.8304" height="145.6420" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(125.046 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">78.0%</text>
+        </g>
+        <g id="top-1-B16-W3-ViM-b">
+          <rect x="139.7613" y="128.2231" width="19.8304" height="162.8069" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(144.877 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">81.3%</text>
+        </g>
+      </g>
+      <g id="top-1-B16-W4">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(229.158 323.000) scale(0.98 1)">W=4</text>
+        <g id="top-1-B16-W4-ViM-t">
+          <rect x="199.4127" y="164.1134" width="19.8304" height="126.9166" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(204.528 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">74.4%</text>
+        </g>
+        <g id="top-1-B16-W4-ViM-s">
+          <rect x="219.2431" y="134.9850" width="19.8304" height="156.0450" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(224.358 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">80.0%</text>
+        </g>
+        <g id="top-1-B16-W4-ViM-b">
+          <rect x="239.0736" y="126.1424" width="19.8304" height="164.8875" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(244.189 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">81.7%</text>
+        </g>
+      </g>
+      <g id="top-1-B16-W5">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(328.011 323.000) scale(0.98 1)">W=5</text>
+        <g id="top-1-B16-W5-ViM-t">
+          <rect x="298.2649" y="159.4321" width="19.8304" height="131.5979" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(303.380 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">75.3%</text>
+        </g>
+        <g id="top-1-B16-W5-ViM-s">
+          <rect x="318.0953" y="134.4649" width="19.8304" height="156.5651" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(323.211 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">80.1%</text>
+        </g>
+        <g id="top-1-B16-W5-ViM-b">
+          <rect x="337.9258" y="126.1424" width="19.8304" height="164.8875" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(343.041 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">81.7%</text>
+        </g>
+      </g>
+    </g>
+    <g id="top-1-B32">
+      <line x1="377.4867" y1="82.9700" x2="377.4867" y2="291.0300" stroke="#000000" stroke-width="1.7500" stroke-dasharray="5.25 1.75" />
+      <text x="0" y="0" font-size="21.2500" font-family="DejaVu Sans" text-anchor="middle" transform=" translate(528.965 110.000) scale(0.775 1)" font-weight="bold">B = 32</text>
+      <g id="top-1-B32-W3">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(427.143 323.000) scale(0.98 1)">W=3</text>
+        <g id="top-1-B32-W3-ViM-t">
+          <rect x="397.3971" y="223.9306" width="19.8304" height="67.0993" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(402.512 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">62.9%</text>
+        </g>
+        <g id="top-1-B32-W3-ViM-s">
+          <rect x="417.2276" y="149.5492" width="19.8304" height="141.4808" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(422.343 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">77.2%</text>
+        </g>
+        <g id="top-1-B32-W3-ViM-b">
+          <rect x="437.0580" y="128.7432" width="19.8304" height="162.2868" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(442.173 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">81.2%</text>
+        </g>
+      </g>
+      <g id="top-1-B32-W4">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(526.405 323.000) scale(0.98 1)">W=4</text>
+        <g id="top-1-B32-W4-ViM-t">
+          <rect x="496.6593" y="165.1537" width="19.8304" height="125.8763" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(501.775 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">74.2%</text>
+        </g>
+        <g id="top-1-B32-W4-ViM-s">
+          <rect x="516.4898" y="135.5051" width="19.8304" height="155.5249" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(521.605 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">79.9%</text>
+        </g>
+        <g id="top-1-B32-W4-ViM-b">
+          <rect x="536.3202" y="126.1424" width="19.8304" height="164.8875" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(541.435 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">81.7%</text>
+        </g>
+      </g>
+      <g id="top-1-B32-W5">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(625.677 323.000) scale(0.98 1)">W=5</text>
+        <g id="top-1-B32-W5-ViM-t">
+          <rect x="595.9316" y="159.4321" width="19.8304" height="131.5979" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(601.047 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">75.3%</text>
+        </g>
+        <g id="top-1-B32-W5-ViM-s">
+          <rect x="615.7620" y="134.4649" width="19.8304" height="156.5651" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(620.877 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">80.1%</text>
+        </g>
+        <g id="top-1-B32-W5-ViM-b">
+          <rect x="635.5924" y="126.1424" width="19.8304" height="164.8875" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(640.708 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">81.7%</text>
+        </g>
+      </g>
+    </g>
+    <g id="top-1-B64">
+      <line x1="674.9433" y1="82.9700" x2="674.9433" y2="291.0300" stroke="#000000" stroke-width="1.7500" stroke-dasharray="5.25 1.75" />
+      <text x="0" y="0" font-size="21.2500" font-family="DejaVu Sans" text-anchor="middle" transform=" translate(825.272 110.000) scale(0.775 1)" font-weight="bold">B = 64</text>
+      <g id="top-1-B64-W3">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(724.489 323.000) scale(0.98 1)">W=3</text>
+        <g id="top-1-B64-W3-ViM-t">
+          <rect x="694.7438" y="265.5426" width="19.8304" height="25.4873" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(699.859 259.543) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#000000">54.9%</text>
+        </g>
+        <g id="top-1-B64-W3-ViM-s">
+          <rect x="714.5742" y="156.8313" width="19.8304" height="134.1987" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(719.689 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">75.8%</text>
+        </g>
+        <g id="top-1-B64-W3-ViM-b">
+          <rect x="734.4047" y="130.8238" width="19.8304" height="160.2062" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(739.520 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">80.8%</text>
+        </g>
+      </g>
+      <g id="top-1-B64-W4">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(823.722 323.000) scale(0.98 1)">W=4</text>
+        <g id="top-1-B64-W4-ViM-t">
+          <rect x="793.9760" y="168.2746" width="19.8304" height="122.7554" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(799.091 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">73.6%</text>
+        </g>
+        <g id="top-1-B64-W4-ViM-s">
+          <rect x="813.8064" y="136.5454" width="19.8304" height="154.4845" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(818.922 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">79.7%</text>
+        </g>
+        <g id="top-1-B64-W4-ViM-b">
+          <rect x="833.6369" y="126.6626" width="19.8304" height="164.3674" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(838.752 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">81.6%</text>
+        </g>
+      </g>
+      <g id="top-1-B64-W5">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(923.034 323.000) scale(0.98 1)">W=5</text>
+        <g id="top-1-B64-W5-ViM-t">
+          <rect x="893.2882" y="160.4724" width="19.8304" height="130.5576" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(898.403 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">75.1%</text>
+        </g>
+        <g id="top-1-B64-W5-ViM-s">
+          <rect x="913.1187" y="134.4649" width="19.8304" height="156.5651" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(918.234 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">80.1%</text>
+        </g>
+        <g id="top-1-B64-W5-ViM-b">
+          <rect x="932.9491" y="125.6223" width="19.8304" height="165.4077" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(938.064 281.030) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">81.8%</text>
+        </g>
+      </g>
+    </g>
+    <rect x="80.0300" y="82.9700" width="892.3700" height="208.0600" fill="none" stroke="#000000" stroke-width="2.1500" />
+  </g>
+  <g id="top-5">
+    <text x="0" y="0" font-size="21" font-family="Inter" text-anchor="middle" transform=" translate(528.015 349.000) scale(0.95 1)" font-style="italic" font-weight="bold">Top-5 Accuracy (%)</text>
+    <g id="top-5-axes">
+      <text x="0" y="0" font-size="17" font-family="Lato" text-anchor="end" transform=" translate(62.530 580.870) scale(1.01 1)">70%</text>
+      <text x="0" y="0" font-size="17" font-family="Lato" text-anchor="end" transform=" translate(62.530 509.250) scale(1.01 1)">80%</text>
+      <line x1="80.0300" y1="504.1500" x2="972.4000" y2="504.1500" stroke="#BFBFBF" stroke-width="1.7500" stroke-dasharray="1.75 1.75" />
+      <text x="0" y="0" font-size="17" font-family="Lato" text-anchor="end" transform=" translate(62.530 437.630) scale(1.01 1)">90%</text>
+      <line x1="80.0300" y1="432.5300" x2="972.4000" y2="432.5300" stroke="#BFBFBF" stroke-width="1.7500" stroke-dasharray="1.75 1.75" />
+      <text x="0" y="0" font-size="17" font-family="Lato" text-anchor="end" transform=" translate(62.530 366.010) scale(1.01 1)">100%</text>
+    </g>
+    <g id="top-5-B16">
+      <text x="0" y="0" font-size="21.2500" font-family="DejaVu Sans" text-anchor="middle" transform=" translate(232.658 386.000) scale(0.775 1)" font-weight="bold">B = 16</text>
+      <g id="top-5-B16-W3">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(129.846 607.000) scale(0.98 1)">W=3</text>
+        <g id="top-5-B16-W3-ViM-t">
+          <rect x="100.1004" y="446.8540" width="19.8304" height="128.9160" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(105.216 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">88.0%</text>
+        </g>
+        <g id="top-5-B16-W3-ViM-s">
+          <rect x="119.9309" y="403.8820" width="19.8304" height="171.8880" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(125.046 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">94.0%</text>
+        </g>
+        <g id="top-5-B16-W3-ViM-b">
+          <rect x="139.7613" y="393.1390" width="19.8304" height="182.6310" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(144.877 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">95.5%</text>
+        </g>
+      </g>
+      <g id="top-5-B16-W4">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(229.158 607.000) scale(0.98 1)">W=4</text>
+        <g id="top-5-B16-W4-ViM-t">
+          <rect x="199.4127" y="416.7736" width="19.8304" height="158.9964" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(204.528 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">92.2%</text>
+        </g>
+        <g id="top-5-B16-W4-ViM-s">
+          <rect x="219.2431" y="398.1524" width="19.8304" height="177.6176" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(224.358 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">94.8%</text>
+        </g>
+        <g id="top-5-B16-W4-ViM-b">
+          <rect x="239.0736" y="392.4228" width="19.8304" height="183.3472" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(244.189 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">95.6%</text>
+        </g>
+      </g>
+      <g id="top-5-B16-W5">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(328.011 607.000) scale(0.98 1)">W=5</text>
+        <g id="top-5-B16-W5-ViM-t">
+          <rect x="298.2649" y="414.0520" width="19.8304" height="161.7180" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(303.380 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">92.58%</text>
+        </g>
+        <g id="top-5-B16-W5-ViM-s">
+          <rect x="318.0953" y="397.1497" width="19.8304" height="178.6203" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(323.211 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">94.94%</text>
+        </g>
+        <g id="top-5-B16-W5-ViM-b">
+          <rect x="337.9258" y="391.9931" width="19.8304" height="183.7769" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(343.041 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">95.66%</text>
+        </g>
+      </g>
+    </g>
+    <g id="top-5-B32">
+      <line x1="377.4867" y1="360.9100" x2="377.4867" y2="575.7700" stroke="#000000" stroke-width="1.7500" stroke-dasharray="5.25 1.75" />
+      <text x="0" y="0" font-size="21.2500" font-family="DejaVu Sans" text-anchor="middle" transform=" translate(528.965 386.000) scale(0.775 1)" font-weight="bold">B = 32</text>
+      <g id="top-5-B32-W3">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(427.143 607.000) scale(0.98 1)">W=3</text>
+        <g id="top-5-B32-W3-ViM-t">
+          <rect x="397.3971" y="468.8413" width="19.8304" height="106.9287" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(402.512 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">84.93%</text>
+        </g>
+        <g id="top-5-B32-W3-ViM-s">
+          <rect x="417.2276" y="406.8900" width="19.8304" height="168.8800" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(422.343 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">93.58%</text>
+        </g>
+        <g id="top-5-B32-W3-ViM-b">
+          <rect x="437.0580" y="393.9984" width="19.8304" height="181.7716" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(442.173 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">95.38%</text>
+        </g>
+      </g>
+      <g id="top-5-B32-W4">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(526.405 607.000) scale(0.98 1)">W=4</text>
+        <g id="top-5-B32-W4-ViM-t">
+          <rect x="496.6593" y="418.2060" width="19.8304" height="157.5640" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(501.775 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">92.00%</text>
+        </g>
+        <g id="top-5-B32-W4-ViM-s">
+          <rect x="516.4898" y="398.1524" width="19.8304" height="177.6176" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(521.605 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">94.80%</text>
+        </g>
+        <g id="top-5-B32-W4-ViM-b">
+          <rect x="536.3202" y="392.2796" width="19.8304" height="183.4904" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(541.435 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">95.62%</text>
+        </g>
+      </g>
+      <g id="top-5-B32-W5">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(625.677 607.000) scale(0.98 1)">W=5</text>
+        <g id="top-5-B32-W5-ViM-t">
+          <rect x="595.9316" y="414.1953" width="19.8304" height="161.5747" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(601.047 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">92.56%</text>
+        </g>
+        <g id="top-5-B32-W5-ViM-s">
+          <rect x="615.7620" y="397.5078" width="19.8304" height="178.2622" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(620.877 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">94.89%</text>
+        </g>
+        <g id="top-5-B32-W5-ViM-b">
+          <rect x="635.5924" y="391.8498" width="19.8304" height="183.9202" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(640.708 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">95.68%</text>
+        </g>
+      </g>
+    </g>
+    <g id="top-5-B64">
+      <line x1="674.9433" y1="360.9100" x2="674.9433" y2="575.7700" stroke="#000000" stroke-width="1.7500" stroke-dasharray="5.25 1.75" />
+      <text x="0" y="0" font-size="21.2500" font-family="DejaVu Sans" text-anchor="middle" transform=" translate(825.272 386.000) scale(0.775 1)" font-weight="bold">B = 64</text>
+      <g id="top-5-B64-W3">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(724.489 607.000) scale(0.98 1)">W=3</text>
+        <g id="top-5-B64-W3-ViM-t">
+          <rect x="694.7438" y="509.8080" width="19.8304" height="65.9620" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(699.859 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">79.21%</text>
+        </g>
+        <g id="top-5-B64-W3-ViM-s">
+          <rect x="714.5742" y="412.6913" width="19.8304" height="163.0787" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(719.689 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">92.77%</text>
+        </g>
+        <g id="top-5-B64-W3-ViM-b">
+          <rect x="734.4047" y="395.2160" width="19.8304" height="180.5540" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(739.520 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">95.21%</text>
+        </g>
+      </g>
+      <g id="top-5-B64-W4">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(823.722 607.000) scale(0.98 1)">W=4</text>
+        <g id="top-5-B64-W4-ViM-t">
+          <rect x="793.9760" y="420.4262" width="19.8304" height="155.3438" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(799.091 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">91.69%</text>
+        </g>
+        <g id="top-5-B64-W4-ViM-s">
+          <rect x="813.8064" y="398.7970" width="19.8304" height="176.9730" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(818.922 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">94.71%</text>
+        </g>
+        <g id="top-5-B64-W4-ViM-b">
+          <rect x="833.6369" y="392.3512" width="19.8304" height="183.4188" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(838.752 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">95.61%</text>
+        </g>
+      </g>
+      <g id="top-5-B64-W5">
+        <text x="0" y="0" font-size="22" font-family="Liberation Sans" text-anchor="middle" transform=" translate(923.034 607.000) scale(0.98 1)">W=5</text>
+        <g id="top-5-B64-W5-ViM-t">
+          <rect x="893.2882" y="414.3385" width="19.8304" height="161.4315" fill="#A4B6CC" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(898.403 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">92.54%</text>
+        </g>
+        <g id="top-5-B64-W5-ViM-s">
+          <rect x="913.1187" y="398.0808" width="19.8304" height="177.6892" fill="#4D9EA7" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(918.234 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">94.81%</text>
+        </g>
+        <g id="top-5-B64-W5-ViM-b">
+          <rect x="932.9491" y="391.7066" width="19.8304" height="184.0634" fill="#3E5E7E" stroke="#000000" stroke-width="1.7500" />
+          <text x="0" y="0" font-size="13.2500" font-family="DejaVu Sans" text-anchor="end" transform="translate(938.064 565.770) rotate(90) translate(0.000 0.000) scale(0.945 1)" fill="#FFFFFF">95.70%</text>
+        </g>
+      </g>
+    </g>
+    <rect x="80.0300" y="360.9100" width="892.3700" height="214.8600" fill="none" stroke="#000000" stroke-width="2.1500" />
+  </g>
+</svg>

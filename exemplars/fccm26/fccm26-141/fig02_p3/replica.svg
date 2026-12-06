@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="873" height="144" viewBox="0 0 873 144">
+  <title>PeterPan metadata packet</title>
+  <rect id="background" width="873" height="144" fill="#FFFFFF" />
+  <g id="packet" fill="#000000" font-family="Nimbus Roman">
+    <g id="packet-frame">
+      <rect x="22.03" y="21.67" width="829.65" height="100.53" rx="15.1" fill="none" stroke="#000000" stroke-width="2.53" />
+      <line x1="116.09" y1="21.67" x2="116.09" y2="122.2" stroke="#000000" stroke-width="2.53" />
+      <line x1="223.17" y1="21.67" x2="223.17" y2="122.2" stroke="#000000" stroke-width="2.53" />
+      <line x1="323.73" y1="21.67" x2="323.73" y2="122.2" stroke="#000000" stroke-width="2.53" />
+      <line x1="424.29" y1="21.67" x2="424.29" y2="122.2" stroke="#000000" stroke-width="2.53" />
+      <line x1="648.03" y1="21.67" x2="648.03" y2="122.2" stroke="#000000" stroke-width="2.53" />
+      <line x1="748.61" y1="21.67" x2="748.61" y2="122.2" stroke="#000000" stroke-width="2.53" />
+    </g>
+    <g id="field-row-over-16">
+      <text x="35.25" y="61.0" font-size="45.0" text-anchor="start">N</text>
+      <text x="68.0" y="61.0" font-size="25.25" text-anchor="start">row</text>
+      <line x1="32.10999999999999" y1="71.53" x2="107.53" y2="71.53" stroke="#000000" stroke-width="2.53" />
+      <text x="71.0" y="111.0" font-size="45.0" text-anchor="middle">16</text>
+    </g>
+    <g id="field-col-over-16">
+      <text x="137.75" y="61.0" font-size="45.0" text-anchor="start">N</text>
+      <text x="170.25" y="61.0" font-size="25.25" text-anchor="start">col</text>
+      <line x1="132.64" y1="71.92" x2="208.06" y2="71.92" stroke="#000000" stroke-width="2.53" />
+      <text x="169.0" y="111.0" font-size="45.0" text-anchor="middle">16</text>
+    </g>
+    <g id="field-row-over-32">
+      <text x="239.25" y="61.0" font-size="45.0" text-anchor="start">N</text>
+      <text x="271.5" y="61.0" font-size="25.25" text-anchor="start">row</text>
+      <line x1="238.23" y1="71.92" x2="313.65" y2="71.92" stroke="#000000" stroke-width="2.53" />
+      <text x="274.25" y="111.0" font-size="45.0" text-anchor="middle">32</text>
+    </g>
+    <g id="field-col-over-32">
+      <text x="341.25" y="61.0" font-size="45.0" text-anchor="start">N</text>
+      <text x="374.25" y="61.0" font-size="25.25" text-anchor="start">col</text>
+      <line x1="336.29" y1="71.53" x2="411.71" y2="71.53" stroke="#000000" stroke-width="2.53" />
+      <text x="372.5" y="111.0" font-size="45.0" text-anchor="middle">32</text>
+    </g>
+    <g id="omitted-fields">
+      <circle cx="482.12" cy="71.97" r="13.84" />
+      <circle cx="542.48" cy="71.97" r="13.84" />
+      <circle cx="600.3" cy="71.97" r="13.84" />
+    </g>
+    <g id="zero-fields" font-family="Liberation Serif">
+      <text x="699.94" y="85.75" font-size="44.75" text-anchor="middle">0</text>
+      <text x="800.44" y="85.75" font-size="44.75" text-anchor="middle">0</text>
+    </g>
+  </g>
+</svg>

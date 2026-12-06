@@ -1,0 +1,218 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1682" height="933" viewBox="0 0 1682 933">
+  <title>Hardware-guided structured pruning</title>
+  <rect width="1682" height="933" fill="#FFFFFF" />
+  <g id="paper-excerpt">
+    <g>
+      <text x="0.00" y="0.50" font-family="Nimbus Roman" font-size="40" transform="translate(18.95 48.83) scale(1.03 1)">a</text>
+      <text x="0.00 16.02 34.79 45.56 57.17 76.50 97.79 114.87" y="0.00 0.50 -0.50 0.00 0.50 0.00 0.50 0.50" font-family="Nimbus Roman" font-size="40" transform="translate(48.64 48.83) scale(1.03 1)">saliency</text>
+      <text x="0.00 16.50 33.59 55.26 69.85" y="0.00 0.50 0.00 0.00 0.50" font-family="Nimbus Roman" font-size="40" transform="translate(199.23 48.83) scale(1.03 1)">score</text>
+      <text x="0.49 17.57 38.76 70.72 92.74 114.06 126.96 145.32" y="0.50 0.00 0.00 0.00 0.00 0.00 0.50 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(299.82 48.83) scale(1.03 1)">computed</text>
+      <text x="0.00 22.16" y="0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(481.45 48.83) scale(1.03 1)">on</text>
+      <text x="0.49 13.87 35.20" y="0.00 0.00 0.50" font-family="Nimbus Roman" font-size="40" transform="translate(536.06 48.83) scale(1.03 1)">the</text>
+      <text x="0.00 19.25 39.06 60.18 79.03 93.14 109.16 128.89 143.00 154.13 172.89 183.67 194.45" y="0.50 0.00 0.50 0.50 0.00 0.00 0.50 0.00 0.00 0.50 -0.50 -0.50 0.50" font-family="Nimbus Roman" font-size="40" transform="translate(601.5 48.83) scale(1.03 1)">adversarially</text>
+      <text x="0.49 13.87 27.98 46.75 59.33 80.61 98.97" y="0.00 0.00 0.50 0.00 0.00 0.50 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(834.4 48.83) scale(1.03 1)">trained</text>
+      <text x="0.49 32.45 53.63 74.41 92.28" y="0.00 0.00 0.00 0.50 -0.50" font-family="Nimbus Roman" font-size="40" transform="translate(968.19 48.83) scale(1.03 1)">model</text>
+      <text x="0.49 12.90" y="0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(1085.11 48.83) scale(1.03 1)">to</text>
+      <text x="0.00 22.02 36.13 47.25 68.92 83.03 94.64 107.06 117.70 136.08" y="0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.50" font-family="Nimbus Roman" font-size="40" transform="translate(1130.16 48.83) scale(1.03 1)">prioritize</text>
+      <text x="0.49 18.54 39.39 59.61 81.86 103.15 121.02 131.80" y="0.50 0.00 0.50 0.00 0.00 0.50 -0.50 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(1299.91 48.83) scale(1.03 1)">channels</text>
+      <text x="-0.49 12.73 34.40" y="0.00 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(1462.89 48.83) scale(1.03 1)">for</text>
+      <text x="0.00 22.02 37.10 59.39 80.18 92.77 113.08" y="0.00 0.00 0.00 0.00 0.00 0.00 0.50" font-family="Nimbus Roman" font-size="40" transform="translate(1523.42 48.83) scale(1.03 1)">pruning</text>
+    </g>
+    <g>
+      <text x="0.00 20.22 41.50" y="0.50 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(18.95 98.64) scale(1.03 1)">and</text>
+      <text x="0.00 19.25 36.83 53.91 75.58 97.87 119.16" y="0.50 0.50 0.50 0.00 0.00 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(93.39 98.64) scale(1.03 1)">account</text>
+      <text x="-0.49 12.73 34.40" y="0.00 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(239.89 98.64) scale(1.03 1)">for</text>
+      <text x="0.00 20.26 41.45 54.83" y="-0.50 0.00 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(300.81 98.64) scale(1.03 1)">both</text>
+      <text x="0.97 15.08 35.78 57.01 77.84 94.35 108.22 129.50 147.38 163.40" y="0.00 0.00 -0.50 0.00 0.00 0.00 0.00 0.50 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(390.32 98.64) scale(1.03 1)">robustness</text>
+      <text x="0.00 22.02 36.61 54.49 70.99 89.83 103.46 124.10 143.35 155.77 166.89 189.05" y="0.00 0.00 0.50 0.00 0.50 0.00 0.50 0.50 0.00 0.00 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(585.98 98.64) scale(1.03 1)">preservation</text>
+      <text x="0.00 20.22 41.50" y="0.50 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(814.37 98.64) scale(1.03 1)">and</text>
+      <text x="0.00 12.58 32.89 46.59 65.44 80.03 99.36 120.64 138.21" y="0.00 0.00 0.00 0.50 0.00 0.50 0.00 0.50 0.50" font-family="Nimbus Roman" font-size="40" transform="translate(888.8 98.64) scale(1.03 1)">inference</text>
+      <text x="0.49 18.36 52.92 70.01 81.62 100.95 122.23 139.32 159.72" y="0.50 0.00 0.50 0.00 0.50 0.00 0.50 0.50 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(1060.37 98.64) scale(1.03 1)">eﬃciency.</text>
+      <text x="0.49 25.51 46.84" y="-0.50 0.00 0.50" font-family="Nimbus Roman" font-size="40" transform="translate(1243.37 98.64) scale(1.03 1)">The</text>
+      <text x="0.49 32.45 53.63 74.41 92.28" y="0.00 0.00 0.00 0.50 -0.50" font-family="Nimbus Roman" font-size="40" transform="translate(1321.11 98.64) scale(1.03 1)">model</text>
+      <text x="0.97 15.08 35.78 57.01 77.84 94.35 108.22 129.50 147.38 163.40" y="0.00 0.00 -0.50 0.00 0.00 0.00 0.00 0.50 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(1438.43 98.64) scale(1.03 1)">robustness</text>
+      <text x="0.00 11.13" y="0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(1634.05 98.64) scale(1.03 1)">is</text>
+    </g>
+    <g>
+      <text x="0.49 18.84 38.23 59.28 70.06 81.67 98.76 110.37 122.79 133.56" y="0.50 0.50 0.00 -0.50 0.00 0.50 0.00 0.00 -0.50 0.50" font-family="Nimbus Roman" font-size="40" transform="translate(18.95 148.45) scale(1.03 1)">explicitly</text>
+      <text x="0.49 17.87 38.51 57.28 69.03 89.86 109.12 122.02 140.38" y="0.50 0.50 0.50 -0.50 0.00 0.50 0.00 0.50 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(187.16 148.45) scale(1.03 1)">evaluated</text>
+      <text x="0.00 18.28 31.98 44.88 63.73" y="0.50 0.00 0.00 0.50 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(361.34 148.45) scale(1.03 1)">after</text>
+      <text x="0.49 18.36 37.61 55.67" y="0.50 0.50 0.50 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(451.21 148.45) scale(1.03 1)">each</text>
+      <text x="0.00 22.02 37.10 59.39 80.18 92.77 113.08" y="0.00 0.00 0.00 0.00 0.00 0.00 0.50" font-family="Nimbus Roman" font-size="40" transform="translate(539.74 148.45) scale(1.03 1)">pruning</text>
+      <text x="0.00 16.50 29.41 47.28 67.84" y="0.00 0.00 0.50 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(687.02 148.45) scale(1.03 1)">step,</text>
+      <text x="0.00 20.22 41.50" y="0.50 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(776.01 148.45) scale(1.03 1)">and</text>
+      <text x="0.49 13.87 35.20" y="0.00 0.00 0.50" font-family="Nimbus Roman" font-size="40" transform="translate(849.3 148.45) scale(1.03 1)">the</text>
+      <text x="0.00 22.02 37.10 59.39 80.18 92.77 113.08" y="0.00 0.00 0.00 0.00 0.00 0.00 0.50" font-family="Nimbus Roman" font-size="40" transform="translate(914.07 148.45) scale(1.03 1)">pruning</text>
+      <text x="0.00 22.02 36.13 57.31 74.88 93.24 111.60 131.89" y="0.00 0.00 0.00 0.50 0.50 0.50 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(1061.32 148.45) scale(1.03 1)">proceeds</text>
+      <text x="0.00 22.16 42.95 53.73" y="0.00 0.00 -0.50 0.50" font-family="Nimbus Roman" font-size="40" transform="translate(1223.18 148.45) scale(1.03 1)">only</text>
+      <text x="0.00 31.17 52.02 63.15 74.41" y="0.50 0.00 0.00 -0.50 0.50" font-family="Nimbus Roman" font-size="40" transform="translate(1309.83 148.45) scale(1.03 1)">while</text>
+      <text x="0.49 13.87 35.20" y="0.00 0.00 0.50" font-family="Nimbus Roman" font-size="40" transform="translate(1414.94 148.45) scale(1.03 1)">the</text>
+      <text x="0.97 15.08 35.78 57.01 77.84 94.35 108.22 129.50 147.38 163.40" y="0.00 0.00 -0.50 0.00 0.00 0.00 0.00 0.50 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(1479.67 148.45) scale(1.03 1)">robustness</text>
+    </g>
+    <g>
+      <text x="0.49 21.26 38.65 60.38 74.49 93.74 114.03 133.28 145.70 156.83 178.98" y="0.00 0.50 0.50 0.00 0.50 0.00 0.50 0.00 0.00 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(18.95 198.27) scale(1.03 1)">degradation</text>
+      <text x="0.97 15.56 33.92 65.88 84.65 97.23 118.03" y="0.00 0.50 0.00 0.50 0.00 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(231.82 198.27) scale(1.03 1)">remains</text>
+      <text x="0.00 30.20 41.82 55.20 76.05 88.63" y="0.50 0.00 0.00 0.00 0.00 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(377.56 198.27) scale(1.03 1)">within</text>
+      <text x="0.00" y="0.50" font-family="Nimbus Roman" font-size="40" transform="translate(499.4 198.27) scale(1.03 1)">a</text>
+      <text x="0.49 12.90 33.60 44.86 63.71 77.82 98.04 119.32 136.89 154.28" y="0.00 0.00 -0.50 0.50 0.00 0.50 0.00 0.50 0.50 0.00" font-family="Nimbus Roman" font-size="40" transform="translate(528.74 198.27) scale(1.03 1)">tolerance.</text>
+    </g>
+  </g>
+  <g id="connections">
+    <g id="initialize">
+      <polygon points="386,377.7 370.4,385.5 370.4,369.9" />
+      <polyline points="270.4,377.7 370.4,377.7" fill="none" stroke="#000000" stroke-width="2.6" stroke-dasharray="10.6 7.9" />
+    </g>
+    <g id="model-to-bus">
+      <polyline points="572,378.5 612.3,378.5" fill="none" stroke="#000000" stroke-width="2.6" />
+    </g>
+    <g id="saliency-input">
+      <polygon points="655.2,317.1 639.6,324.90000000000003 639.6,309.3" />
+      <polyline points="612.3,378.5 612.3,317.1 639.6,317.1" fill="none" stroke="#000000" stroke-width="2.6" />
+    </g>
+    <g id="hardware-input">
+      <polygon points="655.2,586 639.6,593.8 639.6,578.2" />
+      <polyline points="612.3,378.5 612.3,586 639.6,586.0" fill="none" stroke="#000000" stroke-width="2.6" />
+    </g>
+    <g id="gain-input">
+      <polygon points="825.7,489.4 833.5,505.0 817.9000000000001,505.0" />
+      <polyline points="825.7,530.2 825.7,505.0" fill="none" stroke="#000000" stroke-width="2.6" />
+    </g>
+    <g id="analysis-merge">
+      <polyline points="996.5,312.7 1038.7,312.7 1038.7,441.3 996.5,441.3" fill="none" stroke="#000000" stroke-width="2.6" />
+    </g>
+    <g id="pruning-input">
+      <polygon points="1099.6,378.4 1084.0,386.2 1084.0,370.59999999999997" />
+      <polyline points="1038.7,378.4 1084.0,378.4" fill="none" stroke="#000000" stroke-width="2.6" />
+    </g>
+    <g id="estimate-pruned">
+      <polygon points="1220.2,567.6 1212.4,552.0 1228.0,552.0" />
+      <polyline points="1220.2,456 1220.2,552.0" fill="none" stroke="#000000" stroke-width="2.6" />
+    </g>
+    <g id="estimate-hardware">
+      <polygon points="1082.8,586.1 1067.2,593.9 1067.2,578.3000000000001" />
+      <polyline points="995.6,586.1 1067.2,586.1" fill="none" stroke="#000000" stroke-width="2.6" />
+    </g>
+    <g id="feedback">
+      <polygon points="479.1,441.4 486.90000000000003,457.0 471.3,457.0" />
+      <polyline points="1082.8,673.1 479.1,673.1 479.1,457.0" fill="none" stroke="#000000" stroke-width="2.6" />
+    </g>
+    <g id="save-check">
+      <polygon points="1117.2,748.5 1109.4,732.9 1125.0,732.9" />
+      <polyline points="1117.2,692.3 1117.2,732.9" fill="none" stroke="#000000" stroke-width="2.6" />
+    </g>
+    <g id="robustness-check">
+      <polygon points="1317.2,748.2 1309.4,732.6 1325.0,732.6" />
+      <polyline points="1317.2,692.3 1317.2,732.6" fill="none" stroke="#000000" stroke-width="2.6" />
+    </g>
+    <g id="save-candidate">
+      <polygon points="909.8,798.6 925.4,790.8000000000001 925.4,806.4" />
+      <polyline points="1020.3,798.6 925.4,798.6" fill="none" stroke="#000000" stroke-width="2.6" />
+    </g>
+    <g id="user-selection">
+      <polygon points="416.1,798.6 431.70000000000005,790.8000000000001 431.70000000000005,806.4" />
+      <polyline points="621.7,798.6 431.70000000000005,798.6" fill="none" stroke="#000000" stroke-width="2.6" stroke-dasharray="10.6 7.9" />
+    </g>
+    <g id="terminate">
+      <polygon points="1317,885.1 1309.2,869.5 1324.8,869.5" />
+      <polyline points="1317,845.2 1317.0,869.5" fill="none" stroke="#000000" stroke-width="2.6" />
+    </g>
+  </g>
+  <g id="workflow">
+    <g id="pruned-model">
+      <rect x="386" y="317.6" width="186.1" height="123.5" rx="20.5" fill="#FFF3CC" stroke="#000000" stroke-width="2.6" />
+      <text x="-56.04 -35.81 -22.56 -2.49 17.04 36.61" y="0.50 0.00 0.00 0.50 0.50 0.00" font-family="Lato" font-size="35" transform="translate(479.05 369) scale(0.97 1)">Pruned</text>
+      <text x="-49.75 -17.13 2.91 22.43 41.98" y="0.50 0.00 0.00 0.50 0.00" font-family="Lato" font-size="35" transform="translate(479.05 414) scale(0.97 1)">Model</text>
+    </g>
+    <g id="saliency">
+      <rect x="655.2" y="264.9" width="341.3" height="104.3" rx="17.4" fill="#FFFFFF" stroke="#000000" stroke-width="2.6" />
+      <text x="-104.25 -83.86 -63.31 -44.94 -24.90 -5.37 14.18 21.99 34.57 61.75 70.09 85.04" y="0.50 0.00 0.00 0.50 0.50 0.50 0.00 0.50 0.00 0.50 0.00 0.50" font-family="Lato" font-size="35" transform="translate(825.85 307) scale(0.97 1)">Channel-wise</text>
+      <text x="-130.24 -111.88 -93.54 -84.71 -76.41 -56.86 -37.33 -21.36 -3.76 3.99 27.10 47.16 65.53 73.86 90.81 106.27 114.60" y="0.50 0.00 0.00 0.50 0.50 0.50 0.00 0.50 0.00 0.50 0.50 0.00 0.00 0.50 0.00 0.50 0.00" font-family="Lato" font-size="35" transform="translate(825.85 352) scale(0.97 1)">Saliency Analysis</text>
+    </g>
+    <g id="gain">
+      <rect x="655.2" y="385" width="341.3" height="104.4" rx="17.4" fill="#FFFFFF" stroke="#000000" stroke-width="2.6" />
+      <text x="-144.14 -123.75 -103.21 -84.84 -64.79 -45.27 -25.72 -17.91 -5.33 21.86 30.20 45.14 64.48 73.16 97.30 115.64 124.46" y="0.50 0.00 0.00 0.50 0.50 0.50 0.00 0.50 0.00 0.50 0.00 0.50 0.00 0.50 0.00 0.50 0.50" font-family="Lato" font-size="35" transform="translate(825.85 427) scale(0.97 1)">Channel-wise Gain</text>
+      <text x="-82.57 -63.88 -48.84 -35.93 -26.07 3.15 21.14 34.04 42.87 62.91" y="0.50 0.00 0.00 0.50 0.00 0.00 0.00 0.50 0.00 0.50" font-family="Lato" font-size="35" transform="translate(825.85 472) scale(0.97 1)">Estimation</text>
+    </g>
+    <g id="pruning">
+      <rect x="1099.6" y="298" width="241.3" height="158" rx="26.4" fill="#FFFFFF" stroke="#000000" stroke-width="2.6" />
+      <text x="-63.41 -43.02 -22.47 -4.10 15.94 35.46 55.01" y="0.50 0.00 0.00 0.50 0.50 0.50 0.00" font-family="Lato" font-size="35" transform="translate(1220.25 367) scale(0.97 1)">Channel</text>
+      <text x="-60.02 -39.79 -26.54 -6.47 13.58 22.41 41.96" y="0.50 0.00 0.00 0.50 0.50 0.50 0.50" font-family="Lato" font-size="35" transform="translate(1220.25 412) scale(0.97 1)">Pruning</text>
+    </g>
+    <g id="hardware">
+      <rect x="655.2" y="530.2" width="340.4" height="104.2" rx="0" fill="#F2CFED" stroke="#000000" stroke-width="2.6" />
+      <text x="-77.51 -51.66 -33.31 -20.59 -0.53 26.25 44.60 56.84" y="0.50 0.00 0.00 0.00 0.00 0.00 0.00 0.50" font-family="Lato" font-size="35" transform="translate(825.4000000000001 572) scale(0.97 1)">Hardware</text>
+      <text x="-154.05 -135.10 -115.57 -102.84 -91.57 -71.54 -57.27 -28.05 -9.68 9.84 25.79 45.13 53.89 86.51 106.55 126.06 145.61" y="0.50 0.50 0.00 0.00 0.00 0.00 0.00 0.00 0.50 0.00 0.50 0.00 0.50 0.00 0.00 0.50 0.00" font-family="Lato" font-size="35" transform="translate(825.4000000000001 618) scale(0.97 1)">Performance Model</text>
+    </g>
+    <g id="estimator">
+      <rect x="1082.8" y="568.4" width="274.9" height="123.9" rx="20.6" fill="#FFFFFF" stroke="#000000" stroke-width="2.6" />
+      <text x="-99.51 -80.56 -61.02 -48.29 -37.02 -16.99 -2.72 26.49 44.87 64.38 80.34" y="0.50 0.50 0.00 0.00 0.00 0.00 0.00 0.00 0.50 0.00 0.50" font-family="Lato" font-size="35" transform="translate(1220.25 620) scale(0.97 1)">Performance</text>
+      <text x="-82.57 -63.88 -48.84 -35.93 -26.07 3.15 21.14 34.04 42.87 62.91" y="0.50 0.00 0.00 0.50 0.00 0.00 0.00 0.50 0.00 0.50" font-family="Lato" font-size="35" transform="translate(1220.25 666) scale(0.97 1)">Estimation</text>
+    </g>
+    <g id="candidates">
+      <rect x="621.7" y="752.7" width="288" height="96" rx="16" fill="#FFF3CC" stroke="#000000" stroke-width="2.6" />
+      <text x="-78.59 -57.68 -39.32 -19.28 0.76 9.62 29.66 47.64 59.63" y="0.50 0.00 0.50 0.00 0.50 0.00 0.00 0.00 0.50" font-family="Lato" font-size="35" transform="translate(765.7 790) scale(0.97 1)">Candidate</text>
+      <text x="-118.05 -97.82 -84.57 -64.51 -44.96 -25.40 -5.53 3.09 35.72 55.75 75.28 94.82 103.16" y="0.50 0.00 0.00 0.50 0.50 0.00 0.00 0.50 0.00 0.00 0.50 0.00 0.00" font-family="Lato" font-size="35" transform="translate(765.7 836) scale(0.97 1)">Pruned Models</text>
+    </g>
+    <g id="save">
+      <rect x="1020.3" y="750.4" width="168.2" height="95.1" rx="0" fill="#CAEDFB" stroke="#042433" stroke-width="2.6" />
+      <text x="-51.10 -32.84 -16.08 -3.09 12.33 19.64 36.45" y="-0.50 0.00 0.00 0.00 0.00 0.00 0.00" font-family="Liberation Sans" font-size="27" transform="translate(1104.3999999999999 792) scale(1.03 1)">Save as</text>
+      <text x="-72.84 -57.50 -41.18 -23.25 -6.46 1.40 17.72 34.26 43.54 58.38" y="0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 -0.50" font-family="Liberation Sans" font-size="27" transform="translate(1104.3999999999999 830) scale(1.03 1)">candidate?</text>
+    </g>
+    <g id="stop">
+      <rect x="1225.7" y="750.1" width="184.2" height="95" rx="0" fill="#CAEDFB" stroke="#042433" stroke-width="2.6" />
+      <text x="-77.52 -58.48 -42.01 -23.77 -6.98 7.86 17.31 34.26 51.06 66.11" y="-0.50 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00" font-family="Liberation Sans" font-size="27" transform="translate(1317.8 791) scale(1.03 1)">Robustness</text>
+      <text x="-54.03 -44.26 -27.30 -11.63 -4.43 4.06 20.23 41.82" y="0.00 0.00 0.00 0.00 -0.50 0.00 0.00 -0.50" font-family="Liberation Sans" font-size="27" transform="translate(1317.8 829) scale(1.03 1)">too low?</text>
+    </g>
+  </g>
+  <g id="annotations">
+    <g>
+      <circle cx="329" cy="350.4" r="16.5" fill="white" stroke="#000000" stroke-width="1.8" />
+      <text x="329" y="359.4" font-family="DejaVu Sans" font-size="26" text-anchor="middle" textLength="16" lengthAdjust="spacingAndGlyphs">1</text>
+    </g>
+    <g>
+      <circle cx="611" cy="286.6" r="16.5" fill="white" stroke="#000000" stroke-width="1.8" />
+      <text x="611" y="295.6" font-family="DejaVu Sans" font-size="26" text-anchor="middle" textLength="16" lengthAdjust="spacingAndGlyphs">2</text>
+    </g>
+    <g>
+      <circle cx="1072" cy="347.6" r="16.5" fill="white" stroke="#000000" stroke-width="1.8" />
+      <text x="1072" y="356.6" font-family="DejaVu Sans" font-size="26" text-anchor="middle" textLength="16" lengthAdjust="spacingAndGlyphs">3</text>
+    </g>
+    <g>
+      <circle cx="1255.5" cy="505.5" r="16.5" fill="white" stroke="#000000" stroke-width="1.8" />
+      <text x="1255.5" y="514.5" font-family="DejaVu Sans" font-size="26" text-anchor="middle" textLength="16" lengthAdjust="spacingAndGlyphs">4</text>
+    </g>
+    <g>
+      <circle cx="1347" cy="719.6" r="16.5" fill="white" stroke="#000000" stroke-width="1.8" />
+      <text x="1347" y="728.6" font-family="DejaVu Sans" font-size="26" text-anchor="middle" textLength="16" lengthAdjust="spacingAndGlyphs">5</text>
+    </g>
+    <g>
+      <circle cx="1145.5" cy="721.6" r="16.5" fill="white" stroke="#000000" stroke-width="1.8" />
+      <text x="1145.5" y="730.6" font-family="DejaVu Sans" font-size="26" text-anchor="middle" textLength="16" lengthAdjust="spacingAndGlyphs">6</text>
+    </g>
+    <g>
+      <circle cx="967.5" cy="771.6" r="16.5" fill="white" stroke="#000000" stroke-width="1.8" />
+      <text x="967.5" y="780.6" font-family="DejaVu Sans" font-size="26" text-anchor="middle" textLength="16" lengthAdjust="spacingAndGlyphs">6</text>
+    </g>
+    <g>
+      <circle cx="501.6" cy="652.5" r="16.5" fill="white" stroke="#000000" stroke-width="1.8" />
+      <text x="501.6" y="661.5" font-family="DejaVu Sans" font-size="26" text-anchor="middle" textLength="16" lengthAdjust="spacingAndGlyphs">7</text>
+    </g>
+    <text x="-53.23 -45.32 -28.85 -21.10 -11.04 -3.29 12.38 18.63 25.38 37.68" y="0.00 0.00 0.00 0.00 0.00 -0.50 0.00 0.00 0.00 0.00" font-family="Lato" font-size="27" transform="translate(326 412) scale(1 1)">Initialize</text>
+    <text x="-86.44 -69.96 -54.12 -40.17 -30.58 -22.88 -15.13 -5.42 10.89 21.12 36.00 46.03 53.78 70.09" y="0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 -0.50 -0.50 0.00 0.00 0.00 0.00" font-family="Lato" font-size="27" transform="translate(613 663) scale(1 1)">next iteration</text>
+    <text x="-52.23 -38.16 -21.35 -11.34 -2.72 12.76 25.29 41.61" y="0.50 0.00 -0.50 0.00 0.00 0.00 0.00 -0.50" font-family="Lato" font-size="27" transform="translate(513 747) scale(1 1)">For user</text>
+    <text x="-54.26 -44.02 -28.63 -20.45 -7.93 8.88 15.13 31.44 44.96" y="0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00" font-family="Lato" font-size="27" transform="translate(512.5 784) scale(1 1)">to select</text>
+    <text x="-64.52 -51.84 -35.52 -24.14 0.23 7.49 24.47 39.36 49.07" y="0.50 0.00 -0.50 0.00 0.00 0.00 -0.50 0.00 0.00" font-family="Lato" font-size="27" transform="translate(1317 912) scale(1 1)">Terminate</text>
+  </g>
+  <g id="user">
+    <g fill="#FFFFFF" stroke="#000000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M330 792 V751 C329 735 341 724 354 725 Q361 724 363 729 Q367 726 374 734 Q380 741 380 752 V793 Z" />
+      <path d="M342 774 V781 Q342 786 337 787 L325 792 Q313 797 312 806 L310 827 Q309 832 322 837 H389 Q401 833 400 827 L397 806 Q397 797 382 791 L373 787 Q367 786 367 781 V774 Z" />
+      <path d="M336 753 Q336 750 339 750 H371 Q374 750 374 754 V759 C374 786 337 786 336 760 Z" />
+      <path d="M336 787 Q355 795 374 787" />
+      <path d="M324 841 V806 Q324 803 328 803 H381 Q386 803 386 807 V841 H396 Q397 847 392 847 H318 Q314 847 314 841 Z" />
+      <path d="M345 818 L339 824 L345 830 M357 818 L352 831 M365 818 L371 824 L365 830" />
+    </g>
+    <text x="355" y="892" font-family="Lato" font-size="38" text-anchor="middle" textLength="81" lengthAdjust="spacingAndGlyphs" font-weight="bold">User</text>
+  </g>
+</svg>

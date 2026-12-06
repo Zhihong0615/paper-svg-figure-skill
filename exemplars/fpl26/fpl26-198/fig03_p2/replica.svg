@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1002" height="340" viewBox="0 0 1002 340">
+  <title>EdgeConv on a five-neighbor graph</title>
+  <rect width="1002" height="340" fill="#ffffff" />
+  <g id="edgeconv-figure" font-family="Nimbus Roman" font-weight="bold" filter="url(#print-smoothing)">
+    <g id="neighborhood" transform="translate(0 0)">
+      <g id="input-link-1" transform="translate(399.66 178.45) rotate(-159.8543257738376)">
+        <line x1="0" y1="0" x2="118.63829061479271" y2="0" stroke="#da3c37" stroke-width="2" />
+      </g>
+      <circle id="input-neighbor-1" cx="411.5" cy="184.2" r="11.98" fill="#4dabe9" stroke="#070809" stroke-width="2.0" />
+      <g id="input-embedding-1" fill="#4dabe9">
+        <text x="397.6" y="222.25" font-size="36.6" font-style="normal">x</text>
+        <text x="415.90000000000003" y="234.25" font-size="21.4" font-style="italic">j</text>
+        <text x="422.70000000000005" y="240.75" font-size="19.7" font-style="italic">i</text>
+        <text x="429.3" y="240.75" font-size="19.7" font-style="italic">1</text>
+      </g>
+      <g id="input-link-2" transform="translate(342.16 63.21) rotate(134.1163677747963)">
+        <line x1="0" y1="0" x2="83.90819805001179" y2="0" stroke="#da3c37" stroke-width="2" />
+      </g>
+      <circle id="input-neighbor-2" cx="353.7" cy="55.5" r="11.98" fill="#4dabe9" stroke="#070809" stroke-width="2.0" />
+      <g id="input-embedding-2" fill="#4dabe9">
+        <text x="358" y="38.6" font-size="36.6" font-style="normal">x</text>
+        <text x="376.3" y="50.6" font-size="21.4" font-style="italic">j</text>
+        <text x="383.1" y="57.1" font-size="19.7" font-style="italic">i</text>
+        <text x="389.7" y="57.1" font-size="19.7" font-style="italic">2</text>
+      </g>
+      <g id="input-link-3" transform="translate(151.58 67.5) rotate(26.41821245374804)">
+        <line x1="0" y1="0" x2="125.64060012591473" y2="0" stroke="#da3c37" stroke-width="2" />
+      </g>
+      <circle id="input-neighbor-3" cx="137.75" cy="59.8" r="11.98" fill="#4dabe9" stroke="#070809" stroke-width="2.0" />
+      <g id="input-embedding-3" fill="#4dabe9">
+        <text x="84.4" y="80.35" font-size="36.6" font-style="normal">x</text>
+        <text x="102.7" y="92.35" font-size="21.4" font-style="italic">j</text>
+        <text x="109.5" y="98.85" font-size="19.7" font-style="italic">i</text>
+        <text x="116.10000000000001" y="98.85" font-size="19.7" font-style="italic">3</text>
+      </g>
+      <g id="input-link-4" transform="translate(78.0 202.75) rotate(-19.712016823471796)">
+        <line x1="0" y1="0" x2="193.39285534889856" y2="0" stroke="#da3c37" stroke-width="2" />
+      </g>
+      <circle id="input-neighbor-4" cx="66.0" cy="209.7" r="11.98" fill="#4dabe9" stroke="#070809" stroke-width="2.0" />
+      <g id="input-embedding-4" fill="#4dabe9">
+        <text x="20.65" y="231.7" font-size="36.6" font-style="normal">x</text>
+        <text x="38.95" y="243.7" font-size="21.4" font-style="italic">j</text>
+        <text x="45.75" y="250.2" font-size="19.7" font-style="italic">i</text>
+        <text x="52.35" y="250.2" font-size="19.7" font-style="italic">4</text>
+      </g>
+      <g id="input-link-5" transform="translate(228.45 249.45) rotate(-67.4674597745572)">
+        <line x1="0" y1="0" x2="111.03628280881885" y2="0" stroke="#da3c37" stroke-width="2" />
+      </g>
+      <circle id="input-neighbor-5" cx="224.95" cy="263.85" r="11.98" fill="#4dabe9" stroke="#070809" stroke-width="2.0" />
+      <g id="input-embedding-5" fill="#4dabe9">
+        <text x="200.05" y="300.25" font-size="36.6" font-style="normal">x</text>
+        <text x="218.35000000000002" y="312.25" font-size="21.4" font-style="italic">j</text>
+        <text x="225.15000000000003" y="318.75" font-size="19.7" font-style="italic">i</text>
+        <text x="231.75000000000003" y="318.75" font-size="19.7" font-style="italic">5</text>
+      </g>
+      <circle id="initial-center" cx="274.1" cy="134.65" r="11.98" fill="#2f318d" stroke="#070809" stroke-width="2.0" />
+      <g id="initial-embedding" fill="#2f318d">
+        <text x="275.0" y="166.3" font-size="36.4" font-style="italic">x</text>
+        <text x="291.90000000000003" y="178.5" font-size="21" font-style="italic">i</text>
+      </g>
+    </g>
+    <g id="operation" fill="#949599">
+      <text x="455.5" y="93.8" font-size="28.3" font-style="italic">EdgeConv</text>
+      <path d="M455.2 109.58 H562.3 L558.25 101 L583.5 111.65 L558.25 122.3 L562.3 113.55 H455.2 Z" />
+    </g>
+    <g id="messages" transform="translate(537.0 0)">
+      <g id="output-link-1" transform="translate(399.66 178.45) rotate(-159.8543257738376)">
+        <line x1="0" y1="0" x2="107.5422906147927" y2="0" stroke="#da2f8a" stroke-width="2" />
+        <polygon points="118.63829061479271,0 103.4382906147927,6.25 107.5422906147927,0 103.4382906147927,-6.25" fill="#da2f8a" />
+      </g>
+      <circle id="output-neighbor-1" cx="411.5" cy="184.2" r="11.98" fill="#4dabe9" stroke="#070809" stroke-width="2.0" />
+      <g id="message-1" fill="#da2f8a">
+        <text x="339.25" y="137.25" font-size="36.6" font-style="normal">e</text>
+        <text x="355.34999999999997" y="149.45" font-size="21.4" font-style="italic">i</text>
+        <text x="362.95" y="149.45" font-size="21.4" font-style="italic">j</text>
+        <text x="369.75" y="155.95" font-size="19.7" font-style="italic">i</text>
+        <text x="376.34999999999997" y="155.95" font-size="19.7" font-style="italic">1</text>
+      </g>
+      <g id="output-embedding-1" fill="#4dabe9">
+        <text x="404.70000000000005" y="221.9" font-size="36.6" font-style="normal">x</text>
+        <text x="423.00000000000006" y="233.9" font-size="21.4" font-style="italic">j</text>
+        <text x="429.80000000000007" y="240.4" font-size="19.7" font-style="italic">i</text>
+        <text x="436.40000000000003" y="240.4" font-size="19.7" font-style="italic">1</text>
+      </g>
+      <g id="output-link-2" transform="translate(342.16 63.21) rotate(134.1163677747963)">
+        <line x1="0" y1="0" x2="72.81219805001179" y2="0" stroke="#da2f8a" stroke-width="2" />
+        <polygon points="83.90819805001179,0 68.70819805001179,6.25 72.81219805001179,0 68.70819805001179,-6.25" fill="#da2f8a" />
+      </g>
+      <circle id="output-neighbor-2" cx="353.7" cy="55.5" r="11.98" fill="#4dabe9" stroke="#070809" stroke-width="2.0" />
+      <g id="message-2" fill="#da2f8a">
+        <text x="272.85" y="62.3" font-size="36.6" font-style="normal">e</text>
+        <text x="288.95" y="74.5" font-size="21.4" font-style="italic">i</text>
+        <text x="296.55" y="74.5" font-size="21.4" font-style="italic">j</text>
+        <text x="303.35" y="81.0" font-size="19.7" font-style="italic">i</text>
+        <text x="309.95" y="81.0" font-size="19.7" font-style="italic">2</text>
+      </g>
+      <g id="output-embedding-2" fill="#4dabe9">
+        <text x="365.1" y="38.25" font-size="36.6" font-style="normal">x</text>
+        <text x="383.40000000000003" y="50.25" font-size="21.4" font-style="italic">j</text>
+        <text x="390.20000000000005" y="56.75" font-size="19.7" font-style="italic">i</text>
+        <text x="396.8" y="56.75" font-size="19.7" font-style="italic">2</text>
+      </g>
+      <g id="output-link-3" transform="translate(151.58 67.5) rotate(26.41821245374804)">
+        <line x1="0" y1="0" x2="114.54460012591473" y2="0" stroke="#da2f8a" stroke-width="2" />
+        <polygon points="125.64060012591473,0 110.44060012591473,6.25 114.54460012591473,0 110.44060012591473,-6.25" fill="#da2f8a" />
+      </g>
+      <circle id="output-neighbor-3" cx="137.75" cy="59.8" r="11.98" fill="#4dabe9" stroke="#070809" stroke-width="2.0" />
+      <g id="message-3" fill="#da2f8a">
+        <text x="183.64999999999995" y="71.55" font-size="36.6" font-style="normal">e</text>
+        <text x="199.74999999999994" y="83.75" font-size="21.4" font-style="italic">i</text>
+        <text x="207.34999999999997" y="83.75" font-size="21.4" font-style="italic">j</text>
+        <text x="214.14999999999998" y="90.25" font-size="19.7" font-style="italic">i</text>
+        <text x="220.74999999999997" y="90.25" font-size="19.7" font-style="italic">3</text>
+      </g>
+      <g id="output-embedding-3" fill="#4dabe9">
+        <text x="91.50000000000003" y="80.0" font-size="36.6" font-style="normal">x</text>
+        <text x="109.80000000000003" y="92.0" font-size="21.4" font-style="italic">j</text>
+        <text x="116.60000000000002" y="98.5" font-size="19.7" font-style="italic">i</text>
+        <text x="123.20000000000003" y="98.5" font-size="19.7" font-style="italic">3</text>
+      </g>
+      <g id="output-link-4" transform="translate(78.0 202.75) rotate(-19.712016823471796)">
+        <line x1="0" y1="0" x2="182.29685534889856" y2="0" stroke="#da2f8a" stroke-width="2" />
+        <polygon points="193.39285534889856,0 178.19285534889858,6.25 182.29685534889856,0 178.19285534889858,-6.25" fill="#da2f8a" />
+      </g>
+      <circle id="output-neighbor-4" cx="66.0" cy="209.7" r="11.98" fill="#4dabe9" stroke="#070809" stroke-width="2.0" />
+      <g id="message-4" fill="#da2f8a">
+        <text x="122.95000000000002" y="209.95000000000002" font-size="36.6" font-style="normal">e</text>
+        <text x="139.05" y="222.15" font-size="21.4" font-style="italic">i</text>
+        <text x="146.65000000000003" y="222.15" font-size="21.4" font-style="italic">j</text>
+        <text x="153.45000000000005" y="228.65" font-size="19.7" font-style="italic">i</text>
+        <text x="160.05000000000004" y="228.65" font-size="19.7" font-style="italic">4</text>
+      </g>
+      <g id="output-embedding-4" fill="#4dabe9">
+        <text x="27.75000000000002" y="231.35" font-size="36.6" font-style="normal">x</text>
+        <text x="46.050000000000026" y="243.35" font-size="21.4" font-style="italic">j</text>
+        <text x="52.85000000000002" y="249.85" font-size="19.7" font-style="italic">i</text>
+        <text x="59.450000000000024" y="249.85" font-size="19.7" font-style="italic">4</text>
+      </g>
+      <g id="output-link-5" transform="translate(228.45 249.45) rotate(-67.4674597745572)">
+        <line x1="0" y1="0" x2="99.94028280881885" y2="0" stroke="#da2f8a" stroke-width="2" />
+        <polygon points="111.03628280881885,0 95.83628280881885,6.25 99.94028280881885,0 95.83628280881885,-6.25" fill="#da2f8a" />
+      </g>
+      <circle id="output-neighbor-5" cx="224.95" cy="263.85" r="11.98" fill="#4dabe9" stroke="#070809" stroke-width="2.0" />
+      <g id="message-5" fill="#da2f8a">
+        <text x="249.70000000000002" y="222.55" font-size="36.6" font-style="normal">e</text>
+        <text x="265.8" y="234.75" font-size="21.4" font-style="italic">i</text>
+        <text x="273.40000000000003" y="234.75" font-size="21.4" font-style="italic">j</text>
+        <text x="280.20000000000005" y="241.25" font-size="19.7" font-style="italic">i</text>
+        <text x="286.8" y="241.25" font-size="19.7" font-style="italic">5</text>
+      </g>
+      <g id="output-embedding-5" fill="#4dabe9">
+        <text x="207.15000000000003" y="299.9" font-size="36.6" font-style="normal">x</text>
+        <text x="225.45000000000005" y="311.9" font-size="21.4" font-style="italic">j</text>
+        <text x="232.25000000000006" y="318.4" font-size="19.7" font-style="italic">i</text>
+        <text x="238.85000000000005" y="318.4" font-size="19.7" font-style="italic">5</text>
+      </g>
+      <circle id="updated-center" cx="274.1" cy="134.65" r="11.98" fill="#4aa45b" stroke="#070809" stroke-width="2.0" />
+      <g id="updated-embedding" fill="#4aa45b">
+        <text x="272.5" y="176.3" font-size="36.4" font-style="italic">x</text>
+        <text x="289.40000000000003" y="188.5" font-size="21" font-style="italic">i</text>
+        <g id="update-prime" transform="translate(291.40000000000003 175.7) rotate(19)">
+          <text x="-5" y="0" font-size="27" font-style="italic">′</text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <defs>
+    <filter id="print-smoothing" filterUnits="userSpaceOnUse" x="0" y="0" width="1002" height="340" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.45" />
+    </filter>
+  </defs>
+</svg>

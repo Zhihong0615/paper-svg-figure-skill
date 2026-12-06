@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1930" height="297" viewBox="0 0 1930 297">
+  <title>HiveNet inter-FPGA network</title>
+  <rect width="1930" height="297" fill="#FFFFFF" />
+  <g id="fpga-1">
+    <rect x="22.13" y="22.12" width="754.03" height="250.07" fill="none" stroke="#000000" stroke-width="3.94" />
+    <text x="126.8" y="60.65" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="bold">FPGA 1</text>
+    <g id="memory-1">
+      <rect x="349.9" y="43.29" width="132.72000000000003" height="42.32" fill="none" stroke="#000000" stroke-width="3.94" />
+      <text x="415.65999999999997" y="71.8" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">Memory</text>
+    </g>
+    <g id="hive-1">
+      <rect x="327.5" y="147.15" width="177.48000000000002" height="96.18" fill="none" stroke="#000000" stroke-width="3.94" />
+      <text x="416.74" y="202.94" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">HiveNet</text>
+    </g>
+    <g id="cmac-1">
+      <rect x="570.1" y="137.53" width="177.45999999999992" height="115.41999999999999" fill="none" stroke="#000000" stroke-width="3.94" />
+      <text x="658.8299999999999" y="217.84" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">CMAC</text>
+    </g>
+    <g id="gt-1">
+      <rect x="671.59" y="137.53" width="75.96999999999991" height="38.47" fill="none" stroke="#000000" stroke-width="3.94" />
+      <text x="710.6750000000001" y="164.765" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">GT</text>
+    </g>
+    <g id="stream-interfaces-1">
+      <rect x="41.38" y="152.95" width="224.09000000000003" height="76.93" fill="none" stroke="#000000" stroke-width="3.94" />
+      <polyline points="41.38,191.415 265.47,191.415" fill="none" stroke="#000000" stroke-width="3.94" />
+      <text x="153.775" y="179.4325" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">AXI4 Stream Slave</text>
+      <polygon points="265.47,172.1825 287.02000000000004,182.9625 287.02000000000004,161.4025" />
+      <polyline points="327.5,172.183 287.02,172.183" fill="none" stroke="#000000" stroke-width="3.94" />
+      <text x="153.775" y="217.89749999999998" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">AXI4 Stream Master</text>
+      <polygon points="327.5,210.64749999999998 305.95,199.86749999999998 305.95,221.42749999999998" />
+      <polyline points="265.47,210.647 305.95,210.647" fill="none" stroke="#000000" stroke-width="3.94" />
+    </g>
+    <g id="local-links-1">
+      <polygon points="504.98,166.39 526.53,177.17 526.53,155.60999999999999" />
+      <polyline points="570.1,166.39 526.53,166.39" fill="none" stroke="#000000" stroke-width="3.94" />
+      <polygon points="570.1,224.08 548.5500000000001,213.3 548.5500000000001,234.86" />
+      <polyline points="504.98,224.08 548.55,224.08" fill="none" stroke="#000000" stroke-width="3.94" />
+      <polygon points="416.42,147.15 427.2,125.60000000000001 405.64000000000004,125.60000000000001" />
+      <polygon points="416.42,85.61 405.64000000000004,107.16 427.2,107.16" />
+      <polyline points="416.42,107.16 416.42,125.6" fill="none" stroke="#000000" stroke-width="3.94" />
+      <text x="452.02000000000004" y="122.0" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">AXI4</text>
+    </g>
+  </g>
+  <g id="network-link-1">
+    <rect x="818.5" y="37.53" width="131.75" height="38.47" fill="none" stroke="#000000" stroke-width="3.94" />
+    <text x="884.775" y="63.765" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">QSFP</text>
+    <polygon points="818.5,56.765 796.95,45.985 796.95,67.545" />
+    <polygon points="709.575,137.53 720.355,115.98 698.7950000000001,115.98" />
+    <polyline points="709.575,115.98 709.575,56.765 796.95,56.765" fill="none" stroke="#000000" stroke-width="3.94" />
+    <polygon points="884.375,177.95 895.155,156.39999999999998 873.595,156.39999999999998" />
+    <polygon points="884.375,76.0 873.595,97.55 895.155,97.55" />
+    <polyline points="884.375,97.55 884.375,156.4" fill="none" stroke="#000000" stroke-width="3.94" />
+  </g>
+  <g id="fpga-2">
+    <rect x="1145" y="24.05" width="762.19" height="250.07" fill="none" stroke="#000000" stroke-width="3.94" />
+    <text x="1806.4" y="63.8" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="bold">FPGA 2</text>
+    <g id="memory-2">
+      <rect x="1441.98" y="45.19" width="132.71000000000004" height="42.34" fill="none" stroke="#000000" stroke-width="3.94" />
+      <text x="1507.7350000000001" y="73.71" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">Memory</text>
+    </g>
+    <g id="hive-2">
+      <rect x="1419.59" y="149.05" width="177.43000000000006" height="96.20999999999998" fill="none" stroke="#000000" stroke-width="3.94" />
+      <text x="1508.8049999999998" y="204.855" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">HiveNet</text>
+    </g>
+    <g id="cmac-2">
+      <rect x="1175.81" y="137.53" width="177.42000000000007" height="115.41999999999999" fill="none" stroke="#000000" stroke-width="3.94" />
+      <text x="1264.52" y="217.84" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">CMAC</text>
+    </g>
+    <g id="gt-2">
+      <rect x="1175.81" y="137.53" width="75.96000000000004" height="38.47" fill="none" stroke="#000000" stroke-width="3.94" />
+      <text x="1214.8899999999999" y="164.765" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">GT</text>
+    </g>
+    <g id="stream-interfaces-2">
+      <rect x="1662.93" y="156.81" width="225.04999999999995" height="76.93" fill="none" stroke="#000000" stroke-width="3.94" />
+      <polyline points="1662.93,195.275 1887.98,195.275" fill="none" stroke="#000000" stroke-width="3.94" />
+      <text x="1775.8049999999998" y="183.29250000000002" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">AXI4 Stream Master</text>
+      <polygon points="1597.02,176.04250000000002 1618.57,186.82250000000002 1618.57,165.26250000000002" />
+      <polyline points="1662.93,176.043 1618.57,176.043" fill="none" stroke="#000000" stroke-width="3.94" />
+      <text x="1775.8049999999998" y="221.7575" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">AXI4 Stream Slave</text>
+      <polygon points="1662.93,214.5075 1641.38,203.7275 1641.38,225.2875" />
+      <polyline points="1597.02,214.507 1641.38,214.507" fill="none" stroke="#000000" stroke-width="3.94" />
+    </g>
+    <g id="local-links-2">
+      <polygon points="1353.23,174.08 1374.78,184.86 1374.78,163.3" />
+      <polyline points="1419.59,174.08 1374.78,174.08" fill="none" stroke="#000000" stroke-width="3.94" />
+      <polygon points="1419.59,222.19 1398.04,211.41 1398.04,232.97" />
+      <polyline points="1353.23,222.19 1398.04,222.19" fill="none" stroke="#000000" stroke-width="3.94" />
+      <polygon points="1508.4950000000001,149.05 1519.275,127.50000000000001 1497.7150000000001,127.50000000000001" />
+      <polygon points="1508.4950000000001,87.53 1497.7150000000001,109.08 1519.275,109.08" />
+      <polyline points="1508.5,109.08 1508.5,127.5" fill="none" stroke="#000000" stroke-width="3.94" />
+      <text x="1550.095" y="122.0" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">AXI4</text>
+    </g>
+  </g>
+  <g id="network-link-2">
+    <rect x="966.62" y="37.53" width="131.7299999999999" height="38.47" fill="none" stroke="#000000" stroke-width="3.94" />
+    <text x="1032.885" y="63.765" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">QSFP</text>
+    <polygon points="1098.35,56.765 1119.8999999999999,67.545 1119.8999999999999,45.985" />
+    <polygon points="1213.79,137.53 1224.57,115.98 1203.01,115.98" />
+    <polyline points="1213.79,115.98 1213.79,56.765 1119.9,56.765" fill="none" stroke="#000000" stroke-width="3.94" />
+    <polygon points="1032.485,177.95 1043.2649999999999,156.39999999999998 1021.7049999999999,156.39999999999998" />
+    <polygon points="1032.485,76.0 1021.7049999999999,97.55 1043.2649999999999,97.55" />
+    <polyline points="1032.48,97.55 1032.48,156.4" fill="none" stroke="#000000" stroke-width="3.94" />
+  </g>
+  <g id="network-switch">
+    <rect x="810.31" y="177.95" width="296.71000000000004" height="96.17000000000002" fill="none" stroke="#000000" stroke-width="3.94" />
+    <text x="959.0649999999999" y="219.885" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">Network</text>
+    <text x="958.665" y="248.785" text-anchor="middle" font-family="Liberation Sans" font-size="23.08" font-weight="normal">Switch</text>
+  </g>
+</svg>

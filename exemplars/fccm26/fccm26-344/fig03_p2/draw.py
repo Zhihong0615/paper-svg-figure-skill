@@ -1,0 +1,128 @@
+"""Rebuild the numbered fork–join listing with the Python standard library."""
+import argparse
+from pathlib import Path
+import re
+from xml.etree import ElementTree as ET
+
+PALETTE = {
+    "paper": "#FFFFFF", "ink": "#000000",
+    "keyword": "#EC008B", "number": "#7F7F7F",
+}
+FONTS = {"code": "DejaVu Sans Mono", "number": "Nimbus Roman"}
+LAYOUT = {
+    "width": 644, "height": 345, "left": 49.82, "number_right": 30.32,
+    "first_baseline": 43.02, "leading": 35.118, "indent": 4,
+    "code_size": 31.216, "number_size": 19.51, "advance": 18.7295,
+}
+
+# Indent depth and source for each line, in reading order.
+LISTING = [
+    (0, "task fib (int n):"),
+    (1, "if(n < 2):"),
+    (2, "return n"),
+    (1, "else:"),
+    (2, "int x = spawn(fib(n-1))"),
+    (2, "int y = spawn(fib(n-2))"),
+    (2, "join()"),
+    (2, "int sum = x + y"),
+    (2, "return sum"),
+]
+KEYWORDS = {"int", "if", "return", "else"}
+
+# Design-space outlines from the paper's embedded Source Code Pro font.
+# One reusable vector per letter, in thousandths of an em.
+GLYPHS = {
+    'n': 'M93 0H175V339C232 398 271 427 329 427C409 427 441 383 441 291V0H523V302C523 430 470 498 355 498C279 498 223 457 172 403H168L161 486H93Z',
+    'o': 'M300 -12C428 -12 540 81 540 242C540 405 428 498 300 498C172 498 60 405 60 242C60 81 172 -12 300 -12ZM300 56C207 56 145 131 145 242C145 354 207 430 300 430C393 430 455 354 455 242C455 131 393 56 300 56Z',
+    'p': 'M93 -205H175V-41L171 51H174C217 11 274 -12 319 -12C436 -12 540 85 540 250C540 401 470 498 339 498C279 498 216 467 171 424H168L161 486H93ZM305 57C272 57 221 73 175 114V356C225 406 275 429 318 429C415 429 455 357 455 250C455 130 392 57 305 57Z',
+    'r': 'M146 0H228V285C286 386 355 424 428 424C466 424 484 419 518 407L537 478C507 493 477 498 441 498C351 498 275 449 224 371H221L214 486H146Z',
+    's': 'M310 -12C449 -12 526 54 526 133C526 207 487 248 325 283C226 304 184 322 184 364C184 401 213 434 296 434C358 434 414 414 459 383L499 436C451 469 377 498 303 498C170 498 101 438 101 360C101 287 165 244 291 218C423 191 443 165 443 128C443 87 402 52 320 52C230 52 165 78 109 118L71 64C130 23 215 -12 310 -12Z',
+    't': 'M394 -12C455 -12 502 1 546 17L528 77C493 64 457 55 411 55C317 55 288 101 288 188V419H527V486H288V642H220L209 486L69 481V419H206V189C206 69 252 -12 394 -12Z',
+    'u': 'M246 -12C321 -12 378 28 427 85H431L438 0H505V486H423V149C369 86 328 59 272 59C191 59 160 103 160 195V486H77V184C77 56 130 -12 246 -12Z',
+    'w': 'M114 0H220L274 232C282 266 290 314 298 376H302C310 314 318 266 326 232L382 0H488L592 486H516L458 204C449 158 444 116 436 70H432C426 116 413 158 402 204L344 456H262L202 204C191 159 180 116 174 70H170C164 116 157 158 148 204L90 486H8Z',
+    'a': 'M246 -12C315 -12 384 24 438 66H441L448 0H515V298C515 419 451 498 318 498C233 498 151 460 102 428L134 372C179 400 241 430 304 430C398 430 431 374 433 308C182 288 81 235 81 126C81 39 155 -12 246 -12ZM268 54C212 54 161 77 161 132C161 196 225 237 433 254V126C378 80 323 54 268 54Z',
+    'x': 'M64 0H152L232 112C252 143 272 171 292 200H296C317 172 340 140 360 112L445 0H535L349 245L522 486H435L362 381C345 354 325 324 307 297H303C283 324 263 353 246 379L169 486H78L249 252Z',
+    'b': 'M320 -12C436 -12 540 85 540 251C540 401 469 498 338 498C281 498 219 469 175 424H172L175 518V712H93V0H159L166 54H169C215 13 273 -12 320 -12ZM307 57C272 57 221 73 175 114V356C225 406 275 429 318 429C415 429 455 357 455 250C455 130 392 57 307 57Z',
+    'y': 'M131 -209C241 -209 301 -136 337 -40L551 486H473L367 217C351 173 332 122 315 76H311C291 123 270 174 251 217L132 486H49L276 -1L261 -37C237 -97 196 -141 128 -141C113 -141 97 -138 84 -134L67 -199C84 -205 108 -209 131 -209Z',
+    'c': 'M346 -12C418 -12 485 16 539 64L502 117C462 83 412 56 352 56C240 56 165 131 165 242C165 354 242 430 354 430C405 430 447 409 487 374L528 427C488 466 430 498 351 498C204 498 80 405 80 242C80 81 194 -12 346 -12Z',
+    'd': 'M271 -12C331 -12 389 23 429 64H432L439 0H507V712H425V525L429 435H426C384 475 339 498 281 498C166 498 60 400 60 242C60 80 144 -12 271 -12ZM288 57C198 57 145 127 145 243C145 354 213 429 297 429C339 429 381 413 425 372V130C382 82 336 57 288 57Z',
+    'e': 'M318 433C401 433 456 384 463 284H153C168 380 238 433 318 433ZM330 -12C408 -12 470 14 518 46L488 100C444 72 398 54 340 54C239 54 161 110 151 220H534C536 233 538 251 538 270C538 407 456 498 316 498C186 498 68 402 68 244C68 82 184 -12 330 -12Z',
+    'f': 'M242 0H323V419H527V486H323V530C323 609 359 657 446 657C488 657 519 652 559 634L578 696C532 715 486 724 438 724C304 724 242 646 242 527V486L103 481V419H242Z',
+    'g': 'M296 -224C461 -224 566 -145 566 -54C566 28 506 60 381 60H272C208 60 171 78 171 116C171 139 185 157 209 172C236 160 266 154 291 154C396 154 479 217 479 321C479 360 460 396 438 419H564V486H363C342 494 319 498 291 498C188 498 100 430 100 324C100 266 127 223 160 198V194C123 169 102 134 102 103C102 62 126 37 152 23V19C100 -11 72 -50 72 -89C72 -175 154 -224 296 -224ZM291 209C230 209 179 254 179 324C179 392 230 438 291 438C353 438 403 392 403 324C403 254 353 209 291 209ZM302 -164C198 -164 143 -132 143 -81C143 -53 159 -25 205 0C226 -6 251 -8 279 -8H374C448 -8 485 -21 485 -67C485 -117 415 -164 302 -164Z',
+    'i': 'M316 0H398V486H90V419H316ZM348 588C385 588 414 613 414 652C414 690 385 716 348 716C311 716 282 690 282 652C282 613 311 588 348 588Z',
+    'j': 'M194 -217C351 -217 398 -132 398 -12V486H90V419H316V-18C316 -101 290 -150 193 -150C156 -150 117 -140 82 -123L55 -184C94 -203 143 -217 194 -217ZM348 588C385 588 414 613 414 652C414 690 385 716 348 716C311 716 282 690 282 652C282 613 311 588 348 588Z',
+    'k': 'M106 0H188V132L303 245L482 0H574L354 295L548 486H454L192 230H188V712H106Z',
+    'l': 'M407 -12C460 -12 492 -2 537 17L516 78C483 63 453 56 425 56C367 56 329 86 329 157V712H74V645H247V163C247 48 304 -12 407 -12Z',
+    'm': 'M58 0H140V352C164 402 186 427 220 427C256 427 270 398 270 342V0H346V352C372 402 390 427 424 427C460 427 476 398 476 342V0H558V348C558 445 518 498 450 498C394 498 364 466 336 414C322 470 292 498 244 498C188 498 158 467 133 422H131L124 486H58Z',
+    '1': 'M97 0H530V68H363V638H302C261 616 213 601 138 591V538H281V68H97Z',
+    '2': 'M73 0H522V71H312C274 71 233 68 193 65C367 223 487 342 487 462C487 575 407 650 279 650C189 650 126 611 69 553L116 506C157 549 209 583 269 583C363 583 408 531 408 458C408 352 289 240 73 49Z',
+    ':': 'M300 346C345 346 381 380 381 430C381 481 345 515 300 515C255 515 219 481 219 430C219 380 255 346 300 346ZM300 -12C345 -12 381 22 381 72C381 123 345 157 300 157C255 157 219 123 219 72C219 22 255 -12 300 -12Z',
+    '<': 'M493 48V127L192 330V334L493 537V616L120 363V301Z',
+    '=': 'M85 406H515V468H85ZM85 192H515V254H85Z',
+    '(': 'M433 -176 478 -134C344 -21 282 110 282 278C282 446 344 577 478 690L433 732C294 624 208 471 208 278C208 85 294 -68 433 -176Z',
+    '?': 'M242 232H315C297 362 479 390 479 526C479 621 404 682 293 682C216 682 154 648 109 601L158 556C194 592 237 614 288 614C361 614 398 572 398 517C398 415 218 375 242 232ZM286 -12C326 -12 359 18 359 66C359 113 326 142 286 142C246 142 213 113 213 66C213 18 246 -12 286 -12Z',
+    ')': 'M167 -176C306 -68 392 85 392 278C392 471 306 624 167 732L122 690C256 577 318 446 318 278C318 110 256 -21 122 -134Z',
+    '+': 'M267 104H333V299H515V361H333V556H267V361H85V299H267Z',
+    ',': 'M220 -213C330 -172 396 -90 396 27C396 105 365 155 306 155C263 155 226 128 226 79C226 29 261 4 304 4C310 4 317 4 323 6C320 -73 279 -124 197 -161Z',
+    '-': 'M85 299H515V361H85Z',
+    '_': 'M60 -140H540V-69H60Z',
+}
+
+
+def node(parent, tag, **attrs):
+    return ET.SubElement(parent, tag, {
+        key.replace("_", "-"): str(value) for key, value in attrs.items()
+    })
+
+
+def draw_row(parent, row, depth, source, live_text):
+    y = round(LAYOUT["first_baseline"] + row * LAYOUT["leading"])
+    group = node(parent, "g", id=f"line-{row + 1}")
+    node(group, "title").text = source
+    node(group, "text", x=LAYOUT["number_right"], y=y, text_anchor="end",
+         font_family=FONTS["number"], font_size=LAYOUT["number_size"],
+         fill=PALETTE["number"]).text = str(row + 1)
+    start = LAYOUT["left"] + depth * LAYOUT["indent"] * LAYOUT["advance"]
+    for token in re.finditer(r"\w+|[^\w\s]+", source):
+        word = token.group()
+        color = PALETTE["keyword" if word in KEYWORDS else "ink"]
+        x = start + token.start() * LAYOUT["advance"]
+        if live_text or any(c not in GLYPHS for c in word):
+            node(group, "text", x=x, y=y, fill=color, font_family=FONTS["code"],
+                 font_size=LAYOUT["code_size"]).text = word
+        else:
+            run = node(group, "g", aria_label=word, fill=color)
+            scale = LAYOUT["code_size"] / 1000
+            for i, char in enumerate(word):
+                # The reference raster uses half-pixel horizontal font positioning.
+                pos = round(2 * (x + i * LAYOUT["advance"])) / 2
+                glyph = node(run, "use", transform=f"translate({pos:.4f} {y:.4f}) scale({scale} {-scale})")
+                glyph.set("xlink:href", f"#glyph-{ord(char)}")
+
+
+def build(live_text=False):
+    w, h = LAYOUT["width"], LAYOUT["height"]
+    svg = ET.Element("svg", {
+        "xmlns": "http://www.w3.org/2000/svg",
+        "xmlns:xlink": "http://www.w3.org/1999/xlink",
+        "width": str(w), "height": str(h), "viewBox": f"0 0 {w} {h}",
+    })
+    node(svg, "title").text = "Fork–join Fibonacci"
+    if not live_text:
+        defs = node(svg, "defs")
+        for char in sorted(set("".join(line for _, line in LISTING)) & GLYPHS.keys()):
+            node(defs, "path", id=f"glyph-{ord(char)}", d=GLYPHS[char])
+    node(svg, "rect", width=w, height=h, fill=PALETTE["paper"])
+    listing = node(svg, "g", id="fibonacci-listing")
+    for row, (depth, source) in enumerate(LISTING):
+        draw_row(listing, row, depth, source, live_text)
+    ET.indent(svg)
+    return ET.ElementTree(svg)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--live-text", action="store_true",
+                        help="Typeset all code tokens as editable Linux-font text.")
+    build(parser.parse_args().live_text).write(
+        Path(__file__).with_name("replica.svg"), encoding="utf-8", xml_declaration=True)

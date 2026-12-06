@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="541" height="424" viewBox="0 0 541 424">
+  <title>Datapath and FSM abstraction in the RTL netlist</title>
+  <rect width="541" height="424" fill="#ffffff" />
+  <g id="subsystem-boundaries">
+    <rect x="21.82" y="48.73" width="178.42" height="318.36" fill="none" stroke="#000000" stroke-width="2.78" stroke-dasharray="2.78 5.558" />
+    <rect x="284.32" y="48.73" width="178.42" height="318.36" fill="none" stroke="#000000" stroke-width="2.78" stroke-dasharray="2.78 5.558" />
+  </g>
+  <g id="fsm-transitions">
+    <polyline points="88.210,41.700 88.210,151.400" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="96.810,142.800 88.210,151.400 79.610,142.800" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="109.000,175.310 144.700,175.310" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="136.100,166.710 144.700,175.310 136.100,183.910" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="88.330,198.000 88.330,231.600" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="96.930,223.000 88.330,231.600 79.730,223.000" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="169.010,198.000 169.010,231.600" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="177.610,223.000 169.010,231.600 160.410,223.000" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="147.000,257.000 112.340,257.000" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="120.940,265.600 112.340,257.000 120.940,248.400" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="67.000,256.660 42.620,256.660 42.620,177.240 63.650,177.240" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="55.050,168.640 63.650,177.240 55.050,185.840" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="88.330,278.000 88.330,380.100" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="96.930,371.500 88.330,380.100 79.730,371.500" fill="none" stroke="#000000" stroke-width="2.78" />
+  </g>
+  <g id="datapath-connections">
+    <polyline points="310.840,40.640 310.840,60.900" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="319.440,52.300 310.840,60.900 302.240,52.300" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="310.160,106.000 310.160,152.040" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="318.760,143.440 310.160,152.040 301.560,143.440" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="323.800,99.700 335.700,111.900" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="335.851,99.739 335.700,111.900 323.539,111.749" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="338.100,146.800 327.400,157.600" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="339.562,157.543 327.400,157.600 327.343,145.438" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="310.000,198.000 310.000,214.100" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="318.600,205.500 310.000,214.100 301.400,205.500" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="398.840,279.000 398.840,295.400" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="407.440,286.800 398.840,295.400 390.240,286.800" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="398.840,342.000 398.840,379.800" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="407.440,371.200 398.840,379.800 390.240,371.200" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="415.000,337.000 425.500,347.900" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="425.727,335.740 425.500,347.900 413.340,347.673" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="312.440,356.700 312.440,379.720" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="321.040,371.120 312.440,379.720 303.840,371.120" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="351.560,356.700 351.560,379.720" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="360.160,371.120 351.560,379.720 342.960,371.120" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="470.900,147.530 451.400,147.530" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="460.000,156.130 451.400,147.530 460.000,138.930" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="453.450,185.370 473.020,185.370" fill="none" stroke="#000000" stroke-width="4.17" />
+    <polyline points="464.420,176.770 473.020,185.370 464.420,193.970" fill="none" stroke="#000000" stroke-width="2.78" />
+    <polyline points="310.000,219.000 310.000,234.000" fill="none" stroke="#000000" stroke-width="2.78" stroke-dasharray="2.78 2.78" />
+    <polyline points="312.440,340.000 312.440,356.000" fill="none" stroke="#000000" stroke-width="2.78" stroke-dasharray="2.78 2.78" />
+    <polyline points="351.560,340.000 351.560,356.000" fill="none" stroke="#000000" stroke-width="2.78" stroke-dasharray="2.78 2.78" />
+    <polyline points="427.000,350.000 439.500,362.500" fill="none" stroke="#000000" stroke-width="2.78" stroke-dasharray="2.78 2.78" />
+    <polyline points="434.300,147.530 450.000,147.530" fill="none" stroke="#000000" stroke-width="2.78" stroke-dasharray="2.78 2.78" />
+    <polyline points="437.900,185.370 453.000,185.370" fill="none" stroke="#000000" stroke-width="2.78" stroke-dasharray="2.78 2.78" />
+  </g>
+  <g id="condition-exchange">
+    <g id="Cdata-1">
+      <polyline points="285.600,86.030 194.000,86.030 104.600,156.730" fill="none" stroke="#d40000" stroke-width="4.17" stroke-dasharray="4.17 4.166" />
+      <polyline points="116.762,156.730 104.600,156.730 104.600,144.568" fill="none" stroke="#d40000" stroke-width="2.78" />
+      <text x="207.2" y="80" fill="#d40000" font-family="DejaVu Sans" font-size="21.68">Cdata</text>
+    </g>
+    <g id="Cfsm-2">
+      <polyline points="197.000,175.310 284.350,175.310" fill="none" stroke="#d40000" stroke-width="4.17" stroke-dasharray="4.17 4.166" />
+      <polyline points="275.750,166.710 284.350,175.310 275.750,183.910" fill="none" stroke="#d40000" stroke-width="2.78" />
+      <text x="207" y="169.94" fill="#d40000" font-family="DejaVu Sans" font-size="21.68">Cfsm</text>
+    </g>
+    <g id="Cfsm-3">
+      <polyline points="194.000,256.670 372.950,256.670" fill="none" stroke="#d40000" stroke-width="4.17" stroke-dasharray="4.17 4.166" />
+      <polyline points="364.350,248.070 372.950,256.670 364.350,265.270" fill="none" stroke="#d40000" stroke-width="2.78" />
+      <text x="207" y="250.86" fill="#d40000" font-family="DejaVu Sans" font-size="21.68">Cfsm</text>
+    </g>
+    <g id="Cdata-4">
+      <polyline points="372.900,323.510 153.100,323.510 105.600,276.150" fill="none" stroke="#d40000" stroke-width="4.17" stroke-dasharray="4.17 4.166" />
+      <polyline points="105.618,288.312 105.600,276.150 117.762,276.132" fill="none" stroke="#d40000" stroke-width="2.78" />
+      <text x="207" y="317.12" fill="#d40000" font-family="DejaVu Sans" font-size="21.68">Cdata</text>
+    </g>
+  </g>
+  <g id="fsm-states">
+    <g id="S1">
+      <circle cx="88.36" cy="175.94" r="22.13" fill="#ffffff" stroke="#0000ff" stroke-width="4.17" />
+      <text x="75.37" y="182.94" fill="#0000ff" font-family="DejaVu Sans" font-size="21.68">S1</text>
+    </g>
+    <g id="S2">
+      <circle cx="169.59" cy="176.38" r="22.13" fill="#ffffff" stroke="#0000ff" stroke-width="4.17" />
+      <text x="156.6" y="183.38" fill="#0000ff" font-family="DejaVu Sans" font-size="21.68">S2</text>
+    </g>
+    <g id="S3">
+      <circle cx="168.37" cy="256.22" r="22.13" fill="#ffffff" stroke="#0000ff" stroke-width="4.17" />
+      <text x="155.38" y="263.22" fill="#0000ff" font-family="DejaVu Sans" font-size="21.68">S3</text>
+    </g>
+    <g id="S4">
+      <circle cx="87.73" cy="255.96" r="22.13" fill="#ffffff" stroke="#0000ff" stroke-width="4.17" />
+      <text x="74.74000000000001" y="262.96000000000004" fill="#0000ff" font-family="DejaVu Sans" font-size="21.68">S4</text>
+    </g>
+  </g>
+  <g id="datapath-operators">
+    <circle cx="309.97" cy="84.36" r="22.13" fill="#ffffff" stroke="#008000" stroke-width="4.17" />
+    <circle cx="353.46" cy="130.72" r="22.13" fill="#ffffff" stroke="#008000" stroke-width="4.17" />
+    <circle cx="309.96" cy="176.12" r="22.13" fill="#ffffff" stroke="#008000" stroke-width="4.17" />
+    <circle cx="398.65" cy="256.73" r="22.13" fill="#ffffff" stroke="#008000" stroke-width="4.17" />
+    <circle cx="399.42" cy="320.53" r="22.13" fill="#ffffff" stroke="#008000" stroke-width="4.17" />
+  </g>
+  <g id="port-and-subsystem-labels">
+    <text x="23.6" y="74" fill="#0000ff" font-family="DejaVu Sans" font-size="27.53">FSM</text>
+    <text x="333.27" y="72.06" fill="#008000" font-family="DejaVu Sans" font-size="27.53">Datapath</text>
+    <text x="64.7" y="36.1" fill="#000000" font-family="DejaVu Sans" font-size="21.68">Start</text>
+    <text x="67" y="397.97" fill="#000000" font-family="DejaVu Sans" font-size="21.68">End</text>
+    <text x="286.77" y="36.1" fill="#000000" font-family="DejaVu Sans" font-size="21.68">Data Inputs</text>
+    <text x="287.03" y="399.15" fill="#000000" font-family="DejaVu Sans" font-size="21.68">Data Outputs</text>
+    <text x="504.9" y="123.61" fill="#000000" font-family="DejaVu Sans" font-size="21.68" transform="rotate(90 504.9 123.61)">Memory</text>
+    <text x="478.02" y="123.61" fill="#000000" font-family="DejaVu Sans" font-size="21.68" transform="rotate(90 478.02 123.61)">Ins/Outs</text>
+  </g>
+</svg>

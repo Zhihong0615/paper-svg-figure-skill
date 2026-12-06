@@ -1,0 +1,1001 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="Liberation Sans" xmlns="http://www.w3.org/2000/svg" width="2106" height="1600" viewBox="0 0 2106 1600">
+  <title>Timing and area of Histogram implementations</title>
+  <rect x="0" y="0" width="2106" height="1600" fill="#FFFFFF" />
+  <defs>
+    <linearGradient id="grid-vertical" x2="1" y2="0">
+      <stop offset="0" stop-color="#D0D1D0" stop-opacity="0" />
+      <stop offset="0.139" stop-color="#D0D1D0" stop-opacity="0" />
+      <stop offset="0.442" stop-color="#D0D1D0" stop-opacity="1" />
+      <stop offset="0.538" stop-color="#D0D1D0" stop-opacity="1" />
+      <stop offset="0.842" stop-color="#D0D1D0" stop-opacity="0" />
+      <stop offset="1" stop-color="#D0D1D0" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="grid-horizontal" x2="0" y2="1">
+      <stop offset="0" stop-color="#D0D1D0" stop-opacity="0" />
+      <stop offset="0.147" stop-color="#D0D1D0" stop-opacity="0" />
+      <stop offset="0.45" stop-color="#D0D1D0" stop-opacity="1" />
+      <stop offset="0.538" stop-color="#D0D1D0" stop-opacity="1" />
+      <stop offset="0.842" stop-color="#D0D1D0" stop-opacity="0" />
+      <stop offset="1" stop-color="#D0D1D0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <g id="panel-a">
+    <g id="panel-a-grid" clip-path="url(#panel-a-frame)">
+      <rect x="79.397" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="131.494" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="183.592" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="235.689" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="287.787" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="339.884" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="391.982" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="444.079" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="496.177" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="548.274" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="600.372" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="652.469" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="81.047" y="389.584" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="349.227" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="308.87" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="268.513" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="228.156" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="187.8" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="147.443" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="107.086" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="66.729" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="26.372" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+    </g>
+    <clipPath id="panel-a-frame">
+      <rect x="81.047" y="28" width="573.953" height="364.212" />
+    </clipPath>
+    <g id="panel-a-ticks">
+      <text x="133.144" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(133.14445454545455 415.014) scale(.995 1.022) translate(-133.14445454545455 -415.014)">250</text>
+      <text x="185.242" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(185.24190909090908 415.014) scale(.995 1.022) translate(-185.24190909090908 -415.014)">500</text>
+      <text x="237.339" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(237.33936363636363 415.014) scale(.995 1.022) translate(-237.33936363636363 -415.014)">750</text>
+      <text x="289.437" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(289.4368181818182 415.014) scale(.995 1.022) translate(-289.4368181818182 -415.014)">1000</text>
+      <text x="341.534" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(341.53427272727276 415.014) scale(.995 1.022) translate(-341.53427272727276 -415.014)">1250</text>
+      <text x="393.632" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(393.6317272727273 415.014) scale(.995 1.022) translate(-393.6317272727273 -415.014)">1500</text>
+      <text x="445.729" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(445.7291818181818 415.014) scale(.995 1.022) translate(-445.7291818181818 -415.014)">1750</text>
+      <text x="497.827" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(497.82663636363634 415.014) scale(.995 1.022) translate(-497.82663636363634 -415.014)">2000</text>
+      <text x="549.924" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(549.9240909090909 415.014) scale(.995 1.022) translate(-549.9240909090909 -415.014)">2250</text>
+      <text x="602.022" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(602.0215454545455 415.014) scale(.995 1.022) translate(-602.0215454545455 -415.014)">2500</text>
+      <text x="654.119" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(654.119 415.014) scale(.995 1.022) translate(-654.119 -415.014)">2750</text>
+      <text x="72.157" y="398.494" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 398.49399999999997) scale(.995 1.022) translate(-72.157 -398.49399999999997)">0</text>
+      <text x="72.157" y="358.137" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 358.13711111111104) scale(.995 1.022) translate(-72.157 -358.13711111111104)">5</text>
+      <text x="72.157" y="317.78" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 317.7802222222222) scale(.995 1.022) translate(-72.157 -317.7802222222222)">10</text>
+      <text x="72.157" y="277.423" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 277.42333333333335) scale(.995 1.022) translate(-72.157 -277.42333333333335)">15</text>
+      <text x="72.157" y="237.066" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 237.06644444444444) scale(.995 1.022) translate(-72.157 -237.06644444444444)">20</text>
+      <text x="72.157" y="196.71" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 196.7095555555555) scale(.995 1.022) translate(-72.157 -196.7095555555555)">25</text>
+      <text x="72.157" y="156.353" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 156.35266666666666) scale(.995 1.022) translate(-72.157 -156.35266666666666)">30</text>
+      <text x="72.157" y="115.996" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 115.99577777777777) scale(.995 1.022) translate(-72.157 -115.99577777777777)">35</text>
+      <text x="72.157" y="75.639" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 75.6388888888889) scale(.995 1.022) translate(-72.157 -75.6388888888889)">40</text>
+      <text x="72.157" y="35.282" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 35.282) scale(.995 1.022) translate(-72.157 -35.282)">45</text>
+      <text x="367.583" y="441.914" font-size="25.687" text-anchor="middle" fill="#262626">Slice Count</text>
+      <text x="38.667" y="209.628" font-size="25.687" text-anchor="middle" fill="#262626" transform="rotate(-90 38.666999999999994 209.628)">Execution Time (μs)</text>
+    </g>
+    <line x1="81.047" y1="28.022" x2="81.047" y2="391.234" stroke="#CCCDCC" stroke-width="1.07" />
+    <line x1="81.047" y1="391.234" x2="654.119" y2="391.234" stroke="#CCCDCC" stroke-width="1.07" />
+    <g id="panel-a-lsq">
+      <polygon points="159.60996145454544,136.4021196391111 153.74796145454545,148.1261196391111 165.47196145454544,148.1261196391111" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="193.1607221818182,225.80957842133333 187.2987221818182,237.53357842133332 199.02272218181818,237.53357842133332" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="237.7561432727273,270.149530816 231.8941432727273,281.873530816 243.61814327272728,281.873530816" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="281.93478472727276,296.8887139733333 276.07278472727273,308.61271397333337 287.7967847272728,308.61271397333337" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="368.41655927272734,312.58270092444445 362.5545592727273,324.3067009244445 374.27855927272736,324.3067009244445" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="448.2298596363637,322.1413914853333 442.3678596363637,333.86539148533336 454.0918596363637,333.86539148533336" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="553.258328,327.13248936177774 547.396328,338.8564893617778 559.120328,338.8564893617778" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="587.0174785454545,323.0335208711111 581.1554785454546,334.7575208711111 592.8794785454545,334.7575208711111" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polyline points="159.610,142.264 193.161,231.672 237.756,276.012 281.935,302.751 368.417,318.445 448.230,328.003 553.258,332.994 587.017,328.896" fill="none" stroke="#C23B22" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-a-lsq-labels">
+        <text x="159.61" y="140.124" font-size="17.125" text-anchor="start" fill="#C23B22">(2,2)</text>
+        <text x="193.161" y="229.531" font-size="17.125" text-anchor="start" fill="#C23B22">(4,4)</text>
+        <text x="237.756" y="273.871" font-size="17.125" text-anchor="start" fill="#C23B22">(6,6)</text>
+        <text x="281.935" y="300.61" font-size="17.125" text-anchor="start" fill="#C23B22">(8,8)</text>
+        <text x="359.854" y="307.742" font-size="17.125" text-anchor="start" fill="#C23B22">(10,10)</text>
+        <text x="435.386" y="317.3" font-size="17.125" text-anchor="start" fill="#C23B22">(12,12)</text>
+        <text x="523.29" y="316.94" font-size="17.125" text-anchor="start" fill="#C23B22">(14,14)</text>
+        <text x="580.596" y="318.193" font-size="17.125" text-anchor="start" fill="#C23B22">(16,16)</text>
+      </g>
+    </g>
+    <g id="panel-a-ours">
+      <circle cx="143.147" cy="51.123" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="151.691" cy="218.206" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="160.652" cy="274.859" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="174.614" cy="304.795" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="183.158" cy="294.53" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="201.705" cy="308.544" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="214.833" cy="317.983" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="226.92" cy="325.984" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="244.008" cy="325.155" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <polyline points="143.147,51.123 151.691,218.206 160.652,274.859 174.614,304.795 183.158,294.530 201.705,308.544 214.833,317.983 226.920,325.984 244.008,325.155" fill="none" stroke="#1F77B4" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-a-ours-labels">
+        <text x="130.304" y="51.123" font-size="17.125" text-anchor="start" fill="#1F77B4">0</text>
+        <text x="138.848" y="218.206" font-size="17.125" text-anchor="start" fill="#1F77B4">1</text>
+        <text x="147.808" y="274.859" font-size="17.125" text-anchor="start" fill="#1F77B4">2</text>
+        <text x="163.911" y="324.06" font-size="17.125" text-anchor="start" fill="#1F77B4">3</text>
+        <text x="181.017" y="315.936" font-size="17.125" text-anchor="start" fill="#1F77B4">4</text>
+        <text x="196.353" y="325.669" font-size="17.125" text-anchor="start" fill="#1F77B4">5</text>
+        <text x="209.482" y="335.108" font-size="17.125" text-anchor="start" fill="#1F77B4">6</text>
+        <text x="221.568" y="343.108" font-size="17.125" text-anchor="start" fill="#1F77B4">7</text>
+        <text x="238.656" y="342.28" font-size="17.125" text-anchor="start" fill="#1F77B4">8</text>
+      </g>
+    </g>
+    <g id="panel-a-legend">
+      <rect x="359.291" y="38.725" width="284.125" height="67.528" rx="4.281" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="0.856" opacity="0.775" />
+      <line x1="367.851" y1="55.415" x2="410.661" y2="55.415" stroke="#C23B22" stroke-width="1.498" />
+      <polygon points="389.2610000000001,50.06399999999999 383.9100000000001,60.76599999999999 394.6120000000001,60.76599999999999" fill="#C23B22" stroke="#C23B22" stroke-width="1.07" />
+      <text x="428.391" y="62.765" font-size="21.406" text-anchor="start" fill="#262626">LSQ-Based Approach</text>
+      <line x1="367.851" y1="85.968" x2="410.661" y2="85.968" stroke="#1F77B4" stroke-width="1.498" />
+      <circle cx="389.261" cy="85.968" r="5.351" fill="#1F77B4" stroke="#1F77B4" stroke-width="1.07" />
+      <text x="428.391" y="93.318" font-size="21.406" text-anchor="start" fill="#262626">Our Approach</text>
+    </g>
+    <text x="92.44 102.50 119.30 129.76 138.06 158.28 176.91 193.38 208.52 228.38 240.27 250.96 269.26 289.72 298.02 319.67 330.36 360.41 376.65 384.95 402.52 416.70 424.80 433.10 449.84 460.63 471.32 486.46 502.70 511.00 534.45 552.75 572.61 593.07" y="502.412" font-size="33.209" text-anchor="start" fill="#000000" font-family="Nimbus Roman" font-weight="bold" transform="translate(0 502.012) scale(1 .953) translate(0 -502.412)">(a) Execution Time vs. Slice Count</text>
+  </g>
+  <g id="panel-b">
+    <g id="panel-b-grid" clip-path="url(#panel-b-frame)">
+      <rect x="771.547" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="824.727" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="877.908" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="931.088" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="984.268" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1037.449" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1090.629" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1143.81" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1196.99" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1250.17" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1303.351" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1356.531" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="773.197" y="389.584" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="349.227" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="308.87" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="268.513" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="228.156" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="187.8" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="147.443" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="107.086" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="66.729" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="26.372" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+    </g>
+    <clipPath id="panel-b-frame">
+      <rect x="773.197" y="28" width="585.803" height="364.212" />
+    </clipPath>
+    <g id="panel-b-ticks">
+      <text x="826.377" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(826.3773636363636 415.014) scale(.995 1.022) translate(-826.3773636363636 -415.014)">250</text>
+      <text x="879.558" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(879.5577272727273 415.014) scale(.995 1.022) translate(-879.5577272727273 -415.014)">500</text>
+      <text x="932.738" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(932.7380909090909 415.014) scale(.995 1.022) translate(-932.7380909090909 -415.014)">750</text>
+      <text x="985.918" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(985.9184545454546 415.014) scale(.995 1.022) translate(-985.9184545454546 -415.014)">1000</text>
+      <text x="1039.099" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1039.0988181818182 415.014) scale(.995 1.022) translate(-1039.0988181818182 -415.014)">1250</text>
+      <text x="1092.279" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1092.2791818181818 415.014) scale(.995 1.022) translate(-1092.2791818181818 -415.014)">1500</text>
+      <text x="1145.46" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1145.4595454545456 415.014) scale(.995 1.022) translate(-1145.4595454545456 -415.014)">1750</text>
+      <text x="1198.64" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1198.639909090909 415.014) scale(.995 1.022) translate(-1198.639909090909 -415.014)">2000</text>
+      <text x="1251.82" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1251.8202727272728 415.014) scale(.995 1.022) translate(-1251.8202727272728 -415.014)">2250</text>
+      <text x="1305.001" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1305.0006363636364 415.014) scale(.995 1.022) translate(-1305.0006363636364 -415.014)">2500</text>
+      <text x="1358.181" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1358.181 415.014) scale(.995 1.022) translate(-1358.181 -415.014)">2750</text>
+      <text x="764.307" y="398.494" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 398.49399999999997) scale(.995 1.022) translate(-764.307 -398.49399999999997)">0</text>
+      <text x="764.307" y="358.137" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 358.13711111111104) scale(.995 1.022) translate(-764.307 -358.13711111111104)">1</text>
+      <text x="764.307" y="317.78" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 317.7802222222222) scale(.995 1.022) translate(-764.307 -317.7802222222222)">2</text>
+      <text x="764.307" y="277.423" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 277.42333333333335) scale(.995 1.022) translate(-764.307 -277.42333333333335)">3</text>
+      <text x="764.307" y="237.066" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 237.06644444444444) scale(.995 1.022) translate(-764.307 -237.06644444444444)">4</text>
+      <text x="764.307" y="196.71" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 196.7095555555555) scale(.995 1.022) translate(-764.307 -196.7095555555555)">5</text>
+      <text x="764.307" y="156.353" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 156.35266666666666) scale(.995 1.022) translate(-764.307 -156.35266666666666)">6</text>
+      <text x="764.307" y="115.996" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 115.99577777777777) scale(.995 1.022) translate(-764.307 -115.99577777777777)">7</text>
+      <text x="764.307" y="75.639" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 75.6388888888889) scale(.995 1.022) translate(-764.307 -75.6388888888889)">8</text>
+      <text x="764.307" y="35.282" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 35.282) scale(.995 1.022) translate(-764.307 -35.282)">9</text>
+      <text x="1065.689" y="441.914" font-size="25.687" text-anchor="middle" fill="#262626">Slice Count</text>
+      <text x="742.727" y="209.628" font-size="25.687" text-anchor="middle" fill="#262626" transform="rotate(-90 742.727 209.628)">Cycles (k)</text>
+    </g>
+    <line x1="773.197" y1="28.022" x2="773.197" y2="391.234" stroke="#CCCDCC" stroke-width="1.07" />
+    <line x1="773.197" y1="391.234" x2="1358.181" y2="391.234" stroke="#CCCDCC" stroke-width="1.07" />
+    <g id="panel-b-lsq">
+      <polygon points="853.3929883636364,41.49094977777775 847.5309883636364,53.214949777777754 859.2549883636364,53.214949777777754" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="887.6411425454545,253.28390266666665 881.7791425454545,265.00790266666667 893.5031425454545,265.00790266666667" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="933.1635338181818,296.46577377777777 927.3015338181818,308.1897737777778 939.0255338181818,308.1897737777778" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="978.2604821818181,318.3392075555555 972.3984821818182,330.06320755555555 984.1224821818181,330.06320755555555" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1066.5398858181818,331.0516275555555 1060.6778858181817,342.77562755555556 1072.4018858181819,342.77562755555556" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1148.012202909091,339.4862173333333 1142.150202909091,351.21021733333333 1153.874202909091,351.21021733333333" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1255.2238160000002,342.67441155555554 1249.361816,354.3984115555556 1261.0858160000002,354.3984115555556" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1289.6846916363636,342.67441155555554 1283.8226916363635,354.3984115555556 1295.5466916363637,354.3984115555556" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polyline points="853.393,47.353 887.641,259.146 933.164,302.328 978.260,324.201 1066.540,336.914 1148.012,345.348 1255.224,348.536 1289.685,348.536" fill="none" stroke="#C23B22" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-b-lsq-labels">
+        <text x="853.393" y="45.212" font-size="17.125" text-anchor="start" fill="#C23B22">(2,2)</text>
+        <text x="889.782" y="257.005" font-size="17.125" text-anchor="start" fill="#C23B22">(4,4)</text>
+        <text x="935.304" y="300.187" font-size="17.125" text-anchor="start" fill="#C23B22">(6,6)</text>
+        <text x="978.26" y="322.061" font-size="17.125" text-anchor="start" fill="#C23B22">(8,8)</text>
+        <text x="1053.696" y="326.211" font-size="17.125" text-anchor="start" fill="#C23B22">(10,10)</text>
+        <text x="1135.169" y="334.645" font-size="17.125" text-anchor="start" fill="#C23B22">(12,12)</text>
+        <text x="1223.115" y="337.833" font-size="17.125" text-anchor="start" fill="#C23B22">(14,14)</text>
+        <text x="1281.122" y="337.833" font-size="17.125" text-anchor="start" fill="#C23B22">(16,16)</text>
+      </g>
+    </g>
+    <g id="panel-b-ours">
+      <circle cx="836.588" cy="67.935" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="845.31" cy="228.919" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="854.457" cy="282.472" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="868.709" cy="309.067" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="877.431" cy="325.089" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="896.363" cy="335.663" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="909.764" cy="343.169" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="922.102" cy="348.698" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="939.545" cy="348.657" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <polyline points="836.588,67.935 845.310,228.919 854.457,282.472 868.709,309.067 877.431,325.089 896.363,335.663 909.764,343.169 922.102,348.698 939.545,348.657" fill="none" stroke="#1F77B4" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-b-ours-labels">
+        <text x="820.533" y="82.919" font-size="17.125" text-anchor="start" fill="#1F77B4">0</text>
+        <text x="829.255" y="243.903" font-size="17.125" text-anchor="start" fill="#1F77B4">1</text>
+        <text x="839.472" y="297.456" font-size="17.125" text-anchor="start" fill="#1F77B4">2</text>
+        <text x="853.725" y="324.052" font-size="17.125" text-anchor="start" fill="#1F77B4">3</text>
+        <text x="862.446" y="340.073" font-size="17.125" text-anchor="start" fill="#1F77B4">4</text>
+        <text x="881.379" y="350.647" font-size="17.125" text-anchor="start" fill="#1F77B4">5</text>
+        <text x="895.85" y="358.153" font-size="17.125" text-anchor="start" fill="#1F77B4">6</text>
+        <text x="911.399" y="363.682" font-size="17.125" text-anchor="start" fill="#1F77B4">7</text>
+        <text x="930.983" y="363.642" font-size="17.125" text-anchor="start" fill="#1F77B4">8</text>
+      </g>
+    </g>
+    <g id="panel-b-legend">
+      <rect x="1063.353" y="38.725" width="284.125" height="67.528" rx="4.281" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="0.856" opacity="0.775" />
+      <line x1="1071.913" y1="55.415" x2="1114.723" y2="55.415" stroke="#C23B22" stroke-width="1.498" />
+      <polygon points="1093.323,50.06399999999999 1087.972,60.76599999999999 1098.6740000000002,60.76599999999999" fill="#C23B22" stroke="#C23B22" stroke-width="1.07" />
+      <text x="1132.453" y="62.765" font-size="21.406" text-anchor="start" fill="#262626">LSQ-Based Approach</text>
+      <line x1="1071.913" y1="85.968" x2="1114.723" y2="85.968" stroke="#1F77B4" stroke-width="1.498" />
+      <circle cx="1093.323" cy="85.968" r="5.351" fill="#1F77B4" stroke="#1F77B4" stroke-width="1.07" />
+      <text x="1132.453" y="93.318" font-size="21.406" text-anchor="start" fill="#262626">Our Approach</text>
+    </g>
+    <text x="817.52 828.38 846.38 856.84 865.14 888.59 899.38 917.91 933.05 953.41 961.71 985.16 1003.42 1018.56 1029.35 1045.59 1059.77 1068.07 1085.64 1099.82 1107.92 1116.22 1132.96 1143.75 1154.44 1169.58 1185.82 1194.12 1217.57 1235.87 1255.73 1276.19" y="502.412" font-size="33.209" text-anchor="start" fill="#000000" font-family="Nimbus Roman" font-weight="bold" transform="translate(0 502.012) scale(1 .953) translate(0 -502.412)">(b) Clock Cycles vs. Slice Count</text>
+  </g>
+  <g id="panel-c">
+    <g id="panel-c-grid" clip-path="url(#panel-c-frame)">
+      <rect x="1475.61" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1528.79" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1581.971" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1635.151" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1688.331" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1741.512" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1794.692" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1847.873" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1901.053" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1954.233" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="2007.414" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="2060.594" y="28.022" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1477.26" y="389.584" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="349.227" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="308.87" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="268.513" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="228.156" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="187.8" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="147.443" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="107.086" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="66.729" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="26.372" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+    </g>
+    <clipPath id="panel-c-frame">
+      <rect x="1477.26" y="28" width="585.74" height="364.212" />
+    </clipPath>
+    <g id="panel-c-ticks">
+      <text x="1530.44" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1530.4403636363636 415.014) scale(.995 1.022) translate(-1530.4403636363636 -415.014)">250</text>
+      <text x="1583.621" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1583.6207272727272 415.014) scale(.995 1.022) translate(-1583.6207272727272 -415.014)">500</text>
+      <text x="1636.801" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1636.8010909090908 415.014) scale(.995 1.022) translate(-1636.8010909090908 -415.014)">750</text>
+      <text x="1689.981" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1689.9814545454547 415.014) scale(.995 1.022) translate(-1689.9814545454547 -415.014)">1000</text>
+      <text x="1743.162" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1743.1618181818183 415.014) scale(.995 1.022) translate(-1743.1618181818183 -415.014)">1250</text>
+      <text x="1796.342" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1796.3421818181819 415.014) scale(.995 1.022) translate(-1796.3421818181819 -415.014)">1500</text>
+      <text x="1849.523" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1849.5225454545455 415.014) scale(.995 1.022) translate(-1849.5225454545455 -415.014)">1750</text>
+      <text x="1902.703" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1902.702909090909 415.014) scale(.995 1.022) translate(-1902.702909090909 -415.014)">2000</text>
+      <text x="1955.883" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1955.8832727272727 415.014) scale(.995 1.022) translate(-1955.8832727272727 -415.014)">2250</text>
+      <text x="2009.064" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(2009.0636363636363 415.014) scale(.995 1.022) translate(-2009.0636363636363 -415.014)">2500</text>
+      <text x="2062.244" y="415.014" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(2062.244 415.014) scale(.995 1.022) translate(-2062.244 -415.014)">2750</text>
+      <text x="1468.37" y="398.494" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 398.49399999999997) scale(.995 1.022) translate(-1468.37 -398.49399999999997)">0</text>
+      <text x="1468.37" y="358.137" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 358.13711111111104) scale(.995 1.022) translate(-1468.37 -358.13711111111104)">1</text>
+      <text x="1468.37" y="317.78" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 317.7802222222222) scale(.995 1.022) translate(-1468.37 -317.7802222222222)">2</text>
+      <text x="1468.37" y="277.423" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 277.42333333333335) scale(.995 1.022) translate(-1468.37 -277.42333333333335)">3</text>
+      <text x="1468.37" y="237.066" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 237.06644444444444) scale(.995 1.022) translate(-1468.37 -237.06644444444444)">4</text>
+      <text x="1468.37" y="196.71" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 196.7095555555555) scale(.995 1.022) translate(-1468.37 -196.7095555555555)">5</text>
+      <text x="1468.37" y="156.353" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 156.35266666666666) scale(.995 1.022) translate(-1468.37 -156.35266666666666)">6</text>
+      <text x="1468.37" y="115.996" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 115.99577777777777) scale(.995 1.022) translate(-1468.37 -115.99577777777777)">7</text>
+      <text x="1468.37" y="75.639" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 75.6388888888889) scale(.995 1.022) translate(-1468.37 -75.6388888888889)">8</text>
+      <text x="1468.37" y="35.282" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 35.282) scale(.995 1.022) translate(-1468.37 -35.282)">9</text>
+      <text x="1769.752" y="441.914" font-size="25.687" text-anchor="middle" fill="#262626">Slice Count</text>
+      <text x="1446.79" y="209.628" font-size="25.687" text-anchor="middle" fill="#262626" transform="rotate(-90 1446.79 209.628)">Critical Path (ns)</text>
+    </g>
+    <line x1="1477.26" y1="28.022" x2="1477.26" y2="391.234" stroke="#CCCDCC" stroke-width="1.07" />
+    <line x1="1477.26" y1="391.234" x2="2062.244" y2="391.234" stroke="#CCCDCC" stroke-width="1.07" />
+    <g id="panel-c-lsq">
+      <polygon points="1557.4559883636364,239.2800622222222 1551.5939883636363,251.0040622222222 1563.3179883636365,251.0040622222222" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1591.7041425454545,141.6163911111111 1585.8421425454544,153.3403911111111 1597.5661425454546,153.3403911111111" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1637.226533818182,123.85935999999998 1631.3645338181818,135.58335999999997 1643.088533818182,135.58335999999997" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1682.3234821818182,119.01653333333334 1676.4614821818182,130.74053333333333 1688.1854821818183,130.74053333333333" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1770.602885818182,114.98084444444444 1764.7408858181818,126.70484444444443 1776.464885818182,126.70484444444443" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1852.0752029090909,107.31303555555556 1846.2132029090908,119.03703555555555 1857.937202909091,119.03703555555555" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1959.286816,110.13801777777778 1953.424816,121.86201777777777 1965.1488160000001,121.86201777777777" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1993.7476916363635,90.7667111111111 1987.8856916363634,102.4907111111111 1999.6096916363636,102.4907111111111" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polyline points="1557.456,245.142 1591.704,147.478 1637.227,129.721 1682.323,124.879 1770.603,120.843 1852.075,113.175 1959.287,116.000 1993.748,96.629" fill="none" stroke="#C23B22" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-c-lsq-labels">
+        <text x="1566.018" y="250.494" font-size="17.125" text-anchor="start" fill="#C23B22">(2,2)</text>
+        <text x="1589.564" y="166.744" font-size="17.125" text-anchor="start" fill="#C23B22">(4,4)</text>
+        <text x="1635.086" y="148.987" font-size="17.125" text-anchor="start" fill="#C23B22">(6,6)</text>
+        <text x="1678.042" y="144.144" font-size="17.125" text-anchor="start" fill="#C23B22">(8,8)</text>
+        <text x="1754.548" y="140.108" font-size="17.125" text-anchor="start" fill="#C23B22">(10,10)</text>
+        <text x="1830.669" y="132.44" font-size="17.125" text-anchor="start" fill="#C23B22">(12,12)</text>
+        <text x="1932.529" y="135.265" font-size="17.125" text-anchor="start" fill="#C23B22">(14,14)</text>
+        <text x="1980.904" y="115.894" font-size="17.125" text-anchor="start" fill="#C23B22">(16,16)</text>
+      </g>
+    </g>
+    <g id="panel-c-ours">
+      <circle cx="1540.651" cy="178.957" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1549.373" cy="176.132" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1558.52" cy="175.325" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1572.772" cy="178.957" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1581.494" cy="96.225" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1600.426" cy="90.979" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1613.827" cy="83.715" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1626.165" cy="81.697" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1643.608" cy="78.065" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <polyline points="1540.651,178.957 1549.373,176.132 1558.520,175.325 1572.772,178.957 1581.494,96.225 1600.426,90.979 1613.827,83.715 1626.165,81.697 1643.608,78.065" fill="none" stroke="#1F77B4" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-c-ours-labels">
+        <text x="1535.299" y="169.324" font-size="17.125" text-anchor="start" fill="#1F77B4">0</text>
+        <text x="1544.021" y="166.499" font-size="17.125" text-anchor="start" fill="#1F77B4">1</text>
+        <text x="1553.168" y="165.692" font-size="17.125" text-anchor="start" fill="#1F77B4">2</text>
+        <text x="1562.069" y="169.324" font-size="17.125" text-anchor="start" fill="#1F77B4">3</text>
+        <text x="1576.142" y="86.592" font-size="17.125" text-anchor="start" fill="#1F77B4">4</text>
+        <text x="1595.074" y="81.346" font-size="17.125" text-anchor="start" fill="#1F77B4">5</text>
+        <text x="1608.476" y="74.082" font-size="17.125" text-anchor="start" fill="#1F77B4">6</text>
+        <text x="1620.814" y="72.064" font-size="17.125" text-anchor="start" fill="#1F77B4">7</text>
+        <text x="1638.257" y="68.432" font-size="17.125" text-anchor="start" fill="#1F77B4">8</text>
+      </g>
+    </g>
+    <g id="panel-c-legend">
+      <rect x="1767.416" y="313.003" width="284.125" height="67.528" rx="4.281" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="0.856" opacity="0.775" />
+      <line x1="1775.976" y1="329.693" x2="1818.786" y2="329.693" stroke="#C23B22" stroke-width="1.498" />
+      <polygon points="1797.3860000000002,324.342 1792.035,335.044 1802.7370000000003,335.044" fill="#C23B22" stroke="#C23B22" stroke-width="1.07" />
+      <text x="1836.516" y="337.043" font-size="21.406" text-anchor="start" fill="#262626">LSQ-Based Approach</text>
+      <line x1="1775.976" y1="360.246" x2="1818.786" y2="360.246" stroke="#1F77B4" stroke-width="1.498" />
+      <circle cx="1797.386" cy="360.246" r="5.351" fill="#1F77B4" stroke="#1F77B4" stroke-width="1.07" />
+      <text x="1836.516" y="367.596" font-size="21.406" text-anchor="start" fill="#262626">Our Approach</text>
+    </g>
+    <text x="1598.93 1608.83 1623.97 1634.43 1642.73 1666.18 1686.57 1694.87 1712.44 1726.62 1734.72 1743.02 1759.76 1770.55 1781.24 1796.38 1812.62 1820.92 1844.37 1862.67 1882.53 1902.99" y="502.412" font-size="33.209" text-anchor="start" fill="#000000" font-family="Nimbus Roman" font-weight="bold" transform="translate(0 502.012) scale(1 .953) translate(0 -502.412)">(c) CP vs. Slice Count</text>
+  </g>
+  <g id="panel-d">
+    <g id="panel-d-grid" clip-path="url(#panel-d-frame)">
+      <rect x="79.397" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="141.75" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="204.103" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="266.457" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="328.81" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="391.163" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="453.516" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="515.87" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="578.223" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="640.576" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="81.047" y="924.588" width="561.179" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="884.231" width="561.179" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="843.874" width="561.179" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="803.517" width="561.179" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="763.16" width="561.179" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="722.804" width="561.179" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="682.447" width="561.179" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="642.09" width="561.179" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="601.733" width="561.179" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="561.376" width="561.179" height="3.3" fill="url(#grid-horizontal)" />
+    </g>
+    <clipPath id="panel-d-frame">
+      <rect x="81.047" y="563" width="561.953" height="364.212" />
+    </clipPath>
+    <g id="panel-d-ticks">
+      <text x="143.4" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(143.40022222222223 950.018) scale(.995 1.022) translate(-143.40022222222223 -950.018)">1000</text>
+      <text x="205.753" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(205.75344444444443 950.018) scale(.995 1.022) translate(-205.75344444444443 -950.018)">2000</text>
+      <text x="268.107" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(268.1066666666667 950.018) scale(.995 1.022) translate(-268.1066666666667 -950.018)">3000</text>
+      <text x="330.46" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(330.4598888888889 950.018) scale(.995 1.022) translate(-330.4598888888889 -950.018)">4000</text>
+      <text x="392.813" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(392.8131111111111 950.018) scale(.995 1.022) translate(-392.8131111111111 -950.018)">5000</text>
+      <text x="455.166" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(455.16633333333334 950.018) scale(.995 1.022) translate(-455.16633333333334 -950.018)">6000</text>
+      <text x="517.52" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(517.5195555555555 950.018) scale(.995 1.022) translate(-517.5195555555555 -950.018)">7000</text>
+      <text x="579.873" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(579.8727777777777 950.018) scale(.995 1.022) translate(-579.8727777777777 -950.018)">8000</text>
+      <text x="642.226" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(642.226 950.018) scale(.995 1.022) translate(-642.226 -950.018)">9000</text>
+      <text x="72.157" y="933.498" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 933.498) scale(.995 1.022) translate(-72.157 -933.498)">0</text>
+      <text x="72.157" y="893.141" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 893.1411111111111) scale(.995 1.022) translate(-72.157 -893.1411111111111)">5</text>
+      <text x="72.157" y="852.784" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 852.7842222222223) scale(.995 1.022) translate(-72.157 -852.7842222222223)">10</text>
+      <text x="72.157" y="812.427" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 812.4273333333334) scale(.995 1.022) translate(-72.157 -812.4273333333334)">15</text>
+      <text x="72.157" y="772.07" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 772.0704444444445) scale(.995 1.022) translate(-72.157 -772.0704444444445)">20</text>
+      <text x="72.157" y="731.714" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 731.7135555555556) scale(.995 1.022) translate(-72.157 -731.7135555555556)">25</text>
+      <text x="72.157" y="691.357" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 691.3566666666668) scale(.995 1.022) translate(-72.157 -691.3566666666668)">30</text>
+      <text x="72.157" y="651" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 650.9997777777778) scale(.995 1.022) translate(-72.157 -650.9997777777778)">35</text>
+      <text x="72.157" y="610.643" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 610.6428888888889) scale(.995 1.022) translate(-72.157 -610.6428888888889)">40</text>
+      <text x="72.157" y="570.286" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 570.2860000000001) scale(.995 1.022) translate(-72.157 -570.2860000000001)">45</text>
+      <text x="361.636" y="976.918" font-size="25.687" text-anchor="middle" fill="#262626">LUT Count</text>
+      <text x="38.667" y="744.632" font-size="25.687" text-anchor="middle" fill="#262626" transform="rotate(-90 38.666999999999994 744.6320000000001)">Execution Time (μs)</text>
+    </g>
+    <line x1="81.047" y1="563.026" x2="81.047" y2="926.238" stroke="#CCCDCC" stroke-width="1.07" />
+    <line x1="81.047" y1="926.238" x2="642.226" y2="926.238" stroke="#CCCDCC" stroke-width="1.07" />
+    <g id="panel-d-lsq">
+      <polygon points="148.1390671111111,671.4061196391112 142.2770671111111,683.1301196391112 154.0010671111111,683.1301196391112" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="177.44508155555553,760.8135784213334 171.58308155555554,772.5375784213334 183.30708155555553,772.5375784213334" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="226.39236099999997,805.1535308160002 220.53036099999997,816.8775308160001 232.25436099999996,816.8775308160001" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="272.22197933333337,831.8927139733335 266.35997933333334,843.6167139733334 278.0839793333334,843.6167139733334" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="370.2412446666667,847.5867009244446 364.3792446666667,859.3107009244445 376.10324466666674,859.3107009244445" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="461.58871522222216,857.1453914853334 455.72671522222214,868.8693914853334 467.4507152222222,868.8693914853334" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="577.129236,862.1364893617779 571.267236,873.8604893617778 582.991236,873.8604893617778" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="622.8965011111111,858.0375208711113 617.0345011111111,869.7615208711112 628.7585011111111,869.7615208711112" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polyline points="148.139,677.268 177.445,766.676 226.392,811.016 272.222,837.755 370.241,853.449 461.589,863.007 577.129,867.998 622.897,863.900" fill="none" stroke="#C23B22" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-d-lsq-labels">
+        <text x="148.139" y="671.917" font-size="17.125" text-anchor="start" fill="#C23B22">(2,2)</text>
+        <text x="177.445" y="761.324" font-size="17.125" text-anchor="start" fill="#C23B22">(4,4)</text>
+        <text x="226.392" y="805.664" font-size="17.125" text-anchor="start" fill="#C23B22">(6,6)</text>
+        <text x="272.222" y="832.403" font-size="17.125" text-anchor="start" fill="#C23B22">(8,8)</text>
+        <text x="370.241" y="848.097" font-size="17.125" text-anchor="start" fill="#C23B22">(10,10)</text>
+        <text x="461.589" y="857.656" font-size="17.125" text-anchor="start" fill="#C23B22">(12,12)</text>
+        <text x="555.723" y="862.647" font-size="17.125" text-anchor="start" fill="#C23B22">(14,14)</text>
+        <text x="622.897" y="858.548" font-size="17.125" text-anchor="start" fill="#C23B22">(16,16)</text>
+      </g>
+    </g>
+    <g id="panel-d-ours">
+      <circle cx="134.733" cy="586.127" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="145.271" cy="753.21" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="153.813" cy="809.863" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="170.399" cy="839.799" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="175.512" cy="829.534" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="192.41" cy="843.548" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="205.816" cy="852.987" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="220.032" cy="860.988" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="237.429" cy="860.159" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <polyline points="134.733,586.127 145.271,753.210 153.813,809.863 170.399,839.799 175.512,829.534 192.410,843.548 205.816,852.987 220.032,860.988 237.429,860.159" fill="none" stroke="#1F77B4" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-d-ours-labels">
+        <text x="121.89" y="586.127" font-size="17.125" text-anchor="start" fill="#1F77B4">0</text>
+        <text x="132.427" y="753.21" font-size="17.125" text-anchor="start" fill="#1F77B4">1</text>
+        <text x="140.97" y="809.863" font-size="17.125" text-anchor="start" fill="#1F77B4">2</text>
+        <text x="159.696" y="859.064" font-size="17.125" text-anchor="start" fill="#1F77B4">3</text>
+        <text x="173.372" y="850.94" font-size="17.125" text-anchor="start" fill="#1F77B4">4</text>
+        <text x="187.058" y="860.673" font-size="17.125" text-anchor="start" fill="#1F77B4">5</text>
+        <text x="200.464" y="870.112" font-size="17.125" text-anchor="start" fill="#1F77B4">6</text>
+        <text x="214.681" y="878.112" font-size="17.125" text-anchor="start" fill="#1F77B4">7</text>
+        <text x="232.077" y="877.284" font-size="17.125" text-anchor="start" fill="#1F77B4">8</text>
+      </g>
+    </g>
+    <g id="panel-d-legend">
+      <rect x="347.398" y="573.729" width="284.125" height="67.528" rx="4.281" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="0.856" opacity="0.775" />
+      <line x1="355.958" y1="590.419" x2="398.768" y2="590.419" stroke="#C23B22" stroke-width="1.498" />
+      <polygon points="377.36800000000005,585.0680000000001 372.01700000000005,595.7700000000001 382.71900000000005,595.7700000000001" fill="#C23B22" stroke="#C23B22" stroke-width="1.07" />
+      <text x="416.498" y="597.769" font-size="21.406" text-anchor="start" fill="#262626">LSQ-Based Approach</text>
+      <line x1="355.958" y1="620.972" x2="398.768" y2="620.972" stroke="#1F77B4" stroke-width="1.498" />
+      <circle cx="377.368" cy="620.972" r="5.351" fill="#1F77B4" stroke="#1F77B4" stroke-width="1.07" />
+      <text x="416.498" y="628.322" font-size="21.406" text-anchor="start" fill="#262626">Our Approach</text>
+    </g>
+    <text x="93.23 103.13 121.76 132.22 140.52 160.74 179.37 195.84 210.98 230.84 242.73 253.42 271.72 292.18 300.48 322.13 332.82 362.87 379.11 387.41 404.98 419.16 427.26 435.56 454.72 480.26 501.91 510.21 533.66 551.96 571.82 592.28" y="1037.416" font-size="33.209" text-anchor="start" fill="#000000" font-family="Nimbus Roman" font-weight="bold" transform="translate(0 1037.0159999999998) scale(1 .953) translate(0 -1037.416)">(d) Execution Time vs. LUT Count</text>
+  </g>
+  <g id="panel-e">
+    <g id="panel-e-grid" clip-path="url(#panel-e-frame)">
+      <rect x="771.547" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="835.937" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="900.328" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="964.718" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1029.108" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1093.499" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1157.889" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1222.279" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1286.67" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1351.06" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="773.197" y="924.588" width="579.513" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="884.231" width="579.513" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="843.874" width="579.513" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="803.517" width="579.513" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="763.16" width="579.513" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="722.804" width="579.513" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="682.447" width="579.513" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="642.09" width="579.513" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="601.733" width="579.513" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="561.376" width="579.513" height="3.3" fill="url(#grid-horizontal)" />
+    </g>
+    <clipPath id="panel-e-frame">
+      <rect x="773.197" y="563" width="579.803" height="364.212" />
+    </clipPath>
+    <g id="panel-e-ticks">
+      <text x="837.587" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(837.5873333333334 950.018) scale(.995 1.022) translate(-837.5873333333334 -950.018)">1000</text>
+      <text x="901.978" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(901.9776666666667 950.018) scale(.995 1.022) translate(-901.9776666666667 -950.018)">2000</text>
+      <text x="966.368" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(966.368 950.018) scale(.995 1.022) translate(-966.368 -950.018)">3000</text>
+      <text x="1030.758" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1030.7583333333332 950.018) scale(.995 1.022) translate(-1030.7583333333332 -950.018)">4000</text>
+      <text x="1095.149" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1095.1486666666667 950.018) scale(.995 1.022) translate(-1095.1486666666667 -950.018)">5000</text>
+      <text x="1159.539" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1159.539 950.018) scale(.995 1.022) translate(-1159.539 -950.018)">6000</text>
+      <text x="1223.929" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1223.9293333333335 950.018) scale(.995 1.022) translate(-1223.9293333333335 -950.018)">7000</text>
+      <text x="1288.32" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1288.3196666666668 950.018) scale(.995 1.022) translate(-1288.3196666666668 -950.018)">8000</text>
+      <text x="1352.71" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1352.71 950.018) scale(.995 1.022) translate(-1352.71 -950.018)">9000</text>
+      <text x="764.307" y="933.498" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 933.498) scale(.995 1.022) translate(-764.307 -933.498)">0</text>
+      <text x="764.307" y="893.141" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 893.1411111111111) scale(.995 1.022) translate(-764.307 -893.1411111111111)">1</text>
+      <text x="764.307" y="852.784" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 852.7842222222223) scale(.995 1.022) translate(-764.307 -852.7842222222223)">2</text>
+      <text x="764.307" y="812.427" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 812.4273333333334) scale(.995 1.022) translate(-764.307 -812.4273333333334)">3</text>
+      <text x="764.307" y="772.07" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 772.0704444444445) scale(.995 1.022) translate(-764.307 -772.0704444444445)">4</text>
+      <text x="764.307" y="731.714" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 731.7135555555556) scale(.995 1.022) translate(-764.307 -731.7135555555556)">5</text>
+      <text x="764.307" y="691.357" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 691.3566666666668) scale(.995 1.022) translate(-764.307 -691.3566666666668)">6</text>
+      <text x="764.307" y="651" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 650.9997777777778) scale(.995 1.022) translate(-764.307 -650.9997777777778)">7</text>
+      <text x="764.307" y="610.643" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 610.6428888888889) scale(.995 1.022) translate(-764.307 -610.6428888888889)">8</text>
+      <text x="764.307" y="570.286" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 570.2860000000001) scale(.995 1.022) translate(-764.307 -570.2860000000001)">9</text>
+      <text x="1062.954" y="976.918" font-size="25.687" text-anchor="middle" fill="#262626">LUT Count</text>
+      <text x="742.727" y="744.632" font-size="25.687" text-anchor="middle" fill="#262626" transform="rotate(-90 742.727 744.6320000000001)">Cycles (k)</text>
+    </g>
+    <line x1="773.197" y1="563.026" x2="773.197" y2="926.238" stroke="#CCCDCC" stroke-width="1.07" />
+    <line x1="773.197" y1="926.238" x2="1352.71" y2="926.238" stroke="#CCCDCC" stroke-width="1.07" />
+    <g id="panel-e-lsq">
+      <polygon points="842.4809986666667,576.4949497777778 836.6189986666667,588.2189497777778 848.3429986666666,588.2189497777778" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="872.7444553333333,788.2879026666668 866.8824553333334,800.0119026666667 878.6064553333333,800.0119026666667" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="923.290867,831.469773777778 917.4288670000001,843.1937737777779 929.152867,843.1937737777779" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="970.617762,853.3432075555556 964.755762,865.0672075555556 976.4797619999999,865.0672075555556" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1071.8393660000002,866.0556275555556 1065.977366,877.7796275555555 1077.7013660000002,877.7796275555555" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1166.1712043333334,874.4902173333334 1160.3092043333334,886.2142173333333 1172.0332043333335,886.2142173333333" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1285.486492,877.6784115555557 1279.624492,889.4024115555557 1291.348492,889.4024115555557" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1332.7489966666667,877.6784115555557 1326.8869966666666,889.4024115555557 1338.6109966666668,889.4024115555557" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polyline points="842.481,582.357 872.744,794.150 923.291,837.332 970.618,859.205 1071.839,871.918 1166.171,880.352 1285.486,883.540 1332.749,883.540" fill="none" stroke="#C23B22" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-e-lsq-labels">
+        <text x="842.481" y="580.216" font-size="17.125" text-anchor="start" fill="#C23B22">(2,2)</text>
+        <text x="872.744" y="792.009" font-size="17.125" text-anchor="start" fill="#C23B22">(4,4)</text>
+        <text x="923.291" y="835.191" font-size="17.125" text-anchor="start" fill="#C23B22">(6,6)</text>
+        <text x="970.618" y="857.065" font-size="17.125" text-anchor="start" fill="#C23B22">(8,8)</text>
+        <text x="1063.277" y="861.215" font-size="17.125" text-anchor="start" fill="#C23B22">(10,10)</text>
+        <text x="1153.328" y="869.649" font-size="17.125" text-anchor="start" fill="#C23B22">(12,12)</text>
+        <text x="1255.518" y="872.837" font-size="17.125" text-anchor="start" fill="#C23B22">(14,14)</text>
+        <text x="1326.327" y="872.837" font-size="17.125" text-anchor="start" fill="#C23B22">(16,16)</text>
+      </g>
+    </g>
+    <g id="panel-e-ours">
+      <circle cx="828.637" cy="602.939" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="839.519" cy="763.923" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="848.341" cy="817.476" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="865.468" cy="844.071" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="870.748" cy="860.093" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="888.198" cy="870.667" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="902.042" cy="878.173" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="916.723" cy="883.702" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="934.688" cy="883.661" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <polyline points="828.637,602.939 839.519,763.923 848.341,817.476 865.468,844.071 870.748,860.093 888.198,870.667 902.042,878.173 916.723,883.702 934.688,883.661" fill="none" stroke="#1F77B4" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-e-ours-labels">
+        <text x="812.583" y="617.923" font-size="17.125" text-anchor="start" fill="#1F77B4">0</text>
+        <text x="823.465" y="778.907" font-size="17.125" text-anchor="start" fill="#1F77B4">1</text>
+        <text x="833.356" y="832.46" font-size="17.125" text-anchor="start" fill="#1F77B4">2</text>
+        <text x="850.484" y="859.056" font-size="17.125" text-anchor="start" fill="#1F77B4">3</text>
+        <text x="855.764" y="875.077" font-size="17.125" text-anchor="start" fill="#1F77B4">4</text>
+        <text x="873.214" y="885.651" font-size="17.125" text-anchor="start" fill="#1F77B4">5</text>
+        <text x="888.128" y="893.157" font-size="17.125" text-anchor="start" fill="#1F77B4">6</text>
+        <text x="906.02" y="898.686" font-size="17.125" text-anchor="start" fill="#1F77B4">7</text>
+        <text x="926.126" y="898.646" font-size="17.125" text-anchor="start" fill="#1F77B4">8</text>
+      </g>
+    </g>
+    <g id="panel-e-legend">
+      <rect x="1057.882" y="573.729" width="284.125" height="67.528" rx="4.281" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="0.856" opacity="0.775" />
+      <line x1="1066.442" y1="590.419" x2="1109.252" y2="590.419" stroke="#C23B22" stroke-width="1.498" />
+      <polygon points="1087.852,585.0680000000001 1082.501,595.7700000000001 1093.2030000000002,595.7700000000001" fill="#C23B22" stroke="#C23B22" stroke-width="1.07" />
+      <text x="1126.982" y="597.769" font-size="21.406" text-anchor="start" fill="#262626">LSQ-Based Approach</text>
+      <line x1="1066.442" y1="620.972" x2="1109.252" y2="620.972" stroke="#1F77B4" stroke-width="1.498" />
+      <circle cx="1087.852" cy="620.972" r="5.351" fill="#1F77B4" stroke="#1F77B4" stroke-width="1.07" />
+      <text x="1126.982" y="628.322" font-size="21.406" text-anchor="start" fill="#262626">Our Approach</text>
+    </g>
+    <text x="820.50 830.40 846.64 857.10 865.40 888.85 899.64 918.17 933.31 953.67 961.97 985.42 1003.68 1018.82 1029.61 1045.85 1060.03 1068.33 1085.90 1100.09 1108.18 1116.48 1135.64 1161.18 1182.84 1191.13 1214.59 1232.88 1252.74 1273.20" y="1037.416" font-size="33.209" text-anchor="start" fill="#000000" font-family="Nimbus Roman" font-weight="bold" transform="translate(0 1037.0159999999998) scale(1 .953) translate(0 -1037.416)">(e) Clock Cycles vs. LUT Count</text>
+  </g>
+  <g id="panel-f">
+    <g id="panel-f-grid" clip-path="url(#panel-f-frame)">
+      <rect x="1475.61" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1540.608" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1605.606" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1670.605" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1735.603" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1800.601" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1865.599" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1930.598" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1995.596" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="2060.594" y="563.026" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1477.26" y="924.588" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="884.231" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="843.874" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="803.517" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="763.16" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="722.804" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="682.447" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="642.09" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="601.733" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="561.376" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+    </g>
+    <clipPath id="panel-f-frame">
+      <rect x="1477.26" y="563" width="585.74" height="364.212" />
+    </clipPath>
+    <g id="panel-f-ticks">
+      <text x="1542.258" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1542.2582222222222 950.018) scale(.995 1.022) translate(-1542.2582222222222 -950.018)">1000</text>
+      <text x="1607.256" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1607.2564444444445 950.018) scale(.995 1.022) translate(-1607.2564444444445 -950.018)">2000</text>
+      <text x="1672.255" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1672.2546666666667 950.018) scale(.995 1.022) translate(-1672.2546666666667 -950.018)">3000</text>
+      <text x="1737.253" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1737.252888888889 950.018) scale(.995 1.022) translate(-1737.252888888889 -950.018)">4000</text>
+      <text x="1802.251" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1802.2511111111112 950.018) scale(.995 1.022) translate(-1802.2511111111112 -950.018)">5000</text>
+      <text x="1867.249" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1867.2493333333334 950.018) scale(.995 1.022) translate(-1867.2493333333334 -950.018)">6000</text>
+      <text x="1932.248" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1932.2475555555557 950.018) scale(.995 1.022) translate(-1932.2475555555557 -950.018)">7000</text>
+      <text x="1997.246" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1997.2457777777777 950.018) scale(.995 1.022) translate(-1997.2457777777777 -950.018)">8000</text>
+      <text x="2062.244" y="950.018" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(2062.244 950.018) scale(.995 1.022) translate(-2062.244 -950.018)">9000</text>
+      <text x="1468.37" y="933.498" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 933.498) scale(.995 1.022) translate(-1468.37 -933.498)">0</text>
+      <text x="1468.37" y="893.141" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 893.1411111111111) scale(.995 1.022) translate(-1468.37 -893.1411111111111)">1</text>
+      <text x="1468.37" y="852.784" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 852.7842222222223) scale(.995 1.022) translate(-1468.37 -852.7842222222223)">2</text>
+      <text x="1468.37" y="812.427" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 812.4273333333334) scale(.995 1.022) translate(-1468.37 -812.4273333333334)">3</text>
+      <text x="1468.37" y="772.07" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 772.0704444444445) scale(.995 1.022) translate(-1468.37 -772.0704444444445)">4</text>
+      <text x="1468.37" y="731.714" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 731.7135555555556) scale(.995 1.022) translate(-1468.37 -731.7135555555556)">5</text>
+      <text x="1468.37" y="691.357" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 691.3566666666668) scale(.995 1.022) translate(-1468.37 -691.3566666666668)">6</text>
+      <text x="1468.37" y="651" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 650.9997777777778) scale(.995 1.022) translate(-1468.37 -650.9997777777778)">7</text>
+      <text x="1468.37" y="610.643" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 610.6428888888889) scale(.995 1.022) translate(-1468.37 -610.6428888888889)">8</text>
+      <text x="1468.37" y="570.286" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 570.2860000000001) scale(.995 1.022) translate(-1468.37 -570.2860000000001)">9</text>
+      <text x="1769.752" y="976.918" font-size="25.687" text-anchor="middle" fill="#262626">LUT Count</text>
+      <text x="1446.79" y="744.632" font-size="25.687" text-anchor="middle" fill="#262626" transform="rotate(-90 1446.79 744.6320000000001)">Critical Path (ns)</text>
+    </g>
+    <line x1="1477.26" y1="563.026" x2="1477.26" y2="926.238" stroke="#CCCDCC" stroke-width="1.07" />
+    <line x1="1477.26" y1="926.238" x2="2062.244" y2="926.238" stroke="#CCCDCC" stroke-width="1.07" />
+    <g id="panel-f-lsq">
+      <polygon points="1547.1980871111111,774.2840622222224 1541.336087111111,786.0080622222223 1553.0600871111112,786.0080622222223" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1577.7472515555555,676.6203911111112 1571.8852515555554,688.3443911111111 1583.6092515555556,688.3443911111111" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1628.770856,658.8633600000001 1622.908856,670.58736 1634.6328560000002,670.58736" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1676.5445493333334,654.0205333333334 1670.6825493333333,665.7445333333334 1682.4065493333335,665.7445333333334" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1778.7217546666666,649.9848444444445 1772.8597546666665,661.7088444444445 1784.5837546666667,661.7088444444445" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1873.9441502222223,642.3170355555557 1868.0821502222223,654.0410355555556 1879.8061502222224,654.0410355555556" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1994.3858559999999,645.1420177777778 1988.5238559999998,656.8660177777778 2000.247856,656.8660177777778" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="2042.094551111111,625.7707111111112 2036.232551111111,637.4947111111111 2047.9565511111111,637.4947111111111" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polyline points="1547.198,780.146 1577.747,682.482 1628.771,664.725 1676.545,659.883 1778.722,655.847 1873.944,648.179 1994.386,651.004 2042.095,631.633" fill="none" stroke="#C23B22" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-f-lsq-labels">
+        <text x="1555.76" y="785.498" font-size="17.125" text-anchor="start" fill="#C23B22">(2,2)</text>
+        <text x="1577.747" y="697.467" font-size="17.125" text-anchor="start" fill="#C23B22">(4,4)</text>
+        <text x="1626.63" y="679.71" font-size="17.125" text-anchor="start" fill="#C23B22">(6,6)</text>
+        <text x="1672.263" y="674.867" font-size="17.125" text-anchor="start" fill="#C23B22">(8,8)</text>
+        <text x="1762.667" y="675.112" font-size="17.125" text-anchor="start" fill="#C23B22">(10,10)</text>
+        <text x="1857.89" y="667.444" font-size="17.125" text-anchor="start" fill="#C23B22">(12,12)</text>
+        <text x="1967.628" y="670.269" font-size="17.125" text-anchor="start" fill="#C23B22">(14,14)</text>
+        <text x="2029.251" y="650.898" font-size="17.125" text-anchor="start" fill="#C23B22">(16,16)</text>
+      </g>
+    </g>
+    <g id="panel-f-ours">
+      <circle cx="1533.223" cy="713.961" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1544.208" cy="711.136" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1553.113" cy="710.329" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1570.402" cy="713.961" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1575.732" cy="631.229" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1593.347" cy="625.983" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1607.321" cy="618.719" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1622.141" cy="616.701" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1640.276" cy="613.069" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <polyline points="1533.223,713.961 1544.208,711.136 1553.113,710.329 1570.402,713.961 1575.732,631.229 1593.347,625.983 1607.321,618.719 1622.141,616.701 1640.276,613.069" fill="none" stroke="#1F77B4" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-f-ours-labels">
+        <text x="1527.872" y="704.328" font-size="17.125" text-anchor="start" fill="#1F77B4">0</text>
+        <text x="1538.857" y="701.503" font-size="17.125" text-anchor="start" fill="#1F77B4">1</text>
+        <text x="1547.761" y="700.696" font-size="17.125" text-anchor="start" fill="#1F77B4">2</text>
+        <text x="1559.699" y="704.328" font-size="17.125" text-anchor="start" fill="#1F77B4">3</text>
+        <text x="1570.381" y="621.596" font-size="17.125" text-anchor="start" fill="#1F77B4">4</text>
+        <text x="1587.995" y="616.35" font-size="17.125" text-anchor="start" fill="#1F77B4">5</text>
+        <text x="1601.97" y="609.086" font-size="17.125" text-anchor="start" fill="#1F77B4">6</text>
+        <text x="1616.79" y="607.068" font-size="17.125" text-anchor="start" fill="#1F77B4">7</text>
+        <text x="1634.924" y="603.436" font-size="17.125" text-anchor="start" fill="#1F77B4">8</text>
+      </g>
+    </g>
+    <g id="panel-f-legend">
+      <rect x="1767.416" y="848.007" width="284.125" height="67.528" rx="4.281" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="0.856" opacity="0.775" />
+      <line x1="1775.976" y1="864.697" x2="1818.786" y2="864.697" stroke="#C23B22" stroke-width="1.498" />
+      <polygon points="1797.3860000000002,859.3460000000001 1792.035,870.0480000000001 1802.7370000000003,870.0480000000001" fill="#C23B22" stroke="#C23B22" stroke-width="1.07" />
+      <text x="1836.516" y="872.047" font-size="21.406" text-anchor="start" fill="#262626">LSQ-Based Approach</text>
+      <line x1="1775.976" y1="895.25" x2="1818.786" y2="895.25" stroke="#1F77B4" stroke-width="1.498" />
+      <circle cx="1797.386" cy="895.25" r="5.351" fill="#1F77B4" stroke="#1F77B4" stroke-width="1.07" />
+      <text x="1836.516" y="902.6" font-size="21.406" text-anchor="start" fill="#262626">Our Approach</text>
+    </g>
+    <text x="1600.09 1610.55 1626.06 1636.52 1644.82 1668.27 1688.65 1696.95 1714.53 1728.70 1736.81 1745.11 1764.27 1789.81 1811.45 1819.76 1843.20 1861.51 1881.37 1901.83" y="1037.416" font-size="33.209" text-anchor="start" fill="#000000" font-family="Nimbus Roman" font-weight="bold" transform="translate(0 1037.0159999999998) scale(1 .953) translate(0 -1037.416)">(f) CP vs. LUT Count</text>
+  </g>
+  <g id="panel-g">
+    <g id="panel-g-grid" clip-path="url(#panel-g-frame)">
+      <rect x="79.397" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="131.494" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="183.592" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="235.689" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="287.787" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="339.884" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="391.982" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="444.079" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="496.177" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="548.274" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="600.372" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="652.469" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="81.047" y="1459.592" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="1419.235" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="1378.878" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="1338.521" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="1298.164" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="1257.808" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="1217.451" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="1177.094" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="1136.737" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="81.047" y="1096.38" width="573.072" height="3.3" fill="url(#grid-horizontal)" />
+    </g>
+    <clipPath id="panel-g-frame">
+      <rect x="81.047" y="1098" width="573.953" height="364.212" />
+    </clipPath>
+    <g id="panel-g-ticks">
+      <text x="133.144" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(133.14445454545455 1485.022) scale(.995 1.022) translate(-133.14445454545455 -1485.022)">250</text>
+      <text x="185.242" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(185.24190909090908 1485.022) scale(.995 1.022) translate(-185.24190909090908 -1485.022)">500</text>
+      <text x="237.339" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(237.33936363636363 1485.022) scale(.995 1.022) translate(-237.33936363636363 -1485.022)">750</text>
+      <text x="289.437" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(289.4368181818182 1485.022) scale(.995 1.022) translate(-289.4368181818182 -1485.022)">1000</text>
+      <text x="341.534" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(341.53427272727276 1485.022) scale(.995 1.022) translate(-341.53427272727276 -1485.022)">1250</text>
+      <text x="393.632" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(393.6317272727273 1485.022) scale(.995 1.022) translate(-393.6317272727273 -1485.022)">1500</text>
+      <text x="445.729" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(445.7291818181818 1485.022) scale(.995 1.022) translate(-445.7291818181818 -1485.022)">1750</text>
+      <text x="497.827" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(497.82663636363634 1485.022) scale(.995 1.022) translate(-497.82663636363634 -1485.022)">2000</text>
+      <text x="549.924" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(549.9240909090909 1485.022) scale(.995 1.022) translate(-549.9240909090909 -1485.022)">2250</text>
+      <text x="602.022" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(602.0215454545455 1485.022) scale(.995 1.022) translate(-602.0215454545455 -1485.022)">2500</text>
+      <text x="654.119" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(654.119 1485.022) scale(.995 1.022) translate(-654.119 -1485.022)">2750</text>
+      <text x="72.157" y="1468.502" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 1468.502) scale(.995 1.022) translate(-72.157 -1468.502)">0</text>
+      <text x="72.157" y="1428.145" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 1428.145111111111) scale(.995 1.022) translate(-72.157 -1428.145111111111)">5</text>
+      <text x="72.157" y="1387.788" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 1387.7882222222222) scale(.995 1.022) translate(-72.157 -1387.7882222222222)">10</text>
+      <text x="72.157" y="1347.431" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 1347.4313333333332) scale(.995 1.022) translate(-72.157 -1347.4313333333332)">15</text>
+      <text x="72.157" y="1307.074" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 1307.0744444444445) scale(.995 1.022) translate(-72.157 -1307.0744444444445)">20</text>
+      <text x="72.157" y="1266.718" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 1266.7175555555555) scale(.995 1.022) translate(-72.157 -1266.7175555555555)">25</text>
+      <text x="72.157" y="1226.361" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 1226.3606666666667) scale(.995 1.022) translate(-72.157 -1226.3606666666667)">30</text>
+      <text x="72.157" y="1186.004" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 1186.0037777777777) scale(.995 1.022) translate(-72.157 -1186.0037777777777)">35</text>
+      <text x="72.157" y="1145.647" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 1145.646888888889) scale(.995 1.022) translate(-72.157 -1145.646888888889)">40</text>
+      <text x="72.157" y="1105.29" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(72.157 1105.29) scale(.995 1.022) translate(-72.157 -1105.29)">45</text>
+      <text x="367.583" y="1511.922" font-size="25.687" text-anchor="middle" fill="#262626">FF Count</text>
+      <text x="38.667" y="1279.636" font-size="25.687" text-anchor="middle" fill="#262626" transform="rotate(-90 38.666999999999994 1279.636)">Execution Time (μs)</text>
+    </g>
+    <line x1="81.047" y1="1098.03" x2="81.047" y2="1461.242" stroke="#CCCDCC" stroke-width="1.07" />
+    <line x1="81.047" y1="1461.242" x2="654.119" y2="1461.242" stroke="#CCCDCC" stroke-width="1.07" />
+    <g id="panel-g-lsq">
+      <polygon points="287.7696996363636,1206.410119639111 281.9076996363636,1218.134119639111 293.63169963636363,1218.134119639111" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="305.27444436363635,1295.817578421333 299.4124443636363,1307.5415784213333 311.1364443636364,1307.5415784213333" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="357.5802887272728,1340.157530816 351.71828872727275,1351.8815308160001 363.4422887272728,1351.8815308160001" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="394.88206618181823,1366.8967139733331 389.0200661818182,1378.6207139733333 400.74406618181825,1378.6207139733333" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="447.6046901818182,1382.5907009244443 441.7426901818182,1394.3147009244444 453.46669018181825,1394.3147009244444" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="494.4923992727273,1392.1493914853331 488.6303992727273,1403.8733914853333 500.35439927272733,1403.8733914853333" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="548.2569723636364,1397.1404893617778 542.3949723636364,1408.864489361778 554.1189723636363,1408.864489361778" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="593.0607832727273,1393.041520871111 587.1987832727274,1404.7655208711112 598.9227832727273,1404.7655208711112" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polyline points="287.770,1212.272 305.274,1301.680 357.580,1346.020 394.882,1372.759 447.605,1388.453 494.492,1398.011 548.257,1403.002 593.061,1398.904" fill="none" stroke="#C23B22" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-g-lsq-labels">
+        <text x="281.348" y="1203.71" font-size="17.125" text-anchor="start" fill="#C23B22">(2,2)</text>
+        <text x="302.064" y="1293.117" font-size="17.125" text-anchor="start" fill="#C23B22">(4,4)</text>
+        <text x="351.158" y="1337.457" font-size="17.125" text-anchor="start" fill="#C23B22">(6,6)</text>
+        <text x="388.46" y="1364.196" font-size="17.125" text-anchor="start" fill="#C23B22">(8,8)</text>
+        <text x="426.199" y="1377.75" font-size="17.125" text-anchor="start" fill="#C23B22">(10,10)</text>
+        <text x="482.719" y="1387.308" font-size="17.125" text-anchor="start" fill="#C23B22">(12,12)</text>
+        <text x="539.695" y="1392.299" font-size="17.125" text-anchor="start" fill="#C23B22">(14,14)</text>
+        <text x="596.272" y="1388.201" font-size="17.125" text-anchor="start" fill="#C23B22">(16,16)</text>
+      </g>
+    </g>
+    <g id="panel-g-ours">
+      <circle cx="227.128" cy="1121.131" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="245.05" cy="1288.214" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="269.223" cy="1344.867" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="306.108" cy="1374.803" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="322.154" cy="1364.538" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="360.081" cy="1378.552" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="389.464" cy="1387.991" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="419.055" cy="1395.992" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="459.691" cy="1395.163" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <polyline points="227.128,1121.131 245.050,1288.214 269.223,1344.867 306.108,1374.803 322.154,1364.538 360.081,1378.552 389.464,1387.991 419.055,1395.992 459.691,1395.163" fill="none" stroke="#1F77B4" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-g-ours-labels">
+        <text x="211.074" y="1129.694" font-size="17.125" text-anchor="start" fill="#1F77B4">0</text>
+        <text x="228.995" y="1296.776" font-size="17.125" text-anchor="start" fill="#1F77B4">1</text>
+        <text x="253.169" y="1353.429" font-size="17.125" text-anchor="start" fill="#1F77B4">2</text>
+        <text x="290.054" y="1383.365" font-size="17.125" text-anchor="start" fill="#1F77B4">3</text>
+        <text x="316.803" y="1381.663" font-size="17.125" text-anchor="start" fill="#1F77B4">4</text>
+        <text x="344.026" y="1391.395" font-size="17.125" text-anchor="start" fill="#1F77B4">5</text>
+        <text x="373.409" y="1400.834" font-size="17.125" text-anchor="start" fill="#1F77B4">6</text>
+        <text x="405.141" y="1410.976" font-size="17.125" text-anchor="start" fill="#1F77B4">7</text>
+        <text x="445.777" y="1410.147" font-size="17.125" text-anchor="start" fill="#1F77B4">8</text>
+      </g>
+    </g>
+    <g id="panel-g-legend">
+      <rect x="359.291" y="1108.733" width="284.125" height="67.528" rx="4.281" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="0.856" opacity="0.775" />
+      <line x1="367.851" y1="1125.423" x2="410.661" y2="1125.423" stroke="#C23B22" stroke-width="1.498" />
+      <polygon points="389.2610000000001,1120.072 383.9100000000001,1130.7740000000001 394.6120000000001,1130.7740000000001" fill="#C23B22" stroke="#C23B22" stroke-width="1.07" />
+      <text x="428.391" y="1132.773" font-size="21.406" text-anchor="start" fill="#262626">LSQ-Based Approach</text>
+      <line x1="367.851" y1="1155.976" x2="410.661" y2="1155.976" stroke="#1F77B4" stroke-width="1.498" />
+      <circle cx="389.261" cy="1155.976" r="5.351" fill="#1F77B4" stroke="#1F77B4" stroke-width="1.07" />
+      <text x="428.391" y="1163.326" font-size="21.406" text-anchor="start" fill="#262626">Our Approach</text>
+    </g>
+    <text x="108.89 118.95 136.25 146.71 155.01 175.23 193.86 210.33 225.47 245.33 257.22 267.91 286.21 306.67 314.97 336.62 347.31 377.36 393.60 401.90 419.47 433.65 441.75 450.05 468.15 486.25 494.55 518.00 536.30 556.16 576.62" y="1572.42" font-size="33.209" text-anchor="start" fill="#000000" font-family="Nimbus Roman" font-weight="bold" transform="translate(0 1572.02) scale(1 .953) translate(0 -1572.42)">(g) Execution Time vs. FF Count</text>
+  </g>
+  <g id="panel-h">
+    <g id="panel-h-grid" clip-path="url(#panel-h-frame)">
+      <rect x="771.547" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="824.727" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="877.908" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="931.088" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="984.268" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1037.449" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1090.629" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1143.81" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1196.99" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1250.17" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1303.351" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1356.531" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="773.197" y="1459.592" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="1419.235" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="1378.878" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="1338.521" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="1298.164" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="1257.808" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="1217.451" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="1177.094" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="1136.737" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="773.197" y="1096.38" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+    </g>
+    <clipPath id="panel-h-frame">
+      <rect x="773.197" y="1098" width="585.803" height="364.212" />
+    </clipPath>
+    <g id="panel-h-ticks">
+      <text x="826.377" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(826.3773636363636 1485.022) scale(.995 1.022) translate(-826.3773636363636 -1485.022)">250</text>
+      <text x="879.558" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(879.5577272727273 1485.022) scale(.995 1.022) translate(-879.5577272727273 -1485.022)">500</text>
+      <text x="932.738" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(932.7380909090909 1485.022) scale(.995 1.022) translate(-932.7380909090909 -1485.022)">750</text>
+      <text x="985.918" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(985.9184545454546 1485.022) scale(.995 1.022) translate(-985.9184545454546 -1485.022)">1000</text>
+      <text x="1039.099" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1039.0988181818182 1485.022) scale(.995 1.022) translate(-1039.0988181818182 -1485.022)">1250</text>
+      <text x="1092.279" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1092.2791818181818 1485.022) scale(.995 1.022) translate(-1092.2791818181818 -1485.022)">1500</text>
+      <text x="1145.46" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1145.4595454545456 1485.022) scale(.995 1.022) translate(-1145.4595454545456 -1485.022)">1750</text>
+      <text x="1198.64" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1198.639909090909 1485.022) scale(.995 1.022) translate(-1198.639909090909 -1485.022)">2000</text>
+      <text x="1251.82" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1251.8202727272728 1485.022) scale(.995 1.022) translate(-1251.8202727272728 -1485.022)">2250</text>
+      <text x="1305.001" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1305.0006363636364 1485.022) scale(.995 1.022) translate(-1305.0006363636364 -1485.022)">2500</text>
+      <text x="1358.181" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1358.181 1485.022) scale(.995 1.022) translate(-1358.181 -1485.022)">2750</text>
+      <text x="764.307" y="1468.502" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 1468.502) scale(.995 1.022) translate(-764.307 -1468.502)">0</text>
+      <text x="764.307" y="1428.145" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 1428.145111111111) scale(.995 1.022) translate(-764.307 -1428.145111111111)">1</text>
+      <text x="764.307" y="1387.788" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 1387.7882222222222) scale(.995 1.022) translate(-764.307 -1387.7882222222222)">2</text>
+      <text x="764.307" y="1347.431" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 1347.4313333333332) scale(.995 1.022) translate(-764.307 -1347.4313333333332)">3</text>
+      <text x="764.307" y="1307.074" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 1307.0744444444445) scale(.995 1.022) translate(-764.307 -1307.0744444444445)">4</text>
+      <text x="764.307" y="1266.718" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 1266.7175555555555) scale(.995 1.022) translate(-764.307 -1266.7175555555555)">5</text>
+      <text x="764.307" y="1226.361" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 1226.3606666666667) scale(.995 1.022) translate(-764.307 -1226.3606666666667)">6</text>
+      <text x="764.307" y="1186.004" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 1186.0037777777777) scale(.995 1.022) translate(-764.307 -1186.0037777777777)">7</text>
+      <text x="764.307" y="1145.647" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 1145.646888888889) scale(.995 1.022) translate(-764.307 -1145.646888888889)">8</text>
+      <text x="764.307" y="1105.29" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(764.307 1105.29) scale(.995 1.022) translate(-764.307 -1105.29)">9</text>
+      <text x="1065.689" y="1511.922" font-size="25.687" text-anchor="middle" fill="#262626">FF Count</text>
+      <text x="742.727" y="1279.636" font-size="25.687" text-anchor="middle" fill="#262626" transform="rotate(-90 742.727 1279.636)">Cycles (k)</text>
+    </g>
+    <line x1="773.197" y1="1098.03" x2="773.197" y2="1461.242" stroke="#CCCDCC" stroke-width="1.07" />
+    <line x1="773.197" y1="1461.242" x2="1358.181" y2="1461.242" stroke="#CCCDCC" stroke-width="1.07" />
+    <g id="panel-h-lsq">
+      <polygon points="984.2166829090909,1111.4989497777776 978.3546829090909,1123.2229497777778 990.0786829090908,1123.2229497777778" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1002.0852850909091,1323.2919026666666 996.2232850909091,1335.0159026666668 1007.9472850909091,1335.0159026666668" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1055.4783701818183,1366.4737737777778 1049.6163701818182,1378.197773777778 1061.3403701818183,1378.197773777778" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1093.5555105454546,1388.3472075555555 1087.6935105454545,1400.0712075555557 1099.4175105454547,1400.0712075555557" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1147.3740385454546,1401.0596275555554 1141.5120385454545,1412.7836275555555 1153.2360385454547,1412.7836275555555" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1195.2363658181819,1409.4942173333332 1189.3743658181818,1421.2182173333333 1201.098365818182,1421.2182173333333" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1250.1185010909091,1412.6824115555555 1244.256501090909,1424.4064115555557 1255.9805010909092,1424.4064115555557" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1295.8536138181819,1412.6824115555555 1289.9916138181818,1424.4064115555557 1301.715613818182,1424.4064115555557" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polyline points="984.217,1117.361 1002.085,1329.154 1055.478,1372.336 1093.556,1394.209 1147.374,1406.922 1195.236,1415.356 1250.119,1418.544 1295.854,1418.544" fill="none" stroke="#C23B22" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-h-lsq-labels">
+        <text x="977.795" y="1108.799" font-size="17.125" text-anchor="start" fill="#C23B22">(2,2)</text>
+        <text x="1002.085" y="1320.592" font-size="17.125" text-anchor="start" fill="#C23B22">(4,4)</text>
+        <text x="1049.057" y="1363.773" font-size="17.125" text-anchor="start" fill="#C23B22">(6,6)</text>
+        <text x="1087.134" y="1385.647" font-size="17.125" text-anchor="start" fill="#C23B22">(8,8)</text>
+        <text x="1125.968" y="1396.219" font-size="17.125" text-anchor="start" fill="#C23B22">(10,10)</text>
+        <text x="1183.463" y="1404.653" font-size="17.125" text-anchor="start" fill="#C23B22">(12,12)</text>
+        <text x="1241.556" y="1407.841" font-size="17.125" text-anchor="start" fill="#C23B22">(14,14)</text>
+        <text x="1299.065" y="1407.841" font-size="17.125" text-anchor="start" fill="#C23B22">(16,16)</text>
+      </g>
+    </g>
+    <g id="panel-h-ours">
+      <circle cx="922.315" cy="1137.943" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="940.609" cy="1298.927" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="965.284" cy="1352.48" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1002.936" cy="1379.075" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1019.316" cy="1395.097" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1058.031" cy="1405.671" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1088.025" cy="1413.177" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1118.231" cy="1418.706" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1159.712" cy="1418.665" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <polyline points="922.315,1137.943 940.609,1298.927 965.284,1352.480 1002.936,1379.075 1019.316,1395.097 1058.031,1405.671 1088.025,1413.177 1118.231,1418.706 1159.712,1418.665" fill="none" stroke="#1F77B4" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-h-ours-labels">
+        <text x="906.26" y="1146.505" font-size="17.125" text-anchor="start" fill="#1F77B4">0</text>
+        <text x="924.554" y="1307.489" font-size="17.125" text-anchor="start" fill="#1F77B4">1</text>
+        <text x="949.23" y="1361.043" font-size="17.125" text-anchor="start" fill="#1F77B4">2</text>
+        <text x="986.882" y="1387.638" font-size="17.125" text-anchor="start" fill="#1F77B4">3</text>
+        <text x="1013.964" y="1412.222" font-size="17.125" text-anchor="start" fill="#1F77B4">4</text>
+        <text x="1041.977" y="1418.514" font-size="17.125" text-anchor="start" fill="#1F77B4">5</text>
+        <text x="1071.97" y="1426.021" font-size="17.125" text-anchor="start" fill="#1F77B4">6</text>
+        <text x="1104.317" y="1433.69" font-size="17.125" text-anchor="start" fill="#1F77B4">7</text>
+        <text x="1145.798" y="1433.65" font-size="17.125" text-anchor="start" fill="#1F77B4">8</text>
+      </g>
+    </g>
+    <g id="panel-h-legend">
+      <rect x="1063.353" y="1108.733" width="284.125" height="67.528" rx="4.281" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="0.856" opacity="0.775" />
+      <line x1="1071.913" y1="1125.423" x2="1114.723" y2="1125.423" stroke="#C23B22" stroke-width="1.498" />
+      <polygon points="1093.323,1120.072 1087.972,1130.7740000000001 1098.6740000000002,1130.7740000000001" fill="#C23B22" stroke="#C23B22" stroke-width="1.07" />
+      <text x="1132.453" y="1132.773" font-size="21.406" text-anchor="start" fill="#262626">LSQ-Based Approach</text>
+      <line x1="1071.913" y1="1155.976" x2="1114.723" y2="1155.976" stroke="#1F77B4" stroke-width="1.498" />
+      <circle cx="1093.323" cy="1155.976" r="5.351" fill="#1F77B4" stroke="#1F77B4" stroke-width="1.07" />
+      <text x="1132.453" y="1163.326" font-size="21.406" text-anchor="start" fill="#262626">Our Approach</text>
+    </g>
+    <text x="832.94 843.80 864.36 874.82 883.12 906.57 917.36 935.89 951.03 971.39 979.69 1003.14 1021.40 1036.54 1047.33 1063.57 1077.75 1086.05 1103.62 1117.80 1125.90 1134.20 1152.30 1170.40 1178.70 1202.15 1220.45 1240.31 1260.77" y="1572.42" font-size="33.209" text-anchor="start" fill="#000000" font-family="Nimbus Roman" font-weight="bold" transform="translate(0 1572.02) scale(1 .953) translate(0 -1572.42)">(h) Clock Cycles vs. FF Count</text>
+  </g>
+  <g id="panel-i">
+    <g id="panel-i-grid" clip-path="url(#panel-i-frame)">
+      <rect x="1475.61" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1528.79" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1581.971" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1635.151" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1688.331" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1741.512" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1794.692" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1847.873" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1901.053" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1954.233" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="2007.414" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="2060.594" y="1098.03" width="3.3" height="363.212" fill="url(#grid-vertical)" />
+      <rect x="1477.26" y="1459.592" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="1419.235" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="1378.878" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="1338.521" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="1298.164" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="1257.808" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="1217.451" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="1177.094" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="1136.737" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+      <rect x="1477.26" y="1096.38" width="584.984" height="3.3" fill="url(#grid-horizontal)" />
+    </g>
+    <clipPath id="panel-i-frame">
+      <rect x="1477.26" y="1098" width="585.74" height="364.212" />
+    </clipPath>
+    <g id="panel-i-ticks">
+      <text x="1530.44" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1530.4403636363636 1485.022) scale(.995 1.022) translate(-1530.4403636363636 -1485.022)">250</text>
+      <text x="1583.621" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1583.6207272727272 1485.022) scale(.995 1.022) translate(-1583.6207272727272 -1485.022)">500</text>
+      <text x="1636.801" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1636.8010909090908 1485.022) scale(.995 1.022) translate(-1636.8010909090908 -1485.022)">750</text>
+      <text x="1689.981" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1689.9814545454547 1485.022) scale(.995 1.022) translate(-1689.9814545454547 -1485.022)">1000</text>
+      <text x="1743.162" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1743.1618181818183 1485.022) scale(.995 1.022) translate(-1743.1618181818183 -1485.022)">1250</text>
+      <text x="1796.342" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1796.3421818181819 1485.022) scale(.995 1.022) translate(-1796.3421818181819 -1485.022)">1500</text>
+      <text x="1849.523" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1849.5225454545455 1485.022) scale(.995 1.022) translate(-1849.5225454545455 -1485.022)">1750</text>
+      <text x="1902.703" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1902.702909090909 1485.022) scale(.995 1.022) translate(-1902.702909090909 -1485.022)">2000</text>
+      <text x="1955.883" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(1955.8832727272727 1485.022) scale(.995 1.022) translate(-1955.8832727272727 -1485.022)">2250</text>
+      <text x="2009.064" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(2009.0636363636363 1485.022) scale(.995 1.022) translate(-2009.0636363636363 -1485.022)">2500</text>
+      <text x="2062.244" y="1485.022" font-size="21.406" text-anchor="middle" fill="#262626" transform="translate(2062.244 1485.022) scale(.995 1.022) translate(-2062.244 -1485.022)">2750</text>
+      <text x="1468.37" y="1468.502" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 1468.502) scale(.995 1.022) translate(-1468.37 -1468.502)">0</text>
+      <text x="1468.37" y="1428.145" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 1428.145111111111) scale(.995 1.022) translate(-1468.37 -1428.145111111111)">1</text>
+      <text x="1468.37" y="1387.788" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 1387.7882222222222) scale(.995 1.022) translate(-1468.37 -1387.7882222222222)">2</text>
+      <text x="1468.37" y="1347.431" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 1347.4313333333332) scale(.995 1.022) translate(-1468.37 -1347.4313333333332)">3</text>
+      <text x="1468.37" y="1307.074" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 1307.0744444444445) scale(.995 1.022) translate(-1468.37 -1307.0744444444445)">4</text>
+      <text x="1468.37" y="1266.718" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 1266.7175555555555) scale(.995 1.022) translate(-1468.37 -1266.7175555555555)">5</text>
+      <text x="1468.37" y="1226.361" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 1226.3606666666667) scale(.995 1.022) translate(-1468.37 -1226.3606666666667)">6</text>
+      <text x="1468.37" y="1186.004" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 1186.0037777777777) scale(.995 1.022) translate(-1468.37 -1186.0037777777777)">7</text>
+      <text x="1468.37" y="1145.647" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 1145.646888888889) scale(.995 1.022) translate(-1468.37 -1145.646888888889)">8</text>
+      <text x="1468.37" y="1105.29" font-size="21.406" text-anchor="end" fill="#262626" transform="translate(1468.37 1105.29) scale(.995 1.022) translate(-1468.37 -1105.29)">9</text>
+      <text x="1769.752" y="1511.922" font-size="25.687" text-anchor="middle" fill="#262626">FF Count</text>
+      <text x="1446.79" y="1279.636" font-size="25.687" text-anchor="middle" fill="#262626" transform="rotate(-90 1446.79 1279.636)">Critical Path (ns)</text>
+    </g>
+    <line x1="1477.26" y1="1098.03" x2="1477.26" y2="1461.242" stroke="#CCCDCC" stroke-width="1.07" />
+    <line x1="1477.26" y1="1461.242" x2="2062.244" y2="1461.242" stroke="#CCCDCC" stroke-width="1.07" />
+    <g id="panel-i-lsq">
+      <polygon points="1688.279682909091,1309.2880622222222 1682.417682909091,1321.0120622222223 1694.141682909091,1321.0120622222223" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1706.148285090909,1211.624391111111 1700.286285090909,1223.3483911111111 1712.010285090909,1223.3483911111111" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1759.5413701818181,1193.86736 1753.679370181818,1205.5913600000001 1765.4033701818182,1205.5913600000001" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1797.6185105454547,1189.0245333333332 1791.7565105454546,1200.7485333333334 1803.4805105454548,1200.7485333333334" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1851.4370385454545,1184.9888444444443 1845.5750385454544,1196.7128444444445 1857.2990385454546,1196.7128444444445" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1899.2993658181817,1177.3210355555555 1893.4373658181817,1189.0450355555556 1905.1613658181818,1189.0450355555556" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1954.181501090909,1180.1460177777776 1948.319501090909,1191.8700177777778 1960.043501090909,1191.8700177777778" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polygon points="1999.9166138181818,1160.774711111111 1994.0546138181817,1172.498711111111 2005.7786138181818,1172.498711111111" fill="#C23B22" stroke="#FFFFFF" stroke-width="0.938" />
+      <polyline points="1688.280,1315.150 1706.148,1217.486 1759.541,1199.729 1797.619,1194.887 1851.437,1190.851 1899.299,1183.183 1954.182,1186.008 1999.917,1166.637" fill="none" stroke="#C23B22" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-i-lsq-labels">
+        <text x="1696.842" y="1320.502" font-size="17.125" text-anchor="start" fill="#C23B22">(2,2)</text>
+        <text x="1706.148" y="1236.752" font-size="17.125" text-anchor="start" fill="#C23B22">(4,4)</text>
+        <text x="1742.417" y="1220.065" font-size="17.125" text-anchor="start" fill="#C23B22">(6,6)</text>
+        <text x="1784.775" y="1214.152" font-size="17.125" text-anchor="start" fill="#C23B22">(8,8)</text>
+        <text x="1823.609" y="1210.116" font-size="17.125" text-anchor="start" fill="#C23B22">(10,10)</text>
+        <text x="1881.104" y="1202.448" font-size="17.125" text-anchor="start" fill="#C23B22">(12,12)</text>
+        <text x="1940.268" y="1205.273" font-size="17.125" text-anchor="start" fill="#C23B22">(14,14)</text>
+        <text x="1987.073" y="1185.902" font-size="17.125" text-anchor="start" fill="#C23B22">(16,16)</text>
+      </g>
+    </g>
+    <g id="panel-i-ours">
+      <circle cx="1626.378" cy="1248.965" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1644.672" cy="1246.14" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1669.347" cy="1245.333" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1706.999" cy="1248.965" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1723.379" cy="1166.233" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1762.094" cy="1160.987" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1792.088" cy="1153.723" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1822.294" cy="1151.705" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <circle cx="1863.775" cy="1148.073" r="5.351" fill="#1F77B4" stroke="#FFFFFF" stroke-width="0.856" />
+      <polyline points="1626.378,1248.965 1644.672,1246.140 1669.347,1245.333 1706.999,1248.965 1723.379,1166.233 1762.094,1160.987 1792.088,1153.723 1822.294,1151.705 1863.775,1148.073" fill="none" stroke="#1F77B4" stroke-width="1.498" stroke-linejoin="round" />
+      <g id="panel-i-ours-labels">
+        <text x="1621.026" y="1239.332" font-size="17.125" text-anchor="start" fill="#1F77B4">0</text>
+        <text x="1639.32" y="1236.507" font-size="17.125" text-anchor="start" fill="#1F77B4">1</text>
+        <text x="1663.996" y="1235.7" font-size="17.125" text-anchor="start" fill="#1F77B4">2</text>
+        <text x="1694.156" y="1239.332" font-size="17.125" text-anchor="start" fill="#1F77B4">3</text>
+        <text x="1718.027" y="1156.6" font-size="17.125" text-anchor="start" fill="#1F77B4">4</text>
+        <text x="1756.743" y="1151.354" font-size="17.125" text-anchor="start" fill="#1F77B4">5</text>
+        <text x="1786.736" y="1144.09" font-size="17.125" text-anchor="start" fill="#1F77B4">6</text>
+        <text x="1816.943" y="1142.072" font-size="17.125" text-anchor="start" fill="#1F77B4">7</text>
+        <text x="1858.423" y="1138.44" font-size="17.125" text-anchor="start" fill="#1F77B4">8</text>
+      </g>
+    </g>
+    <g id="panel-i-legend">
+      <rect x="1767.416" y="1383.011" width="284.125" height="67.528" rx="4.281" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="0.856" opacity="0.775" />
+      <line x1="1775.976" y1="1399.701" x2="1818.786" y2="1399.701" stroke="#C23B22" stroke-width="1.498" />
+      <polygon points="1797.3860000000002,1394.35 1792.035,1405.0520000000001 1802.7370000000003,1405.0520000000001" fill="#C23B22" stroke="#C23B22" stroke-width="1.07" />
+      <text x="1836.516" y="1407.051" font-size="21.406" text-anchor="start" fill="#262626">LSQ-Based Approach</text>
+      <line x1="1775.976" y1="1430.254" x2="1818.786" y2="1430.254" stroke="#1F77B4" stroke-width="1.498" />
+      <circle cx="1797.386" cy="1430.254" r="5.351" fill="#1F77B4" stroke="#1F77B4" stroke-width="1.07" />
+      <text x="1836.516" y="1437.604" font-size="21.406" text-anchor="start" fill="#262626">Our Approach</text>
+    </g>
+    <text x="1617.57 1628.03 1638.72 1649.18 1657.48 1680.93 1701.32 1709.62 1727.19 1741.37 1749.47 1757.77 1775.87 1793.97 1802.27 1825.72 1844.02 1863.88 1884.34" y="1572.42" font-size="33.209" text-anchor="start" fill="#000000" font-family="Nimbus Roman" font-weight="bold" transform="translate(0 1572.02) scale(1 .953) translate(0 -1572.42)">(i) CP vs. FF Count</text>
+  </g>
+</svg>

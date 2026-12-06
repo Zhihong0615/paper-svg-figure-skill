@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="951" height="677" viewBox="0 0 951 677" font-family="DejaVu Sans">
+  <rect width="951" height="677" fill="#ffffff" />
+  <defs>
+    <filter id="publication-softening" x="-2%" y="-2%" width="104%" height="104%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.72" />
+    </filter>
+  </defs>
+  <g id="benchmark-figure" filter="url(#publication-softening)">
+    <g id="preference-regions">
+      <rect x="129.2" y="52.4" width="799.2" height="543.9" fill="#fee4e4" />
+      <polygon points="129.200,596.300 338.616,596.300 338.616,570.523 414.320,485.211 483.804,420.028 517.421,402.693 434.040,331.510 444.099,264.602 444.099,52.400 129.200,52.400" fill="#deecfe" />
+    </g>
+    <g id="grid">
+      <line x1="134.4" y1="52.4" x2="134.4" y2="596.3" stroke="#000000" stroke-width="1.45" stroke-opacity="0.09" />
+      <line x1="266.75" y1="52.4" x2="266.75" y2="596.3" stroke="#000000" stroke-width="1.45" stroke-opacity="0.09" />
+      <line x1="399.1" y1="52.4" x2="399.1" y2="596.3" stroke="#000000" stroke-width="1.45" stroke-opacity="0.09" />
+      <line x1="531.4499999999999" y1="52.4" x2="531.4499999999999" y2="596.3" stroke="#000000" stroke-width="1.45" stroke-opacity="0.09" />
+      <line x1="663.8" y1="52.4" x2="663.8" y2="596.3" stroke="#000000" stroke-width="1.45" stroke-opacity="0.09" />
+      <line x1="796.15" y1="52.4" x2="796.15" y2="596.3" stroke="#000000" stroke-width="1.45" stroke-opacity="0.09" />
+      <line x1="129.2" y1="62" x2="928.4" y2="62" stroke="#000000" stroke-width="1.3" stroke-opacity="0.09" />
+    </g>
+    <g id="layer-64x64">
+      <polyline points="165.502,77.836 191.046,245.830 239.751,388.090 313.999,411.234 338.616,570.523" fill="none" stroke="#ff7f0e" stroke-width="3.85" stroke-linejoin="round" />
+      <polygon points="165.502,85.436 173.102,70.236 157.902,70.236" fill="#ff7f0e" />
+      <polygon points="180.299,245.830 191.046,235.084 201.792,245.830 191.046,256.577" fill="#ff7f0e" />
+      <polygon points="239.751,380.490 247.351,395.690 232.151,395.690" fill="#ff7f0e" />
+      <rect x="306.39895" y="403.6337373413392" width="15.2" height="15.2" fill="#ff7f0e" />
+      <circle cx="338.61605" cy="570.5234738506608" r="7.6" fill="#ff7f0e" />
+    </g>
+    <g id="layer-64x96">
+      <polyline points="180.061,77.836 219.633,245.830 292.955,365.796 402.144,411.234 429.408,570.523" fill="none" stroke="#bcbd22" stroke-width="3.85" stroke-linejoin="round" />
+      <polygon points="180.061,85.436 187.661,70.236 172.461,70.236" fill="#bcbd22" />
+      <polygon points="208.887,245.830 219.633,235.084 230.380,245.830 219.633,256.577" fill="#bcbd22" />
+      <polygon points="292.955,358.196 300.555,373.396 285.355,373.396" fill="#bcbd22" />
+      <rect x="394.54404999999997" y="403.6337373413392" width="15.2" height="15.2" fill="#bcbd22" />
+      <circle cx="429.40815" cy="570.5234738506608" r="7.6" fill="#bcbd22" />
+    </g>
+    <g id="layer-64x128">
+      <polyline points="192.899,77.836 246.368,245.830 326.440,345.061 483.407,411.234 509.083,570.523" fill="none" stroke="#8c564b" stroke-width="3.85" stroke-linejoin="round" />
+      <polygon points="192.899,85.436 200.499,70.236 185.299,70.236" fill="#8c564b" />
+      <polygon points="235.622,245.830 246.368,235.084 257.115,245.830 246.368,256.577" fill="#8c564b" />
+      <polygon points="326.440,337.461 334.040,352.661 318.840,352.661" fill="#8c564b" />
+      <rect x="475.80695000000003" y="403.6337373413392" width="15.2" height="15.2" fill="#8c564b" />
+      <circle cx="509.08285" cy="570.5234738506608" r="7.6" fill="#8c564b" />
+    </g>
+    <g id="layer-96x96">
+      <polyline points="200.972,77.836 256.030,218.469 371.306,345.061 540.317,411.234 572.743,570.523" fill="none" stroke="#9467bd" stroke-width="3.85" stroke-linejoin="round" />
+      <polygon points="200.972,85.436 208.572,70.236 193.372,70.236" fill="#9467bd" />
+      <polygon points="245.283,218.469 256.030,207.723 266.776,218.469 256.030,229.216" fill="#9467bd" />
+      <polygon points="371.306,337.461 378.906,352.661 363.706,352.661" fill="#9467bd" />
+      <rect x="532.71745" y="403.6337373413392" width="15.2" height="15.2" fill="#9467bd" />
+      <circle cx="572.7432" cy="570.5234738506608" r="7.6" fill="#9467bd" />
+    </g>
+    <g id="layer-96x128">
+      <polyline points="220.692,77.836 296.661,205.200 448.334,344.676 663.138,411.234 690.402,570.523" fill="none" stroke="#2ca02c" stroke-width="3.85" stroke-linejoin="round" />
+      <polygon points="220.692,85.436 228.292,70.236 213.092,70.236" fill="#2ca02c" />
+      <polygon points="285.915,205.200 296.661,194.454 307.408,205.200 296.661,215.946" fill="#2ca02c" />
+      <polygon points="448.334,337.076 455.934,352.276 440.734,352.276" fill="#2ca02c" />
+      <rect x="655.53825" y="403.6337373413392" width="15.2" height="15.2" fill="#2ca02c" />
+      <circle cx="690.40235" cy="570.5234738506608" r="7.6" fill="#2ca02c" />
+    </g>
+    <g id="layer-128x128">
+      <polyline points="248.221,77.836 346.822,205.200 544.420,325.681 891.971,411.234 880.986,570.523" fill="none" stroke="#d62728" stroke-width="3.85" stroke-linejoin="round" />
+      <polygon points="248.221,85.436 255.821,70.236 240.621,70.236" fill="#d62728" />
+      <polygon points="336.075,205.200 346.822,194.454 357.568,205.200 346.822,215.946" fill="#d62728" />
+      <polygon points="544.420,318.081 552.020,333.281 536.820,333.281" fill="#d62728" />
+      <rect x="884.3714" y="403.6337373413392" width="15.2" height="15.2" fill="#d62728" />
+      <circle cx="880.9863499999999" cy="570.5234738506608" r="7.6" fill="#d62728" />
+    </g>
+    <g id="lare-crossovers">
+      <polyline points="338.616,570.523 414.320,485.211 483.804,420.028 517.421,402.693 434.040,331.510 444.099,264.602" fill="none" stroke="black" stroke-width="2.75" stroke-dasharray="10 5" />
+      <line x1="333.31604999999996" y1="575.8234738506608" x2="343.91605" y2="565.2234738506609" stroke="#000000" stroke-width="2.15" />
+      <line x1="333.31604999999996" y1="565.2234738506609" x2="343.91605" y2="575.8234738506608" stroke="#000000" stroke-width="2.15" />
+      <line x1="409.02025" y1="490.5113552650853" x2="419.62025" y2="479.91135526508526" stroke="#000000" stroke-width="2.15" />
+      <line x1="409.02025" y1="479.91135526508526" x2="419.62025" y2="490.5113552650853" stroke="#000000" stroke-width="2.15" />
+      <line x1="478.50399999999996" y1="425.3282862931447" x2="489.104" y2="414.72828629314466" stroke="#000000" stroke-width="2.15" />
+      <line x1="478.50399999999996" y1="414.72828629314466" x2="489.104" y2="425.3282862931447" stroke="#000000" stroke-width="2.15" />
+      <line x1="512.1209" y1="407.9925069388452" x2="522.7208999999999" y2="397.3925069388452" stroke="#000000" stroke-width="2.15" />
+      <line x1="512.1209" y1="397.3925069388452" x2="522.7208999999999" y2="407.9925069388452" stroke="#000000" stroke-width="2.15" />
+      <line x1="428.74039999999997" y1="336.8101905368639" x2="439.3404" y2="326.2101905368639" stroke="#000000" stroke-width="2.15" />
+      <line x1="428.74039999999997" y1="326.2101905368639" x2="439.3404" y2="336.8101905368639" stroke="#000000" stroke-width="2.15" />
+      <line x1="438.7989999999999" y1="269.90202578054476" x2="449.39899999999994" y2="259.30202578054474" stroke="#000000" stroke-width="2.15" />
+      <line x1="438.7989999999999" y1="259.30202578054474" x2="449.39899999999994" y2="269.90202578054476" stroke="#000000" stroke-width="2.15" />
+    </g>
+    <g id="axes">
+      <rect x="129.2" y="52.4" width="799.2" height="543.9" fill="none" stroke="black" stroke-width="1.65" />
+      <line x1="134.4" y1="596.3" x2="134.4" y2="602.9" stroke="black" stroke-width="1.3" />
+      <text x="134.4" y="624" font-size="20.8" text-anchor="middle">0</text>
+      <line x1="266.75" y1="596.3" x2="266.75" y2="602.9" stroke="black" stroke-width="1.3" />
+      <text x="266.75" y="624" font-size="20.8" text-anchor="middle">10</text>
+      <line x1="399.1" y1="596.3" x2="399.1" y2="602.9" stroke="black" stroke-width="1.3" />
+      <text x="399.1" y="624" font-size="20.8" text-anchor="middle">20</text>
+      <line x1="531.4499999999999" y1="596.3" x2="531.4499999999999" y2="602.9" stroke="black" stroke-width="1.3" />
+      <text x="531.4499999999999" y="624" font-size="20.8" text-anchor="middle">30</text>
+      <line x1="663.8" y1="596.3" x2="663.8" y2="602.9" stroke="black" stroke-width="1.3" />
+      <text x="663.8" y="624" font-size="20.8" text-anchor="middle">40</text>
+      <line x1="796.15" y1="596.3" x2="796.15" y2="602.9" stroke="black" stroke-width="1.3" />
+      <text x="796.15" y="624" font-size="20.8" text-anchor="middle">50</text>
+      <line x1="124.79999999999998" y1="539.2788129323325" x2="129.2" y2="539.2788129323325" stroke="black" stroke-width="1" />
+      <text x="117.4" y="546.2788129323325" font-size="18.45" text-anchor="end">2 × 10<tspan dy="-7.5" font-size="13.2">2</tspan>
+      </text>
+      <line x1="124.79999999999998" y1="419.0381351228564" x2="129.2" y2="419.0381351228564" stroke="black" stroke-width="1" />
+      <text x="117.4" y="426.0381351228564" font-size="18.45" text-anchor="end">3 × 10<tspan dy="-7.5" font-size="13.2">2</tspan>
+      </text>
+      <line x1="124.79999999999998" y1="333.72601653728066" x2="129.2" y2="333.72601653728066" stroke="black" stroke-width="1" />
+      <text x="117.4" y="340.72601653728066" font-size="18.45" text-anchor="end">4 × 10<tspan dy="-7.5" font-size="13.2">2</tspan>
+      </text>
+      <line x1="124.79999999999998" y1="267.5527963950518" x2="129.2" y2="267.5527963950518" stroke="black" stroke-width="1" />
+      <line x1="124.79999999999998" y1="213.48533872780456" x2="129.2" y2="213.48533872780456" stroke="black" stroke-width="1" />
+      <text x="117.4" y="220.48533872780456" font-size="18.45" text-anchor="end">6 × 10<tspan dy="-7.5" font-size="13.2">2</tspan>
+      </text>
+      <line x1="124.79999999999998" y1="167.77195462503113" x2="129.2" y2="167.77195462503113" stroke="black" stroke-width="1" />
+      <line x1="124.79999999999998" y1="128.1732201422289" x2="129.2" y2="128.1732201422289" stroke="black" stroke-width="1" />
+      <line x1="124.79999999999998" y1="93.24466091832838" x2="129.2" y2="93.24466091832838" stroke="black" stroke-width="1" />
+      <line x1="122.19999999999999" y1="62.0" x2="129.2" y2="62.0" stroke="black" stroke-width="1" />
+      <text x="115.2" y="70.3" font-size="20.8" text-anchor="end">10<tspan dy="-7.5" font-size="14.5">3</tspan>
+      </text>
+      <text x="528.8" y="40.7" font-size="26.35" text-anchor="middle">Micro-benchmarking on Performance and Resource Usage</text>
+      <text x="527.6999999999999" y="652.55" font-size="22.5" text-anchor="middle">Critical PL Resource Usage (%)</text>
+      <text x="0" y="0" font-size="22.5" text-anchor="middle" transform="translate(36.8 325.4) rotate(-90)">Interval (ns)</text>
+    </g>
+    <g id="legend-preference">
+      <rect x="433.4" y="61.9" width="190.7" height="119.2" rx="3.8" fill="white" fill-opacity="0.8" stroke="#d5d5d5" stroke-width="1.8" />
+      <text x="528.2" y="84.05" font-size="18.75" text-anchor="middle">Preference</text>
+      <rect x="439.2" y="99.25" width="38.2" height="14" fill="#dbeafe" />
+      <text x="492.5" y="112.5" font-size="18.75" text-anchor="start">AIE preferred</text>
+      <rect x="439.2" y="127.69999999999999" width="38.2" height="14" fill="#fee2e2" />
+      <text x="492.5" y="140.95" font-size="18.75" text-anchor="start">PL preferred</text>
+      <line x1="439.2" y1="163.15" x2="479.7" y2="163.15" stroke="black" stroke-width="2.7" stroke-dasharray="10 5" />
+      <line x1="451.75" y1="170.85" x2="467.15" y2="155.45000000000002" stroke="#000000" stroke-width="2.15" />
+      <line x1="451.75" y1="155.45000000000002" x2="467.15" y2="170.85" stroke="#000000" stroke-width="2.15" />
+      <text x="492.5" y="169.4" font-size="18.75" text-anchor="start">LARE</text>
+    </g>
+    <g id="legend-reuse-factor">
+      <rect x="629.5" y="61.9" width="133.6" height="175.8" rx="3.8" fill="white" fill-opacity="0.8" stroke="#d5d5d5" stroke-width="1.8" />
+      <text x="695.75" y="84.05" font-size="18.75" text-anchor="middle">Reuse factor</text>
+      <line x1="641.5" y1="106.25" x2="682.0" y2="106.25" stroke="#1f77b4" stroke-width="2.8" />
+      <circle cx="661.75" cy="106.25" r="8.4" fill="#1f77b4" />
+      <text x="694.8" y="112.5" font-size="18.75" text-anchor="start">rf=1</text>
+      <line x1="641.5" y1="134.7" x2="682.0" y2="134.7" stroke="#1f77b4" stroke-width="2.8" />
+      <rect x="653.35" y="126.29999999999998" width="16.8" height="16.8" fill="#1f77b4" />
+      <text x="694.8" y="140.95" font-size="18.75" text-anchor="start">rf=4</text>
+      <line x1="641.5" y1="163.15" x2="682.0" y2="163.15" stroke="#1f77b4" stroke-width="2.8" />
+      <polygon points="661.750,154.750 670.150,171.550 653.350,171.550" fill="#1f77b4" />
+      <text x="694.8" y="169.4" font-size="18.75" text-anchor="start">rf=8</text>
+      <line x1="641.5" y1="191.6" x2="682.0" y2="191.6" stroke="#1f77b4" stroke-width="2.8" />
+      <polygon points="649.872,191.600 661.750,179.722 673.628,191.600 661.750,203.478" fill="#1f77b4" />
+      <text x="694.8" y="197.85" font-size="18.75" text-anchor="start">rf=16</text>
+      <line x1="641.5" y1="220.05" x2="682.0" y2="220.05" stroke="#1f77b4" stroke-width="2.8" />
+      <polygon points="661.750,228.450 670.150,211.650 653.350,211.650" fill="#1f77b4" />
+      <text x="694.8" y="226.3" font-size="18.75" text-anchor="start">rf=32</text>
+    </g>
+    <g id="legend-shape">
+      <rect x="768.9" y="61.9" width="149.9" height="204.3" rx="3.8" fill="white" fill-opacity="0.8" stroke="#d5d5d5" stroke-width="1.8" />
+      <text x="843.3000000000001" y="84.05" font-size="18.75" text-anchor="middle">Shape</text>
+      <line x1="774.6999999999999" y1="106.25" x2="815.1999999999999" y2="106.25" stroke="#ff7f0e" stroke-width="3.85" />
+      <text x="827.9999999999999" y="112.5" font-size="18.75" text-anchor="start">64x64</text>
+      <line x1="774.6999999999999" y1="134.7" x2="815.1999999999999" y2="134.7" stroke="#bcbd22" stroke-width="3.85" />
+      <text x="827.9999999999999" y="140.95" font-size="18.75" text-anchor="start">64x96</text>
+      <line x1="774.6999999999999" y1="163.15" x2="815.1999999999999" y2="163.15" stroke="#8c564b" stroke-width="3.85" />
+      <text x="827.9999999999999" y="169.4" font-size="18.75" text-anchor="start">64x128</text>
+      <line x1="774.6999999999999" y1="191.6" x2="815.1999999999999" y2="191.6" stroke="#9467bd" stroke-width="3.85" />
+      <text x="827.9999999999999" y="197.85" font-size="18.75" text-anchor="start">96x96</text>
+      <line x1="774.6999999999999" y1="220.05" x2="815.1999999999999" y2="220.05" stroke="#2ca02c" stroke-width="3.85" />
+      <text x="827.9999999999999" y="226.3" font-size="18.75" text-anchor="start">96x128</text>
+      <line x1="774.6999999999999" y1="248.5" x2="815.1999999999999" y2="248.5" stroke="#d62728" stroke-width="3.85" />
+      <text x="827.9999999999999" y="254.75" font-size="18.75" text-anchor="start">128x128</text>
+    </g>
+  </g>
+</svg>

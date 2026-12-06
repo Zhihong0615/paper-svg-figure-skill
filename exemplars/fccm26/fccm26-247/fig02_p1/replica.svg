@@ -1,0 +1,483 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1083" height="854" viewBox="0 0 1083 854" font-family="Liberation Sans" stroke-linejoin="round">
+  <title>FPnew FMA SIMD slice and TransDot microarchitecture</title>
+  <rect width="1083" height="854" fill="#ffffff" />
+  <g id="fpnew">
+    <text x="138.55" y="35" font-size="19.5" text-anchor="middle" font-weight="normal">A</text>
+    <line x1="138.55" y1="40" x2="138.55" y2="68.7" stroke="#000000" stroke-width="2.6" />
+    <polygon points="132.25,67.7 144.85000000000002,67.7 138.55,85" fill="#000000" />
+    <line x1="134.25" y1="51.7" x2="142.85000000000002" y2="60.3" stroke="#000000" stroke-width="1.3" />
+    <text x="121.05000000000001" y="58.7" font-size="15.6" text-anchor="middle" font-weight="normal">32</text>
+    <text x="201.3" y="35" font-size="19.5" text-anchor="middle" font-weight="normal">B</text>
+    <line x1="201.3" y1="40" x2="201.3" y2="68.7" stroke="#000000" stroke-width="2.6" />
+    <polygon points="195.0,67.7 207.60000000000002,67.7 201.3,85" fill="#000000" />
+    <line x1="197.0" y1="51.7" x2="205.60000000000002" y2="60.3" stroke="#000000" stroke-width="1.3" />
+    <text x="183.8" y="58.7" font-size="15.6" text-anchor="middle" font-weight="normal">32</text>
+    <text x="264.96" y="35" font-size="19.5" text-anchor="middle" font-weight="normal">C</text>
+    <line x1="264.96" y1="40" x2="264.96" y2="68.7" stroke="#000000" stroke-width="2.6" />
+    <polygon points="258.65999999999997,67.7 271.26,67.7 264.96,85" fill="#000000" />
+    <line x1="260.65999999999997" y1="51.7" x2="269.26" y2="60.3" stroke="#000000" stroke-width="1.3" />
+    <text x="247.45999999999998" y="58.7" font-size="15.6" text-anchor="middle" font-weight="normal">32</text>
+    <text x="401.57" y="35" font-size="19.5" text-anchor="middle" font-weight="normal">Formats &amp; Ops &amp; Modes</text>
+    <line x1="395.77" y1="43.5" x2="395.77" y2="76.4" stroke="#4a86e8" stroke-width="1.3" />
+    <polygon points="392.54499999999996,75.4 398.995,75.4 395.77,84" fill="#4a86e8" />
+    <line x1="391.46999999999997" y1="51.7" x2="400.07" y2="60.3" stroke="#4a86e8" stroke-width="1.3" />
+    <g id="lane-0">
+      <rect x="23.73" y="156.8" width="236.6" height="487.33" fill="#f3f3f3" stroke="#000000" stroke-width="2.65" />
+      <line x1="141.27" y1="199.03" x2="141.27" y2="214.67000000000002" stroke="#000000" stroke-width="1.3" />
+      <polygon points="138.04500000000002,213.67000000000002 144.495,213.67000000000002 141.27,222.27" fill="#000000" />
+      <line x1="141.27" y1="245.7" x2="141.27" y2="261.33" stroke="#000000" stroke-width="1.3" />
+      <polygon points="138.04500000000002,260.33 144.495,260.33 141.27,268.93" fill="#000000" />
+      <line x1="141.27" y1="313.5" x2="141.27" y2="329.23999999999995" stroke="#000000" stroke-width="1.3" />
+      <polygon points="138.04500000000002,328.23999999999995 144.495,328.23999999999995 141.27,336.84" fill="#000000" />
+      <line x1="141.27" y1="381.5" x2="141.27" y2="388.46" stroke="#000000" stroke-width="2.6" />
+      <polygon points="134.97,387.46 147.57000000000002,387.46 141.27,404.76" fill="#000000" />
+      <line x1="141.27" y1="426.07" x2="141.27" y2="437.9" stroke="#000000" stroke-width="1.3" />
+      <polygon points="138.04500000000002,436.9 144.495,436.9 141.27,445.5" fill="#000000" />
+      <line x1="141.27" y1="471" x2="141.27" y2="482.9" stroke="#000000" stroke-width="1.3" />
+      <polygon points="138.04500000000002,481.9 144.495,481.9 141.27,490.5" fill="#000000" />
+      <line x1="141.27" y1="511.8" x2="141.27" y2="522.9" stroke="#000000" stroke-width="1.3" />
+      <polygon points="138.04500000000002,521.9 144.495,521.9 141.27,530.5" fill="#000000" />
+      <line x1="141.27" y1="551.9" x2="141.27" y2="563.9" stroke="#000000" stroke-width="1.3" />
+      <polygon points="138.04500000000002,562.9 144.495,562.9 141.27,571.5" fill="#000000" />
+      <line x1="141.27" y1="592.7" x2="141.27" y2="602.4" stroke="#000000" stroke-width="1.3" />
+      <polygon points="138.04500000000002,601.4 144.495,601.4 141.27,610" fill="#000000" />
+      <g id="lane-0-input-register">
+        <rect x="35.5" y="173.66" width="209.44" height="25.370000000000005" fill="#d9ead3" stroke="#000000" stroke-width="2.65" />
+        <polyline points="35.5,173.66 45.5,185.845 35.5,199.03" fill="none" stroke="#000000" stroke-width="2.65" />
+        <text x="142.7" y="192.1" font-size="17.6" text-anchor="middle" font-weight="normal">Pipe Regs</text>
+      </g>
+      <g id="lane-0-input">
+        <rect x="36.5" y="222.27" width="207.35" height="23.42999999999998" fill="#b7b7b7" stroke="#000000" stroke-width="2.65" />
+        <text x="140.175" y="239.1" font-size="17.6" text-anchor="middle" font-weight="normal">Input Processing</text>
+      </g>
+      <g id="lane-0-classification">
+        <rect x="36.5" y="268.93" width="207.35" height="44.56999999999999" fill="#d9d9d9" stroke="#000000" stroke-width="2.65" />
+        <text x="140.175" y="286.0" font-size="17.6" text-anchor="middle" font-weight="normal">Input Classification &amp;</text>
+        <text x="140.175" y="307.2" font-size="17.6" text-anchor="middle" font-weight="normal">Special Cases Handling</text>
+      </g>
+      <g id="lane-0-arithmetic">
+        <rect x="38.09" y="336.84" width="103.88999999999999" height="44.660000000000025" fill="#cfe2f3" stroke="#000000" stroke-width="2.65" />
+        <rect x="141.98" y="336.84" width="103.99000000000001" height="44.660000000000025" fill="#9fc5e8" stroke="#000000" stroke-width="2.65" />
+        <text x="90.035" y="354" font-size="17.6" text-anchor="middle" font-weight="normal">Exponent</text>
+        <text x="90.035" y="375" font-size="17.6" text-anchor="middle" font-weight="normal">Datapath</text>
+        <text x="193.975" y="354" font-size="17.6" text-anchor="middle" font-weight="normal">24*24</text>
+        <text x="193.975" y="375" font-size="17.6" text-anchor="middle" font-weight="normal">Multiplier</text>
+      </g>
+      <g id="lane-0-align-add">
+        <rect x="36.5" y="404.76" width="207.35" height="21.310000000000002" fill="#fce5cd" stroke="#000000" stroke-width="2.65" />
+        <text x="140.175" y="421.95" font-size="17.6" text-anchor="middle" font-weight="normal">Align Shifter &amp; <tspan font-weight="bold">Adder</tspan>
+        </text>
+      </g>
+      <g id="lane-0-middle-register">
+        <rect x="35.5" y="445.5" width="209.44" height="25.5" fill="#d9ead3" stroke="#000000" stroke-width="2.65" />
+        <polyline points="35.5,445.5 45.5,457.75 35.5,471" fill="none" stroke="#000000" stroke-width="2.65" />
+        <text x="142.7" y="463.1" font-size="17.6" text-anchor="middle" font-weight="normal">Pipe Regs</text>
+      </g>
+      <g id="lane-0-normalize">
+        <rect x="36.5" y="490.5" width="207.35" height="21.30000000000001" fill="#f4cccc" stroke="#000000" stroke-width="2.65" />
+        <text x="140.175" y="507.05" font-size="17.6" text-anchor="middle" font-weight="normal">Normalization</text>
+      </g>
+      <g id="lane-0-round">
+        <rect x="36.5" y="530.5" width="207.35" height="21.399999999999977" fill="#cccccc" stroke="#000000" stroke-width="2.65" />
+        <text x="140.175" y="547.3" font-size="17.6" text-anchor="middle" font-weight="normal">Rounding</text>
+      </g>
+      <g id="lane-0-output">
+        <rect x="36.5" y="571.5" width="207.35" height="21.200000000000045" fill="#b7b7b7" stroke="#000000" stroke-width="2.65" />
+        <text x="140.175" y="588.1" font-size="17.6" text-anchor="middle" font-weight="normal">Output Processing</text>
+      </g>
+      <g id="lane-0-output-register">
+        <rect x="35.5" y="610" width="209.44" height="25.5" fill="#d9ead3" stroke="#000000" stroke-width="2.65" />
+        <polyline points="35.5,610 45.5,622.25 35.5,635.5" fill="none" stroke="#000000" stroke-width="2.65" />
+        <text x="142.7" y="628.1" font-size="17.6" text-anchor="middle" font-weight="normal">Pipe Regs</text>
+      </g>
+      <line x1="72.2" y1="113.6" x2="72.2" y2="157.2" stroke="#000000" stroke-width="2.6" />
+      <polygon points="65.9,156.2 78.5,156.2 72.2,173.5" fill="#000000" />
+      <line x1="68.0" y1="124.60000000000001" x2="76.4" y2="133.0" stroke="#000000" stroke-width="1.3" />
+      <text x="55.2" y="131.1" font-size="15.6" text-anchor="middle" font-weight="normal">32</text>
+      <text x="55.7" y="152.1" font-size="19.5" text-anchor="middle" font-weight="normal">A</text>
+      <line x1="135" y1="113.6" x2="135" y2="157.2" stroke="#000000" stroke-width="2.6" />
+      <polygon points="128.7,156.2 141.3,156.2 135,173.5" fill="#000000" />
+      <line x1="130.8" y1="124.60000000000001" x2="139.2" y2="133.0" stroke="#000000" stroke-width="1.3" />
+      <text x="118" y="131.1" font-size="15.6" text-anchor="middle" font-weight="normal">32</text>
+      <text x="116.5" y="152.1" font-size="19.5" text-anchor="middle" font-weight="normal">B</text>
+      <line x1="198.65" y1="113.6" x2="198.65" y2="157.2" stroke="#000000" stroke-width="2.6" />
+      <polygon points="192.35,156.2 204.95000000000002,156.2 198.65,173.5" fill="#000000" />
+      <line x1="194.45000000000002" y1="124.60000000000001" x2="202.85" y2="133.0" stroke="#000000" stroke-width="1.3" />
+      <text x="181.65" y="131.1" font-size="15.6" text-anchor="middle" font-weight="normal">32</text>
+      <text x="182.15" y="152.1" font-size="19.5" text-anchor="middle" font-weight="normal">C</text>
+      <line x1="233.9" y1="113.5" x2="233.9" y2="165.9" stroke="#4a86e8" stroke-width="1.3" />
+      <polygon points="230.675,164.9 237.125,164.9 233.9,173.5" fill="#4a86e8" />
+      <line x1="229.6" y1="127.39999999999999" x2="238.20000000000002" y2="136.0" stroke="#4a86e8" stroke-width="1.3" />
+      <line x1="136" y1="644.5" x2="136" y2="665.5" stroke="#000000" stroke-width="2.6" />
+      <polygon points="129.7,664.5 142.3,664.5 136,681.8" fill="#000000" />
+      <line x1="131.8" y1="647.8" x2="140.2" y2="656.2" stroke="#000000" stroke-width="1.3" />
+      <text x="153" y="663.1" font-size="15.6" text-anchor="middle" font-weight="normal">32</text>
+      <text x="90" y="669.3" font-size="17.6" text-anchor="middle" font-weight="normal">Lane 0</text>
+    </g>
+    <g id="lane-1">
+      <rect x="277.35" y="157.42" width="122.62" height="487.0300000000001" fill="#f3f3f3" stroke="#000000" stroke-width="2.65" />
+      <line x1="337.65" y1="198.89000000000001" x2="337.65" y2="214.53000000000003" stroke="#000000" stroke-width="1.3" />
+      <polygon points="334.42499999999995,213.53000000000003 340.875,213.53000000000003 337.65,222.13000000000002" fill="#000000" />
+      <line x1="337.65" y1="245.56" x2="337.65" y2="261.19" stroke="#000000" stroke-width="1.3" />
+      <polygon points="334.42499999999995,260.19 340.875,260.19 337.65,268.79" fill="#000000" />
+      <line x1="337.65" y1="313.36" x2="337.65" y2="329.09999999999997" stroke="#000000" stroke-width="1.3" />
+      <polygon points="334.42499999999995,328.09999999999997 340.875,328.09999999999997 337.65,336.7" fill="#000000" />
+      <line x1="337.65" y1="381.36" x2="337.65" y2="397.02" stroke="#000000" stroke-width="1.3" />
+      <polygon points="334.42499999999995,396.02 340.875,396.02 337.65,404.62" fill="#000000" />
+      <line x1="337.65" y1="425.93" x2="337.65" y2="437.76" stroke="#000000" stroke-width="1.3" />
+      <polygon points="334.42499999999995,436.76 340.875,436.76 337.65,445.36" fill="#000000" />
+      <line x1="337.65" y1="470.86" x2="337.65" y2="482.76" stroke="#000000" stroke-width="1.3" />
+      <polygon points="334.42499999999995,481.76 340.875,481.76 337.65,490.36" fill="#000000" />
+      <line x1="337.65" y1="511.66" x2="337.65" y2="522.76" stroke="#000000" stroke-width="1.3" />
+      <polygon points="334.42499999999995,521.76 340.875,521.76 337.65,530.36" fill="#000000" />
+      <line x1="337.65" y1="551.76" x2="337.65" y2="563.76" stroke="#000000" stroke-width="1.3" />
+      <polygon points="334.42499999999995,562.76 340.875,562.76 337.65,571.36" fill="#000000" />
+      <line x1="337.65" y1="592.5600000000001" x2="337.65" y2="602.26" stroke="#000000" stroke-width="1.3" />
+      <polygon points="334.42499999999995,601.26 340.875,601.26 337.65,609.86" fill="#000000" />
+      <g id="lane-1-input-register">
+        <rect x="283.32" y="173.52" width="108.76999999999998" height="25.370000000000005" fill="#d9ead3" stroke="#000000" stroke-width="2.65" />
+        <polyline points="283.32,173.52 297.12,185.705 283.32,198.89000000000001" fill="none" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-1-input">
+        <rect x="283.5" y="222.13000000000002" width="107.24000000000001" height="23.42999999999998" fill="#b7b7b7" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-1-classification">
+        <rect x="283.5" y="268.79" width="107.24000000000001" height="44.56999999999999" fill="#d9d9d9" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-1-arithmetic">
+        <rect x="284.5" y="336.7" width="53.52999999999997" height="44.660000000000025" fill="#cfe2f3" stroke="#000000" stroke-width="2.65" />
+        <rect x="338.03" y="336.7" width="53.76000000000005" height="44.660000000000025" fill="#9fc5e8" stroke="#000000" stroke-width="2.65" />
+        <text x="364.90999999999997" y="354" font-size="17.6" text-anchor="middle" font-weight="normal">11*11</text>
+      </g>
+      <g id="lane-1-align-add">
+        <rect x="283.5" y="404.62" width="107.24000000000001" height="21.310000000000002" fill="#fce5cd" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-1-middle-register">
+        <rect x="283.03" y="445.36" width="108.24000000000001" height="25.5" fill="#d9ead3" stroke="#000000" stroke-width="2.65" />
+        <polyline points="283.03,445.36 296.83,457.61 283.03,470.86" fill="none" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-1-normalize">
+        <rect x="283.5" y="490.36" width="107.24000000000001" height="21.30000000000001" fill="#f4cccc" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-1-round">
+        <rect x="283.5" y="530.36" width="107.24000000000001" height="21.399999999999977" fill="#cccccc" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-1-output">
+        <rect x="283.5" y="571.36" width="107.24000000000001" height="21.200000000000045" fill="#b7b7b7" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-1-output-register">
+        <rect x="283.03" y="609.86" width="108.24000000000001" height="25.5" fill="#d9ead3" stroke="#000000" stroke-width="2.65" />
+        <polyline points="283.03,609.86 296.83,622.11 283.03,635.36" fill="none" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <line x1="296.5" y1="113.6" x2="296.5" y2="157.2" stroke="#000000" stroke-width="2.6" />
+      <polygon points="290.2,156.2 302.8,156.2 296.5,173.5" fill="#000000" />
+      <line x1="292.3" y1="124.60000000000001" x2="300.7" y2="133.0" stroke="#000000" stroke-width="1.3" />
+      <text x="279.5" y="131.1" font-size="15.6" text-anchor="middle" font-weight="normal">16</text>
+      <text x="280.0" y="152.1" font-size="19.5" text-anchor="middle" font-weight="normal">A</text>
+      <line x1="332.85" y1="113.6" x2="332.85" y2="157.2" stroke="#000000" stroke-width="2.6" />
+      <polygon points="326.55,156.2 339.15000000000003,156.2 332.85,173.5" fill="#000000" />
+      <line x1="328.65000000000003" y1="124.60000000000001" x2="337.05" y2="133.0" stroke="#000000" stroke-width="1.3" />
+      <text x="315.85" y="131.1" font-size="15.6" text-anchor="middle" font-weight="normal">16</text>
+      <text x="314.35" y="152.1" font-size="19.5" text-anchor="middle" font-weight="normal">B</text>
+      <line x1="374.73" y1="113.6" x2="374.73" y2="157.2" stroke="#000000" stroke-width="2.6" />
+      <polygon points="368.43,156.2 381.03000000000003,156.2 374.73,173.5" fill="#000000" />
+      <line x1="370.53000000000003" y1="124.60000000000001" x2="378.93" y2="133.0" stroke="#000000" stroke-width="1.3" />
+      <text x="357.73" y="131.1" font-size="15.6" text-anchor="middle" font-weight="normal">16</text>
+      <text x="358.23" y="152.1" font-size="19.5" text-anchor="middle" font-weight="normal">C</text>
+      <line x1="391.8" y1="113.5" x2="391.8" y2="165.9" stroke="#4a86e8" stroke-width="1.3" />
+      <polygon points="388.575,164.9 395.02500000000003,164.9 391.8,173.5" fill="#4a86e8" />
+      <line x1="389.0" y1="124.0" x2="394.6" y2="129.6" stroke="#4a86e8" stroke-width="1.3" />
+      <line x1="336.1" y1="644.5" x2="336.1" y2="665.5" stroke="#000000" stroke-width="2.6" />
+      <polygon points="329.8,664.5 342.40000000000003,664.5 336.1,681.8" fill="#000000" />
+      <line x1="331.90000000000003" y1="647.8" x2="340.3" y2="656.2" stroke="#000000" stroke-width="1.3" />
+      <text x="353.1" y="663.1" font-size="15.6" text-anchor="middle" font-weight="normal">16</text>
+      <text x="298.5" y="669.3" font-size="17.6" text-anchor="middle" font-weight="normal">Lane 1</text>
+    </g>
+    <g id="lane-2">
+      <rect x="417.09" y="157.17" width="58.64000000000004" height="487.2800000000001" fill="#f3f3f3" stroke="#000000" stroke-width="2.65" />
+      <line x1="446.44" y1="198.89000000000001" x2="446.44" y2="214.53000000000003" stroke="#000000" stroke-width="1.3" />
+      <polygon points="443.215,213.53000000000003 449.665,213.53000000000003 446.44,222.13000000000002" fill="#000000" />
+      <line x1="446.44" y1="245.56" x2="446.44" y2="261.19" stroke="#000000" stroke-width="1.3" />
+      <polygon points="443.215,260.19 449.665,260.19 446.44,268.79" fill="#000000" />
+      <line x1="446.44" y1="313.36" x2="446.44" y2="329.09999999999997" stroke="#000000" stroke-width="1.3" />
+      <polygon points="443.215,328.09999999999997 449.665,328.09999999999997 446.44,336.7" fill="#000000" />
+      <line x1="446.44" y1="381.36" x2="446.44" y2="397.02" stroke="#000000" stroke-width="1.3" />
+      <polygon points="443.215,396.02 449.665,396.02 446.44,404.62" fill="#000000" />
+      <line x1="446.44" y1="425.93" x2="446.44" y2="437.76" stroke="#000000" stroke-width="1.3" />
+      <polygon points="443.215,436.76 449.665,436.76 446.44,445.36" fill="#000000" />
+      <line x1="446.44" y1="470.86" x2="446.44" y2="482.76" stroke="#000000" stroke-width="1.3" />
+      <polygon points="443.215,481.76 449.665,481.76 446.44,490.36" fill="#000000" />
+      <line x1="446.44" y1="511.66" x2="446.44" y2="522.76" stroke="#000000" stroke-width="1.3" />
+      <polygon points="443.215,521.76 449.665,521.76 446.44,530.36" fill="#000000" />
+      <line x1="446.44" y1="551.76" x2="446.44" y2="563.76" stroke="#000000" stroke-width="1.3" />
+      <polygon points="443.215,562.76 449.665,562.76 446.44,571.36" fill="#000000" />
+      <line x1="446.44" y1="592.5600000000001" x2="446.44" y2="600.9599999999999" stroke="#000000" stroke-width="1.3" />
+      <polygon points="443.215,599.9599999999999 449.665,599.9599999999999 446.44,608.56" fill="#000000" />
+      <g id="lane-2-input-register">
+        <rect x="424" y="173.52" width="44.97000000000003" height="25.370000000000005" fill="#d9ead3" stroke="#000000" stroke-width="2.65" />
+        <polyline points="424,173.52 436,185.705 424,198.89000000000001" fill="none" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-2-input">
+        <rect x="424.09" y="222.13000000000002" width="44.26000000000005" height="23.42999999999998" fill="#b7b7b7" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-2-classification">
+        <rect x="424.09" y="268.79" width="44.26000000000005" height="44.56999999999999" fill="#d9d9d9" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-2-arithmetic">
+        <rect x="424.5" y="336.7" width="22.0" height="44.660000000000025" fill="#cfe2f3" stroke="#000000" stroke-width="2.65" />
+        <rect x="446.5" y="336.7" width="22.319999999999993" height="44.660000000000025" fill="#9fc5e8" stroke="#000000" stroke-width="2.65" />
+        <text x="457.65999999999997" y="354" font-size="17.6" text-anchor="middle" font-weight="normal">4*</text>
+        <text x="457.65999999999997" y="375" font-size="17.6" text-anchor="middle" font-weight="normal">4</text>
+      </g>
+      <g id="lane-2-align-add">
+        <rect x="424.09" y="404.62" width="44.26000000000005" height="21.310000000000002" fill="#fce5cd" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-2-middle-register">
+        <rect x="423.86" y="445.36" width="44.639999999999986" height="25.5" fill="#d9ead3" stroke="#000000" stroke-width="2.65" />
+        <polyline points="423.86,445.36 435.86,457.61 423.86,470.86" fill="none" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-2-normalize">
+        <rect x="424.09" y="490.36" width="44.26000000000005" height="21.30000000000001" fill="#f4cccc" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-2-round">
+        <rect x="424.09" y="530.36" width="44.26000000000005" height="21.399999999999977" fill="#cccccc" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-2-output">
+        <rect x="424.09" y="571.36" width="44.26000000000005" height="21.200000000000045" fill="#b7b7b7" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-2-output-register">
+        <rect x="423.86" y="608.56" width="44.639999999999986" height="25.5" fill="#d9ead3" stroke="#000000" stroke-width="2.65" />
+        <polyline points="423.86,608.56 435.86,620.81 423.86,634.06" fill="none" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <line x1="428.7" y1="113.6" x2="428.7" y2="165.9" stroke="#000000" stroke-width="1.3" />
+      <polygon points="425.47499999999997,164.9 431.925,164.9 428.7,173.5" fill="#000000" />
+      <line x1="425.9" y1="126.00000000000001" x2="431.5" y2="131.60000000000002" stroke="#000000" stroke-width="1.3" />
+      <text x="419.9" y="131.1" font-size="15.6" text-anchor="middle" font-weight="normal">8</text>
+      <text x="420.7" y="152.1" font-size="19.5" text-anchor="middle" font-weight="normal">A</text>
+      <line x1="446.56" y1="113.6" x2="446.56" y2="165.9" stroke="#000000" stroke-width="1.3" />
+      <polygon points="443.335,164.9 449.785,164.9 446.56,173.5" fill="#000000" />
+      <line x1="443.76" y1="126.00000000000001" x2="449.36" y2="131.60000000000002" stroke="#000000" stroke-width="1.3" />
+      <text x="437.76" y="131.1" font-size="15.6" text-anchor="middle" font-weight="normal">8</text>
+      <text x="438.56" y="152.1" font-size="19.5" text-anchor="middle" font-weight="normal">B</text>
+      <line x1="464.67" y1="113.6" x2="464.67" y2="165.9" stroke="#000000" stroke-width="1.3" />
+      <polygon points="461.445,164.9 467.89500000000004,164.9 464.67,173.5" fill="#000000" />
+      <line x1="461.87" y1="126.00000000000001" x2="467.47" y2="131.60000000000002" stroke="#000000" stroke-width="1.3" />
+      <text x="455.87" y="131.1" font-size="15.6" text-anchor="middle" font-weight="normal">8</text>
+      <text x="456.67" y="152.1" font-size="19.5" text-anchor="middle" font-weight="normal">C</text>
+      <line x1="474.7" y1="113.5" x2="474.7" y2="149.6" stroke="#4a86e8" stroke-width="1.3" />
+      <polygon points="471.47499999999997,148.6 477.925,148.6 474.7,157.2" fill="#4a86e8" />
+      <line x1="471.9" y1="124.0" x2="477.5" y2="129.6" stroke="#4a86e8" stroke-width="1.3" />
+      <line x1="445.25" y1="644.5" x2="445.25" y2="674.1999999999999" stroke="#000000" stroke-width="1.3" />
+      <polygon points="442.025,673.1999999999999 448.475,673.1999999999999 445.25,681.8" fill="#000000" />
+      <line x1="441.75" y1="648.5" x2="448.75" y2="655.5" stroke="#000000" stroke-width="1.3" />
+      <text x="457.75" y="661.2" font-size="15.6" text-anchor="middle" font-weight="normal">8</text>
+      <text x="408.8" y="669.3" font-size="17.6" text-anchor="middle" font-weight="normal">Lane 2</text>
+    </g>
+    <g id="lane-3">
+      <rect x="492.83" y="157.17" width="58.670000000000016" height="487.2800000000001" fill="#f3f3f3" stroke="#000000" stroke-width="2.65" />
+      <line x1="523.32" y1="198.89000000000001" x2="523.32" y2="214.53000000000003" stroke="#000000" stroke-width="1.3" />
+      <polygon points="520.095,213.53000000000003 526.5450000000001,213.53000000000003 523.32,222.13000000000002" fill="#000000" />
+      <line x1="523.32" y1="245.56" x2="523.32" y2="261.19" stroke="#000000" stroke-width="1.3" />
+      <polygon points="520.095,260.19 526.5450000000001,260.19 523.32,268.79" fill="#000000" />
+      <line x1="523.32" y1="313.36" x2="523.32" y2="329.09999999999997" stroke="#000000" stroke-width="1.3" />
+      <polygon points="520.095,328.09999999999997 526.5450000000001,328.09999999999997 523.32,336.7" fill="#000000" />
+      <line x1="523.32" y1="381.36" x2="523.32" y2="397.02" stroke="#000000" stroke-width="1.3" />
+      <polygon points="520.095,396.02 526.5450000000001,396.02 523.32,404.62" fill="#000000" />
+      <line x1="523.32" y1="425.93" x2="523.32" y2="437.76" stroke="#000000" stroke-width="1.3" />
+      <polygon points="520.095,436.76 526.5450000000001,436.76 523.32,445.36" fill="#000000" />
+      <line x1="523.32" y1="470.86" x2="523.32" y2="482.76" stroke="#000000" stroke-width="1.3" />
+      <polygon points="520.095,481.76 526.5450000000001,481.76 523.32,490.36" fill="#000000" />
+      <line x1="523.32" y1="511.66" x2="523.32" y2="522.76" stroke="#000000" stroke-width="1.3" />
+      <polygon points="520.095,521.76 526.5450000000001,521.76 523.32,530.36" fill="#000000" />
+      <line x1="523.32" y1="551.76" x2="523.32" y2="563.76" stroke="#000000" stroke-width="1.3" />
+      <polygon points="520.095,562.76 526.5450000000001,562.76 523.32,571.36" fill="#000000" />
+      <line x1="523.32" y1="592.5600000000001" x2="523.32" y2="600.9599999999999" stroke="#000000" stroke-width="1.3" />
+      <polygon points="520.095,599.9599999999999 526.5450000000001,599.9599999999999 523.32,608.56" fill="#000000" />
+      <g id="lane-3-input-register">
+        <rect x="500.86" y="173.52" width="44.92999999999995" height="25.370000000000005" fill="#d9ead3" stroke="#000000" stroke-width="2.65" />
+        <polyline points="500.86,173.52 512.86,185.705 500.86,198.89000000000001" fill="none" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-3-input">
+        <rect x="500.91" y="222.13000000000002" width="44.329999999999984" height="23.42999999999998" fill="#b7b7b7" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-3-classification">
+        <rect x="500.91" y="268.79" width="44.329999999999984" height="44.56999999999999" fill="#d9d9d9" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-3-arithmetic">
+        <rect x="501.27" y="336.7" width="22.230000000000018" height="44.660000000000025" fill="#cfe2f3" stroke="#000000" stroke-width="2.65" />
+        <rect x="523.5" y="336.7" width="22.0" height="44.660000000000025" fill="#9fc5e8" stroke="#000000" stroke-width="2.65" />
+        <text x="534.5" y="354" font-size="17.6" text-anchor="middle" font-weight="normal">4*</text>
+        <text x="534.5" y="375" font-size="17.6" text-anchor="middle" font-weight="normal">4</text>
+      </g>
+      <g id="lane-3-align-add">
+        <rect x="500.91" y="404.62" width="44.329999999999984" height="21.310000000000002" fill="#fce5cd" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-3-middle-register">
+        <rect x="500.7" y="445.36" width="44.80000000000001" height="25.5" fill="#d9ead3" stroke="#000000" stroke-width="2.65" />
+        <polyline points="500.7,445.36 512.7,457.61 500.7,470.86" fill="none" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-3-normalize">
+        <rect x="500.91" y="490.36" width="44.329999999999984" height="21.30000000000001" fill="#f4cccc" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-3-round">
+        <rect x="500.91" y="530.36" width="44.329999999999984" height="21.399999999999977" fill="#cccccc" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-3-output">
+        <rect x="500.91" y="571.36" width="44.329999999999984" height="21.200000000000045" fill="#b7b7b7" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <g id="lane-3-output-register">
+        <rect x="500.7" y="608.56" width="44.80000000000001" height="25.5" fill="#d9ead3" stroke="#000000" stroke-width="2.65" />
+        <polyline points="500.7,608.56 512.7,620.81 500.7,634.06" fill="none" stroke="#000000" stroke-width="2.65" />
+      </g>
+      <line x1="507.33" y1="113.6" x2="507.33" y2="165.9" stroke="#000000" stroke-width="1.3" />
+      <polygon points="504.10499999999996,164.9 510.555,164.9 507.33,173.5" fill="#000000" />
+      <line x1="504.53" y1="126.00000000000001" x2="510.13" y2="131.60000000000002" stroke="#000000" stroke-width="1.3" />
+      <text x="498.53" y="131.1" font-size="15.6" text-anchor="middle" font-weight="normal">8</text>
+      <text x="499.33" y="152.1" font-size="19.5" text-anchor="middle" font-weight="normal">A</text>
+      <line x1="525.23" y1="113.6" x2="525.23" y2="165.9" stroke="#000000" stroke-width="1.3" />
+      <polygon points="522.005,164.9 528.455,164.9 525.23,173.5" fill="#000000" />
+      <line x1="522.4300000000001" y1="126.00000000000001" x2="528.03" y2="131.60000000000002" stroke="#000000" stroke-width="1.3" />
+      <text x="516.4300000000001" y="131.1" font-size="15.6" text-anchor="middle" font-weight="normal">8</text>
+      <text x="517.23" y="152.1" font-size="19.5" text-anchor="middle" font-weight="normal">B</text>
+      <line x1="543.3" y1="113.6" x2="543.3" y2="165.9" stroke="#000000" stroke-width="1.3" />
+      <polygon points="540.0749999999999,164.9 546.525,164.9 543.3,173.5" fill="#000000" />
+      <line x1="540.5" y1="126.00000000000001" x2="546.0999999999999" y2="131.60000000000002" stroke="#000000" stroke-width="1.3" />
+      <text x="534.5" y="131.1" font-size="15.6" text-anchor="middle" font-weight="normal">8</text>
+      <text x="535.3" y="152.1" font-size="19.5" text-anchor="middle" font-weight="normal">C</text>
+      <line x1="553.05" y1="113.5" x2="553.05" y2="149.6" stroke="#4a86e8" stroke-width="1.3" />
+      <polygon points="549.8249999999999,148.6 556.275,148.6 553.05,157.2" fill="#4a86e8" />
+      <line x1="550.25" y1="124.0" x2="555.8499999999999" y2="129.6" stroke="#4a86e8" stroke-width="1.3" />
+      <line x1="531.2" y1="644.5" x2="531.2" y2="674.1999999999999" stroke="#000000" stroke-width="1.3" />
+      <polygon points="527.975,673.1999999999999 534.4250000000001,673.1999999999999 531.2,681.8" fill="#000000" />
+      <line x1="527.7" y1="648.5" x2="534.7" y2="655.5" stroke="#000000" stroke-width="1.3" />
+      <text x="543.2" y="661.2" font-size="15.6" text-anchor="middle" font-weight="normal">8</text>
+      <text x="498.4" y="669.3" font-size="17.6" text-anchor="middle" font-weight="normal">Lane 3</text>
+    </g>
+    <line x1="217.3" y1="644.2" x2="217.3" y2="674.1" stroke="#4a86e8" stroke-width="1.3" />
+    <polygon points="214.07500000000002,673.1 220.525,673.1 217.3,681.7" fill="#4a86e8" />
+    <polygon points="27.8,84.94 552.6,84.94 559.5,112.5 21,112.5" fill="#efefef" stroke="#000000" stroke-width="2.65" />
+    <text x="290.3" y="105.9" font-size="19.5" text-anchor="middle" font-weight="normal">Vector Disassembly</text>
+    <polygon points="21,681.63 552.6,681.63 545.8,709.13 27.8,709.13" fill="#efefef" stroke="#000000" stroke-width="2.65" />
+    <text x="290.3" y="702.53" font-size="19.5" text-anchor="middle" font-weight="normal">Vector Assembly</text>
+    <line x1="282.85" y1="709.1" x2="282.85" y2="737.7" stroke="#000000" stroke-width="2.6" />
+    <polygon points="276.55,736.7 289.15000000000003,736.7 282.85,754" fill="#000000" />
+    <line x1="278.55" y1="722.5000000000001" x2="287.15000000000003" y2="731.1" stroke="#000000" stroke-width="1.3" />
+    <text x="266.25" y="728.1" font-size="15.6" text-anchor="middle" font-weight="normal">32</text>
+    <text x="282.85" y="773.2" font-size="19.5" text-anchor="middle" font-weight="normal">Out</text>
+  </g>
+  <g id="transdot">
+    <rect x="657.8" y="86.5" width="379.4000000000001" height="618.8" fill="#f3f3f3" stroke="#000000" stroke-width="2.65" />
+    <text x="694.9" y="44" font-size="19.5" text-anchor="middle" font-weight="normal">A</text>
+    <line x1="694.9" y1="49" x2="694.9" y2="93.5" stroke="#000000" stroke-width="2.6" />
+    <polygon points="688.6,92.5 701.1999999999999,92.5 694.9,109.8" fill="#000000" />
+    <line x1="690.6" y1="60.7" x2="699.1999999999999" y2="69.3" stroke="#000000" stroke-width="1.3" />
+    <text x="677.4" y="67.7" font-size="15.6" text-anchor="middle" font-weight="normal">32</text>
+    <text x="757.8" y="44" font-size="19.5" text-anchor="middle" font-weight="normal">B</text>
+    <line x1="757.8" y1="49" x2="757.8" y2="93.5" stroke="#000000" stroke-width="2.6" />
+    <polygon points="751.5,92.5 764.0999999999999,92.5 757.8,109.8" fill="#000000" />
+    <line x1="753.5" y1="60.7" x2="762.0999999999999" y2="69.3" stroke="#000000" stroke-width="1.3" />
+    <text x="740.3" y="67.7" font-size="15.6" text-anchor="middle" font-weight="normal">32</text>
+    <text x="821.3" y="44" font-size="19.5" text-anchor="middle" font-weight="normal">C</text>
+    <line x1="821.3" y1="49" x2="821.3" y2="93.5" stroke="#000000" stroke-width="2.6" />
+    <polygon points="815.0,92.5 827.5999999999999,92.5 821.3,109.8" fill="#000000" />
+    <line x1="817.0" y1="60.7" x2="825.5999999999999" y2="69.3" stroke="#000000" stroke-width="1.3" />
+    <text x="803.8" y="67.7" font-size="15.6" text-anchor="middle" font-weight="normal">32</text>
+    <text x="958.0" y="44" font-size="19.5" text-anchor="middle" font-weight="normal">Formats &amp; Ops &amp; Modes</text>
+    <line x1="952.2" y1="52.5" x2="952.2" y2="101.2" stroke="#4a86e8" stroke-width="1.3" />
+    <polygon points="948.975,100.2 955.4250000000001,100.2 952.2,108.8" fill="#4a86e8" />
+    <line x1="947.9000000000001" y1="60.7" x2="956.5" y2="69.3" stroke="#4a86e8" stroke-width="1.3" />
+    <g id="shared-input-register">
+      <rect x="674" y="109.77" width="336" height="25.39999999999999" fill="#d9ead3" stroke="#000000" stroke-width="2.65" />
+      <polyline points="674,109.77 690,121.97 674,135.17" fill="none" stroke="#000000" stroke-width="2.65" />
+      <text x="846.5" y="128.1" font-size="17.6" text-anchor="middle" font-weight="normal">Pipe Regs</text>
+    </g>
+    <g id="shared-input">
+      <line x1="842.1" y1="135.17" x2="842.1" y2="150.17000000000002" stroke="#000000" stroke-width="1.3" />
+      <polygon points="838.875,149.17000000000002 845.325,149.17000000000002 842.1,157.77" fill="#000000" />
+      <rect x="674" y="157.77" width="332.6" height="23.42999999999998" fill="#b7b7b7" stroke="#000000" stroke-width="2.65" />
+      <text x="840.3" y="175.2" font-size="17.6" text-anchor="middle" font-weight="normal">Merged Input Processing</text>
+    </g>
+    <g id="shared-classify">
+      <line x1="840.65" y1="181.2" x2="840.65" y2="196.37" stroke="#000000" stroke-width="1.3" />
+      <polygon points="837.425,195.37 843.875,195.37 840.65,203.97" fill="#000000" />
+      <rect x="674.8" y="203.97" width="332.70000000000005" height="55.79999999999998" fill="#d9d9d9" stroke="#000000" stroke-width="2.65" />
+      <text x="841.15" y="228.0" font-size="17.6" text-anchor="middle" font-weight="normal">Merged Input Classification &amp; Special</text>
+      <text x="841.15" y="249.2" font-size="17.6" text-anchor="middle" font-weight="normal">Cases Handling</text>
+    </g>
+    <g id="shared-exp-and-dot">
+      <line x1="840.65" y1="259.77" x2="840.65" y2="272.66999999999996" stroke="#000000" stroke-width="1.3" />
+      <polygon points="837.425,271.66999999999996 843.875,271.66999999999996 840.65,280.27" fill="#000000" />
+      <rect x="674" y="280.27" width="166.32000000000005" height="48.23000000000002" fill="#cfe2f3" stroke="#000000" stroke-width="2.65" />
+      <rect x="840.32" y="280.27" width="166.27999999999997" height="48.23000000000002" fill="#d9d2e9" stroke="#000000" stroke-width="2.65" />
+      <text x="757.2" y="300.1" font-size="17.6" text-anchor="middle" font-weight="normal">Merged Exp</text>
+      <text x="757.2" y="321.2" font-size="17.6" text-anchor="middle" font-weight="normal">Datapath</text>
+      <text x="923.45" y="309.1" font-size="14.3" text-anchor="middle" font-weight="normal">FP4 DP2</text>
+    </g>
+    <g id="shared-mantissa">
+      <line x1="757.3" y1="328.5" x2="757.3" y2="340.87" stroke="#000000" stroke-width="1.3" />
+      <polygon points="754.0749999999999,339.87 760.525,339.87 757.3,348.47" fill="#000000" />
+      <line x1="840.3" y1="328.5" x2="840.3" y2="340.87" stroke="#000000" stroke-width="1.3" />
+      <polygon points="837.0749999999999,339.87 843.525,339.87 840.3,348.47" fill="#000000" />
+      <line x1="926.25" y1="328.5" x2="926.25" y2="340.87" stroke="#000000" stroke-width="1.3" />
+      <polygon points="923.025,339.87 929.475,339.87 926.25,348.47" fill="#000000" />
+      <rect x="674.21" y="348.47" width="332.61" height="82.55999999999995" fill="#9fc5e8" stroke="#000000" stroke-width="2.65" />
+      <rect x="687.1" y="387.95" width="304.85" height="23.44999999999999" fill="#d9ead3" stroke="#666666" stroke-width="2.65" />
+      <polyline points="687.1,387.95 701.7,399.17499999999995 687.1,411.4" fill="none" stroke="#666666" stroke-width="2.65" />
+      <rect x="781.5" y="375.4" width="118.16999999999996" height="45.200000000000045" fill="#d9d2e9" stroke="#000000" stroke-width="2.65" />
+      <text x="840.55" y="394.1" font-size="17.6" text-anchor="middle" font-weight="normal">Dot-product</text>
+      <text x="840.55" y="415.2" font-size="17.6" text-anchor="middle" font-weight="normal">Shift &amp; Add</text>
+      <text x="840.5150000000001" y="365.2" font-size="17.6" text-anchor="middle" font-weight="normal">Multi-mode 24*24 Mantissa Multiplier</text>
+    </g>
+    <g id="shared-align-add">
+      <line x1="840.65" y1="431.03" x2="840.65" y2="443.4" stroke="#000000" stroke-width="1.3" />
+      <polygon points="837.425,442.4 843.875,442.4 840.65,451" fill="#000000" />
+      <rect x="674.21" y="451" width="332.61" height="21.339999999999975" fill="#fce5cd" stroke="#000000" stroke-width="2.65" />
+      <text x="842.9150000000001" y="468.0" font-size="17.6" text-anchor="middle" font-weight="normal">Merged Align Shifter &amp; <tspan font-weight="bold">Adder (76b)</tspan>
+      </text>
+    </g>
+    <g id="shared-middle-register">
+      <line x1="842.1" y1="472.34" x2="842.1" y2="484.22999999999996" stroke="#000000" stroke-width="1.3" />
+      <polygon points="838.875,483.22999999999996 845.325,483.22999999999996 842.1,491.83" fill="#000000" />
+      <rect x="672.28" y="491.83" width="336.22" height="25.400000000000034" fill="#d9ead3" stroke="#000000" stroke-width="2.65" />
+      <polyline points="672.28,491.83 688.28,504.03 672.28,517.23" fill="none" stroke="#000000" stroke-width="2.65" />
+      <text x="844.89" y="510.2" font-size="17.6" text-anchor="middle" font-weight="normal">Pipe Regs</text>
+    </g>
+    <g id="shared-normalize">
+      <line x1="842.1" y1="517.23" x2="842.1" y2="529.17" stroke="#000000" stroke-width="1.3" />
+      <polygon points="838.875,528.17 845.325,528.17 842.1,536.77" fill="#000000" />
+      <rect x="674.21" y="536.77" width="332.61" height="21.300000000000068" fill="#f4cccc" stroke="#000000" stroke-width="2.65" />
+      <text x="840.5150000000001" y="553.9" font-size="17.6" text-anchor="middle" font-weight="normal">Merged Normalization</text>
+    </g>
+    <g id="shared-round">
+      <line x1="842.1" y1="558.07" x2="842.1" y2="569.24" stroke="#000000" stroke-width="1.3" />
+      <polygon points="838.875,568.24 845.325,568.24 842.1,576.84" fill="#000000" />
+      <rect x="674.21" y="576.84" width="332.61" height="21.289999999999964" fill="#cccccc" stroke="#000000" stroke-width="2.65" />
+      <text x="840.5150000000001" y="594.0" font-size="17.6" text-anchor="middle" font-weight="normal">Rounding</text>
+    </g>
+    <g id="shared-output">
+      <line x1="842.1" y1="598.13" x2="842.1" y2="610.06" stroke="#000000" stroke-width="1.3" />
+      <polygon points="838.875,609.06 845.325,609.06 842.1,617.66" fill="#000000" />
+      <rect x="674.21" y="617.66" width="332.61" height="21.31000000000006" fill="#b7b7b7" stroke="#000000" stroke-width="2.65" />
+      <text x="840.5150000000001" y="634.9" font-size="17.6" text-anchor="middle" font-weight="normal">Merged Output Processing</text>
+    </g>
+    <g id="shared-output-register">
+      <line x1="842.1" y1="638.97" x2="842.1" y2="648.63" stroke="#000000" stroke-width="1.3" />
+      <polygon points="838.875,647.63 845.325,647.63 842.1,656.23" fill="#000000" />
+      <rect x="672.28" y="656.23" width="336.22" height="25.43999999999994" fill="#d9ead3" stroke="#000000" stroke-width="2.65" />
+      <polyline points="672.28,656.23 688.28,668.45 672.28,681.67" fill="none" stroke="#000000" stroke-width="2.65" />
+      <text x="844.89" y="674.3" font-size="17.6" text-anchor="middle" font-weight="normal">Pipe Regs</text>
+    </g>
+    <line x1="842.1" y1="681.7" x2="842.1" y2="739.0" stroke="#000000" stroke-width="2.6" />
+    <polygon points="835.8000000000001,738.0 848.4,738.0 842.1,755.3" fill="#000000" />
+    <line x1="837.8000000000001" y1="720.6000000000001" x2="846.4" y2="729.2" stroke="#000000" stroke-width="1.3" />
+    <text x="824.1" y="726.2" font-size="15.6" text-anchor="middle" font-weight="normal">32</text>
+    <text x="842.1" y="774.5" font-size="19.5" text-anchor="middle" font-weight="normal">Out</text>
+  </g>
+  <g id="captions">
+    <text x="276.5" y="804" font-size="21.1" text-anchor="middle" font-weight="bold">(a) FPnew Merged Multi-format FMA SIMD Slice</text>
+    <text x="276.5" y="829.1" font-size="21.1" text-anchor="middle" font-weight="bold">(FP32, 2x FP16, 4x FP8)</text>
+    <text x="840.8" y="804" font-size="21.1" text-anchor="middle" font-weight="bold">(b) Proposed TransDot FMA + DPA SIMD</text>
+    <text x="840.8" y="829.1" font-size="21.1" text-anchor="middle" font-weight="bold">(FP32, 2x FP16, 4x FP8, 8x FP4)</text>
+  </g>
+</svg>

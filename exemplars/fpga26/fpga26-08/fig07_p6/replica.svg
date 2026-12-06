@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="852" height="901" viewBox="0 0 852 901">
+  <defs>
+    <marker id="arrow" orient="auto" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="8" refX="2.6" refY="4">
+      <path d="M0,0.5 L9,4 L0,7.5 L1.6,4 Z" fill="#000000" />
+    </marker>
+  </defs>
+  <rect width="852" height="901" fill="#FFFFFF" />
+  <g id="skip-1" transform="translate(257.76 98.24)">
+    <g id="comparator-control-1">
+      <polyline points="-207.160,118.060 -170.470,118.060" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" />
+      <polyline points="-136.810,93.300 -109.750,93.300 -109.750,15.380 -66.500,15.380" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" />
+      <polyline points="-136.810,144.280 -109.750,144.280 -109.750,222.260 -66.500,222.260" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" />
+    </g>
+    <g id="token-paths-1">
+      <polyline points="0.000,-49.590 0.000,-7.050" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" stroke-dasharray="7.785" />
+      <polyline points="-28.320,27.050 -28.320,200.600" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" stroke-dasharray="7.785" />
+      <polyline points="26.770,27.410 26.770,57.470 65.750,57.470 65.750,77.100" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" stroke-dasharray="7.785" />
+      <polyline points="65.750,151.600 65.750,180.790 26.770,180.790 26.770,200.600" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" stroke-dasharray="7.785" />
+      <polyline points="0.010,237.230 0.010,740.810" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" stroke-dasharray="7.785" />
+    </g>
+    <g id="skip-1-branch">
+      <polygon points="-47.599999999999994,0 47.599999999999994,0 61.8,27.44 -61.8,27.44" fill="#76C1EB" stroke="#000000" stroke-width="2.58" stroke-linejoin="round" />
+      <text transform="translate(0.0 20.52) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">BRANCH</text>
+    </g>
+    <g id="skip-1-mux">
+      <polygon points="-61.8,209.06 61.8,209.06 47.599999999999994,236.5 -47.599999999999994,236.5" fill="#76C1EB" stroke="#000000" stroke-width="2.58" stroke-linejoin="round" />
+      <text transform="translate(-0.8 229.58) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">MUX</text>
+    </g>
+    <g id="skip-1-fork">
+      <rect x="-164.07" y="56.1" width="27.26" height="123.77" rx="0.55" fill="#EC968D" stroke="#000000" stroke-width="2.58" stroke-linejoin="round" />
+      <text transform="translate(-143.74 118.985) rotate(-90) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">FORK</text>
+    </g>
+    <g id="skip-1-sink">
+      <rect x="3.34" y="84.69" width="123.69" height="27.5" rx="0.55" fill="#D5D5D5" stroke="#000000" stroke-width="2.58" stroke-linejoin="round" />
+      <text transform="translate(65.185 104.84) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">SINK</text>
+    </g>
+    <g id="skip-1-source">
+      <rect x="3.34" y="124.08" width="123.69" height="27.5" rx="0.55" fill="#D5D5D5" stroke="#000000" stroke-width="2.58" stroke-linejoin="round" />
+      <text transform="translate(65.185 144.63) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">SOURCE</text>
+    </g>
+    <g id="port-labels-1">
+      <text transform="translate(-40.1 49.85) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">F</text>
+      <text transform="translate(38.9 49.85) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">T</text>
+      <text transform="translate(-40.1 198.83) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">F</text>
+      <text transform="translate(38.9 198.83) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">T</text>
+    </g>
+  </g>
+  <g id="skip-2" transform="translate(480.32 335.09)">
+    <g id="comparator-control-2">
+      <polyline points="-429.720,118.060 -170.470,118.060" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" />
+      <polyline points="-136.810,93.300 -109.750,93.300 -109.750,15.380 -66.500,15.380" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" />
+      <polyline points="-136.810,144.280 -109.750,144.280 -109.750,222.260 -66.500,222.260" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" />
+    </g>
+    <g id="token-paths-2">
+      <polyline points="0.000,-286.440 0.000,-7.050" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" stroke-dasharray="7.785" />
+      <polyline points="-28.320,27.050 -28.320,200.600" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" stroke-dasharray="7.785" />
+      <polyline points="26.770,27.410 26.770,57.470 65.750,57.470 65.750,77.100" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" stroke-dasharray="7.785" />
+      <polyline points="65.750,151.600 65.750,180.790 26.770,180.790 26.770,200.600" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" stroke-dasharray="7.785" />
+      <polyline points="-0.870,237.230 -0.870,503.960" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" stroke-dasharray="7.785" />
+    </g>
+    <g id="skip-2-branch">
+      <polygon points="-47.599999999999994,0 47.599999999999994,0 61.8,27.44 -61.8,27.44" fill="#76C1EB" stroke="#000000" stroke-width="2.58" stroke-linejoin="round" />
+      <text transform="translate(0.0 20.52) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">BRANCH</text>
+    </g>
+    <g id="skip-2-mux">
+      <polygon points="-61.8,209.06 61.8,209.06 47.599999999999994,236.5 -47.599999999999994,236.5" fill="#76C1EB" stroke="#000000" stroke-width="2.58" stroke-linejoin="round" />
+      <text transform="translate(-0.8 229.58) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">MUX</text>
+    </g>
+    <g id="skip-2-fork">
+      <rect x="-164.07" y="56.1" width="27.26" height="123.77" rx="0.55" fill="#EC968D" stroke="#000000" stroke-width="2.58" stroke-linejoin="round" />
+      <text transform="translate(-143.74 118.985) rotate(-90) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">FORK</text>
+    </g>
+    <g id="skip-2-sink">
+      <rect x="3.34" y="84.69" width="123.69" height="27.5" rx="0.55" fill="#D5D5D5" stroke="#000000" stroke-width="2.58" stroke-linejoin="round" />
+      <text transform="translate(65.185 104.84) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">SINK</text>
+    </g>
+    <g id="skip-2-source">
+      <rect x="3.34" y="124.08" width="123.69" height="27.5" rx="0.55" fill="#D5D5D5" stroke="#000000" stroke-width="2.58" stroke-linejoin="round" />
+      <text transform="translate(65.185 144.63) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">SOURCE</text>
+    </g>
+    <g id="port-labels-2">
+      <text transform="translate(-40.1 49.85) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">F</text>
+      <text transform="translate(38.9 49.85) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">T</text>
+      <text transform="translate(-40.1 198.83) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">F</text>
+      <text transform="translate(38.9 198.83) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">T</text>
+    </g>
+  </g>
+  <g id="skip-3" transform="translate(702.89 569.2)">
+    <g id="comparator-control-3">
+      <polyline points="-652.290,118.060 -170.470,118.060" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" />
+      <polyline points="-136.810,93.300 -109.750,93.300 -109.750,15.380 -66.500,15.380" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" />
+      <polyline points="-136.810,144.280 -109.750,144.280 -109.750,222.260 -66.500,222.260" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" />
+    </g>
+    <g id="token-paths-3">
+      <polyline points="0.000,-520.550 0.000,-7.050" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" stroke-dasharray="7.785" />
+      <polyline points="-28.320,27.050 -28.320,200.600" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" stroke-dasharray="7.785" />
+      <polyline points="26.770,27.410 26.770,57.470 65.750,57.470 65.750,77.100" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" stroke-dasharray="7.785" />
+      <polyline points="65.750,151.600 65.750,180.790 26.770,180.790 26.770,200.600" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" stroke-dasharray="7.785" />
+      <polyline points="0.000,237.230 0.000,266.800" fill="none" stroke="#000000" stroke-width="2.58" marker-end="url(#arrow)" stroke-dasharray="7.785" />
+    </g>
+    <g id="skip-3-branch">
+      <polygon points="-47.599999999999994,0 47.599999999999994,0 61.8,27.44 -61.8,27.44" fill="#76C1EB" stroke="#000000" stroke-width="2.58" stroke-linejoin="round" />
+      <text transform="translate(0.0 20.52) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">BRANCH</text>
+    </g>
+    <g id="skip-3-mux">
+      <polygon points="-61.8,209.06 61.8,209.06 47.599999999999994,236.5 -47.599999999999994,236.5" fill="#76C1EB" stroke="#000000" stroke-width="2.58" stroke-linejoin="round" />
+      <text transform="translate(-0.8 229.58) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">MUX</text>
+    </g>
+    <g id="skip-3-fork">
+      <rect x="-164.07" y="56.1" width="27.26" height="123.77" rx="0.55" fill="#EC968D" stroke="#000000" stroke-width="2.58" stroke-linejoin="round" />
+      <text transform="translate(-143.74 118.985) rotate(-90) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">FORK</text>
+    </g>
+    <g id="skip-3-sink">
+      <rect x="3.34" y="84.69" width="123.69" height="27.5" rx="0.55" fill="#D5D5D5" stroke="#000000" stroke-width="2.58" stroke-linejoin="round" />
+      <text transform="translate(65.185 104.84) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">SINK</text>
+    </g>
+    <g id="skip-3-source">
+      <rect x="3.34" y="124.08" width="123.69" height="27.5" rx="0.55" fill="#D5D5D5" stroke="#000000" stroke-width="2.58" stroke-linejoin="round" />
+      <text transform="translate(65.185 144.63) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">SOURCE</text>
+    </g>
+    <g id="port-labels-3">
+      <text transform="translate(-40.1 49.85) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">F</text>
+      <text transform="translate(38.9 49.85) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">T</text>
+      <text transform="translate(-40.1 198.83) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">F</text>
+      <text transform="translate(38.9 198.83) scale(1 0.975)" text-anchor="middle" font-family="DejaVu Sans" font-size="18.6">T</text>
+    </g>
+  </g>
+  <g id="interface-labels">
+    <text transform="translate(480.8 37.05) skewX(-12) scale(0.987 0.98)" text-anchor="middle" font-family="DejaVu Sans" font-size="22.5">Inputs arriving from Delay Generators</text>
+    <text transform="translate(37.1 453.0) rotate(-90) skewX(-12) scale(0.987 0.98)" text-anchor="middle" font-family="DejaVu Sans" font-size="22.5">Inputs arriving from Address Comparators</text>
+    <g id="join-output-caption">
+      <text transform="translate(345.1 876.15) skewX(-12) scale(0.987 0.98)" text-anchor="middle" font-family="DejaVu Sans" font-size="22.5">Outputs</text>
+      <text transform="translate(437.4 876.15) skewX(-12) scale(0.987 0.98)" text-anchor="middle" font-family="DejaVu Sans" font-size="22.5">feeding</text>
+      <text transform="translate(511.9 876.15) skewX(-12) scale(0.987 0.98)" text-anchor="middle" font-family="DejaVu Sans" font-size="22.5">JOIN</text>
+      <text transform="translate(599.9 876.15) skewX(-12) scale(0.987 0.98)" text-anchor="middle" font-family="DejaVu Sans" font-size="22.5">primitives</text>
+    </g>
+  </g>
+</svg>
