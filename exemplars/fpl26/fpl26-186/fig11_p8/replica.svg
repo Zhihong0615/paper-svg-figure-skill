@@ -1,0 +1,513 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1960" height="637" viewBox="0 0 1960 637">
+  <defs>
+    <pattern id="dots" patternUnits="userSpaceOnUse" x="203.945" y="284.845" width="29.02" height="29.02">
+      <circle cx="7.255" cy="7.255" r="3.22" fill="white" />
+      <circle cx="21.765" cy="7.255" r="3.22" fill="white" />
+      <circle cx="0" cy="21.765" r="3.22" fill="white" />
+      <circle cx="14.51" cy="21.765" r="3.22" fill="white" />
+      <circle cx="29.02" cy="21.765" r="3.22" fill="white" />
+    </pattern>
+    <pattern id="stripes" patternUnits="userSpaceOnUse" x="525.4" y="0" width="29.02" height="29.02">
+      <path d="M -29.02 29.02 l 29.02 -29.02" stroke="white" stroke-width="3.65" />
+      <path d="M 0.0 29.02 l 29.02 -29.02" stroke="white" stroke-width="3.65" />
+      <path d="M 29.02 29.02 l 29.02 -29.02" stroke="white" stroke-width="3.65" />
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1960" height="637" fill="#ffffff" />
+  <g id="operations">
+    <line x1="152.9" y1="507.7" x2="656.5" y2="507.7" stroke="#f8f8f8" stroke-width="2.8" />
+    <line x1="140.2" y1="507.7" x2="152.9" y2="507.7" stroke="#000000" stroke-width="2.9" />
+    <text x="127.9" y="519.2" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">0</text>
+    <line x1="152.9" y1="430.04" x2="656.5" y2="430.04" stroke="#f8f8f8" stroke-width="2.8" />
+    <line x1="140.2" y1="430.04" x2="152.9" y2="430.04" stroke="#000000" stroke-width="2.9" />
+    <text x="127.9" y="441.54" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">20</text>
+    <line x1="152.9" y1="352.38" x2="656.5" y2="352.38" stroke="#f8f8f8" stroke-width="2.8" />
+    <line x1="140.2" y1="352.38" x2="152.9" y2="352.38" stroke="#000000" stroke-width="2.9" />
+    <text x="127.9" y="363.88" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">40</text>
+    <line x1="152.9" y1="274.72" x2="656.5" y2="274.72" stroke="#f8f8f8" stroke-width="2.8" />
+    <line x1="140.2" y1="274.72" x2="152.9" y2="274.72" stroke="#000000" stroke-width="2.9" />
+    <text x="127.9" y="286.22" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">60</text>
+    <line x1="152.9" y1="197.06" x2="656.5" y2="197.06" stroke="#f8f8f8" stroke-width="2.8" />
+    <line x1="140.2" y1="197.06" x2="152.9" y2="197.06" stroke="#000000" stroke-width="2.9" />
+    <text x="127.9" y="208.56" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">80</text>
+    <line x1="152.9" y1="119.4" x2="656.5" y2="119.4" stroke="#f8f8f8" stroke-width="2.8" />
+    <line x1="140.2" y1="119.4" x2="152.9" y2="119.4" stroke="#000000" stroke-width="2.9" />
+    <text x="127.9" y="130.9" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">100</text>
+    <rect x="152.9" y="100.1" width="503.6" height="407.6" fill="none" stroke="black" stroke-width="2.9" />
+    <text x="47" y="303.9" text-anchor="middle" font-family="DejaVu Serif" font-size="34.5" font-weight="normal" fill="#000000" transform="rotate(-90 47 303.9)">Energy Breakdown (%)</text>
+    <g id="operations-N128">
+      <text x="210.9" y="580" text-anchor="middle" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">128</text>
+      <g id="operations-128-P1">
+        <rect x="175.72" y="133.7671" width="21.9" height="373.9329" fill="#7ec8e3" />
+        <rect x="175.72" y="133.7671" width="21.9" height="373.9329" fill="none" stroke="white" stroke-width="2" />
+        <rect x="175.72" y="128.3309" width="21.9" height="5.4362" fill="#ffb3ba" />
+        <rect x="175.72" y="128.3309" width="21.9" height="5.4362" fill="none" stroke="white" stroke-width="2" />
+        <rect x="175.72" y="119.4" width="21.9" height="8.9309" fill="#d4d5d4" />
+        <rect x="175.72" y="119.4" width="21.9" height="8.9309" fill="none" stroke="white" stroke-width="2" />
+        <text x="194.82" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 194.82000000000002 530.9)">P1</text>
+      </g>
+      <g id="operations-128-P2">
+        <rect x="199.95" y="135.7086" width="21.9" height="371.9914" fill="#7ec8e3" />
+        <rect x="199.95" y="135.7086" width="21.9" height="371.9914" fill="url(#dots)" />
+        <rect x="199.95" y="135.7086" width="21.9" height="371.9914" fill="none" stroke="white" stroke-width="2" />
+        <rect x="199.95" y="129.4958" width="21.9" height="6.2128" fill="#ffb3ba" />
+        <rect x="199.95" y="129.4958" width="21.9" height="6.2128" fill="url(#dots)" />
+        <rect x="199.95" y="129.4958" width="21.9" height="6.2128" fill="none" stroke="white" stroke-width="2" />
+        <rect x="199.95" y="119.4" width="21.9" height="10.0958" fill="#d4d5d4" />
+        <rect x="199.95" y="119.4" width="21.9" height="10.0958" fill="url(#dots)" />
+        <rect x="199.95" y="119.4" width="21.9" height="10.0958" fill="none" stroke="white" stroke-width="2" />
+        <text x="219.05" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 219.05 530.9)">P2</text>
+      </g>
+      <g id="operations-128-AL">
+        <rect x="224.18" y="259.9646" width="21.9" height="247.7354" fill="#7ec8e3" />
+        <rect x="224.18" y="259.9646" width="21.9" height="247.7354" fill="url(#stripes)" />
+        <rect x="224.18" y="259.9646" width="21.9" height="247.7354" fill="none" stroke="white" stroke-width="2" />
+        <rect x="224.18" y="124.8362" width="21.9" height="135.1284" fill="#ffb3ba" />
+        <rect x="224.18" y="124.8362" width="21.9" height="135.1284" fill="url(#stripes)" />
+        <rect x="224.18" y="124.8362" width="21.9" height="135.1284" fill="none" stroke="white" stroke-width="2" />
+        <rect x="224.18" y="119.4" width="21.9" height="5.4362" fill="#d4d5d4" />
+        <rect x="224.18" y="119.4" width="21.9" height="5.4362" fill="url(#stripes)" />
+        <rect x="224.18" y="119.4" width="21.9" height="5.4362" fill="none" stroke="white" stroke-width="2" />
+        <text x="243.28" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 243.28 530.9)">AL</text>
+      </g>
+      <text x="235.13" y="197" text-anchor="middle" font-family="DejaVu Serif" font-size="18" font-weight="bold" fill="#000000">35%</text>
+    </g>
+    <g id="operations-N256">
+      <text x="307.84" y="580" text-anchor="middle" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">256</text>
+      <g id="operations-256-P1">
+        <rect x="272.66" y="127.166" width="21.9" height="380.534" fill="#7ec8e3" />
+        <rect x="272.66" y="127.166" width="21.9" height="380.534" fill="none" stroke="white" stroke-width="2" />
+        <rect x="272.66" y="123.6713" width="21.9" height="3.4947" fill="#ffb3ba" />
+        <rect x="272.66" y="123.6713" width="21.9" height="3.4947" fill="none" stroke="white" stroke-width="2" />
+        <rect x="272.66" y="119.4" width="21.9" height="4.2713" fill="#d4d5d4" />
+        <rect x="272.66" y="119.4" width="21.9" height="4.2713" fill="none" stroke="white" stroke-width="2" />
+        <text x="291.76" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 291.76 530.9)">P1</text>
+      </g>
+      <g id="operations-256-P2">
+        <rect x="296.89" y="127.9426" width="21.9" height="379.7574" fill="#7ec8e3" />
+        <rect x="296.89" y="127.9426" width="21.9" height="379.7574" fill="url(#dots)" />
+        <rect x="296.89" y="127.9426" width="21.9" height="379.7574" fill="none" stroke="white" stroke-width="2" />
+        <rect x="296.89" y="123.283" width="21.9" height="4.6596" fill="#ffb3ba" />
+        <rect x="296.89" y="123.283" width="21.9" height="4.6596" fill="url(#dots)" />
+        <rect x="296.89" y="123.283" width="21.9" height="4.6596" fill="none" stroke="white" stroke-width="2" />
+        <rect x="296.89" y="119.4" width="21.9" height="3.883" fill="#d4d5d4" />
+        <rect x="296.89" y="119.4" width="21.9" height="3.883" fill="url(#dots)" />
+        <rect x="296.89" y="119.4" width="21.9" height="3.883" fill="none" stroke="white" stroke-width="2" />
+        <text x="315.99" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 315.99 530.9)">P2</text>
+      </g>
+      <g id="operations-256-AL">
+        <rect x="321.12" y="205.6026" width="21.9" height="302.0974" fill="#7ec8e3" />
+        <rect x="321.12" y="205.6026" width="21.9" height="302.0974" fill="url(#stripes)" />
+        <rect x="321.12" y="205.6026" width="21.9" height="302.0974" fill="none" stroke="white" stroke-width="2" />
+        <rect x="321.12" y="122.5064" width="21.9" height="83.0962" fill="#ffb3ba" />
+        <rect x="321.12" y="122.5064" width="21.9" height="83.0962" fill="url(#stripes)" />
+        <rect x="321.12" y="122.5064" width="21.9" height="83.0962" fill="none" stroke="white" stroke-width="2" />
+        <rect x="321.12" y="119.4" width="21.9" height="3.1064" fill="#d4d5d4" />
+        <rect x="321.12" y="119.4" width="21.9" height="3.1064" fill="url(#stripes)" />
+        <rect x="321.12" y="119.4" width="21.9" height="3.1064" fill="none" stroke="white" stroke-width="2" />
+        <text x="340.22" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 340.22 530.9)">AL</text>
+      </g>
+      <text x="332.07" y="169" text-anchor="middle" font-family="DejaVu Serif" font-size="18" font-weight="bold" fill="#000000">21%</text>
+    </g>
+    <g id="operations-N512">
+      <text x="404.78" y="580" text-anchor="middle" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">512</text>
+      <g id="operations-512-P1">
+        <rect x="369.6" y="123.6713" width="21.9" height="384.0287" fill="#7ec8e3" />
+        <rect x="369.6" y="123.6713" width="21.9" height="384.0287" fill="none" stroke="white" stroke-width="2" />
+        <rect x="369.6" y="121.3415" width="21.9" height="2.3298" fill="#ffb3ba" />
+        <rect x="369.6" y="121.3415" width="21.9" height="2.3298" fill="none" stroke="white" stroke-width="2" />
+        <rect x="369.6" y="119.4" width="21.9" height="1.9415" fill="#d4d5d4" />
+        <rect x="369.6" y="119.4" width="21.9" height="1.9415" fill="none" stroke="white" stroke-width="2" />
+        <text x="388.7" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 388.69999999999993 530.9)">P1</text>
+      </g>
+      <g id="operations-512-P2">
+        <rect x="393.83" y="124.0596" width="21.9" height="383.6404" fill="#7ec8e3" />
+        <rect x="393.83" y="124.0596" width="21.9" height="383.6404" fill="url(#dots)" />
+        <rect x="393.83" y="124.0596" width="21.9" height="383.6404" fill="none" stroke="white" stroke-width="2" />
+        <rect x="393.83" y="121.3415" width="21.9" height="2.7181" fill="#ffb3ba" />
+        <rect x="393.83" y="121.3415" width="21.9" height="2.7181" fill="url(#dots)" />
+        <rect x="393.83" y="121.3415" width="21.9" height="2.7181" fill="none" stroke="white" stroke-width="2" />
+        <rect x="393.83" y="119.4" width="21.9" height="1.9415" fill="#d4d5d4" />
+        <rect x="393.83" y="119.4" width="21.9" height="1.9415" fill="url(#dots)" />
+        <rect x="393.83" y="119.4" width="21.9" height="1.9415" fill="none" stroke="white" stroke-width="2" />
+        <text x="412.93" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 412.92999999999995 530.9)">P2</text>
+      </g>
+      <g id="operations-512-AL">
+        <rect x="418.06" y="167.5492" width="21.9" height="340.1508" fill="#7ec8e3" />
+        <rect x="418.06" y="167.5492" width="21.9" height="340.1508" fill="url(#stripes)" />
+        <rect x="418.06" y="167.5492" width="21.9" height="340.1508" fill="none" stroke="white" stroke-width="2" />
+        <rect x="418.06" y="120.9532" width="21.9" height="46.596" fill="#ffb3ba" />
+        <rect x="418.06" y="120.9532" width="21.9" height="46.596" fill="url(#stripes)" />
+        <rect x="418.06" y="120.9532" width="21.9" height="46.596" fill="none" stroke="white" stroke-width="2" />
+        <rect x="418.06" y="119.4" width="21.9" height="1.5532" fill="#d4d5d4" />
+        <rect x="418.06" y="119.4" width="21.9" height="1.5532" fill="url(#stripes)" />
+        <rect x="418.06" y="119.4" width="21.9" height="1.5532" fill="none" stroke="white" stroke-width="2" />
+        <text x="437.16" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 437.15999999999997 530.9)">AL</text>
+      </g>
+      <text x="429.01" y="150" text-anchor="middle" font-family="DejaVu Serif" font-size="18" font-weight="bold" fill="#000000">12%</text>
+    </g>
+    <g id="operations-N1024">
+      <text x="501.72" y="580" text-anchor="middle" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">1024</text>
+      <g id="operations-1024-P1">
+        <rect x="466.54" y="121.7298" width="21.9" height="385.9702" fill="#7ec8e3" />
+        <rect x="466.54" y="121.7298" width="21.9" height="385.9702" fill="none" stroke="white" stroke-width="2" />
+        <rect x="466.54" y="120.3707" width="21.9" height="1.359" fill="#ffb3ba" />
+        <rect x="466.54" y="120.3707" width="21.9" height="1.359" fill="none" stroke="white" stroke-width="2" />
+        <rect x="466.54" y="119.4" width="21.9" height="0.9708" fill="#d4d5d4" />
+        <rect x="466.54" y="119.4" width="21.9" height="0.9708" fill="none" stroke="white" stroke-width="2" />
+        <text x="485.64" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 485.64 530.9)">P1</text>
+      </g>
+      <g id="operations-1024-P2">
+        <rect x="490.77" y="122.1181" width="21.9" height="385.5819" fill="#7ec8e3" />
+        <rect x="490.77" y="122.1181" width="21.9" height="385.5819" fill="url(#dots)" />
+        <rect x="490.77" y="122.1181" width="21.9" height="385.5819" fill="none" stroke="white" stroke-width="2" />
+        <rect x="490.77" y="120.5649" width="21.9" height="1.5532" fill="#ffb3ba" />
+        <rect x="490.77" y="120.5649" width="21.9" height="1.5532" fill="url(#dots)" />
+        <rect x="490.77" y="120.5649" width="21.9" height="1.5532" fill="none" stroke="white" stroke-width="2" />
+        <rect x="490.77" y="119.4" width="21.9" height="1.1649" fill="#d4d5d4" />
+        <rect x="490.77" y="119.4" width="21.9" height="1.1649" fill="url(#dots)" />
+        <rect x="490.77" y="119.4" width="21.9" height="1.1649" fill="none" stroke="white" stroke-width="2" />
+        <text x="509.87" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 509.87 530.9)">P2</text>
+      </g>
+      <g id="operations-1024-AL">
+        <rect x="515" y="145.4161" width="21.9" height="362.2839" fill="#7ec8e3" />
+        <rect x="515" y="145.4161" width="21.9" height="362.2839" fill="url(#stripes)" />
+        <rect x="515" y="145.4161" width="21.9" height="362.2839" fill="none" stroke="white" stroke-width="2" />
+        <rect x="515" y="120.1766" width="21.9" height="25.2395" fill="#ffb3ba" />
+        <rect x="515" y="120.1766" width="21.9" height="25.2395" fill="url(#stripes)" />
+        <rect x="515" y="120.1766" width="21.9" height="25.2395" fill="none" stroke="white" stroke-width="2" />
+        <rect x="515" y="119.4" width="21.9" height="0.7766" fill="#d4d5d4" />
+        <rect x="515" y="119.4" width="21.9" height="0.7766" fill="url(#stripes)" />
+        <rect x="515" y="119.4" width="21.9" height="0.7766" fill="none" stroke="white" stroke-width="2" />
+        <text x="534.1" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 534.1 530.9)">AL</text>
+      </g>
+    </g>
+    <g id="operations-N2048">
+      <text x="598.66" y="580" text-anchor="middle" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">2048</text>
+      <g id="operations-2048-P1">
+        <rect x="563.48" y="120.5649" width="21.9" height="387.1351" fill="#7ec8e3" />
+        <rect x="563.48" y="120.5649" width="21.9" height="387.1351" fill="none" stroke="white" stroke-width="2" />
+        <rect x="563.48" y="119.9825" width="21.9" height="0.5824" fill="#ffb3ba" />
+        <rect x="563.48" y="119.9825" width="21.9" height="0.5824" fill="none" stroke="white" stroke-width="2" />
+        <rect x="563.48" y="119.4" width="21.9" height="0.5825" fill="#d4d5d4" />
+        <rect x="563.48" y="119.4" width="21.9" height="0.5825" fill="none" stroke="white" stroke-width="2" />
+        <text x="582.58" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 582.5799999999999 530.9)">P1</text>
+      </g>
+      <g id="operations-2048-P2">
+        <rect x="587.71" y="120.5649" width="21.9" height="387.1351" fill="#7ec8e3" />
+        <rect x="587.71" y="120.5649" width="21.9" height="387.1351" fill="url(#dots)" />
+        <rect x="587.71" y="120.5649" width="21.9" height="387.1351" fill="none" stroke="white" stroke-width="2" />
+        <rect x="587.71" y="119.9825" width="21.9" height="0.5824" fill="#ffb3ba" />
+        <rect x="587.71" y="119.9825" width="21.9" height="0.5824" fill="url(#dots)" />
+        <rect x="587.71" y="119.9825" width="21.9" height="0.5824" fill="none" stroke="white" stroke-width="2" />
+        <rect x="587.71" y="119.4" width="21.9" height="0.5825" fill="#d4d5d4" />
+        <rect x="587.71" y="119.4" width="21.9" height="0.5825" fill="url(#dots)" />
+        <rect x="587.71" y="119.4" width="21.9" height="0.5825" fill="none" stroke="white" stroke-width="2" />
+        <text x="606.81" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 606.81 530.9)">P2</text>
+      </g>
+      <g id="operations-2048-AL">
+        <rect x="611.94" y="132.6022" width="21.9" height="375.0978" fill="#7ec8e3" />
+        <rect x="611.94" y="132.6022" width="21.9" height="375.0978" fill="url(#stripes)" />
+        <rect x="611.94" y="132.6022" width="21.9" height="375.0978" fill="none" stroke="white" stroke-width="2" />
+        <rect x="611.94" y="119.7883" width="21.9" height="12.8139" fill="#ffb3ba" />
+        <rect x="611.94" y="119.7883" width="21.9" height="12.8139" fill="url(#stripes)" />
+        <rect x="611.94" y="119.7883" width="21.9" height="12.8139" fill="none" stroke="white" stroke-width="2" />
+        <rect x="611.94" y="119.4" width="21.9" height="0.3883" fill="#d4d5d4" />
+        <rect x="611.94" y="119.4" width="21.9" height="0.3883" fill="url(#stripes)" />
+        <rect x="611.94" y="119.4" width="21.9" height="0.3883" fill="none" stroke="white" stroke-width="2" />
+        <text x="631.04" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 631.04 530.9)">AL</text>
+      </g>
+    </g>
+  </g>
+  <g id="components">
+    <line x1="838.7" y1="507.7" x2="1342.3" y2="507.7" stroke="#f8f8f8" stroke-width="2.8" />
+    <line x1="826" y1="507.7" x2="838.7" y2="507.7" stroke="#000000" stroke-width="2.9" />
+    <text x="813.7" y="519.2" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">0.0</text>
+    <line x1="838.7" y1="410.625" x2="1342.3" y2="410.625" stroke="#f8f8f8" stroke-width="2.8" />
+    <line x1="826" y1="410.625" x2="838.7" y2="410.625" stroke="#000000" stroke-width="2.9" />
+    <text x="813.7" y="422.125" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">0.5</text>
+    <line x1="838.7" y1="313.55" x2="1342.3" y2="313.55" stroke="#f8f8f8" stroke-width="2.8" />
+    <line x1="826" y1="313.55" x2="838.7" y2="313.55" stroke="#000000" stroke-width="2.9" />
+    <text x="813.7" y="325.05" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">1.0</text>
+    <line x1="838.7" y1="216.475" x2="1342.3" y2="216.475" stroke="#f8f8f8" stroke-width="2.8" />
+    <line x1="826" y1="216.475" x2="838.7" y2="216.475" stroke="#000000" stroke-width="2.9" />
+    <text x="813.7" y="227.975" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">1.5</text>
+    <line x1="838.7" y1="119.4" x2="1342.3" y2="119.4" stroke="#f8f8f8" stroke-width="2.8" />
+    <line x1="826" y1="119.4" x2="838.7" y2="119.4" stroke="#000000" stroke-width="2.9" />
+    <text x="813.7" y="130.9" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">2.0</text>
+    <rect x="838.7" y="100.1" width="503.6" height="407.6" fill="none" stroke="black" stroke-width="2.9" />
+    <text x="743" y="303.9" text-anchor="middle" font-family="DejaVu Serif" font-size="34.5" font-weight="normal" fill="#000000" transform="rotate(-90 743 303.9)">Per-component breakdown</text>
+    <line x1="840.2" y1="313.55" x2="1340.8" y2="313.55" stroke="#c6cdd8" stroke-width="3.7" stroke-dasharray="4 5.6" />
+    <g id="components-N128">
+      <text x="896.6" y="580" text-anchor="middle" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">128</text>
+      <g id="components-128-P1">
+        <rect x="861.42" y="456.8327" width="21.9" height="50.8673" fill="#2b9e8f" />
+        <rect x="861.42" y="456.8327" width="21.9" height="50.8673" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="861.42" y="420.9149" width="21.9" height="35.9177" fill="#b5ead7" />
+        <rect x="861.42" y="420.9149" width="21.9" height="35.9177" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="861.42" y="289.2812" width="21.9" height="131.6337" fill="#ffdac1" />
+        <rect x="861.42" y="289.2812" width="21.9" height="131.6337" fill="none" stroke="white" stroke-width="1.25" />
+        <text x="880.52" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 880.52 530.9)">P1</text>
+      </g>
+      <g id="components-128-P2">
+        <rect x="885.65" y="481.1014" width="21.9" height="26.5986" fill="#2b9e8f" />
+        <rect x="885.65" y="481.1014" width="21.9" height="26.5986" fill="url(#dots)" />
+        <rect x="885.65" y="481.1014" width="21.9" height="26.5986" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="885.65" y="444.2129" width="21.9" height="36.8885" fill="#b5ead7" />
+        <rect x="885.65" y="444.2129" width="21.9" height="36.8885" fill="url(#dots)" />
+        <rect x="885.65" y="444.2129" width="21.9" height="36.8885" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="885.65" y="313.55" width="21.9" height="130.663" fill="#ffdac1" />
+        <rect x="885.65" y="313.55" width="21.9" height="130.663" fill="url(#dots)" />
+        <rect x="885.65" y="313.55" width="21.9" height="130.663" fill="none" stroke="white" stroke-width="1.25" />
+        <text x="904.75" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 904.75 530.9)">P2</text>
+      </g>
+      <g id="components-128-AL">
+        <rect x="909.88" y="377.2312" width="21.9" height="130.4688" fill="#b5ead7" />
+        <rect x="909.88" y="377.2312" width="21.9" height="130.4688" fill="url(#stripes)" />
+        <rect x="909.88" y="377.2312" width="21.9" height="130.4688" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="909.88" y="128.9133" width="21.9" height="248.3178" fill="#ffdac1" />
+        <rect x="909.88" y="128.9133" width="21.9" height="248.3178" fill="url(#stripes)" />
+        <rect x="909.88" y="128.9133" width="21.9" height="248.3178" fill="none" stroke="white" stroke-width="1.25" />
+        <text x="928.98" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 928.98 530.9)">AL</text>
+      </g>
+      <text x="920.83" y="173" text-anchor="middle" font-family="DejaVu Serif" font-size="22" font-weight="bold" fill="#333332">1.9×</text>
+    </g>
+    <g id="components-N256">
+      <text x="993.54" y="580" text-anchor="middle" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">256</text>
+      <g id="components-256-P1">
+        <rect x="958.36" y="450.8141" width="21.9" height="56.886" fill="#2b9e8f" />
+        <rect x="958.36" y="450.8141" width="21.9" height="56.886" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="958.36" y="411.7899" width="21.9" height="39.0242" fill="#b5ead7" />
+        <rect x="958.36" y="411.7899" width="21.9" height="39.0242" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="958.36" y="285.5924" width="21.9" height="126.1975" fill="#ffdac1" />
+        <rect x="958.36" y="285.5924" width="21.9" height="126.1975" fill="none" stroke="white" stroke-width="1.25" />
+        <text x="977.46" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 977.4599999999999 530.9)">P1</text>
+      </g>
+      <g id="components-256-P2">
+        <rect x="982.59" y="478.7716" width="21.9" height="28.9283" fill="#2b9e8f" />
+        <rect x="982.59" y="478.7716" width="21.9" height="28.9283" fill="url(#dots)" />
+        <rect x="982.59" y="478.7716" width="21.9" height="28.9283" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="982.59" y="438.7767" width="21.9" height="39.9949" fill="#b5ead7" />
+        <rect x="982.59" y="438.7767" width="21.9" height="39.9949" fill="url(#dots)" />
+        <rect x="982.59" y="438.7767" width="21.9" height="39.9949" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="982.59" y="313.55" width="21.9" height="125.2268" fill="#ffdac1" />
+        <rect x="982.59" y="313.55" width="21.9" height="125.2268" fill="url(#dots)" />
+        <rect x="982.59" y="313.55" width="21.9" height="125.2268" fill="none" stroke="white" stroke-width="1.25" />
+        <text x="1001.69" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 1001.6899999999999 530.9)">P2</text>
+      </g>
+      <g id="components-256-AL">
+        <rect x="1006.82" y="434.3113" width="21.9" height="73.3887" fill="#b5ead7" />
+        <rect x="1006.82" y="434.3113" width="21.9" height="73.3887" fill="url(#stripes)" />
+        <rect x="1006.82" y="434.3113" width="21.9" height="73.3887" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1006.82" y="157.0651" width="21.9" height="277.2462" fill="#ffdac1" />
+        <rect x="1006.82" y="157.0651" width="21.9" height="277.2462" fill="url(#stripes)" />
+        <rect x="1006.82" y="157.0651" width="21.9" height="277.2462" fill="none" stroke="white" stroke-width="1.25" />
+        <text x="1025.92" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 1025.92 530.9)">AL</text>
+      </g>
+      <text x="1017.77" y="173" text-anchor="middle" font-family="DejaVu Serif" font-size="22" font-weight="bold" fill="#333332">1.8×</text>
+    </g>
+    <g id="components-N512">
+      <text x="1090.48" y="580" text-anchor="middle" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">512</text>
+      <g id="components-512-P1">
+        <rect x="1055.3" y="447.7077" width="21.9" height="59.9924" fill="#2b9e8f" />
+        <rect x="1055.3" y="447.7077" width="21.9" height="59.9924" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1055.3" y="404.8005" width="21.9" height="42.9072" fill="#b5ead7" />
+        <rect x="1055.3" y="404.8005" width="21.9" height="42.9072" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1055.3" y="283.4567" width="21.9" height="121.3438" fill="#ffdac1" />
+        <rect x="1055.3" y="283.4567" width="21.9" height="121.3438" fill="none" stroke="white" stroke-width="1.25" />
+        <text x="1074.4" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 1074.4 530.9)">P1</text>
+      </g>
+      <g id="components-512-P2">
+        <rect x="1079.53" y="477.0243" width="21.9" height="30.6757" fill="#2b9e8f" />
+        <rect x="1079.53" y="477.0243" width="21.9" height="30.6757" fill="url(#dots)" />
+        <rect x="1079.53" y="477.0243" width="21.9" height="30.6757" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1079.53" y="434.8937" width="21.9" height="42.1305" fill="#b5ead7" />
+        <rect x="1079.53" y="434.8937" width="21.9" height="42.1305" fill="url(#dots)" />
+        <rect x="1079.53" y="434.8937" width="21.9" height="42.1305" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1079.53" y="313.55" width="21.9" height="121.3438" fill="#ffdac1" />
+        <rect x="1079.53" y="313.55" width="21.9" height="121.3438" fill="url(#dots)" />
+        <rect x="1079.53" y="313.55" width="21.9" height="121.3438" fill="none" stroke="white" stroke-width="1.25" />
+        <text x="1098.63" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 1098.63 530.9)">P2</text>
+      </g>
+      <g id="components-512-AL">
+        <rect x="1103.76" y="467.8992" width="21.9" height="39.8008" fill="#b5ead7" />
+        <rect x="1103.76" y="467.8992" width="21.9" height="39.8008" fill="url(#stripes)" />
+        <rect x="1103.76" y="467.8992" width="21.9" height="39.8008" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1103.76" y="172.2088" width="21.9" height="295.6904" fill="#ffdac1" />
+        <rect x="1103.76" y="172.2088" width="21.9" height="295.6904" fill="url(#stripes)" />
+        <rect x="1103.76" y="172.2088" width="21.9" height="295.6904" fill="none" stroke="white" stroke-width="1.25" />
+        <text x="1122.86" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 1122.8600000000001 530.9)">AL</text>
+      </g>
+      <text x="1114.71" y="173" text-anchor="middle" font-family="DejaVu Serif" font-size="22" font-weight="bold" fill="#333332">1.7×</text>
+    </g>
+    <g id="components-N1024">
+      <text x="1187.42" y="580" text-anchor="middle" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">1024</text>
+      <g id="components-1024-P1">
+        <rect x="1152.24" y="444.9896" width="21.9" height="62.7105" fill="#2b9e8f" />
+        <rect x="1152.24" y="444.9896" width="21.9" height="62.7105" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1152.24" y="400.7233" width="21.9" height="44.2662" fill="#b5ead7" />
+        <rect x="1152.24" y="400.7233" width="21.9" height="44.2662" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1152.24" y="282.0977" width="21.9" height="118.6256" fill="#ffdac1" />
+        <rect x="1152.24" y="282.0977" width="21.9" height="118.6256" fill="none" stroke="white" stroke-width="1.25" />
+        <text x="1171.34" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 1171.3400000000001 530.9)">P1</text>
+      </g>
+      <g id="components-1024-P2">
+        <rect x="1176.47" y="476.4418" width="21.9" height="31.2582" fill="#2b9e8f" />
+        <rect x="1176.47" y="476.4418" width="21.9" height="31.2582" fill="url(#dots)" />
+        <rect x="1176.47" y="476.4418" width="21.9" height="31.2582" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1176.47" y="431.9815" width="21.9" height="44.4604" fill="#b5ead7" />
+        <rect x="1176.47" y="431.9815" width="21.9" height="44.4604" fill="url(#dots)" />
+        <rect x="1176.47" y="431.9815" width="21.9" height="44.4604" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1176.47" y="313.55" width="21.9" height="118.4315" fill="#ffdac1" />
+        <rect x="1176.47" y="313.55" width="21.9" height="118.4315" fill="url(#dots)" />
+        <rect x="1176.47" y="313.55" width="21.9" height="118.4315" fill="none" stroke="white" stroke-width="1.25" />
+        <text x="1195.57" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 1195.5700000000002 530.9)">P2</text>
+      </g>
+      <g id="components-1024-AL">
+        <rect x="1200.7" y="487.1201" width="21.9" height="20.5799" fill="#b5ead7" />
+        <rect x="1200.7" y="487.1201" width="21.9" height="20.5799" fill="url(#stripes)" />
+        <rect x="1200.7" y="487.1201" width="21.9" height="20.5799" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1200.7" y="179.1982" width="21.9" height="307.9219" fill="#ffdac1" />
+        <rect x="1200.7" y="179.1982" width="21.9" height="307.9219" fill="url(#stripes)" />
+        <rect x="1200.7" y="179.1982" width="21.9" height="307.9219" fill="none" stroke="white" stroke-width="1.25" />
+        <text x="1219.8" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 1219.8000000000002 530.9)">AL</text>
+      </g>
+      <text x="1211.65" y="173" text-anchor="middle" font-family="DejaVu Serif" font-size="22" font-weight="bold" fill="#333332">1.7×</text>
+    </g>
+    <g id="components-N2048">
+      <text x="1284.36" y="580" text-anchor="middle" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">2048</text>
+      <g id="components-2048-P1">
+        <rect x="1249.18" y="444.0188" width="21.9" height="63.6812" fill="#2b9e8f" />
+        <rect x="1249.18" y="444.0188" width="21.9" height="63.6812" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1249.18" y="398.3936" width="21.9" height="45.6252" fill="#b5ead7" />
+        <rect x="1249.18" y="398.3936" width="21.9" height="45.6252" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1249.18" y="281.1269" width="21.9" height="117.2666" fill="#ffdac1" />
+        <rect x="1249.18" y="281.1269" width="21.9" height="117.2666" fill="none" stroke="white" stroke-width="1.25" />
+        <text x="1268.28" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 1268.2800000000002 530.9)">P1</text>
+      </g>
+      <g id="components-2048-P2">
+        <rect x="1273.41" y="476.2477" width="21.9" height="31.4523" fill="#2b9e8f" />
+        <rect x="1273.41" y="476.2477" width="21.9" height="31.4523" fill="url(#dots)" />
+        <rect x="1273.41" y="476.2477" width="21.9" height="31.4523" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1273.41" y="431.0107" width="21.9" height="45.237" fill="#b5ead7" />
+        <rect x="1273.41" y="431.0107" width="21.9" height="45.237" fill="url(#dots)" />
+        <rect x="1273.41" y="431.0107" width="21.9" height="45.237" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1273.41" y="313.55" width="21.9" height="117.4608" fill="#ffdac1" />
+        <rect x="1273.41" y="313.55" width="21.9" height="117.4608" fill="url(#dots)" />
+        <rect x="1273.41" y="313.55" width="21.9" height="117.4608" fill="none" stroke="white" stroke-width="1.25" />
+        <text x="1292.51" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 1292.5100000000002 530.9)">P2</text>
+      </g>
+      <g id="components-2048-AL">
+        <rect x="1297.64" y="497.0217" width="21.9" height="10.6783" fill="#b5ead7" />
+        <rect x="1297.64" y="497.0217" width="21.9" height="10.6783" fill="url(#stripes)" />
+        <rect x="1297.64" y="497.0217" width="21.9" height="10.6783" fill="none" stroke="white" stroke-width="1.25" />
+        <rect x="1297.64" y="181.9163" width="21.9" height="315.1055" fill="#ffdac1" />
+        <rect x="1297.64" y="181.9163" width="21.9" height="315.1055" fill="url(#stripes)" />
+        <rect x="1297.64" y="181.9163" width="21.9" height="315.1055" fill="none" stroke="white" stroke-width="1.25" />
+        <text x="1316.74" y="530.9" text-anchor="middle" font-family="DejaVu Serif" font-size="28.8" font-weight="normal" fill="#000000" transform="rotate(-90 1316.7400000000002 530.9)">AL</text>
+      </g>
+      <text x="1308.59" y="173" text-anchor="middle" font-family="DejaVu Serif" font-size="22" font-weight="bold" fill="#333332">1.7×</text>
+    </g>
+  </g>
+  <g id="energy-ratios">
+    <line x1="1540.8" y1="101.5" x2="1540.8" y2="506.3" stroke="#f3f3f3" stroke-width="2.9" />
+    <line x1="1540.8" y1="507.7" x2="1540.8" y2="520.4" stroke="#000000" stroke-width="2.9" />
+    <text x="1540.8" y="556" text-anchor="middle" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">128</text>
+    <line x1="1622.28" y1="101.5" x2="1622.28" y2="506.3" stroke="#f3f3f3" stroke-width="2.9" />
+    <line x1="1622.28" y1="507.7" x2="1622.28" y2="520.4" stroke="#000000" stroke-width="2.9" />
+    <text x="1622.28" y="556" text-anchor="middle" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">256</text>
+    <line x1="1703.76" y1="101.5" x2="1703.76" y2="506.3" stroke="#f3f3f3" stroke-width="2.9" />
+    <line x1="1703.76" y1="507.7" x2="1703.76" y2="520.4" stroke="#000000" stroke-width="2.9" />
+    <text x="1703.76" y="556" text-anchor="middle" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">512</text>
+    <line x1="1785.24" y1="101.5" x2="1785.24" y2="506.3" stroke="#f3f3f3" stroke-width="2.9" />
+    <line x1="1785.24" y1="507.7" x2="1785.24" y2="520.4" stroke="#000000" stroke-width="2.9" />
+    <text x="1785.24" y="556" text-anchor="middle" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">1024</text>
+    <line x1="1866.72" y1="101.5" x2="1866.72" y2="506.3" stroke="#f3f3f3" stroke-width="2.9" />
+    <line x1="1866.72" y1="507.7" x2="1866.72" y2="520.4" stroke="#000000" stroke-width="2.9" />
+    <text x="1866.72" y="556" text-anchor="middle" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">2048</text>
+    <line x1="1524.4" y1="472.3" x2="1883" y2="472.3" stroke="#f3f3f3" stroke-width="2.8" />
+    <line x1="1511.7" y1="472.3" x2="1524.4" y2="472.3" stroke="#000000" stroke-width="2.9" />
+    <text x="1499.4" y="483.8" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">1.0</text>
+    <line x1="1524.4" y1="401.44" x2="1883" y2="401.44" stroke="#f3f3f3" stroke-width="2.8" />
+    <line x1="1511.7" y1="401.44" x2="1524.4" y2="401.44" stroke="#000000" stroke-width="2.9" />
+    <text x="1499.4" y="412.94" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">1.2</text>
+    <line x1="1524.4" y1="330.58" x2="1883" y2="330.58" stroke="#f3f3f3" stroke-width="2.8" />
+    <line x1="1511.7" y1="330.58" x2="1524.4" y2="330.58" stroke="#000000" stroke-width="2.9" />
+    <text x="1499.4" y="342.08" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">1.4</text>
+    <line x1="1524.4" y1="259.72" x2="1883" y2="259.72" stroke="#f3f3f3" stroke-width="2.8" />
+    <line x1="1511.7" y1="259.72" x2="1524.4" y2="259.72" stroke="#000000" stroke-width="2.9" />
+    <text x="1499.4" y="271.22" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">1.6</text>
+    <line x1="1524.4" y1="188.86" x2="1883" y2="188.86" stroke="#f3f3f3" stroke-width="2.8" />
+    <line x1="1511.7" y1="188.86" x2="1524.4" y2="188.86" stroke="#000000" stroke-width="2.9" />
+    <text x="1499.4" y="200.36" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">1.8</text>
+    <line x1="1524.4" y1="118" x2="1883" y2="118" stroke="#f3f3f3" stroke-width="2.8" />
+    <line x1="1511.7" y1="118" x2="1524.4" y2="118" stroke="#000000" stroke-width="2.9" />
+    <text x="1499.4" y="129.5" text-anchor="end" font-family="DejaVu Serif" font-size="30.95" font-weight="normal" fill="#000000">2.0</text>
+    <rect x="1524.4" y="100.1" width="358.6" height="407.6" fill="none" stroke="black" stroke-width="2.9" />
+    <text x="1428" y="303.9" text-anchor="middle" font-family="DejaVu Serif" font-size="34.5" font-weight="normal" fill="#000000" transform="rotate(-90 1428 303.9)">Total energy ratio</text>
+    <line x1="1524.4" y1="472.3" x2="1881.5" y2="472.3" stroke="#c3cbd5" stroke-width="3.7" stroke-dasharray="4 5.6" />
+    <line x1="1524.4" y1="317.1166" x2="1881.5" y2="317.1166" stroke="#aaaaaa" stroke-width="3.7" stroke-dasharray="13.5 5.8" />
+    <line x1="1524.4" y1="232.4389" x2="1881.5" y2="232.4389" stroke="#aaaaaa" stroke-width="3.7" stroke-dasharray="13.5 5.8" />
+    <g id="DIMM-P2">
+      <polyline points="1540.8,366.01 1622.28,316.7623 1703.76,284.16670000000005 1785.24,262.9087 1866.72,250.1539" fill="none" stroke="#eea977" stroke-width="4.4" stroke-dasharray="16 7" />
+      <rect x="1535.6" y="360.81" width="10.4" height="10.4" fill="#eea977" stroke="white" stroke-width="1.3" />
+      <rect x="1617.08" y="311.5623" width="10.4" height="10.4" fill="#eea977" stroke="white" stroke-width="1.3" />
+      <rect x="1698.56" y="278.9667" width="10.4" height="10.4" fill="#eea977" stroke="white" stroke-width="1.3" />
+      <rect x="1780.04" y="257.7087" width="10.4" height="10.4" fill="#eea977" stroke="white" stroke-width="1.3" />
+      <rect x="1861.52" y="244.9539" width="10.4" height="10.4" fill="#eea977" stroke="white" stroke-width="1.3" />
+    </g>
+    <g id="DIMM-P1">
+      <polyline points="1540.8,419.5093 1622.28,382.3078 1703.76,357.5068 1785.24,341.9176 1866.72,333.06010000000003" fill="none" stroke="#6abbb0" stroke-width="4.4" stroke-dasharray="16 7" />
+      <circle cx="1540.8" cy="419.5093" r="5.2" fill="#6abbb0" stroke="white" stroke-width="1.3" />
+      <circle cx="1622.28" cy="382.3078" r="5.2" fill="#6abbb0" stroke="white" stroke-width="1.3" />
+      <circle cx="1703.76" cy="357.5068" r="5.2" fill="#6abbb0" stroke="white" stroke-width="1.3" />
+      <circle cx="1785.24" cy="341.9176" r="5.2" fill="#6abbb0" stroke="white" stroke-width="1.3" />
+      <circle cx="1866.72" cy="333.0601" r="5.2" fill="#6abbb0" stroke="white" stroke-width="1.3" />
+    </g>
+    <g id="Overall-P2">
+      <polyline points="1540.8,135.71500000000003 1622.28,187.44279999999998 1703.76,214.3696 1785.24,227.47869999999998 1866.72,232.4389" fill="none" stroke="#e8853d" stroke-width="6.5" />
+      <rect x="1531.6" y="126.515" width="18.4" height="18.4" fill="#e8853d" stroke="white" stroke-width="2.4" />
+      <rect x="1613.08" y="178.2428" width="18.4" height="18.4" fill="#e8853d" stroke="white" stroke-width="2.4" />
+      <rect x="1694.56" y="205.1696" width="18.4" height="18.4" fill="#e8853d" stroke="white" stroke-width="2.4" />
+      <rect x="1776.04" y="218.2787" width="18.4" height="18.4" fill="#e8853d" stroke="white" stroke-width="2.4" />
+      <rect x="1857.52" y="223.2389" width="18.4" height="18.4" fill="#e8853d" stroke="white" stroke-width="2.4" />
+    </g>
+    <g id="Overall-P1">
+      <polyline points="1540.8,211.18089999999995 1622.28,267.5146 1703.76,296.5672 1785.24,310.7392 1866.72,316.7623" fill="none" stroke="#2b9e8f" stroke-width="6.5" />
+      <circle cx="1540.8" cy="211.1809" r="9.2" fill="#2b9e8f" stroke="white" stroke-width="2.4" />
+      <circle cx="1622.28" cy="267.5146" r="9.2" fill="#2b9e8f" stroke="white" stroke-width="2.4" />
+      <circle cx="1703.76" cy="296.5672" r="9.2" fill="#2b9e8f" stroke="white" stroke-width="2.4" />
+      <circle cx="1785.24" cy="310.7392" r="9.2" fill="#2b9e8f" stroke="white" stroke-width="2.4" />
+      <circle cx="1866.72" cy="316.7623" r="9.2" fill="#2b9e8f" stroke="white" stroke-width="2.4" />
+    </g>
+    <text x="1622" y="222" text-anchor="middle" font-family="DejaVu Serif" font-size="33" font-weight="bold" fill="#545554">1.7×</text>
+    <text x="1622" y="307" text-anchor="middle" font-family="DejaVu Serif" font-size="33" font-weight="bold" fill="#545554">1.4×</text>
+  </g>
+  <g id="legends">
+    <rect x="265.2" y="21.8" width="279.2" height="64.6" fill="#ffffff" rx="3.5" stroke="#d0d1d0" stroke-width="3.4" />
+    <rect x="819.3" y="21.8" width="542.3" height="64.6" fill="#ffffff" rx="3.5" stroke="#d0d1d0" stroke-width="3.4" />
+    <rect x="1469.7" y="21.8" width="467.9" height="64.6" fill="#ffffff" rx="3.5" stroke="#d0d1d0" stroke-width="3.4" />
+    <rect x="275" y="32.85" width="36.2" height="10.3" fill="#7ec8e3" />
+    <text x="318.5" y="44.85" text-anchor="start" font-family="DejaVu Serif" font-size="20" font-weight="normal" fill="#000000">DIMM</text>
+    <rect x="275" y="62.15" width="36.2" height="10.3" fill="#ffb3ba" />
+    <text x="318.5" y="74.15" text-anchor="start" font-family="DejaVu Serif" font-size="20" font-weight="normal" fill="#000000">Proj+FFN</text>
+    <rect x="433.7" y="32.85" width="36.2" height="10.3" fill="#d4d5d4" />
+    <text x="477.2" y="44.85" text-anchor="start" font-family="DejaVu Serif" font-size="20" font-weight="normal" fill="#000000">Other</text>
+    <rect x="829" y="32.85" width="36.2" height="10.3" fill="#2b9e8f" />
+    <text x="871" y="44.85" text-anchor="start" font-family="DejaVu Serif" font-size="20" font-weight="normal" fill="#000000">Crossbar</text>
+    <rect x="829" y="62.15" width="36.2" height="10.3" fill="#b5ead7" />
+    <text x="871" y="74.15" text-anchor="start" font-family="DejaVu Serif" font-size="20" font-weight="normal" fill="#000000">Conversion (ACAM/ADC)</text>
+    <rect x="1132" y="32.85" width="36.2" height="10.3" fill="#ffdac1" />
+    <text x="1175.5" y="44.85" text-anchor="start" font-family="DejaVu Serif" font-size="20" font-weight="normal" fill="#000000">Rest FPGA Fabric</text>
+    <line x1="1475" y1="38" x2="1520.3" y2="38" stroke="#2b9e8f" stroke-width="5.7" />
+    <text x="1523.1" y="44.85" text-anchor="start" font-family="DejaVu Serif" font-size="20" font-weight="normal" fill="#000000">Azure-Lily / Proposed-1</text>
+    <line x1="1475" y1="67.3" x2="1520.3" y2="67.3" stroke="#e8853d" stroke-width="5.7" />
+    <text x="1523.1" y="74.15" text-anchor="start" font-family="DejaVu Serif" font-size="20" font-weight="normal" fill="#000000">Azure-Lily / Proposed-2</text>
+    <line x1="1767.6" y1="38" x2="1812.9" y2="38" stroke="#000000" stroke-width="5.7" />
+    <text x="1816" y="44.85" text-anchor="start" font-family="DejaVu Serif" font-size="20" font-weight="normal" fill="#000000">Overall</text>
+    <line x1="1770" y1="67.3" x2="1815.3" y2="67.3" stroke="#4c4c4c" stroke-width="4.5" stroke-dasharray="16 7" />
+    <text x="1816" y="74.15" text-anchor="start" font-family="DejaVu Serif" font-size="20" font-weight="normal" fill="#000000">DIMM only</text>
+  </g>
+  <text x="975.8" y="609" text-anchor="middle" font-family="DejaVu Serif" font-size="34.5" font-weight="normal" fill="#000000">Sequence Length (N)</text>
+</svg>

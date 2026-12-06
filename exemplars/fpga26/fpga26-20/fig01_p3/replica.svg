@@ -1,0 +1,356 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="607" viewBox="0 0 1060 607">
+  <title>TeLLMe prefill and generation dataflow</title>
+  <defs>
+    <marker id="standard" markerUnits="userSpaceOnUse" markerWidth="8.705" markerHeight="8.705" refX="4.3525" refY="4.3525" orient="auto-start-reverse">
+      <polygon points="0,0 8.705,4.3525 0,8.705" fill="#404040" />
+    </marker>
+    <marker id="wide" markerUnits="userSpaceOnUse" markerWidth="9.79" markerHeight="9.79" refX="4.895" refY="4.895" orient="auto-start-reverse">
+      <polygon points="0,0 9.79,4.895 0,9.79" fill="#404040" />
+    </marker>
+    <clipPath id="header-crop">
+      <rect x="0" y="0" width="1040" height="65" />
+    </clipPath>
+  </defs>
+  <rect width="1060" height="607" fill="#FFFFFF" />
+  <g id="running-title">
+    <polyline points="457.3,47.12 484.33,47.12" fill="none" stroke="#000000" stroke-width="1.7" />
+    <polyline points="557.0,47.12 612.68,47.12" fill="none" stroke="#000000" stroke-width="1.7" />
+    <g id="running-title-labels" clip-path="url(#header-crop)">
+      <text x="0.00 13.59 26.50 41.17 55.84 81.08 93.99 101.11 114.27 127.52 133.79 140.91 158.66 174.02 181.14 196.47 205.41 214.36 221.77 233.99 241.40 254.30 269.66 279.35 286.47 301.80 317.15 332.25 341.74 351.43 365.67 375.16 390.49 405.84 420.94 428.07 441.66 454.56 464.68 480.03 493.74 503.85 518.27 525.39 540.06 554.73 579.97 587.10 603.02 613.14 626.04 634.99 642.40 649.58 656.76 663.88 677.58 692.94 708.04 715.16 735.39 748.30 760.52 774.76 789.86 802.77 809.89 827.64 839.86 852.08 864.99 872.17 885.08 895.19 908.89 918.58 932.83 942.94 950.06 970.63 978.04 987.73" y="0" transform="translate(21.119999999999997 41.18) scale(1.02 1)" font-family="Lato" font-size="26.299" font-weight="normal" fill="#000000">TeLLMe v2: An Efficient End-to-End Ternary LLM Prefill and Decode Accelerator with</text>
+    </g>
+  </g>
+  <g id="prefill-attention">
+    <rect x="22.09" y="87.5" width="208.75" height="495.14" rx="8.54" fill="#E8E8E8" stroke-width="0.0" />
+    <rect x="105.57" y="178.12" width="54.32" height="27.68" rx="4.61" fill="#83CAEB" stroke="#205F9A" stroke-width="2.18" />
+    <rect x="172.42" y="178.29" width="54.32" height="27.68" rx="4.61" fill="#83CAEB" stroke="#205F9A" stroke-width="2.18" />
+    <rect x="39.06" y="121.53" width="187.68" height="27.68" rx="4.61" fill="#FDCC06" stroke="#F1B800" stroke-width="2.18" />
+    <polyline points="132.73,149.13 132.65355443254353,173.67752110546664" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="132.07,161.49 66.48,161.49 66.48,174.2475" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="132.64,161.49 199.38,161.49 199.38,173.7375" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="105.74" y="220.94" width="54.84" height="18.98" rx="3.16" fill="#E49EDD" stroke="#781F6D" stroke-width="2.18" />
+    <rect x="173.29" y="220.77" width="52.93" height="18.63" rx="3.1" fill="#E49EDD" stroke="#781F6D" stroke-width="2.18" />
+    <polyline points="66.51,206.23 66.2453781425761,216.20902951811718" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <circle cx="111.66" cy="291.37" r="9.31" fill="#FFFFFF" stroke="#000000" stroke-width="1.45" />
+    <g transform="rotate(45 111.66 291.37)">
+      <polyline points="102.35,291.37 120.97,291.37" fill="none" stroke="#000000" stroke-width="1.45" />
+      <polyline points="111.66,282.06 111.66,300.68" fill="none" stroke="#000000" stroke-width="1.45" />
+    </g>
+    <polyline points="133.29,268.73 133.29,291.3 125.3225,291.3" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="59.78" y="312.35" width="61.46" height="18.8" rx="3.13" fill="#F1AA84" stroke="#C04F14" stroke-width="2.18" />
+    <circle cx="145.95" cy="322.18" r="9.31" fill="#FFFFFF" stroke="#000000" stroke-width="1.45" />
+    <g transform="rotate(45 145.95 322.18)">
+      <polyline points="136.64,322.18 155.26,322.18" fill="none" stroke="#000000" stroke-width="1.45" />
+      <polyline points="145.95,312.87 145.95,331.49" fill="none" stroke="#000000" stroke-width="1.45" />
+    </g>
+    <polyline points="146.46,389.73 146.30191490079076,398.12827089549126" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="87.98" y="434.22" width="116.65" height="20.02" rx="3.34" fill="#83CAEB" stroke="#205F9A" stroke-width="2.18" />
+    <polyline points="146.22,421.94 146.22,429.8375" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <circle cx="145.38" cy="501.04" r="9.42" fill="#FFFFFF" stroke="#000000" stroke-width="1.45" />
+    <g transform="rotate(0 145.38 501.04)">
+      <polyline points="135.96,501.04 154.79999999999998,501.04" fill="none" stroke="#000000" stroke-width="1.45" />
+      <polyline points="145.38,491.62 145.38,510.46000000000004" fill="none" stroke="#000000" stroke-width="1.45" />
+    </g>
+    <polyline points="132.81,121.45 132.81,95.33 25.55,95.33 25.55,501.0 131.7175,501.0" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="146.22,454.15 146.37460352230804,462.02833782427933" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="145.17,510.38 145.22117612875653,518.1075954422358" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="87.11" y="522.48" width="116.65" height="27.68" rx="4.61" fill="#C2F0C7" stroke="#46D35A" stroke-width="2.18" />
+    <rect x="39.41" y="178.64" width="54.32" height="27.68" rx="4.61" fill="#83CAEB" stroke="#205F9A" stroke-width="2.18" />
+    <rect x="39.23" y="220.6" width="53.8" height="19.33" rx="3.22" fill="#E49EDD" stroke="#781F6D" stroke-width="2.18" />
+    <polyline points="132.64,205.71 132.93930336845364,216.49917380568547" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="199.49,205.88 199.69569884940609,216.49831646761754" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polygon points="49.68,269.0 53.7925,252.46 78.4675,252.46 82.58,269.0" fill="#FAE2D5" stroke="#C04F14" stroke-width="2.176" />
+    <polygon points="116.88,268.83 120.99249999999999,252.46 145.6675,252.46 149.78,268.83" fill="#FAE2D5" stroke="#C04F14" stroke-width="2.176" />
+    <path d="M30.7,289.23 H81.71 V304.12 A25.505,2.48 0 0 1 30.7,304.12 Z" fill="#F6C5AC" stroke="#13501B" stroke-width="2.176" />
+    <ellipse cx="56.205" cy="289.23" rx="25.505" ry="2.48" fill="#F9DDCE" stroke="#13501B" stroke-width="2.176" />
+    <path d="M174.68,286.27000000000004 H225.87 V301.16 A25.595,2.48 0 0 1 174.68,301.16 Z" fill="#F6C5AC" stroke="#13501B" stroke-width="2.176" />
+    <ellipse cx="200.275" cy="286.27000000000004" rx="25.595" ry="2.48" fill="#F9DDCE" stroke="#13501B" stroke-width="2.176" />
+    <polyline points="111.63,300.77 111.63,302.09 90.51,302.09 90.51,308.0275" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="66.17,239.83 66.14374105227897,248.1475216906362" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="199.67,239.31 200.0488851003633,279.41769419559836" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="133.16,239.83 133.24473644778672,247.97773536410745" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="88.16" y="466.6" width="116.65" height="20.02" rx="3.34" fill="#E49EDD" stroke="#781F6D" stroke-width="2.18" />
+    <polyline points="204.74,476.44 220.4,476.44 220.4,501.06 159.1025,501.06" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="87.98" y="402.53" width="116.65" height="19.5" rx="3.25" fill="#FDCC06" stroke="#FFC000" stroke-width="2.18" />
+    <polyline points="132.64,97.94 132.72140768778306,116.99753971001154" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="88.85" y="350.65" width="115.95" height="23.85" rx="3.98" fill="#C2F0C7" stroke="#46D35A" stroke-width="2.18" />
+    <rect x="88.42" y="551.99" width="115.95" height="16.19" rx="2.7" fill="#A6C9EB" stroke-width="0.0" />
+    <rect x="88.07" y="375.98" width="116.65" height="13.75" rx="2.29" fill="#A6C9EB" stroke-width="0.0" />
+    <polyline points="276.25,266.66 231.79,91.59" fill="none" stroke="#000000" stroke-width="2.18" stroke-dasharray="8.71 6.53" />
+    <polyline points="278.16,357.61 233.18,545.62" fill="none" stroke="#000000" stroke-width="2.18" stroke-dasharray="8.71 6.53" />
+    <polyline points="56.38,269.95 56.38,274.49 47.68,274.49 47.68,281.1975" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="173.29,230.08 167.91,230.08 167.91,322.19 159.62249863788296,322.1834434324667" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="121.15,321.66 132.16897319587446,321.94676573053675" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="145.87,331.58 146.13276809738704,344.6883742296509" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="86.09,536.24 68.13235834449664,536.3848846032269" fill="none" stroke="#404040" stroke-width="2.18" marker-end="url(#standard)" />
+    <rect x="103.13" y="116.83" width="60.06" height="153.38" rx="2.43" fill="none" stroke="#FF0000" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="3.817" />
+    <rect x="171.03" y="116.13" width="57.98" height="153.03" rx="2.34" fill="none" stroke="#FF0000" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="3.676" />
+    <rect x="29.14" y="276.83" width="200.21" height="61.11" rx="2.47" fill="none" stroke="#4EA72D" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="3.88" />
+    <rect x="83.63" y="346.47" width="122.22" height="46.48" rx="1.88" fill="none" stroke="#7D69D4" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="2.953" />
+    <rect x="83.28" y="400.09" width="122.04" height="113.34" rx="4.58" fill="none" stroke="#FF0000" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="7.194" />
+    <rect x="84.85" y="520.92" width="122.22" height="46.48" rx="1.88" fill="none" stroke="#7D69D4" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="2.953" />
+    <polyline points="79.54,269.43 85.99,269.43 85.99,291.28 97.88749999999999,291.28" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="36.1" y="117.7" width="60.06" height="153.03" rx="2.43" fill="none" stroke="#FF0000" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="3.817" />
+    <g id="prefill-attention-labels">
+      <text x="0.00 14.51 25.93 36.46 47.79" y="0" transform="translate(105.93 140.9) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Quant</text>
+      <text x="0.00 10.52 18.91" y="0" transform="translate(52.730000000000004 234.3) scale(0.96 1)" font-family="Inter" font-size="13.857" font-weight="bold" fill="#000000">Deq</text>
+      <text x="0.00 10.52 18.91" y="0" transform="translate(118.74000000000001 233.84) scale(0.96 1)" font-family="Inter" font-size="13.857" font-weight="bold" fill="#000000">Deq</text>
+      <text x="0.00 10.52 18.91" y="0" transform="translate(185.57999999999998 233.77) scale(0.96 1)" font-family="Inter" font-size="13.857" font-weight="bold" fill="#000000">Deq</text>
+      <text x="0.00 9.95 14.05 23.66 30.05 39.81" y="0" transform="translate(45.81 197.86) scale(0.96 1)" font-family="Inter" font-size="15.06" font-weight="bold" fill="#000000">K Proj</text>
+      <text x="0.00 12.40 16.50 26.11 32.50 42.26" y="0" transform="translate(108.87 195.56) scale(0.96 1)" font-family="Inter" font-size="15.06" font-weight="bold" fill="#000000">Q Proj</text>
+      <text x="0.00 10.70 14.80 24.41 30.80 40.56" y="0" transform="translate(178.32 196.41) scale(0.96 1)" font-family="Inter" font-size="15.06" font-weight="bold" fill="#000000">V Proj</text>
+      <text x="0.00 14.33 25.75 33.16 44.59 56.02 63.43 68.22 79.47 86.95 98.37" y="0" transform="translate(94.3 449.46) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Output Proj</text>
+      <text x="0.00 11.97 30.47 40.44 45.24 59.20 70.63 78.10" y="0" transform="translate(100.11 542.06) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">RMS Norm</text>
+      <text x="0.00 7.08 15.18 19.89 25.15 37.39 44.85" y="0" transform="translate(64.95 327.85) scale(0.96 1)" font-family="Inter" font-size="12.499" font-weight="bold" fill="#000000">Softmax</text>
+      <text x="0.00 5.93 11.60 17.18" y="0" transform="translate(56.07 263.34) scale(0.96 1)" font-family="Inter" font-size="8.736" font-weight="bold" fill="#000000">RoPE</text>
+      <text x="0.00 5.93 11.60 17.18" y="0" transform="translate(123.3 264.37) scale(0.96 1)" font-family="Inter" font-size="8.736" font-weight="bold" fill="#000000">RoPE</text>
+      <text x="0.00 7.46 10.54 17.79 24.54 30.16 37.42" y="0" transform="translate(35.910000000000004 302.68) scale(0.96 1)" font-family="Inter" font-size="11.297" font-weight="bold" fill="#000000">K Cache</text>
+      <text x="0.00 8.03 11.10 18.36 25.10 30.73 37.98" y="0" transform="translate(179.17999999999998 298.96) scale(0.96 1)" font-family="Inter" font-size="11.297" font-weight="bold" fill="#000000">V Cache</text>
+      <text x="0.00 14.51 25.93 36.46 47.79" y="0" transform="translate(119.03 417.99) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Quant</text>
+      <text x="0.00 13.38 24.05 30.58 41.98 53.40 63.93 75.26" y="0" transform="translate(105.60000000000001 481.83) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">De-quant</text>
+      <text x="0.00 15.81 27.28" y="0" transform="translate(184.95999999999998 109.22) scale(0.96 1)" font-family="Inter" font-size="15.06" font-weight="bold" fill="#000000">MHA</text>
+      <text x="0.00 7.28 11.24 19.76 28.33 31.94 45.85 53.77" y="0" transform="translate(117.23 565.22) scale(0.96 1)" font-family="Inter" font-size="13.252" font-weight="bold" fill="#000000">Find Max</text>
+      <text x="0.00 7.28 11.24 19.76 28.33 31.94 45.85 53.77" y="0" transform="translate(117.38000000000001 388.0) scale(0.96 1)" font-family="Inter" font-size="13.252" font-weight="bold" fill="#000000">Find Max</text>
+      <text x="0.00 11.97 30.47 40.44 45.24 59.20 70.63 78.10" y="0" transform="translate(103.06 369.48) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">RMS Norm</text>
+      <text x="0.00 8.28 16.56" y="0" transform="translate(29.13 541.76) scale(0.96 1)" font-family="Inter" font-size="15.06" font-weight="bold" fill="#000000">FFN</text>
+    </g>
+  </g>
+  <g id="decode-attention">
+    <rect x="672.17" y="85.23" width="204.57" height="497.4" rx="8.37" fill="#E8E8E8" stroke-width="0.0" />
+    <rect x="752.35" y="175.85" width="54.32" height="27.68" rx="4.61" fill="#83CAEB" stroke="#205F9A" stroke-width="2.18" />
+    <rect x="819.03" y="175.85" width="54.49" height="27.68" rx="4.61" fill="#83CAEB" stroke="#205F9A" stroke-width="2.18" />
+    <rect x="687.06" y="119.27" width="184.89" height="27.68" rx="4.61" fill="#FDCC06" stroke="#F1B800" stroke-width="2.18" />
+    <polyline points="779.42,146.86 779.4709668129515,171.41750937375718" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="778.85,159.05 713.26,159.05 713.26,171.8075" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="779.42,159.23 846.16,159.23 846.16,171.47750000000002" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="752.52" y="218.68" width="54.84" height="18.98" rx="3.16" fill="#E49EDD" stroke="#781F6D" stroke-width="2.18" />
+    <rect x="820.07" y="218.51" width="52.93" height="18.63" rx="3.1" fill="#E49EDD" stroke="#781F6D" stroke-width="2.18" />
+    <polyline points="713.29,203.97 713.0253781425761,213.9490295181172" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <circle cx="760.36" cy="289.8" r="9.31" fill="#FFFFFF" stroke="#000000" stroke-width="1.45" />
+    <g transform="rotate(45 760.36 289.8)">
+      <polyline points="751.0500000000001,289.8 769.67,289.8" fill="none" stroke="#000000" stroke-width="1.45" />
+      <polyline points="760.36,280.49 760.36,299.11" fill="none" stroke="#000000" stroke-width="1.45" />
+    </g>
+    <polyline points="780.04,266.47 780.04,289.9 774.0224999999999,289.9" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="716.14" y="308.17" width="61.46" height="18.8" rx="3.13" fill="#F1AA84" stroke="#C04F14" stroke-width="2.18" />
+    <circle cx="792.4" cy="332.98" r="9.31" fill="#FFFFFF" stroke="#000000" stroke-width="1.45" />
+    <g transform="rotate(45 792.4 332.98)">
+      <polyline points="783.09,332.98 801.7099999999999,332.98" fill="none" stroke="#000000" stroke-width="1.45" />
+      <polyline points="792.4,323.67 792.4,342.29" fill="none" stroke="#000000" stroke-width="1.45" />
+    </g>
+    <polyline points="746.69,326.88 746.69,333.01 778.7775,333.01" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="846.18,303.73 846.18,332.96 806.062499889954,332.9509787496942" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="779.42,119.18 779.42,93.07 676.1,93.07 676.1,511.82 779.1175000000001,511.82" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="686.19" y="176.37" width="54.32" height="27.68" rx="4.61" fill="#83CAEB" stroke="#205F9A" stroke-width="2.18" />
+    <rect x="686.02" y="218.33" width="53.8" height="19.15" rx="3.19" fill="#E49EDD" stroke="#781F6D" stroke-width="2.18" />
+    <polyline points="779.42,203.45 779.7192236568034,214.2291760177038" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="846.1,203.45 846.2985503613302,214.0582621624964" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polygon points="696.46,266.56 700.5725,250.19 725.2475000000001,250.19 729.36,266.56" fill="#FAE2D5" stroke="#C04F14" stroke-width="2.176" />
+    <polygon points="763.66,266.56 767.7724999999999,250.02 792.4475,250.02 796.56,266.56" fill="#FAE2D5" stroke="#C04F14" stroke-width="2.176" />
+    <path d="M687.23,282.97 H738.4200000000001 V297.86 A25.595,2.48 0 0 1 687.23,297.86 Z" fill="#84E191" stroke="#13501B" stroke-width="2.176" />
+    <ellipse cx="712.825" cy="282.97" rx="25.595" ry="2.48" fill="#B5EDBC" stroke="#13501B" stroke-width="2.176" />
+    <path d="M820.77,286.59999999999997 H871.96 V301.35 A25.595,2.46 0 0 1 820.77,301.35 Z" fill="#84E191" stroke="#13501B" stroke-width="2.176" />
+    <ellipse cx="846.365" cy="286.59999999999997" rx="25.595" ry="2.46" fill="#B5EDBC" stroke="#13501B" stroke-width="2.176" />
+    <polyline points="760.27,299.2 760.27,303.56 803.55,303.56 803.55,317.34 781.7925,317.34" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="712.77,237.4 712.7503058116787,245.71751220102277" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="846.46,237.05 846.1346725001619,277.88763810469163" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="779.77,237.57 779.8481844759383,245.7077008705803" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="738.33,290.28 746.7105908053609,289.9639997182582" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="712.83,266.47 712.7681608052378,276.0275911015797" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="779.47,95.68 779.4293001924442,114.72750993609169" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="792.2,392.87 792.035393685842,401.2583377694933" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="733.72" y="437.52" width="116.65" height="20.02" rx="3.34" fill="#83CAEB" stroke="#205F9A" stroke-width="2.18" />
+    <polyline points="791.96,425.25 791.96,433.1475" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <circle cx="792.78" cy="511.82" r="9.42" fill="#FFFFFF" stroke="#000000" stroke-width="1.45" />
+    <g transform="rotate(0 792.78 511.82)">
+      <polyline points="783.36,511.82 802.1999999999999,511.82" fill="none" stroke="#000000" stroke-width="1.45" />
+      <polyline points="792.78,502.4 792.78,521.24" fill="none" stroke="#000000" stroke-width="1.45" />
+    </g>
+    <polyline points="791.96,457.46 792.114603522308,465.33833782427934" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="792.65,521.18 792.7011522492159,528.897595600444" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="734.42" y="533.28" width="116.65" height="27.68" rx="4.61" fill="#C2F0C7" stroke="#46D35A" stroke-width="2.18" />
+    <rect x="733.89" y="469.73" width="116.65" height="20.2" rx="3.37" fill="#E49EDD" stroke="#781F6D" stroke-width="2.18" />
+    <rect x="733.72" y="405.84" width="116.65" height="19.5" rx="3.25" fill="#FDCC06" stroke="#FFC000" stroke-width="2.18" />
+    <rect x="734.59" y="353.96" width="115.95" height="23.68" rx="3.95" fill="#C2F0C7" stroke="#46D35A" stroke-width="2.18" />
+    <rect x="733.98" y="560.0" width="115.95" height="16.37" rx="2.73" fill="#A6C9EB" stroke-width="0.0" />
+    <rect x="733.81" y="379.29" width="116.65" height="13.58" rx="2.26" fill="#A6C9EB" stroke-width="0.0" />
+    <polyline points="793.0,490.71 793.154603522308,498.58833782427934" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="792.48,342.38 792.48,349.5175" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="682.88" y="115.27" width="59.89" height="153.03" rx="2.42" fill="none" stroke="#FF0000" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="3.801" />
+    <rect x="749.91" y="114.22" width="60.06" height="153.56" rx="2.43" fill="none" stroke="#FF0000" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="3.817" />
+    <rect x="817.81" y="113.52" width="57.8" height="153.03" rx="2.34" fill="none" stroke="#FF0000" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="3.676" />
+    <rect x="682.36" y="274.57" width="194.47" height="69.29" rx="2.8" fill="none" stroke="#EB7D2C" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="4.398" />
+    <rect x="733.55" y="352.91" width="119.78" height="40.04" rx="1.62" fill="none" stroke="#7D69D4" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="2.545" />
+    <rect x="731.46" y="531.54" width="122.22" height="46.48" rx="1.88" fill="none" stroke="#7D69D4" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="2.953" />
+    <rect x="731.46" y="402.53" width="121.87" height="120.83" rx="4.88" fill="none" stroke="#FF0000" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="7.665" />
+    <g id="decode-attention-labels">
+      <text x="0.00 14.51 25.93 36.46 47.79" y="0" transform="translate(752.0500000000001 138.2) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Quant</text>
+      <text x="0.00 10.52 18.91" y="0" transform="translate(699.48 231.99) scale(0.96 1)" font-family="Inter" font-size="13.857" font-weight="bold" fill="#000000">Deq</text>
+      <text x="0.00 10.52 18.91" y="0" transform="translate(765.48 231.53) scale(0.96 1)" font-family="Inter" font-size="13.857" font-weight="bold" fill="#000000">Deq</text>
+      <text x="0.00 10.52 18.91" y="0" transform="translate(832.96 231.26) scale(0.96 1)" font-family="Inter" font-size="13.857" font-weight="bold" fill="#000000">Deq</text>
+      <text x="0.00 9.95 14.05 23.66 30.05 39.81" y="0" transform="translate(692.5600000000001 195.55) scale(0.96 1)" font-family="Inter" font-size="15.06" font-weight="bold" fill="#000000">K Proj</text>
+      <text x="0.00 12.40 16.50 26.11 32.50 42.26" y="0" transform="translate(755.61 193.25) scale(0.96 1)" font-family="Inter" font-size="15.06" font-weight="bold" fill="#000000">Q Proj</text>
+      <text x="0.00 10.70 14.80 24.41 30.80 40.56" y="0" transform="translate(825.0600000000001 194.1) scale(0.96 1)" font-family="Inter" font-size="15.06" font-weight="bold" fill="#000000">V Proj</text>
+      <text x="0.00 7.08 15.18 19.89 25.15 37.39 44.85" y="0" transform="translate(721.57 321.8) scale(0.96 1)" font-family="Inter" font-size="12.499" font-weight="bold" fill="#000000">Softmax</text>
+      <text x="0.00 5.93 11.60 17.18" y="0" transform="translate(702.8100000000001 261.03) scale(0.96 1)" font-family="Inter" font-size="8.736" font-weight="bold" fill="#000000">RoPE</text>
+      <text x="0.00 5.93 11.60 17.18" y="0" transform="translate(770.0400000000001 262.06) scale(0.96 1)" font-family="Inter" font-size="8.736" font-weight="bold" fill="#000000">RoPE</text>
+      <text x="0.00 7.46 10.54 17.79 24.54 30.16 37.42" y="0" transform="translate(691.71 296.05) scale(0.96 1)" font-family="Inter" font-size="11.297" font-weight="bold" fill="#000000">K Cache</text>
+      <text x="0.00 8.03 11.10 18.36 25.10 30.73 37.98" y="0" transform="translate(824.76 299.58) scale(0.96 1)" font-family="Inter" font-size="11.297" font-weight="bold" fill="#000000">V Cache</text>
+      <text x="0.00 15.81 27.28" y="0" transform="translate(831.71 106.91) scale(0.96 1)" font-family="Inter" font-size="15.06" font-weight="bold" fill="#000000">MHA</text>
+      <text x="0.00 14.33 25.75 33.16 44.59 56.02 63.43 68.22 79.47 86.95 98.37" y="0" transform="translate(740.09 452.71) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Output Proj</text>
+      <text x="0.00 14.51 25.93 36.46 47.79" y="0" transform="translate(764.8100000000001 421.25) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Quant</text>
+      <text x="0.00 7.28 11.24 19.76 28.33 31.94 45.85 53.77" y="0" transform="translate(762.9000000000001 573.38) scale(0.96 1)" font-family="Inter" font-size="13.252" font-weight="bold" fill="#000000">Find Max</text>
+      <text x="0.00 7.28 11.24 19.76 28.33 31.94 45.85 53.77" y="0" transform="translate(763.1700000000001 391.25) scale(0.96 1)" font-family="Inter" font-size="13.252" font-weight="bold" fill="#000000">Find Max</text>
+      <text x="0.00 11.97 30.47 40.44 45.24 59.20 70.63 78.10" y="0" transform="translate(747.74 371.67) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">RMS Norm</text>
+      <text x="0.00 11.97 30.47 40.44 45.24 59.20 70.63 78.10" y="0" transform="translate(750.82 554.04) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">RMS Norm</text>
+      <text x="0.00 13.38 24.05 30.58 41.98 53.40 63.93 75.26" y="0" transform="translate(751.08 484.65) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">De-quant</text>
+    </g>
+  </g>
+  <g id="feed-forward">
+    <rect x="884.4" y="85.23" width="138.41" height="497.4" rx="5.66" fill="#E8E8E8" stroke-width="0.0" />
+    <polyline points="849.93,568.17 885.88,568.17 885.88,92.72 950.55,92.72 950.55,114.47749999999999" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="892.32" y="118.92" width="116.65" height="27.68" rx="4.61" fill="#FDCC06" stroke="#FFC000" stroke-width="2.18" />
+    <circle cx="953.47" cy="476.65" r="9.42" fill="#FFFFFF" stroke="#000000" stroke-width="1.45" />
+    <g transform="rotate(0 953.47 476.65)">
+      <polyline points="944.0500000000001,476.65 962.89,476.65" fill="none" stroke="#000000" stroke-width="1.45" />
+      <polyline points="953.47,467.22999999999996 953.47,486.07" fill="none" stroke="#000000" stroke-width="1.45" />
+    </g>
+    <polyline points="953.58,486.01 953.4212413446774,495.7080830751485" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="953.69,545.38 953.69,577.2875" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="952.65,357.0 952.7998935569298,389.44754644126476" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="891.45" y="185.43" width="54.32" height="31.51" rx="5.25" fill="#83CAEB" stroke="#205F9A" stroke-width="2.18" />
+    <rect x="958.13" y="184.56" width="53.8" height="32.56" rx="5.43" fill="#83CAEB" stroke="#205F9A" stroke-width="2.18" />
+    <polyline points="918.67,168.63 918.5666844284377,180.8876545974946" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="918.53,168.8 984.99,168.8 984.99,180.2175" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="890.76" y="233.3" width="55.02" height="18.98" rx="3.16" fill="#E49EDD" stroke="#781F6D" stroke-width="2.18" />
+    <rect x="958.48" y="233.13" width="52.93" height="18.63" rx="3.1" fill="#E49EDD" stroke="#781F6D" stroke-width="2.18" />
+    <polyline points="918.48,216.85 918.2603401562167,228.74824153826304" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="985.02,217.03 984.9033063139407,228.7577154489656" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="893.89" y="314.44" width="116.65" height="27.68" rx="4.61" fill="#C2F0C7" stroke="#46D35A" stroke-width="2.18" />
+    <polyline points="918.18,252.19 918.18,290.99 954.3675000000001,290.99" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="952.15,297.81 952.1352188211885,310.1375031287886" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="983.97,257.42 983.97,291.93 975.9738310067222,292.43543045500456" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="961.25,286.36 971.9,296.19" fill="none" stroke="#404040" stroke-width="5.8" />
+    <polyline points="971.9,286.36 961.25,296.19" fill="none" stroke="#404040" stroke-width="5.8" />
+    <polyline points="961.25,286.36 971.9,296.19" fill="none" stroke="#FFFFFF" stroke-width="2" />
+    <polyline points="971.9,286.36 961.25,296.19" fill="none" stroke="#FFFFFF" stroke-width="2" />
+    <polyline points="950.56,146.52 950.56,168.56" fill="none" stroke="#404040" stroke-width="1.45" />
+    <polyline points="801.71,511.65 871.57,511.65 871.57,477.65 937.0875000000001,477.65" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="895.11" y="501.59" width="116.65" height="27.68" rx="4.61" fill="#C2F0C7" stroke="#46D35A" stroke-width="2.18" />
+    <rect x="895.72" y="529.19" width="115.95" height="16.19" rx="2.7" fill="#A6C9EB" stroke-width="0.0" />
+    <rect x="894.5" y="341.16" width="115.95" height="16.37" rx="2.73" fill="#A6C9EB" stroke-width="0.0" />
+    <rect x="893.19" y="500.2" width="120.65" height="46.48" rx="1.88" fill="none" stroke="#7D69D4" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="2.953" />
+    <rect x="889.54" y="115.26" width="58.85" height="144.85" rx="2.38" fill="none" stroke="#FF0000" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="3.738" />
+    <rect x="957.44" y="266.38" width="52.93" height="15.67" rx="2.61" fill="#FFC000" stroke="#EB7D2C" stroke-width="2.18" />
+    <polyline points="983.97,250.11 983.8533063139406,261.8377154489656" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="956.39" y="115.61" width="57.45" height="184.55" rx="2.32" fill="none" stroke="#FF0000" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="3.644" />
+    <rect x="892.67" y="312.0" width="120.65" height="46.48" rx="1.88" fill="none" stroke="#7D69D4" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="2.953" />
+    <polyline points="953.24,359.96 953.0819149007907,368.3582708954912" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="894.76" y="404.62" width="116.65" height="20.02" rx="3.34" fill="#83CAEB" stroke="#205F9A" stroke-width="2.18" />
+    <polyline points="953.0,392.35 953.0,400.23749999999995" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <polyline points="953.0,424.55 953.154603522308,432.4283378242793" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <rect x="894.94" y="436.83" width="116.65" height="20.02" rx="3.34" fill="#E49EDD" stroke="#781F6D" stroke-width="2.18" />
+    <rect x="894.76" y="372.76" width="116.65" height="19.67" rx="3.28" fill="#FDCC06" stroke="#FFC000" stroke-width="2.18" />
+    <rect x="893.89" y="367.54" width="118.91" height="121.35" rx="4.81" fill="none" stroke="#FF0000" stroke-width="3.264" stroke-dasharray="9.793 3.264" stroke-dashoffset="7.556" />
+    <polyline points="953.17,456.76 953.2224078321389,462.82766234318666" fill="none" stroke="#404040" stroke-width="1.45" marker-end="url(#standard)" />
+    <g id="feed-forward-labels">
+      <text x="0.00 14.51 25.93 36.46 47.79" y="0" transform="translate(923.7700000000001 137.24) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Quant</text>
+      <text x="0.00 10.52 18.91" y="0" transform="translate(903.1800000000001 247.99) scale(0.96 1)" font-family="Inter" font-size="13.857" font-weight="bold" fill="#000000">Deq</text>
+      <text x="0.00 10.52 18.91" y="0" transform="translate(972.0500000000001 246.19) scale(0.96 1)" font-family="Inter" font-size="13.857" font-weight="bold" fill="#000000">Deq</text>
+      <text x="0.00 10.37 18.97 22.57 31.03 36.65 45.25" y="0" transform="translate(894.73 205.76) scale(0.96 1)" font-family="Inter" font-size="13.252" font-weight="bold" fill="#000000">Up Proj</text>
+      <text x="0.00 10.20 18.11 23.69" y="0" transform="translate(971.5400000000001 195.94) scale(0.96 1)" font-family="Inter" font-size="13.252" font-weight="bold" fill="#000000">Gate</text>
+      <text x="0.00 8.46 14.08 22.67" y="0" transform="translate(973.98 214.22) scale(0.96 1)" font-family="Inter" font-size="13.252" font-weight="bold" fill="#000000">Proj</text>
+      <text x="0.00 11.97 30.47 40.44 45.24 59.20 70.63 78.10" y="0" transform="translate(908.0300000000001 333.78) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">RMS Norm</text>
+      <text x="0.00 4.43 6.68 11.24 18.62 23.18 28.03 31.20 33.99 40.72 42.97 46.54" y="0" transform="translate(959.62 308.58) scale(0.96 1)" font-family="Inter" font-size="7.534" font-weight="bold" fill="#000000">Element-wise</text>
+      <text x="0.00 8.28 16.56" y="0" transform="translate(982.82 104.66) scale(0.96 1)" font-family="Inter" font-size="15.06" font-weight="bold" fill="#000000">FFN</text>
+      <text x="0.00 7.28 11.24 19.76 28.33 31.94 45.85 53.77" y="0" transform="translate(924.5500000000001 542.44) scale(0.96 1)" font-family="Inter" font-size="13.252" font-weight="bold" fill="#000000">Find Max</text>
+      <text x="0.00 11.97 30.47 40.44 45.24 59.20 70.63 78.10" y="0" transform="translate(910.7700000000001 520.68) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">RMS Norm</text>
+      <text x="0.00 7.28 11.24 19.76 28.33 31.94 45.85 53.77" y="0" transform="translate(923.37 354.48) scale(0.96 1)" font-family="Inter" font-size="13.252" font-weight="bold" fill="#000000">Find Max</text>
+      <text x="0.00 7.84 12.27 19.26" y="0" transform="translate(969.46 279.54) scale(0.96 1)" font-family="Inter" font-size="13.857" font-weight="bold" fill="#000000">SILU</text>
+      <text x="0.00 13.38 24.80 40.54 51.87 56.67 67.91 75.39 86.81" y="0" transform="translate(905.95 419.89) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Down Proj</text>
+      <text x="0.00 14.51 25.93 36.46 47.79" y="0" transform="translate(927.6600000000001 388.43) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Quant</text>
+      <text x="0.00 13.38 24.05 30.58 41.98 53.40 63.93 75.26" y="0" transform="translate(913.75 452.75) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">De-quant</text>
+    </g>
+  </g>
+  <g id="prefill-pipeline">
+    <rect x="275.31" y="195.52" width="135.28" height="48.75" rx="2.9" fill="#E9A286" stroke="#80350E" stroke-width="3.26" />
+    <polyline points="342.86,244.27 343.7662318805181,266.9509701207451" fill="none" stroke="#404040" stroke-width="2.18" marker-end="url(#standard)" />
+    <rect x="277.05" y="270.04" width="135.28" height="85.83" rx="5.61" fill="#FFFFFF" stroke="#000000" stroke-width="3.26" />
+    <ellipse cx="345.13" cy="491.06" rx="61.63" ry="23.07" fill="#D1D1D1" stroke="#042333" stroke-width="3.264" />
+    <rect x="277.58" y="388.08" width="134.41" height="49.97" rx="5.31" fill="#83CAEB" stroke="#205F9A" stroke-width="3.264" />
+    <polyline points="344.78,355.87 344.84051154543664,383.62751034243274" fill="none" stroke="#404040" stroke-width="2.18" marker-end="url(#standard)" />
+    <polyline points="344.78,438.05 345.121719319871,463.56789021136603" fill="none" stroke="#404040" stroke-width="2.18" marker-end="url(#standard)" />
+    <polyline points="340.95,155.48 341.14271213505367,186.21758554105577" fill="none" stroke="#404040" stroke-width="2.18" marker-end="url(#standard)" />
+    <polyline points="419.7,300.62 430.74,312.92" fill="none" stroke="#000000" stroke-width="2.176" />
+    <polyline points="430.74,300.62 419.7,312.92" fill="none" stroke="#000000" stroke-width="2.176" />
+    <polyline points="406.76,490.97 458.97,490.97 458.97,142.42 477.8075,142.42" fill="none" stroke="#404040" stroke-width="2.18" marker-end="url(#standard)" />
+    <polyline points="272.89486977230666,114.60570591209544 418.01513022769336,115.66429408790455" fill="none" stroke="#404040" stroke-width="3.26" marker-end="url(#wide)" marker-start="url(#wide)" />
+    <rect x="273.68" y="124.16" width="47.36" height="24.9" rx="0" fill="#48C8CF" stroke-width="0.0" />
+    <rect x="325.39" y="124.16" width="28.38" height="24.9" rx="0" fill="#9AA6CE" stroke-width="0.0" />
+    <rect x="357.95" y="124.16" width="54.32" height="24.9" rx="0" fill="#EB7D2C" stroke-width="0.0" />
+    <polyline points="276.9048674401738,535.2260242019483 422.0151325598262,536.2939757980517" fill="none" stroke="#404040" stroke-width="3.26" marker-end="url(#wide)" marker-start="url(#wide)" />
+    <g id="prefill-pipeline-labels">
+      <text x="0.00 5.62 16.95 28.38 39.80" y="0" transform="translate(316.2 213.87) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Input</text>
+      <text x="0.00 10.35 27.61 39.03 49.70 61.10 72.49 77.76 89.09" y="0" transform="translate(291.31 238.25) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Embedding</text>
+      <text x="0.00" y="0" transform="translate(435.59 317.52) scale(0.96 1)" font-family="Liberation Sans" font-size="25.146" font-weight="bold" font-style="italic" fill="#000000">N</text>
+      <text x="0.00 8.89 27.38 32.18 45.60 56.27 66.80" y="0" transform="translate(307.21 408.07) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">LM Head</text>
+      <text x="0.00 8.89 14.15 25.48 36.15 46.68" y="0" transform="translate(320.96 432.46) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Linear</text>
+      <text x="0.00 11.97 17.23 24.65 35.98 46.65" y="0" transform="translate(318.08 290.98) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Bitnet</text>
+      <text x="0.00 10.50 17.98 28.50 39.83 48.18 54.82 66.24 73.72 90.97 101.64" y="0" transform="translate(292.49 310.47) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Transformer</text>
+      <text x="0.00 13.38 24.05 32.82 44.24 55.64 66.31" y="0" transform="translate(308.5 329.97) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Decoder</text>
+      <text x="0.00 11.97 17.23 28.65 37.42 47.59" y="0" transform="translate(290.05 349.46) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Block(</text>
+      <text x="0.00 11.25 18.72 29.39 36.04 41.30 46.56" y="0" transform="translate(342.11 349.46) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#781F6D">Prefill</text>
+      <text x="0.00" y="0" transform="translate(391.74 349.46) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">)</text>
+      <text x="0.00 7.41" y="0" transform="translate(336.40999999999997 497.58) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">to</text>
+      <text x="0.00 12.79 21.29 33.42 40.97 46.95 52.94 58.92 64.37 71.85 87.27 99.04 120.07 141.10" y="0" transform="translate(274.15999999999997 103.03) scale(0.96 1)" font-family="Inter" font-size="20.033" font-weight="bold" fill="#000000">Prefill (GEMM)</text>
+      <text x="0.00 18.50 29.02 39.19 49.86 54.66 62.07 73.39 84.06 88.85 97.62 108.94 120.36 125.63 134.40" y="0" transform="translate(273.88 143.66) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#191919">Make the choice</text>
+      <text x="0.00 11.94 23.88 34.90" y="0" transform="translate(327.2 562.5) scale(0.96 1)" font-family="Inter" font-size="20.033" font-weight="bold" fill="#000000">TTFT</text>
+    </g>
+  </g>
+  <g id="decode-pipeline">
+    <rect x="478.14" y="197.09" width="135.28" height="48.75" rx="2.9" fill="#E9A286" stroke="#80350E" stroke-width="3.26" />
+    <ellipse cx="543.95" cy="142.51" rx="61.63" ry="19.41" fill="#D1D1D1" stroke="#042333" stroke-width="3.264" />
+    <polyline points="545.87,245.84 546.202370247894,267.2280254519781" fill="none" stroke="#404040" stroke-width="2.18" marker-end="url(#standard)" />
+    <rect x="477.1" y="271.61" width="138.41" height="86.01" rx="5.62" fill="#FFFFFF" stroke="#000000" stroke-width="3.26" />
+    <ellipse cx="546.5600000000001" cy="492.8" rx="61.63" ry="23.07" fill="#D1D1D1" stroke="#042333" stroke-width="3.264" />
+    <rect x="479.01" y="389.82" width="134.41" height="49.97" rx="5.31" fill="#83CAEB" stroke="#205F9A" stroke-width="3.264" />
+    <polyline points="546.29,357.61 546.220830448585,385.4075134748763" fill="none" stroke="#404040" stroke-width="2.18" marker-end="url(#standard)" />
+    <polyline points="616.55,266.6 659.7,92.98" fill="none" stroke="#000000" stroke-width="2.18" stroke-dasharray="8.71 6.53" />
+    <polyline points="614.46,363.01 659.66,542.1" fill="none" stroke="#000000" stroke-width="2.18" stroke-dasharray="8.71 6.53" />
+    <polyline points="546.21,439.79 546.560262573982,465.3079099630255" fill="none" stroke="#404040" stroke-width="2.18" marker-end="url(#standard)" />
+    <polyline points="543.89,161.92 543.4966194828603,187.6180098696684" fill="none" stroke="#404040" stroke-width="2.18" marker-end="url(#standard)" />
+    <polyline points="621.13,302.36 632.17,314.66" fill="none" stroke="#000000" stroke-width="2.176" />
+    <polyline points="632.17,302.36 621.13,314.66" fill="none" stroke="#000000" stroke-width="2.176" />
+    <polyline points="473.455,115.26 609.945,115.26" fill="none" stroke="#404040" stroke-width="3.26" marker-end="url(#wide)" marker-start="url(#wide)" />
+    <polyline points="477.8148697554924,535.7557082170672 622.9251302445077,536.8142917829329" fill="none" stroke="#404040" stroke-width="3.26" marker-end="url(#wide)" marker-start="url(#wide)" />
+    <g id="decode-pipeline-labels">
+      <text x="0.00 5.62 16.95 28.38 39.80" y="0" transform="translate(520.72 216.01) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Input</text>
+      <text x="0.00 10.35 27.61 39.03 49.70 61.10 72.49 77.76 89.09" y="0" transform="translate(495.83 240.39) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Embedding</text>
+      <text x="0.00 7.41" y="0" transform="translate(535.5300000000001 147.95) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">to</text>
+      <text x="0.00" y="0" transform="translate(638.76 318.92) scale(0.96 1)" font-family="Liberation Sans" font-size="25.146" font-weight="bold" font-style="italic" fill="#000000">N</text>
+      <text x="0.00 8.89 27.38 32.18 45.60 56.27 66.80" y="0" transform="translate(508.59999999999997 409.81) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">LM Head</text>
+      <text x="0.00 8.89 14.15 25.48 36.15 46.68" y="0" transform="translate(522.35 434.19) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Linear</text>
+      <text x="0.00 11.97 17.23 24.65 35.98 46.65" y="0" transform="translate(520.0500000000001 293.24) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Bitnet</text>
+      <text x="0.00 10.50 17.98 28.50 39.83 48.18 54.82 66.24 73.72 90.97 101.64" y="0" transform="translate(494.28 312.74) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Transformer</text>
+      <text x="0.00 13.38 24.05 32.82 44.24 55.64 66.31" y="0" transform="translate(510.46999999999997 332.23) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Decoder</text>
+      <text x="0.00 11.97 17.23 28.65 37.42 47.59" y="0" transform="translate(484.89 351.73) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Block(</text>
+      <text x="0.00 13.38 24.05 32.82 44.24 55.64" y="0" transform="translate(536.95 351.73) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#0A769F">Decode</text>
+      <text x="0.00" y="0" transform="translate(600.6500000000001 351.73) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">)</text>
+      <text x="0.00 13.42 23.95 35.37 46.80" y="0" transform="translate(517.21 501.44) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">Happy</text>
+      <text x="0.00 15.21 27.34 37.31 50.30 63.26 75.39 80.85 88.33 103.74 115.52 136.55 150.78" y="0" transform="translate(470.64 103.98) scale(0.96 1)" font-family="Inter" font-size="20.033" font-weight="bold" fill="#000000">Decode (GEMV)</text>
+      <text x="0.00 11.94 28.23 41.02" y="0" transform="translate(526.1600000000001 563.8) scale(0.96 1)" font-family="Inter" font-size="20.033" font-weight="bold" fill="#000000">TOPT</text>
+    </g>
+  </g>
+  <g id="engine-legend">
+    <polyline points="254.51,578.28 280.51,578.28" fill="none" stroke="#FF0000" stroke-width="6.53" stroke-dasharray="19.59 6.53" />
+    <polyline points="394.14,578.81 420.14,578.81" fill="none" stroke="#4EA72D" stroke-width="6.53" stroke-dasharray="19.59 6.53" />
+    <polyline points="525.58,578.28 551.58,578.28" fill="none" stroke="#7D69D4" stroke-width="6.53" stroke-dasharray="19.59 6.53" />
+    <polyline points="460.64,578.28 486.64,578.28" fill="none" stroke="#EB7D2C" stroke-width="6.53" stroke-dasharray="19.59 6.53" />
+    <g id="engine-legend-labels">
+      <text x="0.00 10.50 19.39 37.89 56.39 62.92 72.61 86.40 96.38" y="0" transform="translate(276.9 584.99) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">TLMM-FUSE</text>
+      <text x="0.00 11.97 23.22" y="0" transform="translate(416.82 585.02) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">RPA</text>
+      <text x="0.00 11.97 30.47 40.44 46.98 65.48 78.34" y="0" transform="translate(550.49 586.44) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">RMS-MAX</text>
+      <text x="0.00 13.38" y="0" transform="translate(484.65999999999997 584.86) scale(0.96 1)" font-family="Inter" font-size="17.62" font-weight="bold" fill="#000000">DA</text>
+    </g>
+  </g>
+</svg>

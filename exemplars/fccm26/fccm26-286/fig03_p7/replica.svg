@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1018" height="524" viewBox="0 0 1018 524">
+  <title>Hybrid HGQ-LUT architecture for TGC muon tracking</title>
+  <rect width="1018" height="524" fill="#FFFFFF" />
+  <g id="adjacent-plot-crop">
+    <path d="M20 23 H37.54 V329.65 M20 323.84H37.54" stroke="#000000" fill="none" stroke-width="1.31" />
+    <path d="M26 324v3.3" stroke="#000000" fill="none" stroke-width="0.99" />
+    <text x="19" y="354.2" font-size="25" font-family="DejaVu Sans">1M</text>
+    <text x="18.2" y="399.7" font-size="41.2" font-family="DejaVu Sans">T</text>
+    <text x="21" y="468" font-size="31" font-family="DejaVu Sans">o</text>
+    <text x="17.7" y="504" font-size="31" font-family="DejaVu Sans">t</text>
+    <path d="M20.7 450.4v2.6" stroke="#000000" fill="none" stroke-width="1.5" />
+  </g>
+  <g id="implementation-regions">
+    <text transform="translate(567.72 46.28) rotate(0) translate(0.25 -0.3) scale(0.895 0.96)" x="0.000 22.271 43.433 64.771 82.849 102.215 123.553 136.750 146.355 167.517 188.855 208.534 218.490 226.299 251.717 275.808" y="0" font-family="DejaVu Sans" font-size="32.498850000000004">Conventional HGQ</text>
+    <text transform="translate(862.9 46.28) rotate(0) translate(0.125 -0.3) scale(0.908 0.965)" x="0.000 25.054 48.800 74.354 86.323 103.873 128.658" y="0" font-family="DejaVu Sans" font-size="32.498850000000004">HGQ-LUT</text>
+    <path d="M850.3 20.59v459.91" stroke="#000000" fill="none" stroke-width="6.75" stroke-dasharray="13.506 6.753" />
+  </g>
+  <g id="conventional-hgq">
+    <g id="input-branch-1">
+      <text transform="translate(245.66 102.9) rotate(0) translate(0 0.1) scale(0.92 0.943)" x="0.000 8.309 25.576 43.111 60.298 70.977 77.296" y="0" font-family="DejaVu Sans" font-size="27.032310000000003">Input 1</text>
+      <text transform="translate(272.08 157.24) rotate(0) translate(0 -0.2) scale(0.988 1.04)" x="0.000 7.291 19.265 31.239 35.439 40.721 52.696" y="0" font-family="Liberation Sans" font-size="21.062">(50, 3)</text>
+      <path d="M270.88 124.12 H318.73" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(332.27 124.12) rotate(0)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+      <rect x="341.82" y="68.11000000000001" width="116.9" height="87.89" rx="17.78" fill="none" stroke="#000000" stroke-width="3.2" />
+      <rect x="341.82" y="155.75" width="116.9" height="34.1" rx="16.07" fill="none" stroke="#000000" stroke-width="3.2" />
+      <text transform="translate(359.74 95.99000000000001) rotate(0) translate(0.125 0) scale(0.863 0.951)" x="0.000 16.606 32.385 48.295 61.774 76.242" y="0" font-family="DejaVu Sans" font-size="23.36532">Conv1D</text>
+      <text transform="translate(370.34 125.05000000000001) rotate(0) translate(0 0) scale(0.92 0.983)" x="0.000 11.804 17.358 28.521 40.654 46.190 51.863" y="0" font-family="Inter" font-size="21.062">size: 3</text>
+      <text transform="translate(362.5 146.12) rotate(0) translate(0 0) scale(0.987 1.058)" x="0.000 11.146 22.897 35.050 46.799 53.771 58.931 64.219" y="0" font-family="Lato" font-size="21.062">chout: 1</text>
+      <text transform="translate(362.25 180.69) rotate(0) translate(0 0) scale(0.825 0.96)" x="0.000 15.044 22.810 38.158 48.451 58.744 73.849" y="0" font-family="DejaVu Sans" font-size="23.36532">Flatten</text>
+    </g>
+    <g id="input-branch-2">
+      <text transform="translate(245.66 242.53) rotate(0) translate(0 0.1) scale(0.92 0.943)" x="0.000 8.309 25.576 43.111 60.298 70.977 77.296" y="0" font-family="DejaVu Sans" font-size="27.032310000000003">Input 2</text>
+      <text transform="translate(272.08 296.87) rotate(0) translate(0 0.2) scale(1.012 1.035)" x="0.000 7.118 18.808 30.498 34.598 39.756 51.446" y="0" font-family="Liberation Sans" font-size="21.062">(50, 2)</text>
+      <path d="M270.88 263.75 H318.73" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(332.27 263.75) rotate(0)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+      <rect x="341.82" y="207.74" width="116.9" height="87.89" rx="17.78" fill="none" stroke="#000000" stroke-width="3.2" />
+      <rect x="341.82" y="295.38" width="116.9" height="34.1" rx="16.07" fill="none" stroke="#000000" stroke-width="3.2" />
+      <text transform="translate(359.74 235.62) rotate(0) translate(0.125 0) scale(0.863 0.951)" x="0.000 16.606 32.385 48.295 61.774 76.242" y="0" font-family="DejaVu Sans" font-size="23.36532">Conv1D</text>
+      <text transform="translate(370.34 264.68) rotate(0) translate(0 0) scale(0.92 0.983)" x="0.000 11.804 17.358 28.521 40.654 46.190 51.863" y="0" font-family="Inter" font-size="21.062">size: 3</text>
+      <text transform="translate(362.5 285.75) rotate(0) translate(0 0) scale(0.987 1.058)" x="0.000 11.146 22.897 35.050 46.799 53.771 58.931 64.219" y="0" font-family="Lato" font-size="21.062">chout: 1</text>
+      <text transform="translate(362.25 320.32) rotate(0) translate(0 0) scale(0.825 0.96)" x="0.000 15.044 22.810 38.158 48.451 58.744 73.849" y="0" font-family="DejaVu Sans" font-size="23.36532">Flatten</text>
+    </g>
+    <g id="input-branch-3">
+      <text transform="translate(245.66 382.16999999999996) rotate(0) translate(0 -0.2) scale(0.895 0.943)" x="0.000 8.541 26.290 44.315 61.983 72.960 79.455" y="0" font-family="DejaVu Sans" font-size="27.032310000000003">Input 3</text>
+      <text transform="translate(272.08 436.51) rotate(0) translate(0 0.2) scale(1.012 1.035)" x="0.000 7.118 18.808 30.498 34.598 39.756 51.446" y="0" font-family="Liberation Sans" font-size="21.062">(50, 2)</text>
+      <path d="M270.88 403.39 H318.73" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(332.27 403.39) rotate(0)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+      <rect x="341.82" y="347.38" width="116.9" height="87.89" rx="17.78" fill="none" stroke="#000000" stroke-width="3.2" />
+      <rect x="341.82" y="435.02" width="116.9" height="34.1" rx="16.07" fill="none" stroke="#000000" stroke-width="3.2" />
+      <text transform="translate(359.74 375.26) rotate(0) translate(0.125 0) scale(0.863 0.951)" x="0.000 16.606 32.385 48.295 61.774 76.242" y="0" font-family="DejaVu Sans" font-size="23.36532">Conv1D</text>
+      <text transform="translate(370.34 404.32) rotate(0) translate(0 0) scale(0.92 0.983)" x="0.000 11.804 17.358 28.521 40.654 46.190 51.863" y="0" font-family="Inter" font-size="21.062">size: 3</text>
+      <text transform="translate(362.5 425.39) rotate(0) translate(0 0) scale(0.987 1.058)" x="0.000 11.146 22.897 35.050 46.799 53.771 58.931 64.219" y="0" font-family="Lato" font-size="21.062">chout: 1</text>
+      <text transform="translate(362.25 459.96) rotate(0) translate(0 0) scale(0.825 0.96)" x="0.000 15.044 22.810 38.158 48.451 58.744 73.849" y="0" font-family="DejaVu Sans" font-size="23.36532">Flatten</text>
+    </g>
+    <g id="input-activation">
+      <rect x="493.86" y="66.62" width="34.05" height="117.09" rx="16.07" fill="none" stroke="#000000" stroke-width="3.2" />
+      <text transform="translate(502.63 72.05000000000001) rotate(90) translate(0 0) scale(0.92 0.934)" x="0.000 17.778 31.542 40.745 55.874 61.335 73.979 87.743 102.667" y="0" font-family="DejaVu Sans" font-size="23.36532">Hard Tanh</text>
+    </g>
+    <g id="merge-activation">
+      <rect x="653.46" y="246.27" width="116.9" height="34.1" rx="16.07" fill="none" stroke="#000000" stroke-width="3.2" />
+      <text transform="translate(657.98 271.77) rotate(0) translate(0 0) scale(0.92 0.934)" x="0.000 17.778 31.542 40.745 55.874 61.335 73.979 87.743 102.667" y="0" font-family="DejaVu Sans" font-size="23.36532">Hard Tanh</text>
+    </g>
+    <g id="output-activation">
+      <rect x="803.18" y="213.07" width="34.05" height="117.09" rx="16.07" fill="none" stroke="#000000" stroke-width="3.2" />
+      <text transform="translate(811.9499999999999 218.5) rotate(90) translate(0 0) scale(0.92 0.934)" x="0.000 17.778 31.542 40.745 55.874 61.335 73.979 87.743 102.667" y="0" font-family="DejaVu Sans" font-size="23.36532">Hard Tanh</text>
+    </g>
+    <g id="dense-1">
+      <rect x="710.55" y="67.73" width="98.45" height="62.9" rx="17.78" fill="none" stroke="#000000" stroke-width="3.2" />
+      <text transform="translate(727.4799999999999 94.66) rotate(0) translate(0.25 0) scale(0.85 0.925)" x="0.000 18.178 32.839 48.992 61.376" y="0" font-family="DejaVu Sans" font-size="23.36532">Dense</text>
+      <text transform="translate(729.03 115.58000000000001) rotate(0) translate(0 0.5) scale(0.932 0.977)" x="0.000 12.870 25.313 32.696 38.160 43.760 56.454" y="0" font-family="Inter" font-size="21.062">out: 50</text>
+    </g>
+    <g id="dense-2">
+      <rect x="563.22" y="126.3" width="98.45" height="62.9" rx="17.78" fill="none" stroke="#000000" stroke-width="3.2" />
+      <text transform="translate(580.15 153.23) rotate(0) translate(0.25 0) scale(0.85 0.925)" x="0.000 18.178 32.839 48.992 61.376" y="0" font-family="DejaVu Sans" font-size="23.36532">Dense</text>
+      <text transform="translate(581.7 174.15) rotate(0) translate(0 0.5) scale(0.932 0.977)" x="0.000 12.870 25.313 32.696 38.160 43.760 56.454" y="0" font-family="Inter" font-size="21.062">out: 50</text>
+    </g>
+    <g id="dense-3">
+      <rect x="662.39" y="280.78" width="98.45" height="62.9" rx="17.78" fill="none" stroke="#000000" stroke-width="3.2" />
+      <text transform="translate(679.3199999999999 307.71) rotate(0) translate(0.25 0) scale(0.85 0.925)" x="0.000 18.178 32.839 48.992 61.376" y="0" font-family="DejaVu Sans" font-size="23.36532">Dense</text>
+      <text transform="translate(680.87 328.63) rotate(0) translate(0 0.5) scale(0.932 0.977)" x="0.000 12.870 25.313 32.696 38.160 43.760 56.454" y="0" font-family="Inter" font-size="21.062">out: 50</text>
+    </g>
+    <g id="middle-sum">
+      <circle cx="600.51" cy="264.16" r="19.14" fill="none" stroke="#000000" stroke-width="2.42" />
+      <path d="M587.76 264.16h25.5 M600.51 251.39000000000001v25.54" stroke="#000000" fill="none" stroke-width="4.51" />
+    </g>
+    <g id="lower-sum">
+      <circle cx="713.8" cy="403.35" r="19.14" fill="none" stroke="#000000" stroke-width="2.42" />
+      <path d="M701.05 403.35h25.5 M713.8 390.58000000000004v25.54" stroke="#000000" fill="none" stroke-width="4.51" />
+    </g>
+    <g id="feature-connections">
+      <path d="M462.37 124.12 H475.92" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(488.92 124.12) rotate(0)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+      <path d="M533.3 97.95 H693.0" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(706.0 97.95) rotate(0)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+      <path d="M532.79 156.15 H545.94" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(558.94 156.15) rotate(0)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+      <path d="M462.57 263.75 H563.69" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(576.69 263.75) rotate(0)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+      <path d="M466.93 403.39 H677.04" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(690.04 403.39) rotate(0)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+      <path d="M622.3 263.75 H635.85" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(648.85 263.75) rotate(0)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+      <path d="M602.35 194.86V228" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(602.35 241.45) rotate(90)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+      <path d="M713.04 347.67V365" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(713.04 380.41) rotate(90)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+      <path d="M777.45 136.6V389.24 Q777.77 403.4 765 403.41 H752.31" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(736.3 403.41) rotate(180)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+      <path d="M713.93 428.32V447.65 Q714.1 463.52 728.1 463.52 H805.12 Q819.28 463.52 819.28 447.89 V349.4" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(819.28 335.86) rotate(-90)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+    </g>
+  </g>
+  <g id="hgq-lut">
+    <path d="M819.28 205.4 V94.59 Q819.29 79.49 833.54 79.49 H915.87 Q930.15 79.49 930.15 93.51 V123.99" stroke="#000000" fill="none" stroke-width="3.81" />
+    <polygon transform="translate(930.15 128.82) rotate(90)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+    <g id="lut-dense-1">
+      <rect x="867.27" y="133.13" width="128.93" height="62.91" rx="17.78" fill="none" stroke="#000000" stroke-width="3.2" />
+      <text transform="translate(875.5 160.06) rotate(0) translate(0.125 -0.3) scale(0.908 0.96)" x="0.000 12.617 30.437 43.248 51.853 68.870 82.594 97.715 109.309" y="0" font-family="DejaVu Sans" font-size="23.36532">LUT-Dense</text>
+      <text transform="translate(901.91 185.34) rotate(0) translate(0.125 -0.1) scale(0.988 1.022)" x="0.000 12.140 23.878 30.843 35.997 41.280 53.254" y="0" font-family="Lato" font-size="21.062">out: 24</text>
+      <path d="M930.55 200.94 V222.87" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(931.18 232.87) rotate(90)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+    </g>
+    <g id="lut-dense-2">
+      <rect x="867.27" y="236.52" width="128.93" height="62.91" rx="17.78" fill="none" stroke="#000000" stroke-width="3.2" />
+      <text transform="translate(875.5 263.45) rotate(0) translate(0.125 -0.3) scale(0.908 0.96)" x="0.000 12.617 30.437 43.248 51.853 68.870 82.594 97.715 109.309" y="0" font-family="DejaVu Sans" font-size="23.36532">LUT-Dense</text>
+      <text transform="translate(901.91 288.73) rotate(0) translate(0.125 -0.1) scale(0.988 1.022)" x="0.000 12.140 23.878 30.843 35.997 41.280 53.254" y="0" font-family="Lato" font-size="21.062">out: 24</text>
+      <path d="M930.55 304.33000000000004 V330.63" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(931.18 340.63) rotate(90)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+    </g>
+    <g id="lut-dense-3">
+      <rect x="867.27" y="344.27" width="128.93" height="62.91" rx="17.78" fill="none" stroke="#000000" stroke-width="3.2" />
+      <text transform="translate(875.5 371.2) rotate(0) translate(0.125 -0.3) scale(0.908 0.96)" x="0.000 12.617 30.437 43.248 51.853 68.870 82.594 97.715 109.309" y="0" font-family="DejaVu Sans" font-size="23.36532">LUT-Dense</text>
+      <text transform="translate(901.91 396.47999999999996) rotate(0) translate(0.125 -0.1) scale(0.988 1.022)" x="0.000 12.140 23.878 30.843 35.997 41.280 53.254" y="0" font-family="Lato" font-size="21.062">out: 24</text>
+      <path d="M930.55 412.08 V442.74" stroke="#000000" fill="none" stroke-width="3.81" />
+      <polygon transform="translate(931.18 452.74) rotate(90)" points="0,0 -20.3,-11.75 -20.3,11.75" />
+    </g>
+    <text transform="translate(951.27 415.24) rotate(90) translate(0 0.1) scale(1.05 1.04)" x="0.000 6.860 18.127 22.079" y="0" font-family="Liberation Sans" font-size="21.062">(1,)</text>
+    <text transform="translate(886.22 474.87) rotate(0) translate(0.125 0.1) scale(0.895 0.969)" x="0.000 21.532 39.200 50.177 68.202 85.869" y="0" font-family="DejaVu Sans" font-size="27.032310000000003">Output</text>
+  </g>
+</svg>

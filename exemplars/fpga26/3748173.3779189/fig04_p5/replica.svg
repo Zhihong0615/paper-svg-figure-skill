@@ -1,0 +1,269 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2140" height="351" viewBox="0 0 2140 351" xml:space="preserve">
+  <title>Attention dataflow during prefill and decode stage</title>
+  <rect x="0" y="0" width="2140" height="351" fill="#FFFFFF" stroke="none" stroke-width="2.5" stroke-linejoin="round" />
+  <g id="decode">
+    <rect x="20.41" y="24.08" width="1119.86" height="305.76" fill="#F8F8F8" stroke="none" stroke-width="2.5" stroke-linejoin="round" />
+    <rect x="20.41" y="19.94" width="113.24" height="51.33" fill="#DBEDF3" stroke="none" stroke-width="2.5" stroke-linejoin="round" />
+    <g id="decode-module-lanes">
+      <line x1="44" y1="143.8" x2="960" y2="143.8" stroke="#000000" stroke-width="1.665" stroke-linecap="round" stroke-dasharray="1.665 3.33" />
+      <line x1="44" y1="196.65" x2="960" y2="196.65" stroke="#000000" stroke-width="1.665" stroke-linecap="round" stroke-dasharray="1.665 3.33" />
+      <line x1="44" y1="247.61" x2="960" y2="247.61" stroke="#000000" stroke-width="1.665" stroke-linecap="round" stroke-dasharray="1.665 3.33" />
+    </g>
+    <g id="decode-matmul">
+      <rect x="705.86" y="76.74" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="697.86" y="83.44" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="688.5500000000001" y="90.13" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="823.51" y="76.74" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="815.51" y="83.44" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="806.2" y="90.13" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="157.75" y="96.83" width="80.21" height="40.17" fill="#EDEAF1" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="237.95999999999998" y="96.83" width="80.21" height="40.17" fill="#EDEAF1" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="318.16999999999996" y="96.83" width="80.21" height="40.17" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="398.37999999999994" y="96.83" width="80.21" height="40.17" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="478.5899999999999" y="96.83" width="80.21" height="40.17" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="558.8" y="96.83" width="80.21" height="40.17" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <defs>
+        <linearGradient id="hatch-639" gradientUnits="userSpaceOnUse" x1="641.01" y1="96.83" x2="650.51" y2="106.33" spreadMethod="repeat">
+          <stop offset="0" stop-color="#B2A2C5" />
+          <stop offset="0.18" stop-color="#FFFFFF" />
+          <stop offset="0.82" stop-color="#FFFFFF" />
+          <stop offset="1" stop-color="#B2A2C5" />
+        </linearGradient>
+        <linearGradient id="hatch-759" gradientUnits="userSpaceOnUse" x1="761.325" y1="96.83" x2="770.825" y2="106.33" spreadMethod="repeat">
+          <stop offset="0" stop-color="#B2A2C5" />
+          <stop offset="0.18" stop-color="#FFFFFF" />
+          <stop offset="0.82" stop-color="#FFFFFF" />
+          <stop offset="1" stop-color="#B2A2C5" />
+        </linearGradient>
+      </defs>
+      <rect x="639.01" y="96.83" width="40.105" height="40.17" fill="url(#hatch-639)" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="679.115" y="96.83" width="80.21" height="40.17" fill="#F1DCDA" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="759.325" y="96.83" width="40.105" height="40.17" fill="url(#hatch-759)" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="799.4300000000001" y="96.83" width="80.21" height="40.17" fill="#FBEBDD" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="879.6400000000001" y="96.83" width="80.21" height="40.17" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <line x1="317.67" y1="42.96" x2="317.67" y2="113.84" stroke="#000000" stroke-width="1.665" stroke-linecap="round" stroke-dasharray="1.665 3.33" />
+      <line x1="879.18" y1="42.96" x2="879.18" y2="113.84" stroke="#000000" stroke-width="1.665" stroke-linecap="round" stroke-dasharray="1.665 3.33" />
+    </g>
+    <g id="decode-norm-and-softmax">
+      <rect x="371.65" y="150.39" width="53.47" height="40.17" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="451.88" y="150.39" width="53.47" height="40.17" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="532.08" y="150.39" width="53.47" height="40.17" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="612.28" y="150.39" width="53.47" height="40.17" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <path d="M500.45 173.13 Q503.45 165 515.45 163.65" stroke="#000000" stroke-width="2.5" fill="none" stroke-linecap="round" />
+      <polygon points="520.73,163.65 513.44,170.94 513.44,156.36" />
+      <path d="M580.65 173.13 Q583.65 165 595.65 163.65" stroke="#000000" stroke-width="2.5" fill="none" stroke-linecap="round" />
+      <polygon points="600.93,163.65 593.64,170.94 593.64,156.36" />
+      <path d="M659.45 173.13 Q662.45 165 674.45 163.65" stroke="#000000" stroke-width="2.5" fill="none" stroke-linecap="round" />
+      <polygon points="679.73,163.65 672.44,170.94 672.44,156.36" />
+      <rect x="717.85" y="183.6" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="709.82" y="190.29" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="700.54" y="196.99" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="692.51" y="203.95" width="80.21" height="40.17" fill="#F1DCDA" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="812.83" y="237.16" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="804.8" y="243.85" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="795.52" y="250.55" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="786.09" y="257.51" width="80.21" height="40.17" fill="#FBEBDD" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <path d="M773.78 222.26 C784.3 222.26 792.82 228.45 792.82 236.07 S784.23 252.79 773.61 252.79 C768.05 252.79 763.56 257.67 763.56 263.7 S768.82 276.05 775.27 276.05 H779.77" stroke="#000000" stroke-width="2.5" fill="none" stroke-linecap="round" />
+      <polygon points="785.6,276.05 778.3100000000001,283.34000000000003 778.3100000000001,268.76" />
+    </g>
+    <line x1="144.54" y1="311.91" x2="962.5" y2="311.91" stroke="#000000" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="968.33,311.91 961.0400000000001,319.20000000000005 961.0400000000001,304.62" />
+    <line x1="144.54" y1="311.91" x2="144.54" y2="63.14" stroke="#000000" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="144.54,57.31 151.82999999999998,64.60000000000001 137.25,64.60000000000001" />
+    <line x1="332.94" y1="52.49" x2="863.89" y2="52.49" stroke="#000000" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="869.72,52.49 862.4300000000001,59.78 862.4300000000001,45.2" />
+    <polygon points="327.11,52.49 334.40000000000003,45.2 334.40000000000003,59.78" />
+    <rect x="364.86" y="43.06" width="103.8" height="18.87" fill="#F8F8F8" stroke="none" stroke-width="2.5" stroke-linejoin="round" />
+    <line x1="885.47" y1="53.65" x2="909.64" y2="53.65" stroke="#000000" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="915.47,53.65 908.1800000000001,60.94 908.1800000000001,46.36" />
+    <line x1="677.5624325343176" y1="88.00756746568243" x2="693.2775674656825" y2="72.29243253431756" stroke="#000000" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="697.4000000000001,68.16999999999999 697.4000000000001,78.47961686969985 687.0903831303003,68.16999999999997" />
+    <polygon points="673.44,92.13 673.44,81.82038313030013 683.7496168696998,92.13000000000001" />
+    <line x1="798.3724325343176" y1="88.00756746568243" x2="814.0875674656825" y2="72.29243253431756" stroke="#000000" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="818.21,68.16999999999999 818.21,78.47961686969985 807.9003831303003,68.16999999999997" />
+    <polygon points="794.25,92.13 794.25,81.82038313030013 804.5596168696998,92.13000000000001" />
+    <line x1="689.8424325343176" y1="194.64756746568244" x2="705.5575674656825" y2="178.93243253431757" stroke="#000000" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="709.6800000000001,174.81 709.6800000000001,185.11961686969988 699.3703831303003,174.81" />
+    <polygon points="685.72,198.77 685.72,188.46038313030013 696.0296168696998,198.77" />
+    <defs>
+      <linearGradient id="hatch-984" gradientUnits="userSpaceOnUse" x1="999.71" y1="96.31" x2="1009.21" y2="105.81" spreadMethod="repeat">
+        <stop offset="0" stop-color="#B2A2C5" />
+        <stop offset="0.18" stop-color="#FFFFFF" />
+        <stop offset="0.82" stop-color="#FFFFFF" />
+        <stop offset="1" stop-color="#B2A2C5" />
+      </linearGradient>
+    </defs>
+    <rect x="983.51" y="96.31" width="103.81" height="33.03" fill="url(#hatch-984)" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+    <line x1="1054.39" y1="190.11" x2="1054.39" y2="203.14999999999998" stroke="#000000" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="1054.39,208.98 1047.1000000000001,201.69 1061.68,201.69" />
+  </g>
+  <g id="prefill">
+    <rect x="1140.28" y="24.66" width="979.54" height="305.76" fill="#F7FAFC" stroke="none" stroke-width="2.5" stroke-linejoin="round" />
+    <rect x="1147.81" y="24.66" width="113.24" height="51.33" fill="#DBEDF3" stroke="none" stroke-width="2.5" stroke-linejoin="round" />
+    <g id="prefill-module-lanes">
+      <line x1="1180.83" y1="152.06" x2="1883.88" y2="152.06" stroke="#000000" stroke-width="1.665" stroke-linecap="round" stroke-dasharray="1.665 3.33" />
+      <line x1="1180.83" y1="200.19" x2="1788.4" y2="200.19" stroke="#000000" stroke-width="1.665" stroke-linecap="round" stroke-dasharray="1.665 3.33" />
+      <line x1="1180.83" y1="248.65" x2="1883.88" y2="248.65" stroke="#000000" stroke-width="1.665" stroke-linecap="round" stroke-dasharray="1.665 3.33" />
+    </g>
+    <g id="prefill-norm-and-softmax">
+      <rect x="1516.18" y="138.58" width="53.47" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1510.52" y="146.13" width="53.47" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1504.86" y="152.06" width="53.47" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1499.07" y="156.78" width="53.47" height="40.17" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1597.94" y="186.83" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1591.35" y="192.11" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1584.26" y="198.03" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1579.26" y="203.96" width="80.21" height="40.17" fill="#F1DCDA" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1691.39" y="237.4" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1685.73" y="243.06" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1679.57" y="248.72" width="80.21" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1672.85" y="253.78" width="80.21" height="40.17" fill="#FBEBDD" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <path d="M1659.5 216.42 C1671.38 216.42 1681 223.47 1681 232.17 S1671.28 251.23 1659.3 251.23 C1653.04 251.23 1647.98 256.8 1647.98 263.67 S1653.87 277.76 1661.2 277.76 H1667.02" stroke="#000000" stroke-width="2.5" fill="none" stroke-linecap="round" />
+      <polygon points="1672.85,277.76 1665.56,285.05 1665.56,270.46999999999997" />
+    </g>
+    <g id="prefill-matmul">
+      <rect x="1318.16" y="80.07" width="565.29" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1304.48" y="88.83" width="565.29" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1294.09" y="98.27" width="565.29" height="40.17" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <line x1="1445.07" y1="69.01" x2="1445.07" y2="133.19" stroke="#000000" stroke-width="1.665" stroke-linecap="round" stroke-dasharray="1.665 3.33" />
+      <line x1="1763.67" y1="69.01" x2="1763.67" y2="133.19" stroke="#000000" stroke-width="1.665" stroke-linecap="round" stroke-dasharray="1.665 3.33" />
+      <rect x="1285.17" y="106.49" width="80.21" height="40.17" fill="#EDEAF1" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1365.38" y="106.49" width="80.21" height="40.17" fill="#EDEAF1" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1445.5900000000001" y="106.49" width="80.21" height="40.17" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <defs>
+        <linearGradient id="hatch-1526" gradientUnits="userSpaceOnUse" x1="1527.8000000000002" y1="106.49" x2="1537.3000000000002" y2="115.99" spreadMethod="repeat">
+          <stop offset="0" stop-color="#B2A2C5" />
+          <stop offset="0.18" stop-color="#FFFFFF" />
+          <stop offset="0.82" stop-color="#FFFFFF" />
+          <stop offset="1" stop-color="#B2A2C5" />
+        </linearGradient>
+        <linearGradient id="hatch-1646" gradientUnits="userSpaceOnUse" x1="1648.1150000000002" y1="106.49" x2="1657.6150000000002" y2="115.99" spreadMethod="repeat">
+          <stop offset="0" stop-color="#B2A2C5" />
+          <stop offset="0.18" stop-color="#FFFFFF" />
+          <stop offset="0.82" stop-color="#FFFFFF" />
+          <stop offset="1" stop-color="#B2A2C5" />
+        </linearGradient>
+      </defs>
+      <rect x="1525.8000000000002" y="106.49" width="40.105" height="40.17" fill="url(#hatch-1526)" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1565.9050000000002" y="106.49" width="80.21" height="40.17" fill="#F1DCDA" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1646.1150000000002" y="106.49" width="40.105" height="40.17" fill="url(#hatch-1646)" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1686.2200000000003" y="106.49" width="80.21" height="40.17" fill="#FBEBDD" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1763.1" y="106.49" width="80.21" height="40.17" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+    </g>
+    <line x1="1271.95" y1="310.64" x2="1898.5900000000001" y2="310.64" stroke="#000000" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="1904.42,310.64 1897.13,317.93 1897.13,303.34999999999997" />
+    <line x1="1271.95" y1="310.64" x2="1271.95" y2="49.769999999999996" stroke="#000000" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="1271.95,43.94 1279.24,51.23 1264.66,51.23" />
+    <line x1="1460.8799999999999" y1="62.41" x2="1754.54" y2="62.41" stroke="#000000" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="1760.37,62.41 1753.08,69.7 1753.08,55.12" />
+    <polygon points="1455.05,62.41 1462.34,55.12 1462.34,69.7" />
+    <rect x="1492.81" y="52.97" width="103.8" height="18.88" fill="#F7FAFC" stroke="none" stroke-width="2.5" stroke-linejoin="round" />
+    <line x1="1774.12" y1="62.71" x2="1828.28" y2="62.71" stroke="#000000" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="1834.11,62.71 1826.82,70.0 1826.82,55.42" />
+    <line x1="1866.665259990476" y1="147.94039686244201" x2="1887.584740009524" y2="127.049603137558" stroke="#000000" stroke-width="2.5" stroke-linecap="round" />
+    <polygon points="1891.71,122.93 1891.7029265081007,133.2396144431163 1881.4003855568837,122.92292650810076" />
+    <polygon points="1862.54,152.06 1862.5470734918993,141.7503855568837 1872.8496144431163,152.06707349189924" />
+    <g id="processor-cache-allocation">
+      <rect x="1924.7" y="35.29" width="31.23" height="18.88" fill="#F1DCDA" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1924.7" y="90.98" width="103.8" height="31.24" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2028.5" y="90.98" width="18.875" height="31.24" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2047.375" y="90.98" width="18.875" height="31.24" fill="#F1DCDA" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2066.25" y="90.98" width="18.875" height="31.24" fill="#F1DCDA" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2085.125" y="90.98" width="18.875" height="31.24" fill="#F1DCDA" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1924.7" y="149.01" width="103.8" height="31.24" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2028.5" y="149.01" width="18.875" height="31.24" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2047.375" y="149.01" width="18.875" height="31.24" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2066.25" y="149.01" width="18.875" height="31.24" fill="#F1DCDA" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2085.125" y="149.01" width="18.875" height="31.24" fill="#F1DCDA" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1924.7" y="207.52" width="103.8" height="31.24" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2028.5" y="207.52" width="18.875" height="31.24" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2047.375" y="207.52" width="18.875" height="31.24" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2066.25" y="207.52" width="18.875" height="31.24" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2085.125" y="207.52" width="18.875" height="31.24" fill="#F1DCDA" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="1924.7" y="267.4" width="103.8" height="31.24" fill="#FFFFFF" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2028.5" y="267.4" width="18.875" height="31.24" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2047.375" y="267.4" width="18.875" height="31.24" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2066.25" y="267.4" width="18.875" height="31.24" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+      <rect x="2085.125" y="267.4" width="18.875" height="31.24" fill="#DBEDF3" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" />
+    </g>
+  </g>
+  <g id="decode-labels">
+    <text x="0.00 17.51 29.10 41.08 53.00 58.19" y="0" transform="translate(163.22 75.34) skewX(-18) scale(1 1)" font-family="Inter" font-size="19.97">Module</text>
+    <text x="0.00 14.71 33.22 47.09 51.72" y="0" transform="translate(53.12 113.462) scale(0.95 1.04)" font-family="Inter" font-size="20.05">DMA &amp;</text>
+    <text x="0.00 18.44 29.73 37.39 55.82 68.37" y="0" transform="translate(53.12 137.4988) scale(0.95 1.04)" font-family="Inter" font-size="19.97">MatMul</text>
+    <text x="0.00 14.68 26.88 34.50 53.44 58.04" y="0" transform="translate(53.52 165.4688) scale(0.95 1.04)" font-family="Inter" font-size="19.97">Norm &amp;</text>
+    <text x="0.00 12.60 24.84 36.89" y="0" transform="translate(53.52 189.44199999999998) scale(0.95 1.04)" font-family="Inter" font-size="20.05">RoPE</text>
+    <text x="0.00 11.38 23.62 30.77 38.45 57.47 68.81" y="0" transform="translate(53.52 218.602) scale(0.95 1.04)" font-family="Inter" font-size="20.05">Softmax</text>
+    <text x="0.00 11.81 20.83" y="0" transform="translate(53.52 242.6488) scale(0.95 1.04)" font-family="Inter" font-size="19.97">1st</text>
+    <text x="0.00 11.33 23.52 30.65 38.30 57.24 68.54" y="0" transform="translate(53.52 275.3288) scale(0.95 1.04)" font-family="Inter" font-size="19.97">Softmax</text>
+    <text x="0.00 11.80 24.42" y="0" transform="translate(53.52 299.302) scale(0.95 1.04)" font-family="Inter" font-size="20.05">2nd</text>
+    <text x="0.00 12.09 22.48 32.00 37.21 48.10" y="0" transform="translate(912.27 297.38) skewX(-18) scale(1 1)" font-family="Inter" font-size="20.05">Cycles</text>
+    <text x="0.00 11.18 21.17 25.54 36.32 47.90 58.62 69.47" y="0" transform="translate(597.7 46.58) skewX(-18) scale(1 1)" font-family="Inter" font-size="19.97">4x Token</text>
+    <text x="0.00 12.34 19.58 31.16 40.65 51.49 60.06 68.63 80.21" y="0" transform="translate(594.6 70.55) skewX(-18) scale(1 1)" font-family="Inter" font-size="19.97">processor</text>
+    <text x="0.00 11.18 15.56 29.51 40.35 51.08 63.07" y="0" transform="translate(380.77 58.56) skewX(-18) scale(1 1)" font-family="Inter" font-size="19.97">4 Heads</text>
+    <text x="0.00 12.64" y="0" transform="translate(186.23 125.36200000000001) scale(0.95 1.04)" font-family="Inter" font-size="20.05">K0</text>
+    <text x="0.00 13.09" y="0" transform="translate(265.01 125.36200000000001) scale(0.95 1.04)" font-family="Inter" font-size="20.05">V0</text>
+    <text x="0.00 15.13" y="0" transform="translate(342.59 125.36200000000001) scale(0.95 1.04)" font-family="Inter" font-size="20.05">Q0</text>
+    <text x="0.00 15.13" y="0" transform="translate(424.42 125.36200000000001) scale(0.95 1.04)" font-family="Inter" font-size="20.05">Q1</text>
+    <text x="0.00 15.13" y="0" transform="translate(506.21 125.36200000000001) scale(0.95 1.04)" font-family="Inter" font-size="20.05">Q2</text>
+    <text x="0.00 15.13" y="0" transform="translate(583.25 125.36200000000001) scale(0.95 1.04)" font-family="Inter" font-size="20.05">Q3</text>
+    <text x="0.00 15.13" y="0" transform="translate(705.56 125.36200000000001) scale(0.95 1.04)" font-family="Inter" font-size="20.05">QK</text>
+    <text x="0.00 11.38" y="0" transform="translate(825.28 125.36200000000001) scale(0.95 1.04)" font-family="Inter" font-size="20.05">SV</text>
+    <text x="0.00 12.04 22.89 30.15 34.53 52.52 63.25 73.24 77.61 88.35 100.29 112.27 116.64 125.21 137.13 155.13 161.50 172.34 182.33 194.67" y="0" transform="translate(440.46 229.79) skewX(-18) scale(1 1)" font-family="Inter" font-size="19.97">get max and sum(exp)</text>
+    <text x="0.00 10.84 24.36 30.73 40.72 47.58 65.57 76.31 86.29 92.69 100.22 108.79 120.71 138.70 145.07 155.92 165.90 178.24" y="0" transform="translate(501.59 285.24) skewX(-18) scale(1 1)" font-family="Inter" font-size="19.97">e^(x-max)/sum(exp)</text>
+    <text x="0.00 15.13" y="0" transform="translate(910.5 125.36200000000001) scale(0.95 1.04)" font-family="Inter" font-size="20.05">Q4</text>
+    <text x="0.00 11.99 16.38 28.37 40.00 47.27 65.33 69.72 80.50 92.49 104.52 108.91 116.18 127.81 140.20" y="0" transform="translate(186.47 176.34) skewX(-18) scale(1 1)" font-family="Inter" font-size="20.05">q norm and rope</text>
+    <text x="0.00 9.09 19.51 23.89 28.31 34.44 38.14 44.27 54.47 63.63 67.32 77.40 86.56 94.99 101.13 104.82 114.91 118.61" y="0" transform="translate(981.08 159.08) skewX(-18) scale(1 1)" font-family="Inter" font-size="16.86">Split the next K V</text>
+    <text x="0.00 4.40 14.43 20.54 30.27 33.95 49.06 59.08 63.45 69.55 73.95 84.32 88.68" y="0" transform="translate(981.08 179.13) skewX(-18) scale(1 1)" font-family="Inter" font-size="16.78">into multiple</text>
+    <text x="0.00 7.97 18.12 28.14 38.17 47.19" y="0" transform="translate(981.08 199.11) skewX(-18) scale(1 1)" font-family="Inter" font-size="16.78">chunks</text>
+    <text x="0.00 9.09 17.10 27.30 36.45 46.57 56.63 61.02 70.17 73.86 78.28 88.36 94.50" y="0" transform="translate(981.08 232.03) skewX(-18) scale(1 1)" font-family="Inter" font-size="16.86">Schedule into</text>
+    <text x="0.00 11.03 17.14 23.25 33.28 36.96 46.54 50.93 61.30 70.42 74.78 79.17 89.21 98.32 105.52 109.19 115.30" y="0" transform="translate(981.08 252.08) skewX(-18) scale(1 1)" font-family="Inter" font-size="16.78">Attn Pipelines to</text>
+    <text x="0.00 10.15 14.55 24.62 33.73 37.40 41.77 50.78 56.89 66.00 76.04 84.01" y="0" transform="translate(981.08 272.05) skewX(-18) scale(1 1)" font-family="Inter" font-size="16.78">hide latency</text>
+    <text x="0.00 11.17 15.56 29.53 40.42 49.94 61.57 73.60" y="0" transform="translate(33.7 39.63) skewX(-18) scale(1 1)" font-family="Inter" font-size="20.05"># Decode</text>
+    <text x="0.00 13.92 24.65 31.92 42.66 49.43 54.62 66.20" y="0" transform="translate(33.7 63.68) skewX(-18) scale(1 1)" font-family="Inter" font-size="19.97">Dataflow</text>
+    <text x="0.00 14.00 24.89 34.92 42.22 46.61 51.00" y="0" transform="translate(923.79 46.74) skewX(-18) scale(1 1)" font-family="Inter" font-size="20.05">Next  4</text>
+    <text x="0.00 13.95 24.79 35.53 47.51" y="0" transform="translate(926.98 70.79) skewX(-18) scale(1 1)" font-family="Inter" font-size="19.97">Heads</text>
+    <text x="0.00 6.73 20.61" y="0" transform="translate(1112.02 321.91200000000003) scale(0.95 1.04)" font-family="Inter" font-size="20.05">(A)</text>
+  </g>
+  <g id="prefill-labels">
+    <text x="0.00 17.51 29.10 41.08 53.00 58.19" y="0" transform="translate(1290.76 59.04) skewX(-18) scale(1 1)" font-family="Inter" font-size="19.97">Module</text>
+    <text x="0.00 14.71 33.22 47.09 51.72" y="0" transform="translate(1180.73 120.81200000000001) scale(0.95 1.04)" font-family="Inter" font-size="20.05">DMA &amp;</text>
+    <text x="0.00 18.44 29.73 37.39 55.82 68.37" y="0" transform="translate(1180.73 144.8588) scale(0.95 1.04)" font-family="Inter" font-size="19.97">MatMul</text>
+    <text x="0.00 14.68 26.88 34.50 53.44 58.04" y="0" transform="translate(1181.13 172.8188) scale(0.95 1.04)" font-family="Inter" font-size="19.97">Norm &amp;</text>
+    <text x="0.00 12.55 24.74 36.74" y="0" transform="translate(1181.13 196.7888) scale(0.95 1.04)" font-family="Inter" font-size="19.97">RoPE</text>
+    <text x="0.00 11.33 23.52 30.65 38.30 57.24 68.54" y="0" transform="translate(1181.13 222.6788) scale(0.95 1.04)" font-family="Inter" font-size="19.97">Softmax</text>
+    <text x="0.00 11.81 20.83" y="0" transform="translate(1181.13 246.6488) scale(0.95 1.04)" font-family="Inter" font-size="19.97">1st</text>
+    <text x="0.00 11.33 23.52 30.65 38.30 57.24 68.54" y="0" transform="translate(1181.13 277.9688) scale(0.95 1.04)" font-family="Inter" font-size="19.97">Softmax</text>
+    <text x="0.00 11.75 24.32" y="0" transform="translate(1181.13 301.9388) scale(0.95 1.04)" font-family="Inter" font-size="19.97">2nd</text>
+    <text x="0.00 12.04 22.39 31.87 37.06 47.91" y="0" transform="translate(1833.51 290.91) skewX(-18) scale(1 1)" font-family="Inter" font-size="19.97">Cycles</text>
+    <text x="0.00 11.22 15.60 29.55 40.39 51.12" y="0" transform="translate(1513.28 68.47) skewX(-18) scale(1 1)" font-family="Inter" font-size="19.97">1 Head</text>
+    <text x="0.00 11.23 21.25 25.64 36.46 48.09 58.86 69.74" y="0" transform="translate(1810.27 176.65) skewX(-18) scale(1 1)" font-family="Inter" font-size="20.05">4x Token</text>
+    <text x="0.00 12.34 19.58 31.16 40.65 51.49 60.06 68.63 80.21" y="0" transform="translate(1807.14 200.7) skewX(-18) scale(1 1)" font-family="Inter" font-size="19.97">processor</text>
+    <text x="0.00 12.59" y="0" transform="translate(1313.86 136.8688) scale(0.95 1.04)" font-family="Inter" font-size="19.97">K0</text>
+    <text x="0.00 13.03" y="0" transform="translate(1392.63 136.8688) scale(0.95 1.04)" font-family="Inter" font-size="19.97">V0</text>
+    <text x="0.00 15.07" y="0" transform="translate(1470.2 136.8688) scale(0.95 1.04)" font-family="Inter" font-size="19.97">Q0</text>
+    <text x="0.00 15.07" y="0" transform="translate(1590.95 136.8688) scale(0.95 1.04)" font-family="Inter" font-size="19.97">QK</text>
+    <text x="0.00 9.02" y="0" transform="translate(1713.26 136.8688) scale(0.95 1.04)" font-family="Inter" font-size="19.97">sV</text>
+    <text x="0.00 15.07" y="0" transform="translate(1791.8 136.8688) scale(0.95 1.04)" font-family="Inter" font-size="19.97">Q1</text>
+    <text x="0.00 12.04 22.89 30.15 34.53 52.52 63.25 73.24 77.61 88.35 100.29 112.27 116.64 125.21 137.13 155.13 161.50 172.34 182.33 194.67" y="0" transform="translate(1346.69 230.35) skewX(-18) scale(1 1)" font-family="Inter" font-size="19.97">get max and sum(exp)</text>
+    <text x="0.00 10.89 24.46 30.86 40.88 47.77 65.83 76.61 86.64 93.06 100.62 109.22 121.19 139.26 145.65 156.54 166.57 178.96" y="0" transform="translate(1402.22 285.8) skewX(-18) scale(1 1)" font-family="Inter" font-size="20.05">e^(x-max)/sum(exp)</text>
+    <text x="0.00 11.99 16.38 28.37 40.00 47.27 65.33 69.72 80.50 92.49 104.52 108.91 116.18 127.81 140.20" y="0" transform="translate(1314.0 183.05) skewX(-18) scale(1 1)" font-family="Inter" font-size="20.05">q norm and rope</text>
+    <text x="0.00 11.17 15.56 27.01 34.28 45.16 51.96 57.21 62.43" y="0" transform="translate(1161.32 44.34) skewX(-18) scale(1 1)" font-family="Inter" font-size="20.05"># Prefill</text>
+    <text x="0.00 13.92 24.65 31.92 42.66 49.43 54.62 66.20" y="0" transform="translate(1161.32 68.39) skewX(-18) scale(1 1)" font-family="Inter" font-size="19.97">Dataflow</text>
+    <text x="0.00 14.00 24.89 34.92" y="0" transform="translate(1847.49 47.3) skewX(-18) scale(1 1)" font-family="Inter" font-size="20.05">Next</text>
+    <text x="0.00 13.95 24.79 35.53" y="0" transform="translate(1844.93 71.35) skewX(-18) scale(1 1)" font-family="Inter" font-size="19.97">Head</text>
+    <text x="0.00 9.63 15.74 25.52 33.53 42.68 49.91 57.15 66.93 73.04 76.73" y="0" transform="translate(1928.93 83.81) skewX(-18) scale(1 1)" font-family="Inter" font-size="16.86">Processor 0</text>
+    <text x="0.00 9.58 15.66 25.40 33.37 42.48 49.68 56.88 66.61 72.69 76.37" y="0" transform="translate(1928.93 142.46) skewX(-18) scale(1 1)" font-family="Inter" font-size="16.78">Processor 1</text>
+    <text x="0.00 9.58 15.66 25.40 33.37 42.48 49.68 56.88 66.61 72.69 76.37" y="0" transform="translate(1928.93 200.07) skewX(-18) scale(1 1)" font-family="Inter" font-size="16.78">Processor 2</text>
+    <text x="0.00 9.58 15.66 25.40 33.37 42.48 49.68 56.88 66.61 72.69 76.37" y="0" transform="translate(1928.93 260.55) skewX(-18) scale(1 1)" font-family="Inter" font-size="16.78">Processor 3</text>
+    <text x="0.00 9.21 12.66 18.31 23.11 30.76 35.53 42.36 45.25 51.51 59.48 67.35 75.23" y="0" transform="translate(1931.22 110.74) skewX(-18) scale(1 1)" font-family="Inter" font-size="13.18">History chunk</text>
+    <text x="0.00 9.21 12.66 18.31 23.11 30.76 35.53 42.36 45.25 51.51 59.48 67.35 75.23" y="0" transform="translate(1931.22 168.82) skewX(-18) scale(1 1)" font-family="Inter" font-size="13.18">History chunk</text>
+    <text x="0.00 9.26 12.74 18.42 23.25 30.94 35.75 42.62 45.52 51.82 59.84 67.76 75.69" y="0" transform="translate(1931.22 229.07) skewX(-18) scale(1 1)" font-family="Inter" font-size="13.26">History chunk</text>
+    <text x="0.00 9.21 12.66 18.31 23.11 30.76 35.53 42.36 45.25 51.51 59.48 67.35 75.23" y="0" transform="translate(1931.22 288.83) skewX(-18) scale(1 1)" font-family="Inter" font-size="13.18">History chunk</text>
+    <text x="0.00 11.70 16.09 23.29 31.26 40.28 46.36" y="0" transform="translate(1968.54 49.77) skewX(-18) scale(1 1)" font-family="Inter" font-size="16.78">Discard</text>
+    <text x="0.00 6.73 19.37" y="0" transform="translate(1146.21 321.91200000000003) scale(0.95 1.04)" font-family="Inter" font-size="20.05">(B)</text>
+    <text x="0.00 7.88 14.25 22.15 30.09 37.18 43.44 51.41" y="0" transform="translate(2042.95 58.8) skewX(-18) scale(1 1)" font-family="Inter" font-size="13.18">q*KCache</text>
+    <text x="0.00 5.65 12.03 20.20 28.15 35.23 41.49 49.46" y="0" transform="translate(2042.95 74.78) skewX(-18) scale(1 1)" font-family="Inter" font-size="13.18">s*VCache</text>
+  </g>
+</svg>

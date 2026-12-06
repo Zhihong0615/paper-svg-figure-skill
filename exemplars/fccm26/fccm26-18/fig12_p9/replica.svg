@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="DejaVu Sans" font-size="16.9" xmlns="http://www.w3.org/2000/svg" width="1065" height="371" viewBox="0 0 1065 371">
+  <title>Energy efficiency across inference configurations</title>
+  <rect x="0" y="0" width="1065" height="371" fill="#ffffff" />
+  <g id="config-panel">
+    <g id="config-group-1">
+      <rect x="91.77" y="272.23859999999996" width="16.56" height="27.161399999999997" fill="#1f77b4" id="config-group-1-a100-bf16" stroke="#000000" stroke-width="1.76" />
+      <rect x="108.33" y="255.8481" width="16.56" height="43.5519" fill="#17becf" id="config-group-1-a100-int8" stroke="#000000" stroke-width="1.76" />
+      <rect x="124.88999999999999" y="245.17085999999998" width="16.56" height="54.229139999999994" fill="#ff7f0e" id="config-group-1-a100-int4" stroke="#000000" stroke-width="1.76" />
+      <rect x="141.45" y="272.23859999999996" width="16.56" height="27.161399999999997" fill="#d62728" id="config-group-1-mi210-bf16" stroke="#000000" stroke-width="1.76" />
+      <rect x="158.01" y="270.78686999999996" width="16.56" height="28.613129999999998" fill="#2ca02c" id="config-group-1-mi210-int8" stroke="#000000" stroke-width="1.76" />
+      <rect x="174.57" y="133.66862999999998" width="16.56" height="165.73137" fill="#bcbd22" id="config-group-1-lut-llm" stroke="#000000" stroke-width="1.76" />
+    </g>
+    <g id="config-group-2">
+      <rect x="215.94" y="271.16150999999996" width="16.56" height="28.23849" fill="#1f77b4" id="config-group-2-a100-bf16" stroke="#000000" stroke-width="1.76" />
+      <rect x="232.5" y="257.76813" width="16.56" height="41.63187" fill="#17becf" id="config-group-2-a100-int8" stroke="#000000" stroke-width="1.76" />
+      <rect x="249.06" y="247.79333999999997" width="16.56" height="51.606660000000005" fill="#ff7f0e" id="config-group-2-a100-int4" stroke="#000000" stroke-width="1.76" />
+      <rect x="265.62" y="273.54983999999996" width="16.56" height="25.850160000000002" fill="#d62728" id="config-group-2-mi210-bf16" stroke="#000000" stroke-width="1.76" />
+      <rect x="282.18" y="272.23859999999996" width="16.56" height="27.161399999999997" fill="#2ca02c" id="config-group-2-mi210-int8" stroke="#000000" stroke-width="1.76" />
+      <rect x="298.74" y="97.42221" width="16.56" height="201.97778999999997" fill="#bcbd22" id="config-group-2-lut-llm" stroke="#000000" stroke-width="1.76" />
+    </g>
+    <g id="config-group-3">
+      <rect x="340.10999999999996" y="271.81712999999996" width="16.56" height="27.582869999999996" fill="#1f77b4" id="config-group-3-a100-bf16" stroke="#000000" stroke-width="1.76" />
+      <rect x="356.66999999999996" y="259.26669" width="16.56" height="40.133309999999994" fill="#17becf" id="config-group-3-a100-int8" stroke="#000000" stroke-width="1.76" />
+      <rect x="373.22999999999996" y="245.77964999999998" width="16.56" height="53.62035" fill="#ff7f0e" id="config-group-3-a100-int4" stroke="#000000" stroke-width="1.76" />
+      <rect x="389.78999999999996" y="272.23859999999996" width="16.56" height="27.161399999999997" fill="#d62728" id="config-group-3-mi210-bf16" stroke="#000000" stroke-width="1.76" />
+      <rect x="406.34999999999997" y="271.16150999999996" width="16.56" height="28.23849" fill="#2ca02c" id="config-group-3-mi210-int8" stroke="#000000" stroke-width="1.76" />
+      <rect x="422.90999999999997" y="85.48056" width="16.56" height="213.91943999999998" fill="#bcbd22" id="config-group-3-lut-llm" stroke="#000000" stroke-width="1.76" />
+    </g>
+    <g id="config-group-4">
+      <rect x="464.28000000000003" y="272.23859999999996" width="16.56" height="27.161399999999997" fill="#1f77b4" id="config-group-4-a100-bf16" stroke="#000000" stroke-width="1.76" />
+      <rect x="480.84000000000003" y="256.26957" width="16.56" height="43.13043" fill="#17becf" id="config-group-4-a100-int8" stroke="#000000" stroke-width="1.76" />
+      <rect x="497.40000000000003" y="245.17085999999998" width="16.56" height="54.229139999999994" fill="#ff7f0e" id="config-group-4-a100-int4" stroke="#000000" stroke-width="1.76" />
+      <rect x="513.96" y="272.23859999999996" width="16.56" height="27.161399999999997" fill="#d62728" id="config-group-4-mi210-bf16" stroke="#000000" stroke-width="1.76" />
+      <rect x="530.52" y="271.81712999999996" width="16.56" height="27.582869999999996" fill="#2ca02c" id="config-group-4-mi210-int8" stroke="#000000" stroke-width="1.76" />
+      <rect x="547.08" y="217.26018" width="16.56" height="82.13982" fill="#bcbd22" id="config-group-4-lut-llm" stroke="#000000" stroke-width="1.76" />
+    </g>
+    <g id="config-group-5">
+      <rect x="588.45" y="271.16150999999996" width="16.56" height="28.23849" fill="#1f77b4" id="config-group-5-a100-bf16" stroke="#000000" stroke-width="1.76" />
+      <rect x="605.01" y="257.76813" width="16.56" height="41.63187" fill="#17becf" id="config-group-5-a100-int8" stroke="#000000" stroke-width="1.76" />
+      <rect x="621.57" y="247.79333999999997" width="16.56" height="51.606660000000005" fill="#ff7f0e" id="config-group-5-a100-int4" stroke="#000000" stroke-width="1.76" />
+      <rect x="638.13" y="273.54983999999996" width="16.56" height="25.850160000000002" fill="#d62728" id="config-group-5-mi210-bf16" stroke="#000000" stroke-width="1.76" />
+      <rect x="654.69" y="272.51957999999996" width="16.56" height="26.880419999999997" fill="#2ca02c" id="config-group-5-mi210-int8" stroke="#000000" stroke-width="1.76" />
+      <rect x="671.25" y="144.81416999999996" width="16.56" height="154.58583000000002" fill="#bcbd22" id="config-group-5-lut-llm" stroke="#000000" stroke-width="1.76" />
+    </g>
+    <g id="config-group-6">
+      <rect x="712.62" y="271.81712999999996" width="16.56" height="27.582869999999996" fill="#1f77b4" id="config-group-6-a100-bf16" stroke="#000000" stroke-width="1.76" />
+      <rect x="729.18" y="259.26669" width="16.56" height="40.133309999999994" fill="#17becf" id="config-group-6-a100-int8" stroke="#000000" stroke-width="1.76" />
+      <rect x="745.74" y="245.77964999999998" width="16.56" height="53.62035" fill="#ff7f0e" id="config-group-6-a100-int4" stroke="#000000" stroke-width="1.76" />
+      <rect x="762.3" y="272.23859999999996" width="16.56" height="27.161399999999997" fill="#d62728" id="config-group-6-mi210-bf16" stroke="#000000" stroke-width="1.76" />
+      <rect x="778.86" y="271.44248999999996" width="16.56" height="27.95751" fill="#2ca02c" id="config-group-6-mi210-int8" stroke="#000000" stroke-width="1.76" />
+      <rect x="795.42" y="101.49641999999997" width="16.56" height="197.90358" fill="#bcbd22" id="config-group-6-lut-llm" stroke="#000000" stroke-width="1.76" />
+    </g>
+    <g id="config-axes">
+      <rect x="67.02" y="21.28" width="769.94" height="278.12" fill="none" stroke="#000000" stroke-width="1.37" />
+      <line x1="61.12" y1="299.4" x2="67.02" y2="299.4" stroke="#000000" stroke-width="1.38" />
+      <text x="55.22" y="305.7" text-anchor="end">0</text>
+      <line x1="61.12" y1="252.57" x2="67.02" y2="252.57" stroke="#000000" stroke-width="1.38" />
+      <text x="55.22" y="258.87" text-anchor="end">1</text>
+      <line x1="61.12" y1="205.73999999999998" x2="67.02" y2="205.73999999999998" stroke="#000000" stroke-width="1.38" />
+      <text x="55.22" y="212.04" text-anchor="end">2</text>
+      <line x1="61.12" y1="158.90999999999997" x2="67.02" y2="158.90999999999997" stroke="#000000" stroke-width="1.38" />
+      <text x="55.22" y="165.20999999999998" text-anchor="end">3</text>
+      <line x1="61.12" y1="112.07999999999998" x2="67.02" y2="112.07999999999998" stroke="#000000" stroke-width="1.38" />
+      <text x="55.22" y="118.37999999999998" text-anchor="end">4</text>
+      <line x1="61.12" y1="65.25" x2="67.02" y2="65.25" stroke="#000000" stroke-width="1.38" />
+      <text x="55.22" y="71.55" text-anchor="end">5</text>
+      <line x1="141.45" y1="299.4" x2="141.45" y2="305.29999999999995" stroke="#000000" stroke-width="1.38" />
+      <text x="141.45" y="323.95" text-anchor="middle">[32,16]</text>
+      <line x1="265.62" y1="299.4" x2="265.62" y2="305.29999999999995" stroke="#000000" stroke-width="1.38" />
+      <text x="265.62" y="323.95" text-anchor="middle">[32,64]</text>
+      <line x1="389.78999999999996" y1="299.4" x2="389.78999999999996" y2="305.29999999999995" stroke="#000000" stroke-width="1.38" />
+      <text x="389.78999999999996" y="323.95" text-anchor="middle">[32,256]</text>
+      <line x1="513.96" y1="299.4" x2="513.96" y2="305.29999999999995" stroke="#000000" stroke-width="1.38" />
+      <text x="513.96" y="323.95" text-anchor="middle">[128,16]</text>
+      <line x1="638.13" y1="299.4" x2="638.13" y2="305.29999999999995" stroke="#000000" stroke-width="1.38" />
+      <text x="638.13" y="323.95" text-anchor="middle">[128,64]</text>
+      <line x1="762.3" y1="299.4" x2="762.3" y2="305.29999999999995" stroke="#000000" stroke-width="1.38" />
+      <text x="762.3" y="323.95" text-anchor="middle">[128,256]</text>
+      <text x="0" y="0" text-anchor="middle" transform="translate(33.65 160.33999999999997) rotate(-90)">Energy Efficiency (tokens/J)</text>
+      <text x="452" y="347" text-anchor="middle">Inference Config ([input len, output len])</text>
+    </g>
+  </g>
+  <g id="summary-panel">
+    <g id="summary-group-1">
+      <rect x="929.8299999999999" y="283.5954" width="15.23" height="38.904599999999995" fill="#1f77b4" id="summary-group-1-a100-bf16" stroke="#000000" stroke-width="1.76" />
+      <rect x="945.06" y="263.68152" width="15.23" height="58.81848" fill="#17becf" id="summary-group-1-a100-int8" stroke="#000000" stroke-width="1.76" />
+      <rect x="960.29" y="247.78998" width="15.23" height="74.71002" fill="#ff7f0e" id="summary-group-1-a100-int4" stroke="#000000" stroke-width="1.76" />
+      <rect x="975.52" y="284.78232" width="15.23" height="37.717679999999994" fill="#d62728" id="summary-group-1-mi210-bf16" stroke="#000000" stroke-width="1.76" />
+      <rect x="990.7499999999999" y="283.5954" width="15.23" height="38.904599999999995" fill="#2ca02c" id="summary-group-1-mi210-int8" stroke="#000000" stroke-width="1.76" />
+      <rect x="1005.9799999999999" y="94.61136000000002" width="15.23" height="227.88863999999998" fill="#bcbd22" id="summary-group-1-lut-llm" stroke="#000000" stroke-width="1.76" />
+    </g>
+    <g id="summary-axes">
+      <rect x="907.08" y="21.28" width="136.88" height="301.22" fill="none" stroke="#000000" stroke-width="1.37" />
+      <line x1="901.1800000000001" y1="322.5" x2="907.08" y2="322.5" stroke="#000000" stroke-width="1.38" />
+      <text x="895.2800000000001" y="328.8" text-anchor="end">0</text>
+      <line x1="901.1800000000001" y1="256.56" x2="907.08" y2="256.56" stroke="#000000" stroke-width="1.38" />
+      <text x="895.2800000000001" y="262.86" text-anchor="end">1</text>
+      <line x1="901.1800000000001" y1="190.62" x2="907.08" y2="190.62" stroke="#000000" stroke-width="1.38" />
+      <text x="895.2800000000001" y="196.92000000000002" text-anchor="end">2</text>
+      <line x1="901.1800000000001" y1="124.68" x2="907.08" y2="124.68" stroke="#000000" stroke-width="1.38" />
+      <text x="895.2800000000001" y="130.98000000000002" text-anchor="end">3</text>
+      <line x1="901.1800000000001" y1="58.74000000000001" x2="907.08" y2="58.74000000000001" stroke="#000000" stroke-width="1.38" />
+      <text x="895.2800000000001" y="65.04" text-anchor="end">4</text>
+      <line x1="975.52" y1="322.5" x2="975.52" y2="328.4" stroke="#000000" stroke-width="1.38" />
+      <text x="975.52" y="347.05" text-anchor="middle">Geomean</text>
+      <text x="0" y="0" text-anchor="middle" transform="translate(873.85 171.89) rotate(-90)">Normalized Energy Eff.</text>
+    </g>
+  </g>
+  <g id="legend" font-size="15.25">
+    <rect x="74.6" y="28.8" width="646" height="49" fill="#ffffff" rx="3" stroke="#d9d9d9" stroke-width="1.7" />
+    <rect x="80.4" y="35.5" width="30.7" height="10.8" fill="#1f77b4" stroke="#000000" stroke-width="1.76" />
+    <text x="123.10000000000001" y="46.5" text-anchor="start">A100 BF16 Baseline</text>
+    <rect x="80.4" y="57.75" width="30.7" height="10.8" fill="#17becf" stroke="#000000" stroke-width="1.76" />
+    <text x="123.10000000000001" y="68.75" text-anchor="start">A100 GPTQ INT8</text>
+    <rect x="305.7" y="35.5" width="30.7" height="10.8" fill="#ff7f0e" stroke="#000000" stroke-width="1.76" />
+    <text x="348.4" y="46.5" text-anchor="start">A100 GPTQ INT4</text>
+    <rect x="305.7" y="57.75" width="30.7" height="10.8" fill="#d62728" stroke="#000000" stroke-width="1.76" />
+    <text x="348.4" y="68.75" text-anchor="start">MI210 BF16 Baseline</text>
+    <rect x="537.9" y="35.5" width="30.7" height="10.8" fill="#2ca02c" stroke="#000000" stroke-width="1.76" />
+    <text x="580.6" y="46.5" text-anchor="start">MI210 GPTQ INT8</text>
+    <rect x="537.9" y="57.75" width="30.7" height="10.8" fill="#bcbd22" stroke="#000000" stroke-width="1.76" />
+    <text x="580.6" y="68.75" text-anchor="start">LUT-LLM</text>
+  </g>
+</svg>

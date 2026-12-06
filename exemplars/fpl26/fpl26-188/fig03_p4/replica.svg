@@ -1,0 +1,326 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" width="1068" height="1053" viewBox="0 0 1068 1053">
+  <title>ExSpike overall architecture</title>
+  <rect x="0" y="0" width="1068" height="1053" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0" />
+  <rect x="21.35" y="21.26" width="1025.65" height="1010.61" rx="15" fill="#ffffff" stroke="#000000" stroke-width="2" />
+  <g id="memory-bank">
+    <rect x="315.56" y="28.85" width="475.03" height="110.82" rx="15" fill="#ffffff" stroke="#000000" stroke-width="2" />
+    <text x="512" y="56" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="bold" font-style="italic">Spike Buffer</text>
+    <g id="neuron-sram">
+      <rect x="104.71" y="69.33" width="181.0" height="64.07" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+      <text x="195.90999999999997" y="94.03" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="italic">Neuron SRAM</text>
+      <text x="195.90999999999997" y="126.03" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="italic">(294KB)</text>
+    </g>
+    <g id="spike-sram">
+      <rect x="326.47" y="69.33" width="151.82" height="64.07" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+      <text x="403.08" y="94.03" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="italic">Spike SRAM</text>
+      <text x="403.08" y="126.03" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="italic">(64KB)</text>
+    </g>
+    <g id="residual-sram">
+      <rect x="519.07" y="66.94" width="256.43" height="66.46" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+      <text x="647.9850000000001" y="92.69" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="italic">Residual Spike SRAM</text>
+      <text x="647.9850000000001" y="124.69" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="italic">(64KB)</text>
+    </g>
+    <g id="weight-sram">
+      <rect x="816.29" y="66.94" width="181.0" height="64.06" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+      <text x="907.49" y="91.64" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="italic">Weight SRAM</text>
+      <text x="907.49" y="123.64" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="italic">(294KB)</text>
+    </g>
+  </g>
+  <g id="sparse-core">
+    <rect x="78.12" y="148.13" width="437.17" height="137.87" rx="15" fill="#fff1cc" stroke="#000000" stroke-width="2" />
+    <text x="142.3" y="172.05" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="bold" font-style="italic">Sparse</text>
+    <text x="142.3" y="204.05" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="bold" font-style="italic">Core</text>
+    <polygon points="315.5,148.5 315.5,221.1 300.6,202.7 300.6,166.1" fill="#d7d7d7" stroke="#000000" stroke-width="1.6" />
+    <rect x="119.29" y="211.33" width="151.83" height="64.87" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+    <rect x="359.77" y="211.33" width="151.93" height="64.87" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+    <text x="195.7" y="236.0" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">Fast Event</text>
+    <text x="195.7" y="268.0" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">Filter</text>
+    <text x="436" y="236.0" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">AER</text>
+    <text x="436" y="268.0" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">FIFO</text>
+  </g>
+  <g id="epe-core">
+    <rect x="81.69" y="308.87" width="426.08" height="605.06" rx="15" fill="#fbebdd" stroke="#000000" stroke-width="2" />
+    <rect x="136.3" y="333.4" width="343.2" height="475.07" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+    <text x="391.5" y="361" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">EPE Cluster 31</text>
+    <rect x="115.6" y="367.2" width="343.2" height="475.07" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+    <text x="434.5" y="380" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">...</text>
+    <rect x="93" y="389.9" width="343.2" height="475.07" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+    <text x="359.6" y="414.3" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">EPE Cluster 0</text>
+    <g id="wpe-array">
+      <rect x="105.13" y="419.15" width="314.22" height="152.18" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+      <rect x="127.6" y="435.9" width="75.72" height="38.53" rx="0" fill="#fad6ba" stroke="#000000" stroke-width="2" />
+      <text x="165.5" y="464.2" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">WPE</text>
+      <rect x="226.2" y="435.9" width="75.72" height="38.53" rx="0" fill="#fad6ba" stroke="#000000" stroke-width="2" />
+      <text x="264.09999999999997" y="464.2" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">WPE</text>
+      <rect x="127.6" y="494" width="75.72" height="38.53" rx="0" fill="#fad6ba" stroke="#000000" stroke-width="2" />
+      <text x="165.5" y="522.3" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">WPE</text>
+      <polygon points="105.3,559.8 338.5,419.2 419.3,419.2 419.3,571.3 105.3,571.3" fill="#ffffff" stroke="#000000" stroke-width="2" />
+      <text x="289.2" y="505.9" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">WPE Block</text>
+      <text x="289.2" y="537.9" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">(3×3)</text>
+    </g>
+    <polygon points="262.3,587.1 256.8,576.1 262.3,578.52 267.8,576.1" fill="#000000" stroke="none" stroke-width="0" />
+    <polyline points="262.3,571.3 262.3,578.52" fill="none" stroke="#000000" stroke-width="1.7" />
+    <rect x="195.06" y="586.93" width="134.59" height="38.94" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+    <polyline points="195,606.4 329.6,606.4" fill="none" stroke="#000000" stroke-width="2" />
+    <text x="369.25" y="599.95" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">Elastic</text>
+    <text x="369.25" y="631.95" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">FIFO</text>
+    <g id="membrane-processing">
+      <rect x="108.12" y="645.93" width="314.06" height="91.87" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+      <rect x="108.12" y="756.46" width="314.06" height="91.87" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+      <text x="394.5" y="674.1" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">MPE</text>
+      <text x="397.1" y="787.1" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">FPE</text>
+      <text x="138.5" y="781.2" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">Bias</text>
+      <ellipse cx="216.2" cy="680.1" rx="18.6" ry="18.6" fill="#bebfbe" stroke="#000000" stroke-width="1.6" />
+      <polyline points="197.6,680.1 234.8,680.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="216.2,661.5 216.2,698.7" fill="none" stroke="#000000" stroke-width="1.7" />
+      <rect x="267.8" y="662.5" width="50.72" height="59" rx="0" fill="#bebfbe" stroke="#000000" stroke-width="1.6" />
+      <polyline points="267.8,699 274.7,705.9 267.8,712.5" fill="none" stroke="#000000" stroke-width="1.7" />
+      <text x="285.3" y="687.4" text-anchor="middle" font-family="Nimbus Roman" font-size="21" font-weight="normal" font-style="normal">D</text>
+      <text x="310.5" y="687.4" text-anchor="middle" font-family="Nimbus Roman" font-size="21" font-weight="normal" font-style="normal">Q</text>
+      <polygon points="267.8,679.5 256.902,685.199 259.221,679.656 256.702,674.201" fill="#000000" stroke="none" stroke-width="0" />
+      <polyline points="234.8,680.1 259.221,679.656" fill="none" stroke="#000000" stroke-width="1.7" />
+      <ellipse cx="177.8" cy="790.7" rx="18.6" ry="18.6" fill="#bebfbe" stroke="#000000" stroke-width="1.6" />
+      <polyline points="159.2,790.7 196.4,790.7" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="177.8,772.1 177.8,809.3" fill="none" stroke="#000000" stroke-width="1.7" />
+      <rect x="229.5" y="772.9" width="50.72" height="59" rx="0" fill="#bebfbe" stroke="#000000" stroke-width="1.6" />
+      <polyline points="229.5,809.4 236.4,816.3 229.5,822.9" fill="none" stroke="#000000" stroke-width="1.7" />
+      <text x="247.0" y="797.8" text-anchor="middle" font-family="Nimbus Roman" font-size="21" font-weight="normal" font-style="normal">D</text>
+      <text x="272.2" y="797.8" text-anchor="middle" font-family="Nimbus Roman" font-size="21" font-weight="normal" font-style="normal">Q</text>
+      <polygon points="229.5,790.1 218.601,795.798 220.921,790.256 218.402,784.8" fill="#000000" stroke="none" stroke-width="0" />
+      <polyline points="196.4,790.7 220.921,790.256" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polygon points="197.6,679.9 186.639,685.478 189.02,679.961 186.561,674.478" fill="#000000" stroke="none" stroke-width="0" />
+      <polyline points="262.3,625.9 262.3,655 155.1,655 155.1,680.2 189.02,679.961" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polygon points="159.3,790.2 148.365,795.828 150.721,790.3 148.237,784.829" fill="#000000" stroke="none" stroke-width="0" />
+      <polyline points="116.4,790.7 150.721,790.3" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polygon points="313.9,790 302.9,795.5 305.32,790 302.9,784.5" fill="#000000" stroke="none" stroke-width="0" />
+      <polyline points="280.1,790 305.32,790" fill="none" stroke="#000000" stroke-width="1.7" />
+      <ellipse cx="338" cy="789.7" rx="24.1" ry="18.4" fill="#bebfbe" stroke="#000000" stroke-width="1.6" />
+      <polyline points="329.8,777.8 352.7,785.7 329.8,793.2" fill="none" stroke="#000000" stroke-width="1.4" />
+      <polyline points="329.8,800.8 352.7,793.2" fill="none" stroke="#000000" stroke-width="1.4" />
+    </g>
+    <text x="286.15" y="899.85" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="bold" font-style="italic">EPE Core (OPT2)</text>
+  </g>
+  <g id="attention-core">
+    <rect x="551.12" y="306.94" width="443.05" height="282.59" rx="15" fill="#edeaf1" stroke="#000000" stroke-width="2" />
+    <text x="632.8" y="340.40000000000003" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="italic">Q Spikes</text>
+    <g transform="translate(590.1 351.8)">
+      <rect x="0" y="0" width="185.2" height="25.1" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+      <polyline points="25.1,0 25.1,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="50.3,0 50.3,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="75.5,0 75.5,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="100.8,0 100.8,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="126,0 126,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="160.5,0 160.5,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <text x="41.7" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">1</text>
+      <text x="66.5" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">0</text>
+      <text x="91.4" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">1</text>
+      <text x="143.5" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">· · ·</text>
+    </g>
+    <g transform="translate(579.7 364.8)">
+      <rect x="0" y="0" width="185.2" height="25.1" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+      <polyline points="25.1,0 25.1,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="50.3,0 50.3,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="75.5,0 75.5,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="100.8,0 100.8,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="126,0 126,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="160.5,0 160.5,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <text x="41.7" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">1</text>
+      <text x="66.5" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">0</text>
+      <text x="91.4" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">1</text>
+      <text x="143.5" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">· · ·</text>
+    </g>
+    <text x="632.8" y="423.9" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="italic">K Spikes</text>
+    <g transform="translate(585.6 429)">
+      <rect x="0" y="0" width="185.2" height="25.1" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+      <polyline points="25.1,0 25.1,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="50.3,0 50.3,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="75.5,0 75.5,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="100.8,0 100.8,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="126,0 126,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="160.5,0 160.5,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <text x="41.7" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">1</text>
+      <text x="66.5" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">0</text>
+      <text x="91.4" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">1</text>
+      <text x="143.5" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">· · ·</text>
+    </g>
+    <g transform="translate(575.2 442)">
+      <rect x="0" y="0" width="185.2" height="25.1" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+      <polyline points="25.1,0 25.1,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="50.3,0 50.3,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="75.5,0 75.5,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="100.8,0 100.8,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="126,0 126,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="160.5,0 160.5,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <text x="41.7" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">1</text>
+      <text x="66.5" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">0</text>
+      <text x="91.4" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">1</text>
+      <text x="143.5" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">· · ·</text>
+    </g>
+    <text x="632.8" y="498.70000000000005" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="italic">V Spikes</text>
+    <g transform="translate(585.6 510.1)">
+      <rect x="0" y="0" width="185.2" height="25.1" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+      <polyline points="25.1,0 25.1,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="50.3,0 50.3,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="75.5,0 75.5,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="100.8,0 100.8,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="126,0 126,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="160.5,0 160.5,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <text x="41.7" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">1</text>
+      <text x="66.5" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">0</text>
+      <text x="91.4" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">1</text>
+      <text x="143.5" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">· · ·</text>
+    </g>
+    <g transform="translate(575.2 523.1)">
+      <rect x="0" y="0" width="185.2" height="25.1" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+      <polyline points="25.1,0 25.1,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="50.3,0 50.3,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="75.5,0 75.5,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="100.8,0 100.8,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="126,0 126,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <polyline points="160.5,0 160.5,25.1" fill="none" stroke="#000000" stroke-width="1.7" />
+      <text x="41.7" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">1</text>
+      <text x="66.5" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">0</text>
+      <text x="91.4" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">1</text>
+      <text x="143.5" y="20.1" text-anchor="middle" font-family="Nimbus Roman" font-size="20.9" font-weight="normal" font-style="normal">· · ·</text>
+    </g>
+    <rect x="905.1" y="400.9" width="66.06" height="33.63" rx="0" fill="#bebfbe" stroke="#000000" stroke-width="2" />
+    <text x="939.1" y="427.2" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">&amp;</text>
+    <rect x="833.1" y="475.2" width="66.06" height="33.63" rx="0" fill="#bebfbe" stroke="#000000" stroke-width="2" />
+    <text x="867.1" y="501.5" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">&amp;</text>
+    <polygon points="938.2,400.9 932.7,389.9 938.2,392.32 943.7,389.9" fill="#000000" stroke="none" stroke-width="0" />
+    <polyline points="785.9,372.4 938.2,372.4 938.2,392.32" fill="none" stroke="#000000" stroke-width="1.7" />
+    <polygon points="865.9,475.2 860.4,464.2 865.9,466.62 871.4,464.2" fill="#000000" stroke="none" stroke-width="0" />
+    <polyline points="789.8,452.2 865.9,452.2 865.9,466.62" fill="none" stroke="#000000" stroke-width="1.7" />
+    <polygon points="865.9,509 871.4,520 865.9,517.58 860.4,520" fill="#000000" stroke="none" stroke-width="0" />
+    <polyline points="789.8,531.9 865.9,531.9 865.9,517.58" fill="none" stroke="#000000" stroke-width="1.7" />
+    <polygon points="924.5,491.8 913.5,497.3 915.92,491.8 913.5,486.3" fill="#000000" stroke="none" stroke-width="0" />
+    <polyline points="899.1,491.8 915.92,491.8" fill="none" stroke="#000000" stroke-width="1.7" />
+    <polygon points="943,434.6 948.5,445.6 943,443.18 937.5,445.6" fill="#000000" stroke="none" stroke-width="0" />
+    <polyline points="943,474.3 943,443.18" fill="none" stroke="#000000" stroke-width="1.7" />
+    <ellipse cx="943.6" cy="493.5" rx="18.7" ry="18.7" fill="#ffffff" stroke="#000000" stroke-width="2" />
+    <text x="943.5" y="505.7" text-anchor="middle" font-family="Nimbus Roman" font-size="36" font-weight="normal" font-style="normal">∑</text>
+    <text x="770.5" y="581" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="bold" font-style="italic">Attention Core</text>
+  </g>
+  <g id="eafc-core">
+    <rect x="553.89" y="673.64" width="443.05" height="234.76" rx="15" fill="#f1dcda" stroke="#000000" stroke-width="2" />
+    <rect x="560.94" y="693.87" width="127.83" height="66.46" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+    <text x="625.705" y="719.82" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">FC</text>
+    <text x="625.705" y="751.82" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">Controller</text>
+    <rect x="561.94" y="796.57" width="127.83" height="60.16" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+    <text x="626.705" y="820.1700000000001" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">FC Weight</text>
+    <text x="626.705" y="852.1700000000001" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">Memory</text>
+    <rect x="715.18" y="696.13" width="275.23" height="162.4" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+    <g id="event-0">
+      <rect x="722.6" y="711.8" width="55.3" height="108.3" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+      <polyline points="740.7,767.2 758.1,730.6" fill="none" stroke="#000000" stroke-width="2" />
+      <ellipse cx="765.2" cy="730.6" rx="8.1" ry="8.1" fill="#fad6ba" stroke="#000000" stroke-width="2" />
+      <polyline points="740.7,767.2 758.1,755.1" fill="none" stroke="#000000" stroke-width="2" />
+      <ellipse cx="765.2" cy="755.1" rx="8.1" ry="8.1" fill="#fad6ba" stroke="#000000" stroke-width="2" />
+      <polyline points="740.7,767.2 758.1,779.3" fill="none" stroke="#000000" stroke-width="2" />
+      <ellipse cx="765.2" cy="779.3" rx="8.1" ry="8.1" fill="#fad6ba" stroke="#000000" stroke-width="2" />
+      <polyline points="740.7,767.2 758.1,803.8" fill="none" stroke="#000000" stroke-width="2" />
+      <ellipse cx="765.2" cy="803.8" rx="8.1" ry="8.1" fill="#fad6ba" stroke="#000000" stroke-width="2" />
+      <ellipse cx="732.7" cy="767.3" rx="8.2" ry="8.2" fill="#f1dcda" stroke="#000000" stroke-width="2" />
+      <text x="754.2" y="854.25" text-anchor="middle" font-family="Nimbus Roman" font-size="21.6" font-weight="normal" font-style="normal">Event 0</text>
+    </g>
+    <g id="event-1">
+      <rect x="803.3" y="711.8" width="55.3" height="108.3" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-dasharray="2.8 2.8" />
+      <polyline points="821.4,767.2 838.8,730.6" fill="none" stroke="#000000" stroke-width="2" />
+      <ellipse cx="845.9" cy="730.6" rx="8.1" ry="8.1" fill="#fad6ba" stroke="#000000" stroke-width="2" />
+      <polyline points="821.4,767.2 838.8,755.1" fill="none" stroke="#000000" stroke-width="2" />
+      <ellipse cx="845.9" cy="755.1" rx="8.1" ry="8.1" fill="#fad6ba" stroke="#000000" stroke-width="2" />
+      <polyline points="821.4,767.2 838.8,779.3" fill="none" stroke="#000000" stroke-width="2" />
+      <ellipse cx="845.9" cy="779.3" rx="8.1" ry="8.1" fill="#fad6ba" stroke="#000000" stroke-width="2" />
+      <polyline points="821.4,767.2 838.8,803.8" fill="none" stroke="#000000" stroke-width="2" />
+      <ellipse cx="845.9" cy="803.8" rx="8.1" ry="8.1" fill="#fad6ba" stroke="#000000" stroke-width="2" />
+      <ellipse cx="813.4" cy="767.3" rx="8.2" ry="8.2" fill="#f1dcda" stroke="#000000" stroke-width="2" />
+      <text x="833.4" y="854.25" text-anchor="middle" font-family="Nimbus Roman" font-size="21.6" font-weight="normal" font-style="normal">Event 1</text>
+    </g>
+    <g id="event-2">
+      <rect x="888.6" y="711.8" width="55.3" height="108.3" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-dasharray="2.8 2.8" />
+      <polyline points="906.7,767.2 924.1,730.6" fill="none" stroke="#000000" stroke-width="2" />
+      <ellipse cx="931.2" cy="730.6" rx="8.1" ry="8.1" fill="#fad6ba" stroke="#000000" stroke-width="2" />
+      <polyline points="906.7,767.2 924.1,755.1" fill="none" stroke="#000000" stroke-width="2" />
+      <ellipse cx="931.2" cy="755.1" rx="8.1" ry="8.1" fill="#fad6ba" stroke="#000000" stroke-width="2" />
+      <polyline points="906.7,767.2 924.1,779.3" fill="none" stroke="#000000" stroke-width="2" />
+      <ellipse cx="931.2" cy="779.3" rx="8.1" ry="8.1" fill="#fad6ba" stroke="#000000" stroke-width="2" />
+      <polyline points="906.7,767.2 924.1,803.8" fill="none" stroke="#000000" stroke-width="2" />
+      <ellipse cx="931.2" cy="803.8" rx="8.1" ry="8.1" fill="#fad6ba" stroke="#000000" stroke-width="2" />
+      <ellipse cx="898.7" cy="767.3" rx="8.2" ry="8.2" fill="#f1dcda" stroke="#000000" stroke-width="2" />
+      <text x="916.45" y="854.25" text-anchor="middle" font-family="Nimbus Roman" font-size="21.6" font-weight="normal" font-style="normal">Event 2</text>
+    </g>
+    <polygon points="715.1,726.5 704.1,732 706.52,726.5 704.1,721" fill="#000000" stroke="none" stroke-width="0" />
+    <polyline points="688.8,726.5 706.52,726.5" fill="none" stroke="#000000" stroke-width="1.7" />
+    <polygon points="624.7,796.5 619.2,785.5 624.7,787.92 630.2,785.5" fill="#000000" stroke="none" stroke-width="0" />
+    <polyline points="624.7,760.4 624.7,787.92" fill="none" stroke="#000000" stroke-width="1.7" />
+    <polygon points="715.2,832.1 704.2,837.6 706.62,832.1 704.2,826.6" fill="#000000" stroke="none" stroke-width="0" />
+    <polyline points="689.7,832.1 706.62,832.1" fill="none" stroke="#000000" stroke-width="1.7" />
+    <polygon points="979.2,832.1 968.2,837.6 970.62,832.1 968.2,826.6" fill="#000000" stroke="none" stroke-width="0" />
+    <polyline points="722.2,832.1 970.62,832.1" fill="none" stroke="#000000" stroke-width="1.7" />
+    <text x="776.35" y="894.85" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="bold" font-style="italic">EAFC Core (OPT3)</text>
+  </g>
+  <g id="configuration-and-event-routing">
+    <rect x="623.65" y="184.33" width="151.82" height="91.87" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+    <text x="700.5" y="223" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">Fetcher and</text>
+    <text x="700.5" y="255" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">Decoder</text>
+    <rect x="816.29" y="184.33" width="177.94" height="91.87" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2" />
+    <text x="906.2" y="206.8" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="italic">Instruction</text>
+    <text x="906.2" y="238.8" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="italic">SRAM</text>
+    <text x="906.2" y="270.8" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="italic">(1KB)</text>
+    <polygon points="816,228.6 802.4,235.4 805.392,228.6 802.4,221.8" fill="#ff0000" stroke="none" stroke-width="0" />
+    <polyline points="776,228.6 805.392,228.6" fill="none" stroke="#ff0000" stroke-width="1.7" />
+    <polygon points="775.6,228.6 789.2,221.8 786.208,228.6 789.2,235.4" fill="#ff0000" stroke="none" stroke-width="0" />
+    <polyline points="806,228.6 786.208,228.6" fill="none" stroke="#ff0000" stroke-width="1.7" />
+    <polygon points="477.8,309 471,295.4 477.8,298.392 484.6,295.4" fill="#ff0000" stroke="none" stroke-width="0" />
+    <polyline points="647.4,276.3 647.4,292 477.8,292 477.8,298.392" fill="none" stroke="#ff0000" stroke-width="1.7" />
+    <polygon points="692.6,305.3 685.8,291.7 692.6,294.692 699.4,291.7" fill="#ff0000" stroke="none" stroke-width="0" />
+    <polyline points="692.6,276.3 692.6,294.692" fill="none" stroke="#ff0000" stroke-width="1.7" />
+    <polygon points="553.9,722.9 540.3,729.7 543.292,722.9 540.3,716.1" fill="#ff0000" stroke="none" stroke-width="0" />
+    <polyline points="526.6,292 526.6,722.9 543.292,722.9" fill="none" stroke="#ff0000" stroke-width="1.7" />
+    <polygon points="315.6,166 329.2,159.2 326.208,166 329.2,172.8" fill="#00afef" stroke="none" stroke-width="0" />
+    <polyline points="402.2,133.4 402.2,166 326.208,166" fill="none" stroke="#00afef" stroke-width="1.7" />
+    <polygon points="315.6,195.1 329.2,188.3 326.208,195.1 329.2,201.9" fill="#00afef" stroke="none" stroke-width="0" />
+    <polyline points="590.8,133.4 590.8,195.1 326.208,195.1" fill="none" stroke="#00afef" stroke-width="1.7" />
+    <polygon points="194.8,211.4 188,197.8 194.8,200.792 201.6,197.8" fill="#00afef" stroke="none" stroke-width="0" />
+    <polyline points="300.6,184.6 194.8,184.6 194.8,200.792" fill="none" stroke="#00afef" stroke-width="1.7" />
+    <polygon points="359.9,243.8 346.3,250.6 349.292,243.8 346.3,237" fill="#00afef" stroke="none" stroke-width="0" />
+    <polyline points="271.2,243.8 349.292,243.8" fill="none" stroke="#00afef" stroke-width="1.7" />
+    <polygon points="439.9,309 433.1,295.4 439.9,298.392 446.7,295.4" fill="#00afef" stroke="none" stroke-width="0" />
+    <polyline points="439.9,276.3 439.9,298.392" fill="none" stroke="#00afef" stroke-width="1.7" />
+    <polygon points="551.1,454.9 537.5,461.7 540.492,454.9 537.5,448.1" fill="#00afef" stroke="none" stroke-width="0" />
+    <polyline points="507.9,454.9 540.492,454.9" fill="none" stroke="#00afef" stroke-width="1.7" />
+    <polygon points="637.8,624.6 631,611 637.8,613.992 644.6,611" fill="#00afef" stroke="none" stroke-width="0" />
+    <polyline points="511.7,243.8 534.1,243.8 534.1,605.8 637.8,605.8 637.8,613.992" fill="none" stroke="#00afef" stroke-width="1.7" />
+    <polygon points="673.5,624.6 666.7,611 673.5,613.992 680.3,611" fill="#00afef" stroke="none" stroke-width="0" />
+    <polyline points="700.8,605.8 673.5,605.8 673.5,613.992" fill="none" stroke="#00afef" stroke-width="1.7" />
+    <polygon points="653,673.7 646.2,660.1 653,663.092 659.8,660.1" fill="#00afef" stroke="none" stroke-width="0" />
+    <polyline points="653,639.6 653,663.092" fill="none" stroke="#00afef" stroke-width="1.7" />
+    <polygon points="507.9,651 525.9,642 521.94,651 525.9,660" fill="#00af50" stroke="none" stroke-width="0" />
+    <polyline points="997.3,100.3 1012.2,100.3 1012.2,651 521.94,651" fill="none" stroke="#00af50" stroke-width="1.7" />
+    <polygon points="177.8,809.3 183.3,820.3 177.8,817.88 172.3,820.3" fill="#00af50" stroke="none" stroke-width="0" />
+    <polyline points="104.7,100.3 51.6,100.3 51.6,829 177.8,829 177.8,817.88" fill="none" stroke="#00af50" stroke-width="1.7" />
+    <polygon points="136.3,349.4 125.3,354.9 127.72,349.4 125.3,343.9" fill="#00af50" stroke="none" stroke-width="0" />
+    <polyline points="51.6,349.4 127.72,349.4" fill="none" stroke="#00af50" stroke-width="1.7" />
+    <polygon points="115.6,379.5 104.6,385 107.02,379.5 104.6,374" fill="#00af50" stroke="none" stroke-width="0" />
+    <polyline points="51.6,379.5 107.02,379.5" fill="none" stroke="#00af50" stroke-width="1.7" />
+    <polygon points="216.2,698.7 221.7,709.7 216.2,707.28 210.7,709.7" fill="#00af50" stroke="none" stroke-width="0" />
+    <polyline points="51.6,719.1 216.2,719.1 216.2,707.28" fill="none" stroke="#00af50" stroke-width="1.7" />
+    <polygon points="605.8,624.6 700.2,624.6 676.4,639.6 629.4,639.6" fill="#d7d7d7" stroke="#000000" stroke-width="1.6" />
+    <text x="761.4" y="618.0" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="italic">No Events</text>
+    <text x="1021" y="322.8" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="bold" font-style="italic" transform="rotate(90 1021 322.8)">OPT1</text>
+  </g>
+  <g id="flow-legend">
+    <polygon points="394.9,933.9 381.3,940.7 384.292,933.9 381.3,927.1" fill="#ff0000" stroke="none" stroke-width="0" />
+    <polyline points="184.3,933.9 384.292,933.9" fill="none" stroke="#ff0000" stroke-width="1.7" />
+    <text x="295.5" y="969.0" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">Configuration Flow</text>
+    <polygon points="645.7,933.9 632.1,940.7 635.092,933.9 632.1,927.1" fill="#00afef" stroke="none" stroke-width="0" />
+    <polyline points="435.1,933.9 635.092,933.9" fill="none" stroke="#00afef" stroke-width="1.7" />
+    <text x="546.3000000000001" y="969.0" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">Event Forwarding Flow</text>
+    <polygon points="922.7,933.9 909.1,940.7 912.092,933.9 909.1,927.1" fill="#00af50" stroke="none" stroke-width="0" />
+    <polyline points="712.1,933.9 912.092,933.9" fill="none" stroke="#00af50" stroke-width="1.7" />
+    <text x="826.6" y="969.0" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">Weight and Membrane</text>
+    <text x="826.6" y="999.8" text-anchor="middle" font-family="Nimbus Roman" font-size="26.7" font-weight="normal" font-style="normal">Potential Flow</text>
+    <text x="534.25" y="1020.0" text-anchor="middle" font-family="Nimbus Roman" font-size="32" font-weight="bold" font-style="italic">ExSpike</text>
+  </g>
+</svg>

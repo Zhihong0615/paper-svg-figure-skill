@@ -1,0 +1,231 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="Liberation Sans" font-weight="bold" xmlns="http://www.w3.org/2000/svg" width="1058" height="758" viewBox="0 0 1058 758">
+  <defs>
+    <marker id="head" viewBox="0 0 12 12" refX="12" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0 0 L12 6 L0 12 L3.2 6 Z" />
+    </marker>
+    <clipPath id="page-crop">
+      <rect x="20" y="0" width="1038" height="113" />
+    </clipPath>
+  </defs>
+  <rect width="1058" height="758" fill="#ffffff" />
+  <g id="page-header" font-family="Liberation Serif" font-weight="normal" clip-path="url(#page-crop)">
+    <g transform="translate(15.2 0) scale(0.99 1)">
+      <text x="0" y="89.0" font-size="28.6" text-anchor="start" letter-spacing="0.45">e-</text>
+    </g>
+    <g transform="translate(39.4 0) scale(0.97 1)">
+      <text x="0" y="89.0" font-size="28.6" text-anchor="start" letter-spacing="0.45">Lookup</text>
+    </g>
+    <g transform="translate(135.1 0) scale(0.94 1)">
+      <text x="0" y="89.0" font-size="28.6" text-anchor="start" letter-spacing="0.45">Matmul</text>
+    </g>
+    <g transform="translate(238.4 0) scale(1.04 1)">
+      <text x="0" y="89.0" font-size="28.6" text-anchor="start" letter-spacing="0.45">on</text>
+    </g>
+    <g transform="translate(275.1 0) scale(0.96 1)">
+      <text x="0" y="89.0" font-size="28.6" text-anchor="start" letter-spacing="0.45">Edge</text>
+    </g>
+    <g transform="translate(343.2 0) scale(0.94 1)">
+      <text x="0" y="89.0" font-size="28.6" text-anchor="start" letter-spacing="0.45">FPGAs</text>
+    </g>
+    <rect x="275.1" y="94.2" width="15.4" height="1.85" />
+    <text x="1036" y="23.3" font-size="23" text-anchor="middle">,</text>
+    <text x="1036" y="56.3" font-size="23" text-anchor="middle">,</text>
+  </g>
+  <g id="zynq-processing-system">
+    <rect x="37.5" y="151.9" width="102.4" height="467.70000000000005" rx="15.5" fill="#e3dbff" stroke="#000000" stroke-width="2.15" />
+    <text x="87" y="189.0" font-size="26.4" text-anchor="middle">Zynq</text>
+    <text x="85" y="220.0" font-size="26.4" text-anchor="middle">PS</text>
+    <rect x="40.7" y="252.4" width="95.89999999999999" height="43.79999999999998" rx="0" fill="#d9e7fb" stroke="#6b8ebe" stroke-width="2.15" />
+    <text x="88.17" y="269.9" font-size="17.55" text-anchor="middle">Pre-</text>
+    <text x="88.17" y="291.09999999999997" font-size="17.55" text-anchor="middle">processing</text>
+    <rect x="40.7" y="385.6" width="95.89999999999999" height="43.80000000000001" rx="0" fill="#d9e7fb" stroke="#6b8ebe" stroke-width="2.15" />
+    <text x="88.17" y="403.1" font-size="17.55" text-anchor="middle">Post-</text>
+    <text x="88.17" y="424.3" font-size="17.55" text-anchor="middle">procssing</text>
+    <rect x="40.7" y="509.9" width="95.89999999999999" height="43.799999999999955" rx="0" fill="#d9e7fb" stroke="#6b8ebe" stroke-width="2.15" />
+    <text x="88.17" y="527.4" font-size="17.55" text-anchor="middle">Post-</text>
+    <text x="88.17" y="548.6" font-size="17.55" text-anchor="middle">procssing</text>
+    <rect x="55.8" y="575.6" width="65.8" height="44.0" rx="0" fill="#d5e7d4" stroke="#81b366" stroke-width="2.15" />
+    <text x="88.21999999999998" y="603.0" font-size="17.55" text-anchor="middle">MAXI</text>
+  </g>
+  <g id="programmable-logic">
+    <rect x="155.6" y="151.1" width="875.6" height="468.5" rx="33" fill="#fffee9" stroke="#36383c" stroke-width="2.15" />
+    <text x="169" y="181.0" font-size="25.6" text-anchor="start">Programmable Logic(PL)</text>
+    <g id="signal-routes">
+      <polyline points="223.9,261.5 223.9,246.9 292.2,246.9 292.2,407" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="223.9,407.7 223.9,383.8" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="392,246.9 392,232.3 461.4,232.3 461.4,407" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="392,407.7 392,380.2" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="545.3,201.2 545.3,181.2 617.9,181.2 617.9,407" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="545.3,407.7 545.3,380.2" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="764.7,181.2 764.7,173.7 848.1,173.7 848.1,407" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="764.7,407.7 764.7,380.2" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="607.4,245.5 648.1,245.5 648.1,266.9" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="673.6,312 688.4,312 688.4,277.9 702.6,277.9" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="688.4,312 688.4,336.4 702.6,336.4" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="928.8,376.2 877.6,376.2 877.6,307.1 826.7,307.1" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="972.7,322 972.7,354" fill="none" stroke="#000000" stroke-width="2.15" marker-start="url(#head)" marker-end="url(#head)" />
+      <polyline points="907,418.7 928.8,418.7" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="392,539.1 392,575.6" fill="none" stroke="#000000" stroke-width="2.15" marker-start="url(#head)" marker-end="url(#head)" />
+      <polyline points="534.3,539.1 534.3,575.6" fill="none" stroke="#000000" stroke-width="2.15" marker-start="url(#head)" marker-end="url(#head)" />
+      <polyline points="676.8,495.4 676.8,575.6" fill="none" stroke="#000000" stroke-width="2.15" marker-start="url(#head)" marker-end="url(#head)" />
+      <polyline points="832.5,539.1 832.5,575.6" fill="none" stroke="#000000" stroke-width="2.15" marker-start="url(#head)" marker-end="url(#head)" />
+      <polyline points="392,663.4 392,692.6" fill="none" stroke="#000000" stroke-width="2.15" marker-start="url(#head)" marker-end="url(#head)" />
+      <polyline points="832.5,663.4 832.5,692.6" fill="none" stroke="#000000" stroke-width="2.15" marker-start="url(#head)" marker-end="url(#head)" />
+      <polyline points="534.3,663.4 534.3,678 676.8,678 676.8,663.4" fill="none" stroke="#000000" stroke-width="2.15" marker-start="url(#head)" marker-end="url(#head)" />
+      <polyline points="600.6,678 600.6,692.6" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="267.7,502.7 267.7,429.5" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="267.7,575.6 267.7,546.3" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+      <polyline points="91.5,620 91.5,648.7 267.7,648.7 267.7,619.6" fill="none" stroke="#000000" stroke-width="2.15" marker-end="url(#head)" />
+    </g>
+    <g id="RPA">
+      <text x="222.0" y="216.0" font-size="17.55" text-anchor="middle">RPA</text>
+      <rect x="161.9" y="261.5" width="124.20000000000002" height="29.19999999999999" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="223.52" y="282.0" font-size="17.55" text-anchor="middle">Write Stream</text>
+      <rect x="161.9" y="290.7" width="124.20000000000002" height="63.900000000000034" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="223.52" y="307.0" font-size="17.55" text-anchor="middle">Reversed</text>
+      <text x="223.52" y="328.2" font-size="17.55" text-anchor="middle">Fuse QKV</text>
+      <text x="223.52" y="349.4" font-size="17.55" text-anchor="middle">Attention</text>
+      <rect x="161.9" y="354.6" width="124.20000000000002" height="29.19999999999999" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="223.52" y="375.0" font-size="17.55" text-anchor="middle">Read Stream</text>
+    </g>
+    <g id="DA">
+      <text x="390.0" y="217.0" font-size="17.55" text-anchor="middle">DA</text>
+      <rect x="329.9" y="246.9" width="124.20000000000005" height="29.200000000000017" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="391.52" y="267.0" font-size="17.55" text-anchor="middle">Write Stream</text>
+      <rect x="329.9" y="276.1" width="124.20000000000005" height="30.0" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="391.52" y="297.0" font-size="17.55" text-anchor="middle">Compute SV</text>
+      <rect x="329.9" y="306.1" width="124.20000000000005" height="44.799999999999955" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="391.52" y="323.0" font-size="17.55" text-anchor="middle">Compute QK</text>
+      <text x="391.52" y="344.2" font-size="17.55" text-anchor="middle">&amp; Softmax</text>
+      <rect x="329.9" y="350.9" width="124.20000000000005" height="29.30000000000001" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="391.52" y="371.0" font-size="17.55" text-anchor="middle">Read Stream</text>
+    </g>
+    <g id="RMS-MAX">
+      <text x="552.3" y="168.0" font-size="17.55" text-anchor="middle">RMS-MAX</text>
+      <rect x="483.2" y="201.2" width="124.19999999999999" height="29.200000000000017" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="544.8199999999999" y="222.0" font-size="17.55" text-anchor="middle">Write Stream</text>
+      <rect x="483.2" y="230.4" width="124.19999999999999" height="29.99999999999997" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="544.8199999999999" y="251.0" font-size="17.55" text-anchor="middle">Find Row Max</text>
+      <rect x="483.2" y="260.4" width="124.19999999999999" height="45.700000000000045" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="544.8199999999999" y="289.0" font-size="17.55" text-anchor="middle">RMS Denom</text>
+      <rect x="483.2" y="306.1" width="124.19999999999999" height="44.799999999999955" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="544.8199999999999" y="333.0" font-size="17.55" text-anchor="middle">RMS Accum</text>
+      <rect x="483.2" y="350.9" width="124.19999999999999" height="29.30000000000001" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="544.8199999999999" y="371.0" font-size="17.55" text-anchor="middle">Read Stream</text>
+    </g>
+    <g id="TLMM-FUSE">
+      <text x="761.6500000000001" y="168.0" font-size="17.55" text-anchor="middle">TLMM-FUSE</text>
+      <rect x="702.6" y="181.2" width="124.10000000000002" height="29.200000000000017" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="764.1700000000001" y="201.0" font-size="17.55" text-anchor="middle">Write Stream</text>
+      <rect x="702.6" y="210.4" width="124.10000000000002" height="52.99999999999997" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="764.1700000000001" y="232.0" font-size="17.55" text-anchor="middle">Elementwise</text>
+      <text x="764.1700000000001" y="253.2" font-size="17.55" text-anchor="middle">Operation</text>
+      <rect x="702.6" y="263.4" width="124.10000000000002" height="29.200000000000045" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="764.1700000000001" y="284.0" font-size="17.55" text-anchor="middle">Dequant</text>
+      <rect x="702.6" y="292.6" width="124.10000000000002" height="29.19999999999999" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="764.1700000000001" y="313.0" font-size="17.55" text-anchor="middle">TLMM</text>
+      <rect x="702.6" y="321.8" width="124.10000000000002" height="29.099999999999966" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="764.1700000000001" y="342.0" font-size="17.55" text-anchor="middle">Quant</text>
+      <rect x="702.6" y="350.9" width="124.10000000000002" height="29.30000000000001" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="764.1700000000001" y="371.0" font-size="17.55" text-anchor="middle">Read Stream</text>
+    </g>
+    <g id="channel-wise-max">
+      <rect x="622.4" y="266.9" width="51.200000000000045" height="90.10000000000002" rx="0" fill="#fff1cc" stroke="#d5b556" stroke-width="2.15" />
+      <g transform="translate(648 312) rotate(90)">
+        <text x="0" y="-14.0" font-size="15.8" text-anchor="middle">Channel-</text>
+        <text x="0" y="5.0" font-size="15.8" text-anchor="middle">wise max</text>
+        <text x="0" y="24.0" font-size="15.8" text-anchor="middle">buf</text>
+      </g>
+    </g>
+    <g id="weight-management">
+      <rect x="928.8" y="254" width="87.70000000000005" height="67.89999999999998" rx="0" fill="#fff1cc" stroke="#d5b556" stroke-width="2.15" />
+      <text x="972.17" y="272.0" font-size="17.55" text-anchor="middle">Weight</text>
+      <text x="972.17" y="293.2" font-size="17.55" text-anchor="middle">URAM</text>
+      <text x="972.17" y="314.4" font-size="17.55" text-anchor="middle">Buf</text>
+      <text x="926.5" y="347.0" font-size="17.55" text-anchor="middle">WBMU</text>
+      <rect x="928.8" y="354" width="87.70000000000005" height="44" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="972.17" y="371.0" font-size="17.55" text-anchor="middle">WBMU</text>
+      <text x="972.17" y="392.2" font-size="17.55" text-anchor="middle">Acess</text>
+      <rect x="928.8" y="398" width="87.70000000000005" height="44.19999999999999" rx="0" fill="#e1d5e7" stroke="#9573a6" stroke-width="2.15" />
+      <text x="972.17" y="414.0" font-size="17.55" text-anchor="middle">WBMU</text>
+      <text x="972.17" y="435.2" font-size="17.55" text-anchor="middle">Load</text>
+      <text x="959" y="476.0" font-size="17.55" text-anchor="middle">DDR Address</text>
+      <text x="959" y="497.2" font-size="17.55" text-anchor="middle">Port</text>
+    </g>
+    <g id="axi-buffer-0">
+      <rect x="329.9" y="429.4" width="124.20000000000005" height="44.0" rx="0" fill="#f7cdcc" stroke="#b8534f" stroke-width="2.15" />
+      <text x="391.52" y="457.0" font-size="17.55" text-anchor="middle">weight0</text>
+      <rect x="329.9" y="473.4" width="59.30000000000001" height="43.700000000000045" rx="0" fill="#f7cdcc" stroke="#b8534f" stroke-width="2.15" />
+      <text x="359.06999999999994" y="501.0" font-size="17.55" text-anchor="middle">tmp_d</text>
+      <rect x="389.2" y="473.4" width="64.90000000000003" height="43.700000000000045" rx="0" fill="#f7cdcc" stroke="#b8534f" stroke-width="2.15" />
+      <text x="421.16999999999996" y="501.0" font-size="17.55" text-anchor="middle">tmp_a</text>
+      <rect x="329.9" y="517.1" width="124.20000000000005" height="22.0" rx="0" fill="#fff1cc" stroke="#d5b556" stroke-width="2.15" />
+      <text x="391.52" y="533.8000000000001" font-size="17.55" text-anchor="middle">MAXI Buf0</text>
+    </g>
+    <g id="axi-buffer-1">
+      <rect x="470.1" y="429.4" width="128.5" height="44.0" rx="0" fill="#f7cdcc" stroke="#b8534f" stroke-width="2.15" />
+      <text x="533.87" y="457.0" font-size="17.55" text-anchor="middle">weight1</text>
+      <rect x="470.1" y="473.4" width="55.39999999999998" height="43.700000000000045" rx="0" fill="#f7cdcc" stroke="#b8534f" stroke-width="2.15" />
+      <text x="497.32" y="501.0" font-size="17.55" text-anchor="middle">tmp_b</text>
+      <rect x="525.5" y="473.4" width="73.10000000000002" height="43.700000000000045" rx="0" fill="#f7cdcc" stroke="#b8534f" stroke-width="2.15" />
+      <text x="561.5699999999999" y="501.0" font-size="17.55" text-anchor="middle">K cache</text>
+      <rect x="470.1" y="517.1" width="128.5" height="22.0" rx="0" fill="#fff1cc" stroke="#d5b556" stroke-width="2.15" />
+      <text x="533.87" y="533.8000000000001" font-size="17.55" text-anchor="middle">MAXI Buf1</text>
+    </g>
+    <g id="axi-buffer-2">
+      <rect x="614.7" y="429.4" width="124.19999999999993" height="44.0" rx="0" fill="#f7cdcc" stroke="#b8534f" stroke-width="2.15" />
+      <text x="676.3199999999999" y="457.0" font-size="17.55" text-anchor="middle">tmp_c</text>
+      <rect x="614.7" y="473.4" width="124.19999999999993" height="22.0" rx="0" fill="#fff1cc" stroke="#d5b556" stroke-width="2.15" />
+      <text x="676.3199999999999" y="490.09999999999997" font-size="17.55" text-anchor="middle">MAXI Buf2</text>
+    </g>
+    <g id="axi-buffer-3">
+      <rect x="768.1" y="429.4" width="128.60000000000002" height="44.0" rx="0" fill="#f7cdcc" stroke="#b8534f" stroke-width="2.15" />
+      <text x="831.9200000000001" y="457.0" font-size="17.55" text-anchor="middle">weight1</text>
+      <rect x="768.1" y="473.4" width="55.60000000000002" height="43.700000000000045" rx="0" fill="#f7cdcc" stroke="#b8534f" stroke-width="2.15" />
+      <text x="795.4200000000001" y="501.0" font-size="17.55" text-anchor="middle">tmp_b</text>
+      <rect x="823.7" y="473.4" width="73.0" height="43.700000000000045" rx="0" fill="#f7cdcc" stroke="#b8534f" stroke-width="2.15" />
+      <text x="859.72" y="501.0" font-size="17.55" text-anchor="middle">K cache</text>
+      <rect x="768.1" y="517.1" width="128.60000000000002" height="22.0" rx="0" fill="#fff1cc" stroke="#d5b556" stroke-width="2.15" />
+      <text x="831.9200000000001" y="533.8000000000001" font-size="17.55" text-anchor="middle">MAXI Buf3</text>
+    </g>
+    <g id="top-level-control">
+      <rect x="161.9" y="407.7" width="745.1" height="21.80000000000001" rx="3.5" fill="#ffe6cc" stroke="#d69a00" stroke-width="2.15" />
+      <text x="533.9" y="424.0" font-size="17.55" text-anchor="middle">Top level controller logic</text>
+    </g>
+  </g>
+  <g id="ddr-controller">
+    <rect x="37.5" y="692.6" width="993.7" height="43.89999999999998" rx="6.7" fill="#c2c2c2" stroke="#000000" stroke-width="2.15" />
+    <text x="55.8" y="721.0" font-size="20.46" text-anchor="start">DDR Memory Controller</text>
+  </g>
+  <g id="memory-interfaces">
+    <rect x="359.1" y="575.6" width="65.79999999999995" height="44.0" rx="0" fill="#d5e7d4" stroke="#81b366" stroke-width="2.15" />
+    <text x="391.52" y="603.0" font-size="17.55" text-anchor="middle">MAXI</text>
+    <rect x="359.1" y="619.6" width="65.79999999999995" height="43.799999999999955" rx="0" fill="#d5e7d4" stroke="#81b366" stroke-width="2.15" />
+    <text x="391.52" y="647.0" font-size="17.55" text-anchor="middle">HP 0</text>
+    <rect x="501.4" y="575.6" width="65.79999999999995" height="44.0" rx="0" fill="#d5e7d4" stroke="#81b366" stroke-width="2.15" />
+    <text x="533.8199999999999" y="603.0" font-size="17.55" text-anchor="middle">MAXI</text>
+    <rect x="501.4" y="619.6" width="65.79999999999995" height="43.799999999999955" rx="0" fill="#d5e7d4" stroke="#81b366" stroke-width="2.15" />
+    <text x="533.8199999999999" y="647.0" font-size="17.55" text-anchor="middle">HP 1</text>
+    <rect x="643.9" y="575.6" width="65.79999999999995" height="44.0" rx="0" fill="#d5e7d4" stroke="#81b366" stroke-width="2.15" />
+    <text x="676.3199999999999" y="603.0" font-size="17.55" text-anchor="middle">MAXI</text>
+    <rect x="643.9" y="619.6" width="65.79999999999995" height="43.799999999999955" rx="0" fill="#d5e7d4" stroke="#81b366" stroke-width="2.15" />
+    <text x="676.3199999999999" y="647.0" font-size="17.55" text-anchor="middle">HP 2</text>
+    <rect x="799.6" y="575.6" width="65.79999999999995" height="44.0" rx="0" fill="#d5e7d4" stroke="#81b366" stroke-width="2.15" />
+    <text x="832.02" y="603.0" font-size="17.55" text-anchor="middle">MAXI</text>
+    <rect x="799.6" y="619.6" width="65.79999999999995" height="43.799999999999955" rx="0" fill="#d5e7d4" stroke="#81b366" stroke-width="2.15" />
+    <text x="832.02" y="647.0" font-size="17.55" text-anchor="middle">HP 3</text>
+    <rect x="359.1" y="692.6" width="65.79999999999995" height="21.799999999999955" rx="0" fill="#d5e7d4" stroke="#81b366" stroke-width="2.15" />
+    <text x="391.52" y="709.0" font-size="17.55" text-anchor="middle">QoS</text>
+    <rect x="567.7" y="692.6" width="65.79999999999995" height="21.799999999999955" rx="0" fill="#d5e7d4" stroke="#81b366" stroke-width="2.15" />
+    <text x="600.12" y="709.0" font-size="17.55" text-anchor="middle">QoS</text>
+    <rect x="799.6" y="692.6" width="65.79999999999995" height="21.799999999999955" rx="0" fill="#d5e7d4" stroke="#81b366" stroke-width="2.15" />
+    <text x="832.02" y="709.0" font-size="17.55" text-anchor="middle">QoS</text>
+    <text x="873.2" y="603.0" font-size="17.55" text-anchor="start">MAXI Bundle</text>
+    <rect x="234.8" y="502.7" width="65.80000000000001" height="43.599999999999966" rx="0" fill="#d9e7fb" stroke="#6b8ebe" stroke-width="2.15" />
+    <text x="267.22" y="520.0" font-size="17.55" text-anchor="middle">Config</text>
+    <text x="267.22" y="541.2" font-size="17.55" text-anchor="middle">REG</text>
+    <rect x="234.8" y="575.6" width="65.80000000000001" height="44.0" rx="0" fill="#f0a209" stroke="#bd6f00" stroke-width="2.15" />
+    <text x="267.22" y="603.0" font-size="17.55" text-anchor="middle">SAXI</text>
+  </g>
+</svg>

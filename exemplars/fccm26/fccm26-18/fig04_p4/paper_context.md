@@ -1,0 +1,11 @@
+# Paper Context — Figure 4
+- **Paper**: LUT-LLM: Efficient Language Model Inference with Memory-based Computations on FPGAs
+- **Venue**: fccm26
+- **PDF**: `pdf/fccm26/fccm26-18.pdf`
+
+## Caption
+> Fig. 4. Linear projection with both activation and weight vector quantization with 2D lookup tables.
+
+## Citing Paragraphs in Paper
+- **[p.4]** large tables. To resolve these issues, we extend these schemes to activation-weight co-quantization, which quantizes in coarser-grain but still maintain comparable accuracy as shown in Table III. As illustrated in Figure 4, the process involves ➀generating codebooks for weights and activations, ➁pre- computing dot products between them to form 2D lookup tables, ➂finding the closest centroid for each activation vector, and ➃accessing the entry based on the activation and weight centroid indices for accumulation. In the figure, vector (6, 3) is closer to (6, 2) at index 0. As the first weight centroid index is 0, we access the lookup table entry (0, 0) with value 18.
+- **[p.5]** As shown in Figure 4, during inference, the first step is finding the closest centroids for the incoming input vectors. For hardware efficiency, the distance metric that is often used is the Chebyshev distance [50], which calculates the distance between two vectors⃗a and⃗b by L∞= maxi(|ai −bi|), where ai and bi are elements in⃗a and⃗b. To facilitate distance computation and comparison, previous work [20], [41] instantiated distance PEs (dPEs) for each centroid in the codebook. Since codebooks are varied across hidden dimensions and layers, every dPE needs to load new centroids. dPEs are connected in a single-chain of pipeline, where the last dPE in the chain produces the index of the closest centroid. Although having low overhead when a long sequence of input vectors is pipelined, this design incurs high setup latency if the sequence is short, e.g., in the decode stage. This latency is often higher than the off-chip memory access latency of lookup tables for LLMs. One potential alternative is to launch all dPEs to compute distance with all centroids in parallel, and apply a binary reduction tree to find the closest centroid. However, this significantly increases fanout and introduces ca−1 comparators, which escalate routing difficulty, negatively impact timing, and consume more power on driving resources.

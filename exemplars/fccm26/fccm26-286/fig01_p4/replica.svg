@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1067" height="530" viewBox="0 0 1067 530">
+  <title>Overall workflow of the HGQ-LUT framework</title>
+  <rect width="1067" height="530" fill="#FFFFFF" />
+  <g id="model-training">
+    <rect x="21.92" y="21.65" width="437.39" height="135.64" rx="11.8" fill="#FFF2CC" stroke="#000000" stroke-width="2.25" />
+    <rect x="36.8" y="77.69" width="195.3" height="71.33" rx="6.3" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+    <rect x="248.6" y="77.69" width="195.3" height="71.33" rx="6.3" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+    <text font-family="DejaVu Sans" font-weight="700" font-size="26.67" fill="#000000" transform="translate(67.16 57.79) scale(0.8949 1)" x="0.000 25.858 44.497 62.934 81.283 93.284 96.089 117.130 135.032 146.653 155.056 174.589 183.540 195.821 205.766 223.779 242.161 265.091 281.629 294.670 312.035 320.997 339.971 348.933 367.996">Model Definition&amp;Training</text>
+    <text font-family="DejaVu Sans" font-weight="400" font-size="21.56" fill="#000000" transform="translate(75.28 121.89) scale(0.8906 1)" x="0.000 12.542 30.171 42.410 50.528 63.631 76.465 89.030 102.088 111.386">LUT-Layers</text>
+    <text font-family="Inter" font-weight="400" font-size="21.63" fill="#000000" transform="translate(268.22 104.92) scale(0.9392 1)" x="0.000 17.068 25.905 39.214 52.076 61.819 66.354 72.359 84.189 96.710 109.572 117.526 127.268 133.805 147.902">Other layers or</text>
+    <text font-family="Lato" font-weight="400" font-size="22.93" fill="#000000" transform="translate(291.21 133.87) scale(0.9626 1)" x="0.000 13.754 27.457 39.528 47.912 59.464 68.170 74.278 87.783 101.340">operations</text>
+  </g>
+  <g id="symbolic-tracer">
+    <rect x="534.53" y="22.77" width="414.94" height="131.14" rx="11.8" fill="#FFCCD8" stroke="#000000" stroke-width="2.25" />
+    <text font-family="DejaVu Sans" font-weight="700" font-size="26.53" fill="#000000" transform="translate(621.74 61.75) scale(0.9191 1)" x="0.000 18.333 35.361 62.692 80.927 100.174 108.334 117.300 129.235 138.690 154.836 167.501 184.757 198.096 215.765">Symbolic Tracer</text>
+    <text font-family="Inter" font-weight="400" font-size="24.84" fill="#000000" transform="translate(576.05 102.24) scale(0.9201 1)" x="0.000 17.585 24.649 35.833 37.029 53.494 69.286 84.273 93.435 107.912 117.031 123.976 140.474 155.287 166.460 175.177 181.578 197.348 218.183 233.170 242.093 256.766 267.949 279.633 288.088 299.272 309.619 326.052 343.256 350.647">All operations lowered to DAIS</text>
+    <text font-family="Inter" font-weight="400" font-size="24.37" fill="#000000" transform="translate(590.21 134.07) scale(0.982 1)" x="0.000 9.949 19.857 31.986 49.420 62.047 73.014 79.969 93.839 102.118 113.086 121.578 129.104 142.495 154.745 162.963 176.965 192.424 201.008 207.770 221.955 229.409 243.157 254.124 264.542 278.289 293.432 301.711">L-LUTs are instantiated here</text>
+  </g>
+  <g id="fast-emulation">
+    <rect x="98.01" y="173.2" width="289.67" height="65.02" rx="10.2" fill="#D8F2F2" stroke="#000000" stroke-width="1.95" />
+    <rect x="107.9" y="206.9" width="268.86" height="25" rx="3.1" fill="#FFFFFF" stroke="#000000" stroke-width="1.17" />
+    <text font-family="Lato" font-weight="900" font-size="25.07" fill="#000000" transform="translate(156.84 199.92) scale(1.0545 1)" x="0.000 13.419 26.439 36.984 48.260 51.209 66.287 87.359 103.129 109.673 121.859 131.863 138.369 153.267">Fast Emulation</text>
+    <text font-family="Lato" font-weight="400" font-size="22.93" fill="#000000" transform="translate(123.1 226.91) scale(0.9626 1)" x="0.000 11.147 22.876 34.324 44.640 51.984 64.700 78.153 90.494 103.210 111.916 117.899 128.018 139.570 147.756 153.865 167.370 177.685 185.279 198.660 210.534 220.798 232.745">Fake quantization based</text>
+  </g>
+  <g id="bit-exact-emulation">
+    <rect x="98.01" y="249.22" width="289.67" height="93.21" rx="10.2" fill="#D8F2F2" stroke="#000000" stroke-width="1.95" />
+    <rect x="107.9" y="284.66" width="268.86" height="25" rx="3.1" fill="#FFFFFF" stroke="#000000" stroke-width="1.17" />
+    <rect x="107.9" y="312.28" width="268.86" height="25" rx="3.1" fill="#FFFFFF" stroke="#000000" stroke-width="1.17" />
+    <text font-family="DejaVu Sans" font-weight="700" font-size="24.22" fill="#000000" transform="translate(126.05 275.8) scale(0.8934 1)" x="0.000 18.726 26.729 36.904 46.832 62.055 77.255 93.217 106.201 117.092 124.065 140.620 165.950 183.826 191.986 206.940 217.965 226.673 243.094">Bit-Exact Emulation</text>
+    <text font-family="DejaVu Sans" font-weight="400" font-size="21.11" fill="#000000" transform="translate(112.04 303.92) scale(0.8783 1)" x="0.000 16.042 30.980 38.085 51.543 61.050 63.999 71.183 85.700 94.205 107.389 116.965 131.299 140.317 153.444 161.949 175.703 184.026 192.110 206.194 219.868 231.402 244.085">DAIS: Interpreter-based</text>
+    <text font-family="Inter" font-weight="400" font-size="20.48" fill="#000000" transform="translate(112.39 331.68) scale(0.9868 1)" x="0.000 12.728 25.790 36.674 45.886 46.727 62.434 77.554 92.673 101.895 109.262 120.784 133.452 146.919 154.570 167.481 176.692 179.803 191.214 203.456 211.451 217.531 222.760 234.972 242.227 255.645">RTL: GHDL and/or verilator</text>
+  </g>
+  <g id="da4ml-ir">
+    <rect x="508" y="201.87" width="507.63" height="173.78" rx="14.6" fill="#FBE6CF" stroke="#000000" stroke-width="2.25" />
+    <g id="ssa-form">
+      <rect x="540.03" y="260.82" width="284.65" height="106.36" rx="8.25" fill="#F2BD31" stroke="#000000" stroke-width="1.65" />
+      <g id="operation-schema">
+        <rect x="557.65" y="304.5" width="106.5" height="56.6" rx="4.8" fill="#D8D1E8" stroke="#000000" stroke-width="0.94" />
+        <rect x="565.95" y="325" width="44.1" height="16.8" rx="2.5" fill="#FFFFFF" stroke="#000000" stroke-width="0.8" />
+        <rect x="610.1" y="325" width="44.1" height="16.8" rx="2.5" fill="#FFFFFF" stroke="#000000" stroke-width="0.8" />
+        <rect x="565.95" y="342" width="44.1" height="16.8" rx="2.5" fill="#FFFFFF" stroke="#000000" stroke-width="0.8" />
+        <rect x="610.1" y="342" width="44.1" height="16.8" rx="2.5" fill="#FFFFFF" stroke="#000000" stroke-width="0.8" />
+        <text font-family="DejaVu Sans" font-weight="700" font-size="13.65" fill="#000000" transform="translate(564.73 319.84) scale(0.8203 1)" x="0.000 11.666 21.955 31.184 38.620 47.726 54.066 59.637 69.182">Operation</text>
+        <text font-family="Liberation Sans" font-weight="400" font-size="10.53" fill="#000000" transform="translate(568.89 336.8) scale(1.0654 1)" x="0.000 6.448 12.408 17.834 24.057 30.505">opcode</text>
+        <text font-family="Lato" font-weight="400" font-size="11.0" fill="#000000" transform="translate(613.4 336.79) scale(1.0603 1)" x="0.000 6.008 11.751 15.439 21.437 27.615 29.841">data0,1</text>
+        <text font-family="DejaVu Sans" font-weight="400" font-size="10.41" fill="#000000" transform="translate(568.75 353.78) scale(0.9132 1)" x="0.000 6.450 14.115 21.211 25.996 33.224 36.279">addr0,1</text>
+        <text font-family="Lato" font-weight="400" font-size="11.77" fill="#000000" transform="translate(617.57 353.99) scale(0.9375 1)" x="0.000 7.360 11.296 18.293 25.600">dtype</text>
+      </g>
+      <g id="io-config">
+        <rect x="687.5" y="304.5" width="106.5" height="56.6" rx="4.8" fill="#D8D1E8" stroke="#000000" stroke-width="0.94" />
+        <text font-family="DejaVu Sans" font-weight="700" font-size="13.28" fill="#000000" transform="translate(693.84 319.74) scale(0.8875 1)" x="0.000 5.634 10.862 16.845 25.262 34.490 44.417 55.707 61.555 63.887">I/O Config</text>
+        <text font-family="Inter" font-weight="700" font-size="13.65" fill="#000000" transform="translate(694.12 340.73) scale(0.8482 1)" x="0.000 13.440 22.754 29.085 37.550 47.949 56.944 63.275">Metadata</text>
+      </g>
+      <text font-family="DejaVu Sans" font-weight="700" font-size="23.78" fill="#000000" transform="translate(583.58 292.64) scale(0.9139 1)" x="0.000 18.613 36.032 44.983 55.684 66.944 75.074 85.775 97.505 112.824 129.128 139.840 152.041 166.813 183.521 194.813">DAIS in SSA Form</text>
+    </g>
+    <g id="lut-definitions">
+      <rect x="856" y="260.82" width="115.25" height="106.36" rx="8.25" fill="#D8E9D1" stroke="#000000" stroke-width="1.65" />
+      <rect x="876.4" y="323.6" width="75.1" height="16.8" rx="2.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.8" />
+      <rect x="876.4" y="340.5" width="75.1" height="16.8" rx="2.4" fill="#FFFFFF" stroke="#000000" stroke-width="0.8" />
+      <text font-family="DejaVu Sans" font-weight="700" font-size="23.78" fill="#000000" transform="translate(874.05 294.64) scale(0.8907 1)" x="0.000 14.101 24.138 39.115 58.662 73.066">L-LUTs</text>
+      <text font-family="DejaVu Sans" font-weight="700" font-size="13.25" fill="#000000" transform="translate(869.1 318.57) scale(0.9393 1)" x="0.000 9.284 19.195 24.763 27.073 37.006 42.564 48.185 50.165 59.544">Definition</text>
+      <text font-family="DejaVu Sans" font-weight="400" font-size="10.67" fill="#000000" transform="translate(893.73 335.92) scale(0.95 1)" x="0.000 5.937 13.179 20.263 23.832 31.074 38.158">content</text>
+      <text font-family="Lato" font-weight="400" font-size="12.61" fill="#000000" transform="translate(891.97 352.2) scale(0.9438 1)" x="0.000 7.141 14.166 21.583 28.703 31.935 39.108">padding</text>
+    </g>
+    <text font-family="DejaVu Sans" font-weight="700" font-size="26.15" fill="#000000" transform="translate(667.68 240.85) scale(0.9467 1)" x="0.000 17.841 34.023 51.083 78.758 90.536 93.240 102.429 114.197 127.834 137.942 157.653 176.687 185.824 203.032">da4ml IR (DAIS)</text>
+  </g>
+  <g id="output">
+    <rect x="24.58" y="372.47" width="437.34" height="135.57" rx="11.9" fill="#FFF2CC" stroke="#000000" stroke-width="2.25" />
+    <rect x="39.45" y="428.47" width="195.3" height="71.32" rx="6.3" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+    <rect x="251.27" y="428.47" width="195.3" height="71.32" rx="6.3" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+    <text font-family="DejaVu Sans" font-weight="700" font-size="26.91" fill="#000000" transform="translate(197.78 408.65) scale(0.8924 1)" x="0.000 22.613 41.562 54.583 73.599 92.548">Output</text>
+    <text font-family="Inter" font-weight="400" font-size="22.5" fill="#000000" transform="translate(56.13 472.17) scale(0.8686 1)" x="0.000 14.426 30.417 43.012 52.521 70.711 83.019 93.138 103.166 117.994 133.134 148.135 156.344 168.823">RTL/HLS Source</text>
+    <text font-family="DejaVu Sans" font-weight="400" font-size="21.34" fill="#000000" transform="translate(290.73 454.79) scale(0.8865 1)" x="0.000 9.701 22.121 28.787 37.947 57.304 70.491 82.267 97.101 104.467 111.799 117.800">tcl/Makefile</text>
+    <text font-family="Lato" font-weight="400" font-size="22.93" fill="#000000" transform="translate(316.32 487.91) scale(0.9504 1)" x="0.000 10.332 22.096 30.556 37.048 50.168 58.923">scripts</text>
+  </g>
+  <g id="pipelining">
+    <rect x="636.31" y="423.65" width="255.77" height="84.7" rx="9.7" fill="#666666" stroke="#000000" stroke-width="2.25" />
+    <text font-family="DejaVu Sans" font-weight="700" font-size="24.07" fill="#FFFFFF" transform="translate(648.99 456.73) scale(0.9052 1)" x="0.000 17.422 25.784 42.742 58.849 67.134 74.216 91.438 99.624 117.311 133.683 143.394 154.319 170.018 182.026 189.582 215.168 223.354 239.936">Pipelining/retiming</text>
+    <text font-family="DejaVu Sans" font-weight="400" font-size="22.19" fill="#FFFFFF" transform="translate(684.0 496.56) scale(0.9615 1)" x="0.000 16.557 30.504 44.899 54.602 60.239 71.503 80.603 87.020 97.005 105.481 120.468 133.042 144.483 158.170">Heuristic Based</text>
+  </g>
+  <g id="workflow-connections">
+    <path id="train-to-trace" d="M464.5 70.5 H501.5 V57.6 L526.5 85.5 501.5 113.2 V100.3 H464.5 Z" fill="#A3C1F4" stroke="#000000" stroke-width="2.15" stroke-linejoin="round" />
+    <path id="train-to-fast" d="M42.5 162.8 H56.9 L56.6 190.3 Q56.6 196.6 62 196.6 H68.6 V182.5 L93.6 202.9 68.6 223.5 V209 H62 Q42.5 209 42.5 191 Z" fill="#A3C1F4" stroke="#000000" stroke-width="2.15" stroke-linejoin="round" />
+    <path id="trace-to-ir" d="M748 157.9 H777.8 V172.5 H790.7 L762.9 197.6 735.2 172.5 H748 Z" fill="#A3C1F4" stroke="#000000" stroke-width="2.15" stroke-linejoin="round" />
+    <path id="ir-to-emulator" d="M504.5 291.4 H404.6 V277.4 L379.5 297.9 404.6 318.5 V304.3 H504.5 Z" fill="#A3C1F4" stroke="#000000" stroke-width="2.15" stroke-linejoin="round" />
+    <path id="rtl-to-emulator" d="M238.7 369.6 V363.4 H224.6 L245.1 338.2 265.6 363.4 H251.5 V369.6 Z" fill="#A3C1F4" stroke="#000000" stroke-width="2.15" stroke-linejoin="round" />
+    <path id="ir-to-pipeline" d="M748 379.9 H777.8 V394.5 H790.7 L762.9 419.6 735.2 394.5 H748 Z" fill="#A3C1F4" stroke="#000000" stroke-width="2.15" stroke-linejoin="round" />
+    <path id="pipeline-to-output" d="M626.8 452 H492 V439.1 L466.9 466.9 492 494.7 V481.8 H626.8 Z" fill="#A3C1F4" stroke="#000000" stroke-width="2.15" stroke-linejoin="round" />
+    <path id="ir-to-trace" d="M990.3 187.9 V97.7 Q990.3 91.3 984.7 91.3 H978.6 V105.9 L953.5 85.3 978.6 64.6 V78.8 H984.7 Q1004.8 78.8 1004.8 98 V187.9 Z" fill="#A3C1F4" stroke="#000000" stroke-width="2.15" stroke-linejoin="round" />
+  </g>
+  <g id="retracing-label" transform="rotate(90)">
+    <text font-family="Lato" font-weight="400" font-size="26.12" fill="#000000" transform="translate(21.08 -1027.85) scale(0.9295 1)" x="0.000 16.364 32.243 46.477 56.192 69.349 79.053 87.144 102.743 114.492 123.938 133.373 147.886 157.289 167.542 181.764 194.169 201.721 217.934">operation retracing</text>
+  </g>
+</svg>

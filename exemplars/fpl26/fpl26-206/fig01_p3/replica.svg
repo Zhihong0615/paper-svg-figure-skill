@@ -1,0 +1,457 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1822" height="1015" viewBox="0 0 1822 1015">
+  <defs>
+    <marker id="tip" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="5.6" orient="auto">
+      <path d="M0 0 L10 4 L0 8 L2.6 4 Z" />
+    </marker>
+    <linearGradient id="challenge-arrow" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#f36464" />
+    </linearGradient>
+    <linearGradient id="hardware-arrow" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#f7f7f7" />
+      <stop offset="1" stop-color="#898989" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1822" height="1015" rx="0" fill="#ffffff" stroke="none" stroke-width="1.6" />
+  <g id="page-labels">
+    <text x="17.8" y="46" font-family="Liberation Serif" font-size="37" text-anchor="start" fill="#000000">SkipOPU</text>
+    <text x="1795" y="46" font-family="Liberation Serif" font-size="34" text-anchor="middle" fill="#000000">3</text>
+    <text x="98" y="165" font-family="Liberation Serif" font-size="37" text-anchor="middle" fill="#000000">(a)</text>
+    <text x="976.5" y="157" font-family="Liberation Serif" font-size="37" text-anchor="middle" fill="#000000">(b)</text>
+  </g>
+  <g id="framework-enclosures">
+    <rect x="125.7" y="174.4" width="805.1" height="99.3" rx="15" fill="none" stroke="#000000" stroke-width="1.6" stroke-dasharray="12.5 12.3" />
+    <rect x="125.7" y="282" width="805.1" height="541.2" rx="30" fill="none" stroke="#000000" stroke-width="1.6" stroke-dasharray="12.5 12.3" />
+    <rect x="125.7" y="883.5" width="805.1" height="94.5" rx="12" fill="none" stroke="#000000" stroke-width="1.6" stroke-dasharray="12.5 12.3" />
+    <text x="922" y="200" font-family="Liberation Serif" font-size="21.65" text-anchor="end" font-weight="bold" fill="#000000">Token Embedding</text>
+    <text x="922.8" y="310" font-family="Liberation Serif" font-size="21.65" text-anchor="end" font-weight="bold" fill="#000000">Transformer Block</text>
+    <text x="905" y="908" font-family="Liberation Serif" font-size="21.65" text-anchor="end" font-weight="bold" fill="#000000">LM Head</text>
+    <path d="M114 289.7 H110 Q104.5 289.7 104.5 304 V536 Q104.5 556 100 556 H96 M100 556 Q104.5 556 104.5 575 V810 Q104.5 823 109 823 H114" stroke="#000000" stroke-width="1.5" fill="none" />
+    <text x="79" y="563" font-family="Liberation Serif" font-size="23" text-anchor="middle" font-style="italic" fill="#000000">N</text>
+  </g>
+  <g id="submodule-detail-links">
+    <path d="M400 323 L451 434" stroke="#b8b8b8" stroke-width="2.2" fill="none" stroke-dasharray="2.5 5.5" stroke-linecap="round" />
+    <path d="M400 797 L451 492" stroke="#b8b8b8" stroke-width="2.2" fill="none" stroke-dasharray="2.5 5.5" stroke-linecap="round" />
+    <path d="M606 690 L655 323" stroke="#b8b8b8" stroke-width="2.2" fill="none" stroke-dasharray="2.5 5.5" stroke-linecap="round" />
+    <path d="M606 748 L655 797" stroke="#b8b8b8" stroke-width="2.2" fill="none" stroke-dasharray="2.5 5.5" stroke-linecap="round" />
+  </g>
+  <g id="routed-transformer">
+    <path d="M528.25,252 L528.25,322" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M528.25,364 L528.25,378" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M528.25,419 L528.25,434" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M528.25,492 L528.25,506" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M528.25,547 L528.25,578" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M528.25,620 L528.25,634" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M528.25,674 L528.25,690" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M528.25,748 L528.25,762" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M528.25,803 L528.25,838" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M528.25,879 L528.25,902" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M528.25,942 L528.25,993" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <rect x="450.9" y="323" width="155" height="40.5" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="527.6999999999999" y="348.87" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" fill="#000000">Router</text>
+    <rect x="450.9" y="378.8" width="155" height="40.3" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="527.6999999999999" y="404.57" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" fill="#000000">RMSNorm</text>
+    <rect x="450.9" y="434.5" width="155" height="57.6" rx="8" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.6" />
+    <text x="527.6999999999999" y="468.92" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" fill="#000000">MHA</text>
+    <rect x="450.9" y="507.3" width="155" height="40.2" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="527.6999999999999" y="533.02" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" fill="#000000">Residual</text>
+    <rect x="450.9" y="578.6" width="155" height="40.3" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="527.6999999999999" y="604.37" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" fill="#000000">Router</text>
+    <rect x="450.9" y="634.3" width="155" height="40.2" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="527.6999999999999" y="660.02" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" fill="#000000">RMSNorm</text>
+    <rect x="450.9" y="690" width="155" height="57.5" rx="8" fill="#f8cecc" stroke="#b85450" stroke-width="1.6" />
+    <text x="527.6999999999999" y="724.37" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" fill="#000000">FFN</text>
+    <rect x="450.9" y="762.8" width="155" height="40.3" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="527.6999999999999" y="788.5699999999999" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" fill="#000000">Residual</text>
+    <path d="M528.25,368 L636.8,368 L636.8,527.5 L606.5,527.5" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M528.25,623.7 L420,623.7 L420,783 L450,783" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <rect x="420" y="196.2" width="216.6" height="55.7" rx="8" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="527.5999999999999" y="229.67" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" fill="#000000">Text Input</text>
+    <rect x="373.4" y="838.7" width="309.7" height="40.3" rx="5" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="527.55" y="864.47" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" fill="#000000">Final RMSNorm</text>
+    <rect x="373.4" y="902.1" width="309.7" height="40.2" rx="5" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="527.55" y="927.82" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" fill="#000000">Linear &amp; Softmax</text>
+    <text x="534" y="963.5" font-family="Liberation Serif" font-size="18.55" text-anchor="start" fill="#000000">Token selection</text>
+  </g>
+  <g id="multihead-attention">
+    <rect x="144.1" y="323" width="255.9" height="474" rx="14" fill="#ffe6cc" stroke="#d79b00" stroke-width="1.5" />
+    <path d="M271.2,323 L271.2,337 L193.8,337 L193.8,363" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <rect x="170.60000000000002" y="363.6" width="46.4" height="37.5" rx="5" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="192.10000000000002" y="387.6" font-family="Liberation Serif" font-size="24.7" text-anchor="middle" font-style="italic" fill="#000000"><tspan>W</tspan><tspan font-size="17.29" dy="4.199">Q</tspan></text>
+    <path d="M193.8,401.2 L193.8,415.9" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <rect x="170.60000000000002" y="416.2" width="46.4" height="26" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="193.10000000000002" y="435.315" font-family="Liberation Serif" font-size="15.5" text-anchor="middle" fill="#000000">ROPE</text>
+    <path d="M193.8,442.2 L193.8,454.8" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M271.2,323 L271.2,337 L271.2,337 L271.2,363" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <rect x="248.0" y="363.6" width="46.4" height="37.5" rx="5" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="269.5" y="387.6" font-family="Liberation Serif" font-size="24.7" text-anchor="middle" font-style="italic" fill="#000000"><tspan>W</tspan><tspan font-size="17.29" dy="4.199">K</tspan></text>
+    <path d="M271.2,401.2 L271.2,415.9" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <rect x="248.0" y="416.2" width="46.4" height="26" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="270.5" y="435.315" font-family="Liberation Serif" font-size="15.5" text-anchor="middle" fill="#000000">ROPE</text>
+    <path d="M271.2,442.2 L271.2,454.8" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M271.2,323 L271.2,337 L348.8,337 L348.8,363" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <rect x="325.6" y="363.6" width="46.4" height="37.5" rx="5" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="347.1" y="387.6" font-family="Liberation Serif" font-size="24.7" text-anchor="middle" font-style="italic" fill="#000000"><tspan>W</tspan><tspan font-size="17.29" dy="4.199">V</tspan></text>
+    <path d="M348.8,401.2 L348.8,628" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <rect x="161.4" y="454.6" width="159.5" height="93" rx="14" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <rect x="158.2" y="457.8" width="159.5" height="93" rx="14" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <rect x="155.1" y="460.9" width="159.5" height="93" rx="14" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <rect x="152" y="464" width="159.5" height="93" rx="14" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <rect x="211.70000000000002" y="629.6" width="155.5" height="93" rx="14" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <rect x="208.5" y="632.8" width="155.5" height="93" rx="14" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <rect x="205.4" y="635.9" width="155.5" height="93" rx="14" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <rect x="202.3" y="639" width="155.5" height="93" rx="14" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="229" y="518.6" font-family="Liberation Serif" font-size="27" text-anchor="middle" font-style="italic" fill="#000000"><tspan>Q K</tspan><tspan dy="-10" font-size="18">T</tspan></text>
+    <text x="278.6" y="693.5" font-family="Liberation Serif" font-size="27.7" text-anchor="middle" font-style="italic" fill="#000000">SV</text>
+    <path d="M232,557 L232,572.6" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <rect x="152" y="573.1" width="159.5" height="39" rx="5" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="231.05" y="598.22" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" fill="#000000">Softmax</text>
+    <path d="M232,612.2 L232,627.6" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M280.5,732 L280.5,746.8" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <rect x="167.6" y="747.2" width="227.7" height="37.3" rx="5" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="279" y="772.6" font-family="Liberation Serif" font-size="24" text-anchor="middle" font-style="italic" fill="#000000"><tspan>W</tspan><tspan font-size="16.799999999999997" dy="4.08">O</tspan></text>
+    <path d="M325 538 Q331 542 323 547 Q320 549 320 552 Q317 551 315 555 Q310 561 307 556" stroke="#000000" stroke-width="1.5" fill="none" />
+    <text x="333" y="563" font-family="Liberation Serif" font-size="23" text-anchor="middle" font-style="italic" fill="#000000">H</text>
+    <path d="M218 626 Q213 622 209 630 Q206 635 203 635 Q205 637 201 640 Q196 644 202 646" stroke="#000000" stroke-width="1.5" fill="none" />
+    <text x="192" y="636" font-family="Liberation Serif" font-size="23" text-anchor="middle" font-style="italic" fill="#000000">H</text>
+  </g>
+  <g id="feed-forward-network">
+    <rect x="654.5" y="323" width="255.6" height="474" rx="13" fill="#f8cecc" stroke="#b85450" stroke-width="1.5" />
+    <path d="M782.2,324.5 L782.2,405" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M782.2,360.2 L680,360.2 L680,501.1 L707.5,501.1" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M856,428.5 L890.5,428.5 L890.5,638.3 L868.6,638.3" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M735 0 H829 Q843 0 852 14 L868 38 Q874 46.5 861 46.5 H704 Q690 46.5 697 36 L712 13 Q721 0 735 0 Z" stroke="#000000" stroke-width="1.5" fill="#ffffff" transform="translate(0 406.7) scale(1 1)" />
+    <text x="781" y="435.7" font-family="Liberation Serif" font-size="24" text-anchor="middle" font-style="italic" fill="#000000"><tspan>W</tspan><tspan font-size="16.799999999999997" dy="4.08">up</tspan></text>
+    <path d="M735 0 H829 Q843 0 852 14 L868 38 Q874 46.5 861 46.5 H704 Q690 46.5 697 36 L712 13 Q721 0 735 0 Z" stroke="#000000" stroke-width="1.5" fill="#ffffff" transform="translate(0 484) scale(1 1)" />
+    <text x="781" y="513" font-family="Liberation Serif" font-size="24" text-anchor="middle" font-style="italic" fill="#000000"><tspan>W</tspan><tspan font-size="16.799999999999997" dy="4.08">gate</tspan></text>
+    <path d="M735 0 H829 Q843 0 852 14 L868 38 Q874 46.5 861 46.5 H704 Q690 46.5 697 36 L712 13 Q721 0 735 0 Z" stroke="#000000" stroke-width="1.5" fill="#ffffff" transform="translate(0 735.0) scale(1 -1)" />
+    <text x="781" y="717.5" font-family="Liberation Serif" font-size="24" text-anchor="middle" font-style="italic" fill="#000000"><tspan>W</tspan><tspan font-size="16.799999999999997" dy="4.08">down</tspan></text>
+    <path d="M780.8,531 L780.8,558" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M782,593 L782,621.5" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M782,655 L782,688" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <path d="M782,735.1 L782,782.4" stroke="#000000" stroke-width="1.4" fill="none" marker-end="url(#tip)" />
+    <rect x="696.8" y="558.6" width="170.7" height="34" rx="5" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="781" y="580" font-family="Liberation Serif" font-size="20" text-anchor="middle" font-style="italic" fill="#000000">SILU</text>
+    <rect x="696.8" y="621.9" width="170.7" height="32.5" rx="4" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="720.2" y="643" font-family="Liberation Serif" font-size="20" text-anchor="middle" font-style="italic" fill="#000000"><tspan>X</tspan><tspan font-size="14.0" dy="3.4000000000000004">up</tspan></text>
+    <text x="761" y="643" font-family="DejaVu Serif" font-size="18" text-anchor="middle" fill="#000000">⊙</text>
+    <text x="815.5" y="643" font-family="Liberation Serif" font-size="20" text-anchor="middle" font-style="italic" fill="#000000"><tspan>SILU(X</tspan><tspan dy="3" font-size="13">gate</tspan><tspan dy="-3">)</tspan></text>
+  </g>
+  <g id="challenge-solution-headings">
+    <rect x="1023.7" y="179.2" width="681.3" height="62.2" rx="9" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.4" stroke-dasharray="1.5 1.5" />
+    <rect x="1055" y="188.5" width="247.5" height="46.5" rx="7" fill="#ffe6cc" stroke="none" stroke-width="1.6" />
+    <text x="1178.05" y="217.4" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" font-weight="bold" fill="#000000">Challenges for SkipGPT</text>
+    <rect x="1426.4" y="188.5" width="247.6" height="46.5" rx="7" fill="#d5e8d4" stroke="none" stroke-width="1.6" />
+    <text x="1549.5" y="217.4" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" font-weight="bold" fill="#000000"><tspan>Solutions in </tspan><tspan font-style="italic" text-decoration="underline">SkipOPU</tspan></text>
+  </g>
+  <g id="challenge-and-solution-1">
+    <path d="M-10.5 0 H10.5 V19 H23 L0 46.5 L-23 19 H-10.5 Z" stroke="#b8b8b8" stroke-width="0.6" fill="url(#challenge-arrow)" transform="translate(1132.0 352.5)" />
+    <rect x="992.5" y="265.5" width="279" height="87" rx="13" fill="#ffe6cc" stroke="#b8b8b8" stroke-width="0.55" />
+    <rect x="992.5" y="399" width="279" height="87" rx="13" fill="#d5e8d4" stroke="#b8b8b8" stroke-width="0.55" />
+    <text x="1131.55" y="293.1" font-family="Liberation Serif" font-size="21.68" text-anchor="middle" font-weight="bold" fill="#000000">1. Nonlinear OP Inefficiency</text>
+    <path d="M1000.3,295.3 L1262.3,295.3" stroke="#000000" stroke-width="1.45" fill="none" />
+    <text x="1131.3" y="317.3" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" fill="#818181">Long latency incurred with much</text>
+    <text x="1131.3" y="338.90000000000003" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" fill="#818181">smaller GFLOPs</text>
+    <text x="1131.35" y="435.4" font-family="Liberation Serif" font-size="21.65" text-anchor="middle" font-weight="bold" font-style="italic" fill="#000000"><tspan>Nonlinear OP </tspan><tspan fill="red">Decoupling</tspan><tspan> &amp;</tspan></text>
+    <text x="1131.35" y="461.79999999999995" font-family="Liberation Serif" font-size="21.65" text-anchor="middle" font-weight="bold" font-style="italic" fill="#000000"><tspan /><tspan fill="red">Parallelization</tspan><tspan /></text>
+  </g>
+  <g id="challenge-and-solution-2">
+    <path d="M-10.5 0 H10.5 V19 H23 L0 46.5 L-23 19 H-10.5 Z" stroke="#b8b8b8" stroke-width="0.6" fill="url(#challenge-arrow)" transform="translate(1132.0 600.5)" />
+    <rect x="992.5" y="513.5" width="279" height="87" rx="13" fill="#ffe6cc" stroke="#b8b8b8" stroke-width="0.55" />
+    <rect x="992.5" y="646.6" width="279" height="87" rx="13" fill="#d5e8d4" stroke="#b8b8b8" stroke-width="0.55" />
+    <text x="1131.55" y="541.1" font-family="Liberation Serif" font-size="21.68" text-anchor="middle" font-weight="bold" fill="#000000">2. Hybrid Precision</text>
+    <path d="M1041.3,543.3 L1221.3,543.3" stroke="#000000" stroke-width="1.45" fill="none" />
+    <text x="1131.3" y="565.3" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" fill="#818181">Expensive FP arithmetic and</text>
+    <text x="1131.3" y="586.9" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" fill="#818181">extra cost for hybrid precision</text>
+    <text x="1131.35" y="683.0" font-family="Liberation Serif" font-size="21.65" text-anchor="middle" font-weight="bold" font-style="italic" fill="#000000"><tspan>DSP </tspan><tspan fill="red">Overpacking</tspan><tspan> with</tspan></text>
+    <text x="1131.35" y="709.4" font-family="Liberation Serif" font-size="21.65" text-anchor="middle" font-weight="bold" font-style="italic" fill="#000000"><tspan>truncation &amp; </tspan><tspan fill="red">BFP</tspan><tspan> Adder Tree</tspan></text>
+  </g>
+  <g id="challenge-and-solution-3">
+    <path d="M-10.5 0 H10.5 V19 H23 L0 46.5 L-23 19 H-10.5 Z" stroke="#b8b8b8" stroke-width="0.6" fill="url(#challenge-arrow)" transform="translate(1132.0 848.5)" />
+    <rect x="992.5" y="761.5" width="279" height="87" rx="13" fill="#ffe6cc" stroke="#b8b8b8" stroke-width="0.55" />
+    <rect x="992.5" y="894.5" width="279" height="87" rx="13" fill="#d5e8d4" stroke="#b8b8b8" stroke-width="0.55" />
+    <text x="1131.55" y="789.1" font-family="Liberation Serif" font-size="21.68" text-anchor="middle" font-weight="bold" fill="#000000">3. Irregular HBM Access</text>
+    <path d="M1016.3,791.3 L1246.3,791.3" stroke="#000000" stroke-width="1.45" fill="none" />
+    <text x="1131.3" y="813.3" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" fill="#818181">Cross-layer access for KV</text>
+    <text x="1131.3" y="834.9" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" fill="#818181">entries not updated in the prefill</text>
+    <text x="1131.35" y="930.9" font-family="Liberation Serif" font-size="21.65" text-anchor="middle" font-weight="bold" font-style="italic" fill="#000000"><tspan>KV </tspan><tspan fill="red">Invariance</tspan><tspan> Buffer for</tspan></text>
+    <text x="1130.0" y="957.3" font-family="Liberation Serif" font-size="21.65" text-anchor="middle" font-weight="bold" font-style="italic" fill="#000000"><tspan>Skipped Tokens</tspan><tspan fill="red" /><tspan /></text>
+  </g>
+  <g id="operation-legend">
+    <rect x="1302.5" y="247.4" width="15.4" height="15.4" rx="0" fill="#dae8fc" stroke="#999999" stroke-width="0.35" />
+    <text x="1319.3" y="260.4" font-family="Liberation Sans" font-size="15.45" text-anchor="start" fill="#000000">Router</text>
+    <rect x="1380" y="247.4" width="15.4" height="15.4" rx="0" fill="#cbdb2a" stroke="#999999" stroke-width="0.35" />
+    <text x="1396.8" y="260.4" font-family="Liberation Sans" font-size="15.45" text-anchor="start" fill="#000000">MM</text>
+    <rect x="1440.5" y="247.4" width="15.4" height="15.4" rx="0" fill="#ec8f9c" stroke="#999999" stroke-width="0.35" />
+    <text x="1457.3" y="260.4" font-family="Liberation Sans" font-size="15.45" text-anchor="start" fill="#000000">Nonlinear</text>
+    <rect x="1537.8" y="247.4" width="15.4" height="15.4" rx="0" fill="#00aaad" stroke="#999999" stroke-width="0.35" />
+    <text x="1554.6" y="260.4" font-family="Liberation Sans" font-size="15.45" text-anchor="start" fill="#000000">Reduction</text>
+    <rect x="1640" y="247.4" width="15.4" height="15.4" rx="0" fill="#77ced9" stroke="#999999" stroke-width="0.35" />
+    <text x="1656.8" y="260.4" font-family="Liberation Sans" font-size="15.45" text-anchor="start" fill="#000000">Elt-wise</text>
+  </g>
+  <g id="execution-schedules">
+    <text x="1273.8" y="292.75" font-family="Liberation Sans" font-size="18.65" text-anchor="start" fill="#000000">DMA</text>
+    <text x="1273.8" y="326.75" font-family="Liberation Sans" font-size="18.65" text-anchor="start" fill="#000000">PE</text>
+    <text x="1273.8" y="360.75" font-family="Liberation Sans" font-size="18.65" text-anchor="start" fill="#000000">NPE</text>
+    <text x="1273.8" y="409.05" font-family="Liberation Sans" font-size="18.65" text-anchor="start" fill="#000000">DMA</text>
+    <text x="1273.8" y="443.05" font-family="Liberation Sans" font-size="18.65" text-anchor="start" fill="#000000">PE</text>
+    <text x="1273.8" y="477.05" font-family="Liberation Sans" font-size="18.65" text-anchor="start" fill="#000000">NPE</text>
+    <rect x="1326" y="272" width="34" height="31" rx="0" fill="#93a1ad" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1342.35" y="292.7" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">LD</text>
+    <rect x="1363" y="272" width="34" height="31" rx="0" fill="#93a1ad" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1379.35" y="292.7" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">LD</text>
+    <rect x="1400" y="272" width="34" height="31" rx="0" fill="#fff2cc" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1416.35" y="292.7" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">ST</text>
+    <rect x="1437.5" y="272" width="15.5" height="31" rx="0" fill="#93a1ad" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1444.6" y="292.7" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">L</text>
+    <rect x="1460.5" y="272" width="15.5" height="31" rx="0" fill="#93a1ad" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1467.6" y="292.7" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">L</text>
+    <rect x="1510" y="272" width="15.5" height="31" rx="0" fill="#93a1ad" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1517.1" y="292.7" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">L</text>
+    <rect x="1592" y="272" width="34" height="31" rx="0" fill="#93a1ad" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1608.35" y="292.7" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">LD</text>
+    <rect x="1326" y="306.2" width="34" height="31" rx="0" fill="#dae8fc" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1342.35" y="326.9" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">RT</text>
+    <rect x="1437.5" y="306.2" width="96" height="31" rx="0" fill="#cbdb2a" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1484.85" y="326.9" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">QKV GEN</text>
+    <rect x="1592" y="306.2" width="34" height="31" rx="0" fill="#dae8fc" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1608.35" y="326.9" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">RT</text>
+    <rect x="1630.5" y="306.2" width="96" height="31" rx="0" fill="#cbdb2a" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1677.85" y="326.9" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">QKV GEN</text>
+    <rect x="1363" y="340.2" width="34" height="31" rx="0" fill="#ec8f9c" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1379.35" y="360.9" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">NM</text>
+    <rect x="1592" y="340.2" width="34" height="31" rx="0" fill="#00aaad" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1608.35" y="360.9" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">R</text>
+    <rect x="1630.5" y="340.2" width="15.5" height="31" rx="0" fill="#77ced9" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1637.6" y="360.9" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">E</text>
+    <rect x="1654" y="340.2" width="15.5" height="31" rx="0" fill="#77ced9" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1661.1" y="360.9" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">E</text>
+    <rect x="1703.5" y="340.2" width="15.5" height="31" rx="0" fill="#77ced9" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1710.6" y="360.9" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">E</text>
+    <rect x="1318" y="388.4" width="27.7" height="31" rx="0" fill="#93a1ad" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1331.1999999999998" y="409.09999999999997" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">LD</text>
+    <rect x="1423.5" y="388.4" width="27.7" height="31" rx="0" fill="#fff2cc" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1436.6999999999998" y="409.09999999999997" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">ST</text>
+    <rect x="1454.3" y="391.2" width="14" height="31" rx="0" fill="#93a1ad" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1460.6499999999999" y="411.9" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">L</text>
+    <rect x="1486.8" y="391.2" width="14" height="31" rx="0" fill="#93a1ad" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1493.1499999999999" y="411.9" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">L</text>
+    <rect x="1503" y="391.2" width="28" height="31" rx="0" fill="#fff2cc" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1516.35" y="411.9" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">ST</text>
+    <rect x="1584" y="389.7" width="28" height="31" rx="0" fill="#93a1ad" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1597.35" y="410.4" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">LD</text>
+    <rect x="1613.8" y="389.7" width="14" height="31" rx="0" fill="#fff2cc" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1620.1499999999999" y="410.4" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">S</text>
+    <rect x="1646.5" y="389.7" width="14" height="31" rx="0" fill="#fff2cc" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1652.85" y="410.4" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">S</text>
+    <rect x="1665" y="389.7" width="14" height="31" rx="0" fill="#93a1ad" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1671.35" y="410.4" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">L</text>
+    <rect x="1697.5" y="389.7" width="14" height="31" rx="0" fill="#93a1ad" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1703.85" y="410.4" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">L</text>
+    <rect x="1714.3" y="389.7" width="28" height="31" rx="0" fill="#fff2cc" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1727.6499999999999" y="410.4" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">ST</text>
+    <rect x="1321.1" y="422.3" width="74.3" height="31" rx="0" fill="#cbdb2a" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1357.75" y="444.90000000000003" font-family="Liberation Serif" font-size="24" text-anchor="middle" font-style="italic" fill="#000000"><tspan>QK</tspan><tspan dy="-8" font-size="16">T</tspan></text>
+    <rect x="1454.3" y="423.6" width="74" height="31" rx="0" fill="#cbdb2a" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1490.8" y="446.20000000000005" font-family="Liberation Serif" font-size="24" text-anchor="middle" font-style="italic" fill="#000000">SV</text>
+    <rect x="1587.2" y="423.6" width="74.5" height="31" rx="0" fill="#cbdb2a" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1623.95" y="446.20000000000005" font-family="Liberation Serif" font-size="24" text-anchor="middle" font-style="italic" fill="#000000"><tspan>QK</tspan><tspan dy="-8" font-size="16">T</tspan></text>
+    <rect x="1664.6" y="423.6" width="74.5" height="31" rx="0" fill="#cbdb2a" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1701.35" y="446.20000000000005" font-family="Liberation Serif" font-size="24" text-anchor="middle" font-style="italic" fill="#000000">SV</text>
+    <rect x="1395.4" y="456.4" width="27.7" height="31" rx="0" fill="#ec8f9c" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1408.6" y="477.09999999999997" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">SM</text>
+    <rect x="1612.2" y="457.8" width="13.6" height="31" rx="0" fill="#00aaad" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1618.35" y="478.5" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">R</text>
+    <rect x="1644.8" y="457.8" width="13.6" height="31" rx="0" fill="#00aaad" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1650.9499999999998" y="478.5" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">R</text>
+    <rect x="1666.3" y="457.8" width="13.6" height="31" rx="0" fill="#77ced9" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1672.4499999999998" y="478.5" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">E</text>
+    <rect x="1698.9" y="457.8" width="13.6" height="31" rx="0" fill="#77ced9" stroke="#aaaaaa" stroke-width="0.35" />
+    <text x="1705.05" y="478.5" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">E</text>
+    <text x="1489" y="301" font-family="Liberation Sans" font-size="18" text-anchor="middle" fill="#000000">...</text>
+    <text x="1682" y="369" font-family="Liberation Sans" font-size="18" text-anchor="middle" fill="#000000">...</text>
+    <text x="1476" y="419" font-family="Liberation Sans" font-size="18" text-anchor="middle" fill="#000000">...</text>
+    <text x="1636" y="419" font-family="Liberation Sans" font-size="18" text-anchor="middle" fill="#000000">...</text>
+    <text x="1687" y="419" font-family="Liberation Sans" font-size="18" text-anchor="middle" fill="#000000">...</text>
+    <text x="1634" y="459" font-family="Liberation Sans" font-size="18" text-anchor="middle" fill="#000000">...</text>
+    <text x="1689" y="459" font-family="Liberation Sans" font-size="18" text-anchor="middle" fill="#000000">...</text>
+    <path d="M0 -10.5 H19 V-23 L46.5 0 L19 23 V10.5 H0 Z" stroke="#b8b8b8" stroke-width="0.6" fill="url(#hardware-arrow)" transform="translate(1537.5 321.6)" />
+    <path d="M0 -10.5 H19 V-23 L46.5 0 L19 23 V10.5 H0 Z" stroke="#b8b8b8" stroke-width="0.6" fill="url(#hardware-arrow)" transform="translate(1531.3 437.6)" />
+    <text x="1537" y="479" font-family="Liberation Serif" font-size="18.6" text-anchor="middle" fill="red">~ 0 runtime</text>
+  </g>
+  <g id="hybrid-precision-baseline">
+    <rect x="1348.9" y="521.3" width="46.4" height="46.4" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="1371.5" y="549.75" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">DSP</text>
+    <path d="M1335.9,544.3 L1348.8,544.3" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <path d="M1323.2 517.8 l12.5 15 v24 l-12.5 15 Z" stroke="#000000" stroke-width="0.9" fill="#ffffff" />
+    <path d="M1277,532.3 L1323,532.3" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1274" y="526.65" font-family="Liberation Sans" font-size="12.4" text-anchor="start" fill="#000000">FP</text>
+    <path d="M1277,555.3 L1297.8,555.3" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1274" y="549.65" font-family="Liberation Sans" font-size="12.4" text-anchor="start" fill="#000000">INT</text>
+    <rect x="1298" y="539.8" width="15.5" height="31" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7" />
+    <text x="1301" y="555.3" font-family="Liberation Sans" font-size="12.5" text-anchor="middle" fill="#000000" transform="rotate(90 1301 555.3)">cast</text>
+    <path d="M1313.5,555.3 L1323,555.3" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <path d="M1371.6,501.29999999999995 L1371.6,521.3" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1376.5" y="509.79999999999995" font-family="Liberation Sans" font-size="13" text-anchor="start" fill="#000000">FP</text>
+    <path d="M1372,567.6999999999999 L1372,586.3" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <circle cx="1372" cy="601.8" r="15.5" fill="white" stroke="black" stroke-width="0.8" />
+    <path d="M1370 590.8 h4 v9 h10 v4 h-10 v9 h-4 v-9 h-10 v-4 h10 Z" stroke="#777777" stroke-width="0.7" fill="#ffffff" />
+    <rect x="1348.9" y="642.1" width="46.4" height="46.4" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="1371.5" y="670.5500000000001" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">DSP</text>
+    <path d="M1335.9,665.1 L1348.8,665.1" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <path d="M1323.2 638.6 l12.5 15 v24 l-12.5 15 Z" stroke="#000000" stroke-width="0.9" fill="#ffffff" />
+    <path d="M1277,653.1 L1323,653.1" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1274" y="647.45" font-family="Liberation Sans" font-size="12.4" text-anchor="start" fill="#000000">FP</text>
+    <path d="M1277,676.1 L1297.8,676.1" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1274" y="670.45" font-family="Liberation Sans" font-size="12.4" text-anchor="start" fill="#000000">INT</text>
+    <rect x="1298" y="660.6" width="15.5" height="31" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7" />
+    <text x="1301" y="676.1" font-family="Liberation Sans" font-size="12.5" text-anchor="middle" fill="#000000" transform="rotate(90 1301 676.1)">cast</text>
+    <path d="M1313.5,676.1 L1323,676.1" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <path d="M1371.6,622.1 L1371.6,642.1" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1376.5" y="630.6" font-family="Liberation Sans" font-size="13" text-anchor="start" fill="#000000">FP</text>
+    <path d="M1372,688.5 L1372,707.1" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <circle cx="1372" cy="722.6" r="15.5" fill="white" stroke="black" stroke-width="0.8" />
+    <path d="M1370 711.6 h4 v9 h10 v4 h-10 v9 h-4 v-9 h-10 v-4 h10 Z" stroke="#777777" stroke-width="0.7" fill="#ffffff" />
+    <path d="M1339.7,482.4 L1339.7,601.7 L1355.8,601.7" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1329" y="598" font-family="Liberation Sans" font-size="13" text-anchor="middle" fill="#000000">FP</text>
+    <path d="M1387.7,601.7 L1418.4,601.7 L1418.4,722.5 L1388,722.5" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1376.5" y="581" font-family="Liberation Sans" font-size="13" text-anchor="start" fill="#000000">FP</text>
+    <path d="M0 -10.5 H19 V-23 L46.5 0 L19 23 V10.5 H0 Z" stroke="#b8b8b8" stroke-width="0.6" fill="url(#hardware-arrow)" transform="translate(1421.5 622)" />
+    <text x="1401" y="561" font-family="Liberation Serif" font-size="11" text-anchor="start" fill="red">Section 4.2.3</text>
+    <text x="1401" y="580" font-family="Liberation Serif" font-size="17" text-anchor="start" fill="red">LUT</text>
+    <text x="1401" y="600" font-family="Liberation Serif" font-size="19" text-anchor="start" fill="red">57% ↓</text>
+  </g>
+  <g id="overpacked-dsp-pipeline">
+    <rect x="1502.1" y="524.3" width="46.4" height="46.4" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="1524.6999999999998" y="552.75" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">DSP</text>
+    <path d="M1471.5,535.8 L1502,535.8" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1476" y="527.0999999999999" font-family="Liberation Sans" font-size="12.4" text-anchor="middle" fill="#000000">FP/INT</text>
+    <path d="M1471.5,559.0999999999999 L1502,559.0999999999999" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1476" y="573.0999999999999" font-family="Liberation Sans" font-size="12.4" text-anchor="middle" fill="#000000">FP/INT</text>
+    <path d="M1525.4,504.29999999999995 L1525.4,524.3" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1538" y="512.3" font-family="Liberation Sans" font-size="13" text-anchor="middle" fill="#000000">FP</text>
+    <path d="M1549,529.8 L1570,529.8" stroke="#b85450" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1549,532.8 L1570,532.8" stroke="#82b366" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1549,562.3 L1570,562.3" stroke="#b85450" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1549,565.3 L1570,565.3" stroke="#82b366" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <rect x="1502.1" y="598.7" width="46.4" height="46.4" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="1524.6999999999998" y="627.1500000000001" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">DSP</text>
+    <path d="M1471.5,610.2 L1502,610.2" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1476" y="601.5" font-family="Liberation Sans" font-size="12.4" text-anchor="middle" fill="#000000">FP/INT</text>
+    <path d="M1471.5,633.5 L1502,633.5" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1476" y="647.5" font-family="Liberation Sans" font-size="12.4" text-anchor="middle" fill="#000000">FP/INT</text>
+    <path d="M1525.4,578.7 L1525.4,598.7" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1538" y="586.7" font-family="Liberation Sans" font-size="13" text-anchor="middle" fill="#000000">FP</text>
+    <path d="M1549,604.2 L1570,604.2" stroke="#b85450" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1549,607.2 L1570,607.2" stroke="#82b366" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1549,636.7 L1570,636.7" stroke="#b85450" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1549,639.7 L1570,639.7" stroke="#82b366" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <rect x="1502.1" y="693.1" width="46.4" height="46.4" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="1524.6999999999998" y="721.5500000000001" font-family="Liberation Sans" font-size="18.65" text-anchor="middle" fill="#000000">DSP</text>
+    <path d="M1471.5,704.6 L1502,704.6" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1476" y="695.9" font-family="Liberation Sans" font-size="12.4" text-anchor="middle" fill="#000000">FP/INT</text>
+    <path d="M1471.5,727.9 L1502,727.9" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1476" y="741.9" font-family="Liberation Sans" font-size="12.4" text-anchor="middle" fill="#000000">FP/INT</text>
+    <path d="M1525.4,673.1 L1525.4,693.1" stroke="#000000" stroke-width="1" fill="none" marker-end="url(#tip)" />
+    <text x="1512" y="681.1" font-family="Liberation Sans" font-size="13" text-anchor="middle" fill="#000000">FP</text>
+    <path d="M1549,698.6 L1570,698.6" stroke="#b85450" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1549,701.6 L1570,701.6" stroke="#82b366" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1549,731.1 L1570,731.1" stroke="#b85450" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1549,734.1 L1570,734.1" stroke="#82b366" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <text x="1523" y="658" font-family="Liberation Sans" font-size="18" text-anchor="middle" fill="#000000">...</text>
+    <rect x="1576.3" y="518.9" width="31" height="217.5" rx="5" fill="#f8cecc" stroke="#b85450" stroke-width="1.6" />
+    <rect x="1571.8" y="523.4" width="31" height="217.5" rx="5" fill="#d5e8d4" stroke="#82b366" stroke-width="1.6" />
+    <text x="1580.8999999999999" y="632.2" font-family="Liberation Sans" font-size="18.6" text-anchor="middle" fill="#000000" transform="rotate(90 1580.8999999999999 632.2)">BFP Converter</text>
+    <rect x="1621.0" y="518.9" width="72" height="217.5" rx="10" fill="#f8cecc" stroke="#b85450" stroke-width="1.6" />
+    <rect x="1616.5" y="523.4" width="72" height="217.5" rx="10" fill="#d5e8d4" stroke="#82b366" stroke-width="1.6" />
+    <rect x="1703.4" y="518.9" width="31" height="217.5" rx="5" fill="#f8cecc" stroke="#b85450" stroke-width="1.6" />
+    <rect x="1698.9" y="523.4" width="31" height="217.5" rx="5" fill="#d5e8d4" stroke="#82b366" stroke-width="1.6" />
+    <text x="1708.0" y="632.2" font-family="Liberation Sans" font-size="18.6" text-anchor="middle" fill="#000000" transform="rotate(90 1708.0 632.2)">Exp Adjustment &amp; Norm</text>
+    <path d="M1604,565 L1615,565" stroke="#b85450" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1604,568 L1615,568" stroke="#82b366" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1604,640 L1615,640" stroke="#b85450" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1604,643 L1615,643" stroke="#82b366" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1604,734 L1615,734" stroke="#b85450" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1604,737 L1615,737" stroke="#82b366" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1689,632 L1700,632" stroke="#b85450" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1689,635 L1700,635" stroke="#82b366" stroke-width="0.65" fill="none" marker-end="url(#tip)" />
+    <path d="M1587 522 v-10 q0 -14 14 -14 h100 q13 0 13 12 v12" stroke="#82b366" stroke-width="0.6" fill="none" marker-end="url(#tip)" transform="translate(0 0)" />
+    <path d="M1592 527 v-10 q0 -14 14 -14 h100 q13 0 13 12 v12" stroke="#b85450" stroke-width="0.6" fill="none" marker-end="url(#tip)" transform="translate(0 -5)" />
+    <path d="M1631,599.7 L1652.7,611 L1675.8,632.4" stroke="#888888" stroke-width="0.75" fill="none" />
+    <path d="M1631,621.5 L1652.7,611 L1675.8,632.4" stroke="#888888" stroke-width="0.75" fill="none" />
+    <path d="M1631,643.8 L1652.7,654 L1675.8,632.4" stroke="#888888" stroke-width="0.75" fill="none" />
+    <path d="M1631,666 L1652.7,654 L1675.8,632.4" stroke="#888888" stroke-width="0.75" fill="none" />
+    <circle cx="1631" cy="599.7" r="4.5" fill="white" stroke="#777777" stroke-width="0.8" />
+    <circle cx="1631" cy="621.5" r="4.5" fill="white" stroke="#777777" stroke-width="0.8" />
+    <circle cx="1631" cy="643.8" r="4.5" fill="white" stroke="#777777" stroke-width="0.8" />
+    <circle cx="1631" cy="666" r="4.5" fill="white" stroke="#777777" stroke-width="0.8" />
+    <circle cx="1652.7" cy="611" r="4.5" fill="white" stroke="#777777" stroke-width="0.8" />
+    <circle cx="1652.7" cy="654" r="4.5" fill="white" stroke="#777777" stroke-width="0.8" />
+    <circle cx="1675.8" cy="632.4" r="4.5" fill="white" stroke="#777777" stroke-width="0.8" />
+    <text x="1655" y="511" font-family="Liberation Serif" font-size="15" text-anchor="middle" font-style="italic" fill="#000000">e₀ᵐᵃˣ, e₁ᵐᵃˣ</text>
+    <text x="1554" y="689" font-family="Liberation Serif" font-size="15" text-anchor="middle" font-style="italic" fill="#000000">e₀, e₁</text>
+    <text x="1563" y="753" font-family="Liberation Serif" font-size="15" text-anchor="middle" font-style="italic" fill="#000000">m₀, m₁</text>
+  </g>
+  <g id="token-storage-legend">
+    <rect x="1312.2" y="761.5" width="15.4" height="15.4" rx="0" fill="#1ab0bb" stroke="#000000" stroke-width="1" />
+    <text x="1329.2" y="772.8" font-family="Liberation Sans" font-size="12.35" text-anchor="start" fill="#000000">Unskipped Tokens' KV</text>
+    <rect x="1515.3" y="762.9" width="15.4" height="15.4" rx="0" fill="#b8b8b8" stroke="#000000" stroke-width="1" />
+    <text x="1532.3" y="772.8" font-family="Liberation Sans" font-size="12.35" text-anchor="start" fill="#000000">Skipped Tokens' KV</text>
+  </g>
+  <g id="irregular-hbm-access">
+    <rect x="1287" y="784.5" width="151.7" height="24.8" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="1362.1499999999999" y="802.52" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" fill="#000000" />
+    <text x="1362.2" y="802.1" font-family="Liberation Sans" font-size="18.6" text-anchor="middle" fill="#000000">HBM</text>
+    <rect x="1292.7" y="857.5" width="159.2" height="124.1" rx="18" fill="#f5f5f5" stroke="#666666" stroke-width="1" stroke-dasharray="4 3" />
+    <path d="M1296.1 809.5 v32 h-9 l15.4 16.1 l15.4 -16.1 h-9 v-32 Z" stroke="#000000" stroke-width="1.5" fill="#ffffff" />
+    <text x="1298.3" y="826" font-family="Liberation Sans" font-size="12" text-anchor="middle" fill="#000000" transform="rotate(90 1298.3 826)">AXI</text>
+    <path d="M1336.1 809.5 v32 h-9 l15.4 16.1 l15.4 -16.1 h-9 v-32 Z" stroke="#000000" stroke-width="1.5" fill="#ffffff" />
+    <text x="1338.3" y="826" font-family="Liberation Sans" font-size="12" text-anchor="middle" fill="#000000" transform="rotate(90 1338.3 826)">AXI</text>
+    <path d="M1417.8999999999999 809.5 v32 h-9 l15.4 16.1 l15.4 -16.1 h-9 v-32 Z" stroke="#000000" stroke-width="1.5" fill="#ffffff" />
+    <text x="1420.1" y="826" font-family="Liberation Sans" font-size="12" text-anchor="middle" fill="#000000" transform="rotate(90 1420.1 826)">AXI</text>
+    <rect x="1316.5" y="866.2" width="15.4" height="93" rx="0" fill="#1ab0bb" stroke="#000000" stroke-width="0.9" />
+    <rect x="1331.9" y="866.2" width="15.4" height="93" rx="0" fill="#1ab0bb" stroke="#000000" stroke-width="0.9" />
+    <rect x="1347.3" y="866.2" width="15.4" height="93" rx="0" fill="#b8b8b8" stroke="#000000" stroke-width="0.9" />
+    <rect x="1362.7" y="866.2" width="15.4" height="93" rx="0" fill="#1ab0bb" stroke="#000000" stroke-width="0.9" />
+    <rect x="1378.1" y="866.2" width="15.4" height="93" rx="0" fill="#b8b8b8" stroke="#000000" stroke-width="0.9" />
+    <text x="1433.9" y="974.0" font-family="Liberation Sans" font-size="15.5" text-anchor="end" fill="#000000">KER Buffer</text>
+  </g>
+  <g id="kv-invariance-buffer">
+    <rect x="1500.9" y="784.5" width="151.7" height="24.8" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    <text x="1576.05" y="802.52" font-family="Liberation Serif" font-size="18.62" text-anchor="middle" fill="#000000" />
+    <text x="1576.1000000000001" y="802.1" font-family="Liberation Sans" font-size="18.6" text-anchor="middle" fill="#000000">HBM</text>
+    <rect x="1509.2" y="858.8" width="227" height="124.1" rx="18" fill="#f5f5f5" stroke="#666666" stroke-width="1" stroke-dasharray="4 3" />
+    <path d="M1510.6 809.5 v32 h-9 l15.4 16.1 l15.4 -16.1 h-9 v-32 Z" stroke="#000000" stroke-width="1.5" fill="#ffffff" />
+    <text x="1512.8" y="826" font-family="Liberation Sans" font-size="12" text-anchor="middle" fill="#000000" transform="rotate(90 1512.8 826)">AXI</text>
+    <path d="M1550.1 809.5 v32 h-9 l15.4 16.1 l15.4 -16.1 h-9 v-32 Z" stroke="#000000" stroke-width="1.5" fill="#ffffff" />
+    <text x="1552.3" y="826" font-family="Liberation Sans" font-size="12" text-anchor="middle" fill="#000000" transform="rotate(90 1552.3 826)">AXI</text>
+    <path d="M1631.6999999999998 809.5 v32 h-9 l15.4 16.1 l15.4 -16.1 h-9 v-32 Z" stroke="#000000" stroke-width="1.5" fill="#ffffff" />
+    <text x="1633.8999999999999" y="826" font-family="Liberation Sans" font-size="12" text-anchor="middle" fill="#000000" transform="rotate(90 1633.8999999999999 826)">AXI</text>
+    <text x="1596" y="847" font-family="Liberation Sans" font-size="18" text-anchor="middle" fill="#000000">...</text>
+    <rect x="1531.7" y="870" width="15.4" height="93" rx="0" fill="#1ab0bb" stroke="#000000" stroke-width="0.9" />
+    <rect x="1547.1000000000001" y="870" width="15.4" height="93" rx="0" fill="#1ab0bb" stroke="#000000" stroke-width="0.9" />
+    <rect x="1562.5" y="870" width="15.4" height="93" rx="0" fill="#1ab0bb" stroke="#000000" stroke-width="0.9" />
+    <rect x="1577.9" y="870" width="15.4" height="93" rx="0" fill="#1ab0bb" stroke="#000000" stroke-width="0.9" />
+    <rect x="1593.3" y="870" width="15.4" height="93" rx="0" fill="#1ab0bb" stroke="#000000" stroke-width="0.9" />
+    <rect x="1648.7" y="870" width="15.4" height="93" rx="0" fill="#b8b8b8" stroke="#000000" stroke-width="0.9" />
+    <rect x="1664.1000000000001" y="870" width="15.4" height="93" rx="0" fill="#b8b8b8" stroke="#000000" stroke-width="0.9" />
+    <rect x="1679.5" y="870" width="15.4" height="93" rx="0" fill="#b8b8b8" stroke="#000000" stroke-width="0.9" />
+    <text x="1718.2" y="977.5999999999999" font-family="Liberation Sans" font-size="15.5" text-anchor="end" fill="#000000">KER Buffer</text>
+  </g>
+  <g id="memory-transfer-annotations">
+    <rect x="1662.8" y="784.6" width="77.5" height="21.6" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7" />
+    <rect x="1658.4" y="789.2" width="77.5" height="21.5" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.7" />
+    <text x="1697" y="805.4" font-family="Liberation Sans" font-size="10.9" text-anchor="middle" fill="#000000">URAM Cache</text>
+    <path d="M1691.7 816.3 C1669 809 1661 832 1671 848.4 M1666.2 845 L1671.4 848.4 L1671.6 842.8 M1678.3 853.2 C1702 859.2 1710.1 836.4 1700.1 821.7 M1700.6 827 L1699.6 821.4 L1705.1 822.9" stroke="#000000" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="1710" y="833.5" font-family="Liberation Serif" font-size="12.7" text-anchor="start" fill="#000000">On-chip</text>
+    <text x="1710" y="847" font-family="Liberation Serif" font-size="12.7" text-anchor="start" fill="#000000">transfer</text>
+    <path d="M1353.5 866.3 Q1354 836 1414.8 835.8" stroke="#b85450" stroke-width="0.9" fill="none" marker-end="url(#tip)" />
+    <text x="1377.5" y="821" font-family="Liberation Serif" font-size="13" text-anchor="middle" fill="#cc0000">break burst</text>
+    <text x="1377.5" y="833" font-family="Liberation Serif" font-size="13" text-anchor="middle" fill="#cc0000">locality</text>
+    <path d="M0 -10.5 H19 V-23 L46.5 0 L19 23 V10.5 H0 Z" stroke="#b8b8b8" stroke-width="0.6" fill="url(#hardware-arrow)" transform="translate(1456.2 871.2)" />
+    <text x="1481" y="913" font-family="Liberation Serif" font-size="17" text-anchor="middle" fill="red">BW</text>
+    <text x="1481" y="935" font-family="Liberation Serif" font-size="18" text-anchor="middle" fill="red">1.6× ↑</text>
+    <text x="1481" y="953" font-family="Liberation Serif" font-size="11" text-anchor="middle" fill="red">Section 5.5</text>
+  </g>
+</svg>

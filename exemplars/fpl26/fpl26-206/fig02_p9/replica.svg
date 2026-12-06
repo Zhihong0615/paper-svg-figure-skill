@@ -1,0 +1,467 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1823" height="832" viewBox="0 0 1823 832">
+  <g id="page-and-clock-domains">
+    <rect x="0" y="0" width="1823" height="832" rx="0" fill="#ffffff" stroke="none" stroke-width="3.4" />
+    <text x="88.4" y="45.8" font-family="Liberation Serif" font-size="37" text-anchor="middle">SkipOPU</text>
+    <text x="1795.5" y="45.5" font-family="Nimbus Roman" font-size="32.5" text-anchor="middle">9</text>
+    <rect x="665.6" y="268.7" width="1034.2" height="543.5" rx="39" fill="#f5f5f5" stroke="none" stroke-width="3.4" />
+    <rect x="718.8" y="119.6" width="913.4" height="182.9" rx="27.5" fill="#f8cecc" stroke="none" stroke-width="3.4" />
+  </g>
+  <g id="cpu-host">
+    <rect x="110.7" y="200.9" width="270.8" height="591.5" rx="0" fill="#eeeeee" stroke="#36393d" stroke-width="1.65" />
+    <path d="M111 280.5 L381 280.5" fill="none" stroke="#000000" stroke-width="1.6" />
+    <g id="framework-marks">
+      <g id="coffee-mark">
+        <path d="M135 230 H168 V236 C168 258 135 260 135 237 Z" fill="#ffffff" stroke="#303846" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M169 233 Q180 232 174 242 Q172 246 167 245" fill="none" stroke="#303846" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M130 260.3 H173" fill="none" stroke="#303846" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M144 219 h8" fill="none" stroke="#303846" stroke-width="3.5" stroke-linecap="round" />
+        <path d="M148 215 v8" fill="none" stroke="#303846" stroke-width="3.5" stroke-linecap="round" />
+        <path d="M154 211 h8" fill="none" stroke="#303846" stroke-width="3.5" stroke-linecap="round" />
+        <path d="M158 207 v8" fill="none" stroke="#303846" stroke-width="3.5" stroke-linecap="round" />
+      </g>
+      <path d="M188 234 L207 208" fill="none" stroke="#000000" stroke-width="1.8" />
+      <path d="M188 234 L199 260" fill="none" stroke="#000000" stroke-width="1.8" />
+      <path d="M188 234 L202 226" fill="none" stroke="#000000" stroke-width="1.8" />
+      <path d="M207 208 L232 213" fill="none" stroke="#000000" stroke-width="1.8" />
+      <path d="M207 208 L202 226" fill="none" stroke="#000000" stroke-width="1.8" />
+      <path d="M232 213 L245 236" fill="none" stroke="#000000" stroke-width="1.8" />
+      <path d="M232 213 L202 226" fill="none" stroke="#000000" stroke-width="1.8" />
+      <path d="M232 213 L227 248" fill="none" stroke="#000000" stroke-width="1.8" />
+      <path d="M245 236 L229 263" fill="none" stroke="#000000" stroke-width="1.8" />
+      <path d="M245 236 L227 248" fill="none" stroke="#000000" stroke-width="1.8" />
+      <path d="M229 263 L199 260" fill="none" stroke="#000000" stroke-width="1.8" />
+      <path d="M229 263 L227 248" fill="none" stroke="#000000" stroke-width="1.8" />
+      <path d="M199 260 L202 226" fill="none" stroke="#000000" stroke-width="1.8" />
+      <path d="M199 260 L227 248" fill="none" stroke="#000000" stroke-width="1.8" />
+      <path d="M202 226 L227 248" fill="none" stroke="#000000" stroke-width="1.8" />
+      <ellipse cx="188" cy="234" rx="2.4" ry="2.4" fill="#000000" stroke="none" stroke-width="1" />
+      <ellipse cx="207" cy="208" rx="2.4" ry="2.4" fill="#000000" stroke="none" stroke-width="1" />
+      <ellipse cx="232" cy="213" rx="2.4" ry="2.4" fill="#000000" stroke="none" stroke-width="1" />
+      <ellipse cx="245" cy="236" rx="2.4" ry="2.4" fill="#000000" stroke="none" stroke-width="1" />
+      <ellipse cx="229" cy="263" rx="2.4" ry="2.4" fill="#000000" stroke="none" stroke-width="1" />
+      <ellipse cx="199" cy="260" rx="2.4" ry="2.4" fill="#000000" stroke="none" stroke-width="1" />
+      <ellipse cx="202" cy="226" rx="2.4" ry="2.4" fill="#000000" stroke="none" stroke-width="1" />
+      <ellipse cx="227" cy="248" rx="2.4" ry="2.4" fill="#000000" stroke="none" stroke-width="1" />
+      <path d="M288 247 A18.5 18.5 0 1 1 288 222 L302 235" fill="none" stroke="#ed4b2b" stroke-width="5.3" />
+      <ellipse cx="293" cy="242.5" rx="2.7" ry="2.7" fill="#ed4b2b" stroke="none" stroke-width="1" />
+      <path d="M311 225 L342 207.5 365 220.7 357 226 342 217 319 231 Z" fill="#f8bf3c" stroke="none" stroke-width="1" />
+      <path d="M311 225 L319 230 319 239 311 234 Z" fill="#e55b2d" stroke="none" stroke-width="1" />
+      <path d="M319 230 L342 216.5 342 226 334 231 334 237 341 233 349.5 238 342 243 334 239 334 265 326 260 326 235 319 239 Z" fill="#ed8e24" stroke="none" stroke-width="1" />
+      <path d="M326 234 L334 229.5 V265 L326 260 Z" fill="#e55b2d" stroke="none" stroke-width="1" />
+      <path d="M342 216.5 L357 225 357 234 342 225 Z" fill="#e55b2d" stroke="none" stroke-width="1" />
+      <path d="M357 225 L365 220.7 365 230 357 234 Z" fill="#ed8e24" stroke="none" stroke-width="1" />
+      <path d="M334 231 L342 226 342 234 334 239 Z" fill="#ed8e24" stroke="none" stroke-width="1" />
+      <path d="M334 239 L342 244 342 252 334 247 Z" fill="#e55b2d" stroke="none" stroke-width="1" />
+      <path d="M342 244 L349.5 238 349.5 247 342 252 Z" fill="#f8bf3c" stroke="none" stroke-width="1" />
+      <path d="M334 247 L342 252 342 260 334 265 Z" fill="#ed8e24" stroke="none" stroke-width="1" />
+    </g>
+    <g id="model-network">
+      <path d="M155 304.5 L183.6 304.5" fill="none" stroke="#808080" stroke-width="0.85" />
+      <path d="M155 304.5 L183.6 324.5" fill="none" stroke="#808080" stroke-width="0.85" />
+      <path d="M155 304.5 L183.6 344.5" fill="none" stroke="#808080" stroke-width="0.85" />
+      <path d="M155 304.5 L183.6 364.5" fill="none" stroke="#808080" stroke-width="0.85" />
+      <path d="M155 336 L183.6 304.5" fill="none" stroke="#808080" stroke-width="0.85" />
+      <path d="M155 336 L183.6 324.5" fill="none" stroke="#808080" stroke-width="0.85" />
+      <path d="M155 336 L183.6 344.5" fill="none" stroke="#808080" stroke-width="0.85" />
+      <path d="M155 336 L183.6 364.5" fill="none" stroke="#808080" stroke-width="0.85" />
+      <path d="M155 364.5 L183.6 304.5" fill="none" stroke="#808080" stroke-width="0.85" />
+      <path d="M155 364.5 L183.6 324.5" fill="none" stroke="#808080" stroke-width="0.85" />
+      <path d="M155 364.5 L183.6 344.5" fill="none" stroke="#808080" stroke-width="0.85" />
+      <path d="M155 364.5 L183.6 364.5" fill="none" stroke="#808080" stroke-width="0.85" />
+      <path d="M183.6 304.5 L212 336" fill="none" stroke="#808080" stroke-width="0.85" />
+      <path d="M183.6 324.5 L212 336" fill="none" stroke="#808080" stroke-width="0.85" />
+      <path d="M183.6 344.5 L212 336" fill="none" stroke="#808080" stroke-width="0.85" />
+      <path d="M183.6 364.5 L212 336" fill="none" stroke="#808080" stroke-width="0.85" />
+      <ellipse cx="155" cy="304.5" rx="7.3" ry="7.3" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+      <ellipse cx="155" cy="336" rx="7.3" ry="7.3" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+      <ellipse cx="155" cy="364.5" rx="7.3" ry="7.3" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+      <ellipse cx="183.6" cy="304.5" rx="7.3" ry="7.3" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+      <ellipse cx="183.6" cy="324.5" rx="7.3" ry="7.3" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+      <ellipse cx="183.6" cy="344.5" rx="7.3" ry="7.3" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+      <ellipse cx="183.6" cy="364.5" rx="7.3" ry="7.3" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+      <ellipse cx="212" cy="336" rx="7.3" ry="7.3" fill="#ffffff" stroke="#000000" stroke-width="1.6" />
+    </g>
+    <g id="parameter-store">
+      <path d="M289.4 304.3 V362 C289.4 372 339.5 372 339.5 362 V304.3 Z" fill="#ffffff" stroke="#36393d" stroke-width="1" />
+      <path d="M289.4 319 c0 10.7 50.1 10.7 50.1 0" fill="none" stroke="#36393d" stroke-width="1" />
+      <path d="M289.4 334 c0 10.7 50.1 10.7 50.1 0" fill="none" stroke="#36393d" stroke-width="1" />
+      <path d="M289.4 349 c0 10.7 50.1 10.7 50.1 0" fill="none" stroke="#36393d" stroke-width="1" />
+      <ellipse cx="314.4" cy="304.3" rx="25" ry="7.8" fill="#ffffff" stroke="#36393d" stroke-width="1" />
+      <ellipse cx="339" cy="352.5" rx="16.8" ry="16.8" fill="#ffffff" stroke="#36393d" stroke-width="1" />
+      <path d="M339 339.5 V365 M327 352.5 L339 365 L351 352.5" fill="none" stroke="#36393d" stroke-width="1" />
+    </g>
+    <g id="host-stage-1-1">
+      <rect x="116.5" y="391.6" width="121.8" height="57.2" rx="0" fill="#dae8fc" stroke="#36393d" stroke-width="1" />
+      <text x="175.8" y="412.85" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Model</text>
+      <text x="175.8" y="435.85" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Configuration</text>
+      <g transform="translate(177.4 448.8) rotate(90.0)">
+        <path d="M0 0 L20.05000000000001 0" fill="none" stroke="#000000" stroke-width="1.5" />
+        <path d="M26.80000000000001 0 l-15 -8 l4.050000000000001 8 l-4.050000000000001 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g id="host-stage-1-2">
+      <rect x="251.8" y="391.6" width="121.8" height="57.2" rx="0" fill="#dae8fc" stroke="#36393d" stroke-width="1" />
+      <text x="311.1" y="408.85" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Model</text>
+      <text x="311.1" y="435.85" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Parameters</text>
+      <g transform="translate(312.7 448.8) rotate(90.0)">
+        <path d="M0 0 L20.05000000000001 0" fill="none" stroke="#000000" stroke-width="1.5" />
+        <path d="M26.80000000000001 0 l-15 -8 l4.050000000000001 8 l-4.050000000000001 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g id="host-stage-2-1">
+      <rect x="116.5" y="475.5" width="121.8" height="57.2" rx="0" fill="#dae8fc" stroke="#36393d" stroke-width="1" />
+      <text x="175.8" y="493.35" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Graph-level</text>
+      <text x="175.8" y="520.85" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">IR</text>
+      <g transform="translate(177.4 532.7) rotate(90.0)">
+        <path d="M0 0 L20.049999999999955 0" fill="none" stroke="#000000" stroke-width="1.5" />
+        <path d="M26.799999999999955 0 l-15 -8 l4.050000000000001 8 l-4.050000000000001 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g id="host-stage-2-2">
+      <rect x="251.8" y="475.5" width="121.8" height="57.2" rx="0" fill="#dae8fc" stroke="#36393d" stroke-width="1" />
+      <text x="311.1" y="493.35" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Mix-precision</text>
+      <text x="311.1" y="520.85" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Quantization</text>
+      <g transform="translate(312.7 532.7) rotate(90.0)">
+        <path d="M0 0 L20.049999999999955 0" fill="none" stroke="#000000" stroke-width="1.5" />
+        <path d="M26.799999999999955 0 l-15 -8 l4.050000000000001 8 l-4.050000000000001 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g id="host-stage-3-1">
+      <rect x="116.5" y="559.4000000000001" width="121.8" height="57.2" rx="0" fill="#dae8fc" stroke="#36393d" stroke-width="1" />
+      <text x="175.8" y="574.85" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Layer</text>
+      <text x="175.8" y="601.85" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Grouping</text>
+      <g transform="translate(177.4 616.6000000000001) rotate(90.0)">
+        <path d="M0 0 L20.049999999999955 0" fill="none" stroke="#000000" stroke-width="1.5" />
+        <path d="M26.799999999999955 0 l-15 -8 l4.050000000000001 8 l-4.050000000000001 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g id="host-stage-3-2">
+      <rect x="251.8" y="559.4000000000001" width="121.8" height="57.2" rx="0" fill="#dae8fc" stroke="#36393d" stroke-width="1" />
+      <text x="311.1" y="578.85" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Matrix</text>
+      <text x="311.1" y="605.35" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Slicing</text>
+      <g transform="translate(312.7 616.6000000000001) rotate(90.0)">
+        <path d="M0 0 L20.049999999999955 0" fill="none" stroke="#000000" stroke-width="1.5" />
+        <path d="M26.799999999999955 0 l-15 -8 l4.050000000000001 8 l-4.050000000000001 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g id="host-stage-4-1">
+      <rect x="116.5" y="643.3000000000001" width="121.8" height="57.2" rx="0" fill="#dae8fc" stroke="#36393d" stroke-width="1" />
+      <text x="175.8" y="662.85" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Operator</text>
+      <text x="175.8" y="689.85" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Fusion</text>
+      <g transform="translate(177.4 700.5000000000001) rotate(90.0)">
+        <path d="M0 0 L20.049999999999955 0" fill="none" stroke="#000000" stroke-width="1.5" />
+        <path d="M26.799999999999955 0 l-15 -8 l4.050000000000001 8 l-4.050000000000001 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g id="host-stage-4-2">
+      <rect x="251.8" y="643.3000000000001" width="121.8" height="57.2" rx="0" fill="#dae8fc" stroke="#36393d" stroke-width="1" />
+      <text x="311.1" y="659.45" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Memory</text>
+      <text x="311.1" y="686.85" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Allocation</text>
+      <g transform="translate(312.7 700.5000000000001) rotate(90.0)">
+        <path d="M0 0 L20.049999999999955 0" fill="none" stroke="#000000" stroke-width="1.5" />
+        <path d="M26.799999999999955 0 l-15 -8 l4.050000000000001 8 l-4.050000000000001 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g id="host-stage-5-1">
+      <rect x="116.5" y="727.2" width="121.8" height="57.2" rx="0" fill="#dae8fc" stroke="#36393d" stroke-width="1" />
+      <text x="175.8" y="747.85" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Instruction</text>
+      <text x="175.8" y="774.85" font-family="Nimbus Roman" font-size="20.25" text-anchor="middle">Generation</text>
+    </g>
+    <g id="instruction-stream">
+      <path d="M273.2 717.7 h74 l27 27 v34 h-101 z" fill="#ffffff" stroke="#000000" stroke-width="2.6" />
+      <path d="M347.2 717.7 v27 h27" fill="none" stroke="#000000" stroke-width="2.6" />
+      <path d="M262 725.4 h74 l27 27 v34 h-101 z" fill="#ffffff" stroke="#000000" stroke-width="2.6" />
+      <path d="M336 725.4 v27 h27" fill="none" stroke="#000000" stroke-width="2.6" />
+      <text x="300.8" y="751" font-family="Liberation Sans" font-size="20" text-anchor="middle">01010</text>
+      <text x="297.6" y="775" font-family="Liberation Sans" font-size="20" text-anchor="middle">10101</text>
+      <g transform="translate(312.7 701) rotate(90.0)">
+        <path d="M0 0 L18.2 0" fill="none" stroke="#000000" stroke-width="1.5" />
+        <path d="M24.5 0 l-14 -8 l3.7800000000000002 8 l-3.7800000000000002 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+      </g>
+    </g>
+    <g transform="translate(239 761.3) rotate(0.0)">
+      <path d="M0 0 L16.7 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M23.0 0 l-14 -8 l3.7800000000000002 8 l-3.7800000000000002 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <text x="436" y="239.7" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">CPU</text>
+    <text x="436" y="290.6" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">Host</text>
+  </g>
+  <g id="host-memory-interfaces">
+    <rect x="388.2" y="366.8" width="135.4" height="67.7" rx="0" fill="#eeeeee" stroke="#808080" stroke-width="1.55" />
+    <rect x="395.0" y="373.6" width="135.4" height="67.7" rx="0" fill="#eeeeee" stroke="#808080" stroke-width="1.55" />
+    <rect x="401.8" y="380.40000000000003" width="135.4" height="67.7" rx="0" fill="#eeeeee" stroke="#36393d" stroke-width="1.55" />
+    <text x="466.79999999999995" y="425.90000000000003" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">DDR</text>
+    <rect x="391.6" y="499.0" width="135.4" height="67.7" rx="0" fill="#ffcc99" stroke="#808080" stroke-width="1.55" />
+    <rect x="398.40000000000003" y="505.8" width="135.4" height="67.7" rx="0" fill="#ffcc99" stroke="#808080" stroke-width="1.55" />
+    <rect x="405.20000000000005" y="512.6" width="135.4" height="67.7" rx="0" fill="#ffcc99" stroke="#36393d" stroke-width="1.55" />
+    <text x="470.20000000000005" y="558.1" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">MIG</text>
+    <g transform="translate(467.6 448) rotate(90.0)">
+      <path d="M51.0 0 L40.0 6.5 V3 H11 L11 3 L11 6.5 L0 0 L11 -6.5 L11 -3 H40.0 V-6.5 Z" fill="#ffffff" stroke="#36393d" stroke-width="1" />
+    </g>
+    <g transform="translate(366 770) rotate(0.0)">
+      <path d="M42.0 0 L31.0 6.5 V3 H11 L11 3 L11 6.5 L0 0 L11 -6.5 L11 -3 H31.0 V-6.5 Z" fill="#ffffff" stroke="#36393d" stroke-width="1" />
+    </g>
+    <g transform="translate(541 549.6) rotate(0.0)">
+      <path d="M40.0 0 L29.0 6.5 V3 H11 L11 3 L11 6.5 L0 0 L11 -6.5 L11 -3 H29.0 V-6.5 Z" fill="#ffffff" stroke="#36393d" stroke-width="1" />
+    </g>
+    <g transform="translate(544 760) rotate(0.0)">
+      <path d="M40.0 0 L29.0 6.5 V3 H11 L11 3 L11 6.5 L0 0 L11 -6.5 L11 -3 H29.0 V-6.5 Z" fill="#ffffff" stroke="#36393d" stroke-width="1" />
+    </g>
+    <rect x="408.4" y="725.8" width="135.7" height="67.7" rx="0" fill="#ffcc99" stroke="#36393d" stroke-width="1.5" />
+    <text x="473" y="771.5" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">PCIe</text>
+    <g transform="translate(560.7 137.3) rotate(90.0)">
+      <path d="M614.7 0 L602.2 6.7 V3.3 H12.5 L12.5 3.3 L12.5 6.7 L0 0 L12.5 -6.7 L12.5 -3.3 H602.2 V-6.7 Z" fill="#ffffff" stroke="#36393d" stroke-width="1" />
+    </g>
+    <g transform="translate(566.5 167.2) rotate(0.0)">
+      <path d="M186.0 0 L173.5 6.7 V3.3 H12.5 L12.5 3.3 L12.5 6.7 L0 0 L12.5 -6.7 L12.5 -3.3 H173.5 V-6.7 Z" fill="#ffffff" stroke="#36393d" stroke-width="1" />
+    </g>
+    <text x="642" y="155" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">PCIe</text>
+    <text x="525.2" y="238.8" font-family="Nimbus Roman" font-size="40" text-anchor="middle" transform="rotate(90 525.2 238.8)">PCIe</text>
+    <rect x="584.6" y="199.7" width="67.7" height="610.6" rx="0" fill="#ffcc99" stroke="#36393d" stroke-width="3.4" />
+    <text x="602.7" y="502.1" font-family="Liberation Sans" font-size="40.65" text-anchor="middle" transform="rotate(90 602.7 502.1)">AXI-based Interconnect</text>
+  </g>
+  <g id="high-frequency-dma">
+    <rect x="752.6" y="133.2" width="847.9" height="67.8" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.4" />
+    <text x="1175.5" y="179" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">HBM</text>
+    <rect x="766.2" y="214.4" width="233.1" height="47.6" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.4" />
+    <text x="881.55" y="250.1" font-family="Nimbus Roman" font-size="33.4" text-anchor="middle">DMA Write</text>
+    <rect x="1309.8" y="214.4" width="263.5" height="47.6" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.4" />
+    <text x="1440.35" y="250.1" font-family="Nimbus Roman" font-size="33.4" text-anchor="middle">DMA Read</text>
+    <text x="1163.6" y="287" font-family="Nimbus Roman" font-size="34" text-anchor="middle">High frequency domain</text>
+    <text x="1275" y="361.6" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">Chunk</text>
+    <text x="1274.5" y="412.6" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">FIFO</text>
+    <text x="1627.2" y="345" font-family="Nimbus Roman" font-size="34" text-anchor="middle">Low</text>
+    <text x="1627.2" y="392.5" font-family="Nimbus Roman" font-size="34" text-anchor="middle">frequency</text>
+    <text x="1627.2" y="442.5" font-family="Nimbus Roman" font-size="34" text-anchor="middle">domain</text>
+  </g>
+  <g id="write-fifo-1">
+    <path d="M798.2 391.5 V289 h27 v102.5" fill="none" stroke="#000000" stroke-width="1.7" />
+    <path d="M798.7 316.1 L824.7 316.1" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M798.7 343.2 L824.7 343.2" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M798.7 370.3 L824.7 370.3" fill="none" stroke="#000000" stroke-width="0.95" />
+    <g transform="translate(811.7 289) rotate(-90.0)">
+      <path d="M0 0 L19.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M26.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(811.7 410) rotate(-90.0)">
+      <path d="M0 0 L20.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M27.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+  </g>
+  <g id="write-fifo-2">
+    <path d="M845.5 391.5 V289 h27 v102.5" fill="none" stroke="#000000" stroke-width="1.7" />
+    <path d="M846.0 316.1 L872.0 316.1" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M846.0 343.2 L872.0 343.2" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M846.0 370.3 L872.0 370.3" fill="none" stroke="#000000" stroke-width="0.95" />
+    <g transform="translate(859.0 289) rotate(-90.0)">
+      <path d="M0 0 L19.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M26.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(859.0 410) rotate(-90.0)">
+      <path d="M0 0 L20.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M27.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+  </g>
+  <g id="write-fifo-3">
+    <path d="M892.8000000000001 391.5 V289 h27 v102.5" fill="none" stroke="#000000" stroke-width="1.7" />
+    <path d="M893.3000000000001 316.1 L919.3000000000001 316.1" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M893.3000000000001 343.2 L919.3000000000001 343.2" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M893.3000000000001 370.3 L919.3000000000001 370.3" fill="none" stroke="#000000" stroke-width="0.95" />
+    <g transform="translate(906.3000000000001 289) rotate(-90.0)">
+      <path d="M0 0 L19.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M26.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(906.3000000000001 410) rotate(-90.0)">
+      <path d="M0 0 L20.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M27.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+  </g>
+  <g id="write-fifo-4">
+    <path d="M940.1 391.5 V289 h27 v102.5" fill="none" stroke="#000000" stroke-width="1.7" />
+    <path d="M940.6 316.1 L966.6 316.1" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M940.6 343.2 L966.6 343.2" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M940.6 370.3 L966.6 370.3" fill="none" stroke="#000000" stroke-width="0.95" />
+    <g transform="translate(953.6 289) rotate(-90.0)">
+      <path d="M0 0 L19.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M26.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(953.6 410) rotate(-90.0)">
+      <path d="M0 0 L20.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M27.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+  </g>
+  <g id="read-fifo-1">
+    <path d="M1350.1 291.5 V394 h27 v-102.5" fill="none" stroke="#000000" stroke-width="1.7" />
+    <path d="M1350.6 368.5 L1376.6 368.5" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M1350.6 341.40000000000003 L1376.6 341.40000000000003" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M1350.6 314.3 L1376.6 314.3" fill="none" stroke="#000000" stroke-width="0.95" />
+    <g transform="translate(1363.6 265) rotate(90.0)">
+      <path d="M0 0 L20.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M27.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(1363.6 394) rotate(90.0)">
+      <path d="M0 0 L70.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M77.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+  </g>
+  <g id="read-fifo-2">
+    <path d="M1397.3999999999999 291.5 V394 h27 v-102.5" fill="none" stroke="#000000" stroke-width="1.7" />
+    <path d="M1397.8999999999999 368.5 L1423.8999999999999 368.5" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M1397.8999999999999 341.40000000000003 L1423.8999999999999 341.40000000000003" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M1397.8999999999999 314.3 L1423.8999999999999 314.3" fill="none" stroke="#000000" stroke-width="0.95" />
+    <g transform="translate(1410.8999999999999 265) rotate(90.0)">
+      <path d="M0 0 L20.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M27.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(1410.8999999999999 394) rotate(90.0)">
+      <path d="M0 0 L70.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M77.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+  </g>
+  <g id="read-fifo-3">
+    <path d="M1444.6999999999998 291.5 V394 h27 v-102.5" fill="none" stroke="#000000" stroke-width="1.7" />
+    <path d="M1445.1999999999998 368.5 L1471.1999999999998 368.5" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M1445.1999999999998 341.40000000000003 L1471.1999999999998 341.40000000000003" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M1445.1999999999998 314.3 L1471.1999999999998 314.3" fill="none" stroke="#000000" stroke-width="0.95" />
+    <g transform="translate(1458.1999999999998 265) rotate(90.0)">
+      <path d="M0 0 L20.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M27.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(1458.1999999999998 394) rotate(90.0)">
+      <path d="M0 0 L70.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M77.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+  </g>
+  <g id="read-fifo-4">
+    <path d="M1492.0 291.5 V394 h27 v-102.5" fill="none" stroke="#000000" stroke-width="1.7" />
+    <path d="M1492.5 368.5 L1518.5 368.5" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M1492.5 341.40000000000003 L1518.5 341.40000000000003" fill="none" stroke="#000000" stroke-width="0.95" />
+    <path d="M1492.5 314.3 L1518.5 314.3" fill="none" stroke="#000000" stroke-width="0.95" />
+    <g transform="translate(1505.5 265) rotate(90.0)">
+      <path d="M0 0 L20.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M27.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(1505.5 394) rotate(90.0)">
+      <path d="M0 0 L70.25 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M77.0 0 l-15 -7.9 l4.050000000000001 7.9 l-4.050000000000001 7.9 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+  </g>
+  <g id="low-frequency-datapath">
+    <g transform="translate(652.4 412.5) rotate(0.0)">
+      <path d="M52.60000000000002 0 L40.10000000000002 17 V8 H0 L0 8 L0 -8 H40.10000000000002 V-17 Z" fill="#ffffff" stroke="#36393d" stroke-width="1" />
+    </g>
+    <g transform="translate(701.7 534.4) rotate(180.0)">
+      <path d="M49.200000000000045 0 L36.700000000000045 17 V8 H0 L0 8 L0 -8 H36.700000000000045 V-17 Z" fill="#ffffff" stroke="#36393d" stroke-width="1" />
+    </g>
+    <g transform="translate(652.4 637.6) rotate(0.0)">
+      <path d="M52.60000000000002 0 L40.10000000000002 17 V8 H0 L0 8 L0 -8 H40.10000000000002 V-17 Z" fill="#ffffff" stroke="#36393d" stroke-width="1" />
+    </g>
+    <g transform="translate(652.4 759.4) rotate(0.0)">
+      <path d="M52.60000000000002 0 L40.10000000000002 17 V8 H0 L0 8 L0 -8 H40.10000000000002 V-17 Z" fill="#ffffff" stroke="#36393d" stroke-width="1" />
+    </g>
+    <g transform="translate(1226 526) rotate(180.0)">
+      <path d="M33.59999999999991 0 L21.09999999999991 17 V8 H0 L0 8 L0 -8 H21.09999999999991 V-17 Z" fill="#ffffff" stroke="#36393d" stroke-width="1" />
+    </g>
+    <g transform="translate(1350.2 527.6) rotate(180.0)">
+      <path d="M45.90000000000009 0 L33.40000000000009 17 V8 H0 L0 8 L0 -8 H33.40000000000009 V-17 Z" fill="#ffffff" stroke="#36393d" stroke-width="1" />
+    </g>
+    <g transform="translate(872.6 482) rotate(-90.0)">
+      <path d="M0 0 L23.7 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M30.0 0 l-14 -8 l3.7800000000000002 8 l-3.7800000000000002 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(766.4 600) rotate(-90.0)">
+      <path d="M0 0 L19.7 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M26.0 0 l-14 -8 l3.7800000000000002 8 l-3.7800000000000002 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(887.6 600) rotate(-90.0)">
+      <path d="M0 0 L21.7 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M28.0 0 l-14 -8 l3.7800000000000002 8 l-3.7800000000000002 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(742.5 704) rotate(-90.0)">
+      <path d="M0 0 L22.7 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M29.0 0 l-14 -8 l3.7800000000000002 8 l-3.7800000000000002 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(956 534.4) rotate(0.0)">
+      <path d="M0 0 L26.499999999999954 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M32.799999999999955 0 l-14 -8 l3.7800000000000002 8 l-3.7800000000000002 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(989.4 642.7) rotate(180.0)">
+      <path d="M0 0 L27.099999999999977 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M33.39999999999998 0 l-14 -8 l3.7800000000000002 8 l-3.7800000000000002 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(1192.4 641) rotate(0.0)">
+      <path d="M0 0 L23.79999999999991 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M30.09999999999991 0 l-14 -8 l3.7800000000000002 8 l-3.7800000000000002 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(1259.5 678) rotate(90.0)">
+      <path d="M0 0 L17.7 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M24.0 0 l-14 -8 l3.7800000000000002 8 l-3.7800000000000002 8 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <path d="M766.4 703 L766.4 676" fill="none" stroke="#000000" stroke-width="1.5" />
+    <g transform="translate(887.6 702) rotate(-90.0)">
+      <path d="M0 0 L20.6 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M26.0 0 l-12 -4.3 l3.24 4.3 l-3.24 4.3 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <g transform="translate(887.6 677) rotate(90.0)">
+      <path d="M0 0 L19.6 0" fill="none" stroke="#000000" stroke-width="1.5" />
+      <path d="M25.0 0 l-12 -4.3 l3.24 4.3 l-3.24 4.3 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </g>
+    <path d="M1439.3 705 V605 H1425.7 L1447.7 581.5 L1469.7 605 H1456.2 V705 Z" fill="#ffffff" stroke="#000000" stroke-width="1.7" />
+    <path d="M1545 520.2 H1606 Q1624 520.2 1624 539 V635.6 H1634 L1615.5 655.7 L1597 635.6 H1607 V540 Q1607 537.6 1604 537.6 H1545 Z" fill="#ffffff" stroke="#000000" stroke-width="1.7" />
+    <path d="M1589.9 753.2 H1570.6 V738.5 L1548.6 759.5 L1570.6 780.5 V765.8 H1589.9 Z" fill="#ffffff" stroke="#000000" stroke-width="1.7" />
+    <g id="instruction">
+      <rect x="705.1" y="375.4" width="74.4" height="74.6" rx="0" fill="#d5e8d4" stroke="#000000" stroke-width="3.4" />
+      <text x="740.6500000000001" y="425.9" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">inst</text>
+    </g>
+    <g id="npe">
+      <rect x="701.8" y="482" width="253.6" height="91.4" rx="0" fill="#9ecbe1" stroke="#000000" stroke-width="3.4" />
+      <text x="826.9499999999999" y="517.1" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">Tile-based</text>
+      <text x="826.9499999999999" y="568.1" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">NPE</text>
+    </g>
+    <g id="input-feature-map">
+      <rect x="705.1" y="600.5" width="74.4" height="74.4" rx="0" fill="#d5e8d4" stroke="#000000" stroke-width="3.4" />
+      <text x="740.6500000000001" y="649.4" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">ifm</text>
+    </g>
+    <g id="partial-sum">
+      <rect x="820.1" y="600.5" width="135.3" height="74.4" rx="0" fill="#d5e8d4" stroke="#000000" stroke-width="3.4" />
+      <text x="886.1" y="649.4" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">psum</text>
+    </g>
+    <g id="pe-array">
+      <rect x="989.4" y="339.7" width="202.9" height="338.5" rx="0" fill="#fff2cc" stroke="#000000" stroke-width="3.4" />
+      <text x="1089.1999999999998" y="473.4" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">Mixed-</text>
+      <text x="1089.1999999999998" y="520.9" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">Precision</text>
+      <text x="1089.1999999999998" y="571.9" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">PE Array</text>
+    </g>
+    <g id="kernel">
+      <rect x="1229.6" y="488.7" width="74.4" height="74.5" rx="0" fill="#d5e8d4" stroke="#000000" stroke-width="3.4" />
+      <text x="1265.1499999999999" y="537.6999999999999" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">ker</text>
+    </g>
+    <g id="bm">
+      <rect x="1229.6" y="604" width="74.4" height="74.3" rx="0" fill="#d5e8d4" stroke="#000000" stroke-width="3.4" />
+      <text x="1265.1499999999999" y="652.9" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">bm</text>
+    </g>
+    <g id="hbm-buffer">
+      <rect x="1350.3" y="471.8" width="194.9" height="108.3" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.4" />
+      <text x="1447.75" y="513.9" font-family="Nimbus Roman" font-size="33.9" text-anchor="middle">HBM/</text>
+      <text x="1447.75" y="564.9" font-family="Nimbus Roman" font-size="33.9" text-anchor="middle">HBM+BUF</text>
+    </g>
+    <g id="global-buffer">
+      <rect x="705.1" y="703.7" width="622.5" height="94.8" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.4" />
+      <text x="1014.7" y="764.5" font-family="Nimbus Roman" font-size="40.6" text-anchor="middle">Global Buffer</text>
+    </g>
+    <path d="M786.5 410.9 H979.3 L945.4 449.8 H820.4 Z" fill="#ffffff" stroke="#000000" stroke-width="3.4" />
+    <text x="876" y="439.8" font-family="Nimbus Roman" font-size="34" text-anchor="middle">DEMUX</text>
+    <g id="kv-inversion-buffer">
+      <rect x="1365.1000000000001" y="719.0" width="185.9" height="79.6" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.4" />
+      <rect x="1354.9" y="712.1999999999999" width="185.9" height="79.6" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.4" />
+      <rect x="1344.7" y="705.4" width="185.9" height="79.6" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.4" />
+      <text x="1435.5" y="734" font-family="Nimbus Roman" font-size="34" text-anchor="middle">KV INV</text>
+      <text x="1435.5" y="785" font-family="Nimbus Roman" font-size="34" text-anchor="middle">BUF</text>
+    </g>
+    <rect x="1589.8" y="666.5" width="50.8" height="135.4" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.4" />
+    <path d="M1601.6 678.3 V722.1 L1628.7 749.5 V793.3" fill="none" stroke="#000000" stroke-width="3.4" />
+    <path d="M1628.7 678.3 V722.1 L1601.6 749.5 V793.3" fill="none" stroke="#000000" stroke-width="3.4" />
+    <text x="1651.6" y="750.3" font-family="Nimbus Roman" font-size="40" text-anchor="middle" transform="rotate(90 1651.6 750.3)">XBar</text>
+  </g>
+</svg>

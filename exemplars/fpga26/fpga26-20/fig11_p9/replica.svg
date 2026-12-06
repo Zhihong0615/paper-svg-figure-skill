@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1041" height="275" viewBox="0 0 1041 275" font-family="Liberation Serif">
+  <title>TeLLMe LLM inference latency breakdown (length = 128)</title>
+  <rect width="1041" height="275" fill="#FFFFFF" />
+  <g id="grid">
+    <line x1="95.18" x2="95.18" y1="20" y2="189.85" stroke="#D8D9D8" stroke-width="1.46" />
+    <line x1="185.866" x2="185.866" y1="20" y2="189.85" stroke="#D8D9D8" stroke-width="1.46" />
+    <line x1="276.552" x2="276.552" y1="20" y2="189.85" stroke="#D8D9D8" stroke-width="1.46" />
+    <line x1="367.238" x2="367.238" y1="20" y2="189.85" stroke="#D8D9D8" stroke-width="1.46" />
+    <line x1="457.92400000000004" x2="457.92400000000004" y1="20" y2="189.85" stroke="#D8D9D8" stroke-width="1.46" />
+    <line x1="548.61" x2="548.61" y1="20" y2="189.85" stroke="#D8D9D8" stroke-width="1.46" />
+    <line x1="639.296" x2="639.296" y1="20" y2="189.85" stroke="#D8D9D8" stroke-width="1.46" />
+    <line x1="729.982" x2="729.982" y1="20" y2="189.85" stroke="#D8D9D8" stroke-width="1.46" />
+    <line x1="820.6680000000001" x2="820.6680000000001" y1="20" y2="189.85" stroke="#D8D9D8" stroke-width="1.46" />
+    <line x1="911.354" x2="911.354" y1="20" y2="189.85" stroke="#D8D9D8" stroke-width="1.46" />
+    <line x1="1002.04" x2="1002.04" y1="20" y2="189.85" stroke="#D8D9D8" stroke-width="1.46" />
+  </g>
+  <g id="axis-labels">
+    <text x="95.18" y="214.7" font-size="16.7" text-anchor="middle" font-weight="normal" fill="#000000">0%</text>
+    <text x="185.866" y="214.7" font-size="16.7" text-anchor="middle" font-weight="normal" fill="#000000">10%</text>
+    <text x="276.552" y="214.7" font-size="16.7" text-anchor="middle" font-weight="normal" fill="#000000">20%</text>
+    <text x="367.238" y="214.7" font-size="16.7" text-anchor="middle" font-weight="normal" fill="#000000">30%</text>
+    <text x="457.92400000000004" y="214.7" font-size="16.7" text-anchor="middle" font-weight="normal" fill="#000000">40%</text>
+    <text x="548.61" y="214.7" font-size="16.7" text-anchor="middle" font-weight="normal" fill="#000000">50%</text>
+    <text x="639.296" y="214.7" font-size="16.7" text-anchor="middle" font-weight="normal" fill="#000000">60%</text>
+    <text x="729.982" y="214.7" font-size="16.7" text-anchor="middle" font-weight="normal" fill="#000000">70%</text>
+    <text x="820.6680000000001" y="214.7" font-size="16.7" text-anchor="middle" font-weight="normal" fill="#000000">80%</text>
+    <text x="911.354" y="214.7" font-size="16.7" text-anchor="middle" font-weight="normal" fill="#000000">90%</text>
+    <text x="1002.04" y="214.7" font-size="16.7" text-anchor="middle" font-weight="normal" fill="#000000">100%</text>
+  </g>
+  <g id="prefill">
+    <g id="prefill-segments">
+      <rect x="95.18" y="35.33" width="163.2348" height="36.46" fill="#5B9BD4" />
+      <rect x="258.4148" y="35.33" width="634.8020000000001" height="36.46" fill="#EC7C30" />
+      <rect x="893.2168000000001" y="35.33" width="81.61739999999986" height="36.46" fill="#A4A4A4" />
+      <rect x="974.8342" y="35.33" width="27.205799999999954" height="36.46" fill="#FFC000" />
+    </g>
+    <g id="prefill-labels">
+      <text x="85.3" y="59.05" font-size="22.1" text-anchor="end" font-weight="normal" fill="#000000">Prefill</text>
+      <text x="176.2974" y="62.15" font-size="22.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF">18%</text>
+      <text x="575.3158000000001" y="62.15" font-size="22.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF">70%</text>
+      <text x="933.5255" y="62.15" font-size="22.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF">9%</text>
+      <text x="987.9371000000001" y="62.15" font-size="22.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF">3%</text>
+    </g>
+  </g>
+  <g id="decode">
+    <g id="decode-segments">
+      <rect x="95.18" y="126.26" width="281.1266" height="36.46" fill="#5B9BD4" />
+      <rect x="376.3066" y="126.26" width="81.61740000000003" height="36.46" fill="#EC7C30" />
+      <rect x="457.92400000000004" y="126.26" width="9.068600000000004" height="36.46" fill="#A4A4A4" />
+      <rect x="466.99260000000004" y="126.26" width="535.0473999999999" height="36.46" fill="#FFC000" />
+    </g>
+    <g id="decode-labels">
+      <text x="87.5" y="151.05" font-size="22.1" text-anchor="end" font-weight="normal" fill="#000000">Decode</text>
+      <text x="235.2433" y="152.25" font-size="22.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF">31%</text>
+      <text x="416.6153" y="152.25" font-size="22.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF">9%</text>
+      <text x="461.9583" y="152.25" font-size="22.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF">1%</text>
+      <text x="734.0163" y="152.25" font-size="22.5" text-anchor="middle" font-weight="bold" fill="#FFFFFF">59%</text>
+    </g>
+  </g>
+  <g id="legend">
+    <g id="key-attention">
+      <rect x="225.55" y="238.33" width="10.3" height="10.3" fill="#5B9BD4" />
+      <text x="240.20000000000002" y="250" font-size="20.6" text-anchor="start" font-weight="normal" fill="#000000">Attention</text>
+    </g>
+    <g id="key-linear">
+      <rect x="408.2" y="238.33" width="10.3" height="10.3" fill="#EC7C30" />
+      <text x="422.85" y="250" font-size="20.6" text-anchor="start" font-weight="normal" fill="#000000">Linear</text>
+    </g>
+    <g id="key-rmsnorm">
+      <rect x="566.85" y="238.33" width="10.3" height="10.3" fill="#A4A4A4" />
+      <text x="581.5" y="250" font-size="20.6" text-anchor="start" font-weight="normal" fill="#000000">RMSNorm</text>
+    </g>
+    <g id="key-weight-loading">
+      <rect x="763.05" y="238.33" width="10.3" height="10.3" fill="#FFC000" />
+      <text x="777.6999999999999" y="250" font-size="20.6" text-anchor="start" font-weight="normal" fill="#000000">Weight Loading</text>
+    </g>
+  </g>
+</svg>

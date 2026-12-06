@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1085" height="458" viewBox="0 0 1085 458">
+  <title>VGG11 layer-wise latency and input sparsity on CIFAR-10</title>
+  <rect width="1085" height="458" fill="#FFFFFF" />
+  <g id="vgg11-chart" font-family="DejaVu Sans" font-size="23.4775" fill="#000000">
+    <g id="axes-and-grid">
+      <line x1="81.955" y1="402.572" x2="87.435" y2="402.572" stroke="#000000" stroke-width="1.252" />
+      <text x="45.175" y="413.932">0.0</text>
+      <line x1="998.995" y1="402.572" x2="1004.475" y2="402.572" stroke="#000000" stroke-width="1.252" />
+      <text x="1009.955" y="414.072">0</text>
+      <line x1="87.435" y1="336.4162" x2="998.995" y2="336.4162" stroke="#B0B0B0" stroke-width="0.939" stroke-dasharray="3.475 1.503" opacity="0.62" />
+      <line x1="81.955" y1="336.4162" x2="87.435" y2="336.4162" stroke="#000000" stroke-width="1.252" />
+      <text x="46.74" y="347.7762">0.2</text>
+      <line x1="998.995" y1="338.0587" x2="1004.475" y2="338.0587" stroke="#000000" stroke-width="1.252" />
+      <text x="1009.955" y="349.5587">10</text>
+      <line x1="87.435" y1="270.2604" x2="998.995" y2="270.2604" stroke="#B0B0B0" stroke-width="0.939" stroke-dasharray="3.475 1.503" opacity="0.62" />
+      <line x1="81.955" y1="270.2604" x2="87.435" y2="270.2604" stroke="#000000" stroke-width="1.252" />
+      <text x="45.175" y="281.6204">0.4</text>
+      <line x1="998.995" y1="273.5454" x2="1004.475" y2="273.5454" stroke="#000000" stroke-width="1.252" />
+      <text x="1009.955" y="285.0454">20</text>
+      <line x1="87.435" y1="204.1046" x2="998.995" y2="204.1046" stroke="#B0B0B0" stroke-width="0.939" stroke-dasharray="3.475 1.503" opacity="0.62" />
+      <line x1="81.955" y1="204.1046" x2="87.435" y2="204.1046" stroke="#000000" stroke-width="1.252" />
+      <text x="45.175" y="215.4646">0.6</text>
+      <line x1="998.995" y1="209.0321" x2="1004.475" y2="209.0321" stroke="#000000" stroke-width="1.252" />
+      <text x="1009.955" y="220.5321">30</text>
+      <line x1="87.435" y1="137.9488" x2="998.995" y2="137.9488" stroke="#B0B0B0" stroke-width="0.939" stroke-dasharray="3.475 1.503" opacity="0.62" />
+      <line x1="81.955" y1="137.9488" x2="87.435" y2="137.9488" stroke="#000000" stroke-width="1.252" />
+      <text x="46.74" y="149.3088">0.8</text>
+      <line x1="998.995" y1="144.5188" x2="1004.475" y2="144.5188" stroke="#000000" stroke-width="1.252" />
+      <text x="1009.955" y="156.0188">40</text>
+      <line x1="87.435" y1="71.793" x2="998.995" y2="71.793" stroke="#B0B0B0" stroke-width="0.939" stroke-dasharray="3.475 1.503" opacity="0.62" />
+      <line x1="81.955" y1="71.793" x2="87.435" y2="71.793" stroke="#000000" stroke-width="1.252" />
+      <text x="45.175" y="83.153">1.0</text>
+      <line x1="998.995" y1="80.0055" x2="1004.475" y2="80.0055" stroke="#000000" stroke-width="1.252" />
+      <text x="1009.955" y="91.5055">50</text>
+      <line x1="87.435" y1="20.61" x2="87.435" y2="402.572" stroke="#000000" stroke-width="1.55" />
+      <line x1="998.995" y1="20.61" x2="998.995" y2="402.572" stroke="#000000" stroke-width="1.55" />
+      <line x1="87.435" y1="402.572" x2="998.995" y2="402.572" stroke="#000000" stroke-width="1.55" />
+      <text x="39.36" y="289.9" stroke="#000000" stroke-width="0.75" stroke-linejoin="round" transform="rotate(-90 39.36 289.9)">Latency (Cycles)</text>
+      <text x="1058.77" y="269.44" stroke="#000000" stroke-width="0.75" stroke-linejoin="round" transform="rotate(-90 1058.77 269.44)">Sparsity (%)</text>
+      <text x="26.39" y="47.22">×</text>
+      <text x="42.13" y="47.71">10</text>
+      <text x="72.18" y="38.4" font-size="16.435">6</text>
+    </g>
+    <g id="latency-bars">
+      <g id="latency-0">
+        <rect x="128.8687" y="385.0857" width="32.4603" height="17.4863" fill="#548ED4" stroke="#000000" stroke-width="0.939" />
+        <rect x="161.329" y="393.7739" width="32.4603" height="8.7981" fill="#F79546" stroke="#000000" stroke-width="0.939" />
+      </g>
+      <g id="latency-1">
+        <rect x="224.34" y="317.7232" width="32.4603" height="84.8488" fill="#548ED4" stroke="#000000" stroke-width="0.939" />
+        <rect x="256.8003" y="372.8045" width="32.4603" height="29.7675" fill="#F79546" stroke="#000000" stroke-width="0.939" />
+      </g>
+      <g id="latency-2">
+        <rect x="319.8113" y="332.1187" width="32.4603" height="70.4533" fill="#548ED4" stroke="#000000" stroke-width="0.939" />
+        <rect x="352.2716" y="385.4773" width="32.4603" height="17.0947" fill="#F79546" stroke="#000000" stroke-width="0.939" />
+      </g>
+      <g id="latency-3">
+        <rect x="415.2826" y="263.7824" width="32.4603" height="138.7896" fill="#548ED4" stroke="#000000" stroke-width="0.939" />
+        <rect x="447.7429" y="376.2076" width="32.4603" height="26.3644" fill="#F79546" stroke="#000000" stroke-width="0.939" />
+      </g>
+      <g id="latency-4">
+        <rect x="510.7539" y="179.5264" width="32.4603" height="223.0456" fill="#548ED4" stroke="#000000" stroke-width="0.939" />
+        <rect x="543.2142" y="382.1166" width="32.4603" height="20.4554" fill="#F79546" stroke="#000000" stroke-width="0.939" />
+      </g>
+      <g id="latency-5">
+        <rect x="606.2252" y="120.0814" width="32.4603" height="282.4906" fill="#548ED4" stroke="#000000" stroke-width="0.939" />
+        <rect x="638.6855" y="385.5038" width="32.4603" height="17.0682" fill="#F79546" stroke="#000000" stroke-width="0.939" />
+      </g>
+      <g id="latency-6">
+        <rect x="701.6965" y="191.2122" width="32.4603" height="211.3598" fill="#548ED4" stroke="#000000" stroke-width="0.939" />
+        <rect x="734.1568" y="394.4481" width="32.4603" height="8.1239" fill="#F79546" stroke="#000000" stroke-width="0.939" />
+      </g>
+      <g id="latency-7">
+        <rect x="797.1678" y="325.3444" width="32.4603" height="77.2276" fill="#548ED4" stroke="#000000" stroke-width="0.939" />
+        <rect x="829.6281" y="399.9099" width="32.4603" height="2.6621" fill="#F79546" stroke="#000000" stroke-width="0.939" />
+      </g>
+      <g id="latency-8">
+        <rect x="892.6391" y="264.3593" width="32.4603" height="138.2127" fill="#548ED4" stroke="#000000" stroke-width="0.939" />
+        <rect x="925.0994" y="386.2801" width="32.4603" height="16.2919" fill="#F79546" stroke="#000000" stroke-width="0.939" />
+      </g>
+    </g>
+    <g id="latency-reductions">
+      <path d="M145.099,385.086 Q164.370,378.069 176.209,392.166 m-1.957,-8.177 L176.209,392.166 l-7.715,-3.341" fill="none" stroke="#000000" stroke-width="1.878" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="131.2588" y="376.7757" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">-50%</text>
+      <path d="M240.570,317.723 Q276.079,333.903 273.195,370.711 m4.336,-7.203 L273.195,370.711 l-3.161,-7.791" fill="none" stroke="#000000" stroke-width="1.878" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="236.1201" y="312.5432" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">-65%</text>
+      <path d="M336.041,332.119 Q370.947,347.437 368.636,383.382 m4.235,-7.263 L368.636,383.382 l-3.270,-7.746" fill="none" stroke="#000000" stroke-width="1.878" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="333.1615" y="325.3687" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">-76%</text>
+      <path d="M431.513,263.782 Q487.092,308.634 464.653,374.221 m5.992,-5.898 L464.653,374.221 l-1.123,-8.332" fill="none" stroke="#000000" stroke-width="1.878" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="425.5028" y="257.0324" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">-81%</text>
+      <path d="M526.984,179.526 Q614.121,269.460 560.361,380.227 m6.666,-5.124 L560.361,380.227 l-0.099,-8.407" fill="none" stroke="#000000" stroke-width="1.878" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="520.9741" y="172.7764" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">-91%</text>
+      <path d="M622.455,120.081 Q731.583,241.432 655.902,383.650 m6.852,-4.872 L655.902,383.650 l0.213,-8.405" fill="none" stroke="#000000" stroke-width="1.878" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="614.8754" y="113.3314" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">-94%</text>
+      <path d="M717.927,191.212 Q805.289,281.469 751.305,392.559 m6.669,-5.120 L751.305,392.559 l-0.095,-8.407" fill="none" stroke="#000000" stroke-width="1.878" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="710.3466" y="182.9022" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">-96%</text>
+      <path d="M813.398,325.344 Q855.726,351.266 846.276,397.852 m5.180,-6.622 L846.276,397.852 l-2.190,-8.117" fill="none" stroke="#000000" stroke-width="1.878" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="805.8179" y="318.5944" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">-97%</text>
+      <path d="M908.869,264.359 Q967.772,313.959 942.051,384.308 m6.114,-5.772 L942.051,384.308 l-0.949,-8.354" fill="none" stroke="#000000" stroke-width="1.878" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="854.3393" y="257.6093" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">-88%</text>
+    </g>
+    <g id="layer-labels">
+      <line x1="161.329" y1="402.572" x2="161.329" y2="408.052" stroke="#000000" stroke-width="1.252" />
+      <text x="120.719" y="432.172" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">Conv 0</text>
+      <line x1="256.8003" y1="402.572" x2="256.8003" y2="408.052" stroke="#000000" stroke-width="1.252" />
+      <text x="216.1903" y="432.172" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">Conv 1</text>
+      <line x1="352.2716" y1="402.572" x2="352.2716" y2="408.052" stroke="#000000" stroke-width="1.252" />
+      <text x="311.6616" y="432.172" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">Conv 2</text>
+      <line x1="447.7429" y1="402.572" x2="447.7429" y2="408.052" stroke="#000000" stroke-width="1.252" />
+      <text x="407.1329" y="432.172" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">Conv 3</text>
+      <line x1="543.2142" y1="402.572" x2="543.2142" y2="408.052" stroke="#000000" stroke-width="1.252" />
+      <text x="502.6042" y="432.172" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">Conv 4</text>
+      <line x1="638.6855" y1="402.572" x2="638.6855" y2="408.052" stroke="#000000" stroke-width="1.252" />
+      <text x="599.6355" y="432.172" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">Conv 5</text>
+      <line x1="734.1568" y1="402.572" x2="734.1568" y2="408.052" stroke="#000000" stroke-width="1.252" />
+      <text x="693.5468" y="432.172" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">Conv 6</text>
+      <line x1="829.6281" y1="402.572" x2="829.6281" y2="408.052" stroke="#000000" stroke-width="1.252" />
+      <text x="789.0181" y="432.172" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">Conv 7</text>
+      <line x1="925.0994" y1="402.572" x2="925.0994" y2="408.052" stroke="#000000" stroke-width="1.252" />
+      <text x="900.0594" y="432.172" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">Avg.</text>
+    </g>
+    <g id="input-sparsity" fill="#111111">
+      <polyline points="161.329,53.465 256.800,181.104 352.272,275.390 447.743,304.499 543.214,250.385 638.686,339.078 734.157,281.687 829.628,362.961 925.099,256.069" fill="none" stroke="#111111" stroke-width="3.13" />
+      <circle cx="161.329" cy="53.4647" r="5.478" />
+      <circle cx="256.8003" cy="181.1043" r="5.478" />
+      <circle cx="352.2716" cy="275.3905" r="5.478" />
+      <circle cx="447.7429" cy="304.4989" r="5.478" />
+      <circle cx="543.2142" cy="250.3851" r="5.478" />
+      <circle cx="638.6855" cy="339.078" r="5.478" />
+      <circle cx="734.1568" cy="281.687" r="5.478" />
+      <circle cx="829.6281" cy="362.9608" r="5.478" />
+      <circle cx="925.0994" cy="256.0687" r="5.478" />
+    </g>
+    <g id="legend">
+      <rect x="507.09" y="31.365" width="37.564" height="25.142" fill="#548ED4" stroke="#000000" stroke-width="1.3" />
+      <text x="551.85" y="51.58" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">TConv</text>
+      <rect x="659.875" y="31.365" width="37.564" height="25.142" fill="#F79546" stroke="#000000" stroke-width="1.3" />
+      <text x="703.07" y="51.58" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">EConv</text>
+      <line x1="804.83" y1="43.77" x2="842.4" y2="43.77" stroke="#111111" stroke-width="3.13" stroke-linecap="square" />
+      <circle cx="823.62" cy="43.77" r="5.478" fill="#111111" />
+      <text x="851.16" y="51.58" stroke="#000000" stroke-width="0.75" stroke-linejoin="round">Sparsity (%)</text>
+    </g>
+  </g>
+</svg>

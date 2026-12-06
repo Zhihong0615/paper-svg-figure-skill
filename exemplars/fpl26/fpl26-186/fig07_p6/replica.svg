@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="DejaVu Serif" fill="#000000" xmlns="http://www.w3.org/2000/svg" width="971" height="690" viewBox="0 0 971 690">
+  <rect width="971" height="690" fill="#ffffff" />
+  <g id="unit-score-reference">
+    <line x1="809.182" x2="809.182" y1="21.7" y2="579.45" stroke="#d9d9d9" stroke-width="1.8" stroke-dasharray="6.6 2.95" stroke-dashoffset="0.9" />
+  </g>
+  <g id="ranked-configurations">
+    <g id="rank-1">
+      <rect x="247.91" y="47.08" width="309.31699920000005" height="24.14" fill="#2ba57f" />
+      <text x="234" y="66.1" font-size="25.125" text-anchor="end" font-weight="bold" xml:space="preserve">#1  512x128 *</text>
+    </g>
+    <g id="rank-2">
+      <rect x="247.91" y="90.97" width="266.8287088000001" height="24.14" fill="#2ba57f" />
+      <text x="234" y="109.99" font-size="25.125" text-anchor="end" font-weight="bold" xml:space="preserve">#2  1024x128 *</text>
+    </g>
+    <g id="rank-3">
+      <rect x="247.91" y="134.86" width="256.22066800000005" height="24.14" fill="#2ba57f" />
+      <text x="234" y="153.88" font-size="25.125" text-anchor="end" font-weight="bold" xml:space="preserve">#3  512x256 *</text>
+      <text x="522.530668" y="152.93" font-size="21.52" text-anchor="start" fill="#dc2626" xml:space="preserve">84% of Azure-Lily DPE area</text>
+    </g>
+    <g id="rank-4">
+      <rect x="247.91" y="178.75000000000003" width="256.10841360000006" height="24.14" fill="#2ba57f" />
+      <text x="234" y="197.77" font-size="25.125" text-anchor="end" font-weight="bold" xml:space="preserve">#4  512x64 *</text>
+    </g>
+    <g id="rank-5">
+      <rect x="247.91" y="222.64000000000001" width="236.68840240000006" height="24.14" fill="#2ba57f" />
+      <text x="234" y="241.66" font-size="25.125" text-anchor="end" font-weight="bold" xml:space="preserve">#5  1024x256 *</text>
+      <text x="502.99840240000003" y="240.71" font-size="21.52" text-anchor="start" fill="#dc2626" xml:space="preserve">115% of Azure-Lily DPE area</text>
+    </g>
+    <g id="rank-6">
+      <rect x="247.91" y="266.53" width="217.71740880000002" height="24.14" fill="#467aee" />
+      <text x="234" y="285.54999999999995" font-size="25.125" text-anchor="end" font-weight="normal" xml:space="preserve">#6  256x128</text>
+    </g>
+    <g id="rank-7">
+      <rect x="247.91" y="310.42" width="181.23472880000006" height="24.14" fill="#467aee" />
+      <text x="234" y="329.44" font-size="25.125" text-anchor="end" font-weight="normal" xml:space="preserve">#7  256x64</text>
+    </g>
+    <g id="rank-8">
+      <rect x="247.91" y="354.31" width="160.63604640000003" height="24.14" fill="#467aee" />
+      <text x="234" y="373.33" font-size="25.125" text-anchor="end" font-weight="normal" xml:space="preserve">#8  256x256</text>
+    </g>
+    <g id="rank-9">
+      <rect x="247.91" y="398.2" width="110.3460752" height="24.14" fill="#467aee" />
+      <text x="234" y="417.21999999999997" font-size="25.125" text-anchor="end" font-weight="normal" xml:space="preserve">#9  1024x64</text>
+    </g>
+    <g id="rank-10">
+      <rect x="247.91" y="442.09" width="67.40876720000003" height="24.14" fill="#467aee" />
+      <text x="234" y="461.10999999999996" font-size="25.125" text-anchor="end" font-weight="normal" xml:space="preserve">#10  128x256</text>
+    </g>
+    <g id="rank-11">
+      <rect x="247.91" y="485.97999999999996" width="56.12719999999999" height="24.14" fill="#467aee" />
+      <text x="234" y="504.99999999999994" font-size="25.125" text-anchor="end" font-weight="normal" xml:space="preserve">#11  128x128</text>
+    </g>
+    <g id="rank-12">
+      <rect x="247.91" y="529.87" width="52.5911864" height="24.14" fill="#467aee" />
+      <text x="234" y="548.8900000000001" font-size="25.125" text-anchor="end" font-weight="normal" xml:space="preserve">#12  128x64</text>
+    </g>
+  </g>
+  <g id="score-axis">
+    <rect x="247.91" y="21.7" width="701.59" height="557.75" fill="none" stroke="#000000" stroke-width="2.9" />
+    <line x1="247.91" x2="247.91" y1="579.45" y2="591.95" stroke="#000000" stroke-width="2.85" />
+    <text x="247.91" y="624" font-size="25.125" text-anchor="middle" xml:space="preserve">0.0</text>
+    <line x1="360.1644" x2="360.1644" y1="579.45" y2="591.95" stroke="#000000" stroke-width="2.85" />
+    <text x="360.1644" y="624" font-size="25.125" text-anchor="middle" xml:space="preserve">0.2</text>
+    <line x1="472.41880000000003" x2="472.41880000000003" y1="579.45" y2="591.95" stroke="#000000" stroke-width="2.85" />
+    <text x="472.41880000000003" y="624" font-size="25.125" text-anchor="middle" xml:space="preserve">0.4</text>
+    <line x1="584.6732" x2="584.6732" y1="579.45" y2="591.95" stroke="#000000" stroke-width="2.85" />
+    <text x="584.6732" y="624" font-size="25.125" text-anchor="middle" xml:space="preserve">0.6</text>
+    <line x1="696.9276" x2="696.9276" y1="579.45" y2="591.95" stroke="#000000" stroke-width="2.85" />
+    <text x="696.9276" y="624" font-size="25.125" text-anchor="middle" xml:space="preserve">0.8</text>
+    <line x1="809.182" x2="809.182" y1="579.45" y2="591.95" stroke="#000000" stroke-width="2.85" />
+    <text x="809.182" y="624" font-size="25.125" text-anchor="middle" xml:space="preserve">1.0</text>
+    <line x1="921.4363999999999" x2="921.4363999999999" y1="579.45" y2="591.95" stroke="#000000" stroke-width="2.85" />
+    <text x="921.4363999999999" y="624" font-size="25.125" text-anchor="middle" xml:space="preserve">1.2</text>
+    <text x="598.705" y="665" font-size="28.74" text-anchor="middle" xml:space="preserve">Normalized Geomean EDAP Score (best = 1.0)</text>
+  </g>
+</svg>

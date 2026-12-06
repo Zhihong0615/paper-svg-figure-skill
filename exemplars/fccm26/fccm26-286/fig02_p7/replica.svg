@@ -1,0 +1,310 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="567" viewBox="0 0 1090 567">
+  <title>Accuracy versus LUT usage on OpenML and CERNBox</title>
+  <rect width="1090" height="567" fill="#ffffff" />
+  <g id="OpenML">
+    <g id="OpenML-axes">
+      <rect x="137.88" y="23.12" width="416.22" height="300.75" fill="none" stroke="black" stroke-width="1.37" />
+      <line x1="137.89000000000001" y1="323.87" x2="137.89000000000001" y2="329.87" stroke="#000000" stroke-width="1.3" />
+      <text x="137.89000000000001" y="354.25" text-anchor="middle" font-family="DejaVu Sans" font-size="24.65">100</text>
+      <line x1="179.65189129846414" y1="323.87" x2="179.65189129846414" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="204.0810316672588" y1="323.87" x2="204.0810316672588" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="221.41378259692826" y1="323.87" x2="221.41378259692826" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="234.85810870153588" y1="323.87" x2="234.85810870153588" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="245.84292296572286" y1="323.87" x2="245.84292296572286" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="255.13045109117786" y1="323.87" x2="255.13045109117786" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="263.1756738953924" y1="323.87" x2="263.1756738953924" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="270.27206333451755" y1="323.87" x2="270.27206333451755" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="276.62" y1="323.87" x2="276.62" y2="329.87" stroke="#000000" stroke-width="1.3" />
+      <text x="276.62" y="354.25" text-anchor="middle" font-family="DejaVu Sans" font-size="24.65">1K</text>
+      <line x1="318.3818912984641" y1="323.87" x2="318.3818912984641" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="342.8110316672588" y1="323.87" x2="342.8110316672588" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="360.14378259692825" y1="323.87" x2="360.14378259692825" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="373.5881087015359" y1="323.87" x2="373.5881087015359" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="384.5729229657229" y1="323.87" x2="384.5729229657229" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="393.8604510911779" y1="323.87" x2="393.8604510911779" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="401.90567389539234" y1="323.87" x2="401.90567389539234" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="409.0020633345175" y1="323.87" x2="409.0020633345175" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="415.35" y1="323.87" x2="415.35" y2="329.87" stroke="#000000" stroke-width="1.3" />
+      <text x="415.35" y="354.25" text-anchor="middle" font-family="DejaVu Sans" font-size="24.65">10K</text>
+      <line x1="457.1118912984641" y1="323.87" x2="457.1118912984641" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="481.5410316672588" y1="323.87" x2="481.5410316672588" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="498.8737825969282" y1="323.87" x2="498.8737825969282" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="512.3181087015358" y1="323.87" x2="512.3181087015358" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="523.3029229657229" y1="323.87" x2="523.3029229657229" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="532.5904510911778" y1="323.87" x2="532.5904510911778" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="540.6356738953923" y1="323.87" x2="540.6356738953923" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="547.7320633345175" y1="323.87" x2="547.7320633345175" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="554.0799999999999" y1="323.87" x2="554.0799999999999" y2="329.87" stroke="#000000" stroke-width="1.3" />
+      <text x="554.0799999999999" y="354.25" text-anchor="middle" font-family="DejaVu Sans" font-size="24.65">100K</text>
+      <line x1="132.07999999999998" y1="295.3" x2="137.88" y2="295.3" stroke="#000000" stroke-width="1.4" />
+      <text x="126.58" y="304.7" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">70.0</text>
+      <line x1="132.07999999999998" y1="257.82" x2="137.88" y2="257.82" stroke="#000000" stroke-width="1.4" />
+      <text x="126.58" y="267.21999999999997" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">71.0</text>
+      <line x1="132.07999999999998" y1="220.34000000000003" x2="137.88" y2="220.34000000000003" stroke="#000000" stroke-width="1.4" />
+      <text x="126.58" y="229.74000000000004" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">72.0</text>
+      <line x1="132.07999999999998" y1="182.86" x2="137.88" y2="182.86" stroke="#000000" stroke-width="1.4" />
+      <text x="126.58" y="192.26000000000002" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">73.0</text>
+      <line x1="132.07999999999998" y1="145.38000000000002" x2="137.88" y2="145.38000000000002" stroke="#000000" stroke-width="1.4" />
+      <text x="126.58" y="154.78000000000003" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">74.0</text>
+      <line x1="132.07999999999998" y1="107.90000000000003" x2="137.88" y2="107.90000000000003" stroke="#000000" stroke-width="1.4" />
+      <text x="126.58" y="117.30000000000004" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">75.0</text>
+      <line x1="132.07999999999998" y1="70.42000000000002" x2="137.88" y2="70.42000000000002" stroke="#000000" stroke-width="1.4" />
+      <text x="126.58" y="79.82000000000002" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">76.0</text>
+      <line x1="132.07999999999998" y1="32.940000000000055" x2="137.88" y2="32.940000000000055" stroke="#000000" stroke-width="1.4" />
+      <text x="126.58" y="42.34000000000005" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">77.0</text>
+    </g>
+    <g id="OpenML-designs">
+      <g id="OpenML-designs-QKeras">
+        <polygon points="526.500,49.550 539.292,58.844 534.406,73.881 518.594,73.881 513.708,58.844" fill="#0000ff" />
+      </g>
+      <g id="OpenML-designs-SymbolNet">
+        <polygon points="172.300,244.550 185.092,253.844 180.206,268.881 164.394,268.881 159.508,253.844" fill="#8a4412" />
+      </g>
+      <g id="OpenML-designs-MetaML-Pro">
+        <polygon points="431.600,53.350 444.392,62.644 439.506,77.681 423.694,77.681 418.808,62.644" fill="#218a21" />
+      </g>
+      <g id="OpenML-designs-DSP-Prune">
+        <polygon points="379.900,46.050 392.692,55.344 387.806,70.381 371.994,70.381 367.108,55.344" fill="#ff00ff" />
+      </g>
+      <g id="OpenML-designs-DWN">
+        <circle cx="387.4" cy="59.3" r="13.12" fill="#ff8c00" />
+      </g>
+      <g id="OpenML-designs-HGQ">
+        <polyline points="216.000,175.400 296.700,111.800 384.800,48.100 416.500,36.900" fill="none" stroke="#000000" stroke-width="3.3" stroke-opacity="1" stroke-dasharray="12 5.5" />
+        <circle cx="216" cy="175.4" r="13.12" fill="#000000" />
+        <circle cx="296.7" cy="111.8" r="13.12" fill="#000000" />
+        <circle cx="384.8" cy="48.1" r="13.12" fill="#000000" />
+        <circle cx="416.5" cy="36.9" r="13.12" fill="#000000" />
+      </g>
+      <g id="OpenML-designs-NLA-reported">
+        <circle cx="311.4" cy="70.5" r="12.37" fill="#ff0000" fill-opacity="0.5" stroke="#ff0000" stroke-opacity="0.7" stroke-width="1.5" />
+      </g>
+      <g id="OpenML-designs-TreeLUT">
+        <circle cx="326.9" cy="85.4" r="13.12" fill="#800080" />
+      </g>
+      <g id="OpenML-designs-KANELE-reported">
+        <polyline points="168.500,310.300 221.600,177.900 248.500,125.400 257.000,98.400 289.400,70.400" fill="none" stroke="#bf00bf" stroke-width="3.3" stroke-opacity="0.5" stroke-dasharray="12 5.5" />
+        <circle cx="168.5" cy="310.3" r="12.37" fill="#bf00bf" fill-opacity="0.5" stroke="#bf00bf" stroke-opacity="0.7" stroke-width="1.5" />
+        <circle cx="221.6" cy="177.9" r="12.37" fill="#bf00bf" fill-opacity="0.5" stroke="#bf00bf" stroke-opacity="0.7" stroke-width="1.5" />
+        <circle cx="248.5" cy="125.4" r="12.37" fill="#bf00bf" fill-opacity="0.5" stroke="#bf00bf" stroke-opacity="0.7" stroke-width="1.5" />
+        <circle cx="257" cy="98.4" r="12.37" fill="#bf00bf" fill-opacity="0.5" stroke="#bf00bf" stroke-opacity="0.7" stroke-width="1.5" />
+        <circle cx="289.4" cy="70.4" r="12.37" fill="#bf00bf" fill-opacity="0.5" stroke="#bf00bf" stroke-opacity="0.7" stroke-width="1.5" />
+      </g>
+      <g id="OpenML-designs-KANELE">
+        <polyline points="224.700,310.300 251.500,177.900 269.000,125.400 274.900,98.400 300.500,70.400" fill="none" stroke="#bf00bf" stroke-width="3.3" stroke-opacity="1" stroke-dasharray="12 5.5" />
+        <circle cx="224.7" cy="310.3" r="13.12" fill="#bf00bf" />
+        <circle cx="251.5" cy="177.9" r="13.12" fill="#bf00bf" />
+        <circle cx="269" cy="125.4" r="13.12" fill="#bf00bf" />
+        <circle cx="274.9" cy="98.4" r="13.12" fill="#bf00bf" />
+        <circle cx="300.5" cy="70.4" r="13.12" fill="#bf00bf" />
+      </g>
+      <g id="OpenML-designs-NLA">
+        <circle cx="319.6" cy="89.3" r="13.12" fill="#ff0000" />
+      </g>
+      <g id="OpenML-designs-HGQ-LUT">
+        <polyline points="187.000,137.900 247.400,96.700 292.100,70.400 326.800,51.800 381.300,36.800" fill="none" stroke="#0000ff" stroke-width="3.3" stroke-opacity="1" stroke-dasharray="none" />
+        <line x1="174.75" y1="150.15" x2="199.25" y2="125.65" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="174.75" y1="125.65" x2="199.25" y2="150.15" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="235.15" y1="108.95" x2="259.65" y2="84.45" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="235.15" y1="84.45" x2="259.65" y2="108.95" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="279.85" y1="82.65" x2="304.35" y2="58.150000000000006" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="279.85" y1="58.150000000000006" x2="304.35" y2="82.65" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="314.55" y1="64.05" x2="339.05" y2="39.55" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="314.55" y1="39.55" x2="339.05" y2="64.05" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="369.05" y1="49.05" x2="393.55" y2="24.549999999999997" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="369.05" y1="24.549999999999997" x2="393.55" y2="49.05" stroke="#0000ff" stroke-width="6.8" />
+      </g>
+    </g>
+  </g>
+  <g id="CERNBox">
+    <g id="CERNBox-axes">
+      <rect x="637.34" y="23.12" width="416.2599999999999" height="300.75" fill="none" stroke="black" stroke-width="1.37" />
+      <line x1="637.3618762451281" y1="323.87" x2="637.3618762451281" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="652.1233879753987" y1="323.87" x2="652.1233879753987" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="663.5733060123006" y1="323.87" x2="663.5733060123006" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="672.9285702328275" y1="323.87" x2="672.9285702328275" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="680.8383334276845" y1="323.87" x2="680.8383334276845" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="687.6900819630981" y1="323.87" x2="687.6900819630981" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="693.7337524902562" y1="323.87" x2="693.7337524902562" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="699.14" y1="323.87" x2="699.14" y2="329.87" stroke="#000000" stroke-width="1.3" />
+      <text x="699.14" y="354.25" text-anchor="middle" font-family="DejaVu Sans" font-size="24.65">1K</text>
+      <line x1="734.7066939876994" y1="323.87" x2="734.7066939876994" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="755.5118762451282" y1="323.87" x2="755.5118762451282" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="770.2733879753988" y1="323.87" x2="770.2733879753988" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="781.7233060123006" y1="323.87" x2="781.7233060123006" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="791.0785702328275" y1="323.87" x2="791.0785702328275" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="798.9883334276844" y1="323.87" x2="798.9883334276844" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="805.8400819630981" y1="323.87" x2="805.8400819630981" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="811.8837524902563" y1="323.87" x2="811.8837524902563" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="817.29" y1="323.87" x2="817.29" y2="329.87" stroke="#000000" stroke-width="1.3" />
+      <text x="817.29" y="354.25" text-anchor="middle" font-family="DejaVu Sans" font-size="24.65">10K</text>
+      <line x1="852.8566939876994" y1="323.87" x2="852.8566939876994" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="873.6618762451282" y1="323.87" x2="873.6618762451282" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="888.4233879753988" y1="323.87" x2="888.4233879753988" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="899.8733060123006" y1="323.87" x2="899.8733060123006" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="909.2285702328275" y1="323.87" x2="909.2285702328275" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="917.1383334276844" y1="323.87" x2="917.1383334276844" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="923.9900819630982" y1="323.87" x2="923.9900819630982" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="930.0337524902562" y1="323.87" x2="930.0337524902562" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="935.44" y1="323.87" x2="935.44" y2="329.87" stroke="#000000" stroke-width="1.3" />
+      <text x="935.44" y="354.25" text-anchor="middle" font-family="DejaVu Sans" font-size="24.65">100K</text>
+      <line x1="971.0066939876995" y1="323.87" x2="971.0066939876995" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="991.8118762451281" y1="323.87" x2="991.8118762451281" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="1006.5733879753988" y1="323.87" x2="1006.5733879753988" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="1018.0233060123006" y1="323.87" x2="1018.0233060123006" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="1027.3785702328275" y1="323.87" x2="1027.3785702328275" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="1035.2883334276844" y1="323.87" x2="1035.2883334276844" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="1042.140081963098" y1="323.87" x2="1042.140081963098" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="1048.1837524902562" y1="323.87" x2="1048.1837524902562" y2="327.27" stroke="#000000" stroke-width="1.05" />
+      <line x1="1053.5900000000001" y1="323.87" x2="1053.5900000000001" y2="329.87" stroke="#000000" stroke-width="1.3" />
+      <text x="1053.5900000000001" y="354.25" text-anchor="middle" font-family="DejaVu Sans" font-size="24.65">1M</text>
+      <line x1="631.5400000000001" y1="295.3" x2="637.34" y2="295.3" stroke="#000000" stroke-width="1.4" />
+      <text x="625.84" y="304.3" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">72.0</text>
+      <line x1="631.5400000000001" y1="257.32" x2="637.34" y2="257.32" stroke="#000000" stroke-width="1.4" />
+      <text x="625.84" y="266.32" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">72.5</text>
+      <line x1="631.5400000000001" y1="219.34000000000003" x2="637.34" y2="219.34000000000003" stroke="#000000" stroke-width="1.4" />
+      <text x="625.84" y="228.34000000000003" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">73.0</text>
+      <line x1="631.5400000000001" y1="181.36" x2="637.34" y2="181.36" stroke="#000000" stroke-width="1.4" />
+      <text x="625.84" y="190.36" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">73.5</text>
+      <line x1="631.5400000000001" y1="143.38000000000002" x2="637.34" y2="143.38000000000002" stroke="#000000" stroke-width="1.4" />
+      <text x="625.84" y="152.38000000000002" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">74.0</text>
+      <line x1="631.5400000000001" y1="105.40000000000003" x2="637.34" y2="105.40000000000003" stroke="#000000" stroke-width="1.4" />
+      <text x="625.84" y="114.40000000000003" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">74.5</text>
+      <line x1="631.5400000000001" y1="67.42000000000002" x2="637.34" y2="67.42000000000002" stroke="#000000" stroke-width="1.4" />
+      <text x="625.84" y="76.42000000000002" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">75.0</text>
+      <line x1="631.5400000000001" y1="29.440000000000055" x2="637.34" y2="29.440000000000055" stroke="#000000" stroke-width="1.4" />
+      <text x="625.84" y="38.440000000000055" text-anchor="end" font-family="DejaVu Sans" font-size="24.65">75.5</text>
+    </g>
+    <g id="CERNBox-designs">
+      <g id="CERNBox-designs-PolyLUT-Add">
+        <circle cx="883.7" cy="67.2" r="13.12" fill="#696969" />
+      </g>
+      <g id="CERNBox-designs-QKeras">
+        <polygon points="812.700,258.650 825.492,267.944 820.606,282.981 804.794,282.981 799.908,267.944" fill="#0000ff" />
+        <polygon points="888.100,68.850 900.892,78.144 896.006,93.181 880.194,93.181 875.308,78.144" fill="#0000ff" />
+      </g>
+      <g id="CERNBox-designs-PolyLUT">
+        <circle cx="981.6" cy="59.6" r="13.12" fill="#ff1493" />
+      </g>
+      <g id="CERNBox-designs-NeuraLUT">
+        <circle cx="931.5" cy="67.2" r="13.12" fill="#546b2f" />
+      </g>
+      <g id="CERNBox-designs-ReducedLUT">
+        <circle cx="751.7" cy="257.1" r="13.12" fill="#00cdd1" />
+        <circle cx="907.8" cy="74.8" r="13.12" fill="#00cdd1" />
+      </g>
+      <g id="CERNBox-designs-LogicNets">
+        <circle cx="885.7" cy="310.3" r="13.12" fill="#daa51f" />
+      </g>
+      <g id="CERNBox-designs-AmigoLUT">
+        <circle cx="710.2" cy="226.7" r="13.12" fill="#00008a" />
+        <circle cx="891.8" cy="112.8" r="13.12" fill="#00008a" />
+      </g>
+      <g id="CERNBox-designs-NLA-reported">
+        <circle cx="809" cy="67.3" r="12.37" fill="#ff0000" fill-opacity="0.5" stroke="#ff0000" stroke-opacity="0.7" stroke-width="1.5" />
+      </g>
+      <g id="CERNBox-designs-NLA">
+        <circle cx="810.7" cy="74.8" r="13.12" fill="#ff0000" />
+      </g>
+      <g id="CERNBox-designs-HGQ">
+        <polyline points="674.900,264.700 697.900,203.800 758.000,105.100 791.800,59.600 821.800,44.400" fill="none" stroke="#000000" stroke-width="3.3" stroke-opacity="1" stroke-dasharray="12 5.5" />
+        <circle cx="674.9" cy="264.7" r="13.12" fill="#000000" />
+        <circle cx="697.9" cy="203.8" r="13.12" fill="#000000" />
+        <circle cx="758.0" cy="105.1" r="13.12" fill="#000000" />
+        <circle cx="791.8" cy="59.6" r="13.12" fill="#000000" />
+        <circle cx="821.8" cy="44.4" r="13.12" fill="#000000" />
+      </g>
+      <g id="CERNBox-designs-KANELE">
+        <circle cx="784.7" cy="59.6" r="13.12" fill="#bf00bf" />
+      </g>
+      <g id="CERNBox-designs-HGQ-LUT">
+        <polyline points="659.300,219.100 678.300,165.900 717.700,105.100 761.900,59.600 791.400,36.600" fill="none" stroke="#0000ff" stroke-width="2.3" stroke-opacity="1" stroke-dasharray="none" />
+        <line x1="647.05" y1="231.35" x2="671.55" y2="206.85" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="647.05" y1="206.85" x2="671.55" y2="231.35" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="666.05" y1="178.15" x2="690.55" y2="153.65" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="666.05" y1="153.65" x2="690.55" y2="178.15" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="705.45" y1="117.35" x2="729.95" y2="92.85" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="705.45" y1="92.85" x2="729.95" y2="117.35" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="749.65" y1="71.85" x2="774.15" y2="47.35" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="749.65" y1="47.35" x2="774.15" y2="71.85" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="779.15" y1="48.85" x2="803.65" y2="24.35" stroke="#0000ff" stroke-width="6.8" />
+        <line x1="779.15" y1="24.35" x2="803.65" y2="48.85" stroke="#0000ff" stroke-width="6.8" />
+      </g>
+    </g>
+  </g>
+  <g id="axis-labels">
+    <text x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="41.25" transform="translate(56.65 173.7) rotate(-90)">Accuracy (%)</text>
+    <text x="982.0" y="399.4" text-anchor="start" font-family="DejaVu Sans" font-size="40.8">LUT</text>
+  </g>
+  <g id="legend">
+    <g id="legend-HGQ-LUT">
+      <polyline points="20.000,422.900 88.000,422.900" fill="none" stroke="#0000ff" stroke-width="2.35" stroke-opacity="1" stroke-dasharray="none" />
+      <line x1="41.75" y1="435.15" x2="66.25" y2="410.65" stroke="#0000ff" stroke-width="6.8" />
+      <line x1="41.75" y1="410.65" x2="66.25" y2="435.15" stroke="#0000ff" stroke-width="6.8" />
+    </g>
+    <text x="93.6" y="433.7" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">HGQ-LUT</text>
+    <g id="legend-HGQ">
+      <polyline points="20.000,459.100 88.000,459.100" fill="none" stroke="#000000" stroke-width="3.3" stroke-opacity="1" stroke-dasharray="12 5.5" />
+      <circle cx="54.0" cy="459.1" r="13.12" fill="#000000" />
+    </g>
+    <text x="93.6" y="469.9" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">HGQ</text>
+    <g id="legend-NLA">
+      <circle cx="54.0" cy="492.9" r="13.12" fill="#ff0000" />
+    </g>
+    <text x="93.6" y="503.7" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">NLA</text>
+    <g id="legend-TreeLUT">
+      <circle cx="54.0" cy="529.6" r="13.12" fill="#800080" />
+    </g>
+    <text x="93.6" y="540.2" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">TreeLUT</text>
+    <g id="legend-AmigoLUT">
+      <circle cx="290.42" cy="420.9" r="13.12" fill="#00008a" />
+    </g>
+    <text x="330.4" y="431.8" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">AmigoLUT</text>
+    <g id="legend-LogicNets">
+      <circle cx="290.42" cy="457.0" r="13.12" fill="#daa51f" />
+    </g>
+    <text x="330.4" y="467.9" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">LogicNets</text>
+    <g id="legend-NeuraLUT">
+      <circle cx="290.42" cy="493.5" r="13.12" fill="#546b2f" />
+    </g>
+    <text x="330.4" y="504.4" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">NeuraLUT</text>
+    <g id="legend-PolyLUT">
+      <circle cx="290.42" cy="529.7" r="13.12" fill="#ff1493" />
+    </g>
+    <text x="330.4" y="540.7" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">PolyLUT</text>
+    <g id="legend-PolyLUT-Add">
+      <circle cx="551.27" cy="420.9" r="13.12" fill="#696969" />
+    </g>
+    <text x="592.75" y="431.4" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">PolyLUT-Add</text>
+    <g id="legend-QKeras">
+      <polygon points="551.270,443.550 564.062,452.844 559.176,467.881 543.364,467.881 538.478,452.844" fill="#0000ff" />
+    </g>
+    <text x="592.75" y="467.5" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">QKeras</text>
+    <g id="legend-ReducedLUT">
+      <circle cx="551.27" cy="492.6" r="13.12" fill="#00cdd1" />
+    </g>
+    <text x="592.75" y="503.4" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">ReducedLUT</text>
+    <g id="legend-DSP-Prune">
+      <polygon points="551.270,517.850 564.062,527.144 559.176,542.181 543.364,542.181 538.478,527.144" fill="#ff00ff" />
+    </g>
+    <text x="592.75" y="541.6" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">DSP-Prune</text>
+    <g id="legend-DWN">
+      <circle cx="836.74" cy="420.9" r="13.12" fill="#ff8c00" />
+    </g>
+    <text x="877.65" y="431.6" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">DWN</text>
+    <g id="legend-MetaML-Pro">
+      <polygon points="836.740,443.550 849.532,452.844 844.646,467.881 828.834,467.881 823.948,452.844" fill="#218a21" />
+    </g>
+    <text x="877.65" y="467.7" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">MetaML-Pro</text>
+    <g id="legend-SymbolNet">
+      <polygon points="836.740,480.050 849.532,489.344 844.646,504.381 828.834,504.381 823.948,489.344" fill="#8a4412" />
+    </g>
+    <text x="877.65" y="504.2" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">SymbolNet</text>
+    <g id="legend-KANELE">
+      <polyline points="802.740,529.700 870.740,529.700" fill="none" stroke="#bf00bf" stroke-width="3.3" stroke-opacity="1" stroke-dasharray="12 5.5" />
+      <circle cx="836.74" cy="529.7" r="13.12" fill="#bf00bf" />
+    </g>
+    <text x="877.65" y="540.5" text-anchor="start" font-family="DejaVu Sans" font-size="30.6">KANELE</text>
+  </g>
+</svg>

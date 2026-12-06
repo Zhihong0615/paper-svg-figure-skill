@@ -1,0 +1,753 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1004" height="547" viewBox="0 0 1004 547">
+  <title>Muon tracking HGQ models — weight and activation bit-width distributions</title>
+  <defs>
+    <clipPath id="weights-model-1-frame">
+      <rect x="99" y="83.4" width="355.31" height="114.24" />
+    </clipPath>
+    <clipPath id="weights-model-1-bins">
+      <rect x="115.1468" y="92.5209" width="23.9264" height="105.1191" />
+      <rect x="145.0548" y="103.0258" width="23.9264" height="94.6142" />
+      <rect x="174.9628" y="107.9266" width="23.9264" height="89.7134" />
+      <rect x="204.8708" y="113.6296" width="23.9264" height="84.0104" />
+      <rect x="234.7788" y="118.9231" width="23.9264" height="78.7169" />
+      <rect x="264.6868" y="129.2224" width="23.9264" height="68.4176" />
+      <rect x="294.5948" y="149.3374" width="23.9264" height="48.3026" />
+      <rect x="324.5028" y="163.2217" width="23.9264" height="34.4183" />
+      <rect x="354.4108" y="173.4721" width="23.9264" height="24.1679" />
+      <rect x="384.3188" y="197.6152" width="23.9264" height="0.0248" />
+      <rect x="414.2268" y="189.0116" width="23.9264" height="8.6284" />
+    </clipPath>
+    <clipPath id="activations-model-1-frame">
+      <rect x="475.46" y="83.4" width="355.31" height="114.24" />
+    </clipPath>
+    <clipPath id="activations-model-1-bins">
+      <rect x="491.606" y="147.6182" width="20.188" height="50.0218" />
+      <rect x="516.841" y="92.1552" width="20.188" height="105.4848" />
+      <rect x="617.781" y="151.1859" width="20.188" height="46.4541" />
+      <rect x="643.016" y="137.5613" width="20.188" height="60.0787" />
+      <rect x="668.251" y="117.5969" width="20.188" height="80.0431" />
+      <rect x="693.486" y="112.4783" width="20.188" height="85.1617" />
+      <rect x="718.721" y="108.3298" width="20.188" height="89.3102" />
+      <rect x="743.956" y="106.1769" width="20.188" height="91.4631" />
+      <rect x="769.191" y="127.0494" width="20.188" height="70.5906" />
+      <rect x="794.426" y="164.8139" width="20.188" height="32.8261" />
+    </clipPath>
+    <clipPath id="weights-model-2-frame">
+      <rect x="99" y="220.49" width="355.31" height="114.24" />
+    </clipPath>
+    <clipPath id="weights-model-2-bins">
+      <rect x="115.1468" y="225.926" width="23.9264" height="108.804" />
+      <rect x="145.0548" y="242.0901" width="23.9264" height="92.6399" />
+      <rect x="174.9628" y="250.9338" width="23.9264" height="83.7962" />
+      <rect x="204.8708" y="255.5852" width="23.9264" height="79.1448" />
+      <rect x="234.7788" y="265.7751" width="23.9264" height="68.9549" />
+      <rect x="264.6868" y="284.123" width="23.9264" height="50.607" />
+      <rect x="294.5948" y="298.1782" width="23.9264" height="36.5518" />
+      <rect x="324.5028" y="310.5621" width="23.9264" height="24.1679" />
+      <rect x="354.4108" y="334.6928" width="23.9264" height="0.0372" />
+      <rect x="384.3188" y="326.1016" width="23.9264" height="8.6284" />
+    </clipPath>
+    <clipPath id="activations-model-2-frame">
+      <rect x="475.46" y="220.49" width="355.31" height="114.24" />
+    </clipPath>
+    <clipPath id="activations-model-2-bins">
+      <rect x="491.606" y="284.7073" width="20.188" height="50.0227" />
+      <rect x="516.841" y="229.2441" width="20.188" height="105.4859" />
+      <rect x="592.546" y="293.3052" width="20.188" height="41.4248" />
+      <rect x="617.781" y="293.3052" width="20.188" height="41.4248" />
+      <rect x="643.016" y="255.2501" width="20.188" height="79.4799" />
+      <rect x="668.251" y="248.6854" width="20.188" height="86.0446" />
+      <rect x="693.486" y="245.4188" width="20.188" height="89.3112" />
+      <rect x="718.721" y="244.537" width="20.188" height="90.193" />
+      <rect x="743.956" y="257.4538" width="20.188" height="77.2762" />
+      <rect x="769.191" y="293.3052" width="20.188" height="41.4248" />
+    </clipPath>
+    <clipPath id="weights-model-3-frame">
+      <rect x="99" y="357.58" width="355.31" height="114.24" />
+    </clipPath>
+    <clipPath id="weights-model-3-bins">
+      <rect x="115.1468" y="361.236" width="23.9264" height="110.584" />
+      <rect x="145.0548" y="380.602" width="23.9264" height="91.218" />
+      <rect x="174.9628" y="390.7483" width="23.9264" height="81.0717" />
+      <rect x="204.8708" y="404.0719" width="23.9264" height="67.7481" />
+      <rect x="234.7788" y="424.8523" width="23.9264" height="46.9677" />
+      <rect x="264.6868" y="442.0485" width="23.9264" height="29.7715" />
+      <rect x="294.5948" y="447.6521" width="23.9264" height="24.1679" />
+      <rect x="324.5028" y="458.1645" width="23.9264" height="13.6555" />
+    </clipPath>
+    <clipPath id="activations-model-3-frame">
+      <rect x="475.46" y="357.58" width="355.31" height="114.24" />
+    </clipPath>
+    <clipPath id="activations-model-3-bins">
+      <rect x="491.606" y="421.7975" width="20.188" height="50.0225" />
+      <rect x="516.841" y="366.3353" width="20.188" height="105.4847" />
+      <rect x="567.311" y="430.3952" width="20.188" height="41.4248" />
+      <rect x="592.546" y="438.993" width="20.188" height="32.827" />
+      <rect x="617.781" y="387.6041" width="20.188" height="84.2159" />
+      <rect x="643.016" y="387.8027" width="20.188" height="84.0173" />
+      <rect x="668.251" y="379.6108" width="20.188" height="92.2092" />
+      <rect x="693.486" y="385.4407" width="20.188" height="86.3793" />
+      <rect x="718.721" y="397.6611" width="20.188" height="74.1589" />
+      <rect x="743.956" y="421.7975" width="20.188" height="50.0225" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1004" height="547" fill="#FFFFFF" />
+  <g id="weights-model-1">
+    <g id="weights-model-1-bars" clip-path="url(#weights-model-1-frame)">
+      <g id="weights-model-1-hatching" clip-path="url(#weights-model-1-bins)">
+        <line x1="98.89" y1="83.4" x2="-15.35" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="109.39" y1="83.4" x2="-4.85" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="119.89" y1="83.4" x2="5.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="130.39" y1="83.4" x2="16.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="140.89" y1="83.4" x2="26.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="151.39" y1="83.4" x2="37.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="161.89" y1="83.4" x2="47.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="172.39" y1="83.4" x2="58.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="182.89" y1="83.4" x2="68.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="193.39" y1="83.4" x2="79.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="203.89" y1="83.4" x2="89.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="214.39" y1="83.4" x2="100.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="224.89" y1="83.4" x2="110.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="235.39" y1="83.4" x2="121.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="245.89" y1="83.4" x2="131.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="256.39" y1="83.4" x2="142.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="266.89" y1="83.4" x2="152.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="277.39" y1="83.4" x2="163.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="287.89" y1="83.4" x2="173.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="298.39" y1="83.4" x2="184.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="308.89" y1="83.4" x2="194.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="319.39" y1="83.4" x2="205.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="329.89" y1="83.4" x2="215.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="340.39" y1="83.4" x2="226.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="350.89" y1="83.4" x2="236.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="361.39" y1="83.4" x2="247.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="371.89" y1="83.4" x2="257.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="382.39" y1="83.4" x2="268.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="392.89" y1="83.4" x2="278.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="403.39" y1="83.4" x2="289.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="413.89" y1="83.4" x2="299.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="424.39" y1="83.4" x2="310.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="434.89" y1="83.4" x2="320.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="445.39" y1="83.4" x2="331.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="455.89" y1="83.4" x2="341.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="466.39" y1="83.4" x2="352.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="476.89" y1="83.4" x2="362.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="487.39" y1="83.4" x2="373.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="497.89" y1="83.4" x2="383.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="508.39" y1="83.4" x2="394.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="518.89" y1="83.4" x2="404.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="529.39" y1="83.4" x2="415.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="539.89" y1="83.4" x2="425.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="550.39" y1="83.4" x2="436.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="560.89" y1="83.4" x2="446.65" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="571.39" y1="83.4" x2="457.15" y2="197.64" stroke="#000000" stroke-width="1.77" />
+      </g>
+      <path id="weights-model-1-outlines" d="M115.1468 199.6400V92.5209H139.0732V199.6400 M145.0548 199.6400V103.0258H168.9812V199.6400 M174.9628 199.6400V107.9266H198.8892V199.6400 M204.8708 199.6400V113.6296H228.7972V199.6400 M234.7788 199.6400V118.9231H258.7052V199.6400 M264.6868 199.6400V129.2224H288.6132V199.6400 M294.5948 199.6400V149.3374H318.5212V199.6400 M324.5028 199.6400V163.2217H348.4292V199.6400 M354.4108 199.6400V173.4721H378.3372V199.6400 M384.3188 199.6400V197.6152H408.2452V199.6400 M414.2268 199.6400V189.0116H438.1532V199.6400" fill="none" stroke="#000000" stroke-width="2.627" />
+    </g>
+    <g id="weights-model-1-ticks">
+      <line x1="112.156" y1="83.4" x2="112.156" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="112.156" y1="197.64" x2="112.156" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="127.11" y1="83.4" x2="127.11" y2="93.91" stroke="#000000" stroke-width="0.7" />
+      <line x1="127.11" y1="197.64" x2="127.11" y2="187.13" stroke="#000000" stroke-width="0.7" />
+      <line x1="142.064" y1="83.4" x2="142.064" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="142.064" y1="197.64" x2="142.064" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="157.018" y1="83.4" x2="157.018" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="157.018" y1="197.64" x2="157.018" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="171.972" y1="83.4" x2="171.972" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="171.972" y1="197.64" x2="171.972" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="186.926" y1="83.4" x2="186.926" y2="93.91" stroke="#000000" stroke-width="0.7" />
+      <line x1="186.926" y1="197.64" x2="186.926" y2="187.13" stroke="#000000" stroke-width="0.7" />
+      <line x1="201.88" y1="83.4" x2="201.88" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="201.88" y1="197.64" x2="201.88" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="216.834" y1="83.4" x2="216.834" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="216.834" y1="197.64" x2="216.834" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="231.788" y1="83.4" x2="231.788" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="231.788" y1="197.64" x2="231.788" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="246.742" y1="83.4" x2="246.742" y2="93.91" stroke="#000000" stroke-width="0.7" />
+      <line x1="246.742" y1="197.64" x2="246.742" y2="187.13" stroke="#000000" stroke-width="0.7" />
+      <line x1="261.696" y1="83.4" x2="261.696" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="261.696" y1="197.64" x2="261.696" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="276.65" y1="83.4" x2="276.65" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="276.65" y1="197.64" x2="276.65" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="291.604" y1="83.4" x2="291.604" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="291.604" y1="197.64" x2="291.604" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="306.558" y1="83.4" x2="306.558" y2="93.91" stroke="#000000" stroke-width="0.7" />
+      <line x1="306.558" y1="197.64" x2="306.558" y2="187.13" stroke="#000000" stroke-width="0.7" />
+      <line x1="321.512" y1="83.4" x2="321.512" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="321.512" y1="197.64" x2="321.512" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="336.466" y1="83.4" x2="336.466" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="336.466" y1="197.64" x2="336.466" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="351.42" y1="83.4" x2="351.42" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="351.42" y1="197.64" x2="351.42" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="366.374" y1="83.4" x2="366.374" y2="93.91" stroke="#000000" stroke-width="0.7" />
+      <line x1="366.374" y1="197.64" x2="366.374" y2="187.13" stroke="#000000" stroke-width="0.7" />
+      <line x1="381.328" y1="83.4" x2="381.328" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="381.328" y1="197.64" x2="381.328" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="396.282" y1="83.4" x2="396.282" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="396.282" y1="197.64" x2="396.282" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="411.236" y1="83.4" x2="411.236" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="411.236" y1="197.64" x2="411.236" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="426.19" y1="83.4" x2="426.19" y2="93.91" stroke="#000000" stroke-width="0.7" />
+      <line x1="426.19" y1="197.64" x2="426.19" y2="187.13" stroke="#000000" stroke-width="0.7" />
+      <line x1="441.144" y1="83.4" x2="441.144" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="441.144" y1="197.64" x2="441.144" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="99" y1="140.52" x2="109.51" y2="140.52" stroke="#000000" stroke-width="0.7" />
+      <line x1="454.31" y1="140.52" x2="443.8" y2="140.52" stroke="#000000" stroke-width="0.7" />
+    </g>
+    <rect x="99" y="83.4" width="355.31" height="114.24" fill="none" stroke="#000000" stroke-width="1.75" />
+    <g id="weights-model-1-labels">
+      <text x="62.6" y="100.5" font-family="Liberation Sans" font-size="22">10</text>
+      <text x="86.6" y="92.7" font-family="Liberation Sans" font-size="16">0</text>
+      <text x="53.5" y="148.7" font-family="Liberation Sans" font-size="22">10</text>
+      <text x="77.5" y="140.9" font-family="Liberation Sans" font-size="16">−2</text>
+      <text x="53.5" y="197.6" font-family="Liberation Sans" font-size="22">10</text>
+      <text x="77.5" y="189.8" font-family="Liberation Sans" font-size="16">−4</text>
+    </g>
+  </g>
+  <g id="activations-model-1">
+    <g id="activations-model-1-bars" clip-path="url(#activations-model-1-frame)">
+      <g id="activations-model-1-hatching" clip-path="url(#activations-model-1-bins)">
+        <line x1="468.98" y1="83.4" x2="354.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="479.48" y1="83.4" x2="365.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="489.98" y1="83.4" x2="375.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="500.48" y1="83.4" x2="386.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="510.98" y1="83.4" x2="396.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="521.48" y1="83.4" x2="407.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="531.98" y1="83.4" x2="417.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="542.48" y1="83.4" x2="428.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="552.98" y1="83.4" x2="438.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="563.48" y1="83.4" x2="449.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="573.98" y1="83.4" x2="459.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="584.48" y1="83.4" x2="470.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="594.98" y1="83.4" x2="480.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="605.48" y1="83.4" x2="491.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="615.98" y1="83.4" x2="501.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="626.48" y1="83.4" x2="512.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="636.98" y1="83.4" x2="522.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="647.48" y1="83.4" x2="533.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="657.98" y1="83.4" x2="543.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="668.48" y1="83.4" x2="554.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="678.98" y1="83.4" x2="564.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="689.48" y1="83.4" x2="575.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="699.98" y1="83.4" x2="585.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="710.48" y1="83.4" x2="596.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="720.98" y1="83.4" x2="606.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="731.48" y1="83.4" x2="617.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="741.98" y1="83.4" x2="627.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="752.48" y1="83.4" x2="638.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="762.98" y1="83.4" x2="648.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="773.48" y1="83.4" x2="659.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="783.98" y1="83.4" x2="669.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="794.48" y1="83.4" x2="680.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="804.98" y1="83.4" x2="690.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="815.48" y1="83.4" x2="701.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="825.98" y1="83.4" x2="711.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="836.48" y1="83.4" x2="722.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="846.98" y1="83.4" x2="732.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="857.48" y1="83.4" x2="743.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="867.98" y1="83.4" x2="753.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="878.48" y1="83.4" x2="764.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="888.98" y1="83.4" x2="774.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="899.48" y1="83.4" x2="785.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="909.98" y1="83.4" x2="795.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="920.48" y1="83.4" x2="806.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="930.98" y1="83.4" x2="816.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="941.48" y1="83.4" x2="827.24" y2="197.64" stroke="#000000" stroke-width="1.77" />
+        <line x1="951.98" y1="83.4" x2="837.74" y2="197.64" stroke="#000000" stroke-width="1.77" />
+      </g>
+      <path id="activations-model-1-outlines" d="M491.6060 199.6400V147.6182H511.7940V199.6400 M516.8410 199.6400V92.1552H537.0290V199.6400 M617.7810 199.6400V151.1859H637.9690V199.6400 M643.0160 199.6400V137.5613H663.2040V199.6400 M668.2510 199.6400V117.5969H688.4390V199.6400 M693.4860 199.6400V112.4783H713.6740V199.6400 M718.7210 199.6400V108.3298H738.9090V199.6400 M743.9560 199.6400V106.1769H764.1440V199.6400 M769.1910 199.6400V127.0494H789.3790V199.6400 M794.4260 199.6400V164.8139H814.6140V199.6400" fill="none" stroke="#000000" stroke-width="2.627" />
+    </g>
+    <g id="activations-model-1-ticks">
+      <line x1="482.7738" y1="83.4" x2="482.7738" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="482.7738" y1="197.64" x2="482.7738" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="501.7" y1="83.4" x2="501.7" y2="93.91" stroke="#000000" stroke-width="0.7" />
+      <line x1="501.7" y1="197.64" x2="501.7" y2="187.13" stroke="#000000" stroke-width="0.7" />
+      <line x1="520.6263" y1="83.4" x2="520.6263" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="520.6263" y1="197.64" x2="520.6263" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="539.5525" y1="83.4" x2="539.5525" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="539.5525" y1="197.64" x2="539.5525" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="558.4787" y1="83.4" x2="558.4787" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="558.4787" y1="197.64" x2="558.4787" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="577.405" y1="83.4" x2="577.405" y2="93.91" stroke="#000000" stroke-width="0.7" />
+      <line x1="577.405" y1="197.64" x2="577.405" y2="187.13" stroke="#000000" stroke-width="0.7" />
+      <line x1="596.3312" y1="83.4" x2="596.3312" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="596.3312" y1="197.64" x2="596.3312" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="615.2575" y1="83.4" x2="615.2575" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="615.2575" y1="197.64" x2="615.2575" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="634.1837" y1="83.4" x2="634.1837" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="634.1837" y1="197.64" x2="634.1837" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="653.11" y1="83.4" x2="653.11" y2="93.91" stroke="#000000" stroke-width="0.7" />
+      <line x1="653.11" y1="197.64" x2="653.11" y2="187.13" stroke="#000000" stroke-width="0.7" />
+      <line x1="672.0362" y1="83.4" x2="672.0362" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="672.0362" y1="197.64" x2="672.0362" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="690.9625" y1="83.4" x2="690.9625" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="690.9625" y1="197.64" x2="690.9625" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="709.8887" y1="83.4" x2="709.8887" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="709.8887" y1="197.64" x2="709.8887" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="728.815" y1="83.4" x2="728.815" y2="93.91" stroke="#000000" stroke-width="0.7" />
+      <line x1="728.815" y1="197.64" x2="728.815" y2="187.13" stroke="#000000" stroke-width="0.7" />
+      <line x1="747.7413" y1="83.4" x2="747.7413" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="747.7413" y1="197.64" x2="747.7413" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="766.6675" y1="83.4" x2="766.6675" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="766.6675" y1="197.64" x2="766.6675" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="785.5938" y1="83.4" x2="785.5938" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="785.5938" y1="197.64" x2="785.5938" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="804.52" y1="83.4" x2="804.52" y2="93.91" stroke="#000000" stroke-width="0.7" />
+      <line x1="804.52" y1="197.64" x2="804.52" y2="187.13" stroke="#000000" stroke-width="0.7" />
+      <line x1="823.4462" y1="83.4" x2="823.4462" y2="88.65" stroke="#000000" stroke-width="0.7" />
+      <line x1="823.4462" y1="197.64" x2="823.4462" y2="192.39" stroke="#000000" stroke-width="0.7" />
+      <line x1="475.46" y1="140.52" x2="485.97" y2="140.52" stroke="#000000" stroke-width="0.7" />
+      <line x1="830.77" y1="140.52" x2="820.26" y2="140.52" stroke="#000000" stroke-width="0.7" />
+    </g>
+    <rect x="475.46" y="83.4" width="355.31" height="114.24" fill="none" stroke="#000000" stroke-width="1.75" />
+    <g id="activations-model-1-labels" />
+  </g>
+  <g id="weights-model-2">
+    <g id="weights-model-2-bars" clip-path="url(#weights-model-2-frame)">
+      <g id="weights-model-2-hatching" clip-path="url(#weights-model-2-bins)">
+        <line x1="98.3" y1="220.49" x2="-15.94" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="108.8" y1="220.49" x2="-5.44" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="119.3" y1="220.49" x2="5.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="129.8" y1="220.49" x2="15.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="140.3" y1="220.49" x2="26.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="150.8" y1="220.49" x2="36.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="161.3" y1="220.49" x2="47.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="171.8" y1="220.49" x2="57.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="182.3" y1="220.49" x2="68.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="192.8" y1="220.49" x2="78.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="203.3" y1="220.49" x2="89.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="213.8" y1="220.49" x2="99.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="224.3" y1="220.49" x2="110.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="234.8" y1="220.49" x2="120.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="245.3" y1="220.49" x2="131.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="255.8" y1="220.49" x2="141.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="266.3" y1="220.49" x2="152.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="276.8" y1="220.49" x2="162.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="287.3" y1="220.49" x2="173.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="297.8" y1="220.49" x2="183.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="308.3" y1="220.49" x2="194.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="318.8" y1="220.49" x2="204.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="329.3" y1="220.49" x2="215.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="339.8" y1="220.49" x2="225.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="350.3" y1="220.49" x2="236.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="360.8" y1="220.49" x2="246.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="371.3" y1="220.49" x2="257.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="381.8" y1="220.49" x2="267.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="392.3" y1="220.49" x2="278.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="402.8" y1="220.49" x2="288.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="413.3" y1="220.49" x2="299.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="423.8" y1="220.49" x2="309.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="434.3" y1="220.49" x2="320.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="444.8" y1="220.49" x2="330.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="455.3" y1="220.49" x2="341.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="465.8" y1="220.49" x2="351.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="476.3" y1="220.49" x2="362.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="486.8" y1="220.49" x2="372.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="497.3" y1="220.49" x2="383.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="507.8" y1="220.49" x2="393.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="518.3" y1="220.49" x2="404.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="528.8" y1="220.49" x2="414.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="539.3" y1="220.49" x2="425.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="549.8" y1="220.49" x2="435.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="560.3" y1="220.49" x2="446.06" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="570.8" y1="220.49" x2="456.56" y2="334.73" stroke="#000000" stroke-width="1.77" />
+      </g>
+      <path id="weights-model-2-outlines" d="M115.1468 336.7300V225.9260H139.0732V336.7300 M145.0548 336.7300V242.0901H168.9812V336.7300 M174.9628 336.7300V250.9338H198.8892V336.7300 M204.8708 336.7300V255.5852H228.7972V336.7300 M234.7788 336.7300V265.7751H258.7052V336.7300 M264.6868 336.7300V284.1230H288.6132V336.7300 M294.5948 336.7300V298.1782H318.5212V336.7300 M324.5028 336.7300V310.5621H348.4292V336.7300 M354.4108 336.7300V334.6928H378.3372V336.7300 M384.3188 336.7300V326.1016H408.2452V336.7300" fill="none" stroke="#000000" stroke-width="2.627" />
+    </g>
+    <g id="weights-model-2-ticks">
+      <line x1="112.156" y1="220.49" x2="112.156" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="112.156" y1="334.73" x2="112.156" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="127.11" y1="220.49" x2="127.11" y2="231" stroke="#000000" stroke-width="0.7" />
+      <line x1="127.11" y1="334.73" x2="127.11" y2="324.22" stroke="#000000" stroke-width="0.7" />
+      <line x1="142.064" y1="220.49" x2="142.064" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="142.064" y1="334.73" x2="142.064" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="157.018" y1="220.49" x2="157.018" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="157.018" y1="334.73" x2="157.018" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="171.972" y1="220.49" x2="171.972" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="171.972" y1="334.73" x2="171.972" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="186.926" y1="220.49" x2="186.926" y2="231" stroke="#000000" stroke-width="0.7" />
+      <line x1="186.926" y1="334.73" x2="186.926" y2="324.22" stroke="#000000" stroke-width="0.7" />
+      <line x1="201.88" y1="220.49" x2="201.88" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="201.88" y1="334.73" x2="201.88" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="216.834" y1="220.49" x2="216.834" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="216.834" y1="334.73" x2="216.834" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="231.788" y1="220.49" x2="231.788" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="231.788" y1="334.73" x2="231.788" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="246.742" y1="220.49" x2="246.742" y2="231" stroke="#000000" stroke-width="0.7" />
+      <line x1="246.742" y1="334.73" x2="246.742" y2="324.22" stroke="#000000" stroke-width="0.7" />
+      <line x1="261.696" y1="220.49" x2="261.696" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="261.696" y1="334.73" x2="261.696" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="276.65" y1="220.49" x2="276.65" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="276.65" y1="334.73" x2="276.65" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="291.604" y1="220.49" x2="291.604" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="291.604" y1="334.73" x2="291.604" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="306.558" y1="220.49" x2="306.558" y2="231" stroke="#000000" stroke-width="0.7" />
+      <line x1="306.558" y1="334.73" x2="306.558" y2="324.22" stroke="#000000" stroke-width="0.7" />
+      <line x1="321.512" y1="220.49" x2="321.512" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="321.512" y1="334.73" x2="321.512" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="336.466" y1="220.49" x2="336.466" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="336.466" y1="334.73" x2="336.466" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="351.42" y1="220.49" x2="351.42" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="351.42" y1="334.73" x2="351.42" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="366.374" y1="220.49" x2="366.374" y2="231" stroke="#000000" stroke-width="0.7" />
+      <line x1="366.374" y1="334.73" x2="366.374" y2="324.22" stroke="#000000" stroke-width="0.7" />
+      <line x1="381.328" y1="220.49" x2="381.328" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="381.328" y1="334.73" x2="381.328" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="396.282" y1="220.49" x2="396.282" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="396.282" y1="334.73" x2="396.282" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="411.236" y1="220.49" x2="411.236" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="411.236" y1="334.73" x2="411.236" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="426.19" y1="220.49" x2="426.19" y2="231" stroke="#000000" stroke-width="0.7" />
+      <line x1="426.19" y1="334.73" x2="426.19" y2="324.22" stroke="#000000" stroke-width="0.7" />
+      <line x1="441.144" y1="220.49" x2="441.144" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="441.144" y1="334.73" x2="441.144" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="99" y1="277.61" x2="109.51" y2="277.61" stroke="#000000" stroke-width="0.7" />
+      <line x1="454.31" y1="277.61" x2="443.8" y2="277.61" stroke="#000000" stroke-width="0.7" />
+    </g>
+    <rect x="99" y="220.49" width="355.31" height="114.24" fill="none" stroke="#000000" stroke-width="1.75" />
+    <g id="weights-model-2-labels">
+      <text x="62.6" y="237.59" font-family="Liberation Sans" font-size="22">10</text>
+      <text x="86.6" y="229.79" font-family="Liberation Sans" font-size="16">0</text>
+      <text x="53.5" y="285.79" font-family="Liberation Sans" font-size="22">10</text>
+      <text x="77.5" y="277.99" font-family="Liberation Sans" font-size="16">−2</text>
+      <text x="53.5" y="334.69" font-family="Liberation Sans" font-size="22">10</text>
+      <text x="77.5" y="326.89" font-family="Liberation Sans" font-size="16">−4</text>
+    </g>
+  </g>
+  <g id="activations-model-2">
+    <g id="activations-model-2-bars" clip-path="url(#activations-model-2-frame)">
+      <g id="activations-model-2-hatching" clip-path="url(#activations-model-2-bins)">
+        <line x1="468.39" y1="220.49" x2="354.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="478.89" y1="220.49" x2="364.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="489.39" y1="220.49" x2="375.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="499.89" y1="220.49" x2="385.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="510.39" y1="220.49" x2="396.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="520.89" y1="220.49" x2="406.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="531.39" y1="220.49" x2="417.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="541.89" y1="220.49" x2="427.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="552.39" y1="220.49" x2="438.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="562.89" y1="220.49" x2="448.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="573.39" y1="220.49" x2="459.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="583.89" y1="220.49" x2="469.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="594.39" y1="220.49" x2="480.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="604.89" y1="220.49" x2="490.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="615.39" y1="220.49" x2="501.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="625.89" y1="220.49" x2="511.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="636.39" y1="220.49" x2="522.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="646.89" y1="220.49" x2="532.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="657.39" y1="220.49" x2="543.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="667.89" y1="220.49" x2="553.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="678.39" y1="220.49" x2="564.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="688.89" y1="220.49" x2="574.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="699.39" y1="220.49" x2="585.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="709.89" y1="220.49" x2="595.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="720.39" y1="220.49" x2="606.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="730.89" y1="220.49" x2="616.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="741.39" y1="220.49" x2="627.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="751.89" y1="220.49" x2="637.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="762.39" y1="220.49" x2="648.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="772.89" y1="220.49" x2="658.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="783.39" y1="220.49" x2="669.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="793.89" y1="220.49" x2="679.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="804.39" y1="220.49" x2="690.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="814.89" y1="220.49" x2="700.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="825.39" y1="220.49" x2="711.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="835.89" y1="220.49" x2="721.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="846.39" y1="220.49" x2="732.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="856.89" y1="220.49" x2="742.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="867.39" y1="220.49" x2="753.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="877.89" y1="220.49" x2="763.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="888.39" y1="220.49" x2="774.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="898.89" y1="220.49" x2="784.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="909.39" y1="220.49" x2="795.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="919.89" y1="220.49" x2="805.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="930.39" y1="220.49" x2="816.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="940.89" y1="220.49" x2="826.65" y2="334.73" stroke="#000000" stroke-width="1.77" />
+        <line x1="951.39" y1="220.49" x2="837.15" y2="334.73" stroke="#000000" stroke-width="1.77" />
+      </g>
+      <path id="activations-model-2-outlines" d="M491.6060 336.7300V284.7073H511.7940V336.7300 M516.8410 336.7300V229.2441H537.0290V336.7300 M592.5460 336.7300V293.3052H612.7340V336.7300 M617.7810 336.7300V293.3052H637.9690V336.7300 M643.0160 336.7300V255.2501H663.2040V336.7300 M668.2510 336.7300V248.6854H688.4390V336.7300 M693.4860 336.7300V245.4188H713.6740V336.7300 M718.7210 336.7300V244.5370H738.9090V336.7300 M743.9560 336.7300V257.4538H764.1440V336.7300 M769.1910 336.7300V293.3052H789.3790V336.7300" fill="none" stroke="#000000" stroke-width="2.627" />
+    </g>
+    <g id="activations-model-2-ticks">
+      <line x1="482.7738" y1="220.49" x2="482.7738" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="482.7738" y1="334.73" x2="482.7738" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="501.7" y1="220.49" x2="501.7" y2="231" stroke="#000000" stroke-width="0.7" />
+      <line x1="501.7" y1="334.73" x2="501.7" y2="324.22" stroke="#000000" stroke-width="0.7" />
+      <line x1="520.6263" y1="220.49" x2="520.6263" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="520.6263" y1="334.73" x2="520.6263" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="539.5525" y1="220.49" x2="539.5525" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="539.5525" y1="334.73" x2="539.5525" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="558.4787" y1="220.49" x2="558.4787" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="558.4787" y1="334.73" x2="558.4787" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="577.405" y1="220.49" x2="577.405" y2="231" stroke="#000000" stroke-width="0.7" />
+      <line x1="577.405" y1="334.73" x2="577.405" y2="324.22" stroke="#000000" stroke-width="0.7" />
+      <line x1="596.3312" y1="220.49" x2="596.3312" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="596.3312" y1="334.73" x2="596.3312" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="615.2575" y1="220.49" x2="615.2575" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="615.2575" y1="334.73" x2="615.2575" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="634.1837" y1="220.49" x2="634.1837" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="634.1837" y1="334.73" x2="634.1837" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="653.11" y1="220.49" x2="653.11" y2="231" stroke="#000000" stroke-width="0.7" />
+      <line x1="653.11" y1="334.73" x2="653.11" y2="324.22" stroke="#000000" stroke-width="0.7" />
+      <line x1="672.0362" y1="220.49" x2="672.0362" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="672.0362" y1="334.73" x2="672.0362" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="690.9625" y1="220.49" x2="690.9625" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="690.9625" y1="334.73" x2="690.9625" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="709.8887" y1="220.49" x2="709.8887" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="709.8887" y1="334.73" x2="709.8887" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="728.815" y1="220.49" x2="728.815" y2="231" stroke="#000000" stroke-width="0.7" />
+      <line x1="728.815" y1="334.73" x2="728.815" y2="324.22" stroke="#000000" stroke-width="0.7" />
+      <line x1="747.7413" y1="220.49" x2="747.7413" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="747.7413" y1="334.73" x2="747.7413" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="766.6675" y1="220.49" x2="766.6675" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="766.6675" y1="334.73" x2="766.6675" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="785.5938" y1="220.49" x2="785.5938" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="785.5938" y1="334.73" x2="785.5938" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="804.52" y1="220.49" x2="804.52" y2="231" stroke="#000000" stroke-width="0.7" />
+      <line x1="804.52" y1="334.73" x2="804.52" y2="324.22" stroke="#000000" stroke-width="0.7" />
+      <line x1="823.4462" y1="220.49" x2="823.4462" y2="225.74" stroke="#000000" stroke-width="0.7" />
+      <line x1="823.4462" y1="334.73" x2="823.4462" y2="329.48" stroke="#000000" stroke-width="0.7" />
+      <line x1="475.46" y1="277.61" x2="485.97" y2="277.61" stroke="#000000" stroke-width="0.7" />
+      <line x1="830.77" y1="277.61" x2="820.26" y2="277.61" stroke="#000000" stroke-width="0.7" />
+    </g>
+    <rect x="475.46" y="220.49" width="355.31" height="114.24" fill="none" stroke="#000000" stroke-width="1.75" />
+    <g id="activations-model-2-labels" />
+  </g>
+  <g id="weights-model-3">
+    <g id="weights-model-3-bars" clip-path="url(#weights-model-3-frame)">
+      <g id="weights-model-3-hatching" clip-path="url(#weights-model-3-bins)">
+        <line x1="97.71" y1="357.58" x2="-16.53" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="108.21" y1="357.58" x2="-6.03" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="118.71" y1="357.58" x2="4.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="129.21" y1="357.58" x2="14.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="139.71" y1="357.58" x2="25.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="150.21" y1="357.58" x2="35.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="160.71" y1="357.58" x2="46.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="171.21" y1="357.58" x2="56.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="181.71" y1="357.58" x2="67.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="192.21" y1="357.58" x2="77.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="202.71" y1="357.58" x2="88.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="213.21" y1="357.58" x2="98.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="223.71" y1="357.58" x2="109.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="234.21" y1="357.58" x2="119.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="244.71" y1="357.58" x2="130.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="255.21" y1="357.58" x2="140.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="265.71" y1="357.58" x2="151.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="276.21" y1="357.58" x2="161.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="286.71" y1="357.58" x2="172.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="297.21" y1="357.58" x2="182.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="307.71" y1="357.58" x2="193.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="318.21" y1="357.58" x2="203.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="328.71" y1="357.58" x2="214.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="339.21" y1="357.58" x2="224.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="349.71" y1="357.58" x2="235.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="360.21" y1="357.58" x2="245.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="370.71" y1="357.58" x2="256.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="381.21" y1="357.58" x2="266.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="391.71" y1="357.58" x2="277.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="402.21" y1="357.58" x2="287.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="412.71" y1="357.58" x2="298.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="423.21" y1="357.58" x2="308.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="433.71" y1="357.58" x2="319.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="444.21" y1="357.58" x2="329.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="454.71" y1="357.58" x2="340.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="465.21" y1="357.58" x2="350.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="475.71" y1="357.58" x2="361.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="486.21" y1="357.58" x2="371.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="496.71" y1="357.58" x2="382.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="507.21" y1="357.58" x2="392.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="517.71" y1="357.58" x2="403.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="528.21" y1="357.58" x2="413.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="538.71" y1="357.58" x2="424.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="549.21" y1="357.58" x2="434.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="559.71" y1="357.58" x2="445.47" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="570.21" y1="357.58" x2="455.97" y2="471.82" stroke="#000000" stroke-width="1.77" />
+      </g>
+      <path id="weights-model-3-outlines" d="M115.1468 473.8200V361.2360H139.0732V473.8200 M145.0548 473.8200V380.6020H168.9812V473.8200 M174.9628 473.8200V390.7483H198.8892V473.8200 M204.8708 473.8200V404.0719H228.7972V473.8200 M234.7788 473.8200V424.8523H258.7052V473.8200 M264.6868 473.8200V442.0485H288.6132V473.8200 M294.5948 473.8200V447.6521H318.5212V473.8200 M324.5028 473.8200V458.1645H348.4292V473.8200" fill="none" stroke="#000000" stroke-width="2.627" />
+    </g>
+    <g id="weights-model-3-ticks">
+      <line x1="112.156" y1="357.58" x2="112.156" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="112.156" y1="471.82" x2="112.156" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="127.11" y1="357.58" x2="127.11" y2="368.09" stroke="#000000" stroke-width="0.7" />
+      <line x1="127.11" y1="471.82" x2="127.11" y2="461.31" stroke="#000000" stroke-width="0.7" />
+      <line x1="142.064" y1="357.58" x2="142.064" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="142.064" y1="471.82" x2="142.064" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="157.018" y1="357.58" x2="157.018" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="157.018" y1="471.82" x2="157.018" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="171.972" y1="357.58" x2="171.972" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="171.972" y1="471.82" x2="171.972" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="186.926" y1="357.58" x2="186.926" y2="368.09" stroke="#000000" stroke-width="0.7" />
+      <line x1="186.926" y1="471.82" x2="186.926" y2="461.31" stroke="#000000" stroke-width="0.7" />
+      <line x1="201.88" y1="357.58" x2="201.88" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="201.88" y1="471.82" x2="201.88" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="216.834" y1="357.58" x2="216.834" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="216.834" y1="471.82" x2="216.834" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="231.788" y1="357.58" x2="231.788" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="231.788" y1="471.82" x2="231.788" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="246.742" y1="357.58" x2="246.742" y2="368.09" stroke="#000000" stroke-width="0.7" />
+      <line x1="246.742" y1="471.82" x2="246.742" y2="461.31" stroke="#000000" stroke-width="0.7" />
+      <line x1="261.696" y1="357.58" x2="261.696" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="261.696" y1="471.82" x2="261.696" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="276.65" y1="357.58" x2="276.65" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="276.65" y1="471.82" x2="276.65" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="291.604" y1="357.58" x2="291.604" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="291.604" y1="471.82" x2="291.604" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="306.558" y1="357.58" x2="306.558" y2="368.09" stroke="#000000" stroke-width="0.7" />
+      <line x1="306.558" y1="471.82" x2="306.558" y2="461.31" stroke="#000000" stroke-width="0.7" />
+      <line x1="321.512" y1="357.58" x2="321.512" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="321.512" y1="471.82" x2="321.512" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="336.466" y1="357.58" x2="336.466" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="336.466" y1="471.82" x2="336.466" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="351.42" y1="357.58" x2="351.42" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="351.42" y1="471.82" x2="351.42" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="366.374" y1="357.58" x2="366.374" y2="368.09" stroke="#000000" stroke-width="0.7" />
+      <line x1="366.374" y1="471.82" x2="366.374" y2="461.31" stroke="#000000" stroke-width="0.7" />
+      <line x1="381.328" y1="357.58" x2="381.328" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="381.328" y1="471.82" x2="381.328" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="396.282" y1="357.58" x2="396.282" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="396.282" y1="471.82" x2="396.282" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="411.236" y1="357.58" x2="411.236" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="411.236" y1="471.82" x2="411.236" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="426.19" y1="357.58" x2="426.19" y2="368.09" stroke="#000000" stroke-width="0.7" />
+      <line x1="426.19" y1="471.82" x2="426.19" y2="461.31" stroke="#000000" stroke-width="0.7" />
+      <line x1="441.144" y1="357.58" x2="441.144" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="441.144" y1="471.82" x2="441.144" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="99" y1="414.7" x2="109.51" y2="414.7" stroke="#000000" stroke-width="0.7" />
+      <line x1="454.31" y1="414.7" x2="443.8" y2="414.7" stroke="#000000" stroke-width="0.7" />
+    </g>
+    <rect x="99" y="357.58" width="355.31" height="114.24" fill="none" stroke="#000000" stroke-width="1.75" />
+    <g id="weights-model-3-labels">
+      <text x="62.6" y="374.68" font-family="Liberation Sans" font-size="22">10</text>
+      <text x="86.6" y="366.88" font-family="Liberation Sans" font-size="16">0</text>
+      <text x="53.5" y="422.88" font-family="Liberation Sans" font-size="22">10</text>
+      <text x="77.5" y="415.08" font-family="Liberation Sans" font-size="16">−2</text>
+      <text x="53.5" y="471.78" font-family="Liberation Sans" font-size="22">10</text>
+      <text x="77.5" y="463.98" font-family="Liberation Sans" font-size="16">−4</text>
+      <text x="127.11" y="492.92" font-family="Liberation Sans" font-size="22" text-anchor="middle">0</text>
+      <text x="186.926" y="492.92" font-family="Liberation Sans" font-size="22" text-anchor="middle">2</text>
+      <text x="246.742" y="492.92" font-family="Liberation Sans" font-size="22" text-anchor="middle">4</text>
+      <text x="306.558" y="492.92" font-family="Liberation Sans" font-size="22" text-anchor="middle">6</text>
+      <text x="366.374" y="492.92" font-family="Liberation Sans" font-size="22" text-anchor="middle">8</text>
+      <text x="426.19" y="492.92" font-family="Liberation Sans" font-size="22" text-anchor="middle">10</text>
+      <text x="0" y="0" font-family="Liberation Sans" font-size="26.4" text-anchor="end" transform=" translate(454.31 520.22) scale(0.995 1)">Weight Bit-Width</text>
+    </g>
+  </g>
+  <g id="activations-model-3">
+    <g id="activations-model-3-bars" clip-path="url(#activations-model-3-frame)">
+      <g id="activations-model-3-hatching" clip-path="url(#activations-model-3-bins)">
+        <line x1="467.8" y1="357.58" x2="353.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="478.3" y1="357.58" x2="364.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="488.8" y1="357.58" x2="374.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="499.3" y1="357.58" x2="385.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="509.8" y1="357.58" x2="395.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="520.3" y1="357.58" x2="406.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="530.8" y1="357.58" x2="416.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="541.3" y1="357.58" x2="427.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="551.8" y1="357.58" x2="437.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="562.3" y1="357.58" x2="448.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="572.8" y1="357.58" x2="458.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="583.3" y1="357.58" x2="469.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="593.8" y1="357.58" x2="479.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="604.3" y1="357.58" x2="490.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="614.8" y1="357.58" x2="500.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="625.3" y1="357.58" x2="511.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="635.8" y1="357.58" x2="521.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="646.3" y1="357.58" x2="532.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="656.8" y1="357.58" x2="542.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="667.3" y1="357.58" x2="553.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="677.8" y1="357.58" x2="563.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="688.3" y1="357.58" x2="574.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="698.8" y1="357.58" x2="584.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="709.3" y1="357.58" x2="595.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="719.8" y1="357.58" x2="605.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="730.3" y1="357.58" x2="616.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="740.8" y1="357.58" x2="626.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="751.3" y1="357.58" x2="637.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="761.8" y1="357.58" x2="647.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="772.3" y1="357.58" x2="658.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="782.8" y1="357.58" x2="668.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="793.3" y1="357.58" x2="679.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="803.8" y1="357.58" x2="689.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="814.3" y1="357.58" x2="700.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="824.8" y1="357.58" x2="710.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="835.3" y1="357.58" x2="721.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="845.8" y1="357.58" x2="731.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="856.3" y1="357.58" x2="742.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="866.8" y1="357.58" x2="752.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="877.3" y1="357.58" x2="763.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="887.8" y1="357.58" x2="773.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="898.3" y1="357.58" x2="784.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="908.8" y1="357.58" x2="794.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="919.3" y1="357.58" x2="805.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="929.8" y1="357.58" x2="815.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="940.3" y1="357.58" x2="826.06" y2="471.82" stroke="#000000" stroke-width="1.77" />
+        <line x1="950.8" y1="357.58" x2="836.56" y2="471.82" stroke="#000000" stroke-width="1.77" />
+      </g>
+      <path id="activations-model-3-outlines" d="M491.6060 473.8200V421.7975H511.7940V473.8200 M516.8410 473.8200V366.3353H537.0290V473.8200 M567.3110 473.8200V430.3952H587.4990V473.8200 M592.5460 473.8200V438.9930H612.7340V473.8200 M617.7810 473.8200V387.6041H637.9690V473.8200 M643.0160 473.8200V387.8027H663.2040V473.8200 M668.2510 473.8200V379.6108H688.4390V473.8200 M693.4860 473.8200V385.4407H713.6740V473.8200 M718.7210 473.8200V397.6611H738.9090V473.8200 M743.9560 473.8200V421.7975H764.1440V473.8200" fill="none" stroke="#000000" stroke-width="2.627" />
+    </g>
+    <g id="activations-model-3-ticks">
+      <line x1="482.7738" y1="357.58" x2="482.7738" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="482.7738" y1="471.82" x2="482.7738" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="501.7" y1="357.58" x2="501.7" y2="368.09" stroke="#000000" stroke-width="0.7" />
+      <line x1="501.7" y1="471.82" x2="501.7" y2="461.31" stroke="#000000" stroke-width="0.7" />
+      <line x1="520.6263" y1="357.58" x2="520.6263" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="520.6263" y1="471.82" x2="520.6263" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="539.5525" y1="357.58" x2="539.5525" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="539.5525" y1="471.82" x2="539.5525" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="558.4787" y1="357.58" x2="558.4787" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="558.4787" y1="471.82" x2="558.4787" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="577.405" y1="357.58" x2="577.405" y2="368.09" stroke="#000000" stroke-width="0.7" />
+      <line x1="577.405" y1="471.82" x2="577.405" y2="461.31" stroke="#000000" stroke-width="0.7" />
+      <line x1="596.3312" y1="357.58" x2="596.3312" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="596.3312" y1="471.82" x2="596.3312" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="615.2575" y1="357.58" x2="615.2575" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="615.2575" y1="471.82" x2="615.2575" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="634.1837" y1="357.58" x2="634.1837" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="634.1837" y1="471.82" x2="634.1837" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="653.11" y1="357.58" x2="653.11" y2="368.09" stroke="#000000" stroke-width="0.7" />
+      <line x1="653.11" y1="471.82" x2="653.11" y2="461.31" stroke="#000000" stroke-width="0.7" />
+      <line x1="672.0362" y1="357.58" x2="672.0362" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="672.0362" y1="471.82" x2="672.0362" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="690.9625" y1="357.58" x2="690.9625" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="690.9625" y1="471.82" x2="690.9625" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="709.8887" y1="357.58" x2="709.8887" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="709.8887" y1="471.82" x2="709.8887" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="728.815" y1="357.58" x2="728.815" y2="368.09" stroke="#000000" stroke-width="0.7" />
+      <line x1="728.815" y1="471.82" x2="728.815" y2="461.31" stroke="#000000" stroke-width="0.7" />
+      <line x1="747.7413" y1="357.58" x2="747.7413" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="747.7413" y1="471.82" x2="747.7413" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="766.6675" y1="357.58" x2="766.6675" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="766.6675" y1="471.82" x2="766.6675" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="785.5938" y1="357.58" x2="785.5938" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="785.5938" y1="471.82" x2="785.5938" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="804.52" y1="357.58" x2="804.52" y2="368.09" stroke="#000000" stroke-width="0.7" />
+      <line x1="804.52" y1="471.82" x2="804.52" y2="461.31" stroke="#000000" stroke-width="0.7" />
+      <line x1="823.4462" y1="357.58" x2="823.4462" y2="362.83" stroke="#000000" stroke-width="0.7" />
+      <line x1="823.4462" y1="471.82" x2="823.4462" y2="466.57" stroke="#000000" stroke-width="0.7" />
+      <line x1="475.46" y1="414.7" x2="485.97" y2="414.7" stroke="#000000" stroke-width="0.7" />
+      <line x1="830.77" y1="414.7" x2="820.26" y2="414.7" stroke="#000000" stroke-width="0.7" />
+    </g>
+    <rect x="475.46" y="357.58" width="355.31" height="114.24" fill="none" stroke="#000000" stroke-width="1.75" />
+    <g id="activations-model-3-labels">
+      <text x="501.7" y="492.92" font-family="Liberation Sans" font-size="22" text-anchor="middle">0</text>
+      <text x="577.405" y="492.92" font-family="Liberation Sans" font-size="22" text-anchor="middle">3</text>
+      <text x="653.11" y="492.92" font-family="Liberation Sans" font-size="22" text-anchor="middle">6</text>
+      <text x="728.815" y="492.92" font-family="Liberation Sans" font-size="22" text-anchor="middle">9</text>
+      <text x="804.52" y="492.92" font-family="Liberation Sans" font-size="22" text-anchor="middle">12</text>
+      <text x="0" y="0" font-family="Liberation Sans" font-size="26.4" text-anchor="end" transform=" translate(830.77 520.22) scale(0.995 1)">Data Bit-Width</text>
+    </g>
+  </g>
+  <g id="shared-labels">
+    <text x="0" y="0" font-family="Liberation Sans" font-size="32.77" transform="translate(44.17 197.79) rotate(-90) translate(0 0) scale(0.97 1)">Fraction</text>
+    <text x="0" y="0" font-family="Lato" font-size="28" transform=" translate(840.53 78.22) scale(0.981 1)">Resolution</text>
+    <text x="0" y="0" font-family="DejaVu Sans" font-size="22.2" transform=" translate(848.5 149.1) scale(0.895 1)">1.90</text>
+    <text x="0" y="0" font-family="Lato" font-size="24.83" transform=" translate(896.8 149.1) scale(0.997 1)">mrad</text>
+    <text x="0" y="0" font-family="DejaVu Sans" font-size="22.2" transform=" translate(848.5 287.1) scale(0.895 1)">2.03</text>
+    <text x="0" y="0" font-family="Lato" font-size="24.83" transform=" translate(896.4499999999999 287.1) scale(0.997 1)">mrad</text>
+    <text x="0" y="0" font-family="DejaVu Sans" font-size="22.2" transform=" translate(848.5 423.3) scale(0.895 1)">2.38</text>
+    <text x="0" y="0" font-family="Lato" font-size="24.83" transform=" translate(896.4499999999999 423.3) scale(0.997 1)">mrad</text>
+  </g>
+  <g id="cropped-caption-fragments">
+    <path d="M350 23Q353 17 360 21Q366 25 368 20H370Q368 28 360 25Q353 21 352 24Z M649 20H653Q653 23 657 20H660Q653 28 649 22Z M805 20H807L810 24L809 25Z M982 20H984L980 25L979 24Z" />
+  </g>
+</svg>

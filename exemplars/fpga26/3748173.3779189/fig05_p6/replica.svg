@@ -1,0 +1,611 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg stroke-linejoin="round" stroke-linecap="round" xmlns="http://www.w3.org/2000/svg" width="2130" height="764" viewBox="0 0 2130 764">
+  <title>Implementation and optimization details of the GEMV Engine</title>
+  <g id="canvas">
+    <rect x="1478.78" y="395.18" width="631.06" height="345.87" fill="#F7FAFC" />
+    <rect x="734.35" y="21.04" width="747.86" height="374.14" fill="#F7FAFC" />
+    <rect x="737.78" y="395.18" width="741.0" height="345.87" fill="#FCFCFC" />
+    <rect x="19.67" y="395.18" width="716.96" height="345.87" fill="#F7FAFC" />
+    <rect x="1478.78" y="21.04" width="631.06" height="374.14" fill="#FCFCFC" />
+    <rect x="19.67" y="21.04" width="716.96" height="374.14" fill="#FCFCFC" />
+    <line x1="23.66" y1="395.95" x2="2099.74" y2="395.95" fill="none" stroke="#000000" stroke-width="1.01" stroke-dasharray="7.07 5.05" />
+    <line x1="737.18" y1="21.05" x2="737.18" y2="746.01" fill="none" stroke="#000000" stroke-width="1.01" stroke-dasharray="7.07 5.05" />
+    <line x1="1478.17" y1="21.5" x2="1478.17" y2="739.54" fill="none" stroke="#000000" stroke-width="1.01" stroke-dasharray="7.07 5.05" />
+  </g>
+  <g id="overview">
+    <polygon points="52.3,327.23 276.77,327.23 276.77,70.1 239.56,32.89 52.3,32.89" fill="#F1F2F1" stroke="#000000" stroke-width="2.02" stroke-dasharray="2.02 4.04" />
+    <rect x="180.57" y="206.49" width="82.46" height="24.62" fill="#EDEAF1" />
+    <rect x="67.18" y="206.49" width="45.82" height="24.62" fill="#F1DCDA" />
+    <rect x="113.0" y="206.49" width="67.57" height="24.62" fill="#EBF0DF" />
+    <rect x="301.97" y="63.81" width="52.68" height="28.64" fill="#EBF0DF" />
+    <rect x="477.18" y="273.39" width="29.78" height="28.63" fill="#EDEAF1" />
+    <rect x="353.24" y="273.39" width="29.78" height="28.63" fill="#EDEAF1" />
+    <rect x="547.64" y="63.81" width="30.93" height="28.64" fill="#F1DCDA" />
+    <rect x="408.48" y="63.81" width="30.93" height="28.64" fill="#F1DCDA" />
+    <rect x="298.96" y="126.81" width="315.67" height="120.26" fill="#DBEDF3" stroke="#000000" stroke-width="3.03" />
+    <line x1="343.73" y1="100.45" x2="343.73" y2="116.28" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="343.73,123.36 334.88,114.51 352.58000000000004,114.51" fill="#000000" />
+    <line x1="464.13" y1="100.45" x2="464.13" y2="116.28" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="464.13,123.36 455.28,114.51 472.98,114.51" fill="#000000" />
+    <line x1="586.59" y1="100.45" x2="586.59" y2="116.28" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="586.59,123.36 577.74,114.51 595.44,114.51" fill="#000000" />
+    <text x="0.31 20.11 33.37 47.13 63.10 76.52" y="0.62 -0.37 0.37 0.00 0.37 0.37" transform="translate(300.34 58.59) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">wkvBus</text>
+    <text x="1.02 14.03 28.27 42.61 55.80 70.14" y="0.87 0.00 0.00 0.37 0.00 0.37" transform="translate(301.69 87.68) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">128x8b</text>
+    <text x="0.64 15.31 31.10 39.68 55.91 69.40" y="0.37 0.37 0.37 -0.37 0.37 0.37" transform="translate(429.02 58.59) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">dotAct</text>
+    <text x="-0.31 14.03 28.55 41.57 55.80 69.89 82.90 97.62" y="0.00 0.37 0.87 0.37 0.37 0.87 0.00 0.37" transform="translate(412.43 87.68) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">2x16x12b</text>
+    <text x="0.00 13.45 26.51 42.00 55.52 71.75 84.79" y="0.37 0.37 0.37 0.00 -0.37 0.37 0.37" transform="translate(539.93 58.59) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">axpyAct</text>
+    <text x="-0.31 14.03 28.48 41.77 56.11" y="0.00 0.37 0.87 0.00 0.37" transform="translate(550.51 87.68) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">2x12b</text>
+    <line x1="392.61" y1="248.2" x2="392.61" y2="261.73" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="392.61,268.81 383.76,259.96 401.46000000000004,259.96" fill="#000000" />
+    <line x1="514.76" y1="248.2" x2="514.76" y2="261.73" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="514.76,268.81 505.90999999999997,259.96 523.61,259.96" fill="#000000" />
+    <text x="-0.31 14.03 27.15 41.82 56.16" y="0.00 0.37 0.00 0.00 0.37" transform="translate(356.29 296.93) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">2x32b</text>
+    <text x="0.64 15.31 31.10 39.68 58.53 74.15" y="0.37 0.37 0.37 0.00 0.37 0.37" transform="translate(350.86 326.02) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">dotOut</text>
+    <text x="1.02 14.21 27.35 41.85 55.93" y="0.87 0.37 0.00 0.00 0.37" transform="translate(479.52 296.93) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">1x32b</text>
+    <text x="0.00 13.45 26.51 42.00 55.52 74.25 89.87" y="0.37 0.37 0.37 0.00 0.00 0.37 0.37" transform="translate(466.72 326.02) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">axpyOut</text>
+    <line x1="721.14" y1="133.66" x2="628.62" y2="133.66" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="621.54,133.66 630.39,124.81 630.39,142.51" fill="#000000" />
+    <text x="-0.54 10.57 15.84 27.07 31.95 44.02" y="0.31 0.00 -0.31 0.00 0.31 0.73" transform="translate(642.35 123.44) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">clk x1</text>
+    <line x1="721.14" y1="170.3" x2="628.62" y2="170.3" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="621.54,170.3 630.39,161.45000000000002 630.39,179.15" fill="#000000" />
+    <text x="-0.54 10.63 15.95 27.24 32.15 43.16" y="0.31 0.00 -0.31 0.00 0.31 0.00" transform="translate(642.35 160.12) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">clk x2</text>
+    <text x="-0.31 14.81 28.87 37.77 51.83 58.47 64.49 78.89 86.01 91.31 104.07 126.31" y="-0.62 0.37 0.37 0.37 0.00 0.00 0.37 0.00 0.37 0.37 0.00 -0.37" transform="translate(68.48 197.74) scale(0.95 0.98)" font-family="Inter" font-size="24.34" fill="#000000">Parallelism:</text>
+    <text x="0.26 18.11 32.40 44.88 49.21 61.96 77.84 88.47 100.21 112.69 117.27 132.30 147.71 158.59 163.67 176.17 183.56 188.38" y="0.00 0.73 0.00 0.00 -0.52 0.73 0.73 0.00 0.00 0.00 0.00 0.73 0.73 0.00 0.31 0.31 0.00 0.00" transform="translate(68.48 226.91) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">M=2 K=128 N=1 or 2</text>
+    <text x="-1.02 13.75 29.27 42.79 55.39 62.21 70.68 76.85 89.23 103.62 112.47 119.29 134.39 148.40" y="0.37 0.37 0.37 0.37 0.37 0.62 0.37 0.37 0.37 0.37 0.37 0.37 0.37 0.37" transform="translate(74.21 73.5) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">Specifications</text>
+    <line x1="74.19" y1="75.28" x2="226.81" y2="75.28" fill="none" stroke="#000000" stroke-width="1.21" />
+    <text x="-0.31 15.12 24.16 37.61 50.29 56.08 68.13 74.94 90.06 105.38" y="-0.62 0.37 0.37 0.37 0.37 0.37 0.37 0.37 0.37 -0.37" transform="translate(68.48 125.29) scale(0.95 0.98)" font-family="Inter" font-size="24.34" fill="#000000">Precision:</text>
+    <text x="0.00 19.14 33.30 45.91 50.24 62.99 76.25 90.55 103.02 107.61 121.35 132.60 139.48 154.89 165.99" y="-0.52 0.73 -0.73 0.00 -0.52 -0.31 0.73 0.00 0.00 -0.31 0.31 0.31 0.73 0.73 0.00" transform="translate(68.48 154.47) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">W=4 KV=8 Act=12</text>
+    <text x="-0.64 15.31 31.61 53.58 69.66 84.79 93.52 107.68 113.52 135.64 151.08 165.93 180.40" y="0.00 0.37 0.00 0.37 0.37 0.37 0.37 0.00 0.00 0.37 0.37 0.37 -0.37" transform="translate(68.48 274.34) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">Compute Mode:</text>
+    <text x="0.26 14.79 29.73 41.81 46.89 59.39 67.27 71.86 85.10 98.63 110.59" y="0.00 0.00 -0.31 0.00 0.31 0.31 0.00 -0.31 -0.31 -0.52 0.00" transform="translate(68.48 303.43) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">DOT or AXPY</text>
+    <text x="-0.64 8.22 25.01 33.22 37.76 52.59 67.85 83.64 89.25 107.32 120.59 135.46 144.04 157.92 164.42 178.89 199.00 204.53 219.33 227.98 234.23 243.57 258.30 272.36 277.66 295.50 309.38 331.19 347.30 352.63 366.99 382.33 397.61 404.25 418.97" y="0.87 -0.37 0.87 0.00 -0.37 0.37 0.37 0.00 0.00 0.37 0.37 0.37 0.37 0.37 0.37 0.62 0.00 0.37 0.62 0.00 0.37 0.00 0.37 0.00 0.00 0.00 0.00 -0.37 0.00 0.00 0.37 0.62 0.37 0.37 0.37" transform="translate(172.82 378.58) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">(A) Top Overview of the GEMV Engine</text>
+    <line x1="721.14" y1="206.3" x2="628.62" y2="206.3" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="621.54,206.3 630.39,197.45000000000002 630.39,215.15" fill="#000000" />
+    <line x1="721.14" y1="240.24" x2="628.62" y2="240.24" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="621.54,240.24 630.39,231.39000000000001 630.39,249.09" fill="#000000" />
+    <text x="0.00 13.01 20.64 31.59 42.56 47.13 57.39 62.75 75.74" y="0.31 0.31 0.31 0.31 0.31 0.31 0.31 0.31 0.31" transform="translate(636.81 196.77) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">precision</text>
+    <text x="0.86 19.37 32.15 44.11" y="0.00 0.31 0.31 0.31" transform="translate(637.99 231.19) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">mode</text>
+    <rect x="317.45" y="145.5" width="171.8" height="82.46" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <text x="-0.26 14.51 26.28 44.13" y="0.00 0.00 0.00 -0.31" transform="translate(375.97 180.57) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">GEMV</text>
+    <text x="-0.54 12.75 26.34 44.86 57.87 70.94 77.75" y="0.00 0.31 0.00 0.31 0.31 0.31 0.31" transform="translate(360.75 205.21) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">Compute</text>
+    <rect x="507.56" y="145.5" width="91.63" height="82.46" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <text x="-0.26 14.51 26.28 44.13" y="0.00 0.00 0.00 -0.31" transform="translate(526.07 180.57) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">GEMV</text>
+    <text x="-0.54 13.52 20.98 28.78" y="0.00 0.31 0.31 0.00" transform="translate(537.22 205.21) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">Ctrl</text>
+  </g>
+  <g id="chain_tree">
+    <rect x="35.95" y="621.82" width="167.13" height="40.89" fill="#F1DCDA" stroke="#000000" stroke-width="2.42" />
+    <line x1="75.28" y1="601.5" x2="75.28" y2="612.688" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="75.28,619.28 67.04,611.04 83.52,611.04" fill="#000000" />
+    <line x1="105.12" y1="601.5" x2="105.12" y2="612.688" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="105.12,619.28 96.88000000000001,611.04 113.36,611.04" fill="#000000" />
+    <line x1="133.77" y1="601.5" x2="133.77" y2="612.688" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="133.77,619.28 125.53000000000002,611.04 142.01000000000002,611.04" fill="#000000" />
+    <line x1="161.3" y1="601.5" x2="161.3" y2="612.688" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="161.3,619.28 153.06,611.04 169.54000000000002,611.04" fill="#000000" />
+    <line x1="116.71" y1="664.36" x2="116.71" y2="675.548" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="116.71,682.14 108.47,673.9 124.94999999999999,673.9" fill="#000000" />
+    <rect x="35.95" y="522.11" width="167.13" height="40.89" fill="#EDEAF1" stroke="#000000" stroke-width="2.42" />
+    <line x1="47.61" y1="501.8" x2="47.61" y2="512.9780000000001" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="47.61,519.57 39.37,511.33000000000004 55.85,511.33000000000004" fill="#000000" />
+    <line x1="67.17" y1="501.8" x2="67.17" y2="512.9780000000001" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="67.17,519.57 58.93,511.33000000000004 75.41,511.33000000000004" fill="#000000" />
+    <line x1="87.25" y1="501.8" x2="87.25" y2="512.9780000000001" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="87.25,519.57 79.01,511.33000000000004 95.49,511.33000000000004" fill="#000000" />
+    <line x1="106.78" y1="501.8" x2="106.78" y2="512.9780000000001" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="106.78,519.57 98.54,511.33000000000004 115.02,511.33000000000004" fill="#000000" />
+    <text x="0.20 11.63 21.32 31.08 39.79 49.52 53.23 64.23 72.94 84.87 87.91 98.01 102.67 117.55 129.44 140.75" y="0.00 0.25 -0.41 0.25 0.00 0.00 -0.25 0.00 0.25 0.00 0.25 0.00 0.00 0.00 0.58 0.00" transform="translate(46.18 550.11) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">DSPx2 ALU SIMD=2</text>
+    <line x1="105.41" y1="564.66" x2="105.41" y2="575.838" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="105.41,582.43 97.17,574.1899999999999 113.64999999999999,574.1899999999999" fill="#000000" />
+    <line x1="133.56" y1="501.8" x2="133.56" y2="512.9780000000001" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="133.56,519.57 125.32000000000001,511.33000000000004 141.8,511.33000000000004" fill="#000000" />
+    <line x1="153.12" y1="501.8" x2="153.12" y2="512.9780000000001" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="153.12,519.57 144.88,511.33000000000004 161.36,511.33000000000004" fill="#000000" />
+    <line x1="173.21" y1="501.8" x2="173.21" y2="512.9780000000001" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="173.21,519.57 164.97,511.33000000000004 181.45000000000002,511.33000000000004" fill="#000000" />
+    <line x1="192.73" y1="501.8" x2="192.73" y2="512.9780000000001" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="192.73,519.57 184.48999999999998,511.33000000000004 200.97,511.33000000000004" fill="#000000" />
+    <line x1="133.98" y1="564.66" x2="133.98" y2="575.838" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="133.98,582.43 125.74,574.1899999999999 142.22,574.1899999999999" fill="#000000" />
+    <text x="-0.20 8.45 18.41" y="0.00 0.24 0.57" transform="translate(228.97 444.61) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">Lv1</text>
+    <text x="0.67 9.45 18.91 28.72 32.61 43.96 53.59 62.82" y="0.57 0.00 0.00 0.00 0.00 0.24 -0.41 0.24" transform="translate(208.12 464.0) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">128 DSPs</text>
+    <text x="-0.20 8.51 17.64" y="0.00 0.25 0.00" transform="translate(227.8 536.25) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">Lv2</text>
+    <text x="-0.20 9.60 13.49 24.84 34.48 43.71" y="0.00 0.00 0.00 0.24 -0.41 0.24" transform="translate(216.07 555.74) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">8 DSPs</text>
+    <text x="-0.20 8.51 17.64" y="0.00 0.25 0.00" transform="translate(228.97 636.03) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">Lv3</text>
+    <text x="-0.67 9.64 13.53 24.88 34.51 43.74" y="-0.57 0.00 0.00 0.24 -0.41 0.24" transform="translate(217.23 655.52) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">4 DSPs</text>
+    <rect x="36.7" y="422.27" width="164.91" height="45.71" fill="#DBEDF3" stroke="#000000" stroke-width="2.42" />
+    <polyline points="49.76,409.57 49.76,436.24 69.92,436.24" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="76.51,436.24 68.27000000000001,444.48 68.27000000000001,428.0" fill="#000000" />
+    <polyline points="170.9,457.01 191.67,457.01 191.67,477.72" fill="none" stroke="#000000" stroke-width="2.42" />
+    <polygon points="191.67,484.31 183.42,476.07 199.92,476.07" fill="#000000" />
+    <text x="0.20 11.55 21.19 30.89 39.55 49.35 53.24 67.82 78.53" y="0.00 0.24 -0.41 0.24 0.00 0.00 0.00 -0.24 0.00" transform="translate(80.31 442.38) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">DSPx8 MAC</text>
+    <text x="-0.42 10.41 20.33 29.64 34.19" y="0.00 0.00 0.24 0.24 0.24" transform="translate(101.84 461.77) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">Chain</text>
+    <line x1="283.41" y1="418.36" x2="283.41" y2="682.28" fill="none" stroke="#000000" stroke-width="2.42" stroke-dasharray="2.42 4.85" />
+    <text x="0.20 11.55 21.19 30.89 39.55 49.43 53.00 64.02 72.67 85.12 88.02 98.05 102.69 117.44 129.26 141.37" y="0.00 0.24 -0.41 0.24 0.00 0.00 -0.24 0.00 0.24 0.00 0.24 0.00 0.00 0.00 0.57 0.57" transform="translate(47.15 649.5) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">DSPx2 ALU SIMD=1</text>
+    <text x="-0.20 9.33 18.11" y="0.24 0.57 0.24" transform="translate(556.05 443.06) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">x16</text>
+    <text x="-0.20 8.03" y="0.25 -0.58" transform="translate(564.37 536.92) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">x4</text>
+    <text x="-0.20 8.51" y="0.25 0.00" transform="translate(501.75 646.4) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">x2</text>
+    <text x="-0.64 7.91 23.65 31.87 36.82 53.23 68.25 82.36 89.25" y="0.87 0.00 0.87 0.00 0.00 0.00 0.37 0.37 0.37" transform="translate(162.74 729.6) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">(B) Chain</text>
+    <text x="-0.31" y="0.62" transform="translate(261.65 729.6) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">-</text>
+    <text x="-1.02 14.11 22.66 36.92 51.08 56.93 78.87 85.38 98.75 105.38 121.17 136.25 142.10 149.93 171.90 187.49 193.51 209.10 230.76 245.13 260.80 269.32 283.71 292.56 299.38 314.48" y="-0.37 0.37 0.37 0.37 0.00 0.00 0.37 0.37 0.37 0.37 0.62 0.00 0.00 0.00 0.37 0.00 0.37 0.00 0.37 0.37 0.37 0.37 0.37 0.37 0.37 0.37" transform="translate(269.98 729.6) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">Tree Mixing Implementation</text>
+    <g id="mac-chain-1">
+      <rect x="298.71" y="422.75" width="114.85" height="41.23" fill="#DBEDF3" stroke="#000000" stroke-width="2.75" />
+      <polyline points="307.81,411.29 307.81,431.83 402.47999999999996,431.83" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="409.07,431.83 400.83,440.07 400.83,423.59" fill="#000000" />
+      <polyline points="307.81,457.02 400.59,457.02 400.59,472.11" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="400.59,478.7 392.34999999999997,470.46 408.83,470.46" fill="#000000" />
+      <text x="0.20 14.79 25.58 36.21 39.85 50.68 60.67 70.03 74.61" y="0.00 -0.24 0.00 0.00 0.00 0.00 0.24 0.24 0.24" transform="translate(313.62 450.62) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16" fill="#000000">MAC Chain</text>
+    </g>
+    <g id="mac-chain-2">
+      <rect x="424.7" y="422.75" width="114.85" height="41.23" fill="#DBEDF3" stroke="#000000" stroke-width="2.75" />
+      <polyline points="433.8,411.29 433.8,431.83 528.47,431.83" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="535.06,431.83 526.8199999999999,440.07 526.8199999999999,423.59" fill="#000000" />
+      <polyline points="433.8,457.02 526.5799999999999,457.02 526.5799999999999,472.11" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="526.5799999999999,478.7 518.3399999999999,470.46 534.8199999999999,470.46" fill="#000000" />
+      <text x="0.20 14.79 25.58 36.21 39.85 50.68 60.67 70.03 74.61" y="0.00 -0.24 0.00 0.00 0.00 0.00 0.24 0.24 0.24" transform="translate(439.61 450.62) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16" fill="#000000">MAC Chain</text>
+    </g>
+    <g id="mac-chain-3">
+      <rect x="602.23" y="422.75" width="114.85" height="41.23" fill="#DBEDF3" stroke="#000000" stroke-width="2.75" />
+      <polyline points="611.33,411.29 611.33,431.83 706.0,431.83" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="712.59,431.83 704.35,440.07 704.35,423.59" fill="#000000" />
+      <polyline points="611.33,457.02 704.11,457.02 704.11,472.11" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="704.11,478.7 695.87,470.46 712.35,470.46" fill="#000000" />
+      <text x="0.20 14.79 25.58 36.21 39.85 50.68 60.67 70.03 74.61" y="0.00 -0.24 0.00 0.00 0.00 0.00 0.24 0.24 0.24" transform="translate(617.14 450.62) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16" fill="#000000">MAC Chain</text>
+    </g>
+    <g id="reduction-chain-1">
+      <rect x="306.57" y="522.31" width="114.84" height="36.88" fill="#EDEAF1" stroke="#000000" stroke-width="2.75" />
+      <line x1="326.36" y1="503.97999999999996" x2="326.36" y2="513.428" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="326.36,520.02 318.12,511.78 334.6,511.78" fill="#000000" />
+      <text x="-0.20 7.98" y="0.24 -0.57" transform="translate(335.44 517.53) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16" fill="#000000">x4</text>
+      <line x1="378.18" y1="503.97999999999996" x2="378.18" y2="513.428" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="378.18,520.02 369.94,511.78 386.42,511.78" fill="#000000" />
+      <text x="-0.20 7.98" y="0.24 -0.57" transform="translate(387.26 517.53) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16" fill="#000000">x4</text>
+      <line x1="350.76" y1="560.67" x2="350.76" y2="570.1179999999999" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="350.76,576.7099999999999 342.52,568.4699999999999 359.0,568.4699999999999" fill="#000000" />
+      <line x1="375.32" y1="560.67" x2="375.32" y2="570.1179999999999" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="375.32,576.7099999999999 367.08,568.4699999999999 383.56,568.4699999999999" fill="#000000" />
+      <line x1="397.63999999999993" y1="542.4799999999999" x2="409.58799999999997" y2="542.4799999999999" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="416.17999999999995,542.4799999999999 407.93999999999994,550.7199999999999 407.93999999999994,534.2399999999999" fill="#000000" />
+      <text x="0.00 10.93 19.59 31.44 35.07 45.83 55.75 65.09 69.64" y="-0.24 0.00 0.24 0.00 0.00 0.00 0.24 0.24 0.24" transform="translate(315.27 546.91) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16" fill="#000000">ALU Chain</text>
+    </g>
+    <g id="reduction-chain-2">
+      <rect x="432.7" y="522.31" width="114.84" height="36.88" fill="#EDEAF1" stroke="#000000" stroke-width="2.75" />
+      <line x1="452.49" y1="503.97999999999996" x2="452.49" y2="513.428" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="452.49,520.02 444.25,511.78 460.73,511.78" fill="#000000" />
+      <text x="-0.20 7.98" y="0.24 -0.57" transform="translate(461.57 517.53) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16" fill="#000000">x4</text>
+      <line x1="504.31" y1="503.97999999999996" x2="504.31" y2="513.428" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="504.31,520.02 496.07,511.78 512.55,511.78" fill="#000000" />
+      <text x="-0.20 7.98" y="0.24 -0.57" transform="translate(513.39 517.53) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16" fill="#000000">x4</text>
+      <line x1="476.89" y1="560.67" x2="476.89" y2="570.1179999999999" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="476.89,576.7099999999999 468.65,568.4699999999999 485.13,568.4699999999999" fill="#000000" />
+      <line x1="501.45" y1="560.67" x2="501.45" y2="570.1179999999999" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="501.45,576.7099999999999 493.21,568.4699999999999 509.69,568.4699999999999" fill="#000000" />
+      <line x1="523.77" y1="542.4799999999999" x2="535.718" y2="542.4799999999999" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="542.31,542.4799999999999 534.0699999999999,550.7199999999999 534.0699999999999,534.2399999999999" fill="#000000" />
+      <text x="0.00 10.93 19.59 31.44 35.07 45.83 55.75 65.09 69.64" y="-0.24 0.00 0.24 0.00 0.00 0.00 0.24 0.24 0.24" transform="translate(441.4 546.91) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16" fill="#000000">ALU Chain</text>
+    </g>
+    <g id="reduction-chain-3">
+      <rect x="603.44" y="522.31" width="114.84" height="36.88" fill="#EDEAF1" stroke="#000000" stroke-width="2.75" />
+      <line x1="623.23" y1="503.97999999999996" x2="623.23" y2="513.428" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="623.23,520.02 614.99,511.78 631.47,511.78" fill="#000000" />
+      <text x="-0.20 7.98" y="0.24 -0.57" transform="translate(632.3100000000001 517.53) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16" fill="#000000">x4</text>
+      <line x1="675.0500000000001" y1="503.97999999999996" x2="675.0500000000001" y2="513.428" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="675.0500000000001,520.02 666.8100000000001,511.78 683.2900000000001,511.78" fill="#000000" />
+      <text x="-0.20 7.98" y="0.24 -0.57" transform="translate(684.1300000000001 517.53) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16" fill="#000000">x4</text>
+      <line x1="647.6300000000001" y1="560.67" x2="647.6300000000001" y2="570.1179999999999" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="647.6300000000001,576.7099999999999 639.3900000000001,568.4699999999999 655.8700000000001,568.4699999999999" fill="#000000" />
+      <line x1="672.19" y1="560.67" x2="672.19" y2="570.1179999999999" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="672.19,576.7099999999999 663.95,568.4699999999999 680.4300000000001,568.4699999999999" fill="#000000" />
+      <line x1="694.5100000000001" y1="542.4799999999999" x2="706.4580000000001" y2="542.4799999999999" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="713.0500000000001,542.4799999999999 704.8100000000001,550.7199999999999 704.8100000000001,534.2399999999999" fill="#000000" />
+      <text x="0.00 10.93 19.59 31.44 35.07 45.83 55.75 65.09 69.64" y="-0.24 0.00 0.24 0.00 0.00 0.00 0.24 0.24 0.24" transform="translate(612.1400000000001 546.91) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16" fill="#000000">ALU Chain</text>
+    </g>
+    <g id="final-chain-1">
+      <rect x="370.08" y="623.16" width="118.75" height="36.88" fill="#F1DCDA" stroke="#000000" stroke-width="2.75" />
+      <line x1="390.84" y1="604.8299999999999" x2="390.84" y2="614.278" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="390.84,620.87 382.59999999999997,612.63 399.08,612.63" fill="#000000" />
+      <line x1="418.9" y1="604.8299999999999" x2="418.9" y2="614.278" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="418.9,620.87 410.65999999999997,612.63 427.14,612.63" fill="#000000" />
+      <line x1="445.83" y1="604.8299999999999" x2="445.83" y2="614.278" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="445.83,620.87 437.59,612.63 454.07,612.63" fill="#000000" />
+      <line x1="471.73" y1="604.8299999999999" x2="471.73" y2="614.278" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="471.73,620.87 463.49,612.63 479.97,612.63" fill="#000000" />
+      <line x1="429.78999999999996" y1="661.52" x2="429.78999999999996" y2="670.968" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="429.78999999999996,677.56 421.54999999999995,669.3199999999999 438.03,669.3199999999999" fill="#000000" />
+      <line x1="461.74999999999994" y1="640.9599999999999" x2="473.698" y2="640.9599999999999" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="480.28999999999996,640.9599999999999 472.04999999999995,649.1999999999999 472.04999999999995,632.7199999999999" fill="#000000" />
+      <text x="0.00 10.93 19.59 31.44 35.07 45.83 55.75 65.09 69.64" y="-0.24 0.00 0.24 0.00 0.00 0.00 0.24 0.24 0.24" transform="translate(378.78 647.76) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16" fill="#000000">ALU Chain</text>
+    </g>
+    <g id="final-chain-2">
+      <rect x="530.84" y="623.16" width="118.75" height="36.88" fill="#F1DCDA" stroke="#000000" stroke-width="2.75" />
+      <line x1="551.6" y1="604.8299999999999" x2="551.6" y2="614.278" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="551.6,620.87 543.36,612.63 559.84,612.63" fill="#000000" />
+      <line x1="579.6600000000001" y1="604.8299999999999" x2="579.6600000000001" y2="614.278" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="579.6600000000001,620.87 571.4200000000001,612.63 587.9000000000001,612.63" fill="#000000" />
+      <line x1="606.59" y1="604.8299999999999" x2="606.59" y2="614.278" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="606.59,620.87 598.35,612.63 614.83,612.63" fill="#000000" />
+      <line x1="632.49" y1="604.8299999999999" x2="632.49" y2="614.278" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="632.49,620.87 624.25,612.63 640.73,612.63" fill="#000000" />
+      <line x1="590.5500000000001" y1="661.52" x2="590.5500000000001" y2="670.968" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="590.5500000000001,677.56 582.3100000000001,669.3199999999999 598.7900000000001,669.3199999999999" fill="#000000" />
+      <line x1="622.5100000000001" y1="640.9599999999999" x2="634.4580000000001" y2="640.9599999999999" fill="none" stroke="#000000" stroke-width="2.68" />
+      <polygon points="641.0500000000001,640.9599999999999 632.8100000000001,649.1999999999999 632.8100000000001,632.7199999999999" fill="#000000" />
+      <text x="0.00 10.93 19.59 31.44 35.07 45.83 55.75 65.09 69.64" y="-0.24 0.00 0.24 0.00 0.00 0.00 0.24 0.24 0.24" transform="translate(539.5400000000001 647.76) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16" fill="#000000">ALU Chain</text>
+    </g>
+    <circle cx="554.3" cy="456.1" r="1.15" fill="#000000" />
+    <circle cx="559.5999999999999" cy="456.1" r="1.15" fill="#000000" />
+    <circle cx="564.9" cy="456.1" r="1.15" fill="#000000" />
+    <circle cx="574.0999999999999" cy="456.1" r="1.15" fill="#000000" />
+    <circle cx="579.4" cy="456.1" r="1.15" fill="#000000" />
+    <circle cx="584.6999999999999" cy="456.1" r="1.15" fill="#000000" />
+    <circle cx="558.1" cy="550.0" r="1.15" fill="#000000" />
+    <circle cx="563.4" cy="550.0" r="1.15" fill="#000000" />
+    <circle cx="568.7" cy="550.0" r="1.15" fill="#000000" />
+    <circle cx="577.9" cy="550.0" r="1.15" fill="#000000" />
+    <circle cx="583.2" cy="550.0" r="1.15" fill="#000000" />
+    <circle cx="588.5" cy="550.0" r="1.15" fill="#000000" />
+  </g>
+  <g id="packing">
+    <text x="-0.64 7.58 23.96 32.18 37.74 56.11 71.60 86.06 94.87 108.93 124.59 139.24 145.03 160.14 172.77 185.32 199.20 206.32 221.66 236.63 242.25 256.31 271.97 286.62 291.93 307.82 316.40 329.92 342.98 348.34 360.87 367.20 382.30 397.33 402.38 417.46 437.88 444.87 452.78 465.94 481.28 487.89 503.22" y="0.87 0.00 0.87 0.00 0.00 0.37 0.37 0.37 0.37 0.37 0.37 0.00 -0.62 0.37 0.37 -0.37 0.37 0.37 0.62 0.00 0.37 0.37 0.37 0.00 -0.62 0.37 0.37 0.37 0.37 0.37 0.37 0.37 0.37 0.00 0.37 0.62 0.37 0.37 0.37 0.00 0.37 0.37 0.62" transform="translate(865.46 378.58) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">(C) Operand Packing and Precision Switching</text>
+    <rect x="912.28" y="309.95" width="501.65" height="25.64" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <rect x="1179.15" y="309.95" width="234.78" height="25.64" fill="#EDEAF1" stroke="#000000" stroke-width="3.03" />
+    <line x1="785.38" y1="179.35" x2="1442.58" y2="179.35" fill="none" stroke="#000000" stroke-width="3.03" stroke-dasharray="3.03 6.06" />
+    <rect x="1024.53" y="45.21" width="389.39" height="21.34" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <rect x="1024.53" y="76.84" width="389.39" height="21.34" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <rect x="1189.45" y="111.02" width="224.48" height="21.35" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <rect x="912.28" y="142.4" width="501.65" height="25.64" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <rect x="1024.53" y="209.57" width="389.39" height="21.34" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <rect x="1024.53" y="241.24" width="389.39" height="21.35" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <rect x="1189.45" y="275.43" width="224.48" height="21.34" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <rect x="784.61" y="38.23" width="40.09" height="20.16" fill="#EBF0DF" stroke="#000000" stroke-width="3.03" />
+    <rect x="824.69" y="38.23" width="40.09" height="20.16" fill="#DBEDF3" stroke="#000000" stroke-width="3.03" />
+    <text x="-0.86 12.01" y="-0.73 0.31" transform="translate(792.93 84.08) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">4b</text>
+    <text x="-0.86 12.01" y="-0.73 0.31" transform="translate(832.0 84.08) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">4b</text>
+    <text x="-0.26 11.49" y="0.00 0.31" transform="translate(811.16 250.18) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">8b</text>
+    <rect x="1366.9" y="76.84" width="47.04" height="21.34" fill="#DBEDF3" stroke="#000000" stroke-width="3.03" />
+    <rect x="1058.42" y="45.21" width="47.04" height="21.34" fill="#EBF0DF" stroke="#000000" stroke-width="3.03" />
+    <rect x="1287.67" y="111.02" width="126.27" height="21.35" fill="#F1DCDA" stroke="#000000" stroke-width="3.03" />
+    <rect x="1217.53" y="142.4" width="196.42" height="25.64" fill="#EDEAF1" stroke="#000000" stroke-width="3.03" />
+    <rect x="954.43" y="142.4" width="188.88" height="25.64" fill="#EDEAF1" stroke="#000000" stroke-width="3.03" />
+    <rect x="1063.39" y="209.57" width="47.04" height="21.34" fill="#EBF0DF" stroke="#000000" stroke-width="3.03" />
+    <rect x="1287.67" y="275.43" width="126.27" height="21.34" fill="#F1DCDA" stroke="#000000" stroke-width="3.03" />
+    <text x="0.20 4.63 17.03 31.61 44.06 55.88 64.24 71.23 79.78" y="0.00 0.00 0.00 0.00 0.00 0.00 0.57 0.57 0.57" transform="translate(905.98 209.25) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">INMODE[1]</text>
+    <text x="0.00 9.50 19.59 25.52 35.22 39.07 51.00 60.58 66.09 75.86" y="0.24 0.24 0.24 0.24 0.00 0.00 0.24 0.24 0.24 0.24" transform="translate(905.82 228.65) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">Zero Gated</text>
+    <text x="0.00 18.54 31.61 46.25 57.35" y="-0.52 -0.73 -0.31 0.73 0.00" transform="translate(791.28 114.91) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">W4A12</text>
+    <text x="0.26 18.37 31.63 43.59" y="0.00 0.31 0.31 0.31" transform="translate(797.86 139.15) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">Mode</text>
+    <text x="-0.26 12.49 25.76 37.76 52.89 63.52" y="-0.52 -0.31 0.00 -0.31 0.73 0.00" transform="translate(788.37 279.88) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">KV8A12</text>
+    <text x="0.26 18.37 31.63 43.59" y="0.00 0.31 0.31 0.31" transform="translate(798.06 304.12) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">Mode</text>
+    <rect x="784.61" y="201.3" width="40.09" height="20.15" fill="#EBF0DF" stroke="#000000" stroke-width="3.03" />
+    <rect x="824.69" y="201.3" width="40.09" height="20.15" fill="#DBEDF3" stroke="#000000" stroke-width="3.03" />
+    <rect x="1366.9" y="241.24" width="47.04" height="21.35" fill="#DBEDF3" stroke="#000000" stroke-width="3.03" />
+    <rect x="1320.04" y="241.24" width="47.03" height="21.35" fill="#EBF0DF" stroke="#000000" stroke-width="3.03" />
+    <text x="0.00" y="-0.31" transform="translate(1429.12 62.55) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">A</text>
+    <text x="0.26" y="0.00" transform="translate(1429.12 93.5) scale(0.95 0.98)" font-family="Inter" font-size="20.46" fill="#000000">D</text>
+    <text x="-0.26" y="0.00" transform="translate(1429.12 127.31) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">B</text>
+    <text x="-0.26" y="-0.52" transform="translate(1429.12 158.75) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">P</text>
+    <text x="0.00" y="-0.31" transform="translate(1429.12 227.03) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">A</text>
+    <text x="0.26" y="0.00" transform="translate(1429.12 257.94) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">D</text>
+    <text x="-0.26" y="0.00" transform="translate(1429.12 291.8) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">B</text>
+    <text x="-0.26" y="-0.52" transform="translate(1429.12 323.19) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">P</text>
+    <text x="0.67 9.45 18.91" y="0.57 0.00 0.24" transform="translate(1334.78 292.85) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">12b</text>
+    <text x="0.67 9.45 18.91" y="0.57 0.00 0.24" transform="translate(1334.78 127.92) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">12b</text>
+    <text x="-0.68 9.50" y="-0.58 0.25" transform="translate(1334.7 257.45) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">4b</text>
+    <text x="-0.68 9.50" y="-0.58 0.25" transform="translate(1380.84 257.45) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">4b</text>
+    <text x="-0.67 9.44" y="-0.57 0.24" transform="translate(1079.27 225.86) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">4b</text>
+    <text x="-0.68 9.50" y="-0.58 0.25" transform="translate(1380.84 94.67) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">4b</text>
+    <text x="0.54" y="0.73" transform="translate(999.56 78.06) scale(0.95 0.98)" font-family="Inter" font-size="20.46" fill="#000000">+</text>
+    <text x="0.54" y="0.73" transform="translate(999.56 244.85) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">+</text>
+    <text x="-0.26" y="0.31" transform="translate(1155.51 129.09) scale(0.95 0.98)" font-family="Inter" font-size="20.46" fill="#000000">x</text>
+    <text x="-0.26" y="0.31" transform="translate(1155.51 291.11) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">x</text>
+    <text x="-0.26" y="0.73" transform="translate(890.79 158.67) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">=</text>
+    <text x="-0.26" y="0.73" transform="translate(890.79 324.28) scale(0.95 0.98)" font-family="Inter" font-size="20.46" fill="#000000">=</text>
+    <text x="0.68 9.47 18.66 29.57 33.15 42.32 48.37 53.86 63.94 69.86 73.43 82.18 90.33 99.11 109.77 124.56 134.31 138.68 148.27 154.17 158.54 168.93" y="0.58 0.00 0.25 0.00 0.25 0.41 0.25 0.25 0.25 0.00 0.25 0.25 0.25 0.25 0.00 0.25 0.00 0.25 0.25 0.25 0.25 0.25" transform="translate(1231.79 161.37) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">18b after accumulation</text>
+    <text x="-0.20 9.47 18.66 29.57 33.15 38.78 49.16 55.08 59.57 69.35 79.96 85.65 89.74 93.60 102.79 112.46 123.38 126.95 132.58 142.97 148.88 152.46 161.42 170.29 180.81" y="0.00 0.00 0.25 0.00 0.41 0.25 0.25 0.00 0.25 0.25 0.25 -0.58 0.00 0.00 0.00 0.25 0.00 0.41 0.25 0.25 0.00 0.25 0.25 0.25 0.00" transform="translate(1203.8 329.61) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">22b for dot, 32b for axpy</text>
+    <line x1="1323.11" y1="76.85" x2="1323.11" y2="98.18" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1339.27" y1="33.62" x2="1339.27" y2="84.72" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1339.27,91.8 1330.42,82.95 1348.12,82.95" fill="#000000" />
+    <text x="0.20 14.89 23.38 30.99 40.15 49.92" y="0.00 0.24 0.24 -0.24 0.24 0.24" transform="translate(1347.39 38.31) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">Masked</text>
+    <text x="-0.67 9.44" y="-0.57 0.24" transform="translate(1073.58 62.35) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">4b</text>
+    <text x="0.68 9.47 18.66 29.57 33.15 42.32 48.37 53.86 63.94 69.86 73.43 82.18 90.33 99.11 109.77 124.56 134.31 138.68 148.27 154.17 158.54 168.93" y="0.58 0.00 0.25 0.00 0.25 0.41 0.25 0.25 0.25 0.00 0.25 0.25 0.25 0.25 0.00 0.25 0.00 0.25 0.25 0.25 0.25 0.25" transform="translate(964.16 161.37) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">18b after accumulation</text>
+    <polyline points="994.75,200.2 1224.52,200.2 1224.52,218.51" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1224.52,225.58 1215.67,216.73000000000002 1233.37,216.73000000000002" fill="#000000" />
+    <text x="-0.67 7.34 11.92 22.11 32.10 35.96 45.10 54.43 59.94 69.49 79.95" y="0.24 0.24 0.41 0.24 0.00 0.24 0.24 0.24 0.24 0.24 0.24" transform="translate(1152.0 92.61) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">sign extend</text>
+    <text x="-0.67 7.34 11.92 22.11 32.10 35.96 45.10 54.43 59.94 69.49 79.95" y="0.24 0.24 0.41 0.24 0.00 0.24 0.24 0.24 0.24 0.24 0.24" transform="translate(1152.0 256.69) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">sign extend</text>
+    <rect x="1129.9" y="81.18" width="14.89" height="13.04" fill="#DBEDF3" />
+    <rect x="1129.9" y="245.75" width="14.89" height="13.04" fill="#EBF0DF" />
+  </g>
+  <g id="dot">
+    <text x="-0.64 8.52 26.74 34.96 40.85 59.07 74.53 89.20 105.94 112.07 126.23 132.12 150.34 164.78 173.35 187.16 192.11 208.03 222.47 230.74 244.90 250.49 264.93" y="0.87 0.00 0.87 0.00 0.00 0.37 0.37 0.37 0.00 0.37 0.00 0.00 0.37 0.37 0.37 0.00 -0.37 0.37 0.37 0.37 0.00 0.37 0.37" transform="translate(910.35 729.6) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">(D) Double Data Rate at</text>
+    <text x="0.31 17.86 35.70 50.52 56.42 78.54 93.97 108.34" y="0.00 0.00 -0.37 0.00 0.00 0.37 0.37 0.37" transform="translate(1173.94 729.6) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">DOT Mode</text>
+    <line x1="1173.61" y1="730.96" x2="1290.3" y2="730.96" fill="none" stroke="#000000" stroke-width="1.21" />
+    <line x1="842.14" y1="413.66" x2="842.14" y2="430.7" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="873.46" y1="413.66" x2="873.46" y2="430.7" fill="none" stroke="#000000" stroke-width="3.03" />
+    <rect x="828.85" y="495.76" width="165.32" height="169.3" fill="#DBEDF3" stroke="#000000" stroke-width="3.03" />
+    <rect x="817.98" y="492.0" width="21.76" height="182.47" fill="#FCFCFC" />
+    <rect x="817.98" y="655.66" width="184.9" height="18.81" fill="#FCFCFC" />
+    <rect x="885.42" y="522.17" width="31.44" height="54.98" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <polyline points="885.42,549.05 901.7,557.54 885.42,566.03" fill="none" stroke="#000000" stroke-width="3.03" />
+    <rect x="940.16" y="522.17" width="31.44" height="54.98" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <polyline points="940.16,549.05 956.45,557.54 940.16,566.03" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="977.58,609.92 880.57,609.92 906.06,633.75 952.08,633.75" fill="#F1DCDA" />
+    <polygon points="977.58,609.92 952.08,633.75 906.06,633.75 880.57,609.92" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="899.88" y1="577.15" x2="899.88" y2="607.76" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="954.1" y1="577.15" x2="954.1" y2="607.76" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="930.59" y1="634.35" x2="930.59" y2="663.99" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polyline points="858.31,484.02 858.31,538.46 874.71,538.46" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="881.82,538.46 872.97,547.3000000000001 872.97,529.62" fill="#000000" />
+    <line x1="917.7" y1="538.8" x2="940.16" y2="538.8" fill="none" stroke="#000000" stroke-width="3.03" />
+    <g id="dsp-1">
+      <rect x="1017.82" y="495.3" width="100.46" height="103.36" fill="#DBEDF3" stroke="#000000" stroke-width="3.3" />
+      <rect x="1011.19" y="493.01" width="13.22" height="111.4" fill="#FCFCFC" />
+      <rect x="1011.19" y="592.92" width="112.36" height="11.49" fill="#FCFCFC" />
+      <rect x="1042.26" y="511.43" width="21.76" height="33.56" fill="#FFFFFF" stroke="#000000" stroke-width="3.32" />
+      <polyline points="1042.26,527.84 1053.53,533.02 1042.26,538.2" fill="none" stroke="#000000" stroke-width="3.2" />
+      <rect x="1080.16" y="511.43" width="21.76" height="33.56" fill="#FFFFFF" stroke="#000000" stroke-width="3.32" />
+      <polyline points="1080.16,527.84 1091.43,533.02 1080.16,538.2" fill="none" stroke="#000000" stroke-width="3.2" />
+      <polygon points="1038.91,565 1106.06,565 1088.4,579.32 1056.5700000000002,579.32" fill="#F1DCDA" stroke="#000000" stroke-width="3.2" />
+      <line x1="1052.28" y1="544.99" x2="1052.28" y2="563.68" fill="none" stroke="#000000" stroke-width="3.03" />
+      <line x1="1089.78" y1="544.99" x2="1089.78" y2="563.68" fill="none" stroke="#000000" stroke-width="3.03" />
+      <line x1="1073.53" y1="579.32" x2="1073.53" y2="598.01" fill="none" stroke="#000000" stroke-width="3.03" />
+      <line x1="1064.6100000000001" y1="521.58" x2="1080.16" y2="521.58" fill="none" stroke="#000000" stroke-width="3.03" />
+    </g>
+    <g id="dsp-2">
+      <rect x="1127.59" y="495.3" width="100.46" height="103.36" fill="#DBEDF3" stroke="#000000" stroke-width="3.3" />
+      <rect x="1120.9599999999998" y="493.01" width="13.22" height="111.4" fill="#FCFCFC" />
+      <rect x="1120.9599999999998" y="592.92" width="112.36" height="11.49" fill="#FCFCFC" />
+      <rect x="1152.03" y="511.43" width="21.76" height="33.56" fill="#FFFFFF" stroke="#000000" stroke-width="3.32" />
+      <polyline points="1152.03,527.84 1163.3,533.02 1152.03,538.2" fill="none" stroke="#000000" stroke-width="3.2" />
+      <rect x="1189.9299999999998" y="511.43" width="21.76" height="33.56" fill="#FFFFFF" stroke="#000000" stroke-width="3.32" />
+      <polyline points="1189.9299999999998,527.84 1201.1999999999998,533.02 1189.9299999999998,538.2" fill="none" stroke="#000000" stroke-width="3.2" />
+      <polygon points="1148.6799999999998,565 1215.83,565 1198.1699999999998,579.32 1166.34,579.32" fill="#F1DCDA" stroke="#000000" stroke-width="3.2" />
+      <line x1="1162.05" y1="544.99" x2="1162.05" y2="563.68" fill="none" stroke="#000000" stroke-width="3.03" />
+      <line x1="1199.55" y1="544.99" x2="1199.55" y2="563.68" fill="none" stroke="#000000" stroke-width="3.03" />
+      <line x1="1183.3" y1="579.32" x2="1183.3" y2="598.01" fill="none" stroke="#000000" stroke-width="3.03" />
+      <line x1="1174.3799999999999" y1="521.58" x2="1189.9299999999998" y2="521.58" fill="none" stroke="#000000" stroke-width="3.03" />
+    </g>
+    <g id="dsp-7">
+      <rect x="1315.15" y="495.3" width="100.46" height="103.36" fill="#DBEDF3" stroke="#000000" stroke-width="3.3" />
+      <rect x="1308.52" y="493.01" width="13.22" height="111.4" fill="#FCFCFC" />
+      <rect x="1308.52" y="592.92" width="112.36" height="11.49" fill="#FCFCFC" />
+      <rect x="1339.5900000000001" y="511.43" width="21.76" height="33.56" fill="#FFFFFF" stroke="#000000" stroke-width="3.32" />
+      <polyline points="1339.5900000000001,527.84 1350.8600000000001,533.02 1339.5900000000001,538.2" fill="none" stroke="#000000" stroke-width="3.2" />
+      <rect x="1377.49" y="511.43" width="21.76" height="33.56" fill="#FFFFFF" stroke="#000000" stroke-width="3.32" />
+      <polyline points="1377.49,527.84 1388.76,533.02 1377.49,538.2" fill="none" stroke="#000000" stroke-width="3.2" />
+      <polygon points="1336.24,565 1403.39,565 1385.73,579.32 1353.9,579.32" fill="#F1DCDA" stroke="#000000" stroke-width="3.2" />
+      <line x1="1349.6100000000001" y1="544.99" x2="1349.6100000000001" y2="563.68" fill="none" stroke="#000000" stroke-width="3.03" />
+      <line x1="1387.1100000000001" y1="544.99" x2="1387.1100000000001" y2="563.68" fill="none" stroke="#000000" stroke-width="3.03" />
+      <line x1="1370.8600000000001" y1="579.32" x2="1370.8600000000001" y2="598.01" fill="none" stroke="#000000" stroke-width="3.03" />
+      <line x1="1361.94" y1="521.58" x2="1377.49" y2="521.58" fill="none" stroke="#000000" stroke-width="3.03" />
+    </g>
+    <polygon points="898.59,431.62 818.51,431.62 839.56,444.67 877.54,444.67" fill="#EDEAF1" />
+    <polygon points="898.59,431.62 877.54,444.67 839.56,444.67 818.51,431.62" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1102.02" y1="521.58" x2="1141.77" y2="521.58" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1148.85,521.58 1140.0,530.4300000000001 1140.0,512.73" fill="#000000" />
+    <line x1="1211.51" y1="521.58" x2="1241.0" y2="521.58" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1248.08,521.58 1239.23,530.4300000000001 1239.23,512.73" fill="#000000" />
+    <line x1="1302.1" y1="521.58" x2="1331.5800000000002" y2="521.58" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1338.66,521.58 1329.8100000000002,530.4300000000001 1329.8100000000002,512.73" fill="#000000" />
+    <text x="-0.20 8.45" y="0.24 0.00" transform="translate(1265.09 530.62) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">x8</text>
+    <polyline points="893.94,623.0 817.98,623.0 817.98,564.57" fill="none" stroke="#000000" stroke-width="3.03" />
+    <text x="0.20 4.63 17.13 31.81 44.35 56.27 64.57 70.27 80.30" y="0.00 0.00 0.00 0.00 0.00 0.00 0.57 -0.57 0.57" transform="translate(804.49 617.7) rotate(-90) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">INMODE[4]</text>
+    <line x1="858.95" y1="445.2" x2="858.95" y2="468.12" fill="none" stroke="#000000" stroke-width="3.03" />
+    <rect x="824.73" y="466.95" width="57.39" height="16.17" fill="#EDEAF1" stroke="#000000" stroke-width="3.03" />
+    <polyline points="848.45,466.95 842.39,475.32 836.33,466.95" fill="none" stroke="#000000" stroke-width="3.03" />
+    <text x="-0.20 10.86" y="0.00 0.57" transform="translate(892.33 541.87) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">B1</text>
+    <text x="-0.20 9.99" y="0.00 0.00" transform="translate(948.0 541.87) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">B2</text>
+    <text x="-0.67 9.16 19.17 23.06 37.84 47.93 52.60" y="-0.24 0.24 0.00 0.00 0.24 0.00 0.24" transform="translate(848.12 658.13) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">To Mult</text>
+    <line x1="907.11" y1="522.17" x2="907.11" y2="481.03" fill="none" stroke="#000000" stroke-width="2.02" />
+    <line x1="957.13" y1="522.17" x2="957.13" y2="481.03" fill="none" stroke="#000000" stroke-width="2.02" />
+    <text x="-0.42 10.00 20.04" y="0.00 0.00 0.57" transform="translate(915.6 487.37) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">CE1</text>
+    <text x="-0.42 10.00 19.17" y="0.00 0.00 0.00" transform="translate(968.53 487.37) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">CE2</text>
+    <text x="-0.20 8.45 19.71 29.59 33.85 43.64 52.99 62.40 68.13 78.53 88.52 97.38 101.24 110.77" y="0.00 0.24 -0.24 0.00 0.41 0.24 0.24 0.24 0.24 0.24 0.24 0.00 0.24 0.57" transform="translate(910.55 423.08) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">LUT gearbox x1</text>
+    <text x="0.00 5.59 16.00 21.93 25.30 34.98 43.65 53.20 58.98 68.35 71.49 80.27 90.26 99.62 104.20" y="0.41 0.24 0.24 0.00 0.24 0.24 0.24 0.24 0.00 0.00 0.24 0.00 0.24 0.24 0.24" transform="translate(913.17 442.48) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">for every chain</text>
+    <line x1="767.08" y1="457.07" x2="928.69" y2="457.07" fill="none" stroke="#000000" stroke-width="2.02" stroke-dasharray="2.02 4.04" />
+    <text x="-0.42 8.35 12.53 21.41 25.26 33.92" y="0.24 0.00 -0.24 0.00 0.24 0.00" transform="translate(765.7 484.95) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">clk x2</text>
+    <text x="-0.42 8.36 12.52 21.40 25.27 34.81" y="0.25 0.00 -0.25 0.00 0.25 0.58" transform="translate(765.7 439.08) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">clk x1</text>
+    <line x1="973.5" y1="531.08" x2="1028.68" y2="531.08" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1035.76,531.08 1026.91,539.9300000000001 1026.91,522.23" fill="#000000" />
+    <text x="0.20 11.55 21.19 30.89" y="0.00 0.24 -0.41 -0.24" transform="translate(954.1 676.17) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">DSP0</text>
+    <text x="0.20 11.55 21.19 31.76" y="0.00 0.24 -0.41 0.57" transform="translate(1099.15 613.82) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">DSP1</text>
+    <text x="0.20 11.55 21.19 30.89" y="0.00 0.24 -0.41 0.00" transform="translate(1214.26 613.82) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">DSP2</text>
+    <text x="0.20 11.55 21.19 31.51" y="0.00 0.24 -0.41 0.41" transform="translate(1398.09 613.82) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">DSP7</text>
+    <text x="0.00 13.78 24.54 32.40 37.51 48.99 60.76 68.13 73.49 86.48" y="-0.31 0.31 0.31 0.31 0.31 0.31 0.31 0.31 0.31 0.31" transform="translate(1082.46 438.99) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">Activation</text>
+    <text x="0.00 7.37 13.16 18.82 24.47 30.26 43.14 55.72 60.67 73.25" y="0.52 0.31 0.00 0.00 0.31 0.31 0.52 0.00 0.31 0.31" transform="translate(1181.09 438.99) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#C05046">filling up</text>
+    <text x="-0.26 13.61 24.71 37.46 49.46 54.31 61.94 73.68 86.43 90.93 101.52 108.87 120.62 127.65" y="0.00 0.73 0.00 0.00 0.00 0.31 0.31 0.52 0.31 0.31 0.31 0.31 0.31 0.31" transform="translate(1271.47 438.99) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">B1B2 registers</text>
+    <line x1="1176.28" y1="440.21" x2="1266.7" y2="440.21" fill="none" stroke="#C05046" stroke-width="1.01" />
+    <text x="0.26 5.87 18.37 31.87 44.94 52.01 56.24 66.82 73.94 85.70 93.57 98.93 111.42 123.92 135.40 143.03 154.01 159.60 164.44 169.85 181.50 191.96 203.45 208.59 216.46 228.70 240.18 245.52 252.66 264.89 277.65 282.15 292.73 299.59 311.83 318.37 328.42 334.03 341.41 354.16 361.55 374.54 387.33 400.04 412.54 416.59 430.11" y="0.00 0.31 0.31 0.31 0.31 0.00 0.31 0.31 0.31 0.31 0.31 0.31 0.31 0.31 0.31 0.00 -0.73 0.00 0.00 0.31 0.31 -0.31 0.00 0.31 0.00 0.31 0.00 0.31 0.31 0.52 0.31 0.31 0.31 0.31 0.31 0.31 0.00 0.31 0.00 0.31 0.31 0.31 0.52 0.00 0.00 0.00 0.00" transform="translate(1032.44 463.23) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">Input stationary, lock the registers through CE</text>
+    <polygon points="1022.34,690.75 1451.83,690.75 1451.83,653.64 1428.92,630.74 1022.34,630.74" fill="#F1F2F1" stroke="#000000" stroke-width="2.02" stroke-dasharray="2.02 4.04" />
+    <text x="0.00 11.85 23.69 35.54 47.38 59.23 71.07 82.92 94.76 106.61 118.45 130.30 142.14 153.99 165.83" y="0" transform="translate(1038.75 651.54) skewX(-18.4) scale(0.95 0.98)" font-family="Liberation Mono" font-size="20.46" fill="#000000">DSP Attributes:</text>
+    <line x1="1038.5" y1="653.81" x2="1205.13" y2="653.81" fill="none" stroke="#000000" stroke-width="1.42" />
+    <text x="0.00 11.79 23.57 35.36 47.15 58.94 70.72 82.51 94.30 106.09 117.87 129.66 141.45 153.24 165.02 176.81 188.60 200.39 212.17 223.96 235.75 247.53 259.32 271.11 282.90 294.68 306.47 318.26 330.05 341.83 353.62 365.41 377.20 388.98 400.77" y="0" transform="translate(1038.75 681.12) skewX(-18.4) scale(0.95 0.98)" font-family="Liberation Mono" font-size="20.36" fill="#000000">BREG=2, BCASCREG=2, B_INPUT=Cascade</text>
+    <circle cx="1258.1" cy="544.2" r="1.15" fill="#000000" />
+    <circle cx="1263.3999999999999" cy="544.2" r="1.15" fill="#000000" />
+    <circle cx="1268.6999999999998" cy="544.2" r="1.15" fill="#000000" />
+    <circle cx="1277.8999999999999" cy="544.2" r="1.15" fill="#000000" />
+    <circle cx="1283.1999999999998" cy="544.2" r="1.15" fill="#000000" />
+    <circle cx="1288.5" cy="544.2" r="1.15" fill="#000000" />
+  </g>
+  <g id="axpy">
+    <rect x="1538.9" y="69.55" width="328.7" height="200.43" fill="#DBEDF3" stroke="#000000" stroke-width="3.03" />
+    <rect x="1804.59" y="23.72" width="30.35" height="274.86" fill="#FFFFFF" fill-opacity="0.498" />
+    <rect x="1571.55" y="23.72" width="30.35" height="274.86" fill="#FFFFFF" fill-opacity="0.498" />
+    <text x="-0.64 7.91 21.59 29.80 35.70 53.91 69.38 84.05 100.79 106.91 121.07 126.97 145.18 159.63 168.20 182.00 186.95 202.88 217.32 225.59 239.75 245.33 259.78" y="0.87 0.00 0.87 0.00 0.00 0.37 0.37 0.37 0.00 0.37 0.00 0.00 0.37 0.37 0.37 0.00 -0.37 0.37 0.37 0.37 0.00 0.37 0.37" transform="translate(1614.82 378.58) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">(E) Double Data Rate at</text>
+    <text x="0.00 16.23 32.33 46.80 62.23 68.64 90.27 106.20 120.56" y="-0.37 -0.37 -0.62 0.00 0.00 0.00 0.37 0.37 0.37" transform="translate(1874.13 378.58) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">AXPY Mode</text>
+    <line x1="1873.72" y1="380.13" x2="2001.84" y2="380.13" fill="none" stroke="#000000" stroke-width="1.21" />
+    <polygon points="1640.47,109.62 1640.47,180.4 1661.44,168.12 1661.44,121.9" fill="#F1DCDA" />
+    <polygon points="1640.47,109.62 1661.44,121.9 1661.44,168.12 1640.47,180.4" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1617.89" y1="125.66" x2="1639.67" y2="125.66" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1617.89" y1="164.61" x2="1639.67" y2="164.61" fill="none" stroke="#000000" stroke-width="3.03" />
+    <text x="-0.20 9.99" y="0.00 0.00" transform="translate(1551.79 132.28) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">B2</text>
+    <text x="-0.20 10.86" y="0.00 0.57" transform="translate(1551.79 171.84) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">B1</text>
+    <ellipse cx="1708.67" cy="139.76" rx="18.62" ry="18.67" fill="#F1DCDA" stroke="#000000" stroke-width="3.03" />
+    <rect x="1621.44" y="210.15" width="21.65" height="42.37" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <polyline points="1621.44,235.72 1632.64,239.84 1621.44,243.96" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1586.98" y1="296.93" x2="1586.98" y2="187.08" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1586.98,180.0 1595.83,188.85 1578.13,188.85" fill="#000000" />
+    <line x1="1586.98" y1="156.36" x2="1586.98" y2="36.292" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1586.98,29.22 1595.82,38.06 1578.14,38.06" fill="#000000" />
+    <rect x="1575.55" y="154.31" width="42.37" height="21.65" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <polyline points="1601.12,175.96 1605.24,164.73 1609.32,175.96" fill="none" stroke="#000000" stroke-width="3.03" />
+    <rect x="1575.55" y="116.5" width="42.37" height="21.64" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <polyline points="1601.12,138.14 1605.24,126.95 1609.32,138.14" fill="none" stroke="#000000" stroke-width="3.03" />
+    <text x="-0.42" y="0.00" transform="translate(1601.73 251.07) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">C</text>
+    <text x="0.00 13.78 24.54 32.40 37.51 48.99 60.76 68.13 73.49 86.48" y="-0.31 0.31 0.31 0.31 0.31 0.31 0.31 0.31 0.31 0.31" transform="translate(1608.64 51.19) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">Activation</text>
+    <text x="0.00 7.37 12.77 25.27 42.61 48.22 60.97 73.47 78.59 86.45 99.21 106.60 119.59 131.83 145.07" y="0.52 0.00 0.31 0.52 0.31 0.31 0.52 0.00 0.31 0.00 0.31 0.31 0.31 0.52 0.00" transform="translate(1707.14 51.19) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#C05046">flowing through</text>
+    <text x="-0.26 13.61 24.71 37.46 49.46 54.31 61.94 73.68 86.43 90.93 101.52 108.87 120.62 127.65" y="0.00 0.73 0.00 0.00 0.00 0.31 0.31 0.52 0.31 0.31 0.31 0.31 0.31 0.31" transform="translate(1861.44 51.19) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">B1B2 registers</text>
+    <line x1="1702.29" y1="52.65" x2="1856.43" y2="52.65" fill="none" stroke="#C05046" stroke-width="1.01" />
+    <ellipse cx="1767.64" cy="176.85" rx="18.61" ry="18.67" fill="#F1DCDA" stroke="#000000" stroke-width="3.03" />
+    <line x1="1661.44" y1="139.35" x2="1688.72" y2="139.35" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polyline points="1727.26,139.4 1767.95,139.4 1767.95,148.36" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1767.95,155.44 1759.1000000000001,146.59 1776.8,146.59" fill="#000000" />
+    <polyline points="1643.67,227.31 1767.95,227.31 1767.95,205.17" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1767.95,198.1 1776.8,206.95 1759.1000000000001,206.95" fill="#000000" />
+    <line x1="1786.21" y1="175.15" x2="1806.9" y2="175.15" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1819.02" y1="156.36" x2="1819.02" y2="89.87" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1819.02,82.79 1827.87,91.64 1810.17,91.64" fill="#000000" />
+    <polyline points="1829.6,172.61 1879.06,172.61 1879.06,287.15 1518.25,287.15 1518.25,221.86 1608.56,221.86" fill="none" stroke="#C05046" stroke-width="3.03" />
+    <polygon points="1615.63,221.86 1606.7800000000002,230.71 1606.7800000000002,213.01000000000002" fill="#C05046" />
+    <rect x="1807.95" y="158.19" width="21.64" height="43.06" fill="#FFFFFF" stroke="#000000" stroke-width="3.03" />
+    <polyline points="1807.95,184.2 1819.14,188.36 1807.95,192.53" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1701.81" y1="132.89" x2="1715.54" y2="146.63" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1715.54" y1="132.89" x2="1701.81" y2="146.63" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1767.91" y1="166.91" x2="1767.91" y2="186.34" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1777.6" y1="176.61" x2="1758.17" y2="176.61" fill="none" stroke="#000000" stroke-width="3.03" />
+    <text x="-0.86 11.98 24.22 35.71 40.25 53.00 66.03 77.26" y="-0.31 0.00 0.31 0.00 0.00 -0.31 0.00 0.00" transform="translate(1525.73 322.06) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">The CREG</text>
+    <text x="-0.26" y="0.52" transform="translate(1613.36 322.06) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">-</text>
+    <text x="0.00 14.70 27.56 39.63 51.78" y="-0.31 0.31 0.31 0.31 0.31" transform="translate(1620.35 322.06) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">Adder</text>
+    <text x="-0.26" y="0.52" transform="translate(1676.6 322.06) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">-</text>
+    <text x="-0.26 11.70 24.73 35.96 50.99 55.61 66.80 76.49 87.46 100.86 119.61 132.40 137.72 149.49 156.34 168.32 173.17 178.57 191.26 203.49" y="-0.52 -0.31 0.00 0.00 0.00 0.31 0.31 0.31 0.31 0.00 0.31 0.00 0.31 0.31 0.31 0.00 0.00 0.31 0.31 0.31" transform="translate(1683.59 322.06) scale(0.95 0.98)" font-family="Inter" font-size="20.36" fill="#000000">PREG accumulate loop</text>
+    <text x="0.20 4.63 17.13 31.81 44.35 56.27 64.57 70.27 80.30" y="0.00 0.00 0.00 0.00 0.00 0.00 0.57 -0.57 0.57" transform="translate(1677.85 99.68) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">INMODE[4]</text>
+    <polyline points="1652.27,116.49 1652.27,91.32 1671.71,91.32" fill="none" stroke="#000000" stroke-width="3.03" />
+    <text x="-0.20" y="-0.41" transform="translate(1840.39 198.22) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">P</text>
+    <polyline points="1819.46,296.32 1819.46,227.6 1789.36,199.03" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1784.55,206.67 1784.19,194.14 1796.71,193.82" fill="#000000" />
+    <polyline points="1708.64,158.43 1708.64,175.68 1690.05,195.52" fill="none" stroke="#000000" stroke-width="3.03" />
+    <text x="-0.20 10.27 20.90 29.64 38.42 48.20" y="-0.24 0.00 0.24 0.24 0.00 0.24" transform="translate(1669.81 216.53) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">VCache</text>
+    <text x="-0.31 14.93 21.15 37.64 55.37 60.68 77.36 90.96 102.70 118.27 131.13 143.76 156.92 171.64" y="-0.62 0.00 0.87 0.87 0.00 0.00 0.87 -0.37 -0.37 0.37 0.37 0.37 0.00 0.37" transform="translate(1908.75 164.57) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">P += B1*Vcache</text>
+    <text x="-0.64 15.31 22.05 38.43 55.57 61.37 76.73 90.96 102.70 118.16 131.05 144.16 156.85 171.57" y="0.00 0.00 0.87 0.87 0.00 0.00 0.00 -0.37 -0.37 0.37 0.37 0.37 0.00 0.37" transform="translate(1908.47 222.75) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">C += B2*Vcache</text>
+  </g>
+  <g id="offload">
+    <g id="offload-register-pair-0">
+      <rect x="1537.49" y="425.07" width="102.4" height="84.63" fill="#DBEDF3" stroke="#000000" stroke-width="3.45" />
+      <rect x="1528.03" y="420.37" width="114.53" height="9.4" fill="#FCFCFC" />
+      <rect x="1571.55" y="439.93" width="49.42" height="18.15" fill="#FFFFFF" stroke="#000000" stroke-width="3.4" />
+      <polyline points="1591.63,439.93 1586.58,449.32 1581.53,439.93" fill="none" stroke="#000000" stroke-width="3.2" />
+      <rect x="1571.55" y="480.11" width="49.42" height="18.15" fill="#FFFFFF" stroke="#000000" stroke-width="3.4" />
+      <polyline points="1591.63,480.11 1586.58,489.5 1581.53,480.11" fill="none" stroke="#000000" stroke-width="3.2" />
+      <line x1="1604.28" y1="458.08" x2="1604.28" y2="470.56" fill="none" stroke="#000000" stroke-width="3.03" />
+      <polygon points="1604.28,477.64 1595.43,468.78999999999996 1613.1299999999999,468.78999999999996" fill="#000000" />
+      <text x="-0.20" y="-0.41" transform="translate(1561.29 478.36) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">P</text>
+      <text x="-0.42" y="0.00" transform="translate(1558.78 444.8) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">C</text>
+    </g>
+    <g id="offload-register-pair-1">
+      <rect x="1656.88" y="425.07" width="102.4" height="84.63" fill="#DBEDF3" stroke="#000000" stroke-width="3.45" />
+      <rect x="1647.42" y="420.37" width="114.53" height="9.4" fill="#FCFCFC" />
+      <rect x="1690.94" y="439.93" width="49.42" height="18.15" fill="#FFFFFF" stroke="#000000" stroke-width="3.4" />
+      <polyline points="1711.0200000000002,439.93 1705.97,449.32 1700.92,439.93" fill="none" stroke="#000000" stroke-width="3.2" />
+      <rect x="1690.94" y="480.11" width="49.42" height="18.15" fill="#FFFFFF" stroke="#000000" stroke-width="3.4" />
+      <polyline points="1711.0200000000002,480.11 1705.97,489.5 1700.92,480.11" fill="none" stroke="#000000" stroke-width="3.2" />
+      <line x1="1723.67" y1="458.08" x2="1723.67" y2="470.56" fill="none" stroke="#000000" stroke-width="3.03" />
+      <polygon points="1723.67,477.64 1714.8200000000002,468.78999999999996 1732.52,468.78999999999996" fill="#000000" />
+      <text x="-0.20" y="-0.41" transform="translate(1680.68 478.36) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">P</text>
+      <text x="-0.42" y="0.00" transform="translate(1678.17 444.8) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">C</text>
+    </g>
+    <g id="offload-register-pair-2">
+      <rect x="1777.48" y="425.07" width="102.4" height="84.63" fill="#DBEDF3" stroke="#000000" stroke-width="3.45" />
+      <rect x="1768.02" y="420.37" width="114.53" height="9.4" fill="#FCFCFC" />
+      <rect x="1811.54" y="439.93" width="49.42" height="18.15" fill="#FFFFFF" stroke="#000000" stroke-width="3.4" />
+      <polyline points="1831.6200000000001,439.93 1826.57,449.32 1821.52,439.93" fill="none" stroke="#000000" stroke-width="3.2" />
+      <rect x="1811.54" y="480.11" width="49.42" height="18.15" fill="#FFFFFF" stroke="#000000" stroke-width="3.4" />
+      <polyline points="1831.6200000000001,480.11 1826.57,489.5 1821.52,480.11" fill="none" stroke="#000000" stroke-width="3.2" />
+      <line x1="1844.27" y1="458.08" x2="1844.27" y2="470.56" fill="none" stroke="#000000" stroke-width="3.03" />
+      <polygon points="1844.27,477.64 1835.42,468.78999999999996 1853.12,468.78999999999996" fill="#000000" />
+      <text x="-0.20" y="-0.41" transform="translate(1801.28 478.36) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">P</text>
+      <text x="-0.42" y="0.00" transform="translate(1798.77 444.8) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">C</text>
+    </g>
+    <g id="offload-register-pair-3">
+      <rect x="1956.67" y="425.07" width="102.4" height="84.63" fill="#DBEDF3" stroke="#000000" stroke-width="3.45" />
+      <rect x="1947.21" y="420.37" width="114.53" height="9.4" fill="#FCFCFC" />
+      <rect x="1990.73" y="439.93" width="49.42" height="18.15" fill="#FFFFFF" stroke="#000000" stroke-width="3.4" />
+      <polyline points="2010.8100000000002,439.93 2005.76,449.32 2000.71,439.93" fill="none" stroke="#000000" stroke-width="3.2" />
+      <rect x="1990.73" y="480.11" width="49.42" height="18.15" fill="#FFFFFF" stroke="#000000" stroke-width="3.4" />
+      <polyline points="2010.8100000000002,480.11 2005.76,489.5 2000.71,480.11" fill="none" stroke="#000000" stroke-width="3.2" />
+      <line x1="2023.46" y1="458.08" x2="2023.46" y2="470.56" fill="none" stroke="#000000" stroke-width="3.03" />
+      <polygon points="2023.46,477.64 2014.6100000000001,468.78999999999996 2032.31,468.78999999999996" fill="#000000" />
+      <text x="-0.20" y="-0.41" transform="translate(1980.47 478.36) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">P</text>
+      <text x="-0.42" y="0.00" transform="translate(1977.96 444.8) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">C</text>
+    </g>
+    <line x1="1794.9" y1="529.17" x2="1794.9" y2="699.62" fill="none" stroke="#000000" stroke-width="2.02" stroke-dasharray="2.02 4.04" />
+    <text x="-0.64 7.91 21.43 30.08 35.70 51.92 67.54 82.49 97.93 102.91 118.52 131.66 144.11 159.40 166.36 174.91 181.01 199.38 208.03 216.50 222.83 238.11 252.50 267.48 274.12 289.45" y="0.87 0.00 0.87 0.00 -0.37 -0.37 -0.62 0.00 0.00 -0.37 0.37 0.37 0.37 0.00 0.37 0.00 0.00 0.62 0.62 0.00 0.37 0.37 0.37 0.37 0.37 0.62" transform="translate(1665.73 729.6) scale(0.95 0.98)" font-family="Inter" font-size="24.24" fill="#000000">(F) AXPY Result Offloading</text>
+    <line x1="1620.96" y1="491.38" x2="1679.01" y2="491.38" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1686.09,491.38 1677.24,500.23 1677.24,482.53" fill="#000000" />
+    <line x1="1741.56" y1="491.38" x2="1799.5780000000002" y2="491.38" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1806.65,491.38 1797.8100000000002,500.21999999999997 1797.8100000000002,482.54" fill="#000000" />
+    <line x1="1861.48" y1="491.38" x2="1889.718" y2="491.38" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1896.79,491.38 1887.95,500.21999999999997 1887.95,482.54" fill="#000000" />
+    <line x1="1941.8" y1="491.38" x2="1981.19" y2="491.38" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1988.27,491.38 1979.42,500.23 1979.42,482.53" fill="#000000" />
+    <text x="-0.20 8.45" y="0.24 0.00" transform="translate(1907.66 460.51) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">x8</text>
+    <line x1="2023.94" y1="498.25" x2="2023.94" y2="518.62" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="2023.94,525.7 2015.0900000000001,516.85 2032.79,516.85" fill="#000000" />
+    <text x="-0.20 8.45 18.53 27.23 31.61 35.86 44.67 54.35 63.01 72.19 81.87 92.28 96.86 100.23 110.82 121.01 126.27 135.01 140.72 144.57 153.23 162.83 172.82 176.19 188.11 192.35 201.16 211.05" y="0.00 0.24 0.57 -0.24 0.00 0.57 0.24 0.24 0.00 0.00 0.24 -0.57 0.00 0.00 0.24 0.24 0.24 0.24 0.00 0.00 0.24 0.24 0.00 0.57 0.00 0.57 0.24 -0.57" transform="translate(1894.09 550.4) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">Lv1: 16x32b, Burst Len = 16,</text>
+    <text x="0.00 5.83 11.74 22.61 37.20 41.49 50.28 60.16 63.94 75.30 84.94 94.84 98.48 107.26 117.24 126.65 130.73 140.04" y="0.41 0.25 0.25 0.00 0.00 0.58 0.25 0.00 0.00 0.25 -0.41 0.00 0.25 0.00 0.25 0.25 0.25 0.25" transform="translate(1925.92 569.8) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">from 16 DSP chains</text>
+    <rect x="1502.38" y="587.17" width="140.87" height="34.48" fill="#EDEAF1" stroke="#000000" stroke-width="3.03" />
+    <line x1="1536.27" y1="621.65" x2="1536.27" y2="630.9" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1536.27,637.98 1527.42,629.13 1545.12,629.13" fill="#000000" />
+    <line x1="1535.14" y1="568.87" x2="1535.14" y2="577.3399999999999" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1535.14,584.42 1526.2900000000002,575.5699999999999 1543.99,575.5699999999999" fill="#000000" />
+    <text x="-0.20 10.39 20.58 25.84 34.58 40.29 43.65 53.54 58.29 67.30 71.17 81.06 84.93" y="0.00 0.24 0.24 0.24 0.24 0.00 -0.24 -0.57 0.57 -0.57 0.00 -0.57 0.00" transform="translate(1526.29 562.23) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">Burst 0,1,2,3</text>
+    <text x="-0.20 9.68 14.43 23.41 27.28 37.17 41.92 50.69 54.78 58.86" y="-0.24 -0.57 0.57 -0.57 -0.24 -0.57 0.57 -0.41 -0.41 -0.41" transform="translate(1504.68 655.42) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">0,1,0,1...</text>
+    <line x1="1562.62" y1="568.87" x2="1562.62" y2="577.3399999999999" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1562.62,584.42 1553.77,575.5699999999999 1571.4699999999998,575.5699999999999" fill="#000000" />
+    <line x1="1587.34" y1="568.87" x2="1587.34" y2="577.3399999999999" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1587.34,584.42 1578.49,575.5699999999999 1596.1899999999998,575.5699999999999" fill="#000000" />
+    <line x1="1609.85" y1="568.87" x2="1609.85" y2="577.3399999999999" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1609.85,584.42 1601.0,575.5699999999999 1618.6999999999998,575.5699999999999" fill="#000000" />
+    <line x1="1608.88" y1="621.65" x2="1608.88" y2="630.9" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1608.88,637.98 1600.0300000000002,629.13 1617.73,629.13" fill="#000000" />
+    <text x="-0.20 9.68 13.56 23.44 27.32 37.20 41.08 50.76 54.89 58.93" y="0.00 -0.57 0.00 -0.57 0.00 -0.57 0.00 -0.41 -0.41 -0.41" transform="translate(1580.8 655.42) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">2,3,2,3...</text>
+    <text x="-0.20 8.45 17.65 27.23 31.61 34.98 44.67 53.32 63.01 72.19 83.08 87.16 90.53 101.12 111.31 117.05 125.29 131.00 134.85 143.51 153.11 163.10 166.96 178.39 182.25 191.43 201.31" y="0.00 0.24 0.00 -0.24 0.00 0.00 0.24 0.00 0.00 0.24 -0.57 0.00 0.00 0.24 0.24 0.24 0.24 0.00 0.00 0.24 0.24 0.00 0.57 0.00 0.00 0.00 -0.57" transform="translate(1896.43 613.43) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">Lv2: 8x32b, Burst Len = 32,</text>
+    <text x="0.00 5.83 11.74 22.61 37.20 40.13 50.49 54.76 60.47 70.30 80.28 89.84 98.84 104.73 109.11 119.50 129.48 133.27 144.63 154.27 163.49" y="0.41 0.25 0.25 0.00 0.00 -0.58 0.00 0.25 0.25 0.25 0.25 0.25 0.25 0.25 0.25 0.25 0.00 0.00 0.25 -0.41 0.25" transform="translate(1912.51 632.83) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">from 4 reduction DSPs</text>
+    <text x="-0.20 8.45 17.65 27.23 31.61 35.86 44.67 53.32 63.01 72.19 83.08 87.16 90.53 101.12 111.31 117.05 125.29 131.00 134.85 143.51 153.11 163.10 166.96 178.39 182.25 191.43 201.11 211.00" y="0.00 0.24 0.00 -0.24 0.00 0.57 0.24 0.00 0.00 0.24 -0.57 0.00 0.00 0.24 0.24 0.24 0.24 0.00 0.00 0.24 0.24 0.00 0.57 0.00 0.00 0.41 0.24 -0.57" transform="translate(1894.98 673.65) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">Lv3: 1x32b, Burst Len = 256,</text>
+    <text x="0.00 5.79 11.77 22.60 37.22 40.59 50.27 60.16 63.31 74.22 82.88 92.61" y="0.41 0.24 0.24 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.24" transform="translate(1949.48 693.04) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">from 32 CLBs</text>
+    <line x1="1996.27" y1="576.62" x2="1996.27" y2="587.3399999999999" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1996.27,594.42 1987.42,585.5699999999999 2005.12,585.5699999999999" fill="#000000" />
+    <line x1="1996.27" y1="639.21" x2="1996.27" y2="649.92" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1996.27,657.0 1987.42,648.15 2005.12,648.15" fill="#000000" />
+    <rect x="1746.13" y="546.68" width="93.91" height="95.06" fill="#F1DCDA" stroke="#000000" stroke-width="3.03" />
+    <rect x="1734.65" y="556.41" width="93.92" height="95.07" fill="#F1DCDA" stroke="#000000" stroke-width="3.03" />
+    <rect x="1722.05" y="567.87" width="93.91" height="95.06" fill="#F1DCDA" stroke="#000000" stroke-width="3.03" />
+    <rect x="1710.62" y="579.32" width="93.91" height="95.06" fill="#F1DCDA" stroke="#000000" stroke-width="3.03" />
+    <line x1="1689.44" y1="593.56" x2="1710.62" y2="593.56" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1689.44" y1="603.86" x2="1710.62" y2="603.86" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1689.44" y1="614.17" x2="1710.62" y2="614.17" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1689.44" y1="624.48" x2="1710.62" y2="624.48" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1689.44" y1="633.64" x2="1710.62" y2="633.64" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1689.44" y1="643.95" x2="1710.62" y2="643.95" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1689.44" y1="654.26" x2="1710.62" y2="654.26" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1689.44" y1="664.57" x2="1710.62" y2="664.57" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1804.51" y1="622.19" x2="1854.53" y2="622.19" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1815.99" y1="611.88" x2="1854.01" y2="611.88" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1828.35" y1="598.71" x2="1854.09" y2="598.71" fill="none" stroke="#000000" stroke-width="3.03" />
+    <line x1="1840.03" y1="587.83" x2="1854.45" y2="587.83" fill="none" stroke="#000000" stroke-width="3.03" />
+    <text x="-0.42 10.07 18.78" y="0.00 0.00 0.00" transform="translate(1743.5 602.86) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">CLB</text>
+    <text x="-0.67 8.96 17.40 27.49 37.91 47.60 57.06" y="0.24 0.00 -0.24 0.00 0.00 0.00 0.00" transform="translate(1725.77 622.35) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">SLRC32E</text>
+    <text x="-0.20 9.36 18.54 24.29 33.24 43.46 49.21 58.36" y="0.00 0.41 0.41 0.00 0.00 0.41 0.00 0.24" transform="translate(1725.0 641.75) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">F7/F8/F9</text>
+    <text x="0.20 14.99 24.67" y="0.00 0.24 0.24" transform="translate(1741.48 661.14) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">Mux</text>
+    <line x1="1706.21" y1="568.18" x2="1733.52" y2="543.34" fill="none" stroke="#000000" stroke-width="3.03" />
+    <polygon points="1713.44,573.54 1700.96,572.94 1701.56,560.44" fill="#000000" />
+    <polygon points="1726.25,537.99 1738.78,538.58 1738.17,551.08" fill="#000000" />
+    <text x="-0.20 9.54" y="0.00 0.00" transform="translate(1700.27 548.17) scale(0.95 0.98)" font-family="Inter" font-size="16.1" fill="#000000">32</text>
+    <text x="-0.20" y="0.00" transform="translate(1673.97 634.18) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">8</text>
+    <text x="0.67 9.38 18.05 27.62 36.92" y="0.57 0.24 0.00 0.00 0.24" transform="translate(1873.36 627.98) rotate(-90) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">1x32b</text>
+    <text x="-0.42 9.99 19.76 29.78 39.36 48.35 54.27 58.64 69.04 79.02 82.80 94.15 103.78" y="-0.24 0.24 0.24 0.24 0.24 0.24 0.24 0.24 0.24 0.00 0.00 0.24 -0.41" transform="translate(1519.22 611.01) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">Reduction DSP</text>
+    <text x="-0.42 8.35 12.53 21.41 25.26 33.92" y="0.24 0.00 -0.24 0.00 0.24 0.00" transform="translate(1734.78 694.79) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">clk x2</text>
+    <text x="-0.42 8.30 12.45 21.27 25.11 34.59" y="0.24 0.00 -0.24 0.00 0.24 0.57" transform="translate(1808.67 694.79) skewX(-18.4) scale(0.95 0.98)" font-family="Inter" font-size="16.0" fill="#000000">clk x1</text>
+    <circle cx="1902.0" cy="474.1" r="1.15" fill="#000000" />
+    <circle cx="1907.3" cy="474.1" r="1.15" fill="#000000" />
+    <circle cx="1912.6" cy="474.1" r="1.15" fill="#000000" />
+    <circle cx="1921.8" cy="474.1" r="1.15" fill="#000000" />
+    <circle cx="1927.1" cy="474.1" r="1.15" fill="#000000" />
+    <circle cx="1932.4" cy="474.1" r="1.15" fill="#000000" />
+  </g>
+</svg>

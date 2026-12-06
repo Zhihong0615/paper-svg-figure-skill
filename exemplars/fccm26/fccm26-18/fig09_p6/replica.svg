@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1084" height="467" viewBox="0 0 1084 467">
+  <title>Spatial-Temporal Hybrid Design</title>
+  <rect width="1084" height="467" fill="#ffffff" />
+  <g id="section-heading">
+    <text x="41.16" y="49.01" text-anchor="middle" font-family="Nimbus Roman" font-size="41.5" fill="#000000" textLength="40.14" lengthAdjust="spacingAndGlyphs" font-style="italic">D.</text>
+    <text x="147.8" y="49.0" text-anchor="middle" font-family="Nimbus Roman" font-size="41.5" fill="#000000" textLength="131.34" lengthAdjust="spacingAndGlyphs" font-style="italic">Spatial-</text>
+    <text x="291.45" y="49.0" text-anchor="middle" font-family="Nimbus Roman" font-size="41.5" fill="#000000" textLength="157.5" lengthAdjust="spacingAndGlyphs" font-style="italic">Temporal</text>
+    <text x="444.06" y="49.0" text-anchor="middle" font-family="Nimbus Roman" font-size="41.5" fill="#000000" textLength="117.32" lengthAdjust="spacingAndGlyphs" font-style="italic">Hybrid</text>
+    <text x="575.73" y="49.0" text-anchor="middle" font-family="Nimbus Roman" font-size="41.5" fill="#000000" textLength="118.52" lengthAdjust="spacingAndGlyphs" font-style="italic">Design</text>
+  </g>
+  <g id="dataflow">
+    <rect x="30.5" y="138.1" width="115.30000000000001" height="72.30000000000001" fill="#e1d5e7" stroke="#9876a8" stroke-width="1.45" />
+    <text x="88.30000000000001" y="183.3" text-anchor="middle" font-family="Liberation Sans" font-size="21.9" fill="#000000" stroke="#000000" stroke-width="0.39" textLength="100.5" lengthAdjust="spacingAndGlyphs">LUTLinear</text>
+    <line x1="88.2" y1="211" x2="88.2" y2="217.70000000000002" stroke="#82b366" stroke-width="1.45" />
+    <polygon points="88.200,226.800 81.700,213.800 88.200,217.310 94.700,213.800" fill="#82b366" />
+    <line x1="88.15" y1="270.3" x2="88.15" y2="278.7" stroke="#82b366" stroke-width="1.45" />
+    <polygon points="88.150,287.800 81.650,274.800 88.150,278.310 94.650,274.800" fill="#82b366" />
+    <line x1="88.15" y1="316.8" x2="88.15" y2="325.5" stroke="#82b366" stroke-width="1.45" />
+    <polygon points="88.150,334.600 81.650,321.600 88.150,325.110 94.650,321.600" fill="#82b366" />
+    <rect x="30.5" y="226.9" width="115.30000000000001" height="43.400000000000006" fill="#d5e8d4" stroke="#82b366" stroke-width="1.45" />
+    <text x="77.95" y="258.5" text-anchor="middle" font-family="Nimbus Roman" font-size="26.4" fill="#000000" textLength="42.5" lengthAdjust="spacingAndGlyphs" font-style="italic">QK</text>
+    <text x="108.45" y="248.29999999999998" text-anchor="middle" font-family="Liberation Serif" font-size="18" fill="#000000" textLength="12.3" lengthAdjust="spacingAndGlyphs" font-style="italic">T</text>
+    <rect x="30.5" y="287.8" width="115.30000000000001" height="29.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.45" />
+    <text x="88.30000000000001" y="311.8" text-anchor="middle" font-family="Liberation Sans" font-size="21.9" fill="#000000" stroke="#000000" stroke-width="0.39" textLength="79" lengthAdjust="spacingAndGlyphs">Softmax</text>
+    <rect x="30.5" y="334.6" width="115.30000000000001" height="43.39999999999998" fill="#d5e8d4" stroke="#82b366" stroke-width="1.45" />
+    <text x="88.95" y="364.5" text-anchor="middle" font-family="Nimbus Roman" font-size="26.5" fill="#000000" textLength="32.5" lengthAdjust="spacingAndGlyphs" font-style="italic">AV</text>
+    <g id="hidden-dimension-detail">
+      <line x1="145.9" y1="138" x2="191" y2="140" stroke="#000000" stroke-width="2.7" stroke-dasharray="8.6 8.6" />
+      <line x1="145.9" y1="210" x2="175" y2="299" stroke="#000000" stroke-width="2.7" stroke-dasharray="8.6 8.6" />
+      <text x="214.8" y="156" text-anchor="middle" font-family="Liberation Sans" font-size="17.7" fill="#000000" stroke="#000000" stroke-width="0.32" textLength="38.3" lengthAdjust="spacingAndGlyphs">Input</text>
+      <text x="279.4" y="156" text-anchor="middle" font-family="Inter" font-size="17" fill="#000000" stroke="#000000" stroke-width="0.31" textLength="75.3" lengthAdjust="spacingAndGlyphs">codebook</text>
+      <line x1="200" y1="169" x2="200.0" y2="290.9" stroke="#000000" stroke-width="1.45" />
+      <polygon points="200.000,300.000 193.500,287.000 200.000,290.510 206.500,287.000" fill="#000000" />
+      <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="17" fill="#000000" stroke="#000000" stroke-width="0.31" textLength="135.6" lengthAdjust="spacingAndGlyphs" transform="translate(191.3 222.9) rotate(-90)">hidden dimension</text>
+      <rect x="207.1" y="165.8" width="14.400000000000006" height="28.80000000000001" fill="#f8cecc" stroke="#b85450" stroke-width="1.45" />
+      <rect x="239.3" y="165.8" width="28.899999999999977" height="28.80000000000001" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.45" />
+      <line x1="222" y1="180.3" x2="229.9" y2="180.3" stroke="#000000" stroke-width="1.45" />
+      <polygon points="239.000,180.300 226.000,186.800 229.510,180.300 226.000,173.800" fill="#000000" />
+      <line x1="269" y1="180.3" x2="280.9" y2="180.3" stroke="#000000" stroke-width="1.45" />
+      <polygon points="290.000,180.300 277.000,186.800 280.510,180.300 277.000,173.800" fill="#000000" />
+      <rect x="207.1" y="201.8" width="14.400000000000006" height="28.80000000000001" fill="#f8cecc" stroke="#b85450" stroke-width="1.45" />
+      <rect x="239.3" y="201.8" width="28.899999999999977" height="28.80000000000001" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.45" />
+      <line x1="222" y1="216.3" x2="229.9" y2="216.3" stroke="#000000" stroke-width="1.45" />
+      <polygon points="239.000,216.300 226.000,222.800 229.510,216.300 226.000,209.800" fill="#000000" />
+      <line x1="269" y1="216.3" x2="280.9" y2="216.3" stroke="#000000" stroke-width="1.45" />
+      <polygon points="290.000,216.300 277.000,222.800 280.510,216.300 277.000,209.800" fill="#000000" />
+      <rect x="207.1" y="241.6" width="14.400000000000006" height="28.799999999999983" fill="#f8cecc" stroke="#b85450" stroke-width="1.45" />
+      <rect x="239.3" y="241.6" width="28.899999999999977" height="28.799999999999983" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.45" />
+      <line x1="222" y1="256.1" x2="229.9" y2="256.1" stroke="#000000" stroke-width="1.45" />
+      <polygon points="239.000,256.100 226.000,262.600 229.510,256.100 226.000,249.600" fill="#000000" />
+      <line x1="269" y1="256.1" x2="280.9" y2="256.1" stroke="#000000" stroke-width="1.45" />
+      <polygon points="290.000,256.100 277.000,262.600 280.510,256.100 277.000,249.600" fill="#000000" />
+      <rect x="289.5" y="165.8" width="105.30000000000001" height="101.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1.45" />
+      <text x="340.3" y="212.35" text-anchor="middle" font-family="Inter" font-size="21.8" fill="#000000" stroke="#000000" stroke-width="0.39" textLength="70.4" lengthAdjust="spacingAndGlyphs">Lookup</text>
+      <text x="339.85" y="238.3" text-anchor="middle" font-family="Inter" font-size="21.7" fill="#000000" stroke="#000000" stroke-width="0.39" textLength="51.1" lengthAdjust="spacingAndGlyphs">Table</text>
+      <line x1="342.1" y1="267" x2="342.1" y2="284.8" stroke="#000000" stroke-width="1.45" />
+      <circle cx="360.1" cy="275.7" r="9.3" fill="none" stroke="#000000" stroke-width="1.5" />
+      <line x1="351.1" y1="275.7" x2="369.1" y2="275.7" stroke="#000000" stroke-width="1.45" />
+      <line x1="360.1" y1="266.7" x2="360.1" y2="284.7" stroke="#000000" stroke-width="1.45" />
+      <rect x="293.2" y="284.8" width="100.80000000000001" height="14.399999999999977" fill="#fff2cc" stroke="#d6b657" stroke-width="1.45" />
+      <line x1="217.6" y1="327.4" x2="217.6" y2="293.1" stroke="#b85450" stroke-width="1.45" />
+      <polygon points="217.600,284.000 224.100,297.000 217.600,293.490 211.100,297.000" fill="#b85450" />
+      <line x1="289.6" y1="327.4" x2="253.6" y2="327.4" stroke="#b85450" stroke-width="1.45" />
+      <line x1="253.6" y1="327.4" x2="253.6" y2="293.1" stroke="#b85450" stroke-width="1.45" />
+      <polygon points="253.600,284.000 260.100,297.000 253.600,293.490 247.100,297.000" fill="#b85450" />
+      <text x="223.44" y="349" text-anchor="middle" font-family="Liberation Sans" font-size="20.2" fill="#ff5035" stroke="#ff5035" stroke-width="0.36" textLength="65.16" lengthAdjust="spacingAndGlyphs">Cannot</text>
+      <text x="223.38" y="373.62" text-anchor="middle" font-family="Liberation Sans" font-size="20.2" fill="#ff5035" stroke="#ff5035" stroke-width="0.36" textLength="71.54" lengthAdjust="spacingAndGlyphs">Pipeline</text>
+      <text x="334.85" y="321.6" text-anchor="middle" font-family="Inter" font-size="20.2" fill="#ff3e30" stroke="#ff3e30" stroke-width="0.36" textLength="60.4" lengthAdjust="spacingAndGlyphs">reload</text>
+      <text x="334.67" y="347.34" text-anchor="middle" font-family="Inter" font-size="20.2" fill="#ff3e30" stroke="#ff3e30" stroke-width="0.36" textLength="94.3" lengthAdjust="spacingAndGlyphs">codebook</text>
+    </g>
+    <g id="frown-311">
+      <circle cx="311.4" cy="388.5" r="21" fill="white" stroke="black" stroke-width="3" />
+      <circle cx="301.95" cy="383.25" r="2.52" fill="black" />
+      <circle cx="320.84999999999997" cy="383.25" r="2.52" fill="black" />
+      <path d="M302.15999999999997 398.58 Q311.4 386.4 320.64 398.58" fill="none" stroke="black" stroke-width="2.8" />
+    </g>
+    <g id="legend">
+      <line x1="30.5" y1="395.8" x2="50.4" y2="395.8" stroke="#82b366" stroke-width="1.45" />
+      <polygon points="59.500,395.800 46.500,402.300 50.010,395.800 46.500,389.300" fill="#82b366" />
+      <line x1="30.5" y1="421" x2="59.5" y2="421" stroke="#000000" stroke-width="1.45" />
+      <text x="102.7" y="402.6" text-anchor="middle" font-family="Liberation Sans" font-size="14.5" fill="#000000" stroke="#000000" stroke-width="0.26" textLength="66" lengthAdjust="spacingAndGlyphs">Streaming</text>
+      <text x="100.95" y="428.5" text-anchor="middle" font-family="Inter" font-size="14.7" fill="#000000" stroke="#000000" stroke-width="0.26" textLength="64" lengthAdjust="spacingAndGlyphs">Seq. Data</text>
+    </g>
+    <text x="209.88" y="438.47" text-anchor="middle" font-family="Inter" font-size="21.5" fill="#000000" stroke="#000000" stroke-width="0.39" textLength="123.1" lengthAdjust="spacingAndGlyphs" font-weight="bold">(a) Dataflow</text>
+  </g>
+  <g id="sequential">
+    <line x1="451.5" y1="202.5" x2="451.5" y2="223.5" stroke="#000000" stroke-width="1.45" />
+    <line x1="451.5" y1="363.5" x2="451.5" y2="378.6" stroke="#000000" stroke-width="1.45" />
+    <line x1="516.5" y1="202.5" x2="516.5" y2="223.5" stroke="#000000" stroke-width="1.45" />
+    <line x1="516.5" y1="363.5" x2="516.5" y2="378.6" stroke="#000000" stroke-width="1.45" />
+    <rect x="418.8" y="140.5" width="129.59999999999997" height="37.0" fill="#e1d5e7" stroke="#9876a8" stroke-width="1.45" />
+    <text x="483.75" y="167.45" text-anchor="middle" font-family="Liberation Sans" font-size="21.9" fill="#000000" stroke="#000000" stroke-width="0.39" textLength="100.5" lengthAdjust="spacingAndGlyphs">LUTLinear</text>
+    <rect x="418.8" y="177.5" width="129.59999999999997" height="25.099999999999994" fill="#fff2cc" stroke="#d6b657" stroke-width="1.45" />
+    <text x="483.75" y="199.08" text-anchor="middle" font-family="Liberation Sans" font-size="21.9" fill="#000000" stroke="#000000" stroke-width="0.39" textLength="57.36" lengthAdjust="spacingAndGlyphs">Buffer</text>
+    <rect x="418.8" y="223.3" width="129.59999999999997" height="75.09999999999997" fill="#d5e8d4" stroke="#82b366" stroke-width="1.45" />
+    <text x="449.3" y="276.3" text-anchor="middle" font-family="Nimbus Roman" font-size="26.4" fill="#000000" textLength="42.5" lengthAdjust="spacingAndGlyphs" font-style="italic">QK</text>
+    <text x="479.8" y="266.09999999999997" text-anchor="middle" font-family="Liberation Serif" font-size="18" fill="#000000" textLength="12.3" lengthAdjust="spacingAndGlyphs" font-style="italic">T</text>
+    <text x="511.78" y="276.78" text-anchor="middle" font-family="Nimbus Roman" font-size="27" fill="#000000" textLength="46.5" lengthAdjust="spacingAndGlyphs" font-style="italic">, AV</text>
+    <rect x="418.8" y="298.4" width="129.59999999999997" height="65.20000000000005" fill="#fff2cc" stroke="#d6b657" stroke-width="1.45" />
+    <text x="483.75" y="340.55" text-anchor="middle" font-family="Liberation Sans" font-size="21.9" fill="#000000" stroke="#000000" stroke-width="0.39" textLength="57.4" lengthAdjust="spacingAndGlyphs">Buffer</text>
+    <rect x="418.8" y="378.5" width="129.59999999999997" height="29.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.45" />
+    <text x="483.75" y="402.37" text-anchor="middle" font-family="Liberation Sans" font-size="21.9" fill="#000000" stroke="#000000" stroke-width="0.39" textLength="79.18" lengthAdjust="spacingAndGlyphs">Softmax</text>
+    <text x="627.6" y="154.46" text-anchor="middle" font-family="Liberation Sans" font-size="21.8" fill="#ff3e30" stroke="#ff3e30" stroke-width="0.39" textLength="77.86" lengthAdjust="spacingAndGlyphs">reduced</text>
+    <text x="627.6" y="180.53" text-anchor="middle" font-family="Inter" font-size="21.8" fill="#ff3e30" stroke="#ff3e30" stroke-width="0.39" textLength="100.1" lengthAdjust="spacingAndGlyphs">space and</text>
+    <text x="627.6" y="206.5" text-anchor="middle" font-family="Liberation Sans" font-size="21.8" fill="#ff3e30" stroke="#ff3e30" stroke-width="0.39" textLength="126.08" lengthAdjust="spacingAndGlyphs">ports for LUT</text>
+    <text x="635.1" y="271.21" text-anchor="middle" font-family="Inter" font-size="20.7" fill="#ff3030" stroke="#ff3030" stroke-width="0.37" textLength="112.82" lengthAdjust="spacingAndGlyphs">Need larger</text>
+    <text x="635.1" y="297.12" text-anchor="middle" font-family="Inter" font-size="20.7" fill="#ff3030" stroke="#ff3030" stroke-width="0.37" textLength="119.6" lengthAdjust="spacingAndGlyphs">memory and</text>
+    <text x="635.1" y="323.3" text-anchor="middle" font-family="Inter" font-size="20.7" fill="#ff3030" stroke="#ff3030" stroke-width="0.37" textLength="104.18" lengthAdjust="spacingAndGlyphs">more ports</text>
+    <line x1="598.9" y1="331" x2="564.6" y2="331.0" stroke="#b85450" stroke-width="1.45" />
+    <polygon points="555.500,331.000 568.500,324.500 564.990,331.000 568.500,337.500" fill="#b85450" />
+    <g id="frown-634">
+      <circle cx="634.9" cy="389.2" r="21" fill="white" stroke="black" stroke-width="3" />
+      <circle cx="625.4499999999999" cy="383.95" r="2.52" fill="black" />
+      <circle cx="644.35" cy="383.95" r="2.52" fill="black" />
+      <path d="M625.66 399.28 Q634.9 387.09999999999997 644.14 399.28" fill="none" stroke="black" stroke-width="2.8" />
+    </g>
+    <text x="553.13" y="438.6" text-anchor="middle" font-family="Inter" font-size="21.67" fill="#000000" stroke="#000000" stroke-width="0.39" textLength="143.2" lengthAdjust="spacingAndGlyphs" font-weight="bold">(b) Sequential</text>
+  </g>
+  <g id="hybrid">
+    <rect x="720.9" y="139.5" width="115.39999999999998" height="70.69999999999999" fill="#e1d5e7" stroke="#9876a8" stroke-width="1.45" />
+    <text x="778.7499999999999" y="183.3" text-anchor="middle" font-family="Liberation Sans" font-size="21.9" fill="#000000" stroke="#000000" stroke-width="0.39" textLength="100.5" lengthAdjust="spacingAndGlyphs">LUTLinear</text>
+    <rect x="720.9" y="210.2" width="115.39999999999998" height="24.700000000000017" fill="#fff2cc" stroke="#d6b657" stroke-width="1.45" />
+    <text x="778.7499999999999" y="230.82" text-anchor="middle" font-family="Liberation Sans" font-size="21.9" fill="#000000" stroke="#000000" stroke-width="0.39" textLength="57" lengthAdjust="spacingAndGlyphs">Buffer</text>
+    <line x1="778.5" y1="235" x2="778.5" y2="258" stroke="#000000" stroke-width="1.45" />
+    <polyline points="807.4,235 807.4,255.2 850.4,255.2 850.4,381.8 836.3,381.8" fill="none" stroke="black" stroke-width="1.45" />
+    <line x1="778.5999999999999" y1="301.1" x2="778.5999999999999" y2="306.09999999999997" stroke="#82b366" stroke-width="1.45" />
+    <polygon points="778.600,315.200 772.100,302.200 778.600,305.710 785.100,302.200" fill="#82b366" />
+    <line x1="778.5999999999999" y1="344.4" x2="778.5999999999999" y2="351.09999999999997" stroke="#82b366" stroke-width="1.45" />
+    <polygon points="778.600,360.200 772.100,347.200 778.600,350.710 785.100,347.200" fill="#82b366" />
+    <rect x="720.9" y="257.8" width="115.39999999999998" height="43.30000000000001" fill="#d5e8d4" stroke="#82b366" stroke-width="1.45" />
+    <text x="768.3999999999999" y="289.40000000000003" text-anchor="middle" font-family="Nimbus Roman" font-size="26.4" fill="#000000" textLength="42.5" lengthAdjust="spacingAndGlyphs" font-style="italic">QK</text>
+    <text x="798.8999999999999" y="279.2" text-anchor="middle" font-family="Liberation Serif" font-size="18" fill="#000000" textLength="12.3" lengthAdjust="spacingAndGlyphs" font-style="italic">T</text>
+    <rect x="720.9" y="315.2" width="115.39999999999998" height="29.19999999999999" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.45" />
+    <text x="778.7499999999999" y="339.2" text-anchor="middle" font-family="Liberation Sans" font-size="21.9" fill="#000000" stroke="#000000" stroke-width="0.39" textLength="79" lengthAdjust="spacingAndGlyphs">Softmax</text>
+    <rect x="720.9" y="360.2" width="115.39999999999998" height="43.400000000000034" fill="#d5e8d4" stroke="#82b366" stroke-width="1.45" />
+    <text x="779.3999999999999" y="390.09999999999997" text-anchor="middle" font-family="Nimbus Roman" font-size="26.5" fill="#000000" textLength="32.5" lengthAdjust="spacingAndGlyphs" font-style="italic">AV</text>
+    <g id="sequence-dimension-detail">
+      <line x1="836.3" y1="139.5" x2="879.5" y2="139.5" stroke="#000000" stroke-width="2.7" stroke-dasharray="8.6 8.6" />
+      <line x1="836.3" y1="235" x2="879.5" y2="269.5" stroke="#000000" stroke-width="2.7" stroke-dasharray="8.6 8.6" />
+      <text x="864.94" y="155.84" text-anchor="middle" font-family="Liberation Sans" font-size="14" fill="#000000" stroke="#000000" stroke-width="0.25" textLength="31.78" lengthAdjust="spacingAndGlyphs">Input</text>
+      <text x="926.61" y="156.03" text-anchor="middle" font-family="Inter" font-size="14.28" fill="#000000" stroke="#000000" stroke-width="0.26" textLength="63.06" lengthAdjust="spacingAndGlyphs">codebook</text>
+      <rect x="843.3" y="165.8" width="14.399999999999977" height="28.899999999999977" fill="#f8cecc" stroke="#b85450" stroke-width="1.45" />
+      <rect x="861.4" y="165.8" width="14.399999999999977" height="28.899999999999977" fill="#f8cecc" stroke="#b85450" stroke-width="1.45" />
+      <rect x="879.4" y="165.8" width="14.399999999999977" height="28.899999999999977" fill="#f8cecc" stroke="#b85450" stroke-width="1.45" />
+      <rect x="911.5" y="165.8" width="26.100000000000023" height="28.899999999999977" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.45" />
+      <line x1="894" y1="180.3" x2="902.4" y2="180.3" stroke="#000000" stroke-width="1.45" />
+      <polygon points="911.500,180.300 898.500,186.800 902.010,180.300 898.500,173.800" fill="#000000" />
+      <line x1="938" y1="180.3" x2="960.4" y2="180.3" stroke="#000000" stroke-width="1.45" />
+      <polygon points="969.500,180.300 956.500,186.800 960.010,180.300 956.500,173.800" fill="#000000" />
+      <line x1="839.7" y1="204.8" x2="916.9" y2="204.8" stroke="#000000" stroke-width="1.45" />
+      <polygon points="926.000,204.800 913.000,211.300 916.510,204.800 913.000,198.300" fill="#000000" />
+      <text x="881.4" y="220.8" text-anchor="middle" font-family="Liberation Sans" font-size="14" fill="#000000" stroke="#000000" stroke-width="0.25" textLength="62.34" lengthAdjust="spacingAndGlyphs">sequence</text>
+      <text x="881.4" y="238.3" text-anchor="middle" font-family="Inter" font-size="14.23" fill="#000000" stroke="#000000" stroke-width="0.26" textLength="65.96" lengthAdjust="spacingAndGlyphs">dimension</text>
+      <rect x="969.4" y="143.2" width="83.80000000000007" height="74.4" fill="#d5e8d4" stroke="#82b366" stroke-width="1.45" />
+      <text x="1011.5" y="175.9" text-anchor="middle" font-family="Liberation Sans" font-size="21.7" fill="#000000" stroke="#000000" stroke-width="0.39" textLength="70.4" lengthAdjust="spacingAndGlyphs">Lookup</text>
+      <text x="1011.42" y="202" text-anchor="middle" font-family="Inter" font-size="21.3" fill="#000000" stroke="#000000" stroke-width="0.38" textLength="51.18" lengthAdjust="spacingAndGlyphs">Table</text>
+      <circle cx="988.5" cy="232.2" r="9.3" fill="none" stroke="#000000" stroke-width="1.5" />
+      <line x1="979.5" y1="232.2" x2="997.5" y2="232.2" stroke="#000000" stroke-width="1.45" />
+      <line x1="988.5" y1="223.2" x2="988.5" y2="241.2" stroke="#000000" stroke-width="1.45" />
+      <line x1="1011.2" y1="218" x2="1011.2" y2="239.4" stroke="#000000" stroke-width="1.45" />
+      <polygon points="1011.200,248.500 1004.700,235.500 1011.200,239.010 1017.700,235.500" fill="#000000" />
+      <rect x="967.9" y="248.6" width="87.10000000000002" height="21.299999999999983" fill="#fff2cc" stroke="#d6b657" stroke-width="1.45" />
+    </g>
+    <line x1="926.9" y1="269" x2="925.9819636109163" y2="223.09818054581805" stroke="#82b366" stroke-width="1.45" />
+    <polygon points="925.800,214.000 932.559,226.867 925.990,223.488 919.561,227.127" fill="#82b366" />
+    <line x1="901.7" y1="336.1" x2="859.5679908617859" y2="328.8443898157283" stroke="#82b366" stroke-width="1.45" />
+    <polygon points="850.600,327.300 864.515,323.101 859.952,328.911 862.308,335.912" fill="#82b366" />
+    <text x="979.95" y="284.45" text-anchor="middle" font-family="Liberation Sans" font-size="21.6" fill="#2a7922" stroke="#2a7922" stroke-width="0.39" textLength="120" lengthAdjust="spacingAndGlyphs">Can pipeline</text>
+    <text x="979.76" y="310.38" text-anchor="middle" font-family="Inter" font-size="21.6" fill="#2a7922" stroke="#2a7922" stroke-width="0.39" textLength="136.64" lengthAdjust="spacingAndGlyphs">across Tokens</text>
+    <text x="933.94" y="363.35" text-anchor="middle" font-family="Liberation Sans" font-size="21.6" fill="#308826" stroke="#308826" stroke-width="0.39" textLength="132.82" lengthAdjust="spacingAndGlyphs">Save Memory</text>
+    <text x="933.94" y="389.4" text-anchor="middle" font-family="Inter" font-size="21.6" fill="#308826" stroke="#308826" stroke-width="0.39" textLength="112.34" lengthAdjust="spacingAndGlyphs">w/ Dataflow</text>
+    <g id="smile">
+      <circle cx="1039.2" cy="386.6" r="22.7" fill="white" stroke="black" stroke-width="3" />
+      <circle cx="1028.9850000000001" cy="380.925" r="2.7239999999999998" fill="black" />
+      <circle cx="1049.415" cy="380.925" r="2.7239999999999998" fill="black" />
+      <path d="M1026.7150000000001 393.41 h24.970000000000002 C1047.826 404.76000000000005 1030.574 404.76000000000005 1026.7150000000001 393.41Z" fill="black" stroke="none" stroke-width="2.8" />
+    </g>
+    <text x="887.15" y="441.27" text-anchor="middle" font-family="Liberation Sans" font-size="21.55" fill="#000000" stroke="#000000" stroke-width="0.39" textLength="280" lengthAdjust="spacingAndGlyphs" font-weight="bold">(c) Spatial-Temporal Hybrid</text>
+  </g>
+</svg>

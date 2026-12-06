@@ -1,0 +1,175 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1181" height="916" viewBox="0 0 1181 916">
+  <rect x="0" y="0" width="1181" height="916" fill="#ffffff" />
+  <g id="implementation-results">
+    <line x1="126.9000" x2="947.2200" y1="20.6700" y2="20.6700" stroke="#000000" stroke-width="1.3400" />
+    <line x1="126.9000" x2="947.2200" y1="247.5000" y2="247.5000" stroke="#000000" stroke-width="2.0800" />
+    <line x1="126.9000" x2="947.2200" y1="475.2600" y2="475.2600" stroke="#000000" stroke-width="3.3300" />
+    <g id="resnet-9">
+      <text x="126.9000" y="143.7400" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start" font-weight="normal" style="font-kerning:none">ResNet-9</text>
+      <text x="285.5300" y="62.2900" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start" font-weight="normal">IMCs</text>
+      <text x="506.1800" y="62.0900" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">19 (6%)</text>
+      <text x="692.8500" y="62.0900" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">12 (13%)</text>
+      <text x="875.0200" y="62.0900" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">35 (13%)</text>
+      <text x="285.5300" y="103.3870" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start" font-weight="normal">DSPs</text>
+      <text x="506.1800" y="103.1870" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">0</text>
+      <text x="692.8500" y="103.1870" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">0</text>
+      <text x="875.0200" y="103.1870" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">0</text>
+      <text x="285.5300" y="144.4840" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start" font-weight="normal">CLBs</text>
+      <text x="506.1800" y="144.2840" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">61 (0.4%)</text>
+      <text x="692.8500" y="144.2840" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">63 (0.4%)</text>
+      <text x="875.0200" y="144.2840" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">185 (2%)</text>
+      <text x="285.5300" y="185.5810" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start" font-weight="normal">BRAMs</text>
+      <text x="506.1800" y="185.3810" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">28 (5%)</text>
+      <text x="692.8500" y="185.3810" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">28 (6%)</text>
+      <text x="875.0200" y="185.3810" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">16 (2%)</text>
+      <text x="285.5300" y="226.6780" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start" font-weight="normal">Fmax</text>
+      <text x="506.1800" y="226.4780" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">168 MHz</text>
+      <text x="692.8500" y="226.4780" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">158 MHz</text>
+      <text x="875.0200" y="226.4780" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">215 MHz</text>
+    </g>
+    <g id="vgg-11">
+      <text x="126.9000" y="370.9000" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start" font-weight="normal" style="font-kerning:none">VGG-11</text>
+      <text x="285.5300" y="289.4500" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start" font-weight="normal">IMCs</text>
+      <text x="506.1800" y="289.2500" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">85 (29%)</text>
+      <text x="692.8500" y="289.2500" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">44 (49%)</text>
+      <text x="875.0200" y="289.2500" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">148 (57%)</text>
+      <text x="285.5300" y="330.5470" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start" font-weight="normal">DSPs</text>
+      <text x="506.1800" y="330.3470" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">0</text>
+      <text x="692.8500" y="330.3470" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">0</text>
+      <text x="875.0200" y="330.3470" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">0</text>
+      <text x="285.5300" y="371.6440" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start" font-weight="normal">CLBs</text>
+      <text x="506.1800" y="371.4440" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">99 (1%)</text>
+      <text x="692.8500" y="371.4440" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">101 (1%)</text>
+      <text x="875.0200" y="371.4440" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">212 (2%)</text>
+      <text x="285.5300" y="412.7410" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start" font-weight="normal">BRAMs</text>
+      <text x="506.1800" y="412.5410" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">30 (6%)</text>
+      <text x="692.8500" y="412.5410" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">30 (7%)</text>
+      <text x="875.0200" y="412.5410" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">12 (2%)</text>
+      <text x="285.5300" y="453.8380" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start" font-weight="normal">Fmax</text>
+      <text x="506.1800" y="453.6380" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">133 MHz</text>
+      <text x="692.8500" y="453.6380" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">138 MHz</text>
+      <text x="875.0200" y="453.6380" font-family="Nimbus Roman" font-size="33.2090" text-anchor="middle" font-weight="normal" word-spacing="3.3200">154 MHz</text>
+    </g>
+  </g>
+  <g id="energy-breakdown">
+    <text x="311.9800" y="538.0300" font-family="DejaVu Serif" font-size="23.4900" text-anchor="middle" font-weight="bold">Energy Breakdown</text>
+    <g id="energy-proposed-1">
+      <rect x="111.9000" y="814.8302" width="78.8600" height="28.2898" fill="#7ec8e3" />
+      <rect x="111.9000" y="797.5438" width="78.8600" height="16.5564" fill="#b5ead7" />
+      <line x1="111.9000" x2="190.7600" y1="814.8302" y2="814.8302" stroke="#ffffff" stroke-width="1.4700" />
+      <text x="151.3300" y="788.9138" font-family="DejaVu Serif" font-size="19.0800" text-anchor="middle" font-weight="bold">58 pJ</text>
+      <text x="151.3300" y="879.1000" font-family="DejaVu Serif" font-size="20.5500" text-anchor="middle" font-weight="normal">Proposed-1</text>
+      <line x1="151.3300" x2="151.3300" y1="843.1200" y2="853.4000" stroke="#000000" stroke-width="2.3500" />
+    </g>
+    <g id="energy-proposed-2">
+      <rect x="272.5500" y="790.1550" width="78.8600" height="52.9650" fill="#7ec8e3" />
+      <rect x="272.5500" y="755.2939" width="78.8600" height="34.1311" fill="#b5ead7" />
+      <line x1="272.5500" x2="351.4100" y1="790.1550" y2="790.1550" stroke="#ffffff" stroke-width="1.4700" />
+      <text x="311.9800" y="746.6639" font-family="DejaVu Serif" font-size="19.0800" text-anchor="middle" font-weight="bold">110 pJ</text>
+      <text x="311.9800" y="879.1000" font-family="DejaVu Serif" font-size="20.5500" text-anchor="middle" font-weight="normal">Proposed-2</text>
+      <line x1="311.9800" x2="311.9800" y1="843.1200" y2="853.4000" stroke="#000000" stroke-width="2.3500" />
+    </g>
+    <g id="energy-azure-lily">
+      <rect x="433.2000" y="813.1274" width="78.8600" height="29.9926" fill="#7ec8e3" />
+      <rect x="433.2000" y="682.4740" width="78.8600" height="129.9234" fill="#ffb3ba" />
+      <line x1="433.2000" x2="512.0600" y1="813.1274" y2="813.1274" stroke="#ffffff" stroke-width="1.4700" />
+      <rect x="433.2000" y="606.3614" width="78.8600" height="67.6586" fill="#ffb3ba" />
+      <text x="472.6300" y="597.7314" font-family="DejaVu Serif" font-size="19.0800" text-anchor="middle" font-weight="bold">1573 pJ</text>
+      <text x="472.6300" y="879.1000" font-family="DejaVu Serif" font-size="20.5500" text-anchor="middle" font-weight="normal">Azure-Lily</text>
+      <line x1="472.6300" x2="472.6300" y1="843.1200" y2="853.4000" stroke="#000000" stroke-width="2.3500" />
+    </g>
+    <line x1="80.8100" x2="91.0900" y1="843.1200" y2="843.1200" stroke="#000000" stroke-width="2.3500" />
+    <text x="70.5000" y="850.7200" font-family="DejaVu Serif" font-size="20.5500" text-anchor="end" font-weight="normal">0</text>
+    <line x1="91.0900" x2="532.8700" y1="802.9585" y2="802.9585" stroke="#bbbbbb" stroke-width="2.3500" opacity="0.1000" />
+    <line x1="80.8100" x2="91.0900" y1="802.9585" y2="802.9585" stroke="#000000" stroke-width="2.3500" />
+    <text x="70.5000" y="810.5585" font-family="DejaVu Serif" font-size="20.5500" text-anchor="end" font-weight="normal">50</text>
+    <line x1="91.0900" x2="532.8700" y1="762.7970" y2="762.7970" stroke="#bbbbbb" stroke-width="2.3500" opacity="0.1000" />
+    <line x1="80.8100" x2="91.0900" y1="762.7970" y2="762.7970" stroke="#000000" stroke-width="2.3500" />
+    <text x="70.5000" y="770.3970" font-family="DejaVu Serif" font-size="20.5500" text-anchor="end" font-weight="normal">100</text>
+    <line x1="91.0900" x2="532.8700" y1="722.6355" y2="722.6355" stroke="#bbbbbb" stroke-width="2.3500" opacity="0.1000" />
+    <line x1="80.8100" x2="91.0900" y1="722.6355" y2="722.6355" stroke="#000000" stroke-width="2.3500" />
+    <text x="70.5000" y="730.2355" font-family="DejaVu Serif" font-size="20.5500" text-anchor="end" font-weight="normal">150</text>
+    <line x1="91.0900" x2="532.8700" y1="674.0200" y2="674.0200" stroke="#bbbbbb" stroke-width="2.3500" opacity="0.1000" />
+    <line x1="80.8100" x2="91.0900" y1="674.0200" y2="674.0200" stroke="#000000" stroke-width="2.3500" />
+    <text x="70.5000" y="681.6200" font-family="DejaVu Serif" font-size="20.5500" text-anchor="end" font-weight="normal">1400</text>
+    <line x1="91.0900" x2="532.8700" y1="595.1040" y2="595.1040" stroke="#bbbbbb" stroke-width="2.3500" opacity="0.1000" />
+    <line x1="80.8100" x2="91.0900" y1="595.1040" y2="595.1040" stroke="#000000" stroke-width="2.3500" />
+    <text x="70.5000" y="602.7040" font-family="DejaVu Serif" font-size="20.5500" text-anchor="end" font-weight="normal">1600</text>
+    <line x1="89.9200" x2="534.0400" y1="843.1200" y2="843.1200" stroke="#000000" stroke-width="2.3500" />
+    <line x1="89.9200" x2="534.0400" y1="555.6500" y2="555.6500" stroke="#000000" stroke-width="2.3500" />
+    <line x1="91.0900" x2="91.0900" y1="555.6500" y2="674.0200" stroke="#000000" stroke-width="2.3500" />
+    <line x1="91.0900" x2="91.0900" y1="682.4740" y2="843.1200" stroke="#000000" stroke-width="2.3500" />
+    <line x1="83.2900" x2="98.8900" y1="676.6200" y2="671.4200" stroke="#000000" stroke-width="2.3500" />
+    <line x1="83.2900" x2="98.8900" y1="685.0740" y2="679.8740" stroke="#000000" stroke-width="2.3500" />
+    <line x1="532.8700" x2="532.8700" y1="555.6500" y2="674.0200" stroke="#000000" stroke-width="2.3500" />
+    <line x1="532.8700" x2="532.8700" y1="682.4740" y2="843.1200" stroke="#000000" stroke-width="2.3500" />
+    <line x1="525.0700" x2="540.6700" y1="676.6200" y2="671.4200" stroke="#000000" stroke-width="2.3500" />
+    <line x1="525.0700" x2="540.6700" y1="685.0740" y2="679.8740" stroke="#000000" stroke-width="2.3500" />
+    <line x1="202.8300" x2="202.8300" y1="614.4000" y2="788.0500" stroke="#434443" stroke-width="2.6000" />
+    <polyline points="199.43,621.4 202.83,614.4 206.23000000000002,621.4" fill="none" stroke="#434443" stroke-width="2.8000" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="199.43,781.05 202.83,788.05 206.23000000000002,781.05" fill="none" stroke="#434443" stroke-width="2.8000" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="214.3300" y="708.2250" font-family="DejaVu Serif" font-size="23.4900" text-anchor="start" font-weight="bold" fill="#434443">27×</text>
+    <line x1="363.4800" x2="363.4800" y1="614.4000" y2="745.7200" stroke="#434443" stroke-width="2.6000" />
+    <polyline points="360.08000000000004,621.4 363.48,614.4 366.88,621.4" fill="none" stroke="#434443" stroke-width="2.8000" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="360.08000000000004,738.72 363.48,745.72 366.88,738.72" fill="none" stroke="#434443" stroke-width="2.8000" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="374.9800" y="687.0600" font-family="DejaVu Serif" font-size="23.4900" text-anchor="start" font-weight="bold" fill="#434443">14×</text>
+  </g>
+  <g id="area-breakdown">
+    <text x="811.9000" y="538.7400" font-family="DejaVu Serif" font-size="23.4900" text-anchor="middle" font-weight="bold">Area Breakdown</text>
+    <g id="area-proposed-1">
+      <path d="M649.13,707.84 L649.1300,657.7057 A50.134271053501266,50.134271053501266 0 0 0 647.2090,757.9375 Z" fill="#7ec8e3" stroke="#ffffff" stroke-width="2.9400" />
+      <text x="619.0550" y="713.6636" font-family="DejaVu Serif" font-size="23.4900" text-anchor="middle" font-weight="bold">49%</text>
+      <path d="M649.13,707.84 L647.2090,757.9375 A50.134271053501266,50.134271053501266 0 0 0 668.3447,661.5340 Z" fill="#b5ead7" stroke="#ffffff" stroke-width="2.9400" />
+      <text x="678.5127" y="720.6819" font-family="DejaVu Serif" font-size="23.4900" text-anchor="middle" font-weight="bold">44%</text>
+      <path d="M649.13,707.84 L668.3447,661.5340 A50.134271053501266,50.134271053501266 0 0 0 649.1300,657.7057 Z" fill="#cbd5e1" stroke="#ffffff" stroke-width="2.9400" />
+      <text x="661.6691" y="651.9051" font-family="DejaVu Serif" font-size="20.5500" text-anchor="middle" font-weight="bold">6%</text>
+      <text x="649.1300" y="819.5700" font-family="DejaVu Serif" font-size="19.0800" text-anchor="middle" font-weight="bold">Proposed-1</text>
+      <text x="649.1300" y="840.9500" font-family="DejaVu Serif" font-size="19.0800" text-anchor="middle" font-weight="bold">0.047 mm²</text>
+    </g>
+    <g id="area-proposed-2">
+      <path d="M811.9,707.84 L811.9000,638.0800 A69.76,69.76 0 1 0 815.9740,777.4809 Z" fill="#7ec8e3" stroke="#ffffff" stroke-width="2.9400" />
+      <text x="770.0619" y="715.4627" font-family="DejaVu Serif" font-size="23.4900" text-anchor="middle" font-weight="bold">51%</text>
+      <path d="M811.9,707.84 L815.9740,777.4809 A69.76,69.76 0 0 0 826.3467,639.5923 Z" fill="#b5ead7" stroke="#ffffff" stroke-width="2.9400" />
+      <text x="853.6381" y="717.3798" font-family="DejaVu Serif" font-size="23.4900" text-anchor="middle" font-weight="bold">46%</text>
+      <path d="M811.9,707.84 L826.3467,639.5923 A69.76,69.76 0 0 0 811.9000,638.0800 Z" fill="#cbd5e1" stroke="#ffffff" stroke-width="2.9400" />
+      <text x="821.1964" y="626.0325" font-family="DejaVu Serif" font-size="20.5500" text-anchor="middle" font-weight="bold">3%</text>
+      <text x="811.9000" y="819.5700" font-family="DejaVu Serif" font-size="19.0800" text-anchor="middle" font-weight="bold">Proposed-2</text>
+      <text x="811.9000" y="840.9500" font-family="DejaVu Serif" font-size="19.0800" text-anchor="middle" font-weight="bold">0.091 mm²</text>
+    </g>
+    <g id="area-azure-lily">
+      <path d="M974.66,707.84 L974.6600,642.8421 A64.99789940815417,64.99789940815417 0 0 0 920.1556,743.2518 Z" fill="#7ec8e3" stroke="#ffffff" stroke-width="2.9400" />
+      <text x="940.3853" y="695.6350" font-family="DejaVu Serif" font-size="23.4900" text-anchor="middle" font-weight="bold">34%</text>
+      <path d="M974.66,707.84 L920.1556,743.2518 A64.99789940815417,64.99789940815417 0 1 0 992.6369,645.3775 Z" fill="#ffb3ba" stroke="#ffffff" stroke-width="2.9400" />
+      <text x="1006.0005" y="737.4494" font-family="DejaVu Serif" font-size="23.4900" text-anchor="middle" font-weight="bold">61%</text>
+      <path d="M974.66,707.84 L992.6369,645.3775 A64.99789940815417,64.99789940815417 0 0 0 974.6600,642.8421 Z" fill="#cbd5e1" stroke="#ffffff" stroke-width="2.9400" />
+      <text x="986.2791" y="632.4580" font-family="DejaVu Serif" font-size="20.5500" text-anchor="middle" font-weight="bold">4%</text>
+      <text x="974.6600" y="819.5700" font-family="DejaVu Serif" font-size="19.0800" text-anchor="middle" font-weight="bold">Azure-Lily</text>
+      <text x="974.6600" y="840.9500" font-family="DejaVu Serif" font-size="19.0800" text-anchor="middle" font-weight="bold">0.079 mm²</text>
+    </g>
+    <g id="component-legend">
+      <rect x="593.0800" y="862.3500" width="437.6300" height="31.1500" fill="#ffffff" rx="3.5200" stroke="#d0d1d0" stroke-width="2.9400" />
+      <rect x="600.1300" y="870.4600" width="35.2300" height="12.3300" fill="#7ec8e3" stroke="#ffffff" stroke-width="2.9400" />
+      <text x="640.6300" y="882.7900" font-family="DejaVu Serif" font-size="17.6200" text-anchor="start" font-weight="normal">Crossbar</text>
+      <rect x="732.0400" y="870.4600" width="35.2300" height="12.3300" fill="#b5ead7" stroke="#ffffff" stroke-width="2.9400" />
+      <text x="772.5400" y="882.7900" font-family="DejaVu Serif" font-size="17.6200" text-anchor="start" font-weight="normal">ACAM</text>
+      <rect x="840.0500" y="870.4600" width="35.2300" height="12.3300" fill="#ffb3ba" stroke="#ffffff" stroke-width="2.9400" />
+      <text x="880.5500" y="882.7900" font-family="DejaVu Serif" font-size="17.6200" text-anchor="start" font-weight="normal">ADC</text>
+      <rect x="931.4500" y="870.4600" width="35.2300" height="12.3300" fill="#cbd5e1" stroke="#ffffff" stroke-width="2.9400" />
+      <text x="971.9500" y="882.7900" font-family="DejaVu Serif" font-size="17.6200" text-anchor="start" font-weight="normal">Other</text>
+    </g>
+  </g>
+  <defs>
+    <clipPath id="page-crop">
+      <rect x="1090" y="550" width="71" height="366" fill="#ffffff" />
+    </clipPath>
+  </defs>
+  <g id="adjacent-axis" clip-path="url(#page-crop)">
+    <text x="1134.3300" y="881.9800" font-family="DejaVu Serif" font-size="27.4100" text-anchor="start" font-weight="normal" transform="rotate(-90 1134.33 881.98)">Inference/s/mm²</text>
+    <text x="1149.9800" y="896.1000" font-family="DejaVu Serif" font-size="22.4300" text-anchor="start" font-weight="normal">1</text>
+    <text x="1149.9800" y="822.7700" font-family="DejaVu Serif" font-size="22.4300" text-anchor="start" font-weight="normal">2</text>
+    <text x="1149.9800" y="749.4400" font-family="DejaVu Serif" font-size="22.4300" text-anchor="start" font-weight="normal">3</text>
+    <text x="1149.9800" y="676.1100" font-family="DejaVu Serif" font-size="22.4300" text-anchor="start" font-weight="normal">4</text>
+    <text x="1149.9800" y="602.7800" font-family="DejaVu Serif" font-size="22.4300" text-anchor="start" font-weight="normal">5</text>
+  </g>
+</svg>

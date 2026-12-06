@@ -1,0 +1,373 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1034" height="508" viewBox="0 0 1034 508">
+  <title>Qwen 3 1.7B throughput on AMD V80 FPGA</title>
+  <rect width="1034" height="508" fill="#ffffff" />
+  <line x1="20" y1="487.5" x2="1014" y2="487.5" stroke="#bebebe" stroke-width="1" />
+  <line x1="1013.5" y1="20" x2="1013.5" y2="487" stroke="#c5c5c5" stroke-width="1" />
+  <defs>
+    <filter id="print-softening" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.38" />
+    </filter>
+  </defs>
+  <g id="figure" font-family="DejaVu Sans" filter="url(#print-softening)">
+    <g id="axes-and-grid">
+      <line x1="124.15" y1="32" x2="124.15" y2="421.9" stroke="#e8e8e8" stroke-width="1.35" />
+      <line x1="124.5" y1="421.9" x2="124.5" y2="427.9" stroke="#000000" stroke-width="1.28" />
+      <text x="124.25" y="445.9" font-size="16.55" text-anchor="middle">16</text>
+      <line x1="183.15" y1="32" x2="183.15" y2="421.9" stroke="#e8e8e8" stroke-width="1.35" />
+      <line x1="183.24" y1="421.9" x2="183.24" y2="427.9" stroke="#000000" stroke-width="1.28" />
+      <text x="182.99" y="445.9" font-size="16.55" text-anchor="middle">32</text>
+      <line x1="241.85" y1="32" x2="241.85" y2="421.9" stroke="#e8e8e8" stroke-width="1.35" />
+      <line x1="241.98000000000002" y1="421.9" x2="241.98000000000002" y2="427.9" stroke="#000000" stroke-width="1.28" />
+      <text x="241.73000000000002" y="445.9" font-size="16.55" text-anchor="middle">64</text>
+      <line x1="300.46" y1="32" x2="300.46" y2="421.9" stroke="#e8e8e8" stroke-width="1.35" />
+      <line x1="300.72" y1="421.9" x2="300.72" y2="427.9" stroke="#000000" stroke-width="1.28" />
+      <text x="300.47" y="445.9" font-size="16.55" text-anchor="middle">128</text>
+      <line x1="359.45" y1="32" x2="359.45" y2="421.9" stroke="#e8e8e8" stroke-width="1.35" />
+      <line x1="359.46000000000004" y1="421.9" x2="359.46000000000004" y2="427.9" stroke="#000000" stroke-width="1.28" />
+      <text x="359.21000000000004" y="445.9" font-size="16.55" text-anchor="middle">256</text>
+      <line x1="418.0" y1="32" x2="418.0" y2="421.9" stroke="#e8e8e8" stroke-width="1.35" />
+      <line x1="418.2" y1="421.9" x2="418.2" y2="427.9" stroke="#000000" stroke-width="1.28" />
+      <text x="417.95" y="445.9" font-size="16.55" text-anchor="middle">512</text>
+      <line x1="476.48" y1="32" x2="476.48" y2="421.9" stroke="#e8e8e8" stroke-width="1.35" />
+      <line x1="476.94" y1="421.9" x2="476.94" y2="427.9" stroke="#000000" stroke-width="1.28" />
+      <text x="476.69" y="445.9" font-size="16.55" text-anchor="middle">1024</text>
+      <line x1="535.56" y1="32" x2="535.56" y2="421.9" stroke="#e8e8e8" stroke-width="1.35" />
+      <line x1="535.6800000000001" y1="421.9" x2="535.6800000000001" y2="427.9" stroke="#000000" stroke-width="1.28" />
+      <text x="535.4300000000001" y="445.9" font-size="16.55" text-anchor="middle">2048</text>
+      <line x1="594.0" y1="32" x2="594.0" y2="421.9" stroke="#e8e8e8" stroke-width="1.35" />
+      <line x1="594.4200000000001" y1="421.9" x2="594.4200000000001" y2="427.9" stroke="#000000" stroke-width="1.28" />
+      <text x="594.1700000000001" y="445.9" font-size="16.55" text-anchor="middle">4096</text>
+      <line x1="652.62" y1="32" x2="652.62" y2="421.9" stroke="#e8e8e8" stroke-width="1.35" />
+      <line x1="653.16" y1="421.9" x2="653.16" y2="427.9" stroke="#000000" stroke-width="1.28" />
+      <text x="652.91" y="445.9" font-size="16.55" text-anchor="middle">8192</text>
+      <line x1="92" y1="418.25" x2="98" y2="418.25" stroke="#000000" stroke-width="1.1" />
+      <line x1="98" y1="418.25" x2="679.2" y2="418.25" stroke="#e8e8e8" stroke-width="1.35" />
+      <text x="58.3" y="424.5" font-size="16.55" text-anchor="start">10</text>
+      <text x="79.1" y="418.2" font-size="12" text-anchor="start">1</text>
+      <line x1="94.5" y1="383.70680799755814" x2="98" y2="383.70680799755814" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="363.5003360209187" x2="98" y2="363.5003360209187" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="349.1636159951163" x2="98" y2="349.1636159951163" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="338.04319200244186" x2="98" y2="338.04319200244186" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="328.9571440184769" x2="98" y2="328.9571440184769" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="321.27499990836407" x2="98" y2="321.27499990836407" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="314.6204239926745" x2="98" y2="314.6204239926745" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="308.75067204183745" x2="98" y2="308.75067204183745" stroke="#000000" stroke-width="0.85" />
+      <line x1="92" y1="303.5" x2="98" y2="303.5" stroke="#000000" stroke-width="1.1" />
+      <line x1="98" y1="303.5" x2="679.2" y2="303.5" stroke="#e8e8e8" stroke-width="1.35" />
+      <text x="58.3" y="309.75" font-size="16.55" text-anchor="start">10</text>
+      <text x="79.1" y="303.45" font-size="12" text-anchor="start">2</text>
+      <line x1="94.5" y1="268.95680799755814" x2="98" y2="268.95680799755814" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="248.75033602091875" x2="98" y2="248.75033602091875" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="234.4136159951163" x2="98" y2="234.4136159951163" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="223.29319200244186" x2="98" y2="223.29319200244186" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="214.2071440184769" x2="98" y2="214.2071440184769" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="206.524999908364" x2="98" y2="206.524999908364" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="199.8704239926745" x2="98" y2="199.8704239926745" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="194.00067204183748" x2="98" y2="194.00067204183748" stroke="#000000" stroke-width="0.85" />
+      <line x1="92" y1="188.75" x2="98" y2="188.75" stroke="#000000" stroke-width="1.1" />
+      <line x1="98" y1="188.75" x2="679.2" y2="188.75" stroke="#e8e8e8" stroke-width="1.35" />
+      <text x="58.3" y="195.0" font-size="16.55" text-anchor="start">10</text>
+      <text x="79.1" y="188.7" font-size="12" text-anchor="start">3</text>
+      <line x1="94.5" y1="154.20680799755814" x2="98" y2="154.20680799755814" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="134.00033602091872" x2="98" y2="134.00033602091872" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="119.66361599511629" x2="98" y2="119.66361599511629" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="108.54319200244186" x2="98" y2="108.54319200244186" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="99.45714401847692" x2="98" y2="99.45714401847692" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="91.77499990836401" x2="98" y2="91.77499990836401" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="85.12042399267443" x2="98" y2="85.12042399267443" stroke="#000000" stroke-width="0.85" />
+      <line x1="94.5" y1="79.2506720418375" x2="98" y2="79.2506720418375" stroke="#000000" stroke-width="0.85" />
+      <line x1="92" y1="74.0" x2="98" y2="74.0" stroke="#000000" stroke-width="1.1" />
+      <line x1="98" y1="74.0" x2="679.2" y2="74.0" stroke="#e8e8e8" stroke-width="1.35" />
+      <text x="58.3" y="80.25" font-size="16.55" text-anchor="start">10</text>
+      <text x="79.1" y="73.95" font-size="12" text-anchor="start">4</text>
+      <line x1="94.5" y1="39.456807997558144" x2="98" y2="39.456807997558144" stroke="#000000" stroke-width="0.85" />
+      <line x1="98" y1="32" x2="679.2" y2="32" stroke="#000000" stroke-width="1.35" />
+      <line x1="98" y1="32" x2="98" y2="421.9" stroke="#000000" stroke-width="1.35" />
+      <text x="388.6" y="471.5" font-size="19.9" text-anchor="middle">Sequence Length</text>
+      <text x="0" y="0" font-size="19.9" text-anchor="middle" transform="translate(46.8 226.6) rotate(-90)">Throughput (GFLOPS)</text>
+    </g>
+    <g id="throughput-series">
+      <g id="series-act">
+        <g id="act-prefill">
+          <polyline points="124.500,213.383 183.240,178.840 241.980,144.093 300.720,109.550 359.460,74.000 418.200,67.470 476.940,70.165 535.680,74.250 594.420,82.986 653.160,93.661" fill="none" stroke="#1d76b2" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-linecap="round" />
+          <circle cx="124.5" cy="213.38340143251446" r="4.87" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="183.24" cy="178.84020943007263" r="4.87" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="241.98000000000002" cy="144.09319181916987" r="4.87" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="300.72" cy="109.54999981672802" r="4.87" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="359.46000000000004" cy="74.0" r="4.87" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="418.2" cy="67.47016830913975" r="4.87" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="476.94" cy="70.16462405787252" r="4.87" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="535.6800000000001" cy="74.24980148442802" r="4.87" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="594.4200000000001" cy="82.98647693825666" r="4.87" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="653.16" cy="93.66127687257205" r="4.87" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+        </g>
+        <g id="act-decode">
+          <polyline points="124.500,351.720 183.240,351.484 241.980,351.484 300.720,351.250 359.460,350.759 418.200,349.576 476.940,347.618 535.680,344.041 594.420,337.390 653.160,326.368" fill="none" stroke="#1d76b2" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-dasharray="12.25 5.4" />
+          <rect x="119.63" y="346.849832288221" width="9.74" height="9.74" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="178.37" y="346.6143277143849" width="9.74" height="9.74" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="237.11" y="346.6143277143849" width="9.74" height="9.74" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="295.85" y="346.3799308222827" width="9.74" height="9.74" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="354.59000000000003" y="345.88868402004016" width="9.74" height="9.74" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="413.33" y="344.70646249559127" width="9.74" height="9.74" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="472.07" y="342.748021587639" width="9.74" height="9.74" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="530.8100000000001" y="339.17143533340135" width="9.74" height="9.74" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="589.5500000000001" y="332.5196699690928" width="9.74" height="9.74" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="648.29" y="321.4977152670963" width="9.74" height="9.74" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+        </g>
+      </g>
+      <g id="series-joint">
+        <g id="joint-prefill">
+          <polyline points="124.500,71.110 183.240,59.833 241.980,53.140 300.720,50.291 359.460,49.811 418.200,51.718 476.940,56.465 535.680,64.632 594.420,75.160 653.160,87.742" fill="none" stroke="#ff7f0e" stroke-opacity="1" stroke-width="3.24" stroke-linejoin="round" stroke-linecap="round" />
+          <circle cx="124.5" cy="71.1102582850072" r="4.87" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <circle cx="183.24" cy="59.83300866887697" r="4.87" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <circle cx="241.98000000000002" cy="53.1400059900115" r="4.87" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <circle cx="300.72" cy="50.291499757564054" r="4.87" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <circle cx="359.46000000000004" cy="49.810710281972945" r="4.87" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <circle cx="418.2" cy="51.71770629090605" r="4.87" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <circle cx="476.94" cy="56.46528619766241" r="4.87" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <circle cx="535.6800000000001" cy="64.63234915253639" r="4.87" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <circle cx="594.4200000000001" cy="75.1595988132708" r="4.87" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <circle cx="653.16" cy="87.74225621599368" r="4.87" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+        </g>
+        <g id="joint-decode">
+          <polyline points="124.500,197.677 183.240,197.677 241.980,197.498 300.720,197.025 359.460,196.674 418.200,195.690 476.940,194.001 535.680,189.554 594.420,183.549 653.160,172.699" fill="none" stroke="#ff7f0e" stroke-opacity="1" stroke-width="3.24" stroke-linejoin="round" stroke-dasharray="12.25 5.4" />
+          <rect x="119.63" y="192.8068296638729" width="9.74" height="9.74" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <rect x="178.37" y="192.8068296638729" width="9.74" height="9.74" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <rect x="237.11" y="192.62831499490665" width="9.74" height="9.74" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <rect x="295.85" y="192.15537866455136" width="9.74" height="9.74" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <rect x="354.59000000000003" y="191.80359867352672" width="9.74" height="9.74" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <rect x="413.33" y="190.82016576201352" width="9.74" height="9.74" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <rect x="472.07" y="189.13067204183747" width="9.74" height="9.74" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <rect x="530.8100000000001" y="184.68381245500356" width="9.74" height="9.74" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <rect x="589.5500000000001" y="178.67918818423104" width="9.74" height="9.74" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+          <rect x="648.29" y="167.82887483545812" width="9.74" height="9.74" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+        </g>
+      </g>
+      <g id="series-lut">
+        <g id="lut-prefill">
+          <polyline points="124.500,265.818 183.240,231.158 241.980,196.732 300.720,162.014 359.460,127.180 418.200,100.295 476.940,82.808 535.680,75.775 594.420,81.227 653.160,89.615" fill="none" stroke="#2c9e2c" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-linecap="round" />
+          <circle cx="124.5" cy="265.81844050540485" r="4.87" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="183.24" cy="231.15840134087853" r="4.87" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="241.98000000000002" cy="196.73205650052117" r="4.87" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="300.72" cy="162.0136963325004" r="4.87" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="359.46000000000004" cy="127.17991871491694" r="4.87" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="418.2" cy="100.29473166406393" r="4.87" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="476.94" cy="82.8077488621758" r="4.87" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="535.6800000000001" cy="75.7754907937998" r="4.87" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="594.4200000000001" cy="81.22740166841254" r="4.87" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="653.16" cy="89.61548099408554" r="4.87" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+        </g>
+        <g id="lut-decode">
+          <polyline points="124.500,404.113 183.240,403.888 241.980,403.888 300.720,403.628 359.460,403.147 418.200,401.983 476.940,400.043 535.680,396.442 594.420,389.795 653.160,378.754" fill="none" stroke="#2c9e2c" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-dasharray="12.25 5.4" />
+          <rect x="119.63" y="399.2430208900781" width="9.74" height="9.74" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="178.37" y="399.01836855563414" width="9.74" height="9.74" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="237.11" y="399.01836855563414" width="9.74" height="9.74" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="295.85" y="398.75754774152904" width="9.74" height="9.74" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="354.59000000000003" y="398.2767582659379" width="9.74" height="9.74" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="413.33" y="397.11266932585335" width="9.74" height="9.74" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="472.07" y="395.1733082015947" width="9.74" height="9.74" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="530.8100000000001" y="391.5715998121311" width="9.74" height="9.74" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="589.5500000000001" y="384.9250676849827" width="9.74" height="9.74" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="648.29" y="373.88354160375286" width="9.74" height="9.74" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+        </g>
+      </g>
+      <g id="series-arith">
+        <g id="arith-prefill">
+          <polyline points="124.500,102.895 183.240,102.895 241.980,102.895 300.720,102.895 359.460,102.895 418.200,102.895 476.940,102.895 535.680,102.895 594.420,102.895 653.160,102.895" fill="none" stroke="#d42629" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-linecap="round" />
+          <circle cx="124.5" cy="102.8954239010385" r="4.87" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="183.24" cy="102.8954239010385" r="4.87" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="241.98000000000002" cy="102.8954239010385" r="4.87" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="300.72" cy="102.8954239010385" r="4.87" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="359.46000000000004" cy="102.8954239010385" r="4.87" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="418.2" cy="102.8954239010385" r="4.87" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="476.94" cy="102.8954239010385" r="4.87" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="535.6800000000001" cy="102.8954239010385" r="4.87" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="594.4200000000001" cy="102.8954239010385" r="4.87" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="653.16" cy="102.8954239010385" r="4.87" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+        </g>
+        <g id="arith-decode">
+          <polyline points="124.500,195.805 183.240,195.805 241.980,195.805 300.720,195.747 359.460,195.633 418.200,195.234 476.940,194.167 535.680,190.371 594.420,184.915 653.160,175.675" fill="none" stroke="#d42629" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-dasharray="12.25 5.4" />
+          <rect x="119.63" y="190.93486153599756" width="9.74" height="9.74" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="178.37" y="190.93486153599756" width="9.74" height="9.74" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="237.11" y="190.93486153599756" width="9.74" height="9.74" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="295.85" y="190.87748065251552" width="9.74" height="9.74" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="354.59000000000003" y="190.76291671287063" width="9.74" height="9.74" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="413.33" y="190.36400429977473" width="9.74" height="9.74" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="472.07" y="189.29706716069043" width="9.74" height="9.74" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="530.8100000000001" y="185.50080274886184" width="9.74" height="9.74" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="589.5500000000001" y="180.0446240578725" width="9.74" height="9.74" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="648.29" y="170.80500032279045" width="9.74" height="9.74" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+        </g>
+      </g>
+      <g id="series-fp16">
+        <g id="fp16-prefill">
+          <polyline points="124.500,100.719 183.240,100.719 241.980,100.719 300.720,100.719 359.460,100.719 418.200,100.719 476.940,100.719 535.680,100.719 594.420,100.719 653.160,100.719" fill="none" stroke="#9268ba" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-linecap="round" />
+          <circle cx="124.5" cy="100.71886436706978" r="4.87" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="183.24" cy="100.71886436706978" r="4.87" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="241.98000000000002" cy="100.71886436706978" r="4.87" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="300.72" cy="100.71886436706978" r="4.87" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="359.46000000000004" cy="100.71886436706978" r="4.87" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="418.2" cy="100.71886436706978" r="4.87" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="476.94" cy="100.71886436706978" r="4.87" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="535.6800000000001" cy="100.71886436706978" r="4.87" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="594.4200000000001" cy="100.71886436706978" r="4.87" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="653.16" cy="100.71886436706978" r="4.87" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+        </g>
+        <g id="fp16-decode">
+          <polyline points="124.500,213.383 183.240,213.383 241.980,213.220 300.720,213.058 359.460,212.734 418.200,211.776 476.940,209.912 535.680,205.818 594.420,199.251 653.160,194.334" fill="none" stroke="#9268ba" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-dasharray="12.25 5.4" />
+          <rect x="119.63" y="208.51340143251446" width="9.74" height="9.74" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="178.37" y="208.51340143251446" width="9.74" height="9.74" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="237.11" y="208.35027430879686" width="9.74" height="9.74" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="295.85" y="208.187679411551" width="9.74" height="9.74" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="354.59000000000003" y="207.86407248355837" width="9.74" height="9.74" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="413.33" y="206.9056719502015" width="9.74" height="9.74" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="472.07" y="205.04245337979035" width="9.74" height="9.74" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="530.8100000000001" y="200.94810448448612" width="9.74" height="9.74" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="589.5500000000001" y="194.38134408367495" width="9.74" height="9.74" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="648.29" y="189.46401971816843" width="9.74" height="9.74" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+        </g>
+      </g>
+      <g id="series-fp8">
+        <g id="fp8-prefill">
+          <polyline points="124.500,100.890 183.240,100.890 241.980,100.890 300.720,100.890 359.460,100.890 418.200,100.890 476.940,100.890 535.680,100.890 594.420,100.890 653.160,100.890" fill="none" stroke="#8a564b" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-linecap="round" />
+          <circle cx="124.5" cy="100.88953334140314" r="4.87" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="183.24" cy="100.88953334140314" r="4.87" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="241.98000000000002" cy="100.88953334140314" r="4.87" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="300.72" cy="100.88953334140314" r="4.87" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="359.46000000000004" cy="100.88953334140314" r="4.87" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="418.2" cy="100.88953334140314" r="4.87" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="476.94" cy="100.88953334140314" r="4.87" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="535.6800000000001" cy="100.88953334140314" r="4.87" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="594.4200000000001" cy="100.88953334140314" r="4.87" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="653.16" cy="100.88953334140314" r="4.87" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+        </g>
+        <g id="fp8-decode">
+          <polyline points="124.500,194.334 183.240,194.334 241.980,194.334 300.720,194.334 359.460,194.334 418.200,194.334 476.940,194.334 535.680,194.334 594.420,194.334 653.160,194.334" fill="none" stroke="#8a564b" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-dasharray="12.25 5.4" />
+          <rect x="119.63" y="189.46401971816843" width="9.74" height="9.74" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="178.37" y="189.46401971816843" width="9.74" height="9.74" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="237.11" y="189.46401971816843" width="9.74" height="9.74" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="295.85" y="189.46401971816843" width="9.74" height="9.74" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="354.59000000000003" y="189.46401971816843" width="9.74" height="9.74" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="413.33" y="189.46401971816843" width="9.74" height="9.74" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="472.07" y="189.46401971816843" width="9.74" height="9.74" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="530.8100000000001" y="189.46401971816843" width="9.74" height="9.74" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="589.5500000000001" y="189.46401971816843" width="9.74" height="9.74" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="648.29" y="189.46401971816843" width="9.74" height="9.74" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+        </g>
+      </g>
+      <g id="series-w4a8">
+        <g id="w4a8-prefill">
+          <polyline points="124.500,85.433 183.240,85.496 241.980,85.558 300.720,85.747 359.460,85.937 418.200,86.255 476.940,86.831 535.680,88.204 594.420,90.233 653.160,91.918" fill="none" stroke="#e276c0" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-linecap="round" />
+          <circle cx="124.5" cy="85.43287198667002" r="4.87" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="183.24" cy="85.49559734649068" r="4.87" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="241.98000000000002" cy="85.558401755305" r="4.87" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="300.72" cy="85.74729127442185" r="4.87" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="359.46000000000004" cy="85.93689946179734" r="4.87" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="418.2" cy="86.25452508638244" r="4.87" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="476.94" cy="86.8314030728722" r="4.87" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="535.6800000000001" cy="88.20400279210907" r="4.87" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="594.4200000000001" cy="90.23285657888391" r="4.87" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <circle cx="653.16" cy="91.91759025399227" r="4.87" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+        </g>
+        <g id="w4a8-decode">
+          <polyline points="124.500,206.525 183.240,206.525 241.980,206.454 300.720,206.312 359.460,205.959 418.200,205.190 476.940,203.020 535.680,198.823 594.420,191.045 653.160,181.353" fill="none" stroke="#e276c0" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-dasharray="12.25 5.4" />
+          <rect x="119.63" y="201.654999908364" width="9.74" height="9.74" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="178.37" y="201.654999908364" width="9.74" height="9.74" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="237.11" y="201.58385743832594" width="9.74" height="9.74" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="295.85" y="201.4418764539752" width="9.74" height="9.74" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="354.59000000000003" y="201.08868368009902" width="9.74" height="9.74" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="413.33" y="200.3203598285642" width="9.74" height="9.74" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="472.07" y="198.15031722877168" width="9.74" height="9.74" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="530.8100000000001" y="193.95251901290533" width="9.74" height="9.74" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="589.5500000000001" y="186.1746131107651" width="9.74" height="9.74" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+          <rect x="648.29" y="176.48344573621108" width="9.74" height="9.74" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+        </g>
+      </g>
+    </g>
+    <g id="legend">
+      <rect x="716.8" y="40.3" width="285.3" height="346" rx="3.6" fill="#ffffff" stroke="#d7d7d7" stroke-width="1.8" />
+      <g id="legend-act-prefill">
+        <polyline points="722.850,53.900 756.850,53.900" fill="none" stroke="#1d76b2" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="739.85" cy="53.9" r="4.87" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+        <text x="769.8" y="59.35" font-size="16.6" text-anchor="start">Act. VQ (Prefill)</text>
+      </g>
+      <g id="legend-act-decode">
+        <polyline points="722.850,78.240 756.850,78.240" fill="none" stroke="#1d76b2" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-dasharray="12.25 5.4" />
+        <rect x="734.98" y="73.36999999999999" width="9.74" height="9.74" fill="#1d76b2" fill-opacity="0.35" stroke="#1d76b2" stroke-width="1.55" stroke-opacity="0.35" />
+        <text x="769.8" y="83.69" font-size="16.6" text-anchor="start">Act. VQ (Decode)</text>
+      </g>
+      <g id="legend-joint-prefill">
+        <polyline points="722.850,102.580 756.850,102.580" fill="none" stroke="#ff7f0e" stroke-opacity="1" stroke-width="3.24" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="739.85" cy="102.58" r="4.87" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+        <text x="769.8" y="108.03" font-size="16.6" text-anchor="start">Act. + Weight VQ (Prefill)</text>
+      </g>
+      <g id="legend-joint-decode">
+        <polyline points="722.850,126.920 756.850,126.920" fill="none" stroke="#ff7f0e" stroke-opacity="1" stroke-width="3.24" stroke-linejoin="round" stroke-dasharray="12.25 5.4" />
+        <rect x="734.98" y="122.04999999999998" width="9.74" height="9.74" fill="#ff7f0e" fill-opacity="1" stroke="#ff7f0e" stroke-width="1.55" stroke-opacity="1" />
+        <text x="769.8" y="132.36999999999998" font-size="16.6" text-anchor="start">Act. + Weight VQ (Decode)</text>
+      </g>
+      <g id="legend-lut-prefill">
+        <polyline points="722.850,151.260 756.850,151.260" fill="none" stroke="#2c9e2c" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="739.85" cy="151.26" r="4.87" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+        <text x="769.8" y="156.70999999999998" font-size="16.6" text-anchor="start">Weight VQ LUT (Prefill)</text>
+      </g>
+      <g id="legend-lut-decode">
+        <polyline points="722.850,175.600 756.850,175.600" fill="none" stroke="#2c9e2c" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-dasharray="12.25 5.4" />
+        <rect x="734.98" y="170.73" width="9.74" height="9.74" fill="#2c9e2c" fill-opacity="0.35" stroke="#2c9e2c" stroke-width="1.55" stroke-opacity="0.35" />
+        <text x="769.8" y="181.04999999999998" font-size="16.6" text-anchor="start">Weight VQ LUT (Decode)</text>
+      </g>
+      <g id="legend-arith-prefill">
+        <polyline points="722.850,199.940 756.850,199.940" fill="none" stroke="#d42629" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="739.85" cy="199.94" r="4.87" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+        <text x="769.8" y="205.39" font-size="16.6" text-anchor="start">Weight VQ Arith. (Prefill)</text>
+      </g>
+      <g id="legend-arith-decode">
+        <polyline points="722.850,224.280 756.850,224.280" fill="none" stroke="#d42629" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-dasharray="12.25 5.4" />
+        <rect x="734.98" y="219.41" width="9.74" height="9.74" fill="#d42629" fill-opacity="0.35" stroke="#d42629" stroke-width="1.55" stroke-opacity="0.35" />
+        <text x="769.8" y="229.73" font-size="16.6" text-anchor="start">Weight VQ Arith. (Decode)</text>
+      </g>
+      <g id="legend-fp16-prefill">
+        <polyline points="722.850,248.620 756.850,248.620" fill="none" stroke="#9268ba" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="739.85" cy="248.62" r="4.87" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+        <text x="769.8" y="254.07" font-size="16.6" text-anchor="start">FP16 (Prefill)</text>
+      </g>
+      <g id="legend-fp16-decode">
+        <polyline points="722.850,272.960 756.850,272.960" fill="none" stroke="#9268ba" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-dasharray="12.25 5.4" />
+        <rect x="734.98" y="268.09" width="9.74" height="9.74" fill="#9268ba" fill-opacity="0.35" stroke="#9268ba" stroke-width="1.55" stroke-opacity="0.35" />
+        <text x="769.8" y="278.40999999999997" font-size="16.6" text-anchor="start">FP16 (Decode)</text>
+      </g>
+      <g id="legend-fp8-prefill">
+        <polyline points="722.850,297.300 756.850,297.300" fill="none" stroke="#8a564b" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="739.85" cy="297.3" r="4.87" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+        <text x="769.8" y="302.75" font-size="16.6" text-anchor="start">FP8 (Prefill)</text>
+      </g>
+      <g id="legend-fp8-decode">
+        <polyline points="722.850,321.640 756.850,321.640" fill="none" stroke="#8a564b" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-dasharray="12.25 5.4" />
+        <rect x="734.98" y="316.77" width="9.74" height="9.74" fill="#8a564b" fill-opacity="0.35" stroke="#8a564b" stroke-width="1.55" stroke-opacity="0.35" />
+        <text x="769.8" y="327.09" font-size="16.6" text-anchor="start">FP8 (Decode)</text>
+      </g>
+      <g id="legend-w4a8-prefill">
+        <polyline points="722.850,345.980 756.850,345.980" fill="none" stroke="#e276c0" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="739.85" cy="345.97999999999996" r="4.87" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+        <text x="769.8" y="351.42999999999995" font-size="16.6" text-anchor="start">W4A8 (Prefill)</text>
+      </g>
+      <g id="legend-w4a8-decode">
+        <polyline points="722.850,370.320 756.850,370.320" fill="none" stroke="#e276c0" stroke-opacity="0.35" stroke-width="3.24" stroke-linejoin="round" stroke-dasharray="12.25 5.4" />
+        <rect x="734.98" y="365.45" width="9.74" height="9.74" fill="#e276c0" fill-opacity="0.35" stroke="#e276c0" stroke-width="1.55" stroke-opacity="0.35" />
+        <text x="769.8" y="375.77" font-size="16.6" text-anchor="start">W4A8 (Decode)</text>
+      </g>
+    </g>
+  </g>
+  <g id="foreground-spines">
+    <line x1="679.1" y1="32" x2="679.1" y2="421.9" stroke="#000000" stroke-width="1.36" />
+    <line x1="97.35" y1="421.77" x2="679.8000000000001" y2="421.77" stroke="#000000" stroke-width="1.36" />
+  </g>
+  <g id="co-quantization-callout">
+    <rect x="718.1" y="89.7" width="285" height="50.2" rx="7.3" fill="none" stroke="#fc6e0f" stroke-width="3.55" />
+    <line x1="715.5" y1="114.6" x2="530.1406826995224" y2="66.22035426233002" stroke="#ff6500" stroke-width="3.4" stroke-dasharray="10.6 10.6" />
+    <polygon points="522.4,64.2 535.526289746031,61.42501936885326 532.495758352536,73.03604341813681" fill="#ff6500" />
+    <line x1="715.5" y1="114.6" x2="561.8029909118002" y2="183.33406617608935" stroke="#ff6500" stroke-width="3.4" stroke-dasharray="10.6 10.6" />
+    <polygon points="554.5,186.6 563.0050359997673,176.22385608028387 567.9039367356332,187.1783424479842" fill="#ff6500" />
+  </g>
+</svg>

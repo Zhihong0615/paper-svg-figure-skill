@@ -1,0 +1,202 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1081" height="564" viewBox="0 0 1081 564">
+  <title>Linear-layer throughput across AIE tiles</title>
+  <rect width="1081" height="564" fill="#ffffff" />
+  <g id="precision-notes">
+    <line x1="33.6200" y1="34.6000" x2="1046.4900" y2="34.6000" stroke="#000000" stroke-width="3.4800" />
+    <text x="33.6200" y="62.2300" font-family="Nimbus Roman" font-size="24.9070" text-anchor="start">*</text>
+    <text x="54.9000" y="73.9500" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">Uses</text>
+    <text x="130.9700" y="73.9500" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">32-bit</text>
+    <text x="222.6800" y="73.9500" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">accumulator,</text>
+    <text x="404.7900" y="73.9500" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">32-bit</text>
+    <text x="495.5100" y="73.9500" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">bias</text>
+    <text x="560.8800" y="73.9500" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">and</text>
+    <text x="621.0800" y="73.9500" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">stores</text>
+    <text x="709.1800" y="73.9500" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">outputs</text>
+    <text x="818.8500" y="73.9500" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">in</text>
+    <text x="856.4300" y="73.9500" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">8-bit.</text>
+    <text x="34.6200" y="99.2900" font-family="Nimbus Roman" font-size="24.9070" text-anchor="start">†</text>
+    <text x="56.7460" y="111.0100" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">Uses</text>
+    <text x="132.8160" y="111.0100" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">64-bit</text>
+    <text x="224.5260" y="111.0100" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">accumulator,</text>
+    <text x="406.6360" y="111.0100" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">32-bit</text>
+    <text x="497.3560" y="111.0100" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">bias</text>
+    <text x="562.7260" y="111.0100" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">and</text>
+    <text x="622.9260" y="111.0100" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">stores</text>
+    <text x="711.0260" y="111.0100" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">outputs</text>
+    <text x="820.6960" y="111.0100" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">in</text>
+    <text x="858.2760" y="111.0100" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">16-bit.</text>
+    <g id="tilings">
+      <text x="42.1500" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">Tilings:</text>
+      <text x="165.3800" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">i8</text>
+      <line x1="196.8700" y1="147.7700" x2="212.9700" y2="131.6700" stroke="#000000" stroke-width="1.4800" />
+      <line x1="196.8700" y1="131.6700" x2="212.9700" y2="147.7700" stroke="#000000" stroke-width="1.4800" />
+      <text x="218.6400" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">i8:</text>
+      <polyline points="275.33,124.02000000000001 269.53,139.62 275.33,155.62" fill="none" stroke="#000000" stroke-width="1.4500" />
+      <polyline points="367.31,124.02000000000001 373.11,139.62 367.31,155.62" fill="none" stroke="#000000" stroke-width="1.4500" />
+      <text x="279.8000" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">4</text>
+      <text x="297.8000" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">,</text>
+      <text x="313.1100" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">8</text>
+      <text x="331.1100" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">,</text>
+      <text x="346.4200" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">8</text>
+      <text x="421.8500" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">i16</text>
+      <line x1="469.9500" y1="147.7700" x2="486.0500" y2="131.6700" stroke="#000000" stroke-width="1.4800" />
+      <line x1="469.9500" y1="131.6700" x2="486.0500" y2="147.7700" stroke="#000000" stroke-width="1.4800" />
+      <text x="491.7200" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">i8:</text>
+      <polyline points="548.4100000000001,124.02000000000001 542.6100000000001,139.62 548.4100000000001,155.62" fill="none" stroke="#000000" stroke-width="1.4500" />
+      <polyline points="640.3900000000001,124.02000000000001 646.19,139.62 640.3900000000001,155.62" fill="none" stroke="#000000" stroke-width="1.4500" />
+      <text x="552.8800" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">4</text>
+      <text x="570.8800" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">,</text>
+      <text x="586.1900" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">4</text>
+      <text x="604.1900" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">,</text>
+      <text x="619.5000" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">8</text>
+      <text x="694.9200" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">i16</text>
+      <line x1="743.0200" y1="147.7700" x2="759.1200" y2="131.6700" stroke="#000000" stroke-width="1.4800" />
+      <line x1="743.0200" y1="131.6700" x2="759.1200" y2="147.7700" stroke="#000000" stroke-width="1.4800" />
+      <text x="764.7900" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">i16:</text>
+      <polyline points="838.0899999999998,124.02000000000001 832.2899999999998,139.62 838.0899999999998,155.62" fill="none" stroke="#000000" stroke-width="1.4500" />
+      <polyline points="930.0699999999998,124.02000000000001 935.8699999999998,139.62 930.0699999999998,155.62" fill="none" stroke="#000000" stroke-width="1.4500" />
+      <text x="842.5600" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">4</text>
+      <text x="860.5600" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">,</text>
+      <text x="875.8700" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">4</text>
+      <text x="893.8700" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">,</text>
+      <text x="909.1800" y="148.0200" font-family="Nimbus Roman" font-size="33.2090" text-anchor="start">4</text>
+    </g>
+  </g>
+  <g id="panel-i8-i8">
+    <g id="grid-0">
+      <line x1="125.7600" y1="457.6600" x2="125.7600" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="176.9439" y1="457.6600" x2="176.9439" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="228.1277" y1="457.6600" x2="228.1277" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="279.3116" y1="457.6600" x2="279.3116" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="330.4955" y1="457.6600" x2="330.4955" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="381.6794" y1="457.6600" x2="381.6794" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="112.4300" y1="399.2440" x2="405.7300" y2="399.2440" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="112.4300" y1="348.4380" x2="405.7300" y2="348.4380" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="112.4300" y1="297.6320" x2="405.7300" y2="297.6320" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+    </g>
+    <g id="ticks-0">
+      <line x1="125.7600" y1="457.6600" x2="125.7600" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="125.7600" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">8</text>
+      <line x1="176.9439" y1="457.6600" x2="176.9439" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="176.9439" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">16</text>
+      <line x1="228.1277" y1="457.6600" x2="228.1277" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="228.1277" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">32</text>
+      <line x1="279.3116" y1="457.6600" x2="279.3116" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="279.3116" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">64</text>
+      <line x1="330.4955" y1="457.6600" x2="330.4955" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="330.4955" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">128</text>
+      <line x1="381.6794" y1="457.6600" x2="381.6794" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="381.6794" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">256</text>
+      <line x1="104.8900" y1="399.2440" x2="112.4300" y2="399.2440" stroke="#000000" stroke-width="1.7240" />
+      <text x="97.3500" y="407.4240" font-family="DejaVu Sans" font-size="21.5540" text-anchor="end">50</text>
+      <line x1="104.8900" y1="348.4380" x2="112.4300" y2="348.4380" stroke="#000000" stroke-width="1.7240" />
+      <text x="97.3500" y="356.6180" font-family="DejaVu Sans" font-size="21.5540" text-anchor="end">100</text>
+      <line x1="104.8900" y1="297.6320" x2="112.4300" y2="297.6320" stroke="#000000" stroke-width="1.7240" />
+      <text x="97.3500" y="305.8120" font-family="DejaVu Sans" font-size="21.5540" text-anchor="end">150</text>
+    </g>
+    <g id="throughput-0">
+      <polyline points="125.7600,446.9651 176.9439,441.8245 228.1277,433.5980 279.3116,417.1470 330.4955,384.2430 381.6794,318.4360 392.4000,297.8393" stroke="#1f77b4" stroke-width="2.1550" fill="none" />
+      <circle cx="125.7600" cy="446.9651" r="7.5450" fill="#1f77b4" />
+      <circle cx="176.9439" cy="441.8245" r="7.5450" fill="#1f77b4" />
+      <circle cx="228.1277" cy="433.5980" r="7.5450" fill="#1f77b4" />
+      <circle cx="279.3116" cy="417.1470" r="7.5450" fill="#1f77b4" />
+      <circle cx="330.4955" cy="384.2430" r="7.5450" fill="#1f77b4" />
+      <circle cx="381.6794" cy="318.4360" r="7.5450" fill="#1f77b4" />
+      <circle cx="392.4000" cy="297.8393" r="7.5450" fill="#1f77b4" />
+      <line x1="392.4000" y1="450.0500" x2="392.4000" y2="297.8393" stroke="#ff0000" stroke-width="2.1550" stroke-dasharray="7.975 3.449" />
+    </g>
+    <rect x="112.4300" y="290.2270" width="293.3000" height="167.4330" fill="none" stroke="#000000" stroke-width="1.8200" />
+    <text x="259.0800" y="277.2900" font-family="DejaVu Sans" font-size="28.0200" text-anchor="middle">i8×i8</text>
+    <text x="259.0800" y="542.9000" font-family="DejaVu Sans" font-size="28.0200" text-anchor="middle">AIE count</text>
+    <text x="0" y="0" font-family="DejaVu Sans" font-size="28.0200" text-anchor="start" transform="translate(41.77 505.81) rotate(-90)">Throughput (TOPs)</text>
+  </g>
+  <g id="panel-i16-i8">
+    <g id="grid-1">
+      <line x1="452.6290" y1="457.6600" x2="452.6290" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="503.8129" y1="457.6600" x2="503.8129" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="554.9967" y1="457.6600" x2="554.9967" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="606.1806" y1="457.6600" x2="606.1806" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="657.3645" y1="457.6600" x2="657.3645" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="708.5484" y1="457.6600" x2="708.5484" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="439.2990" y1="399.2440" x2="732.5990" y2="399.2440" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="439.2990" y1="348.4380" x2="732.5990" y2="348.4380" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="439.2990" y1="297.6320" x2="732.5990" y2="297.6320" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+    </g>
+    <g id="ticks-1">
+      <line x1="452.6290" y1="457.6600" x2="452.6290" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="452.6290" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">8</text>
+      <line x1="503.8129" y1="457.6600" x2="503.8129" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="503.8129" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">16</text>
+      <line x1="554.9967" y1="457.6600" x2="554.9967" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="554.9967" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">32</text>
+      <line x1="606.1806" y1="457.6600" x2="606.1806" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="606.1806" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">64</text>
+      <line x1="657.3645" y1="457.6600" x2="657.3645" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="657.3645" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">128</text>
+      <line x1="708.5484" y1="457.6600" x2="708.5484" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="708.5484" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">256</text>
+      <line x1="431.7590" y1="399.2440" x2="439.2990" y2="399.2440" stroke="#000000" stroke-width="1.7240" />
+      <line x1="431.7590" y1="348.4380" x2="439.2990" y2="348.4380" stroke="#000000" stroke-width="1.7240" />
+      <line x1="431.7590" y1="297.6320" x2="439.2990" y2="297.6320" stroke="#000000" stroke-width="1.7240" />
+    </g>
+    <g id="throughput-1">
+      <polyline points="452.6290,447.7495 503.8129,445.4490 554.9967,440.8490 606.1806,431.6471 657.3645,413.2441 708.5484,376.4392 719.2690,364.9489" stroke="#1f77b4" stroke-width="2.1550" fill="none" />
+      <circle cx="452.6290" cy="447.7495" r="7.5450" fill="#1f77b4" />
+      <circle cx="503.8129" cy="445.4490" r="7.5450" fill="#1f77b4" />
+      <circle cx="554.9967" cy="440.8490" r="7.5450" fill="#1f77b4" />
+      <circle cx="606.1806" cy="431.6471" r="7.5450" fill="#1f77b4" />
+      <circle cx="657.3645" cy="413.2441" r="7.5450" fill="#1f77b4" />
+      <circle cx="708.5484" cy="376.4392" r="7.5450" fill="#1f77b4" />
+      <circle cx="719.2690" cy="364.9489" r="7.5450" fill="#1f77b4" />
+      <line x1="719.2690" y1="450.0500" x2="719.2690" y2="364.9489" stroke="#ff0000" stroke-width="2.1550" stroke-dasharray="7.975 3.449" />
+    </g>
+    <rect x="439.2990" y="290.2270" width="293.3000" height="167.4330" fill="none" stroke="#000000" stroke-width="1.8200" />
+    <text x="585.9490" y="277.2900" font-family="DejaVu Sans" font-size="28.0200" text-anchor="middle">i16×i8</text>
+    <text x="585.9490" y="542.9000" font-family="DejaVu Sans" font-size="28.0200" text-anchor="middle">AIE count</text>
+  </g>
+  <g id="panel-i16-i16">
+    <g id="grid-2">
+      <line x1="779.4980" y1="457.6600" x2="779.4980" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="830.6819" y1="457.6600" x2="830.6819" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="881.8657" y1="457.6600" x2="881.8657" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="933.0496" y1="457.6600" x2="933.0496" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="984.2335" y1="457.6600" x2="984.2335" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="1035.4174" y1="457.6600" x2="1035.4174" y2="290.2270" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="766.1680" y1="399.2440" x2="1059.4680" y2="399.2440" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="766.1680" y1="348.4380" x2="1059.4680" y2="348.4380" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+      <line x1="766.1680" y1="297.6320" x2="1059.4680" y2="297.6320" stroke="#b0b0b0" stroke-width="1.0780" stroke-dasharray="3.9875 1.7243" />
+    </g>
+    <g id="ticks-2">
+      <line x1="779.4980" y1="457.6600" x2="779.4980" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="779.4980" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">8</text>
+      <line x1="830.6819" y1="457.6600" x2="830.6819" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="830.6819" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">16</text>
+      <line x1="881.8657" y1="457.6600" x2="881.8657" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="881.8657" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">32</text>
+      <line x1="933.0496" y1="457.6600" x2="933.0496" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="933.0496" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">64</text>
+      <line x1="984.2335" y1="457.6600" x2="984.2335" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="984.2335" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">128</text>
+      <line x1="1035.4174" y1="457.6600" x2="1035.4174" y2="465.2000" stroke="#000000" stroke-width="1.7240" />
+      <text x="1035.4174" y="489.1200" font-family="DejaVu Sans" font-size="21.5540" text-anchor="middle">256</text>
+      <line x1="758.6280" y1="399.2440" x2="766.1680" y2="399.2440" stroke="#000000" stroke-width="1.7240" />
+      <line x1="758.6280" y1="348.4380" x2="766.1680" y2="348.4380" stroke="#000000" stroke-width="1.7240" />
+      <line x1="758.6280" y1="297.6320" x2="766.1680" y2="297.6320" stroke="#000000" stroke-width="1.7240" />
+    </g>
+    <g id="throughput-2">
+      <polyline points="779.4980,449.1578 830.6819,448.2657 881.8657,446.4824 933.0496,442.9148 984.2335,435.7786 1035.4174,421.5082 1046.1380,417.0434" stroke="#1f77b4" stroke-width="2.1550" fill="none" />
+      <circle cx="779.4980" cy="449.1578" r="7.5450" fill="#1f77b4" />
+      <circle cx="830.6819" cy="448.2657" r="7.5450" fill="#1f77b4" />
+      <circle cx="881.8657" cy="446.4824" r="7.5450" fill="#1f77b4" />
+      <circle cx="933.0496" cy="442.9148" r="7.5450" fill="#1f77b4" />
+      <circle cx="984.2335" cy="435.7786" r="7.5450" fill="#1f77b4" />
+      <circle cx="1035.4174" cy="421.5082" r="7.5450" fill="#1f77b4" />
+      <circle cx="1046.1380" cy="417.0434" r="7.5450" fill="#1f77b4" />
+      <line x1="1046.1380" y1="450.0500" x2="1046.1380" y2="417.0434" stroke="#ff0000" stroke-width="2.1550" stroke-dasharray="7.975 3.449" />
+    </g>
+    <rect x="766.1680" y="290.2270" width="293.3000" height="167.4330" fill="none" stroke="#000000" stroke-width="1.8200" />
+    <text x="912.8180" y="277.2900" font-family="DejaVu Sans" font-size="28.0200" text-anchor="middle">i16×i16</text>
+    <text x="912.8180" y="542.9000" font-family="DejaVu Sans" font-size="28.0200" text-anchor="middle">AIE count</text>
+  </g>
+</svg>

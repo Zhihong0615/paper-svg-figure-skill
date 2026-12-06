@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1037" height="248" viewBox="0 0 1037 248">
+  <defs>
+    <clipPath id="crop">
+      <rect x="20" y="20" width="1037" height="248" />
+    </clipPath>
+    <clipPath id="panel-blue-grid-bounds">
+      <rect x="100.38" y="20" width="420.655" height="135.8" />
+    </clipPath>
+    <clipPath id="panel-red-grid-bounds">
+      <rect x="575.31" y="20" width="420.6550000000001" height="135.8" />
+    </clipPath>
+  </defs>
+  <rect width="1037" height="248" fill="#ffffff" />
+  <g id="cropped-y-label" clip-path="url(#crop)">
+    <text x="0" y="0" font-family="DejaVu Sans" font-size="28" text-anchor="middle" transform="translate(23 101) rotate(-90)">Giga elems</text>
+  </g>
+  <g id="panel-blue">
+    <g id="panel-blue-grid" stroke="#dfdfdf" stroke-width="1.73" stroke-dasharray="6.18 2.75" clip-path="url(#panel-blue-grid-bounds)">
+      <line x1="118.56" y1="155.8" x2="118.56" y2="20" />
+      <line x1="198.983" y1="155.8" x2="198.983" y2="20" />
+      <line x1="279.406" y1="155.8" x2="279.406" y2="20" />
+      <line x1="359.829" y1="155.8" x2="359.829" y2="20" />
+      <line x1="440.252" y1="155.8" x2="440.252" y2="20" />
+      <line x1="520.675" y1="155.8" x2="520.675" y2="20" />
+      <line x1="100.38" y1="152.39" x2="520.675" y2="152.39" />
+      <line x1="100.38" y1="71.18999999999998" x2="520.675" y2="71.18999999999998" />
+    </g>
+    <g id="panel-blue-axes" stroke="#000000" stroke-width="1.72">
+      <line x1="100.38" y1="20" x2="100.38" y2="156.66000000000003" />
+      <line x1="100.38" y1="155.8" x2="521.535" y2="155.8" />
+      <line x1="118.56" y1="155.8" x2="118.56" y2="163.25" />
+      <line x1="198.983" y1="155.8" x2="198.983" y2="163.25" />
+      <line x1="279.406" y1="155.8" x2="279.406" y2="163.25" />
+      <line x1="359.829" y1="155.8" x2="359.829" y2="163.25" />
+      <line x1="440.252" y1="155.8" x2="440.252" y2="163.25" />
+      <line x1="520.675" y1="155.8" x2="520.675" y2="163.25" />
+      <line x1="92.94" y1="152.39" x2="100.38" y2="152.39" />
+      <line x1="92.94" y1="71.18999999999998" x2="100.38" y2="71.18999999999998" />
+    </g>
+    <g id="panel-blue-labels">
+      <text x="118.56" y="193" font-family="DejaVu Sans" font-size="23.2" text-anchor="middle">8</text>
+      <text x="198.983" y="193" font-family="DejaVu Sans" font-size="23.2" text-anchor="middle">16</text>
+      <text x="279.406" y="193" font-family="DejaVu Sans" font-size="23.2" text-anchor="middle">32</text>
+      <text x="359.829" y="193" font-family="DejaVu Sans" font-size="23.2" text-anchor="middle">64</text>
+      <text x="440.252" y="193" font-family="DejaVu Sans" font-size="23.2" text-anchor="middle">128</text>
+      <text x="520.675" y="193" font-family="DejaVu Sans" font-size="23.2" text-anchor="middle">256</text>
+      <text x="81.17999999999999" y="160.98999999999998" font-family="DejaVu Sans" font-size="23.2" text-anchor="end">0</text>
+      <text x="81.17999999999999" y="79.78999999999998" font-family="DejaVu Sans" font-size="23.2" text-anchor="end">200</text>
+      <text x="310.5275" y="227" font-family="DejaVu Sans" font-size="27.38" text-anchor="middle">AIE count</text>
+    </g>
+    <g id="panel-blue-throughput" fill="#1f77b4" clip-path="url(#crop)">
+      <polyline points="118.560,147.807 198.983,143.224 279.406,134.058 359.829,115.727 440.252,79.063 482.358,46.983" fill="none" stroke="#1f77b4" stroke-width="4.22" />
+      <circle cx="118.56" cy="147.80707199999998" r="6.34" />
+      <circle cx="198.983" cy="143.224144" r="6.34" />
+      <circle cx="279.406" cy="134.05828799999998" r="6.34" />
+      <circle cx="359.829" cy="115.72657599999998" r="6.34" />
+      <circle cx="440.252" cy="79.06315199999997" r="6.34" />
+      <circle cx="482.35842319197315" cy="46.98265599999996" r="6.34" />
+    </g>
+  </g>
+  <g id="panel-red">
+    <g id="panel-red-grid" stroke="#dfdfdf" stroke-width="1.73" stroke-dasharray="6.18 2.75" clip-path="url(#panel-red-grid-bounds)">
+      <line x1="593.49" y1="155.8" x2="593.49" y2="20" />
+      <line x1="673.913" y1="155.8" x2="673.913" y2="20" />
+      <line x1="754.336" y1="155.8" x2="754.336" y2="20" />
+      <line x1="834.759" y1="155.8" x2="834.759" y2="20" />
+      <line x1="915.182" y1="155.8" x2="915.182" y2="20" />
+      <line x1="995.605" y1="155.8" x2="995.605" y2="20" />
+      <line x1="575.31" y1="152.39" x2="995.605" y2="152.39" />
+      <line x1="575.31" y1="71.18999999999998" x2="995.605" y2="71.18999999999998" />
+    </g>
+    <g id="panel-red-axes" stroke="#000000" stroke-width="1.72">
+      <line x1="575.31" y1="20" x2="575.31" y2="156.66000000000003" />
+      <line x1="575.31" y1="155.8" x2="996.465" y2="155.8" />
+      <line x1="593.49" y1="155.8" x2="593.49" y2="163.25" />
+      <line x1="673.913" y1="155.8" x2="673.913" y2="163.25" />
+      <line x1="754.336" y1="155.8" x2="754.336" y2="163.25" />
+      <line x1="834.759" y1="155.8" x2="834.759" y2="163.25" />
+      <line x1="915.182" y1="155.8" x2="915.182" y2="163.25" />
+      <line x1="995.605" y1="155.8" x2="995.605" y2="163.25" />
+      <line x1="567.8699999999999" y1="152.39" x2="575.31" y2="152.39" />
+      <line x1="567.8699999999999" y1="71.18999999999998" x2="575.31" y2="71.18999999999998" />
+    </g>
+    <g id="panel-red-labels">
+      <text x="593.49" y="193" font-family="DejaVu Sans" font-size="23.2" text-anchor="middle">8</text>
+      <text x="673.913" y="193" font-family="DejaVu Sans" font-size="23.2" text-anchor="middle">16</text>
+      <text x="754.336" y="193" font-family="DejaVu Sans" font-size="23.2" text-anchor="middle">32</text>
+      <text x="834.759" y="193" font-family="DejaVu Sans" font-size="23.2" text-anchor="middle">64</text>
+      <text x="915.182" y="193" font-family="DejaVu Sans" font-size="23.2" text-anchor="middle">128</text>
+      <text x="995.605" y="193" font-family="DejaVu Sans" font-size="23.2" text-anchor="middle">256</text>
+      <text x="785.4575" y="227" font-family="DejaVu Sans" font-size="27.38" text-anchor="middle">AIE count</text>
+    </g>
+    <g id="panel-red-throughput" fill="#d62728" clip-path="url(#crop)">
+      <polyline points="593.490,145.205 673.913,138.021 754.336,123.652 834.759,94.913 915.182,37.437 957.288,-12.855" fill="none" stroke="#d62728" stroke-width="4.22" />
+      <rect x="587.25" y="138.96542399999998" width="12.48" height="12.48" />
+      <rect x="667.673" y="131.78084799999996" width="12.48" height="12.48" />
+      <rect x="748.096" y="117.41169599999999" width="12.48" height="12.48" />
+      <rect x="828.519" y="88.67339199999999" width="12.48" height="12.48" />
+      <rect x="908.942" y="31.196783999999973" width="12.48" height="12.48" />
+      <rect x="951.0484231919731" y="-19.095248000000048" width="12.48" height="12.48" />
+    </g>
+  </g>
+</svg>

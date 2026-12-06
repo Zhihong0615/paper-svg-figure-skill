@@ -1,0 +1,226 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1035" height="505" viewBox="0 0 1035 505">
+  <title>BERT-Tiny speedup and efficiency across sequence lengths</title>
+  <defs>
+    <clipPath id="speedup-clip">
+      <rect width="52.004717" height="63.648" />
+    </clipPath>
+    <clipPath id="area-efficiency-clip">
+      <rect width="52.004717" height="63.648" />
+    </clipPath>
+    <clipPath id="energy-efficiency-clip">
+      <rect width="52.004717" height="63.648" />
+    </clipPath>
+  </defs>
+  <rect width="1035" height="505" fill="#FFFFFF" />
+  <g id="figure" font-family="DejaVu Serif" transform="translate(111.09 84.17) scale(4.09)">
+    <g id="speedup" transform="translate(0.0 0)">
+      <g id="speedup-grid" stroke="#AAAAAA" stroke-opacity="0.095" stroke-width="0.8">
+        <line x1="5.46899" y1="0" x2="5.46899" y2="63.648" />
+        <line x1="16.097197" y1="0" x2="16.097197" y2="63.648" />
+        <line x1="26.725403999999997" y1="0" x2="26.725403999999997" y2="63.648" />
+        <line x1="37.353611" y1="0" x2="37.353611" y2="63.648" />
+        <line x1="47.981818" y1="0" x2="47.981818" y2="63.648" />
+        <line x1="0" y1="52.051104499999994" x2="52.004717" y2="52.051104499999994" />
+        <line x1="0" y1="34.6434955" x2="52.004717" y2="34.6434955" />
+        <line x1="0" y1="17.235886499999992" x2="52.004717" y2="17.235886499999992" />
+      </g>
+      <g id="speedup-ticks">
+        <line x1="5.46899" y1="63.648" x2="5.46899" y2="67.148" stroke="#000000" stroke-width="0.8" />
+        <text x="0.6076309999999996" y="81.961709" font-size="6" transform="rotate(-45 0.6076309999999996 81.961709)">128</text>
+        <line x1="16.097197" y1="63.648" x2="16.097197" y2="67.148" stroke="#000000" stroke-width="0.8" />
+        <text x="11.235838000000001" y="81.961709" font-size="6" transform="rotate(-45 11.235838000000001 81.961709)">256</text>
+        <line x1="26.725403999999997" y1="63.648" x2="26.725403999999997" y2="67.148" stroke="#000000" stroke-width="0.8" />
+        <text x="21.864044999999997" y="81.961709" font-size="6" transform="rotate(-45 21.864044999999997 81.961709)">512</text>
+        <line x1="37.353611" y1="63.648" x2="37.353611" y2="67.148" stroke="#000000" stroke-width="0.8" />
+        <text x="29.796407000000002" y="84.657554" font-size="6" transform="rotate(-45 29.796407000000002 84.657554)">1024</text>
+        <line x1="47.981818" y1="63.648" x2="47.981818" y2="67.148" stroke="#000000" stroke-width="0.8" />
+        <text x="40.424614" y="84.657554" font-size="6" transform="rotate(-45 40.424614 84.657554)">2048</text>
+        <line x1="0" y1="52.051104499999994" x2="-3.5" y2="52.051104499999994" stroke="#000000" stroke-width="0.8" />
+        <text x="-7" y="54.332354499999994" font-size="6" text-anchor="end">2</text>
+        <line x1="0" y1="34.6434955" x2="-3.5" y2="34.6434955" stroke="#000000" stroke-width="0.8" />
+        <text x="-7" y="36.9247455" font-size="6" text-anchor="end">4</text>
+        <line x1="0" y1="17.235886499999992" x2="-3.5" y2="17.235886499999992" stroke="#000000" stroke-width="0.8" />
+        <text x="-7" y="19.517136499999992" font-size="6" text-anchor="end">6</text>
+      </g>
+      <text x="-16.445" y="48.4411875" font-size="7.5" transform="rotate(-90 -16.445 48.4411875)">Speedup</text>
+      <g id="speedup-data" clip-path="url(#speedup-clip)">
+        <g id="speedup-proposed-1">
+          <polyline points="5.46899,55.703186052982 16.097197,49.617990767243 26.725403999999997,33.442187699105496 37.353611,18.817541853739996 47.981818,3.8672779782249975" fill="none" stroke="#0FB980" stroke-width="2" stroke-linejoin="round" />
+          <g fill="#0FB980" stroke="#FFFFFF" stroke-width="0.8">
+            <circle cx="5.46899" cy="55.703186052982" r="2.5" />
+            <circle cx="16.097197" cy="49.617990767243" r="2.5" />
+            <circle cx="26.725403999999997" cy="33.442187699105496" r="2.5" />
+            <circle cx="37.353611" cy="18.817541853739996" r="2.5" />
+            <circle cx="47.981818" cy="3.8672779782249975" r="2.5" />
+          </g>
+        </g>
+        <g id="speedup-proposed-2">
+          <polyline points="5.46899,56.553530345023 16.097197,50.044355334479995 26.725403999999997,35.599086196055 37.353611,21.248427412545 47.981818,2.893087251953496" fill="none" stroke="#3B82F6" stroke-width="2" stroke-dasharray="7.4 3.2" stroke-linejoin="round" />
+          <g fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.8">
+            <rect x="2.96899" y="54.053530345023" width="5" height="5" />
+            <rect x="13.597197000000001" y="47.544355334479995" width="5" height="5" />
+            <rect x="24.225403999999997" y="33.099086196055" width="5" height="5" />
+            <rect x="34.853611" y="18.748427412545" width="5" height="5" />
+            <rect x="45.481818" y="0.3930872519534958" width="5" height="5" />
+          </g>
+        </g>
+        <g id="speedup-azure-lily">
+          <polyline points="5.46899,60.754909 16.097197,60.754909 26.725403999999997,60.754909 37.353611,60.754909 47.981818,60.754909" fill="none" stroke="#F97316" stroke-width="2" stroke-dasharray="2 3.3" stroke-linejoin="round" />
+          <g fill="#F97316" stroke="#FFFFFF" stroke-width="0.8">
+            <rect x="2.96899" y="58.254909" width="5" height="5" transform="rotate(45 5.46899 60.754909)" />
+            <rect x="13.597197000000001" y="58.254909" width="5" height="5" transform="rotate(45 16.097197 60.754909)" />
+            <rect x="24.225403999999997" y="58.254909" width="5" height="5" transform="rotate(45 26.725403999999997 60.754909)" />
+            <rect x="34.853611" y="58.254909" width="5" height="5" transform="rotate(45 37.353611 60.754909)" />
+            <rect x="45.481818" y="58.254909" width="5" height="5" transform="rotate(45 47.981818 60.754909)" />
+          </g>
+        </g>
+      </g>
+      <rect width="52.004717" height="63.648" fill="none" stroke="#000000" stroke-width="0.8" />
+    </g>
+    <g id="area-efficiency" transform="translate(84.247642 0)">
+      <g id="area-efficiency-grid" stroke="#AAAAAA" stroke-opacity="0.095" stroke-width="0.8">
+        <line x1="5.46899" y1="0" x2="5.46899" y2="63.648" />
+        <line x1="16.097197" y1="0" x2="16.097197" y2="63.648" />
+        <line x1="26.725403999999997" y1="0" x2="26.725403999999997" y2="63.648" />
+        <line x1="37.353611" y1="0" x2="37.353611" y2="63.648" />
+        <line x1="47.981818" y1="0" x2="47.981818" y2="63.648" />
+        <line x1="0" y1="52.799033" x2="52.004717" y2="52.799033" />
+        <line x1="0" y1="38.172274" x2="52.004717" y2="38.172274" />
+        <line x1="0" y1="23.545515" x2="52.004717" y2="23.545515" />
+        <line x1="0" y1="8.918756000000002" x2="52.004717" y2="8.918756000000002" />
+      </g>
+      <g id="area-efficiency-ticks">
+        <line x1="5.46899" y1="63.648" x2="5.46899" y2="67.148" stroke="#000000" stroke-width="0.8" />
+        <text x="0.6076309999999996" y="81.961709" font-size="6" transform="rotate(-45 0.6076309999999996 81.961709)">128</text>
+        <line x1="16.097197" y1="63.648" x2="16.097197" y2="67.148" stroke="#000000" stroke-width="0.8" />
+        <text x="11.235838000000001" y="81.961709" font-size="6" transform="rotate(-45 11.235838000000001 81.961709)">256</text>
+        <line x1="26.725403999999997" y1="63.648" x2="26.725403999999997" y2="67.148" stroke="#000000" stroke-width="0.8" />
+        <text x="21.864044999999997" y="81.961709" font-size="6" transform="rotate(-45 21.864044999999997 81.961709)">512</text>
+        <line x1="37.353611" y1="63.648" x2="37.353611" y2="67.148" stroke="#000000" stroke-width="0.8" />
+        <text x="29.796407000000002" y="84.657554" font-size="6" transform="rotate(-45 29.796407000000002 84.657554)">1024</text>
+        <line x1="47.981818" y1="63.648" x2="47.981818" y2="67.148" stroke="#000000" stroke-width="0.8" />
+        <text x="40.424614" y="84.657554" font-size="6" transform="rotate(-45 40.424614 84.657554)">2048</text>
+        <line x1="0" y1="52.799033" x2="-3.5" y2="52.799033" stroke="#000000" stroke-width="0.8" />
+        <text x="-7" y="55.080283" font-size="6" text-anchor="end">1.0</text>
+        <line x1="0" y1="38.172274" x2="-3.5" y2="38.172274" stroke="#000000" stroke-width="0.8" />
+        <text x="-7" y="40.453524" font-size="6" text-anchor="end">1.5</text>
+        <line x1="0" y1="23.545515" x2="-3.5" y2="23.545515" stroke="#000000" stroke-width="0.8" />
+        <text x="-7" y="25.826765" font-size="6" text-anchor="end">2.0</text>
+        <line x1="0" y1="8.918756000000002" x2="-3.5" y2="8.918756000000002" stroke="#000000" stroke-width="0.8" />
+        <text x="-7" y="11.200006000000002" font-size="6" text-anchor="end">2.5</text>
+      </g>
+      <text x="-22.15" y="63.1443125" font-size="7.5" transform="rotate(-90 -22.15 63.1443125)">Inference/s/mm²</text>
+      <g id="area-efficiency-data" clip-path="url(#area-efficiency-clip)">
+        <g id="area-efficiency-proposed-1">
+          <polyline points="5.46899,53.191381183416 16.097197,45.148448198014 26.725403999999997,24.584512198806003 37.353611,15.909059647208004 47.981818,11.416011817588" fill="none" stroke="#0FB980" stroke-width="2" stroke-linejoin="round" />
+          <g fill="#0FB980" stroke="#FFFFFF" stroke-width="0.8">
+            <circle cx="5.46899" cy="53.191381183416" r="2.5" />
+            <circle cx="16.097197" cy="45.148448198014" r="2.5" />
+            <circle cx="26.725403999999997" cy="24.584512198806003" r="2.5" />
+            <circle cx="37.353611" cy="15.909059647208004" r="2.5" />
+            <circle cx="47.981818" cy="11.416011817588" r="2.5" />
+          </g>
+        </g>
+        <g id="area-efficiency-proposed-2">
+          <polyline points="5.46899,61.603054763208 16.097197,49.666975841812 26.725403999999997,31.972926972476 37.353611,21.548289565586 47.981818,10.702518513568009" fill="none" stroke="#3B82F6" stroke-width="2" stroke-dasharray="7.4 3.2" stroke-linejoin="round" />
+          <g fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.8">
+            <rect x="2.96899" y="59.103054763208" width="5" height="5" />
+            <rect x="13.597197000000001" y="47.166975841812" width="5" height="5" />
+            <rect x="24.225403999999997" y="29.472926972476" width="5" height="5" />
+            <rect x="34.853611" y="19.048289565586" width="5" height="5" />
+            <rect x="45.481818" y="8.202518513568009" width="5" height="5" />
+          </g>
+        </g>
+        <g id="area-efficiency-azure-lily">
+          <polyline points="5.46899,52.799033 16.097197,52.799033 26.725403999999997,52.799033 37.353611,52.799033 47.981818,52.799033" fill="none" stroke="#F97316" stroke-width="2" stroke-dasharray="2 3.3" stroke-linejoin="round" />
+          <g fill="#F97316" stroke="#FFFFFF" stroke-width="0.8">
+            <rect x="2.96899" y="50.299033" width="5" height="5" transform="rotate(45 5.46899 52.799033)" />
+            <rect x="13.597197000000001" y="50.299033" width="5" height="5" transform="rotate(45 16.097197 52.799033)" />
+            <rect x="24.225403999999997" y="50.299033" width="5" height="5" transform="rotate(45 26.725403999999997 52.799033)" />
+            <rect x="34.853611" y="50.299033" width="5" height="5" transform="rotate(45 37.353611 52.799033)" />
+            <rect x="45.481818" y="50.299033" width="5" height="5" transform="rotate(45 47.981818 52.799033)" />
+          </g>
+        </g>
+      </g>
+      <rect width="52.004717" height="63.648" fill="none" stroke="#000000" stroke-width="0.8" />
+    </g>
+    <g id="energy-efficiency" transform="translate(168.495284 0)">
+      <g id="energy-efficiency-grid" stroke="#AAAAAA" stroke-opacity="0.095" stroke-width="0.8">
+        <line x1="5.46899" y1="0" x2="5.46899" y2="63.648" />
+        <line x1="16.097197" y1="0" x2="16.097197" y2="63.648" />
+        <line x1="26.725403999999997" y1="0" x2="26.725403999999997" y2="63.648" />
+        <line x1="37.353611" y1="0" x2="37.353611" y2="63.648" />
+        <line x1="47.981818" y1="0" x2="47.981818" y2="63.648" />
+        <line x1="0" y1="51.509812" x2="52.004717" y2="51.509812" />
+        <line x1="0" y1="29.834474999999998" x2="52.004717" y2="29.834474999999998" />
+        <line x1="0" y1="8.159137999999999" x2="52.004717" y2="8.159137999999999" />
+      </g>
+      <g id="energy-efficiency-ticks">
+        <line x1="5.46899" y1="63.648" x2="5.46899" y2="67.148" stroke="#000000" stroke-width="0.8" />
+        <text x="0.6076309999999996" y="81.961709" font-size="6" transform="rotate(-45 0.6076309999999996 81.961709)">128</text>
+        <line x1="16.097197" y1="63.648" x2="16.097197" y2="67.148" stroke="#000000" stroke-width="0.8" />
+        <text x="11.235838000000001" y="81.961709" font-size="6" transform="rotate(-45 11.235838000000001 81.961709)">256</text>
+        <line x1="26.725403999999997" y1="63.648" x2="26.725403999999997" y2="67.148" stroke="#000000" stroke-width="0.8" />
+        <text x="21.864044999999997" y="81.961709" font-size="6" transform="rotate(-45 21.864044999999997 81.961709)">512</text>
+        <line x1="37.353611" y1="63.648" x2="37.353611" y2="67.148" stroke="#000000" stroke-width="0.8" />
+        <text x="29.796407000000002" y="84.657554" font-size="6" transform="rotate(-45 29.796407000000002 84.657554)">1024</text>
+        <line x1="47.981818" y1="63.648" x2="47.981818" y2="67.148" stroke="#000000" stroke-width="0.8" />
+        <text x="40.424614" y="84.657554" font-size="6" transform="rotate(-45 40.424614 84.657554)">2048</text>
+        <line x1="0" y1="51.509812" x2="-3.5" y2="51.509812" stroke="#000000" stroke-width="0.8" />
+        <text x="-7" y="53.791062" font-size="6" text-anchor="end">1.0</text>
+        <line x1="0" y1="29.834474999999998" x2="-3.5" y2="29.834474999999998" stroke="#000000" stroke-width="0.8" />
+        <text x="-7" y="32.115725" font-size="6" text-anchor="end">1.5</text>
+        <line x1="0" y1="8.159137999999999" x2="-3.5" y2="8.159137999999999" stroke="#000000" stroke-width="0.8" />
+        <text x="-7" y="10.440387999999999" font-size="6" text-anchor="end">2.0</text>
+      </g>
+      <text x="-22.15" y="52.8474375" font-size="7.5" transform="rotate(-90 -22.15 52.8474375)">Inference/J</text>
+      <g id="energy-efficiency-data" clip-path="url(#energy-efficiency-clip)">
+        <g id="energy-efficiency-proposed-1">
+          <polyline points="5.46899,20.583267765704 16.097197,27.561989318245995 26.725403999999997,30.746009622197995 37.353611,31.734795145464 47.981818,32.92927961686" fill="none" stroke="#0FB980" stroke-width="2" stroke-linejoin="round" />
+          <g fill="#0FB980" stroke="#FFFFFF" stroke-width="0.8">
+            <circle cx="5.46899" cy="20.583267765704" r="2.5" />
+            <circle cx="16.097197" cy="27.561989318245995" r="2.5" />
+            <circle cx="26.725403999999997" cy="30.746009622197995" r="2.5" />
+            <circle cx="37.353611" cy="31.734795145464" r="2.5" />
+            <circle cx="47.981818" cy="32.92927961686" r="2.5" />
+          </g>
+        </g>
+        <g id="energy-efficiency-proposed-2">
+          <polyline points="5.46899,12.373126967517997 16.097197,17.20772418402 26.725403999999997,22.243815333274004 37.353611,22.8658541545 47.981818,22.188456522575994" fill="none" stroke="#3B82F6" stroke-width="2" stroke-dasharray="7.4 3.2" stroke-linejoin="round" />
+          <g fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.8">
+            <rect x="2.96899" y="9.873126967517997" width="5" height="5" />
+            <rect x="13.597197000000001" y="14.707724184020002" width="5" height="5" />
+            <rect x="24.225403999999997" y="19.743815333274004" width="5" height="5" />
+            <rect x="34.853611" y="20.3658541545" width="5" height="5" />
+            <rect x="45.481818" y="19.688456522575994" width="5" height="5" />
+          </g>
+        </g>
+        <g id="energy-efficiency-azure-lily">
+          <polyline points="5.46899,51.509812 16.097197,51.509812 26.725403999999997,51.509812 37.353611,51.509812 47.981818,51.509812" fill="none" stroke="#F97316" stroke-width="2" stroke-dasharray="2 3.3" stroke-linejoin="round" />
+          <g fill="#F97316" stroke="#FFFFFF" stroke-width="0.8">
+            <rect x="2.96899" y="49.009812" width="5" height="5" transform="rotate(45 5.46899 51.509812)" />
+            <rect x="13.597197000000001" y="49.009812" width="5" height="5" transform="rotate(45 16.097197 51.509812)" />
+            <rect x="24.225403999999997" y="49.009812" width="5" height="5" transform="rotate(45 26.725403999999997 51.509812)" />
+            <rect x="34.853611" y="49.009812" width="5" height="5" transform="rotate(45 37.353611 51.509812)" />
+            <rect x="45.481818" y="49.009812" width="5" height="5" transform="rotate(45 47.981818 51.509812)" />
+          </g>
+        </g>
+        <line x1="0" y1="34.1695424" x2="52.004717" y2="34.1695424" stroke="#545554" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="3.7 1.6" />
+        <line x1="0" y1="21.1643402" x2="52.004717" y2="21.1643402" stroke="#545554" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="3.7 1.6" />
+      </g>
+      <text x="7.706572" y="32.0195424" font-size="6.5" font-weight="bold" fill="#545554">1.4×</text>
+      <text x="18.334779" y="19.014340200000003" font-size="6.5" font-weight="bold" fill="#545554">1.7×</text>
+      <rect width="52.004717" height="63.648" fill="none" stroke="#000000" stroke-width="0.8" />
+    </g>
+    <g id="legend">
+      <rect x="9.370625" y="-15.3195" width="14" height="4.9" fill="#0FB980" />
+      <text x="26.170625" y="-10.346" font-size="7">Proposed-1</text>
+      <rect x="71.78625" y="-15.3195" width="14" height="4.9" fill="#3B82F6" />
+      <text x="88.58624999999999" y="-10.346" font-size="7">Proposed-2</text>
+      <rect x="134.201875" y="-15.3195" width="14" height="4.9" fill="#F97316" />
+      <text x="151.001875" y="-10.346" font-size="7">Azure-Lily</text>
+    </g>
+    <text x="60.37375" y="96.293" font-size="7">Sequence Length (N)</text>
+  </g>
+</svg>

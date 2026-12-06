@@ -1,0 +1,401 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="DejaVu Sans" xmlns="http://www.w3.org/2000/svg" width="1061" height="566" viewBox="0 0 1061 566">
+  <rect x="0" y="0" width="1061" height="566" fill="#ffffff" stroke="none" stroke-width="0" />
+  <g id="end-to-end">
+    <g id="end-to-end-bars">
+      <g id="end-to-end-group-1">
+        <rect x="94.6100" y="210.4900" width="15.7300" height="60.9800" fill="#1f77b4" stroke="#000000" stroke-width="1.8800">
+          <title>A100 BF16 Baseline · 1×</title>
+        </rect>
+        <rect x="110.3400" y="118.2273" width="15.7300" height="153.2427" fill="#17becf" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT8 · 2.513×</title>
+        </rect>
+        <rect x="126.0700" y="104.6897" width="15.7300" height="166.7803" fill="#ff7f0e" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT4 · 2.735×</title>
+        </rect>
+        <rect x="141.8000" y="216.4660" width="15.7300" height="55.0040" fill="#d62728" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 BF16 Baseline · 0.902×</title>
+        </rect>
+        <rect x="157.5300" y="216.4660" width="15.7300" height="55.0040" fill="#2ca02c" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 GPTQ INT8 · 0.902×</title>
+        </rect>
+        <rect x="173.2600" y="132.3136" width="15.7300" height="139.1564" fill="#bcbd22" stroke="#000000" stroke-width="1.8800">
+          <title>LUT-LLM · 2.282×</title>
+        </rect>
+      </g>
+      <g id="end-to-end-group-2">
+        <rect x="212.6000" y="210.4900" width="15.7300" height="60.9800" fill="#1f77b4" stroke="#000000" stroke-width="1.8800">
+          <title>A100 BF16 Baseline · 1×</title>
+        </rect>
+        <rect x="228.3300" y="130.4842" width="15.7300" height="140.9858" fill="#17becf" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT8 · 2.312×</title>
+        </rect>
+        <rect x="244.0600" y="120.3006" width="15.7300" height="151.1694" fill="#ff7f0e" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT4 · 2.479×</title>
+        </rect>
+        <rect x="259.7900" y="220.9176" width="15.7300" height="50.5524" fill="#d62728" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 BF16 Baseline · 0.829×</title>
+        </rect>
+        <rect x="275.5200" y="221.2225" width="15.7300" height="50.2475" fill="#2ca02c" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 GPTQ INT8 · 0.824×</title>
+        </rect>
+        <rect x="291.2500" y="108.9583" width="15.7300" height="162.5117" fill="#bcbd22" stroke="#000000" stroke-width="1.8800">
+          <title>LUT-LLM · 2.665×</title>
+        </rect>
+      </g>
+      <g id="end-to-end-group-3">
+        <rect x="330.5900" y="210.4900" width="15.7300" height="60.9800" fill="#1f77b4" stroke="#000000" stroke-width="1.8800">
+          <title>A100 BF16 Baseline · 1×</title>
+        </rect>
+        <rect x="346.3200" y="130.1793" width="15.7300" height="141.2907" fill="#17becf" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT8 · 2.317×</title>
+        </rect>
+        <rect x="362.0500" y="108.5924" width="15.7300" height="162.8776" fill="#ff7f0e" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT4 · 2.671×</title>
+        </rect>
+        <rect x="377.7800" y="216.4660" width="15.7300" height="55.0040" fill="#d62728" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 BF16 Baseline · 0.902×</title>
+        </rect>
+        <rect x="393.5100" y="217.3807" width="15.7300" height="54.0893" fill="#2ca02c" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 GPTQ INT8 · 0.887×</title>
+        </rect>
+        <rect x="409.2400" y="93.1035" width="15.7300" height="178.3665" fill="#bcbd22" stroke="#000000" stroke-width="1.8800">
+          <title>LUT-LLM · 2.925×</title>
+        </rect>
+      </g>
+      <g id="end-to-end-group-4">
+        <rect x="448.5800" y="210.4900" width="15.7300" height="60.9800" fill="#1f77b4" stroke="#000000" stroke-width="1.8800">
+          <title>A100 BF16 Baseline · 1×</title>
+        </rect>
+        <rect x="464.3100" y="117.9224" width="15.7300" height="153.5476" fill="#17becf" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT8 · 2.518×</title>
+        </rect>
+        <rect x="480.0400" y="104.3848" width="15.7300" height="167.0852" fill="#ff7f0e" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT4 · 2.74×</title>
+        </rect>
+        <rect x="495.7700" y="215.8562" width="15.7300" height="55.6138" fill="#d62728" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 BF16 Baseline · 0.912×</title>
+        </rect>
+        <rect x="511.5000" y="218.2954" width="15.7300" height="53.1746" fill="#2ca02c" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 GPTQ INT8 · 0.872×</title>
+        </rect>
+        <rect x="527.2300" y="202.0748" width="15.7300" height="69.3952" fill="#bcbd22" stroke="#000000" stroke-width="1.8800">
+          <title>LUT-LLM · 1.138×</title>
+        </rect>
+      </g>
+      <g id="end-to-end-group-5">
+        <rect x="566.5700" y="210.4900" width="15.7300" height="60.9800" fill="#1f77b4" stroke="#000000" stroke-width="1.8800">
+          <title>A100 BF16 Baseline · 1×</title>
+        </rect>
+        <rect x="582.3000" y="130.4842" width="15.7300" height="140.9858" fill="#17becf" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT8 · 2.312×</title>
+        </rect>
+        <rect x="598.0300" y="120.0567" width="15.7300" height="151.4133" fill="#ff7f0e" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT4 · 2.483×</title>
+        </rect>
+        <rect x="613.7600" y="220.9176" width="15.7300" height="50.5524" fill="#d62728" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 BF16 Baseline · 0.829×</title>
+        </rect>
+        <rect x="629.4900" y="221.5274" width="15.7300" height="49.9426" fill="#2ca02c" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 GPTQ INT8 · 0.819×</title>
+        </rect>
+        <rect x="645.2200" y="147.0098" width="15.7300" height="124.4602" fill="#bcbd22" stroke="#000000" stroke-width="1.8800">
+          <title>LUT-LLM · 2.041×</title>
+        </rect>
+      </g>
+      <g id="end-to-end-group-6">
+        <rect x="684.5600" y="210.4900" width="15.7300" height="60.9800" fill="#1f77b4" stroke="#000000" stroke-width="1.8800">
+          <title>A100 BF16 Baseline · 1×</title>
+        </rect>
+        <rect x="700.2900" y="130.1793" width="15.7300" height="141.2907" fill="#17becf" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT8 · 2.317×</title>
+        </rect>
+        <rect x="716.0200" y="108.5924" width="15.7300" height="162.8776" fill="#ff7f0e" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT4 · 2.671×</title>
+        </rect>
+        <rect x="731.7500" y="216.4660" width="15.7300" height="55.0040" fill="#d62728" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 BF16 Baseline · 0.902×</title>
+        </rect>
+        <rect x="747.4800" y="217.3807" width="15.7300" height="54.0893" fill="#2ca02c" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 GPTQ INT8 · 0.887×</title>
+        </rect>
+        <rect x="763.2100" y="106.5801" width="15.7300" height="164.8899" fill="#bcbd22" stroke="#000000" stroke-width="1.8800">
+          <title>LUT-LLM · 2.704×</title>
+        </rect>
+      </g>
+    </g>
+    <g id="end-to-end-axes">
+      <line x1="141.8000" y1="271.4700" x2="141.8000" y2="278.5200" stroke="#000000" stroke-width="1.5500" />
+      <line x1="259.7900" y1="271.4700" x2="259.7900" y2="278.5200" stroke="#000000" stroke-width="1.5500" />
+      <line x1="377.7800" y1="271.4700" x2="377.7800" y2="278.5200" stroke="#000000" stroke-width="1.5500" />
+      <line x1="495.7700" y1="271.4700" x2="495.7700" y2="278.5200" stroke="#000000" stroke-width="1.5500" />
+      <line x1="613.7600" y1="271.4700" x2="613.7600" y2="278.5200" stroke="#000000" stroke-width="1.5500" />
+      <line x1="731.7500" y1="271.4700" x2="731.7500" y2="278.5200" stroke="#000000" stroke-width="1.5500" />
+      <rect x="71.3500" y="21.8400" width="731.1500" height="249.6300" fill="none" stroke="#000000" stroke-width="1.5500" />
+      <line x1="71.3500" y1="271.4700" x2="64.6500" y2="271.4700" stroke="#000000" stroke-width="1.5500" />
+      <text x="57.9500" y="278.3890" text-anchor="end" font-size="18.7000">0</text>
+      <line x1="71.3500" y1="210.4900" x2="64.6500" y2="210.4900" stroke="#000000" stroke-width="1.5500" />
+      <text x="57.9500" y="217.4090" text-anchor="end" font-size="18.7000">1</text>
+      <line x1="71.3500" y1="149.5100" x2="64.6500" y2="149.5100" stroke="#000000" stroke-width="1.5500" />
+      <text x="57.9500" y="156.4290" text-anchor="end" font-size="18.7000">2</text>
+      <line x1="71.3500" y1="88.5300" x2="64.6500" y2="88.5300" stroke="#000000" stroke-width="1.5500" />
+      <text x="57.9500" y="95.4490" text-anchor="end" font-size="18.7000">3</text>
+      <line x1="71.3500" y1="27.5500" x2="64.6500" y2="27.5500" stroke="#000000" stroke-width="1.5500" />
+      <text x="57.9500" y="34.4690" text-anchor="end" font-size="18.7000">4</text>
+      <text x="0" y="0" text-anchor="middle" font-size="18.7000" transform="translate(34.4 146.655) rotate(-90)">End-to-end Speedup</text>
+    </g>
+  </g>
+  <g id="decoding">
+    <g id="decoding-bars">
+      <g id="decoding-group-1">
+        <rect x="94.6100" y="427.7300" width="15.7300" height="61.2900" fill="#1f77b4" stroke="#000000" stroke-width="1.8800">
+          <title>A100 BF16 Baseline · 1×</title>
+        </rect>
+        <rect x="110.3400" y="335.6724" width="15.7300" height="153.3476" fill="#17becf" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT8 · 2.502×</title>
+        </rect>
+        <rect x="126.0700" y="321.6370" width="15.7300" height="167.3830" fill="#ff7f0e" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT4 · 2.731×</title>
+        </rect>
+        <rect x="141.8000" y="434.3493" width="15.7300" height="54.6707" fill="#d62728" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 BF16 Baseline · 0.892×</title>
+        </rect>
+        <rect x="157.5300" y="432.2655" width="15.7300" height="56.7545" fill="#2ca02c" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 GPTQ INT8 · 0.926×</title>
+        </rect>
+        <rect x="173.2600" y="317.0403" width="15.7300" height="171.9797" fill="#bcbd22" stroke="#000000" stroke-width="1.8800">
+          <title>LUT-LLM · 2.806×</title>
+        </rect>
+      </g>
+      <g id="decoding-group-2">
+        <rect x="212.6000" y="427.7300" width="15.7300" height="61.2900" fill="#1f77b4" stroke="#000000" stroke-width="1.8800">
+          <title>A100 BF16 Baseline · 1×</title>
+        </rect>
+        <rect x="228.3300" y="347.9917" width="15.7300" height="141.0283" fill="#17becf" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT8 · 2.301×</title>
+        </rect>
+        <rect x="244.0600" y="337.6950" width="15.7300" height="151.3250" fill="#ff7f0e" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT4 · 2.469×</title>
+        </rect>
+        <rect x="259.7900" y="438.8848" width="15.7300" height="50.1352" fill="#d62728" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 BF16 Baseline · 0.818×</title>
+        </rect>
+        <rect x="275.5200" y="438.5783" width="15.7300" height="50.4417" fill="#2ca02c" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 GPTQ INT8 · 0.823×</title>
+        </rect>
+        <rect x="291.2500" y="316.1209" width="15.7300" height="172.8991" fill="#bcbd22" stroke="#000000" stroke-width="1.8800">
+          <title>LUT-LLM · 2.821×</title>
+        </rect>
+      </g>
+      <g id="decoding-group-3">
+        <rect x="330.5900" y="427.7300" width="15.7300" height="61.2900" fill="#1f77b4" stroke="#000000" stroke-width="1.8800">
+          <title>A100 BF16 Baseline · 1×</title>
+        </rect>
+        <rect x="346.3200" y="347.6240" width="15.7300" height="141.3960" fill="#17becf" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT8 · 2.307×</title>
+        </rect>
+        <rect x="362.0500" y="326.0499" width="15.7300" height="162.9701" fill="#ff7f0e" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT4 · 2.659×</title>
+        </rect>
+        <rect x="377.7800" y="434.0429" width="15.7300" height="54.9771" fill="#d62728" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 BF16 Baseline · 0.897×</title>
+        </rect>
+        <rect x="393.5100" y="434.5945" width="15.7300" height="54.4255" fill="#2ca02c" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 GPTQ INT8 · 0.888×</title>
+        </rect>
+        <rect x="409.2400" y="307.4177" width="15.7300" height="181.6023" fill="#bcbd22" stroke="#000000" stroke-width="1.8800">
+          <title>LUT-LLM · 2.963×</title>
+        </rect>
+      </g>
+      <g id="decoding-group-4">
+        <rect x="448.5800" y="427.7300" width="15.7300" height="61.2900" fill="#1f77b4" stroke="#000000" stroke-width="1.8800">
+          <title>A100 BF16 Baseline · 1×</title>
+        </rect>
+        <rect x="464.3100" y="335.6724" width="15.7300" height="153.3476" fill="#17becf" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT8 · 2.502×</title>
+        </rect>
+        <rect x="480.0400" y="321.6370" width="15.7300" height="167.3830" fill="#ff7f0e" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT4 · 2.731×</title>
+        </rect>
+        <rect x="495.7700" y="434.3493" width="15.7300" height="54.6707" fill="#d62728" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 BF16 Baseline · 0.892×</title>
+        </rect>
+        <rect x="511.5000" y="432.2655" width="15.7300" height="56.7545" fill="#2ca02c" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 GPTQ INT8 · 0.926×</title>
+        </rect>
+        <rect x="527.2300" y="316.7338" width="15.7300" height="172.2862" fill="#bcbd22" stroke="#000000" stroke-width="1.8800">
+          <title>LUT-LLM · 2.811×</title>
+        </rect>
+      </g>
+      <g id="decoding-group-5">
+        <rect x="566.5700" y="427.7300" width="15.7300" height="61.2900" fill="#1f77b4" stroke="#000000" stroke-width="1.8800">
+          <title>A100 BF16 Baseline · 1×</title>
+        </rect>
+        <rect x="582.3000" y="347.9917" width="15.7300" height="141.0283" fill="#17becf" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT8 · 2.301×</title>
+        </rect>
+        <rect x="598.0300" y="337.3885" width="15.7300" height="151.6315" fill="#ff7f0e" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT4 · 2.474×</title>
+        </rect>
+        <rect x="613.7600" y="438.8848" width="15.7300" height="50.1352" fill="#d62728" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 BF16 Baseline · 0.818×</title>
+        </rect>
+        <rect x="629.4900" y="438.5783" width="15.7300" height="50.4417" fill="#2ca02c" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 GPTQ INT8 · 0.823×</title>
+        </rect>
+        <rect x="645.2200" y="315.8757" width="15.7300" height="173.1442" fill="#bcbd22" stroke="#000000" stroke-width="1.8800">
+          <title>LUT-LLM · 2.825×</title>
+        </rect>
+      </g>
+      <g id="decoding-group-6">
+        <rect x="684.5600" y="427.7300" width="15.7300" height="61.2900" fill="#1f77b4" stroke="#000000" stroke-width="1.8800">
+          <title>A100 BF16 Baseline · 1×</title>
+        </rect>
+        <rect x="700.2900" y="347.6240" width="15.7300" height="141.3960" fill="#17becf" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT8 · 2.307×</title>
+        </rect>
+        <rect x="716.0200" y="325.7434" width="15.7300" height="163.2766" fill="#ff7f0e" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT4 · 2.664×</title>
+        </rect>
+        <rect x="731.7500" y="434.0429" width="15.7300" height="54.9771" fill="#d62728" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 BF16 Baseline · 0.897×</title>
+        </rect>
+        <rect x="747.4800" y="434.5945" width="15.7300" height="54.4255" fill="#2ca02c" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 GPTQ INT8 · 0.888×</title>
+        </rect>
+        <rect x="763.2100" y="307.1113" width="15.7300" height="181.9087" fill="#bcbd22" stroke="#000000" stroke-width="1.8800">
+          <title>LUT-LLM · 2.968×</title>
+        </rect>
+      </g>
+    </g>
+    <g id="decoding-axes">
+      <line x1="141.8000" y1="489.0200" x2="141.8000" y2="496.0700" stroke="#000000" stroke-width="1.5500" />
+      <text x="141.8000" y="516.4200" text-anchor="middle" font-size="18.7000">[32,16]</text>
+      <line x1="259.7900" y1="489.0200" x2="259.7900" y2="496.0700" stroke="#000000" stroke-width="1.5500" />
+      <text x="259.7900" y="516.4200" text-anchor="middle" font-size="18.7000">[32,64]</text>
+      <line x1="377.7800" y1="489.0200" x2="377.7800" y2="496.0700" stroke="#000000" stroke-width="1.5500" />
+      <text x="377.7800" y="516.4200" text-anchor="middle" font-size="18.7000">[32,256]</text>
+      <line x1="495.7700" y1="489.0200" x2="495.7700" y2="496.0700" stroke="#000000" stroke-width="1.5500" />
+      <text x="495.7700" y="516.4200" text-anchor="middle" font-size="18.7000">[128,16]</text>
+      <line x1="613.7600" y1="489.0200" x2="613.7600" y2="496.0700" stroke="#000000" stroke-width="1.5500" />
+      <text x="613.7600" y="516.4200" text-anchor="middle" font-size="18.7000">[128,64]</text>
+      <line x1="731.7500" y1="489.0200" x2="731.7500" y2="496.0700" stroke="#000000" stroke-width="1.5500" />
+      <text x="731.7500" y="516.4200" text-anchor="middle" font-size="18.7000">[128,256]</text>
+      <rect x="71.3500" y="289.4600" width="731.1500" height="199.5600" fill="none" stroke="#000000" stroke-width="1.5500" />
+      <line x1="71.3500" y1="489.0200" x2="64.6500" y2="489.0200" stroke="#000000" stroke-width="1.5500" />
+      <text x="57.9500" y="495.9390" text-anchor="end" font-size="18.7000">0</text>
+      <line x1="71.3500" y1="427.7300" x2="64.6500" y2="427.7300" stroke="#000000" stroke-width="1.5500" />
+      <text x="57.9500" y="434.6490" text-anchor="end" font-size="18.7000">1</text>
+      <line x1="71.3500" y1="366.4400" x2="64.6500" y2="366.4400" stroke="#000000" stroke-width="1.5500" />
+      <text x="57.9500" y="373.3590" text-anchor="end" font-size="18.7000">2</text>
+      <line x1="71.3500" y1="305.1500" x2="64.6500" y2="305.1500" stroke="#000000" stroke-width="1.5500" />
+      <text x="57.9500" y="312.0690" text-anchor="end" font-size="18.7000">3</text>
+      <text x="0" y="0" text-anchor="middle" font-size="18.7000" transform="translate(34.4 389.24) rotate(-90)">Decoding Speedup</text>
+      <text x="436.9250" y="541.8000" text-anchor="middle" font-size="18.7000">Inference Config ([input len, output len])</text>
+    </g>
+  </g>
+  <g id="end-to-end-mean">
+    <g id="end-to-end-mean-bars">
+      <g id="end-to-end-mean-group-1">
+        <rect x="902.1900" y="179.6300" width="18.3200" height="84.3400" fill="#1f77b4" stroke="#000000" stroke-width="1.8800">
+          <title>A100 BF16 Baseline · 1×</title>
+        </rect>
+        <rect x="920.5100" y="63.6625" width="18.3200" height="200.3075" fill="#17becf" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT8 · 2.375×</title>
+        </rect>
+        <rect x="938.8300" y="42.9149" width="18.3200" height="221.0551" fill="#ff7f0e" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT4 · 2.621×</title>
+        </rect>
+        <rect x="957.1500" y="190.0882" width="18.3200" height="73.8818" fill="#d62728" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 BF16 Baseline · 0.876×</title>
+        </rect>
+        <rect x="975.4700" y="191.0159" width="18.3200" height="72.9541" fill="#2ca02c" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 GPTQ INT8 · 0.865×</title>
+        </rect>
+        <rect x="993.7900" y="79.1811" width="18.3200" height="184.7889" fill="#bcbd22" stroke="#000000" stroke-width="1.8800">
+          <title>LUT-LLM · 2.191×</title>
+        </rect>
+      </g>
+    </g>
+    <g id="end-to-end-mean-axes">
+      <line x1="957.1500" y1="263.9700" x2="957.1500" y2="271.0200" stroke="#000000" stroke-width="1.7000" />
+      <rect x="874.9300" y="21.0200" width="164.7300" height="242.9500" fill="none" stroke="#000000" stroke-width="1.7000" />
+      <line x1="874.9300" y1="263.9700" x2="868.2300" y2="263.9700" stroke="#000000" stroke-width="1.7000" />
+      <text x="861.0300" y="271.7318" text-anchor="end" font-size="19.7500">0.0</text>
+      <line x1="874.9300" y1="221.8000" x2="868.2300" y2="221.8000" stroke="#000000" stroke-width="1.7000" />
+      <text x="861.0300" y="229.5618" text-anchor="end" font-size="19.7500">0.5</text>
+      <line x1="874.9300" y1="179.6300" x2="868.2300" y2="179.6300" stroke="#000000" stroke-width="1.7000" />
+      <text x="861.0300" y="187.3918" text-anchor="end" font-size="19.7500">1.0</text>
+      <line x1="874.9300" y1="137.4600" x2="868.2300" y2="137.4600" stroke="#000000" stroke-width="1.7000" />
+      <text x="861.0300" y="145.2218" text-anchor="end" font-size="19.7500">1.5</text>
+      <line x1="874.9300" y1="95.2900" x2="868.2300" y2="95.2900" stroke="#000000" stroke-width="1.7000" />
+      <text x="861.0300" y="103.0518" text-anchor="end" font-size="19.7500">2.0</text>
+      <line x1="874.9300" y1="53.1200" x2="868.2300" y2="53.1200" stroke="#000000" stroke-width="1.7000" />
+      <text x="861.0300" y="60.8818" text-anchor="end" font-size="19.7500">2.5</text>
+    </g>
+  </g>
+  <g id="decoding-mean">
+    <g id="decoding-mean-bars">
+      <g id="decoding-mean-group-1">
+        <rect x="902.1900" y="442.1100" width="18.3200" height="70.1300" fill="#1f77b4" stroke="#000000" stroke-width="1.8800">
+          <title>A100 BF16 Baseline · 1×</title>
+        </rect>
+        <rect x="920.5100" y="346.3124" width="18.3200" height="165.9276" fill="#17becf" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT8 · 2.366×</title>
+        </rect>
+        <rect x="938.8300" y="328.7098" width="18.3200" height="183.5302" fill="#ff7f0e" stroke="#000000" stroke-width="1.8800">
+          <title>A100 GPTQ INT4 · 2.617×</title>
+        </rect>
+        <rect x="957.1500" y="451.2269" width="18.3200" height="61.0131" fill="#d62728" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 BF16 Baseline · 0.87×</title>
+        </rect>
+        <rect x="975.4700" y="450.5957" width="18.3200" height="61.6443" fill="#2ca02c" stroke="#000000" stroke-width="1.8800">
+          <title>MI210 GPTQ INT8 · 0.879×</title>
+        </rect>
+        <rect x="993.7900" y="311.3175" width="18.3200" height="200.9224" fill="#bcbd22" stroke="#000000" stroke-width="1.8800">
+          <title>LUT-LLM · 2.865×</title>
+        </rect>
+      </g>
+    </g>
+    <g id="decoding-mean-axes">
+      <line x1="957.1500" y1="512.2400" x2="957.1500" y2="519.2900" stroke="#000000" stroke-width="1.7000" />
+      <text x="957.1500" y="541.2400" text-anchor="middle" font-size="19.7500">Geomean</text>
+      <rect x="874.9300" y="291.6500" width="164.7300" height="220.5900" fill="none" stroke="#000000" stroke-width="1.7000" />
+      <line x1="874.9300" y1="512.2400" x2="868.2300" y2="512.2400" stroke="#000000" stroke-width="1.7000" />
+      <text x="861.0300" y="520.0018" text-anchor="end" font-size="19.7500">0</text>
+      <line x1="874.9300" y1="442.1100" x2="868.2300" y2="442.1100" stroke="#000000" stroke-width="1.7000" />
+      <text x="861.0300" y="449.8718" text-anchor="end" font-size="19.7500">1</text>
+      <line x1="874.9300" y1="371.9800" x2="868.2300" y2="371.9800" stroke="#000000" stroke-width="1.7000" />
+      <text x="861.0300" y="379.7418" text-anchor="end" font-size="19.7500">2</text>
+      <line x1="874.9300" y1="301.8500" x2="868.2300" y2="301.8500" stroke="#000000" stroke-width="1.7000" />
+      <text x="861.0300" y="309.6118" text-anchor="end" font-size="19.7500">3</text>
+    </g>
+  </g>
+  <g id="legend">
+    <rect x="78.9000" y="30.1000" width="715" height="54.3000" fill="#ffffff" stroke="#d6d6d6" stroke-width="1.7000" rx="3.5000" />
+    <g id="legend-a100-bf16">
+      <rect x="85.2000" y="37.5000" width="33.6000" height="12" fill="#1f77b4" stroke="#000000" stroke-width="1.8800" />
+      <text x="132.4000" y="49.6000" text-anchor="start" font-size="16.8600">A100 BF16 Baseline</text>
+    </g>
+    <g id="legend-a100-int8">
+      <rect x="85.2000" y="62.2000" width="33.6000" height="12" fill="#17becf" stroke="#000000" stroke-width="1.8800" />
+      <text x="132.4000" y="74.3000" text-anchor="start" font-size="16.8600">A100 GPTQ INT8</text>
+    </g>
+    <g id="legend-a100-int4">
+      <rect x="334.8000" y="37.5000" width="33.6000" height="12" fill="#ff7f0e" stroke="#000000" stroke-width="1.8800" />
+      <text x="382.0000" y="49.6000" text-anchor="start" font-size="16.8600">A100 GPTQ INT4</text>
+    </g>
+    <g id="legend-mi210-bf16">
+      <rect x="334.8000" y="62.2000" width="33.6000" height="12" fill="#d62728" stroke="#000000" stroke-width="1.8800" />
+      <text x="382.0000" y="74.3000" text-anchor="start" font-size="16.8600">MI210 BF16 Baseline</text>
+    </g>
+    <g id="legend-mi210-int8">
+      <rect x="592.1000" y="37.5000" width="33.6000" height="12" fill="#2ca02c" stroke="#000000" stroke-width="1.8800" />
+      <text x="639.3000" y="49.6000" text-anchor="start" font-size="16.8600">MI210 GPTQ INT8</text>
+    </g>
+    <g id="legend-lut-llm">
+      <rect x="592.1000" y="62.2000" width="33.6000" height="12" fill="#bcbd22" stroke="#000000" stroke-width="1.8800" />
+      <text x="639.3000" y="74.3000" text-anchor="start" font-size="16.8600">LUT-LLM</text>
+    </g>
+  </g>
+</svg>

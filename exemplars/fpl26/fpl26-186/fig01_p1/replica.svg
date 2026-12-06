@@ -1,0 +1,150 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1001" height="436" viewBox="0 0 1001 436">
+  <title>IMC-enhanced heterogeneous FPGA architecture</title>
+  <rect x="0.000" y="0.000" width="1001.000" height="436.000" fill="#FFFFFF" />
+  <g id="resource-legend">
+    <g id="key-dsp">
+      <rect x="50.150" y="25.550" width="159.400" height="40.300" fill="#CADAD0" stroke="#1A3044" stroke-width="3.2" stroke-opacity="1" />
+      <text transform="translate(129.850 55.050) scale(0.977 1.025)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="25.5" fill="#000000">DSP</text>
+    </g>
+    <g id="key-clb">
+      <rect x="236.600" y="25.550" width="159.400" height="40.300" fill="#4A7AA7" stroke="#1A3044" stroke-width="3.2" stroke-opacity="1" />
+      <text transform="translate(316.300 55.050) scale(0.977 1.025)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="25.5" fill="#000000">CLB</text>
+    </g>
+    <g id="key-bram">
+      <rect x="423.100" y="25.550" width="159.400" height="40.300" fill="#D4896A" stroke="#1A3044" stroke-width="3.2" stroke-opacity="1" />
+      <text transform="translate(502.800 55.050) scale(0.977 1.025)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="25.5" fill="#000000">BRAM</text>
+    </g>
+    <g id="key-imc">
+      <rect x="609.600" y="25.550" width="159.400" height="40.300" fill="#D6E4F0" stroke="#1A3044" stroke-width="3.2" stroke-opacity="1" />
+      <text transform="translate(689.300 55.050) scale(0.977 1.025)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="25.5" fill="#000000">IMC</text>
+    </g>
+    <g id="key-io">
+      <rect x="792.650" y="22.150" width="165.700" height="46.300" fill="#FFFFFF" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      <rect x="795.900" y="25.400" width="159.200" height="39.800" fill="#DAD4CB" />
+      <rect x="798.900" y="28.400" width="153.200" height="33.800" fill="#DAD4CB" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      <text transform="translate(875.500 55.050) scale(0.977 1.025)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="25.5" fill="#000000">I/O</text>
+    </g>
+  </g>
+  <g id="fpga-fabric">
+    <rect x="23.050" y="70.550" width="954.850" height="342.900" fill="#F5F5F5" stroke="#6A757E" stroke-width="4.8" stroke-opacity="1" />
+    <g id="resource-columns">
+      <g id="clb-column-1">
+        <rect x="48.150" y="115.500" width="49.850" height="253.850" fill="#4A7AA7" stroke="#5A6771" stroke-width="3.18" stroke-opacity="0.805" />
+      </g>
+      <g id="clb-column-2">
+        <rect x="118.950" y="115.500" width="49.600" height="253.850" fill="#4A7AA7" stroke="#5A6771" stroke-width="3.18" stroke-opacity="0.805" />
+      </g>
+      <g id="bram-column-3">
+        <rect x="189.800" y="115.500" width="49.650" height="253.850" fill="#D4896A" stroke="#5A6771" stroke-width="3.18" stroke-opacity="0.805" />
+      </g>
+      <g id="clb-column-4">
+        <rect x="260.550" y="115.500" width="49.600" height="253.850" fill="#4A7AA7" stroke="#5A6771" stroke-width="3.18" stroke-opacity="0.805" />
+      </g>
+      <g id="dsp-column-5">
+        <rect x="331.350" y="115.500" width="50.300" height="253.850" fill="#CADAD0" stroke="#5A6771" stroke-width="3.18" stroke-opacity="0.805" />
+      </g>
+      <g id="imc-column-6">
+        <rect x="399.450" y="114.800" width="144.100" height="257.250" fill="#D6E4F0" stroke="#5A6771" stroke-width="3.18" stroke-opacity="0.805" />
+        <text transform="translate(471.500 257.050) scale(0.977 1.025)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="38.2" fill="#000000">IMC</text>
+      </g>
+      <g id="clb-column-7">
+        <rect x="568.200" y="114.100" width="50.300" height="254.050" fill="#4A7AA7" stroke="#5A6771" stroke-width="3.18" stroke-opacity="0.805" />
+      </g>
+      <g id="bram-column-8">
+        <rect x="643.750" y="114.100" width="49.650" height="254.050" fill="#D4896A" stroke="#5A6771" stroke-width="3.18" stroke-opacity="0.805" />
+      </g>
+      <g id="clb-column-9">
+        <rect x="718.550" y="114.100" width="49.650" height="254.050" fill="#4A7AA7" stroke="#5A6771" stroke-width="3.18" stroke-opacity="0.805" />
+      </g>
+      <g id="imc-column-10">
+        <rect x="793.450" y="114.800" width="144.900" height="257.250" fill="#D6E4F0" stroke="#5A6771" stroke-width="3.18" stroke-opacity="0.805" />
+        <text transform="translate(865.900 257.050) scale(0.977 1.025)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="38.2" fill="#000000">IMC</text>
+      </g>
+    </g>
+    <g id="io-top">
+      <g id="io-top-1">
+        <rect x="131.100" y="82.000" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="134.350" y="85.250" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="137.350" y="88.250" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+      <g id="io-top-2">
+        <rect x="229.800" y="82.000" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="233.050" y="85.250" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="236.050" y="88.250" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+      <g id="io-top-3">
+        <rect x="328.500" y="82.000" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="331.750" y="85.250" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="334.750" y="88.250" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+      <g id="io-top-4">
+        <rect x="427.200" y="82.000" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="430.450" y="85.250" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="433.450" y="88.250" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+      <g id="io-top-5">
+        <rect x="525.900" y="82.000" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="529.150" y="85.250" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="532.150" y="88.250" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+      <g id="io-top-6">
+        <rect x="624.600" y="82.000" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="627.850" y="85.250" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="630.850" y="88.250" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+      <g id="io-top-7">
+        <rect x="723.300" y="82.000" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="726.550" y="85.250" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="729.550" y="88.250" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+      <g id="io-top-8">
+        <rect x="822.000" y="82.000" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="825.250" y="85.250" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="828.250" y="88.250" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+    </g>
+    <g id="io-bottom">
+      <g id="io-bottom-1">
+        <rect x="131.100" y="376.800" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="134.350" y="380.050" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="137.350" y="383.050" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+      <g id="io-bottom-2">
+        <rect x="229.800" y="376.800" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="233.050" y="380.050" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="236.050" y="383.050" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+      <g id="io-bottom-3">
+        <rect x="328.500" y="376.800" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="331.750" y="380.050" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="334.750" y="383.050" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+      <g id="io-bottom-4">
+        <rect x="427.200" y="376.800" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="430.450" y="380.050" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="433.450" y="383.050" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+      <g id="io-bottom-5">
+        <rect x="525.900" y="376.800" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="529.150" y="380.050" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="532.150" y="383.050" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+      <g id="io-bottom-6">
+        <rect x="624.600" y="376.800" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="627.850" y="380.050" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="630.850" y="383.050" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+      <g id="io-bottom-7">
+        <rect x="723.300" y="376.800" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="726.550" y="380.050" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="729.550" y="383.050" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+      <g id="io-bottom-8">
+        <rect x="822.000" y="376.800" width="32.800" height="23.400" fill="#F5F5F5" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+        <rect x="825.250" y="380.050" width="26.300" height="16.900" fill="#D5D0C7" />
+        <rect x="828.250" y="383.050" width="20.300" height="10.900" fill="#D5D0C7" stroke="#5A6771" stroke-width="3.2" stroke-opacity="1" />
+      </g>
+    </g>
+  </g>
+</svg>

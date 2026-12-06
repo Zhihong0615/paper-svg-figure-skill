@@ -1,0 +1,184 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1026" height="1402" viewBox="0 0 1026 1402">
+  <title>FPGA optimisation counts by implementation stage</title>
+  <rect id="background" width="1026" height="1402" fill="#FFFFFF" />
+  <g id="heatmap-cells">
+    <g id="cells-BRAM_Register">
+      <rect x="415.4" y="377.75" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="533.51" y="377.75" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="651.62" y="377.75" width="118.11" height="59.055" fill="#D73026" />
+      <rect x="769.73" y="377.75" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="887.84" y="377.75" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+    <g id="cells-BUFG_optimization">
+      <rect x="415.4" y="436.805" width="118.11" height="59.055" fill="#D73026" />
+      <rect x="533.51" y="436.805" width="118.11" height="59.055" fill="#D73026" />
+      <rect x="651.62" y="436.805" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="769.73" y="436.805" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="887.84" y="436.805" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+    <g id="cells-Constant_propagation">
+      <rect x="415.4" y="495.86" width="118.11" height="59.055" fill="#199850" />
+      <rect x="533.51" y="495.86" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="651.62" y="495.86" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="769.73" y="495.86" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="887.84" y="495.86" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+    <g id="cells-Critical_Path">
+      <rect x="415.4" y="554.915" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="533.51" y="554.915" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="651.62" y="554.915" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="769.73" y="554.915" width="118.11" height="59.055" fill="#91CF5F" />
+      <rect x="887.84" y="554.915" width="118.11" height="59.055" fill="#D73026" />
+    </g>
+    <g id="cells-DSP_Register">
+      <rect x="415.4" y="613.97" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="533.51" y="613.97" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="651.62" y="613.97" width="118.11" height="59.055" fill="#D73026" />
+      <rect x="769.73" y="613.97" width="118.11" height="59.055" fill="#D73026" />
+      <rect x="887.84" y="613.97" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+    <g id="cells-Reg._Int._Net_Repl.">
+      <rect x="415.4" y="673.025" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="533.51" y="673.025" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="651.62" y="673.025" width="118.11" height="59.055" fill="#D73026" />
+      <rect x="769.73" y="673.025" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="887.84" y="673.025" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+    <g id="cells-LUT_Combining">
+      <rect x="415.4" y="732.08" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="533.51" y="732.08" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="651.62" y="732.08" width="118.11" height="59.055" fill="#199850" />
+      <rect x="769.73" y="732.08" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="887.84" y="732.08" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+    <g id="cells-Post_Proc._Netlist">
+      <rect x="415.4" y="791.135" width="118.11" height="59.055" fill="#FC8C59" />
+      <rect x="533.51" y="791.135" width="118.11" height="59.055" fill="#FC8C59" />
+      <rect x="651.62" y="791.135" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="769.73" y="791.135" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="887.84" y="791.135" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+    <g id="cells-Remap">
+      <rect x="415.4" y="850.19" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="533.51" y="850.19" width="118.11" height="59.055" fill="#199850" />
+      <rect x="651.62" y="850.19" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="769.73" y="850.19" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="887.84" y="850.19" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+    <g id="cells-Retarget">
+      <rect x="415.4" y="909.245" width="118.11" height="59.055" fill="#199850" />
+      <rect x="533.51" y="909.245" width="118.11" height="59.055" fill="#D8EF8B" />
+      <rect x="651.62" y="909.245" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="769.73" y="909.245" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="887.84" y="909.245" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+    <g id="cells-Retime">
+      <rect x="415.4" y="968.3" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="533.51" y="968.3" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="651.62" y="968.3" width="118.11" height="59.055" fill="#D73026" />
+      <rect x="769.73" y="968.3" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="887.84" y="968.3" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+    <g id="cells-Shift_Register">
+      <rect x="415.4" y="1027.355" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="533.51" y="1027.355" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="651.62" y="1027.355" width="118.11" height="59.055" fill="#91CF5F" />
+      <rect x="769.73" y="1027.355" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="887.84" y="1027.355" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+    <g id="cells-Shift_Register_Opt.">
+      <rect x="415.4" y="1086.41" width="118.11" height="59.055" fill="#D73026" />
+      <rect x="533.51" y="1086.41" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="651.62" y="1086.41" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="769.73" y="1086.41" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="887.84" y="1086.41" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+    <g id="cells-Shift_Reg._to_Pipeline">
+      <rect x="415.4" y="1145.465" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="533.51" y="1145.465" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="651.62" y="1145.465" width="118.11" height="59.055" fill="#D73026" />
+      <rect x="769.73" y="1145.465" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="887.84" y="1145.465" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+    <g id="cells-Sweep">
+      <rect x="415.4" y="1204.52" width="118.11" height="59.055" fill="#199850" />
+      <rect x="533.51" y="1204.52" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="651.62" y="1204.52" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="769.73" y="1204.52" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="887.84" y="1204.52" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+    <g id="cells-URAM_Register">
+      <rect x="415.4" y="1263.575" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="533.51" y="1263.575" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="651.62" y="1263.575" width="118.11" height="59.055" fill="#D73026" />
+      <rect x="769.73" y="1263.575" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="887.84" y="1263.575" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+    <g id="cells-Very_High_Fanout">
+      <rect x="415.4" y="1322.63" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="533.51" y="1322.63" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="651.62" y="1322.63" width="118.11" height="59.055" fill="#D73026" />
+      <rect x="769.73" y="1322.63" width="118.11" height="59.055" fill="#E5E5E5" />
+      <rect x="887.84" y="1322.63" width="118.11" height="59.055" fill="#E5E5E5" />
+    </g>
+  </g>
+  <g id="cell-values">
+    <text x="710.675" y="417.4775" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">0</text>
+    <text x="474.455" y="476.5325" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">0</text>
+    <text x="592.565" y="476.5325" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">0</text>
+    <text x="474.455" y="535.5875" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">178079</text>
+    <text x="828.785" y="594.6425" font-family="Liberation Serif" font-size="30.5" fill="#000000" text-anchor="middle">10735</text>
+    <text x="946.895" y="594.6425" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">0</text>
+    <text x="710.675" y="653.6975" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">0</text>
+    <text x="828.785" y="653.6975" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">0</text>
+    <text x="710.675" y="712.7525" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">0</text>
+    <text x="710.675" y="771.8075" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">66597</text>
+    <text x="474.455" y="830.8625" font-family="Liberation Serif" font-size="30.5" fill="#000000" text-anchor="middle">422</text>
+    <text x="592.565" y="830.8625" font-family="Liberation Serif" font-size="30.5" fill="#000000" text-anchor="middle">174</text>
+    <text x="592.565" y="889.9175" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">50045</text>
+    <text x="474.455" y="948.9725" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">362065</text>
+    <text x="592.565" y="948.9725" font-family="Liberation Serif" font-size="30.5" fill="#000000" text-anchor="middle">4158</text>
+    <text x="710.675" y="1008.0275" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">0</text>
+    <text x="710.675" y="1067.0825" font-family="Liberation Serif" font-size="30.5" fill="#000000" text-anchor="middle">7900</text>
+    <text x="474.455" y="1126.1375" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">0</text>
+    <text x="710.675" y="1185.1925" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">0</text>
+    <text x="474.455" y="1244.2475" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">53238</text>
+    <text x="710.675" y="1303.3025" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">0</text>
+    <text x="710.675" y="1362.3575" font-family="Liberation Serif" font-size="30.5" fill="#FFFFFF" text-anchor="middle">0</text>
+  </g>
+  <g id="optimisation-labels">
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 414.977) scale(1 1.025)" letter-spacing="-0.18">BRAM_Register</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 475.032) scale(1 1.025)" letter-spacing="-0.18">BUFG_optimization</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 533.088) scale(1 1.025)" letter-spacing="-0.18">Constant_propagation</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 593.643) scale(1 1.025)" letter-spacing="-0.18">Critical_Path</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 651.698) scale(1 1.025)" letter-spacing="-0.18">DSP_Register</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 710.753) scale(1 1.025)" letter-spacing="-0.18">Reg._Int._Net_Repl.</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 769.808) scale(1 1.025)" letter-spacing="-0.18">LUT_Combining</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 829.613) scale(1 1.025)" letter-spacing="-0.18">Post_Proc._Netlist</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 886.918) scale(1 1.025)" letter-spacing="-0.18">Remap</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 945.723) scale(1 1.025)" letter-spacing="-0.18">Retarget</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 1009.03) scale(1 1.025)" letter-spacing="-0.18">Retime</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 1064.68) scale(1 1.025)" letter-spacing="-0.18">Shift_Register</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 1123.74) scale(1 1.025)" letter-spacing="-0.18">Shift_Register_Opt.</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 1182.79) scale(1 1.025)" letter-spacing="-0.18">Shift_Reg._to_Pipeline</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 1242.25) scale(1 1.025)" letter-spacing="-0.18">Sweep</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 1300.9) scale(1 1.025)" letter-spacing="-0.18">URAM_Register</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="end" transform="translate(384.65 1359.86) scale(1 1.025)" letter-spacing="-0.18">Very_High_Fanout</text>
+  </g>
+  <g id="stage-labels">
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="start" transform="translate(482.755 364.35) rotate(-90) scale(1 1.025)" letter-spacing="-0.18">opt_design</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="start" transform="translate(600.865 364.35) rotate(-90) scale(1 1.025)" letter-spacing="-0.18">power_opt_design</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="start" transform="translate(718.975 364.35) rotate(-90) scale(1 1.025)" letter-spacing="-0.18">place_design</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="start" transform="translate(837.085 364.35) rotate(-90) scale(1 1.025)" letter-spacing="-0.18">phys_opt_des. (place)</text>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="28" fill="#000000" text-anchor="start" transform="translate(955.195 364.35) rotate(-90) scale(1 1.025)" letter-spacing="-0.18">phys_opt_des. (route)</text>
+  </g>
+  <g id="axis-headings">
+    <text x="0" y="0" font-family="Liberation Serif" font-size="33" fill="#000000" text-anchor="end" transform="translate(333.5 296) scale(1.025 1)" font-weight="bold">Stage</text>
+    <text x="0" y="0" font-family="Liberation Serif" font-size="33" fill="#000000" text-anchor="end" transform="translate(350.5 356) scale(1.075 1)" font-weight="bold">Optimisation</text>
+    <g id="direction-arrows" fill="none" stroke="#000000" stroke-width="1.8">
+      <path d="M352.6 287.5 H381 M375 281.5 L381 287.5 L375 293.5" />
+      <path d="M375.7 332.5 V361 M369.6 355 L375.7 361 L381.8 355" />
+    </g>
+  </g>
+</svg>

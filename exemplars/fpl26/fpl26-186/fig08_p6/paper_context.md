@@ -1,0 +1,10 @@
+# Paper Context — Figure 8
+- **Paper**: NIFA: Nonlinear IMC enhanced FPGA for efficient DNN inference
+- **Venue**: fpl26
+- **PDF**: `pdf/fpl26/fpl26-186.pdf`
+
+## Caption
+> Fig. 8: Round 2 DSE: Pareto-front evaluation of recommended crossbar sizes for Proposed-1 and Proposed-2 across DL performance and FPGA flexibility. E. DSE Protocol 1) Round 1: Block Sizing.: We sweep 12 crossbar config- urations (R ∈{128, 256, 512, 1024}, C ∈{64, 128, 256}) across all 6 FC workloads using VTR auto-layout. Each configuration is ranked by EDAP geomean across benchmarks. From the results, we select the top-5 candidates for Round 2. 2) Round 2: FPGA Integration.: We fix the FPGA size and sweep the IMC area budget by progressively replacing CLB, DSP, and BRAM tiles proportionally by IMC tiles — all three resource types lose the same fraction of capacity. Both DL throughput and FlexScore are measured, producing a Pareto- front that identifies an appropriate balance of the FPGA area consumed by IMC resources vs. other FPGA resources. VI. RESULTS A. Recommended Crossbar Sizes from DSE Fig. 7 ranks 12 crossbar configurations by EDAP across the 6 FC workloads. A clear tier emerges: the top-5 including 512×128, 1024×128, 512×256, 512×64, and 1024×256 all have R ≥512, enabling in-block activation on the majority of workloads and eliminating CLB activation overhead. The top- 5 advance to Round 2, split into two groups evaluated with identical workloads: Group 1 contains configs #1, #2, and #4, and Group 2 contains the two configs with area similar to Azure-Lily enabling a controlled block-level comparison. Fig. 8 shows the Round 2 throughput–flexibility Pareto fronts. From these, we select two operating points for end- to-end evaluation: Proposed-1 (1024×128, 23% FPGA area) which achieves the best DL throughput at under 5% flexibility
+
+## Citing Paragraphs in Paper
+- **[p.6]** Fig. 8 shows the Round 2 throughput–flexibility Pareto fronts. From these, we select two operating points for end- to-end evaluation: Proposed-1 (1024×128, 23% FPGA area) which achieves the best DL throughput at under 5% flexibility

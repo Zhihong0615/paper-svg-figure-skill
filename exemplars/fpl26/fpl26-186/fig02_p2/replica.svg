@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="417" viewBox="0 0 1000 417">
+  <title>ReRAM-based in-memory dot product engine</title>
+  <rect width="1000" height="417" fill="#FFFFFF" />
+  <g id="computing-core">
+    <rect x="21.7" y="22.0" width="482.93" height="370.0" fill="#E9EAEC" stroke="#585858" stroke-width="3.08" />
+    <text x="36" y="52.1" font-family="Liberation Sans" font-size="30.3" font-weight="bold" fill="#000000">In-memory Computing Core</text>
+    <g id="input-buffer">
+      <rect x="37.1" y="83.95" width="51.45" height="217.8" fill="#D9D9D9" stroke="#5A6771" stroke-width="2" />
+      <text x="0" y="0" font-family="Liberation Sans" font-size="28.15" font-weight="bold" fill="#000000" text-anchor="middle" transform="translate(71.0 192.6) rotate(-90)">Input Buffer</text>
+    </g>
+    <g id="accumulation">
+      <rect x="339.85" y="83.95" width="51.6" height="217.8" fill="#D9D9D9" stroke="#5A6771" stroke-width="2" />
+      <text x="0" y="0" font-family="Liberation Sans" font-size="28.15" font-weight="bold" fill="#000000" text-anchor="middle" transform="translate(373.9 192.2) rotate(-90)">Accumulation</text>
+    </g>
+    <g id="output-buffer">
+      <rect x="440.7" y="81.75" width="51.7" height="217.4" fill="#D9D9D9" stroke="#5A6771" stroke-width="2" />
+      <text x="0" y="0" font-family="Liberation Sans" font-size="28.15" font-weight="bold" fill="#000000" text-anchor="middle" transform="translate(475.0 190.1) rotate(-90)">Output Buffer</text>
+    </g>
+    <g id="analog-multiply">
+      <rect x="142.44" y="91.46" width="165.66" height="165.72" fill="#DDE9DF" stroke="#5A6771" stroke-width="2" />
+      <text x="177.8" y="186" font-family="Liberation Serif" font-size="24" font-weight="bold" fill="#000000" font-style="italic">I</text>
+      <text x="195.0" y="186" font-family="Liberation Serif" font-size="24" font-weight="normal" fill="#000000" font-style="normal">=</text>
+      <text x="218.3" y="186" font-family="Liberation Serif" font-size="24" font-weight="bold" fill="#000000" font-style="italic">V</text>
+      <text x="235.2" y="186" font-family="Liberation Serif" font-size="24" font-weight="normal" fill="#000000" font-style="normal">×</text>
+      <text x="251.5" y="186" font-family="Liberation Serif" font-size="24" font-weight="bold" fill="#000000" font-style="italic">G</text>
+    </g>
+    <g id="adc-array">
+      <rect x="132.7" y="309.7" width="194.7" height="48.8" fill="#D9D9D9" stroke="#5A6771" stroke-width="2" />
+      <text x="230" y="344" font-family="Liberation Sans" font-size="28.25" font-weight="bold" fill="#000000" text-anchor="middle">ADC Array</text>
+    </g>
+    <g id="core-dataflow">
+      <polygon points="0,-5.7 22.9,-5.7 22.9,-11.6 34.6,0 22.9,11.6 22.9,5.7 0,5.7" fill="#D4896A" transform="translate(98.1 149.4) rotate(0)" />
+      <polygon points="0,-5.7 22.9,-5.7 22.9,-11.6 34.6,0 22.9,11.6 22.9,5.7 0,5.7" fill="#8ED973" transform="translate(398.7 146.8) rotate(0)" />
+      <polygon points="0,-5.7 22.9,-5.7 22.9,-11.6 34.6,0 22.9,11.6 22.9,5.7 0,5.7" fill="#D4896A" transform="translate(98.1 192.7) rotate(0)" />
+      <polygon points="0,-5.7 22.9,-5.7 22.9,-11.6 34.6,0 22.9,11.6 22.9,5.7 0,5.7" fill="#8ED973" transform="translate(398.7 190.1) rotate(0)" />
+      <polygon points="0,-5.7 22.9,-5.7 22.9,-11.6 34.6,0 22.9,11.6 22.9,5.7 0,5.7" fill="#D4896A" transform="translate(98.1 235.9) rotate(0)" />
+      <polygon points="0,-5.7 22.9,-5.7 22.9,-11.6 34.6,0 22.9,11.6 22.9,5.7 0,5.7" fill="#8ED973" transform="translate(398.7 233.3) rotate(0)" />
+      <polygon points="0,-5.7 22.9,-5.7 22.9,-11.6 34.6,0 22.9,11.6 22.9,5.7 0,5.7" fill="#4A7AA7" transform="translate(179.2 264.4) rotate(90)" />
+      <polygon points="0,-5.7 22.9,-5.7 22.9,-11.6 34.6,0 22.9,11.6 22.9,5.7 0,5.7" fill="#4A7AA7" transform="translate(222.4 264.4) rotate(90)" />
+      <polygon points="0,-5.7 22.9,-5.7 22.9,-11.6 34.6,0 22.9,11.6 22.9,5.7 0,5.7" fill="#4A7AA7" transform="translate(266.0 264.4) rotate(90)" />
+      <polyline points="333.7,343.3 371.9,343.3 371.9,320.5" fill="none" stroke="#B0CABA" stroke-width="4" />
+      <polygon points="365.8,322 371.9,309.7 378,322" fill="#B0CABA" />
+      <text x="106" y="127.2" font-family="Liberation Serif" font-size="28" font-weight="bold" fill="#5A6771">V</text>
+      <text x="141.8" y="292.5" font-family="Liberation Serif" font-size="28" font-weight="bold" fill="#5A6771">I</text>
+    </g>
+  </g>
+  <g id="magnification-guides">
+    <line x1="223.5" y1="91.5" x2="540" y2="25.3" stroke="#909DA7" stroke-width="2" stroke-dasharray="8 6" />
+    <line x1="223.5" y1="259.3" x2="540" y2="394.6" stroke="#909DA7" stroke-width="2" stroke-dasharray="8 6" />
+  </g>
+  <g id="crossbar-detail">
+    <rect x="539.98" y="22.27" width="438.32" height="372.29" fill="#DDE9DF" stroke="#747474" stroke-width="3.15" />
+    <text x="552.7" y="53" font-family="Liberation Sans" font-size="28.2" font-weight="bold" fill="#000000">ReRAM Crossbar</text>
+    <g id="crossbar-wires">
+      <line x1="611.9" y1="81.34" x2="937.03" y2="81.34" stroke="#A9B4BC" stroke-width="4.06" />
+      <line x1="611.0" y1="169.48" x2="937.03" y2="169.48" stroke="#A9B4BC" stroke-width="4.06" />
+      <line x1="610.7" y1="257.15" x2="937.03" y2="257.15" stroke="#A9B4BC" stroke-width="4.06" />
+      <line x1="730.4" y1="80" x2="730.4" y2="383.4" stroke="#A9B4BC" stroke-width="4.1" />
+      <polygon points="724.1999999999999,380.29999999999995 736.6,380.29999999999995 730.4,392.4" fill="#A9B4BC" />
+      <text x="735.55" y="361.3" font-family="Liberation Serif" font-size="27.5" font-weight="bold" fill="#5A6771">I1</text>
+      <line x1="833.0" y1="80" x2="833.0" y2="383.4" stroke="#A9B4BC" stroke-width="4.1" />
+      <polygon points="826.8,380.29999999999995 839.2,380.29999999999995 833.0,392.4" fill="#A9B4BC" />
+      <text x="845.0" y="361.3" font-family="Liberation Serif" font-size="27.5" font-weight="bold" fill="#5A6771">I2</text>
+      <line x1="936.03" y1="80" x2="936.03" y2="380.3" stroke="#A9B4BC" stroke-width="4.1" />
+      <polygon points="929.8299999999999,377.2 942.23,377.2 936.03,389.3" fill="#A9B4BC" />
+      <text x="941.0" y="361.3" font-family="Liberation Serif" font-size="27.5" font-weight="bold" fill="#5A6771">I3</text>
+    </g>
+    <g id="row-1">
+      <polygon points="556.9,59.89999999999999 630.9,70.39999999999999 630.9,91.8 556.9,102.3" fill="#D4896A" stroke="#042433" stroke-width="3" />
+      <text x="559.1" y="91.1" font-family="Liberation Sans" font-size="29.2" font-weight="normal" fill="#FFFFFF">DAC</text>
+      <text x="639.1" y="114.6" font-family="Liberation Serif" font-size="27.5" font-weight="bold" fill="#5A6771">V1</text>
+      <g id="conductance-1-1">
+        <line x1="677.7" y1="83.0" x2="730.4" y2="148.3" stroke="#156082" stroke-width="1.5" />
+        <g id="resistor-1-1" transform="translate(702.9000000000001 113.9) rotate(55)">
+          <rect x="-21.6" y="-8.1" width="43.2" height="16.2" fill="#DDD9D1" stroke="#042433" stroke-width="1" />
+          <text x="0" y="6.6" font-family="Liberation Serif" font-size="21" font-weight="bold" fill="#5A6771" text-anchor="middle">G11</text>
+        </g>
+        <circle cx="677.7" cy="83.0" r="6.15" fill="#156082" />
+        <circle cx="730.4" cy="148.3" r="6.15" fill="#156082" />
+      </g>
+      <g id="conductance-2-1">
+        <line x1="780.6" y1="83.0" x2="833.0" y2="148.3" stroke="#156082" stroke-width="1.5" />
+        <g id="resistor-2-1" transform="translate(805.8000000000001 113.9) rotate(55)">
+          <rect x="-21.6" y="-8.1" width="43.2" height="16.2" fill="#DDD9D1" stroke="#042433" stroke-width="1" />
+          <text x="0" y="6.6" font-family="Liberation Serif" font-size="21" font-weight="bold" fill="#5A6771" text-anchor="middle">G21</text>
+        </g>
+        <circle cx="780.6" cy="83.0" r="6.15" fill="#156082" />
+        <circle cx="833.0" cy="148.3" r="6.15" fill="#156082" />
+      </g>
+      <g id="conductance-3-1">
+        <line x1="883.1" y1="83.0" x2="936.03" y2="148.3" stroke="#156082" stroke-width="1.5" />
+        <g id="resistor-3-1" transform="translate(908.3000000000001 113.9) rotate(55)">
+          <rect x="-21.6" y="-8.1" width="43.2" height="16.2" fill="#DDD9D1" stroke="#042433" stroke-width="1" />
+          <text x="0" y="6.6" font-family="Liberation Serif" font-size="21" font-weight="bold" fill="#5A6771" text-anchor="middle">G31</text>
+        </g>
+        <circle cx="883.1" cy="83.0" r="6.15" fill="#156082" />
+        <circle cx="936.03" cy="148.3" r="6.15" fill="#156082" />
+      </g>
+    </g>
+    <g id="row-2">
+      <polygon points="556.0,148.10000000000002 630.0,158.60000000000002 630.0,180.0 556.0,190.5" fill="#D4896A" stroke="#042433" stroke-width="3" />
+      <text x="558.2" y="179.3" font-family="Liberation Sans" font-size="29.2" font-weight="normal" fill="#FFFFFF">DAC</text>
+      <text x="639.1" y="206.7" font-family="Liberation Serif" font-size="27.5" font-weight="bold" fill="#5A6771">V2</text>
+      <g id="conductance-1-2">
+        <line x1="677.7" y1="171.0" x2="730.4" y2="236.3" stroke="#156082" stroke-width="1.5" />
+        <g id="resistor-1-2" transform="translate(706.1 203.3) rotate(55)">
+          <rect x="-21.6" y="-8.1" width="43.2" height="16.2" fill="#DDD9D1" stroke="#042433" stroke-width="1" />
+          <text x="0" y="6.6" font-family="Liberation Serif" font-size="21" font-weight="bold" fill="#5A6771" text-anchor="middle">G12</text>
+        </g>
+        <circle cx="677.7" cy="171.0" r="6.15" fill="#156082" />
+        <circle cx="730.4" cy="236.3" r="6.15" fill="#156082" />
+      </g>
+      <g id="conductance-2-2">
+        <line x1="780.6" y1="171.0" x2="833.0" y2="236.3" stroke="#156082" stroke-width="1.5" />
+        <g id="resistor-2-2" transform="translate(809.0 203.3) rotate(55)">
+          <rect x="-21.6" y="-8.1" width="43.2" height="16.2" fill="#DDD9D1" stroke="#042433" stroke-width="1" />
+          <text x="0" y="6.6" font-family="Liberation Serif" font-size="21" font-weight="bold" fill="#5A6771" text-anchor="middle">G22</text>
+        </g>
+        <circle cx="780.6" cy="171.0" r="6.15" fill="#156082" />
+        <circle cx="833.0" cy="236.3" r="6.15" fill="#156082" />
+      </g>
+      <g id="conductance-3-2">
+        <line x1="883.1" y1="171.0" x2="936.03" y2="236.3" stroke="#156082" stroke-width="1.5" />
+        <g id="resistor-3-2" transform="translate(911.5 203.3) rotate(55)">
+          <rect x="-21.6" y="-8.1" width="43.2" height="16.2" fill="#DDD9D1" stroke="#042433" stroke-width="1" />
+          <text x="0" y="6.6" font-family="Liberation Serif" font-size="21" font-weight="bold" fill="#5A6771" text-anchor="middle">G32</text>
+        </g>
+        <circle cx="883.1" cy="171.0" r="6.15" fill="#156082" />
+        <circle cx="936.03" cy="236.3" r="6.15" fill="#156082" />
+      </g>
+    </g>
+    <g id="row-3">
+      <polygon points="555.7,234.3 629.7,244.8 629.7,266.2 555.7,276.7" fill="#D4896A" stroke="#042433" stroke-width="3" />
+      <text x="557.9000000000001" y="265.5" font-family="Liberation Sans" font-size="29.2" font-weight="normal" fill="#FFFFFF">DAC</text>
+      <text x="639.1" y="288.4" font-family="Liberation Serif" font-size="27.5" font-weight="bold" fill="#5A6771">V3</text>
+      <g id="conductance-1-3">
+        <line x1="677.7" y1="259.5" x2="730.4" y2="324.8" stroke="#156082" stroke-width="1.5" />
+        <g id="resistor-1-3" transform="translate(702.9000000000001 290.4) rotate(55)">
+          <rect x="-21.6" y="-8.1" width="43.2" height="16.2" fill="#DDD9D1" stroke="#042433" stroke-width="1" />
+          <text x="0" y="6.6" font-family="Liberation Serif" font-size="21" font-weight="bold" fill="#5A6771" text-anchor="middle">G13</text>
+        </g>
+        <circle cx="677.7" cy="259.5" r="6.15" fill="#156082" />
+        <circle cx="730.4" cy="324.8" r="6.15" fill="#156082" />
+      </g>
+      <g id="conductance-2-3">
+        <line x1="780.6" y1="259.5" x2="833.0" y2="324.8" stroke="#156082" stroke-width="1.5" />
+        <g id="resistor-2-3" transform="translate(805.8000000000001 290.4) rotate(55)">
+          <rect x="-21.6" y="-8.1" width="43.2" height="16.2" fill="#DDD9D1" stroke="#042433" stroke-width="1" />
+          <text x="0" y="6.6" font-family="Liberation Serif" font-size="21" font-weight="bold" fill="#5A6771" text-anchor="middle">G23</text>
+        </g>
+        <circle cx="780.6" cy="259.5" r="6.15" fill="#156082" />
+        <circle cx="833.0" cy="324.8" r="6.15" fill="#156082" />
+      </g>
+      <g id="conductance-3-3">
+        <line x1="883.1" y1="259.5" x2="936.03" y2="324.8" stroke="#156082" stroke-width="1.5" />
+        <g id="resistor-3-3" transform="translate(908.3000000000001 290.4) rotate(55)">
+          <rect x="-21.6" y="-8.1" width="43.2" height="16.2" fill="#DDD9D1" stroke="#042433" stroke-width="1" />
+          <text x="0" y="6.6" font-family="Liberation Serif" font-size="21" font-weight="bold" fill="#5A6771" text-anchor="middle">G33</text>
+        </g>
+        <circle cx="883.1" cy="259.5" r="6.15" fill="#156082" />
+        <circle cx="936.03" cy="324.8" r="6.15" fill="#156082" />
+      </g>
+    </g>
+    <g id="symbol-legend">
+      <text x="558" y="328" font-family="Liberation Serif" font-size="25" font-weight="bold" fill="#000000" font-style="italic" text-anchor="middle">I</text>
+      <text x="0" y="0" font-family="Liberation Serif" font-size="25" font-weight="normal" fill="#000000" transform="translate(586.6 328) scale(1.04 1)">Current</text>
+      <text x="558" y="357.2" font-family="Liberation Serif" font-size="25" font-weight="bold" fill="#000000" font-style="italic" text-anchor="middle">V</text>
+      <text x="0" y="0" font-family="Liberation Serif" font-size="25" font-weight="normal" fill="#000000" transform="translate(586.6 357.2) scale(1.04 1)">Voltage</text>
+      <text x="558" y="386" font-family="Liberation Serif" font-size="25" font-weight="bold" fill="#000000" font-style="italic" text-anchor="middle">G</text>
+      <text x="0" y="0" font-family="Liberation Serif" font-size="25" font-weight="normal" fill="#000000" transform="translate(586.6 386) scale(1.04 1)">Conductance</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,375 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1079" height="631" viewBox="0 0 1079 631">
+  <rect x="0" y="0" width="1079" height="631" fill="#ffffff" stroke="none" />
+  <g id="attention-core" stroke="#000000" stroke-width="2.77" stroke-linecap="round" stroke-linejoin="round">
+    <g id="kv-stage-boundary">
+      <line x1="22.23" y1="21.57" x2="669.43" y2="21.57" stroke-dasharray="19.3 13.76" stroke-dashoffset="-11" />
+      <line x1="22.23" y1="609.52" x2="669.43" y2="609.52" stroke-dasharray="19.3 13.76" stroke-dashoffset="0" />
+      <line x1="22.23" y1="21.57" x2="22.23" y2="609.52" stroke-dasharray="19.3 13.76" stroke-dashoffset="-3" />
+      <line x1="669.43" y1="21.57" x2="669.43" y2="609.52" stroke-dasharray="19.3 13.76" stroke-dashoffset="8" />
+    </g>
+    <g id="attention-stage-boundary">
+      <line x1="676.67" y1="21.57" x2="1057.54" y2="21.57" stroke-dasharray="19.3 13.76" stroke-dashoffset="-7.5" />
+      <line x1="676.67" y1="609.52" x2="1057.54" y2="609.52" stroke-dasharray="19.3 13.76" stroke-dashoffset="0" />
+      <line x1="676.67" y1="21.57" x2="676.67" y2="609.52" stroke-dasharray="19.3 13.76" stroke-dashoffset="-6.5" />
+      <line x1="1057.54" y1="21.57" x2="1057.54" y2="609.52" stroke-dasharray="19.3 13.76" stroke-dashoffset="9" />
+    </g>
+    <g id="k-matrix">
+      <text transform="translate(58.14000000000001 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(94.46500000000002 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="112.49000000000001" y="70" width="36.099999999999994" height="36.2" fill="#d6e2be" stroke="none" />
+      <text transform="translate(131.04000000000002 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(173.64000000000001 87.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <text transform="translate(214.94 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(251.09 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(287.64 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(58.14000000000001 133.04999999999998) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(94.46500000000002 133.04999999999998) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(131.04000000000002 133.04999999999998) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(173.64000000000001 124.94999999999999) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <text transform="translate(214.94 133.95) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(251.09 133.95) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <rect x="268.69" y="106.2" width="36.099999999999966" height="36.55" fill="#d6e2be" stroke="none" />
+      <text transform="translate(287.64 133.95) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(58.14000000000001 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(94.46500000000002 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="112.49000000000001" y="142.75" width="36.099999999999994" height="35.099999999999994" fill="#d6e2be" stroke="none" />
+      <text transform="translate(131.04000000000002 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(173.64000000000001 160.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <text transform="translate(214.94 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(251.09 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(287.64 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="39.84" y="177.85" width="36.2" height="36.0" fill="#d6e2be" stroke="none" />
+      <text transform="translate(58.14000000000001 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(94.46500000000002 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(131.04000000000002 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(173.64000000000001 202.7) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <rect x="196.39000000000001" y="177.85" width="36.099999999999994" height="36.0" fill="#d6e2be" stroke="none" />
+      <text transform="translate(214.94 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(251.09 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(287.64 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <line x1="39.84" y1="70" x2="39.84" y2="213.85" stroke-width="2.77" />
+      <line x1="76.04" y1="70" x2="76.04" y2="213.85" stroke-width="3.1" />
+      <line x1="112.49000000000001" y1="70" x2="112.49000000000001" y2="213.85" stroke-width="3.06" />
+      <line x1="148.59" y1="70" x2="148.59" y2="213.85" stroke-width="2.91" />
+      <line x1="196.39000000000001" y1="70" x2="196.39000000000001" y2="213.85" stroke-width="2.93" />
+      <line x1="232.49" y1="70" x2="232.49" y2="213.85" stroke-width="2.95" />
+      <line x1="268.69" y1="70" x2="268.69" y2="213.85" stroke-width="2.94" />
+      <line x1="304.78999999999996" y1="70" x2="304.78999999999996" y2="213.85" stroke-width="2.77" />
+      <line x1="39.84" y1="70" x2="304.78999999999996" y2="70" stroke-width="2.77" />
+      <line x1="39.84" y1="106.2" x2="304.78999999999996" y2="106.2" stroke-width="3.05" />
+      <line x1="39.84" y1="142.75" x2="304.78999999999996" y2="142.75" stroke-width="3.05" />
+      <line x1="39.84" y1="177.85" x2="304.78999999999996" y2="177.85" stroke-width="3.05" />
+      <line x1="39.84" y1="213.85" x2="304.78999999999996" y2="213.85" stroke-width="2.77" />
+    </g>
+    <g id="v-matrix">
+      <text transform="translate(374.44 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(410.565 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="428.19000000000005" y="70" width="36.099999999999966" height="36.2" fill="#d6e2be" stroke="none" />
+      <text transform="translate(447.14 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(490.04 87.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <text transform="translate(531.0400000000002 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(567.19 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(603.6400000000001 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(374.44 133.04999999999998) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(410.565 133.04999999999998) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(447.14 133.04999999999998) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(490.04 124.94999999999999) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <text transform="translate(531.0400000000002 133.95) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(567.19 133.95) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="584.39" y="106.2" width="36.10000000000002" height="36.55" fill="#d6e2be" stroke="none" />
+      <text transform="translate(603.6400000000001 133.95) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(374.44 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(410.565 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="428.19000000000005" y="142.75" width="36.099999999999966" height="35.099999999999994" fill="#d6e2be" stroke="none" />
+      <text transform="translate(447.14 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(490.04 160.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <text transform="translate(531.0400000000002 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(567.19 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(603.6400000000001 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="355.54" y="177.85" width="36.19999999999999" height="36.0" fill="#d6e2be" stroke="none" />
+      <text transform="translate(374.44 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(410.565 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(447.14 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(490.04 202.7) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <rect x="512.09" y="177.85" width="36.10000000000002" height="36.0" fill="#d6e2be" stroke="none" />
+      <text transform="translate(531.0400000000002 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(567.19 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(603.6400000000001 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <line x1="355.54" y1="70" x2="355.54" y2="213.85" stroke-width="2.77" />
+      <line x1="391.74" y1="70" x2="391.74" y2="213.85" stroke-width="3.1" />
+      <line x1="428.19000000000005" y1="70" x2="428.19000000000005" y2="213.85" stroke-width="3.06" />
+      <line x1="464.29" y1="70" x2="464.29" y2="213.85" stroke-width="2.91" />
+      <line x1="512.09" y1="70" x2="512.09" y2="213.85" stroke-width="2.93" />
+      <line x1="548.19" y1="70" x2="548.19" y2="213.85" stroke-width="2.95" />
+      <line x1="584.39" y1="70" x2="584.39" y2="213.85" stroke-width="2.94" />
+      <line x1="620.49" y1="70" x2="620.49" y2="213.85" stroke-width="2.77" />
+      <line x1="355.54" y1="70" x2="620.49" y2="70" stroke-width="2.77" />
+      <line x1="355.54" y1="106.2" x2="620.49" y2="106.2" stroke-width="3.05" />
+      <line x1="355.54" y1="142.75" x2="620.49" y2="142.75" stroke-width="3.05" />
+      <line x1="355.54" y1="177.85" x2="620.49" y2="177.85" stroke-width="3.05" />
+      <line x1="355.54" y1="213.85" x2="620.49" y2="213.85" stroke-width="2.77" />
+    </g>
+    <g id="q-matrix">
+      <rect x="724.55" y="70" width="36.200000000000045" height="36.2" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(743.5500000000001 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(780.175 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="797.1999999999999" y="70" width="36.10000000000002" height="36.2" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(816.45 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(859.1499999999999 87.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <rect x="881.0999999999999" y="70" width="36.10000000000002" height="36.2" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(900.6499999999999 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(936.5 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <rect x="953.4" y="70" width="36.10000000000002" height="36.2" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(972.95 96.85000000000001) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="724.55" y="106.2" width="36.200000000000045" height="36.55" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(743.5500000000001 133.04999999999998) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(780.175 133.04999999999998) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="797.1999999999999" y="106.2" width="36.10000000000002" height="36.55" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(816.45 133.04999999999998) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(859.1499999999999 124.94999999999999) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <rect x="881.0999999999999" y="106.2" width="36.10000000000002" height="36.55" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(900.6499999999999 133.95) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(936.5 133.95) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="953.4" y="106.2" width="36.10000000000002" height="36.55" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(972.95 133.95) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <rect x="724.55" y="142.75" width="36.200000000000045" height="35.099999999999994" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(743.5500000000001 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(780.175 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="797.1999999999999" y="142.75" width="36.10000000000002" height="35.099999999999994" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(816.45 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(859.1499999999999 160.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <rect x="881.0999999999999" y="142.75" width="36.10000000000002" height="35.099999999999994" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(900.6499999999999 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(936.5 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <rect x="953.4" y="142.75" width="36.10000000000002" height="35.099999999999994" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(972.95 169.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="724.55" y="177.85" width="36.200000000000045" height="36.0" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(743.5500000000001 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(780.175 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="797.1999999999999" y="177.85" width="36.10000000000002" height="36.0" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(816.45 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(859.1499999999999 202.7) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <rect x="881.0999999999999" y="177.85" width="36.10000000000002" height="36.0" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(900.6499999999999 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(936.5 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="953.4" y="177.85" width="36.10000000000002" height="36.0" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(972.95 205.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <line x1="724.55" y1="70" x2="724.55" y2="213.85" stroke-width="2.77" />
+      <line x1="760.75" y1="70" x2="760.75" y2="213.85" stroke-width="3.1" />
+      <line x1="797.1999999999999" y1="70" x2="797.1999999999999" y2="213.85" stroke-width="3.06" />
+      <line x1="833.3" y1="70" x2="833.3" y2="213.85" stroke-width="2.91" />
+      <line x1="881.0999999999999" y1="70" x2="881.0999999999999" y2="213.85" stroke-width="2.93" />
+      <line x1="917.1999999999999" y1="70" x2="917.1999999999999" y2="213.85" stroke-width="2.95" />
+      <line x1="953.4" y1="70" x2="953.4" y2="213.85" stroke-width="2.94" />
+      <line x1="989.5" y1="70" x2="989.5" y2="213.85" stroke-width="2.77" />
+      <line x1="724.55" y1="70" x2="989.5" y2="70" stroke-width="2.77" />
+      <line x1="724.55" y1="106.2" x2="989.5" y2="106.2" stroke-width="3.05" />
+      <line x1="724.55" y1="142.75" x2="989.5" y2="142.75" stroke-width="3.05" />
+      <line x1="724.55" y1="177.85" x2="989.5" y2="177.85" stroke-width="3.05" />
+      <line x1="724.55" y1="213.85" x2="989.5" y2="213.85" stroke-width="2.77" />
+    </g>
+    <g id="mask-matrix">
+      <text transform="translate(58.14000000000001 414.88) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(94.46500000000002 414.88) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="112.49000000000001" y="387.43" width="36.099999999999994" height="36.19999999999999" fill="#d6e2be" stroke="none" />
+      <text transform="translate(131.04000000000002 414.88) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(173.64000000000001 405.88) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <text transform="translate(214.94 414.88) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(251.09 414.88) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(287.64 414.88) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(58.14000000000001 451.08) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(94.46500000000002 451.08) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(131.04000000000002 451.08) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(173.64000000000001 442.08) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <text transform="translate(214.94 451.08) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(251.09 451.08) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="268.69" y="423.63" width="36.099999999999966" height="36.55000000000001" fill="#d6e2be" stroke="none" />
+      <text transform="translate(287.64 451.08) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(58.14000000000001 487.93) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(94.46500000000002 487.93) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="112.49000000000001" y="460.18" width="36.099999999999994" height="35.099999999999966" fill="#d6e2be" stroke="none" />
+      <text transform="translate(131.04000000000002 487.93) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(173.64000000000001 478.93) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <text transform="translate(214.94 487.93) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(251.09 487.93) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(287.64 487.93) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="39.84" y="495.28" width="36.2" height="36.0" fill="#d6e2be" stroke="none" />
+      <text transform="translate(58.14000000000001 523.03) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(94.46500000000002 523.03) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(131.04000000000002 523.03) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(173.64000000000001 520.73) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <rect x="196.39000000000001" y="495.28" width="36.099999999999994" height="36.0" fill="#d6e2be" stroke="none" />
+      <text transform="translate(214.94 523.03) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(251.09 523.03) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(287.64 523.03) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <line x1="39.84" y1="387.43" x2="39.84" y2="531.28" stroke-width="2.77" />
+      <line x1="76.04" y1="387.43" x2="76.04" y2="531.28" stroke-width="3.1" />
+      <line x1="112.49000000000001" y1="387.43" x2="112.49000000000001" y2="531.28" stroke-width="3.06" />
+      <line x1="148.59" y1="387.43" x2="148.59" y2="531.28" stroke-width="2.91" />
+      <line x1="196.39000000000001" y1="387.43" x2="196.39000000000001" y2="531.28" stroke-width="2.93" />
+      <line x1="232.49" y1="387.43" x2="232.49" y2="531.28" stroke-width="2.95" />
+      <line x1="268.69" y1="387.43" x2="268.69" y2="531.28" stroke-width="2.94" />
+      <line x1="304.78999999999996" y1="387.43" x2="304.78999999999996" y2="531.28" stroke-width="2.77" />
+      <line x1="39.84" y1="387.43" x2="304.78999999999996" y2="387.43" stroke-width="2.77" />
+      <line x1="39.84" y1="423.63" x2="304.78999999999996" y2="423.63" stroke-width="3.05" />
+      <line x1="39.84" y1="460.18" x2="304.78999999999996" y2="460.18" stroke-width="3.05" />
+      <line x1="39.84" y1="495.28" x2="304.78999999999996" y2="495.28" stroke-width="3.05" />
+      <line x1="39.84" y1="531.28" x2="304.78999999999996" y2="531.28" stroke-width="2.77" />
+    </g>
+    <g id="status-matrix">
+      <rect x="376.5" y="432.68" width="36.19999999999999" height="36.19999999999999" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(395.1 459.83) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(431.42499999999995 459.83) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="449.15" y="432.68" width="36.10000000000002" height="36.19999999999999" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(468.09999999999997 459.83) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(510.59999999999997 452.43) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <rect x="533.05" y="432.68" width="36.10000000000002" height="36.19999999999999" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(552.0 459.83) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(588.1500000000001 459.83) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="605.35" y="432.68" width="36.10000000000002" height="36.19999999999999" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(624.6000000000001 459.83) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <line x1="376.5" y1="432.68" x2="376.5" y2="468.88" stroke-width="2.77" />
+      <line x1="412.7" y1="432.68" x2="412.7" y2="468.88" stroke-width="3.1" />
+      <line x1="449.15" y1="432.68" x2="449.15" y2="468.88" stroke-width="3.06" />
+      <line x1="485.25" y1="432.68" x2="485.25" y2="468.88" stroke-width="2.91" />
+      <line x1="533.05" y1="432.68" x2="533.05" y2="468.88" stroke-width="2.93" />
+      <line x1="569.15" y1="432.68" x2="569.15" y2="468.88" stroke-width="2.95" />
+      <line x1="605.35" y1="432.68" x2="605.35" y2="468.88" stroke-width="2.94" />
+      <line x1="641.45" y1="432.68" x2="641.45" y2="468.88" stroke-width="2.77" />
+      <line x1="376.5" y1="432.68" x2="641.45" y2="432.68" stroke-width="2.77" />
+      <line x1="376.5" y1="468.88" x2="641.45" y2="468.88" stroke-width="2.77" />
+    </g>
+    <g id="output-matrix">
+      <rect x="719.42" y="386.93" width="36.200000000000045" height="36.19999999999999" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(738.57 414.08) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(775.0450000000001 414.08) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="792.0699999999999" y="386.93" width="36.10000000000002" height="36.19999999999999" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(811.6199999999999 414.08) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(854.2199999999999 405.08) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <text transform="translate(895.52 414.08) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(931.67 414.08) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(967.52 414.08) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(738.57 450.88) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(775.0450000000001 450.88) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(811.6199999999999 450.88) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(854.2199999999999 441.88) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <text transform="translate(895.52 450.88) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(931.67 450.88) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="948.27" y="423.13" width="36.09999999999991" height="36.55000000000001" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(967.52 450.88) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(738.57 486.83) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(775.0450000000001 486.83) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="792.0699999999999" y="459.68" width="36.10000000000002" height="35.099999999999966" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(811.6199999999999 486.83) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(854.2199999999999 478.72999999999996) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <rect x="875.97" y="459.68" width="36.09999999999991" height="35.099999999999966" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(895.52 487.72999999999996) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(931.67 487.72999999999996) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(967.52 487.72999999999996) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="719.42" y="494.78" width="36.200000000000045" height="36.0" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(738.57 521.93) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(775.0450000000001 521.93) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(811.6199999999999 521.93) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <text transform="translate(854.2199999999999 519.63) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="27" font-style="normal" font-weight="normal" fill="#000000" stroke="none">...</text>
+      <rect x="875.97" y="494.78" width="36.09999999999991" height="36.0" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(895.52 521.93) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <text transform="translate(931.67 521.93) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">0</text>
+      <rect x="948.27" y="494.78" width="36.09999999999991" height="36.0" fill="#ddd5e4" stroke="none" />
+      <text transform="translate(967.52 521.93) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" font-style="normal" font-weight="normal" fill="#000000" stroke="none">1</text>
+      <line x1="719.42" y1="386.93" x2="719.42" y2="530.78" stroke-width="2.77" />
+      <line x1="755.62" y1="386.93" x2="755.62" y2="530.78" stroke-width="3.1" />
+      <line x1="792.0699999999999" y1="386.93" x2="792.0699999999999" y2="530.78" stroke-width="3.06" />
+      <line x1="828.17" y1="386.93" x2="828.17" y2="530.78" stroke-width="2.91" />
+      <line x1="875.97" y1="386.93" x2="875.97" y2="530.78" stroke-width="2.93" />
+      <line x1="912.0699999999999" y1="386.93" x2="912.0699999999999" y2="530.78" stroke-width="2.95" />
+      <line x1="948.27" y1="386.93" x2="948.27" y2="530.78" stroke-width="2.94" />
+      <line x1="984.3699999999999" y1="386.93" x2="984.3699999999999" y2="530.78" stroke-width="2.77" />
+      <line x1="719.42" y1="386.93" x2="984.3699999999999" y2="386.93" stroke-width="2.77" />
+      <line x1="719.42" y1="423.13" x2="984.3699999999999" y2="423.13" stroke-width="3.05" />
+      <line x1="719.42" y1="459.68" x2="984.3699999999999" y2="459.68" stroke-width="3.05" />
+      <line x1="719.42" y1="494.78" x2="984.3699999999999" y2="494.78" stroke-width="3.05" />
+      <line x1="719.42" y1="530.78" x2="984.3699999999999" y2="530.78" stroke-width="2.77" />
+    </g>
+    <g id="k-channel-span">
+      <line x1="39.84" y1="70" x2="39.84" y2="45.85" />
+      <polyline points="85.84,45.85 49.89,45.85" stroke="#000000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(39.84 45.85) rotate(180.0) scale(0.67)" stroke="none" fill="#000000" />
+      <line x1="304.78999999999996" y1="70" x2="304.78999999999996" y2="45.85" />
+      <polyline points="258.78999999999996,45.85 294.73999999999995,45.85" stroke="#000000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(304.78999999999996 45.85) rotate(0.0) scale(0.67)" stroke="none" fill="#000000" />
+      <text transform="translate(171.615 51.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="22.2" font-style="normal" font-weight="normal" fill="#000000" stroke="none">All Input Channels</text>
+    </g>
+    <g id="v-channel-span">
+      <line x1="355.54" y1="70" x2="355.54" y2="45.85" />
+      <polyline points="401.54,45.85 365.59000000000003,45.85" stroke="#000000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(355.54 45.85) rotate(180.0) scale(0.67)" stroke="none" fill="#000000" />
+      <line x1="620.49" y1="70" x2="620.49" y2="45.85" />
+      <polyline points="574.49,45.85 610.44,45.85" stroke="#000000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(620.49 45.85) rotate(0.0) scale(0.67)" stroke="none" fill="#000000" />
+      <text transform="translate(486.315 51.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="22.2" font-style="normal" font-weight="normal" fill="#000000" stroke="none">All Input Channels</text>
+    </g>
+    <g id="q-channel-span">
+      <line x1="724.55" y1="70" x2="724.55" y2="45.85" />
+      <polyline points="770.55,45.85 734.5999999999999,45.85" stroke="#000000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(724.55 45.85) rotate(180.0) scale(0.67)" stroke="none" fill="#000000" />
+      <line x1="989.5" y1="70" x2="989.5" y2="45.85" />
+      <polyline points="943.5,45.85 979.45,45.85" stroke="#000000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(989.5 45.85) rotate(0.0) scale(0.67)" stroke="none" fill="#000000" />
+      <text transform="translate(861.025 51.0) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="22.2" font-style="normal" font-weight="normal" fill="#000000" stroke="none">All Input Channels</text>
+    </g>
+    <g id="logic-operators">
+      <rect x="173.26" y="276.63" width="315.7" height="48.67" fill="#d6e2be" stroke="#000000" />
+      <text transform="translate(331.91 310.03) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="29.4" font-style="italic" font-weight="normal" fill="#000000" stroke="none">Element-wise AND</text>
+      <rect x="729.74" y="287.1" width="249.9" height="48.65" fill="#ddd5e4" stroke="#000000" />
+      <text transform="translate(855.49 320.5) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="29.4" font-style="italic" font-weight="normal" fill="#000000" stroke="none">Row-wise AND</text>
+    </g>
+    <g id="logic-connections">
+      <polyline points="247.54,224.5 247.54,261.63" stroke="#000000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(247.54 276.63) rotate(90.0) scale(1)" stroke="none" fill="#000000" />
+      <polyline points="403.64,224.5 403.64,261.63" stroke="#000000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(403.64 276.63) rotate(90.0) scale(1)" stroke="none" fill="#000000" />
+      <polyline points="330.9,325.5 330.9,343.89 153.84,343.89 153.84,355.0" stroke="#000000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(153.84 370) rotate(90.0) scale(1)" stroke="none" fill="#000000" />
+      <polyline points="537.29,427.45 537.29,312.98 714.74,312.98" stroke="#000000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(729.74 312.98) rotate(0.0) scale(1)" stroke="none" fill="#000000" />
+      <polyline points="865,227.85 865.0,272.1" stroke="#000000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(865 287.1) rotate(90.0) scale(1)" stroke="none" fill="#000000" />
+      <polyline points="865,335.75 865.0,371.93" stroke="#000000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(865 386.93) rotate(90.0) scale(1)" stroke="none" fill="#000000" />
+    </g>
+    <g id="column-reduction">
+      <polyline points="67.48,370.45 67.48,532.3" stroke="#ff0000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(67.48 547.3) rotate(90.0) scale(1)" stroke="none" fill="#ff0000" />
+      <polyline points="101.94,370.45 101.94,532.3" stroke="#ff0000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(101.94 547.3) rotate(90.0) scale(1)" stroke="none" fill="#ff0000" />
+      <polyline points="139.7,370.45 139.7,532.3" stroke="#ff0000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(139.7 547.3) rotate(90.0) scale(1)" stroke="none" fill="#ff0000" />
+      <polyline points="223.2,370.45 223.2,532.3" stroke="#ff0000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(223.2 547.3) rotate(90.0) scale(1)" stroke="none" fill="#ff0000" />
+      <polyline points="257.9,370.45 257.9,532.3" stroke="#ff0000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(257.9 547.3) rotate(90.0) scale(1)" stroke="none" fill="#ff0000" />
+      <polyline points="299.5,370.45 299.5,532.3" stroke="#ff0000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(299.5 547.3) rotate(90.0) scale(1)" stroke="none" fill="#ff0000" />
+      <polyline points="240.8,563.75 403.55,563.75 403.55,491.7" stroke="#ff0000" fill="none" />
+      <path d="M0 0 L-18.8 -9.4 Q-13.5 0 -18.8 9.4 Z" transform="translate(403.55 476.7) rotate(-90.0) scale(1)" stroke="none" fill="#ff0000" />
+      <text transform="translate(332.4 464.8) rotate(-90)" text-anchor="middle" font-family="Nimbus Roman" font-size="29.4" font-style="italic" font-weight="normal" fill="#ff0000" stroke="none">Column-wise</text>
+      <text transform="translate(362 463.9) rotate(-90)" text-anchor="middle" font-family="Nimbus Roman" font-size="30.2" font-style="italic" font-weight="normal" fill="#ff0000" stroke="none">OR</text>
+    </g>
+    <g id="signal-labels">
+      <text transform="translate(162.3 248.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="29.4" font-style="italic" font-weight="normal" fill="#000000" stroke="none">K Spikes</text>
+      <text transform="translate(501.7 248.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="29.4" font-style="italic" font-weight="normal" fill="#000000" stroke="none">V Spikes</text>
+      <text transform="translate(808.7 248.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="29.4" font-style="italic" font-weight="normal" fill="#000000" stroke="none">Q Spikes</text>
+      <text transform="translate(509.5 509.8) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="29.4" font-style="italic" font-weight="normal" fill="#000000" stroke="none">KV Status</text>
+      <text transform="translate(173.1 577.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="29.4" font-style="italic" font-weight="normal" fill="#000000" stroke="none">KV Mask</text>
+      <text transform="translate(173.5 602.3) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="29.4" font-style="italic" font-weight="normal" fill="#000000" stroke="none">(on-the-fly)</text>
+      <text transform="translate(852.8 567.1) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="29.4" font-style="italic" font-weight="normal" fill="#000000" stroke="none">Attention Spikes</text>
+    </g>
+    <g id="stage-titles">
+      <text transform="translate(562.5 564.8) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="29.6" font-style="normal" font-weight="bold" fill="#000000" stroke="none">First-stage KV</text>
+      <text transform="translate(563 599.9) rotate(0)" text-anchor="middle" font-family="Nimbus Roman" font-size="29.6" font-style="normal" font-weight="bold" fill="#000000" stroke="none">Computation</text>
+      <text transform="translate(1013.3 335.7) rotate(-90)" text-anchor="middle" font-family="Nimbus Roman" font-size="29.6" font-style="normal" font-weight="bold" fill="#000000" stroke="none">Second-stage Attention</text>
+      <text transform="translate(1049 336) rotate(-90)" text-anchor="middle" font-family="Nimbus Roman" font-size="29.6" font-style="normal" font-weight="bold" fill="#000000" stroke="none">Computation</text>
+    </g>
+  </g>
+</svg>

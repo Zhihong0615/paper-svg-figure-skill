@@ -1,0 +1,203 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="DejaVu Sans" xmlns="http://www.w3.org/2000/svg" width="1030" height="459" viewBox="0 0 1030 459">
+  <rect x="0" y="0" width="1030" height="459" fill="#FFFFFF" />
+  <defs>
+    <clipPath id="plot-area">
+      <rect x="63.5000" y="47.5000" width="945.3000" height="354.5000" fill="#FFFFFF" />
+    </clipPath>
+  </defs>
+  <g id="model-comparisons" clip-path="url(#plot-area)">
+    <g id="model-llama-2-7b">
+      <g id="gpu-1">
+        <rect x="106.2580" y="291.6964" width="22.0460" height="110.1536" fill="#93C5FD" stroke="#3B82F6" stroke-width="1.2800" />
+      </g>
+      <g id="cpu-1">
+        <rect x="128.3040" y="386.3060" width="22.0460" height="15.5440" fill="#FCA5A5" stroke="#EF4444" stroke-width="1.2800" />
+      </g>
+      <g id="nospec-1">
+        <rect x="150.3500" y="345.9844" width="22.0460" height="55.8656" fill="#86EFAC" stroke="#22C55E" stroke-width="1.2800" />
+      </g>
+      <g id="spec-1">
+        <rect x="172.3960" y="161.4052" width="22.0460" height="240.4448" fill="#FBBF24" stroke="#F59E0B" stroke-width="1.2800" />
+        <text x="183.4190" y="153.1552" font-size="7.0500" text-anchor="middle" font-weight="bold" fill="#923F0E">2.2×</text>
+      </g>
+    </g>
+    <g id="model-llama-2-70b">
+      <g id="gpu-2">
+        <rect x="216.4880" y="379.2996" width="22.0460" height="22.5504" fill="#93C5FD" stroke="#3B82F6" stroke-width="1.2800" />
+      </g>
+      <g id="cpu-2">
+        <rect x="238.5340" y="396.6068" width="22.0460" height="5.2432" fill="#FCA5A5" stroke="#EF4444" stroke-width="1.2800" />
+      </g>
+      <g id="nospec-2">
+        <rect x="260.5800" y="385.8884" width="22.0460" height="15.9616" fill="#86EFAC" stroke="#22C55E" stroke-width="1.2800" />
+      </g>
+      <g id="spec-2">
+        <rect x="282.6260" y="329.7908" width="22.0460" height="72.0592" fill="#FBBF24" stroke="#F59E0B" stroke-width="1.2800" />
+        <text x="293.6490" y="321.5408" font-size="7.0500" text-anchor="middle" font-weight="bold" fill="#923F0E">3.2×</text>
+      </g>
+    </g>
+    <g id="model-qwen-7b">
+      <g id="gpu-3">
+        <rect x="326.7180" y="283.4836" width="22.0460" height="118.3664" fill="#93C5FD" stroke="#3B82F6" stroke-width="1.2800" />
+      </g>
+      <g id="cpu-3">
+        <rect x="348.7640" y="385.6100" width="22.0460" height="16.2400" fill="#FCA5A5" stroke="#EF4444" stroke-width="1.2800" />
+      </g>
+      <g id="nospec-3">
+        <rect x="370.8100" y="343.6180" width="22.0460" height="58.2320" fill="#86EFAC" stroke="#22C55E" stroke-width="1.2800" />
+      </g>
+      <g id="spec-3">
+        <rect x="392.8560" y="147.1140" width="22.0460" height="254.7360" fill="#FBBF24" stroke="#F59E0B" stroke-width="1.2800" />
+        <text x="403.8790" y="138.8640" font-size="7.0500" text-anchor="middle" font-weight="bold" fill="#923F0E">2.2×</text>
+      </g>
+    </g>
+    <g id="model-qwen-72b">
+      <g id="gpu-4">
+        <rect x="436.9480" y="381.4804" width="22.0460" height="20.3696" fill="#93C5FD" stroke="#3B82F6" stroke-width="1.2800" />
+      </g>
+      <g id="cpu-4">
+        <rect x="458.9940" y="397.3956" width="22.0460" height="4.4544" fill="#FCA5A5" stroke="#EF4444" stroke-width="1.2800" />
+      </g>
+      <g id="nospec-4">
+        <rect x="481.0400" y="388.5796" width="22.0460" height="13.2704" fill="#86EFAC" stroke="#22C55E" stroke-width="1.2800" />
+      </g>
+      <g id="spec-4">
+        <rect x="503.0860" y="336.9828" width="22.0460" height="64.8672" fill="#FBBF24" stroke="#F59E0B" stroke-width="1.2800" />
+        <text x="514.1090" y="328.7328" font-size="7.0500" text-anchor="middle" font-weight="bold" fill="#923F0E">3.2×</text>
+      </g>
+    </g>
+    <g id="model-mistral-7b">
+      <g id="gpu-5">
+        <rect x="547.1780" y="278.2868" width="22.0460" height="123.5632" fill="#93C5FD" stroke="#3B82F6" stroke-width="1.2800" />
+      </g>
+      <g id="cpu-5">
+        <rect x="569.2240" y="384.2180" width="22.0460" height="17.6320" fill="#FCA5A5" stroke="#EF4444" stroke-width="1.2800" />
+      </g>
+      <g id="nospec-5">
+        <rect x="591.2700" y="335.9156" width="22.0460" height="65.9344" fill="#86EFAC" stroke="#22C55E" stroke-width="1.2800" />
+      </g>
+      <g id="spec-5">
+        <rect x="613.3160" y="130.6884" width="22.0460" height="271.1616" fill="#FBBF24" stroke="#F59E0B" stroke-width="1.2800" />
+        <text x="624.3390" y="122.4384" font-size="7.0500" text-anchor="middle" font-weight="bold" fill="#923F0E">2.2×</text>
+      </g>
+    </g>
+    <g id="model-mixtral-8x7b">
+      <g id="gpu-6">
+        <rect x="657.4080" y="367.9780" width="22.0460" height="33.8720" fill="#93C5FD" stroke="#3B82F6" stroke-width="1.2800" />
+      </g>
+      <g id="cpu-6">
+        <rect x="679.4540" y="396.0964" width="22.0460" height="5.7536" fill="#FCA5A5" stroke="#EF4444" stroke-width="1.2800" />
+      </g>
+      <g id="nospec-6">
+        <rect x="701.5000" y="379.2996" width="22.0460" height="22.5504" fill="#86EFAC" stroke="#22C55E" stroke-width="1.2800" />
+      </g>
+      <g id="spec-6">
+        <rect x="723.5460" y="303.0180" width="22.0460" height="98.8320" fill="#FBBF24" stroke="#F59E0B" stroke-width="1.2800" />
+        <text x="734.5690" y="294.7680" font-size="7.0500" text-anchor="middle" font-weight="bold" fill="#923F0E">2.9×</text>
+      </g>
+    </g>
+    <g id="model-gemma-7b">
+      <g id="gpu-7">
+        <rect x="767.6380" y="251.2820" width="22.0460" height="150.5680" fill="#93C5FD" stroke="#3B82F6" stroke-width="1.2800" />
+      </g>
+      <g id="cpu-7">
+        <rect x="789.6840" y="383.6148" width="22.0460" height="18.2352" fill="#FCA5A5" stroke="#EF4444" stroke-width="1.2800" />
+      </g>
+      <g id="nospec-7">
+        <rect x="811.7300" y="330.5796" width="22.0460" height="71.2704" fill="#86EFAC" stroke="#22C55E" stroke-width="1.2800" />
+      </g>
+      <g id="spec-7">
+        <rect x="833.7760" y="93.6148" width="22.0460" height="308.2352" fill="#FBBF24" stroke="#F59E0B" stroke-width="1.2800" />
+        <text x="844.7990" y="85.3648" font-size="7.0500" text-anchor="middle" font-weight="bold" fill="#923F0E">2.0×</text>
+      </g>
+    </g>
+    <g id="model-llama-3-8b">
+      <g id="gpu-8">
+        <rect x="877.8680" y="293.5988" width="22.0460" height="108.2512" fill="#93C5FD" stroke="#3B82F6" stroke-width="1.2800" />
+      </g>
+      <g id="cpu-8">
+        <rect x="899.9140" y="386.2132" width="22.0460" height="15.6368" fill="#FCA5A5" stroke="#EF4444" stroke-width="1.2800" />
+      </g>
+      <g id="nospec-8">
+        <rect x="921.9600" y="346.4948" width="22.0460" height="55.3552" fill="#86EFAC" stroke="#22C55E" stroke-width="1.2800" />
+      </g>
+      <g id="spec-8">
+        <rect x="944.0060" y="140.6180" width="22.0460" height="261.2320" fill="#FBBF24" stroke="#F59E0B" stroke-width="1.2800" />
+        <text x="955.0290" y="132.3680" font-size="7.0500" text-anchor="middle" font-weight="bold" fill="#923F0E">2.4×</text>
+      </g>
+    </g>
+  </g>
+  <g id="model-labels">
+    <line x1="150.3500" x2="150.3500" y1="401.8500" y2="404.8500" stroke="#000000" stroke-width="0.7000" />
+    <text x="150.3500" y="415.0000" font-size="8.7500" text-anchor="middle">LLaMA-2</text>
+    <text x="150.3500" y="424.2000" font-size="8.7500" text-anchor="middle">7B</text>
+    <line x1="260.5800" x2="260.5800" y1="401.8500" y2="404.8500" stroke="#000000" stroke-width="0.7000" />
+    <text x="260.5800" y="415.0000" font-size="8.7500" text-anchor="middle">LLaMA-2</text>
+    <text x="260.5800" y="424.2000" font-size="8.7500" text-anchor="middle">70B</text>
+    <line x1="370.8100" x2="370.8100" y1="401.8500" y2="404.8500" stroke="#000000" stroke-width="0.7000" />
+    <text x="370.8100" y="415.0000" font-size="8.7500" text-anchor="middle">Qwen</text>
+    <text x="370.8100" y="424.2000" font-size="8.7500" text-anchor="middle">7B</text>
+    <line x1="481.0400" x2="481.0400" y1="401.8500" y2="404.8500" stroke="#000000" stroke-width="0.7000" />
+    <text x="481.0400" y="415.0000" font-size="8.7500" text-anchor="middle">Qwen</text>
+    <text x="481.0400" y="424.2000" font-size="8.7500" text-anchor="middle">72B</text>
+    <line x1="591.2700" x2="591.2700" y1="401.8500" y2="404.8500" stroke="#000000" stroke-width="0.7000" />
+    <text x="591.2700" y="415.0000" font-size="8.7500" text-anchor="middle">Mistral</text>
+    <text x="591.2700" y="424.2000" font-size="8.7500" text-anchor="middle">7B</text>
+    <line x1="701.5000" x2="701.5000" y1="401.8500" y2="404.8500" stroke="#000000" stroke-width="0.7000" />
+    <text x="701.5000" y="415.0000" font-size="8.7500" text-anchor="middle">Mixtral</text>
+    <text x="701.5000" y="424.2000" font-size="8.7500" text-anchor="middle">8x7B</text>
+    <line x1="811.7300" x2="811.7300" y1="401.8500" y2="404.8500" stroke="#000000" stroke-width="0.7000" />
+    <text x="811.7300" y="415.0000" font-size="8.7500" text-anchor="middle">Gemma</text>
+    <text x="811.7300" y="424.2000" font-size="8.7500" text-anchor="middle">7B</text>
+    <line x1="921.9600" x2="921.9600" y1="401.8500" y2="404.8500" stroke="#000000" stroke-width="0.7000" />
+    <text x="921.9600" y="415.0000" font-size="8.7500" text-anchor="middle">LLaMA-3</text>
+    <text x="921.9600" y="424.2000" font-size="8.7500" text-anchor="middle">8B</text>
+  </g>
+  <g id="horizontal-grid">
+    <line x1="63.5000" x2="1008.8000" y1="355.4500" y2="355.4500" stroke="#CCCCCC" stroke-width="0.6100" stroke-opacity="0.4900" stroke-dasharray="2.58 1.127" />
+    <line x1="63.5000" x2="1008.8000" y1="309.0500" y2="309.0500" stroke="#CCCCCC" stroke-width="0.6100" stroke-opacity="0.4900" stroke-dasharray="2.58 1.127" />
+    <line x1="63.5000" x2="1008.8000" y1="262.6500" y2="262.6500" stroke="#CCCCCC" stroke-width="0.6100" stroke-opacity="0.4900" stroke-dasharray="2.58 1.127" />
+    <line x1="63.5000" x2="1008.8000" y1="216.2500" y2="216.2500" stroke="#CCCCCC" stroke-width="0.6100" stroke-opacity="0.4900" stroke-dasharray="2.58 1.127" />
+    <line x1="63.5000" x2="1008.8000" y1="169.8500" y2="169.8500" stroke="#CCCCCC" stroke-width="0.6100" stroke-opacity="0.4900" stroke-dasharray="2.58 1.127" />
+    <line x1="63.5000" x2="1008.8000" y1="123.4500" y2="123.4500" stroke="#CCCCCC" stroke-width="0.6100" stroke-opacity="0.4900" stroke-dasharray="2.58 1.127" />
+    <line x1="63.5000" x2="1008.8000" y1="77.0500" y2="77.0500" stroke="#CCCCCC" stroke-width="0.6100" stroke-opacity="0.4900" stroke-dasharray="2.58 1.127" />
+  </g>
+  <g id="axes">
+    <rect x="63.5000" y="47.5000" width="945.3000" height="354.3500" fill="none" stroke="#000000" stroke-width="0.7300" />
+    <line x1="60.4000" x2="63.5000" y1="401.8500" y2="401.8500" stroke="#000000" stroke-width="0.7200" />
+    <text x="57.0000" y="404.8500" font-size="8.7500" text-anchor="end">0</text>
+    <line x1="60.4000" x2="63.5000" y1="355.4500" y2="355.4500" stroke="#000000" stroke-width="0.7200" />
+    <text x="57.0000" y="358.4500" font-size="8.7500" text-anchor="end">1000</text>
+    <line x1="60.4000" x2="63.5000" y1="309.0500" y2="309.0500" stroke="#000000" stroke-width="0.7200" />
+    <text x="57.0000" y="312.0500" font-size="8.7500" text-anchor="end">2000</text>
+    <line x1="60.4000" x2="63.5000" y1="262.6500" y2="262.6500" stroke="#000000" stroke-width="0.7200" />
+    <text x="57.0000" y="265.6500" font-size="8.7500" text-anchor="end">3000</text>
+    <line x1="60.4000" x2="63.5000" y1="216.2500" y2="216.2500" stroke="#000000" stroke-width="0.7200" />
+    <text x="57.0000" y="219.2500" font-size="8.7500" text-anchor="end">4000</text>
+    <line x1="60.4000" x2="63.5000" y1="169.8500" y2="169.8500" stroke="#000000" stroke-width="0.7200" />
+    <text x="57.0000" y="172.8500" font-size="8.7500" text-anchor="end">5000</text>
+    <line x1="60.4000" x2="63.5000" y1="123.4500" y2="123.4500" stroke="#000000" stroke-width="0.7200" />
+    <text x="57.0000" y="126.4500" font-size="8.7500" text-anchor="end">6000</text>
+    <line x1="60.4000" x2="63.5000" y1="77.0500" y2="77.0500" stroke="#000000" stroke-width="0.7200" />
+    <text x="57.0000" y="80.0500" font-size="8.7500" text-anchor="end">7000</text>
+    <text x="536.1500" y="438.1000" font-size="11.4000" text-anchor="middle" font-weight="bold">Model</text>
+    <text x="0" y="0" font-size="11.4000" text-anchor="middle" font-weight="bold" transform="translate(29.1 224.675) rotate(-90)">Throughput (tokens/s)</text>
+  </g>
+  <g id="title-and-summary">
+    <text x="535.6700" y="30.1200" font-size="13.1300" text-anchor="middle" font-weight="bold">Throughput Comparison Across Different LLM Models (Chatbot Workload)</text>
+    <rect x="394.4500" y="55.5000" width="283.4000" height="13.9000" fill="#F6E4C2" rx="2" stroke="#878787" stroke-width="0.8000" />
+    <text x="536.1500" y="65.0000" font-size="8.7500" text-anchor="middle">Average Speedup: 2.4× over GPU-Only | 4.3× over CPU Offload</text>
+  </g>
+  <g id="legend">
+    <rect x="911.2000" y="52.3000" width="93.1000" height="59.2000" fill="#FFFFFF" rx="1.7000" stroke="#878787" stroke-width="0.6200" />
+    <rect x="915.0000" y="56.4000" width="19.1000" height="6.8000" fill="#93C5FD" stroke="#3B82F6" stroke-width="1.2800" />
+    <text x="941.7000" y="62.9500" font-size="9.7000" text-anchor="start">GPU-Only</text>
+    <rect x="915.0000" y="70.6400" width="19.1000" height="6.8000" fill="#FCA5A5" stroke="#EF4444" stroke-width="1.2800" />
+    <text x="941.7000" y="77.1900" font-size="9.7000" text-anchor="start">CPU Offload</text>
+    <rect x="915.0000" y="84.8800" width="19.1000" height="6.8000" fill="#86EFAC" stroke="#22C55E" stroke-width="1.2800" />
+    <text x="941.7000" y="91.4300" font-size="9.7000" text-anchor="start">CXL-NoSpec</text>
+    <rect x="915.0000" y="99.1200" width="19.1000" height="6.8000" fill="#FBBF24" stroke="#F59E0B" stroke-width="1.2800" />
+    <text x="941.7000" y="105.6700" font-size="9.7000" text-anchor="start">CXL-SpecKV</text>
+  </g>
+</svg>

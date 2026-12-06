@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1017" height="633" viewBox="0 0 1017 633">
+  <title>Token Prediction Accuracy vs. Prediction Horizon</title>
+  <rect width="1017" height="633" fill="#ffffff" />
+  <g id="grid">
+    <line x1="135.0627" x2="135.0627" y1="49.6500" y2="557.7800" stroke="#e7e7e7" stroke-width="1.4100" />
+    <line x1="340.0764" x2="340.0764" y1="49.6500" y2="557.7800" stroke="#e7e7e7" stroke-width="1.4100" />
+    <line x1="545.0900" x2="545.0900" y1="49.6500" y2="557.7800" stroke="#e7e7e7" stroke-width="1.4100" />
+    <line x1="750.1036" x2="750.1036" y1="49.6500" y2="557.7800" stroke="#e7e7e7" stroke-width="1.4100" />
+    <line x1="955.1173" x2="955.1173" y1="49.6500" y2="557.7800" stroke="#e7e7e7" stroke-width="1.4100" />
+    <line x1="94.0600" x2="996.1200" y1="557.7800" y2="557.7800" stroke="#e7e7e7" stroke-width="1.4100" />
+    <line x1="94.0600" x2="996.1200" y1="456.1540" y2="456.1540" stroke="#e7e7e7" stroke-width="1.4100" />
+    <line x1="94.0600" x2="996.1200" y1="354.5280" y2="354.5280" stroke="#e7e7e7" stroke-width="1.4100" />
+    <line x1="94.0600" x2="996.1200" y1="252.9020" y2="252.9020" stroke="#e7e7e7" stroke-width="1.4100" />
+    <line x1="94.0600" x2="996.1200" y1="151.2760" y2="151.2760" stroke="#e7e7e7" stroke-width="1.4100" />
+    <line x1="94.0600" x2="996.1200" y1="49.6500" y2="49.6500" stroke="#e7e7e7" stroke-width="1.4100" />
+  </g>
+  <g id="axes">
+    <line x1="135.0627" x2="135.0627" y1="557.7800" y2="563.9300" stroke="#000000" stroke-width="1.4100" />
+    <text x="135.0627" y="584.0300" font-family="DejaVu Sans" font-size="17.6000" font-weight="normal" text-anchor="middle">1</text>
+    <line x1="340.0764" x2="340.0764" y1="557.7800" y2="563.9300" stroke="#000000" stroke-width="1.4100" />
+    <text x="340.0764" y="584.0300" font-family="DejaVu Sans" font-size="17.6000" font-weight="normal" text-anchor="middle">2</text>
+    <line x1="545.0900" x2="545.0900" y1="557.7800" y2="563.9300" stroke="#000000" stroke-width="1.4100" />
+    <text x="545.0900" y="584.0300" font-family="DejaVu Sans" font-size="17.6000" font-weight="normal" text-anchor="middle">4</text>
+    <line x1="750.1036" x2="750.1036" y1="557.7800" y2="563.9300" stroke="#000000" stroke-width="1.4100" />
+    <text x="750.1036" y="584.0300" font-family="DejaVu Sans" font-size="17.6000" font-weight="normal" text-anchor="middle">8</text>
+    <line x1="955.1173" x2="955.1173" y1="557.7800" y2="563.9300" stroke="#000000" stroke-width="1.4100" />
+    <text x="955.1173" y="584.0300" font-family="DejaVu Sans" font-size="17.6000" font-weight="normal" text-anchor="middle">16</text>
+    <line x1="87.9100" x2="94.0600" y1="557.7800" y2="557.7800" stroke="#000000" stroke-width="1.4100" />
+    <text x="81.7100" y="564.5100" font-family="DejaVu Sans" font-size="17.6000" font-weight="normal" text-anchor="end">75</text>
+    <line x1="87.9100" x2="94.0600" y1="456.1540" y2="456.1540" stroke="#000000" stroke-width="1.4100" />
+    <text x="81.7100" y="462.8840" font-family="DejaVu Sans" font-size="17.6000" font-weight="normal" text-anchor="end">80</text>
+    <line x1="87.9100" x2="94.0600" y1="354.5280" y2="354.5280" stroke="#000000" stroke-width="1.4100" />
+    <text x="81.7100" y="361.2580" font-family="DejaVu Sans" font-size="17.6000" font-weight="normal" text-anchor="end">85</text>
+    <line x1="87.9100" x2="94.0600" y1="252.9020" y2="252.9020" stroke="#000000" stroke-width="1.4100" />
+    <text x="81.7100" y="259.6320" font-family="DejaVu Sans" font-size="17.6000" font-weight="normal" text-anchor="end">90</text>
+    <line x1="87.9100" x2="94.0600" y1="151.2760" y2="151.2760" stroke="#000000" stroke-width="1.4100" />
+    <text x="81.7100" y="158.0060" font-family="DejaVu Sans" font-size="17.6000" font-weight="normal" text-anchor="end">95</text>
+    <line x1="87.9100" x2="94.0600" y1="49.6500" y2="49.6500" stroke="#000000" stroke-width="1.4100" />
+    <text x="81.7100" y="56.3800" font-family="DejaVu Sans" font-size="17.6000" font-weight="normal" text-anchor="end">100</text>
+    <rect x="94.0600" y="49.6500" width="902.0600" height="508.1300" fill="none" stroke="#000000" stroke-width="1.4200" />
+  </g>
+  <g id="titles">
+    <text x="545.0900" y="39" font-family="DejaVu Sans" font-size="24.6400" font-weight="bold" text-anchor="middle">Token Prediction Accuracy vs. Prediction Horizon</text>
+    <text x="545.0900" y="610.0500" font-family="DejaVu Sans" font-size="21.1200" font-weight="bold" text-anchor="middle">Prediction Horizon (k)</text>
+    <text x="0" y="0" font-family="DejaVu Sans" font-size="21.1200" font-weight="bold" text-anchor="middle" transform="translate(37 303.715) rotate(-90)">Top-k Accuracy (%)</text>
+  </g>
+  <g id="workloads">
+    <g id="chatbot">
+      <polyline points="135.063,80.341 340.076,123.329 545.090,116.012 750.104,244.670 955.117,367.841" fill="none" stroke="#1f77b4" stroke-width="3.5200" stroke-linejoin="round" />
+      <circle cx="135.0627" cy="80.3411" r="7.9200" fill="#1f77b4" />
+      <circle cx="340.0764" cy="123.3288" r="7.9200" fill="#1f77b4" />
+      <circle cx="545.0900" cy="116.0118" r="7.9200" fill="#1f77b4" />
+      <circle cx="750.1036" cy="244.6703" r="7.9200" fill="#1f77b4" />
+      <circle cx="955.1173" cy="367.8410" r="7.9200" fill="#1f77b4" />
+    </g>
+    <g id="summarization">
+      <polyline points="135.063,129.122 340.076,144.365 545.090,141.723 750.104,238.674 955.117,398.634" fill="none" stroke="#ff7f0e" stroke-width="3.5200" stroke-linejoin="round" />
+      <rect x="127.1427" y="121.2015" width="15.8400" height="15.8400" fill="#ff7f0e" />
+      <rect x="332.1564" y="136.4454" width="15.8400" height="15.8400" fill="#ff7f0e" />
+      <rect x="537.1700" y="133.8032" width="15.8400" height="15.8400" fill="#ff7f0e" />
+      <rect x="742.1836" y="230.7544" width="15.8400" height="15.8400" fill="#ff7f0e" />
+      <rect x="947.1973" y="390.7137" width="15.8400" height="15.8400" fill="#ff7f0e" />
+    </g>
+    <g id="code-generation">
+      <polyline points="135.063,129.122 340.076,161.134 545.090,209.914 750.104,308.390 955.117,498.024" fill="none" stroke="#2ca02c" stroke-width="3.5200" stroke-linejoin="round" />
+      <polygon points="135.063,120.251 143.458,137.200 126.668,137.200" fill="#2ca02c" />
+      <polygon points="340.076,152.263 348.472,169.212 331.681,169.212" fill="#2ca02c" />
+      <polygon points="545.090,201.044 553.485,217.993 536.695,217.993" fill="#2ca02c" />
+      <polygon points="750.104,299.519 758.499,316.468 741.708,316.468" fill="#2ca02c" />
+      <polygon points="955.117,489.154 963.512,506.102 946.722,506.102" fill="#2ca02c" />
+    </g>
+    <g id="qa">
+      <polyline points="135.063,71.398 340.076,107.272 545.090,162.455 750.104,211.540 955.117,357.780" fill="none" stroke="#d62728" stroke-width="3.5200" stroke-linejoin="round" />
+      <polygon points="135.063,59.597 142.032,71.398 135.063,83.199 128.093,71.398" fill="#d62728" />
+      <polygon points="340.076,95.471 347.046,107.272 340.076,119.073 333.107,107.272" fill="#d62728" />
+      <polygon points="545.090,150.654 552.060,162.455 545.090,174.256 538.120,162.455" fill="#d62728" />
+      <polygon points="750.104,199.739 757.073,211.540 750.104,223.341 743.134,211.540" fill="#d62728" />
+      <polygon points="955.117,345.979 962.087,357.780 955.117,369.581 948.148,357.780" fill="#d62728" />
+    </g>
+  </g>
+  <g id="legend">
+    <rect x="102.8500" y="440.4800" width="212.2700" height="108.5800" rx="3.5000" fill="#ffffff" fill-opacity="0.8000" stroke="#d5d6d5" stroke-width="1.4100" />
+    <line x1="108.2000" x2="146.9500" y1="454.6600" y2="454.6600" stroke="#1f77b4" stroke-width="3.5200" />
+    <circle cx="127.5700" cy="454.6600" r="7.9200" fill="#1f77b4" />
+    <text x="159.2000" y="460.7300" font-family="DejaVu Sans" font-size="17.6000" font-weight="normal" text-anchor="start">Chatbot</text>
+    <line x1="108.2000" x2="146.9500" y1="480.4300" y2="480.4300" stroke="#ff7f0e" stroke-width="3.5200" />
+    <rect x="119.6500" y="472.5100" width="15.8400" height="15.8400" fill="#ff7f0e" />
+    <text x="159.2000" y="486.5000" font-family="DejaVu Sans" font-size="17.6000" font-weight="normal" text-anchor="start">Summarization</text>
+    <line x1="108.2000" x2="146.9500" y1="506.2000" y2="506.2000" stroke="#2ca02c" stroke-width="3.5200" />
+    <polygon points="127.570,497.330 135.965,514.278 119.175,514.278" fill="#2ca02c" />
+    <text x="159.2000" y="512.2700" font-family="DejaVu Sans" font-size="17.6000" font-weight="normal" text-anchor="start">Code Generation</text>
+    <line x1="108.2000" x2="146.9500" y1="531.9700" y2="531.9700" stroke="#d62728" stroke-width="3.5200" />
+    <polygon points="127.570,520.169 134.540,531.970 127.570,543.771 120.600,531.970" fill="#d62728" />
+    <text x="159.2000" y="538.0400" font-family="DejaVu Sans" font-size="17.6000" font-weight="normal" text-anchor="start">QA</text>
+  </g>
+</svg>

@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1044" height="316" viewBox="0 0 1044 316">
+  <defs>
+    <marker id="arrow-tip" refX="7" refY="3" markerWidth="7" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L7 3 L0 6 L2.5 3 Z" fill="#000000" />
+    </marker>
+  </defs>
+  <rect width="1044" height="316" fill="#ffffff" />
+  <g id="planar-integration">
+    <g id="planar-package-balls">
+      <ellipse cx="58.0" cy="158.65" rx="17.8" ry="17.9" fill="#fff2cc" stroke="#000000" stroke-width="1.12" />
+      <ellipse cx="99.23" cy="158.65" rx="17.8" ry="17.9" fill="#fff2cc" stroke="#000000" stroke-width="1.12" />
+      <ellipse cx="140.46" cy="158.65" rx="17.8" ry="17.9" fill="#fff2cc" stroke="#000000" stroke-width="1.12" />
+      <ellipse cx="181.69" cy="158.65" rx="17.8" ry="17.9" fill="#fff2cc" stroke="#000000" stroke-width="1.12" />
+      <ellipse cx="222.92" cy="158.65" rx="17.8" ry="17.9" fill="#fff2cc" stroke="#000000" stroke-width="1.12" />
+      <ellipse cx="264.15" cy="158.65" rx="17.8" ry="17.9" fill="#fff2cc" stroke="#000000" stroke-width="1.12" />
+      <ellipse cx="305.38" cy="158.65" rx="17.8" ry="17.9" fill="#fff2cc" stroke="#000000" stroke-width="1.12" />
+      <ellipse cx="346.61" cy="158.65" rx="17.8" ry="17.9" fill="#fff2cc" stroke="#000000" stroke-width="1.12" />
+      <ellipse cx="387.84" cy="158.65" rx="17.8" ry="17.9" fill="#fff2cc" stroke="#000000" stroke-width="1.12" />
+      <ellipse cx="429.07" cy="158.65" rx="17.8" ry="17.9" fill="#fff2cc" stroke="#000000" stroke-width="1.12" />
+      <ellipse cx="470.3" cy="158.65" rx="17.8" ry="17.9" fill="#fff2cc" stroke="#000000" stroke-width="1.12" />
+    </g>
+    <g id="planar-c4-bumps">
+      <ellipse cx="55.2" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="77.75" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="100.3" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="122.85" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="145.4" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="167.95" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="190.5" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="213.05" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="235.6" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="258.15" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="280.7" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="303.25" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="325.8" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="348.35" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="370.9" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="393.45" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="416.0" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="438.55" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+      <ellipse cx="461.1" cy="110.7" rx="7.55" ry="7.6" fill="#fff2cc" stroke="#000000" stroke-width="1.1" />
+    </g>
+    <g id="planar-package-substrate">
+      <rect x="26.05" y="118.0" width="476.75" height="22.6" fill="#d9ead3" stroke="#000000" stroke-width="1.1" />
+    </g>
+    <g id="silicon-interposer">
+      <rect x="41.3" y="80.6" width="433.2" height="22.8" fill="#cfe2f3" stroke="#000000" stroke-width="1.12" />
+    </g>
+    <g id="planar-die-1">
+      <rect x="41.3" y="53.7" width="212.7" height="22.8" fill="#ead1dc" stroke="#000000" stroke-width="1.12" />
+      <rect x="41.3" y="53.7" width="212.7" height="2.15" fill="#4a86e8" stroke="#000000" stroke-width="0.7280000000000001" />
+    </g>
+    <g id="planar-die-2">
+      <rect x="261.5" y="53.7" width="212.8" height="22.8" fill="#ead1dc" stroke="#000000" stroke-width="1.12" />
+      <rect x="261.5" y="53.7" width="212.8" height="2.15" fill="#4a86e8" stroke="#000000" stroke-width="0.7280000000000001" />
+    </g>
+    <g id="interposer-wiring">
+      <path d="M 233 79 V 91.6 H 269.7 V 79" fill="none" stroke="#efc440" stroke-width="1" />
+      <path d="M 240.9 79 V 88.5 H 277.3 V 79" fill="none" stroke="#efc440" stroke-width="1" />
+      <path d="M 248.6 79 V 85.5 H 285 V 79" fill="none" stroke="#efc440" stroke-width="1" />
+    </g>
+    <g id="planar-microbumps">
+      <ellipse cx="233" cy="78.65" rx="2.1" ry="2.35" fill="#ffe599" stroke="#000000" stroke-width="0.65" />
+      <ellipse cx="240.8" cy="78.65" rx="2.1" ry="2.35" fill="#ffe599" stroke="#000000" stroke-width="0.65" />
+      <ellipse cx="248.5" cy="78.65" rx="2.1" ry="2.35" fill="#ffe599" stroke="#000000" stroke-width="0.65" />
+      <ellipse cx="269.7" cy="78.65" rx="2.1" ry="2.35" fill="#ffe599" stroke="#000000" stroke-width="0.65" />
+      <ellipse cx="277.3" cy="78.65" rx="2.1" ry="2.35" fill="#ffe599" stroke="#000000" stroke-width="0.65" />
+      <ellipse cx="285" cy="78.65" rx="2.1" ry="2.35" fill="#ffe599" stroke="#000000" stroke-width="0.65" />
+    </g>
+    <g id="planar-labels">
+      <text x="147.72" y="71.1" text-anchor="middle" font-family="Liberation Sans" font-size="16.82" font-weight="normal">FPGA Die #1</text>
+      <text x="367.87" y="71.88" text-anchor="middle" font-family="Liberation Sans" font-size="19.35" font-weight="normal">FPGA Die #2</text>
+      <text x="125.42" y="99.17" text-anchor="middle" font-family="Liberation Sans" font-size="19.35" font-weight="normal">Silicon Interposer</text>
+      <text x="264.65" y="136.6" text-anchor="middle" font-family="Liberation Sans" font-size="19.35" font-weight="normal">Package Substrate</text>
+      <text x="39.49" y="39.17" text-anchor="start" font-family="Liberation Sans" font-size="12.58" font-weight="bold">C4 Bump</text>
+      <text x="264.12" y="29.65" text-anchor="start" font-family="Liberation Sans" font-size="12.58" font-weight="bold">μBump</text>
+      <text x="365.52" y="36.46" text-anchor="start" font-family="Liberation Sans" font-size="12.58" font-weight="bold">Metal Layer</text>
+      <path d="M47.5 110 C15 109 17 36 34.5 33.7" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arrow-tip)" />
+      <path d="M249 78.7 Q272 80 277.6 35.4" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arrow-tip)" />
+      <path d="M474.5 65 C493 64 502 39 438.6 34.5" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arrow-tip)" />
+    </g>
+    <g id="planar-caption">
+      <text x="128" y="287.0" text-anchor="middle" font-family="Nimbus Roman" font-size="37.4" font-weight="normal">(a)</text>
+      <text x="198.72" y="287.0" text-anchor="middle" font-family="Nimbus Roman" font-size="37.4" font-weight="normal">2.5D</text>
+      <text x="330.29" y="287.0" text-anchor="middle" font-family="Nimbus Roman" font-size="37.4" font-weight="normal">Integration</text>
+    </g>
+  </g>
+  <g id="stacked-integration">
+    <g id="stacked-package-balls">
+      <ellipse cx="551.4" cy="176.8" rx="17.65" ry="17.65" fill="#fff2cc" stroke="#000000" stroke-width="1.15" />
+      <ellipse cx="594.9" cy="176.8" rx="17.65" ry="17.65" fill="#fff2cc" stroke="#000000" stroke-width="1.15" />
+      <ellipse cx="636.1" cy="176.8" rx="17.65" ry="17.65" fill="#fff2cc" stroke="#000000" stroke-width="1.15" />
+      <ellipse cx="677.2" cy="176.8" rx="17.65" ry="17.65" fill="#fff2cc" stroke="#000000" stroke-width="1.15" />
+      <ellipse cx="718.4" cy="176.8" rx="17.65" ry="17.65" fill="#fff2cc" stroke="#000000" stroke-width="1.15" />
+      <ellipse cx="759.7" cy="176.8" rx="17.65" ry="17.65" fill="#fff2cc" stroke="#000000" stroke-width="1.15" />
+      <ellipse cx="800.9" cy="176.8" rx="17.65" ry="17.65" fill="#fff2cc" stroke="#000000" stroke-width="1.15" />
+      <ellipse cx="842.1" cy="176.8" rx="17.65" ry="17.65" fill="#fff2cc" stroke="#000000" stroke-width="1.15" />
+      <ellipse cx="881.1" cy="176.8" rx="17.65" ry="17.65" fill="#fff2cc" stroke="#000000" stroke-width="1.15" />
+    </g>
+    <g id="stacked-c4-bumps">
+      <ellipse cx="577.6" cy="112.85" rx="11.6" ry="11.55" fill="#fff2cc" stroke="#000000" stroke-width="1.65" />
+      <ellipse cx="612.27" cy="112.85" rx="11.6" ry="11.55" fill="#fff2cc" stroke="#000000" stroke-width="1.65" />
+      <ellipse cx="646.94" cy="112.85" rx="11.6" ry="11.55" fill="#fff2cc" stroke="#000000" stroke-width="1.65" />
+      <ellipse cx="681.61" cy="112.85" rx="11.6" ry="11.55" fill="#fff2cc" stroke="#000000" stroke-width="1.65" />
+      <ellipse cx="716.28" cy="112.85" rx="11.6" ry="11.55" fill="#fff2cc" stroke="#000000" stroke-width="1.65" />
+      <ellipse cx="750.95" cy="112.85" rx="11.6" ry="11.55" fill="#fff2cc" stroke="#000000" stroke-width="1.65" />
+      <ellipse cx="785.62" cy="112.85" rx="11.6" ry="11.55" fill="#fff2cc" stroke="#000000" stroke-width="1.65" />
+      <ellipse cx="820.29" cy="112.85" rx="11.6" ry="11.55" fill="#fff2cc" stroke="#000000" stroke-width="1.65" />
+      <ellipse cx="854.96" cy="112.85" rx="11.6" ry="11.55" fill="#fff2cc" stroke="#000000" stroke-width="1.65" />
+    </g>
+    <g id="stacked-package-substrate">
+      <rect x="530.4" y="124.4" width="371.6" height="34.7" fill="#d9ead3" stroke="#000000" stroke-width="1.65" />
+    </g>
+    <g id="stacked-microbumps">
+      <ellipse cx="558.3" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="570.0" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="581.7" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="593.4" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="605.1" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="616.8" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="628.5" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="640.2" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="651.9" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="663.6" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="675.3" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="687.0" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="698.7" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="710.4" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="722.1" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="733.8" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="745.5" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="757.2" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="768.9" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="780.6" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="792.3" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="804.0" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="815.7" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="827.4" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="839.1" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="850.8" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="862.5" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+      <ellipse cx="874.2" cy="63.15" rx="3.12" ry="3.85" fill="#ffe599" stroke="#000000" stroke-width="0.95" />
+    </g>
+    <g id="stacked-die-2">
+      <rect x="552.5" y="24.8" width="327.5" height="34.9" fill="#ead1dc" stroke="#000000" stroke-width="1.65" />
+      <rect x="552.5" y="24.8" width="327.5" height="3.45" fill="#4a86e8" stroke="#000000" stroke-width="1.0725" />
+    </g>
+    <g id="stacked-die-1">
+      <rect x="552.5" y="66.5" width="327.5" height="35" fill="#ead1dc" stroke="#000000" stroke-width="1.65" />
+      <rect x="552.5" y="98.05" width="327.5" height="3.45" fill="#4a86e8" stroke="#000000" stroke-width="1.0725" />
+    </g>
+    <g id="stacked-labels">
+      <text x="716.13" y="48.4" text-anchor="middle" font-family="Liberation Sans" font-size="16.76" font-weight="normal">FPGA Die #2</text>
+      <text x="716.13" y="89.77" text-anchor="middle" font-family="Liberation Sans" font-size="16.76" font-weight="normal">FPGA Die #1</text>
+      <text x="716.2" y="147.68" text-anchor="middle" font-family="Liberation Sans" font-size="16.76" font-weight="normal">Package Substrate</text>
+      <text x="954.25" y="54.8" text-anchor="middle" font-family="Liberation Sans" font-size="19.35" font-weight="bold">Silicon Layer</text>
+      <text x="972.3" y="209.87" text-anchor="middle" font-family="Liberation Sans" font-size="16.76" font-weight="bold">Package Ball</text>
+      <path d="M880.1 99.8 C912 99.2 954.8 83 954.8 56.1" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arrow-tip)" />
+      <path d="M893.7 190 C898.2 196.8 908.4 202.8 917.8 203.3" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arrow-tip)" />
+    </g>
+    <g id="stacked-caption">
+      <text x="658.72" y="287.0" text-anchor="middle" font-family="Nimbus Roman" font-size="37.4" font-weight="normal">(b)</text>
+      <text x="716.17" y="287.0" text-anchor="middle" font-family="Nimbus Roman" font-size="37.4" font-weight="normal">3D</text>
+      <text x="834.05" y="287.0" text-anchor="middle" font-family="Nimbus Roman" font-size="37.4" font-weight="normal">Integration</text>
+    </g>
+  </g>
+</svg>

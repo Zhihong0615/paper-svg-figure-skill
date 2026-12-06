@@ -1,0 +1,559 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="504" viewBox="0 0 984 504" stroke-linejoin="round" stroke-linecap="round">
+  <rect x="0" y="0" width="984" height="504" fill="#FFFFFF" stroke="none" stroke-width="3.52" />
+  <g id="format-title">
+    <g transform="translate(21.4 39.2) scale(1)" aria-label="FP16 Mul, 1-bit Sign, 10-bit Mantisa, 5-bit Exponent" fill="#000000">
+      <text font-family="Inter" font-size="24" transform="translate(0.400 -0.552) scale(0.98 1.027)">F</text>
+      <text font-family="Liberation Sans" font-size="24" transform="translate(13.786 -0.844) scale(0.899 1.069)">P</text>
+      <text font-family="Inter" font-size="24" transform="translate(29.939 -0.094) scale(0.955 0.949)">1</text>
+      <text font-family="Inter" font-size="24" transform="translate(42.569 0.242) scale(0.97 1.037)">6</text>
+      <text font-family="Inter" font-size="24" transform="translate(62.140 0.046) scale(1.027 1.059)">M</text>
+      <text font-family="Liberation Sans" font-size="24" transform="translate(84.268 0.28) scale(1.116 1.048)">u</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(98.708 0.036) scale(1.17 0.999)">l</text>
+      <text font-family="Liberation Sans" font-size="24" transform="translate(105.646 0.05) scale(0.998 1.078)">,</text>
+      <text font-family="Inter" font-size="24" transform="translate(118.939 -0.094) scale(0.955 0.949)">1</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(128.678 -1.217) scale(1.021 0.882)">-</text>
+      <text font-family="Inter" font-size="24" transform="translate(139.777 0.098) scale(1.107 1.036)">b</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(155.303 -0.112) scale(1.134 1.008)">i</text>
+      <text font-family="Inter" font-size="24" transform="translate(162.459 0.356) scale(1.232 1.055)">t</text>
+      <text font-family="Liberation Sans" font-size="24" transform="translate(177.015 -0.013) scale(0.842 1.103)">S</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(189.923 -0.112) scale(1.134 1.008)">i</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(196.809 0.187) scale(1.02 1.02)">g</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(211.609 -0.11) scale(1.123 1.042)">n</text>
+      <text font-family="Liberation Sans" font-size="24" transform="translate(226.946 0.05) scale(0.998 1.078)">,</text>
+      <text font-family="Inter" font-size="24" transform="translate(240.239 -0.094) scale(0.955 0.949)">1</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(252.524 0.017) scale(1.041 1.021)">0</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(263.978 -1.217) scale(1.021 0.882)">-</text>
+      <text font-family="Inter" font-size="24" transform="translate(275.077 0.098) scale(1.107 1.036)">b</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(290.603 -0.112) scale(1.134 1.008)">i</text>
+      <text font-family="Inter" font-size="24" transform="translate(297.759 0.356) scale(1.232 1.055)">t</text>
+      <text font-family="Inter" font-size="24" transform="translate(312.100 0.046) scale(1.027 1.059)">M</text>
+      <text font-family="Inter" font-size="24" transform="translate(334.105 0.146) scale(0.986 1.035)">a</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(347.309 -0.11) scale(1.123 1.042)">n</text>
+      <text font-family="Inter" font-size="24" transform="translate(362.929 0.356) scale(1.232 1.055)">t</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(371.293 -0.112) scale(1.134 1.008)">i</text>
+      <text font-family="Inter" font-size="24" transform="translate(377.693 0.04) scale(0.912 1.026)">s</text>
+      <text font-family="Inter" font-size="24" transform="translate(389.165 0.146) scale(0.986 1.035)">a</text>
+      <text font-family="Liberation Sans" font-size="24" transform="translate(402.656 0.05) scale(0.998 1.078)">,</text>
+      <text font-family="Inter" font-size="24" transform="translate(413.579 0.149) scale(1.039 1.029)">5</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(425.748 -1.217) scale(1.021 0.882)">-</text>
+      <text font-family="Inter" font-size="24" transform="translate(436.847 0.098) scale(1.107 1.036)">b</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(452.373 -0.112) scale(1.134 1.008)">i</text>
+      <text font-family="Inter" font-size="24" transform="translate(459.529 0.356) scale(1.232 1.055)">t</text>
+      <text font-family="Liberation Sans" font-size="24" transform="translate(474.592 -0.139) scale(0.806 1.108)">E</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(487.588 0.07) scale(0.916 0.997)">x</text>
+      <text font-family="Inter" font-size="24" transform="translate(500.148 0.123) scale(1.104 1.035)">p</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(515.333 -0.013) scale(1.037 1.009)">o</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(530.409 -0.11) scale(1.123 1.042)">n</text>
+      <text font-family="Inter" font-size="24" transform="translate(546.012 0.024) scale(0.985 1.026)">e</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(559.129 -0.11) scale(1.123 1.042)">n</text>
+      <text font-family="Inter" font-size="24" transform="translate(574.749 0.356) scale(1.232 1.055)">t</text>
+    </g>
+  </g>
+  <g id="operand-packing">
+    <path d="M21.07 341.14 H648.53 V116.69 L583.13 51.26 H21.07 Z" fill="#F1F2F1" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.087 4.173" />
+    <path d="M123.13 120.59 V332.18" fill="none" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.087 4.173" />
+    <text x="0.00 17.74 33.01 46.32 55.20 68.49 83.29 98.08 103.93 109.77 124.07 137.36 148.69 161.98 168.38 183.18" font-family="DejaVu Sans" font-size="24" fill="#000000" transform="translate(40.98 91.07) scale(1) matrix(1.016 0 -0.354312 1.036 0 0)" xml:space="preserve">Operand  Packing</text>
+    <path d="M41.4 92.85 H242.29" fill="none" stroke="#000000" stroke-width="1.25" />
+    <g transform="translate(318 91.1) scale(1)" aria-label="[x mul w], [y mul z]" fill="#000000">
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(0.127 2.037) scale(1.104 1.106)">[</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(8.428 0.07) scale(0.916 0.997)">x</text>
+      <text font-family="Liberation Sans" font-size="24" transform="translate(27.171 0.225) scale(1.123 1.044)">m</text>
+      <text font-family="Liberation Sans" font-size="24" transform="translate(49.658 0.28) scale(1.116 1.048)">u</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(64.098 0.036) scale(1.17 0.999)">l</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(76.245 0.178) scale(1.071 0.987)">w</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(94.843 2.036) scale(1.096 1.106)">]</text>
+      <text font-family="Liberation Sans" font-size="24" transform="translate(104.726 0.05) scale(0.998 1.078)">,</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(116.227 2.037) scale(1.104 1.106)">[</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(123.670 0.346) scale(0.978 1.023)">y</text>
+      <text font-family="Liberation Sans" font-size="24" transform="translate(143.221 0.225) scale(1.123 1.044)">m</text>
+      <text font-family="Liberation Sans" font-size="24" transform="translate(165.708 0.28) scale(1.116 1.048)">u</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(180.148 0.036) scale(1.17 0.999)">l</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(191.236 0.151) scale(0.97 0.992)">z</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(202.853 2.036) scale(1.096 1.106)">]</text>
+    </g>
+    <g id="packing-APort">
+      <rect x="219.5" y="116.8" width="125" height="34.1" fill="#EDEAF1" stroke="none" stroke-width="3.52" />
+      <rect x="447.6" y="116.8" width="164.7" height="34.1" fill="#EDEAF1" stroke="none" stroke-width="3.52" />
+      <text x="0.00 16.29 30.59 45.12 54.01" font-family="DejaVu Sans" font-size="24" fill="#000000" transform="translate(40.08 141.75) scale(1) matrix(1.016 0 -0.354312 1.036 0 0)" xml:space="preserve">APort</text>
+      <g transform="translate(188.8 140.3) scale(1)" aria-label="{0,xexp[3:0],11'b0,1,xmant[9:0]}" fill="#000000">
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(-0.408 0.445) scale(0.955 1.013)">{</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(13.526 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(13.526 -0.369) scale(0.961 0.891)" />
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(26.644 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Inter" font-size="24" transform="translate(41.430 0.038) scale(1.069 0.95)">x</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(55.621 -0.019) scale(0.946 0.921)">e</text>
+        <text font-family="Inter" font-size="24" transform="translate(68.930 0.038) scale(1.069 0.95)">x</text>
+        <text font-family="Lato" font-size="24" transform="translate(83.429 0.131) scale(0.979 1.023)">p</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(96.203 -0.153) scale(0.95 1.017)">[</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(110.681 -0.034) scale(0.918 0.9)">3</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(122.382 -0.031) scale(1.188 0.967)">:</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(137.516 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(137.516 -0.369) scale(0.961 0.891)" />
+        <text font-family="Liberation Mono" font-size="24" transform="translate(151.872 -0.147) scale(0.948 1.018)">]</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(164.144 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(178.993 -0.041) scale(1.046 0.966)">1</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(192.983 -0.041) scale(1.046 0.966)">1</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(204.924 -2.056) scale(1.178 0.89)">'</text>
+        <text font-family="Lato" font-size="24" transform="translate(220.826 -0.25) scale(0.97 0.992)">b</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(233.526 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(233.526 -0.369) scale(0.961 0.891)" />
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(246.644 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(261.493 -0.041) scale(1.046 0.966)">1</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(274.144 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Inter" font-size="24" transform="translate(288.930 0.038) scale(1.069 0.95)">x</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(302.809 -0.017) scale(0.97 0.954)">m</text>
+        <text font-family="Lato" font-size="24" transform="translate(317.078 -0.179) scale(1.078 1.025)">a</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(330.108 -0.012) scale(0.997 0.922)">n</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(342.689 -0.043) scale(1.08 0.934)">t</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(357.693 -0.153) scale(0.95 1.017)">[</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(371.525 -0.662) scale(0.895 0.88)">9</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(383.872 -0.031) scale(1.188 0.967)">:</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(398.526 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(398.526 -0.369) scale(0.961 0.891)" />
+        <text font-family="Liberation Mono" font-size="24" transform="translate(413.362 -0.147) scale(0.948 1.018)">]</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(426.374 0.492) scale(0.963 1.017)">}</text>
+      </g>
+    </g>
+    <g id="packing-DPort">
+      <rect x="219.5" y="160.2" width="125" height="34.2" fill="#DBEDF3" stroke="none" stroke-width="3.52" />
+      <rect x="447.6" y="160.2" width="164.7" height="34.2" fill="#DBEDF3" stroke="none" stroke-width="3.52" />
+      <text x="0.00 17.25 31.55 46.08 54.96" font-family="DejaVu Sans" font-size="24" fill="#000000" transform="translate(38.88 187.95000000000002) scale(1) matrix(1.016 0 -0.354312 1.036 0 0)" xml:space="preserve">DPort</text>
+      <g transform="translate(188.8 185.9) scale(1)" aria-label="{0,yexp[3:0],11'b0,1,ymant[9:0]}" fill="#000000">
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(-0.408 0.445) scale(0.955 1.013)">{</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(13.526 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(13.526 -0.369) scale(0.961 0.891)" />
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(26.644 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(41.882 0.228) scale(1.06 0.979)">y</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(55.621 -0.019) scale(0.946 0.921)">e</text>
+        <text font-family="Inter" font-size="24" transform="translate(68.930 0.038) scale(1.069 0.95)">x</text>
+        <text font-family="Lato" font-size="24" transform="translate(83.429 0.131) scale(0.979 1.023)">p</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(96.203 -0.153) scale(0.95 1.017)">[</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(110.681 -0.034) scale(0.918 0.9)">3</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(122.382 -0.031) scale(1.188 0.967)">:</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(137.516 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(137.516 -0.369) scale(0.961 0.891)" />
+        <text font-family="Liberation Mono" font-size="24" transform="translate(151.872 -0.147) scale(0.948 1.018)">]</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(164.144 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(178.993 -0.041) scale(1.046 0.966)">1</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(192.983 -0.041) scale(1.046 0.966)">1</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(204.924 -2.056) scale(1.178 0.89)">'</text>
+        <text font-family="Lato" font-size="24" transform="translate(220.826 -0.25) scale(0.97 0.992)">b</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(233.526 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(233.526 -0.369) scale(0.961 0.891)" />
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(246.644 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(261.493 -0.041) scale(1.046 0.966)">1</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(274.144 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(289.382 0.228) scale(1.06 0.979)">y</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(302.809 -0.017) scale(0.97 0.954)">m</text>
+        <text font-family="Lato" font-size="24" transform="translate(317.078 -0.179) scale(1.078 1.025)">a</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(330.108 -0.012) scale(0.997 0.922)">n</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(342.689 -0.043) scale(1.08 0.934)">t</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(357.693 -0.153) scale(0.95 1.017)">[</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(371.525 -0.662) scale(0.895 0.88)">9</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(383.872 -0.031) scale(1.188 0.967)">:</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(398.526 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(398.526 -0.369) scale(0.961 0.891)" />
+        <text font-family="Liberation Mono" font-size="24" transform="translate(413.362 -0.147) scale(0.948 1.018)">]</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(426.374 0.492) scale(0.963 1.017)">}</text>
+      </g>
+    </g>
+    <g id="packing-BPort">
+      <rect x="334.9" y="208.9" width="14.5" height="34.2" fill="#FBEBDD" stroke="none" stroke-width="3.52" />
+      <rect x="432.8" y="208.9" width="179.5" height="34.2" fill="#F1DCDA" stroke="none" stroke-width="3.52" />
+      <text x="0.00 14.80 29.10 43.63 52.51" font-family="DejaVu Sans" font-size="24" fill="#000000" transform="translate(41.58 235.05) scale(1) matrix(1.016 0 -0.354312 1.036 0 0)" xml:space="preserve">BPort</text>
+      <g transform="translate(299.0 234.4) scale(1)" aria-label="{0,1,5'b0,1,wzmant[9:0]}" fill="#000000">
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(-0.408 0.445) scale(0.955 1.013)">{</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(13.526 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(13.526 -0.369) scale(0.961 0.891)" />
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(26.644 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(41.493 -0.041) scale(1.046 0.966)">1</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(54.144 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(69.234 -0.207) scale(0.926 0.902)">5</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(81.414 -2.056) scale(1.178 0.89)">'</text>
+        <text font-family="Lato" font-size="24" transform="translate(96.836 -0.25) scale(0.97 0.992)">b</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(110.016 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(110.016 -0.369) scale(0.961 0.891)" />
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(122.654 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(137.983 -0.041) scale(1.046 0.966)">1</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(150.154 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(165.552 0.065) scale(0.942 0.988)">w</text>
+        <text font-family="Inter" font-size="24" transform="translate(179.383 -0.071) scale(0.984 0.953)">z</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(192.809 -0.017) scale(0.97 0.954)">m</text>
+        <text font-family="Lato" font-size="24" transform="translate(207.078 -0.179) scale(1.078 1.025)">a</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(220.108 -0.012) scale(0.997 0.922)">n</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(232.689 -0.043) scale(1.08 0.934)">t</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(247.693 -0.153) scale(0.95 1.017)">[</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(261.525 -0.662) scale(0.895 0.88)">9</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(273.872 -0.031) scale(1.188 0.967)">:</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(288.526 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(288.526 -0.369) scale(0.961 0.891)" />
+        <text font-family="Liberation Mono" font-size="24" transform="translate(303.362 -0.147) scale(0.948 1.018)">]</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(316.374 0.492) scale(0.963 1.017)">}</text>
+      </g>
+    </g>
+    <g id="packing-CPort">
+      <rect x="176.3" y="256.5" width="139.1" height="34.2" fill="#F1DCDA" stroke="none" stroke-width="3.52" />
+      <rect x="418.5" y="256.5" width="111.1" height="34.2" fill="#FBEBDD" stroke="none" stroke-width="3.52" />
+      <text x="0.00 14.79 29.09 43.62 52.50" font-family="DejaVu Sans" font-size="24" fill="#000000" transform="translate(41.38 283.35) scale(1) matrix(1.016 0 -0.354312 1.036 0 0)" xml:space="preserve">CPort</text>
+      <g transform="translate(147.5 280.3) scale(1)" aria-label="{0,wzexp[3:0],16'b0,crt[5:0],16'b0}" fill="#000000">
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(-0.408 0.445) scale(0.955 1.013)">{</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(13.636 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(13.636 -0.369) scale(0.961 0.891)" />
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(26.864 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(41.892 0.065) scale(0.942 0.988)">w</text>
+        <text font-family="Inter" font-size="24" transform="translate(56.313 -0.071) scale(0.984 0.953)">z</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(69.681 -0.019) scale(0.946 0.921)">e</text>
+        <text font-family="Inter" font-size="24" transform="translate(83.580 0.038) scale(1.069 0.95)">x</text>
+        <text font-family="Lato" font-size="24" transform="translate(97.709 0.131) scale(0.979 1.023)">p</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(111.073 -0.153) scale(0.95 1.017)">[</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(125.181 -0.034) scale(0.918 0.9)">3</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(137.472 -0.031) scale(1.188 0.967)">:</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(152.236 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(152.236 -0.369) scale(0.961 0.891)" />
+        <text font-family="Liberation Mono" font-size="24" transform="translate(167.182 -0.147) scale(0.948 1.018)">]</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(179.084 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(194.523 -0.041) scale(1.046 0.966)">1</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(208.004 -0.254) scale(0.907 0.884)">6</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(220.674 -2.056) scale(1.178 0.89)">'</text>
+        <text font-family="Lato" font-size="24" transform="translate(236.206 -0.25) scale(0.97 0.992)">b</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(249.496 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(249.496 -0.369) scale(0.961 0.891)" />
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(262.244 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(278.369 -0.129) scale(0.927 0.905)">c</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(289.645 0.088) scale(1.006 0.917)">r</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(304.099 -0.043) scale(1.08 0.934)">t</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(318.733 -0.153) scale(0.95 1.017)">[</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(333.364 -0.207) scale(0.926 0.902)">5</text>
+        <text font-family="Liberation Mono" font-size="24" transform="translate(345.132 -0.031) scale(1.188 0.967)">:</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(360.376 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(360.376 -0.369) scale(0.961 0.891)" />
+        <text font-family="Liberation Mono" font-size="24" transform="translate(374.842 -0.147) scale(0.948 1.018)">]</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(387.224 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(402.183 -0.041) scale(1.046 0.966)">1</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(416.144 -0.254) scale(0.907 0.884)">6</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(428.334 -2.056) scale(1.178 0.89)">'</text>
+        <text font-family="Lato" font-size="24" transform="translate(444.346 -0.25) scale(0.97 0.992)">b</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(457.156 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(457.156 -0.369) scale(0.961 0.891)" />
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(471.604 0.492) scale(0.963 1.017)">}</text>
+      </g>
+    </g>
+    <g id="packing-RND">
+      <rect x="403.8" y="300.6" width="14.5" height="34.2" fill="#FBEBDD" stroke="none" stroke-width="3.52" />
+      <rect x="515" y="300.6" width="14.6" height="34.2" fill="#FBEBDD" stroke="none" stroke-width="3.52" />
+      <text x="0.00 14.72 32.04" font-family="DejaVu Sans" font-size="24" fill="#000000" transform="translate(54.1 328.45) scale(1) matrix(1.016 0 -0.354312 1.036 0 0)" xml:space="preserve">RND</text>
+      <g transform="translate(367.9 326.2) scale(1)" aria-label="{0,1,21'b0,1,16'b0}" fill="#000000">
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(-0.408 0.445) scale(0.955 1.013)">{</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(13.526 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(13.526 -0.369) scale(0.961 0.891)" />
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(26.644 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(41.493 -0.041) scale(1.046 0.966)">1</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(54.144 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(69.158 0.044) scale(0.945 0.892)">2</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(82.983 -0.041) scale(1.046 0.966)">1</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(94.924 -2.056) scale(1.178 0.89)">'</text>
+        <text font-family="Lato" font-size="24" transform="translate(110.826 -0.25) scale(0.97 0.992)">b</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(123.526 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(123.526 -0.369) scale(0.961 0.891)" />
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(136.644 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(151.493 -0.041) scale(1.046 0.966)">1</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(164.144 0.322) scale(1.162 1.118)">,</text>
+        <text font-family="Liberation Sans" font-size="24" transform="translate(178.993 -0.041) scale(1.046 0.966)">1</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(192.844 -0.254) scale(0.907 0.884)">6</text>
+        <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(204.924 -2.056) scale(1.178 0.89)">'</text>
+        <text font-family="Lato" font-size="24" transform="translate(220.826 -0.25) scale(0.97 0.992)">b</text>
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(233.526 -0.369) scale(0.961 0.891)">0</text>
+        <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(233.526 -0.369) scale(0.961 0.891)" />
+        <text font-family="DejaVu Sans" font-size="24" transform="translate(247.864 0.492) scale(0.963 1.017)">}</text>
+      </g>
+    </g>
+  </g>
+  <g id="selector-wzmant">
+    <path d="M668.4 84.08 H747.02" fill="none" stroke="#000000" stroke-width="3.52" />
+    <path d="M668.4 120.33 H747.02" fill="none" stroke="#000000" stroke-width="3.52" />
+    <path d="M771.52 102.36 H859.8" fill="none" stroke="#000000" stroke-width="3.52" />
+    <path d="M747.02 65.75999999999999 l24.5 19.5 v34.2 l-24.5 19.5 Z" fill="#EDEAF1" stroke="#000000" stroke-width="3.52" />
+    <rect x="795.6" y="90.61" width="16.32" height="36.33" fill="#FFFFFF" stroke="#000000" stroke-width="3.52" />
+    <path d="M795.6 108.16 l8.3 6 -8.3 5.5" fill="none" stroke="#000000" stroke-width="3.15" />
+    <g transform="translate(668.9499999999999 69.78) scale(1)" aria-label="wmant" fill="#000000">
+      <text font-family="Liberation Mono" font-size="24" transform="translate(0.552 0.065) scale(0.942 0.988)" stroke="#000000" stroke-width="0.34">w</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(13.819 -0.017) scale(0.97 0.954)" stroke="#000000" stroke-width="0.34">m</text>
+      <text font-family="Lato" font-size="24" transform="translate(28.568 -0.179) scale(1.078 1.025)" stroke="#000000" stroke-width="0.34">a</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(41.118 -0.012) scale(0.997 0.922)" stroke="#000000" stroke-width="0.34">n</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(54.179 -0.043) scale(1.08 0.934)" stroke="#000000" stroke-width="0.34">t</text>
+    </g>
+    <g transform="translate(668.9499999999999 110.98) scale(1)" aria-label="zmant" fill="#000000">
+      <text font-family="Inter" font-size="24" transform="translate(0.873 -0.071) scale(0.984 0.953)" stroke="#000000" stroke-width="0.34">z</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(13.819 -0.017) scale(0.97 0.954)" stroke="#000000" stroke-width="0.34">m</text>
+      <text font-family="Lato" font-size="24" transform="translate(28.568 -0.179) scale(1.078 1.025)" stroke="#000000" stroke-width="0.34">a</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(41.118 -0.012) scale(0.997 0.922)" stroke="#000000" stroke-width="0.34">n</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(54.179 -0.043) scale(1.08 0.934)" stroke="#000000" stroke-width="0.34">t</text>
+    </g>
+    <g transform="translate(778.4499999999999 78.68) scale(1)" aria-label="wzmant" fill="#000000">
+      <text font-family="Liberation Mono" font-size="24" transform="translate(0.552 0.065) scale(0.942 0.988)" stroke="#000000" stroke-width="0.34">w</text>
+      <text font-family="Inter" font-size="24" transform="translate(14.383 -0.071) scale(0.984 0.953)" stroke="#000000" stroke-width="0.34">z</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(27.809 -0.017) scale(0.97 0.954)" stroke="#000000" stroke-width="0.34">m</text>
+      <text font-family="Lato" font-size="24" transform="translate(42.078 -0.179) scale(1.078 1.025)" stroke="#000000" stroke-width="0.34">a</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(55.108 -0.012) scale(0.997 0.922)" stroke="#000000" stroke-width="0.34">n</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(67.689 -0.043) scale(1.08 0.934)" stroke="#000000" stroke-width="0.34">t</text>
+    </g>
+    <text x="0.00 13.50 19.35 31.67 48.67 62.16" font-family="DejaVu Sans" font-size="24" fill="#808080" transform="translate(897.63 63.949999999999996) scale(0.84) matrix(1.016 0 -0.354312 1.036 0 0)" xml:space="preserve">5 LUTs</text>
+  </g>
+  <g id="selector-wzexp">
+    <path d="M677.3 188.29 H799.81" fill="none" stroke="#000000" stroke-width="3.52" />
+    <path d="M677.3 224.54 H799.81" fill="none" stroke="#000000" stroke-width="3.52" />
+    <path d="M824.31 206.57 H899.2" fill="none" stroke="#000000" stroke-width="3.52" />
+    <path d="M799.81 169.97 l24.5 19.5 v34.2 l-24.5 19.5 Z" fill="#EDEAF1" stroke="#000000" stroke-width="3.52" />
+    <rect x="848.3" y="194.82" width="16.32" height="36.33" fill="#FFFFFF" stroke="#000000" stroke-width="3.52" />
+    <path d="M848.3 212.37 l8.3 6 -8.3 5.5" fill="none" stroke="#000000" stroke-width="3.15" />
+    <g transform="translate(671.65 173.98000000000002) scale(1)" aria-label="wexp[3:0]" fill="#000000">
+      <text font-family="Liberation Mono" font-size="24" transform="translate(0.552 0.065) scale(0.942 0.988)" stroke="#000000" stroke-width="0.34">w</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(14.131 -0.019) scale(0.946 0.921)" stroke="#000000" stroke-width="0.34">e</text>
+      <text font-family="Inter" font-size="24" transform="translate(27.920 0.038) scale(1.069 0.95)" stroke="#000000" stroke-width="0.34">x</text>
+      <text font-family="Lato" font-size="24" transform="translate(41.939 0.131) scale(0.979 1.023)" stroke="#000000" stroke-width="0.34">p</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(55.193 -0.153) scale(0.95 1.017)" stroke="#000000" stroke-width="0.34">[</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(69.191 -0.034) scale(0.918 0.9)" stroke="#000000" stroke-width="0.34">3</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(81.372 -0.031) scale(1.188 0.967)" stroke="#000000" stroke-width="0.34">:</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(96.026 -0.369) scale(0.961 0.891)" stroke="#000000" stroke-width="0.34">0</text>
+      <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(96.026 -0.369) scale(0.961 0.891)" />
+      <text font-family="Liberation Mono" font-size="24" transform="translate(110.862 -0.147) scale(0.948 1.018)" stroke="#000000" stroke-width="0.34">]</text>
+    </g>
+    <g transform="translate(671.65 215.58) scale(1)" aria-label="zexp[3:0]" fill="#000000">
+      <text font-family="Inter" font-size="24" transform="translate(0.873 -0.071) scale(0.984 0.953)" stroke="#000000" stroke-width="0.34">z</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(14.131 -0.019) scale(0.946 0.921)" stroke="#000000" stroke-width="0.34">e</text>
+      <text font-family="Inter" font-size="24" transform="translate(27.920 0.038) scale(1.069 0.95)" stroke="#000000" stroke-width="0.34">x</text>
+      <text font-family="Lato" font-size="24" transform="translate(41.939 0.131) scale(0.979 1.023)" stroke="#000000" stroke-width="0.34">p</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(55.193 -0.153) scale(0.95 1.017)" stroke="#000000" stroke-width="0.34">[</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(69.191 -0.034) scale(0.918 0.9)" stroke="#000000" stroke-width="0.34">3</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(81.372 -0.031) scale(1.188 0.967)" stroke="#000000" stroke-width="0.34">:</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(96.026 -0.369) scale(0.961 0.891)" stroke="#000000" stroke-width="0.34">0</text>
+      <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(96.026 -0.369) scale(0.961 0.891)" />
+      <text font-family="Liberation Mono" font-size="24" transform="translate(110.862 -0.147) scale(0.948 1.018)" stroke="#000000" stroke-width="0.34">]</text>
+    </g>
+    <g transform="translate(832.85 182.98000000000002) scale(1)" aria-label="wzexp" fill="#000000">
+      <text font-family="Liberation Mono" font-size="24" transform="translate(0.552 0.065) scale(0.942 0.988)" stroke="#000000" stroke-width="0.34">w</text>
+      <text font-family="Inter" font-size="24" transform="translate(14.383 -0.071) scale(0.984 0.953)" stroke="#000000" stroke-width="0.34">z</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(28.121 -0.019) scale(0.946 0.921)" stroke="#000000" stroke-width="0.34">e</text>
+      <text font-family="Inter" font-size="24" transform="translate(41.430 0.038) scale(1.069 0.95)" stroke="#000000" stroke-width="0.34">x</text>
+      <text font-family="Lato" font-size="24" transform="translate(55.929 0.131) scale(0.979 1.023)" stroke="#000000" stroke-width="0.34">p</text>
+    </g>
+    <text x="0.00 13.50 19.35 31.67 48.67 62.16" font-family="DejaVu Sans" font-size="24" fill="#808080" transform="translate(897.63 152.85000000000002) scale(0.84) matrix(1.016 0 -0.354312 1.036 0 0)" xml:space="preserve">2 LUTs</text>
+  </g>
+  <g id="selector-crt">
+    <path d="M674.5 292.49 H814" fill="none" stroke="#000000" stroke-width="3.52" />
+    <path d="M674.5 328.74 H814" fill="none" stroke="#000000" stroke-width="3.52" />
+    <path d="M838.5 310.77 H957.5" fill="none" stroke="#000000" stroke-width="3.52" />
+    <path d="M814 274.16999999999996 l24.5 19.5 v34.2 l-24.5 19.5 Z" fill="#EDEAF1" stroke="#000000" stroke-width="3.52" />
+    <path d="M852.2 297.77 l26.3 13 -26.3 13 Z" fill="#EDEAF1" stroke="#000000" stroke-width="3.52" />
+    <ellipse cx="885.5" cy="310.77" rx="6.1" ry="5.4" fill="#EDEAF1" stroke="#000000" stroke-width="3.52" />
+    <rect x="906.7" y="299.02" width="16.32" height="36.33" fill="#FFFFFF" stroke="#000000" stroke-width="3.52" />
+    <path d="M906.7 316.57 l8.3 6 -8.3 5.5" fill="none" stroke="#000000" stroke-width="3.15" />
+    <g transform="translate(672.05 278.18) scale(1)" aria-label="xmant[5:0]" fill="#000000">
+      <text font-family="Inter" font-size="24" transform="translate(0.420 0.038) scale(1.069 0.95)" stroke="#000000" stroke-width="0.34">x</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(13.819 -0.017) scale(0.97 0.954)" stroke="#000000" stroke-width="0.34">m</text>
+      <text font-family="Lato" font-size="24" transform="translate(28.568 -0.179) scale(1.078 1.025)" stroke="#000000" stroke-width="0.34">a</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(41.118 -0.012) scale(0.997 0.922)" stroke="#000000" stroke-width="0.34">n</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(54.179 -0.043) scale(1.08 0.934)" stroke="#000000" stroke-width="0.34">t</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(68.703 -0.153) scale(0.95 1.017)" stroke="#000000" stroke-width="0.34">[</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(83.224 -0.207) scale(0.926 0.902)" stroke="#000000" stroke-width="0.34">5</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(94.882 -0.031) scale(1.188 0.967)" stroke="#000000" stroke-width="0.34">:</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(110.016 -0.369) scale(0.961 0.891)" stroke="#000000" stroke-width="0.34">0</text>
+      <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(110.016 -0.369) scale(0.961 0.891)" />
+      <text font-family="Liberation Mono" font-size="24" transform="translate(124.372 -0.147) scale(0.948 1.018)" stroke="#000000" stroke-width="0.34">]</text>
+    </g>
+    <g transform="translate(672.05 319.78000000000003) scale(1)" aria-label="ymant[5:0]" fill="#000000">
+      <text font-family="Liberation Sans" font-size="24" transform="translate(0.872 0.228) scale(1.06 0.979)" stroke="#000000" stroke-width="0.34">y</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(13.819 -0.017) scale(0.97 0.954)" stroke="#000000" stroke-width="0.34">m</text>
+      <text font-family="Lato" font-size="24" transform="translate(28.568 -0.179) scale(1.078 1.025)" stroke="#000000" stroke-width="0.34">a</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(41.118 -0.012) scale(0.997 0.922)" stroke="#000000" stroke-width="0.34">n</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(54.179 -0.043) scale(1.08 0.934)" stroke="#000000" stroke-width="0.34">t</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(68.703 -0.153) scale(0.95 1.017)" stroke="#000000" stroke-width="0.34">[</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(83.224 -0.207) scale(0.926 0.902)" stroke="#000000" stroke-width="0.34">5</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(94.882 -0.031) scale(1.188 0.967)" stroke="#000000" stroke-width="0.34">:</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(110.016 -0.369) scale(0.961 0.891)" stroke="#000000" stroke-width="0.34">0</text>
+      <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(110.016 -0.369) scale(0.961 0.891)" />
+      <text font-family="Liberation Mono" font-size="24" transform="translate(124.372 -0.147) scale(0.948 1.018)" stroke="#000000" stroke-width="0.34">]</text>
+    </g>
+    <g transform="translate(856.75 283.78000000000003) scale(1)" aria-label="crt[5:0]" fill="#000000">
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(1.169 -0.129) scale(0.927 0.905)" stroke="#000000" stroke-width="0.34">c</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(12.335 0.088) scale(1.006 0.917)" stroke="#000000" stroke-width="0.34">r</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(26.679 -0.043) scale(1.08 0.934)" stroke="#000000" stroke-width="0.34">t</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(41.203 -0.153) scale(0.95 1.017)" stroke="#000000" stroke-width="0.34">[</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(55.724 -0.207) scale(0.926 0.902)" stroke="#000000" stroke-width="0.34">5</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(67.382 -0.031) scale(1.188 0.967)" stroke="#000000" stroke-width="0.34">:</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(82.516 -0.369) scale(0.961 0.891)" stroke="#000000" stroke-width="0.34">0</text>
+      <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(82.516 -0.369) scale(0.961 0.891)" />
+      <text font-family="Liberation Mono" font-size="24" transform="translate(96.872 -0.147) scale(0.948 1.018)" stroke="#000000" stroke-width="0.34">]</text>
+    </g>
+    <text x="0.00 13.50 19.35 31.67 48.67 62.16" font-family="DejaVu Sans" font-size="24" fill="#808080" transform="translate(897.63 241.75) scale(0.84) matrix(1.016 0 -0.354312 1.036 0 0)" xml:space="preserve">3 LUTs</text>
+  </g>
+  <g id="dsp48e2">
+    <rect x="126.9" y="357.86" width="155.58" height="123.95" fill="#DBEDF3" stroke="#000000" stroke-width="3.52" />
+    <path d="M94.6 374.76 H126.9" fill="none" stroke="#000000" stroke-width="3.52" />
+    <g transform="translate(64.85000000000001 380.78000000000003) scale(1)" aria-label="A" fill="#000000">
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(-0.284 0.597) scale(1.048 0.927)" stroke="#000000" stroke-width="0.34">A</text>
+    </g>
+    <path d="M94.6 393.56 H126.9" fill="none" stroke="#000000" stroke-width="3.52" />
+    <g transform="translate(64.85000000000001 399.88) scale(1)" aria-label="D" fill="#000000">
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(-0.092 0.152) scale(1.036 0.912)" stroke="#000000" stroke-width="0.34">D</text>
+    </g>
+    <path d="M94.6 413.1 H126.9" fill="none" stroke="#000000" stroke-width="3.52" />
+    <g transform="translate(64.85000000000001 420.78000000000003) scale(1)" aria-label="B" fill="#000000">
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(0.494 -0.024) scale(0.927 0.909)" stroke="#000000" stroke-width="0.34">B</text>
+    </g>
+    <path d="M94.6 433.31 H126.9" fill="none" stroke="#000000" stroke-width="3.52" />
+    <g transform="translate(64.85000000000001 441.98) scale(1)" aria-label="C" fill="#000000">
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(-0.360 -0.238) scale(1.063 0.892)" stroke="#000000" stroke-width="0.34">C</text>
+    </g>
+    <path d="M111.5 457.66 H126.9" fill="none" stroke="#000000" stroke-width="3.52" />
+    <g transform="translate(21.549999999999997 464.58) scale(1)" aria-label="INMODE" fill="#000000">
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(-0.265 0.421) scale(1.02 0.906)" stroke="#000000" stroke-width="0.34">I</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(13.460 0.449) scale(1.033 1.019)" stroke="#000000" stroke-width="0.34">N</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(27.191 0.17) scale(1.046 1.02)" stroke="#000000" stroke-width="0.34">M</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(40.842 0.075) scale(1.058 0.995)" stroke="#000000" stroke-width="0.34">O</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(54.908 0.152) scale(1.036 0.912)" stroke="#000000" stroke-width="0.34">D</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(69.418 0.239) scale(0.893 0.907)" stroke="#000000" stroke-width="0.34">E</text>
+    </g>
+    <path d="M282.7 415.27 H442.58" fill="none" stroke="#000000" stroke-width="3.52" />
+    <g transform="translate(155.85 412.68) scale(1)" aria-label="DSP48E2" fill="#000000">
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(-0.092 0.152) scale(1.036 0.912)" stroke="#000000" stroke-width="0.34">D</text>
+      <text font-family="Lato" font-size="24" transform="translate(13.985 0.506) scale(1.012 0.953)" stroke="#000000" stroke-width="0.34">S</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(27.526 0.63) scale(0.96 0.935)" stroke="#000000" stroke-width="0.34">P</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(40.721 0.669) scale(1.031 0.944)" stroke="#000000" stroke-width="0.34">4</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(55.477 0.328) scale(0.945 0.912)" stroke="#000000" stroke-width="0.34">8</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(69.418 0.239) scale(0.893 0.907)" stroke="#000000" stroke-width="0.34">E</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(83.148 0.044) scale(0.945 0.892)" stroke="#000000" stroke-width="0.34">2</text>
+    </g>
+    <g transform="translate(162.95000000000002 442.78000000000003) scale(1)" aria-label="clk x2" fill="#000000">
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(1.169 -0.129) scale(0.927 0.905)" stroke="#000000" stroke-width="0.34">c</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(13.418 0.223) scale(1.012 1.001)" stroke="#000000" stroke-width="0.34">l</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(28.075 0.242) scale(0.961 0.957)" stroke="#000000" stroke-width="0.34">k</text>
+      <text font-family="Inter" font-size="24" transform="translate(55.420 0.038) scale(1.069 0.95)" stroke="#000000" stroke-width="0.34">x</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(69.158 0.044) scale(0.945 0.892)" stroke="#000000" stroke-width="0.34">2</text>
+    </g>
+    <g transform="translate(298.45 373.78000000000003) scale(1)" aria-label="P[21:0]" fill="#000000">
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(0.026 0.63) scale(0.96 0.935)" stroke="#000000" stroke-width="0.34">P</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(13.703 -0.153) scale(0.95 1.017)" stroke="#000000" stroke-width="0.34">[</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(28.148 0.044) scale(0.945 0.892)" stroke="#000000" stroke-width="0.34">2</text>
+      <text font-family="Liberation Sans" font-size="24" transform="translate(41.493 -0.041) scale(1.046 0.966)" stroke="#000000" stroke-width="0.34">1</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(53.872 -0.031) scale(1.188 0.967)" stroke="#000000" stroke-width="0.34">:</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(68.526 -0.369) scale(0.961 0.891)" stroke="#000000" stroke-width="0.34">0</text>
+      <path d="M2.5 -4 l8.8 -7" fill="none" stroke="#000000" stroke-width="2.05" stroke-linecap="butt" transform="translate(68.526 -0.369) scale(0.961 0.891)" />
+      <text font-family="Liberation Mono" font-size="24" transform="translate(83.362 -0.147) scale(0.948 1.018)" stroke="#000000" stroke-width="0.34">]</text>
+    </g>
+    <g transform="translate(298.45 403.88) scale(1)" aria-label="MantMulRes" fill="#000000">
+      <text font-family="Liberation Mono" font-size="24" transform="translate(-0.309 0.17) scale(1.046 1.02)" stroke="#000000" stroke-width="0.34">M</text>
+      <text font-family="Lato" font-size="24" transform="translate(14.578 -0.179) scale(1.078 1.025)" stroke="#000000" stroke-width="0.34">a</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(27.608 -0.012) scale(0.997 0.922)" stroke="#000000" stroke-width="0.34">n</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(40.189 -0.043) scale(1.08 0.934)" stroke="#000000" stroke-width="0.34">t</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(54.691 0.17) scale(1.046 1.02)" stroke="#000000" stroke-width="0.34">M</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(68.493 -0.078) scale(1.004 0.95)" stroke="#000000" stroke-width="0.34">u</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(82.408 0.223) scale(1.012 1.001)" stroke="#000000" stroke-width="0.34">l</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(97.109 0.228) scale(0.862 0.926)" stroke="#000000" stroke-width="0.34">R</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(110.621 -0.019) scale(0.946 0.921)" stroke="#000000" stroke-width="0.34">e</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(123.745 0.008) scale(0.986 0.927)" stroke="#000000" stroke-width="0.34">s</text>
+    </g>
+    <g transform="translate(298.95 447.88) scale(1)" aria-label="P[42:38]" fill="#000000">
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(0.026 0.63) scale(0.96 0.935)" stroke="#000000" stroke-width="0.34">P</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(13.703 -0.153) scale(0.95 1.017)" stroke="#000000" stroke-width="0.34">[</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(27.211 0.669) scale(1.031 0.944)" stroke="#000000" stroke-width="0.34">4</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(41.658 0.044) scale(0.945 0.892)" stroke="#000000" stroke-width="0.34">2</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(53.872 -0.031) scale(1.188 0.967)" stroke="#000000" stroke-width="0.34">:</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(69.191 -0.034) scale(0.918 0.9)" stroke="#000000" stroke-width="0.34">3</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(82.977 0.328) scale(0.945 0.912)" stroke="#000000" stroke-width="0.34">8</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(96.872 -0.147) scale(0.948 1.018)" stroke="#000000" stroke-width="0.34">]</text>
+    </g>
+    <g transform="translate(298.95 477.98) scale(1)" aria-label="ExpAddRes" fill="#000000">
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(0.908 0.239) scale(0.893 0.907)" stroke="#000000" stroke-width="0.34">E</text>
+      <text font-family="Inter" font-size="24" transform="translate(13.930 0.038) scale(1.069 0.95)" stroke="#000000" stroke-width="0.34">x</text>
+      <text font-family="Lato" font-size="24" transform="translate(28.429 0.131) scale(0.979 1.023)" stroke="#000000" stroke-width="0.34">p</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(40.726 0.597) scale(1.048 0.927)" stroke="#000000" stroke-width="0.34">A</text>
+      <text font-family="Lato" font-size="24" transform="translate(55.591 0.206) scale(0.985 0.991)" stroke="#000000" stroke-width="0.34">d</text>
+      <text font-family="Lato" font-size="24" transform="translate(69.101 0.206) scale(0.985 0.991)" stroke="#000000" stroke-width="0.34">d</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(83.599 0.228) scale(0.862 0.926)" stroke="#000000" stroke-width="0.34">R</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(96.631 -0.019) scale(0.946 0.921)" stroke="#000000" stroke-width="0.34">e</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(110.235 0.008) scale(0.986 0.927)" stroke="#000000" stroke-width="0.34">s</text>
+    </g>
+  </g>
+  <g id="normalization">
+    <rect x="674.15" y="357.86" width="122.95" height="123.95" fill="#EDEAF1" stroke="#000000" stroke-width="3.52" />
+    <path d="M540.6 381.41 H674" fill="none" stroke="#000000" stroke-width="3.52" />
+    <g transform="translate(563.05 372.88) scale(1)" aria-label="Sign" fill="#000000">
+      <text font-family="Lato" font-size="24" transform="translate(0.475 0.506) scale(1.012 0.953)" stroke="#000000" stroke-width="0.34">S</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(13.507 -0.02) scale(1.007 0.916)" stroke="#000000" stroke-width="0.34">i</text>
+      <text font-family="Lato" font-size="24" transform="translate(28.129 0.836) scale(1.07 1.061)" stroke="#000000" stroke-width="0.34">g</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(41.118 -0.012) scale(0.997 0.922)" stroke="#000000" stroke-width="0.34">n</text>
+    </g>
+    <path d="M540.6 411.4 H674" fill="none" stroke="#000000" stroke-width="3.52" />
+    <g transform="translate(565.05 403.18) scale(1)" aria-label="Exp.msb" fill="#000000">
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(0.908 0.239) scale(0.893 0.907)" stroke="#000000" stroke-width="0.34">E</text>
+      <text font-family="Inter" font-size="24" transform="translate(13.930 0.038) scale(1.069 0.95)" stroke="#000000" stroke-width="0.34">x</text>
+      <text font-family="Lato" font-size="24" transform="translate(28.429 0.131) scale(0.979 1.023)" stroke="#000000" stroke-width="0.34">p</text>
+      <text font-family="Inter" font-size="24" transform="translate(43.363 -0.114) scale(1.39 1.356)" stroke="#000000" stroke-width="0.34">.</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(55.309 -0.017) scale(0.97 0.954)" stroke="#000000" stroke-width="0.34">m</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(68.745 0.008) scale(0.986 0.927)" stroke="#000000" stroke-width="0.34">s</text>
+      <text font-family="Lato" font-size="24" transform="translate(83.326 -0.25) scale(0.97 0.992)" stroke="#000000" stroke-width="0.34">b</text>
+    </g>
+    <path d="M540.6 441.53 H674" fill="none" stroke="#000000" stroke-width="3.52" />
+    <g transform="translate(565.05 436.38) scale(1)" aria-label="MantRes" fill="#000000">
+      <text font-family="Liberation Mono" font-size="24" transform="translate(-0.309 0.17) scale(1.046 1.02)" stroke="#000000" stroke-width="0.34">M</text>
+      <text font-family="Lato" font-size="24" transform="translate(14.578 -0.179) scale(1.078 1.025)" stroke="#000000" stroke-width="0.34">a</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(27.608 -0.012) scale(0.997 0.922)" stroke="#000000" stroke-width="0.34">n</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(40.189 -0.043) scale(1.08 0.934)" stroke="#000000" stroke-width="0.34">t</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(56.099 0.228) scale(0.862 0.926)" stroke="#000000" stroke-width="0.34">R</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(69.131 -0.019) scale(0.946 0.921)" stroke="#000000" stroke-width="0.34">e</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(82.735 0.008) scale(0.986 0.927)" stroke="#000000" stroke-width="0.34">s</text>
+    </g>
+    <path d="M540.6 473.8 H674" fill="none" stroke="#000000" stroke-width="3.52" />
+    <g transform="translate(563.65 465.78000000000003) scale(1)" aria-label="ExpRes" fill="#000000">
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(0.908 0.239) scale(0.893 0.907)" stroke="#000000" stroke-width="0.34">E</text>
+      <text font-family="Inter" font-size="24" transform="translate(13.930 0.038) scale(1.069 0.95)" stroke="#000000" stroke-width="0.34">x</text>
+      <text font-family="Lato" font-size="24" transform="translate(28.429 0.131) scale(0.979 1.023)" stroke="#000000" stroke-width="0.34">p</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(42.109 0.228) scale(0.862 0.926)" stroke="#000000" stroke-width="0.34">R</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(55.621 -0.019) scale(0.946 0.921)" stroke="#000000" stroke-width="0.34">e</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(68.745 0.008) scale(0.986 0.927)" stroke="#000000" stroke-width="0.34">s</text>
+    </g>
+    <path d="M797.1 421.98 H930.68" fill="none" stroke="#000000" stroke-width="3.52" />
+    <g transform="translate(708.05 397.78000000000003) scale(1)" aria-label="Norm" fill="#000000">
+      <text font-family="Liberation Mono" font-size="24" transform="translate(-0.050 0.449) scale(1.033 1.019)" stroke="#000000" stroke-width="0.34">N</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(13.903 0.145) scale(0.954 0.918)" stroke="#000000" stroke-width="0.34">o</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(26.325 0.088) scale(1.006 0.917)" stroke="#000000" stroke-width="0.34">r</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(41.319 -0.017) scale(0.97 0.954)" stroke="#000000" stroke-width="0.34">m</text>
+    </g>
+    <g transform="translate(701.25 427.78000000000003) scale(1)" aria-label="Logic" fill="#000000">
+      <text font-family="Lato" font-size="24" transform="translate(1.364 0.282) scale(0.937 0.931)" stroke="#000000" stroke-width="0.34">L</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(13.903 0.145) scale(0.954 0.918)" stroke="#000000" stroke-width="0.34">o</text>
+      <text font-family="Lato" font-size="24" transform="translate(28.129 0.836) scale(1.07 1.061)" stroke="#000000" stroke-width="0.34">g</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(41.007 -0.02) scale(1.007 0.916)" stroke="#000000" stroke-width="0.34">i</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(56.169 -0.129) scale(0.927 0.905)" stroke="#000000" stroke-width="0.34">c</text>
+    </g>
+    <g transform="translate(694.15 457.88) scale(1)" aria-label="clk x1" fill="#000000">
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(1.169 -0.129) scale(0.927 0.905)" stroke="#000000" stroke-width="0.34">c</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(13.418 0.223) scale(1.012 1.001)" stroke="#000000" stroke-width="0.34">l</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(28.075 0.242) scale(0.961 0.957)" stroke="#000000" stroke-width="0.34">k</text>
+      <text font-family="Inter" font-size="24" transform="translate(55.420 0.038) scale(1.069 0.95)" stroke="#000000" stroke-width="0.34">x</text>
+      <text font-family="Liberation Sans" font-size="24" transform="translate(68.993 -0.041) scale(1.046 0.966)" stroke="#000000" stroke-width="0.34">1</text>
+    </g>
+    <g transform="translate(813.75 381.18) scale(1)" aria-label="Final" fill="#000000">
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(0.439 0.289) scale(0.973 0.923)" stroke="#000000" stroke-width="0.34">F</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(13.507 -0.02) scale(1.007 0.916)" stroke="#000000" stroke-width="0.34">i</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(27.608 -0.012) scale(0.997 0.922)" stroke="#000000" stroke-width="0.34">n</text>
+      <text font-family="Lato" font-size="24" transform="translate(42.078 -0.179) scale(1.078 1.025)" stroke="#000000" stroke-width="0.34">a</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(54.908 0.223) scale(1.012 1.001)" stroke="#000000" stroke-width="0.34">l</text>
+    </g>
+    <g transform="translate(813.75 411.08) scale(1)" aria-label="FP16Out" fill="#000000">
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(0.439 0.289) scale(0.973 0.923)" stroke="#000000" stroke-width="0.34">F</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(13.536 0.63) scale(0.96 0.935)" stroke="#000000" stroke-width="0.34">P</text>
+      <text font-family="Liberation Sans" font-size="24" transform="translate(27.983 -0.041) scale(1.046 0.966)" stroke="#000000" stroke-width="0.34">1</text>
+      <text font-family="DejaVu Sans" font-size="24" transform="translate(41.354 -0.254) scale(0.907 0.884)" stroke="#000000" stroke-width="0.34">6</text>
+      <text font-family="Liberation Mono" font-size="24" transform="translate(54.832 0.075) scale(1.058 0.995)" stroke="#000000" stroke-width="0.34">O</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(68.493 -0.078) scale(1.004 0.95)" stroke="#000000" stroke-width="0.34">u</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(81.679 -0.043) scale(1.08 0.934)" stroke="#000000" stroke-width="0.34">t</text>
+    </g>
+    <g transform="translate(811.25 475.88) scale(1)" aria-label="x2" fill="#000000">
+      <text font-family="Inter" font-size="24" transform="translate(0.420 0.038) scale(1.069 0.95)" stroke="#000000" stroke-width="0.34">x</text>
+      <text font-family="DejaVu Sans Mono" font-size="24" transform="translate(14.158 0.044) scale(0.945 0.892)" stroke="#000000" stroke-width="0.34">2</text>
+    </g>
+  </g>
+</svg>

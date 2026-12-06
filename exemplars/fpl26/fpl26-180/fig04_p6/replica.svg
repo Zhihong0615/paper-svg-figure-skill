@@ -1,0 +1,296 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1082" height="431" viewBox="0 0 1082 431">
+  <rect x="0" y="0" width="1082" height="431" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2.1" />
+  <g id="panel-frame">
+    <rect x="22.33" y="21.65" width="1037.39" height="386.57" rx="0" fill="none" stroke="#042433" stroke-width="3.15" />
+    <line x1="745.58" y1="21.65" x2="745.58" y2="409.8" stroke="#000000" stroke-width="3.15" />
+  </g>
+  <g id="permutation-unit">
+    <g id="controller-0">
+      <path d="M152.3 73.4 h6 V94.8 h3 l-6 6 -6 -6 h3 Z" stroke="#042433" stroke-width="2.1" fill="#D1D1D1" />
+      <rect x="53.8" y="32.5" width="202.85" height="41.96" rx="7" fill="#D1D1D1" stroke="#042433" stroke-width="2.1" />
+      <text transform="translate(154.75 60.9) scale(1.1 1)" text-anchor="middle" font-family="Lato" font-size="20.35" font-weight="700" fill="#000000">Routing Table</text>
+    </g>
+    <g id="controller-1">
+      <path d="M380.6 72.3 h6 V94.8 h3 l-6 6 -6 -6 h3 Z" stroke="#042433" stroke-width="2.1" fill="#D1D1D1" />
+      <rect x="281.9" y="31.4" width="202.85" height="41.96" rx="7" fill="#D1D1D1" stroke="#042433" stroke-width="2.1" />
+      <text transform="translate(382.7 60.05) scale(1.033 1)" text-anchor="middle" font-family="Inter" font-size="20.35" font-weight="700" fill="#000000">AGU</text>
+    </g>
+    <g id="controller-2">
+      <path d="M611.5 73.4 h6 V94.8 h3 l-6 6 -6 -6 h3 Z" stroke="#042433" stroke-width="2.1" fill="#D1D1D1" />
+      <rect x="511.0" y="32.5" width="202.85" height="41.96" rx="7" fill="#D1D1D1" stroke="#042433" stroke-width="2.1" />
+      <text transform="translate(611.95 60.9) scale(1.1 1)" text-anchor="middle" font-family="Lato" font-size="20.35" font-weight="700" fill="#000000">Routing Table</text>
+    </g>
+    <g id="permutation-region-0">
+      <path d="M46.5 118.69 a18 18 0 0 1 18 -18 h180.0 a18 18 0 0 1 18 18 v240.81 a18 18 0 0 1 -18 18 h-180.0 a18 18 0 0 1 -18 -18 Z" fill="none" stroke="#990000" stroke-width="3.15" stroke-dasharray="25.3 9.48" />
+      <text transform="translate(151.5 366) scale(1.068 1)" text-anchor="middle" font-family="Inter" font-size="19.85" font-weight="700" fill="#990000">Spatial Permute</text>
+    </g>
+    <g id="permutation-region-1">
+      <path d="M277.7 118.69 a18 18 0 0 1 18 -18 h175.10000000000002 a18 18 0 0 1 18 18 v240.81 a18 18 0 0 1 -18 18 h-175.10000000000002 a18 18 0 0 1 -18 -18 Z" fill="none" stroke="#FFCC01" stroke-width="3.15" stroke-dasharray="25.3 9.48" />
+      <text transform="translate(381.5 366) scale(1.059 1)" text-anchor="middle" font-family="Inter" font-size="19.85" font-weight="700" fill="#FFCC01">Temporal Permute</text>
+    </g>
+    <g id="permutation-region-2">
+      <path d="M504.0 118.69 a18 18 0 0 1 18 -18 h180.04999999999995 a18 18 0 0 1 18 18 v240.81 a18 18 0 0 1 -18 18 h-180.04999999999995 a18 18 0 0 1 -18 -18 Z" fill="none" stroke="#990000" stroke-width="3.15" stroke-dasharray="25.3 9.48" />
+      <text transform="translate(614.5 368.3) scale(1.068 1)" text-anchor="middle" font-family="Inter" font-size="19.85" font-weight="700" fill="#990000">Spatial Permute</text>
+    </g>
+    <g id="butterfly-0">
+      <g id="bank-0-stage-0-switch-0">
+        <rect x="63.53" y="109.84" width="61.16" height="101.5" rx="6" fill="none" stroke="#042433" stroke-width="2.1" />
+        <line x1="63.53" y1="128.26" x2="124.69" y2="128.26" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="63.53" y1="192.14" x2="124.69" y2="192.14" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="63.53" y1="128.26" x2="124.69" y2="189.56" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="124.69" y1="128.26" x2="63.53" y2="189.56" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+      </g>
+      <g id="bank-0-stage-0-switch-1">
+        <rect x="63.53" y="240.08" width="61.16" height="101.5" rx="6" fill="none" stroke="#042433" stroke-width="2.1" />
+        <line x1="63.53" y1="258.49" x2="124.69" y2="258.49" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="63.53" y1="322.34000000000003" x2="124.69" y2="322.34000000000003" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="63.53" y1="258.49" x2="124.69" y2="319.79" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="124.69" y1="258.49" x2="63.53" y2="321.89" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+      </g>
+      <g id="bank-0-stage-1-switch-0">
+        <rect x="185.81" y="109.84" width="61.16" height="101.5" rx="6" fill="none" stroke="#042433" stroke-width="2.1" />
+        <line x1="185.81" y1="128.26" x2="246.97" y2="128.26" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="185.81" y1="192.14" x2="246.97" y2="192.14" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="185.81" y1="128.26" x2="246.97" y2="189.56" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="246.97" y1="128.26" x2="185.81" y2="189.56" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+      </g>
+      <g id="bank-0-stage-1-switch-1">
+        <rect x="185.81" y="240.08" width="61.16" height="101.5" rx="6" fill="none" stroke="#042433" stroke-width="2.1" />
+        <line x1="185.81" y1="258.49" x2="246.97" y2="258.49" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="185.81" y1="322.34000000000003" x2="246.97" y2="322.34000000000003" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="185.81" y1="258.49" x2="246.97" y2="319.79" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="246.97" y1="258.49" x2="185.81" y2="321.89" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+      </g>
+      <g transform="translate(124.69 128.26) rotate(0.0)">
+        <line x1="0" y1="0" x2="54.120000000000005" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 61.120000000000005 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <g transform="translate(124.69 192.14) rotate(47.349485753218524)">
+        <line x1="0" y1="0" x2="83.21073605730088" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 90.21073605730088 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <g transform="translate(124.69 258.49) rotate(-47.349485753218524)">
+        <line x1="0" y1="0" x2="83.21073605730088" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 90.21073605730088 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <g transform="translate(124.69 322.34000000000003) rotate(0.0)">
+        <line x1="0" y1="0" x2="54.120000000000005" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 61.120000000000005 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+    </g>
+    <g id="butterfly-1">
+      <g id="bank-1-stage-0-switch-0">
+        <rect x="522.86" y="111.1" width="61.16" height="101.5" rx="6" fill="none" stroke="#042433" stroke-width="2.1" />
+        <line x1="522.86" y1="129.51999999999998" x2="584.02" y2="129.51999999999998" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="522.86" y1="193.39999999999998" x2="584.02" y2="193.39999999999998" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="522.86" y1="129.51999999999998" x2="584.02" y2="190.82" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="584.02" y1="129.51999999999998" x2="522.86" y2="190.82" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+      </g>
+      <g id="bank-1-stage-0-switch-1">
+        <rect x="522.86" y="241.34" width="61.16" height="101.5" rx="6" fill="none" stroke="#042433" stroke-width="2.1" />
+        <line x1="522.86" y1="259.75" x2="584.02" y2="259.75" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="522.86" y1="323.6" x2="584.02" y2="323.6" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="522.86" y1="259.75" x2="584.02" y2="321.05" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="584.02" y1="259.75" x2="522.86" y2="323.15" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+      </g>
+      <g id="bank-1-stage-1-switch-0">
+        <rect x="645.19" y="111.1" width="61.16" height="101.5" rx="6" fill="none" stroke="#042433" stroke-width="2.1" />
+        <line x1="645.19" y1="129.51999999999998" x2="706.35" y2="129.51999999999998" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="645.19" y1="193.39999999999998" x2="706.35" y2="193.39999999999998" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="645.19" y1="129.51999999999998" x2="706.35" y2="190.82" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="706.35" y1="129.51999999999998" x2="645.19" y2="190.82" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+      </g>
+      <g id="bank-1-stage-1-switch-1">
+        <rect x="645.19" y="241.34" width="61.16" height="101.5" rx="6" fill="none" stroke="#042433" stroke-width="2.1" />
+        <line x1="645.19" y1="259.75" x2="706.35" y2="259.75" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="645.19" y1="323.6" x2="706.35" y2="323.6" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="645.19" y1="259.75" x2="706.35" y2="321.05" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+        <line x1="706.35" y1="259.75" x2="645.19" y2="323.15" stroke="#000000" stroke-width="2.1" stroke-dasharray="2.1 2.11" />
+      </g>
+      <g transform="translate(584.02 129.51999999999998) rotate(0.0)">
+        <line x1="0" y1="0" x2="54.17000000000007" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 61.17000000000007 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <g transform="translate(584.02 193.39999999999998) rotate(47.32613751960391)">
+        <line x1="0" y1="0" x2="83.24461978422876" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 90.24461978422876 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <g transform="translate(584.02 259.75) rotate(-47.32613751960391)">
+        <line x1="0" y1="0" x2="83.24461978422876" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 90.24461978422876 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <g transform="translate(584.02 323.6) rotate(0.0)">
+        <line x1="0" y1="0" x2="54.17000000000007" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 61.17000000000007 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+    </g>
+    <g id="data-lane-0">
+      <g transform="translate(32.45 128.26) rotate(0.0)">
+        <line x1="0" y1="0" x2="23.15" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 30.15 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <g transform="translate(247 128.26) rotate(0.0)">
+        <line x1="0" y1="0" x2="54.160000000000025" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 61.160000000000025 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <rect x="308.16" y="109.84" width="150.68" height="36.85" rx="3.6" fill="none" stroke="#042433" stroke-width="2.1" />
+      <text transform="translate(383.8 135.96) scale(1.053 1)" text-anchor="middle" font-family="Inter" font-size="19.65" font-weight="700" fill="#000000">Buffer</text>
+      <g transform="translate(459.7 129.26999999999998) rotate(0.0)">
+        <line x1="0" y1="0" x2="53.099999999999966" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 60.099999999999966 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <g transform="translate(706.36 129.51999999999998) rotate(0.0)">
+        <line x1="0" y1="0" x2="22.389999999999986" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 29.389999999999986 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+    </g>
+    <g id="data-lane-1">
+      <g transform="translate(32.45 192.14) rotate(0.0)">
+        <line x1="0" y1="0" x2="23.15" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 30.15 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <g transform="translate(247 192.14) rotate(0.0)">
+        <line x1="0" y1="0" x2="54.160000000000025" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 61.160000000000025 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <rect x="308.16" y="174.5" width="150.68" height="36.85" rx="3.6" fill="none" stroke="#042433" stroke-width="2.1" />
+      <text transform="translate(383.8 200.62) scale(1.053 1)" text-anchor="middle" font-family="Inter" font-size="19.65" font-weight="700" fill="#000000">Buffer</text>
+      <g transform="translate(459.7 193.14999999999998) rotate(0.0)">
+        <line x1="0" y1="0" x2="53.099999999999966" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 60.099999999999966 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <g transform="translate(706.36 193.39999999999998) rotate(0.0)">
+        <line x1="0" y1="0" x2="22.389999999999986" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 29.389999999999986 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+    </g>
+    <g id="data-lane-2">
+      <g transform="translate(32.45 258.49) rotate(0.0)">
+        <line x1="0" y1="0" x2="23.15" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 30.15 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <g transform="translate(247 258.49) rotate(0.0)">
+        <line x1="0" y1="0" x2="54.160000000000025" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 61.160000000000025 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <rect x="308.16" y="239.16" width="150.68" height="36.85" rx="3.6" fill="none" stroke="#042433" stroke-width="2.1" />
+      <text transform="translate(383.8 265.28) scale(1.053 1)" text-anchor="middle" font-family="Inter" font-size="19.65" font-weight="700" fill="#000000">Buffer</text>
+      <g transform="translate(459.7 259.5) rotate(0.0)">
+        <line x1="0" y1="0" x2="53.099999999999966" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 60.099999999999966 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <g transform="translate(706.36 259.75) rotate(0.0)">
+        <line x1="0" y1="0" x2="22.389999999999986" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 29.389999999999986 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+    </g>
+    <g id="data-lane-3">
+      <g transform="translate(32.45 322.34000000000003) rotate(0.0)">
+        <line x1="0" y1="0" x2="23.15" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 30.15 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <g transform="translate(247 322.34000000000003) rotate(0.0)">
+        <line x1="0" y1="0" x2="54.160000000000025" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 61.160000000000025 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <rect x="308.16" y="304.72" width="150.68" height="36.85" rx="3.6" fill="none" stroke="#042433" stroke-width="2.1" />
+      <text transform="translate(383.8 330.84000000000003) scale(1.053 1)" text-anchor="middle" font-family="Inter" font-size="19.65" font-weight="700" fill="#000000">Buffer</text>
+      <g transform="translate(459.7 323.35) rotate(0.0)">
+        <line x1="0" y1="0" x2="53.099999999999966" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 60.099999999999966 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+      <g transform="translate(706.36 323.6) rotate(0.0)">
+        <line x1="0" y1="0" x2="22.389999999999986" y2="0" stroke="#000000" stroke-width="2.1" />
+        <path d="M 29.389999999999986 0 l -8.5 -4.5 v 9 Z" fill="#000000" />
+      </g>
+    </g>
+    <text transform="translate(383.5 401.3) scale(1 1)" text-anchor="middle" font-family="Liberation Sans" font-size="23.5" font-weight="700" fill="#000000">(a)</text>
+  </g>
+  <g id="temporal-permutation-example">
+    <path d="M801.7 40.6 h6 V59.31999999999999 h3 l-6 6 -6 -6 h3 Z" stroke="#042433" stroke-width="2.1" fill="#D1D1D1" />
+    <rect x="868.33" y="40.6" width="6" height="29.71999999999999" rx="0" fill="#D1D1D1" stroke="#042433" stroke-width="2.1" />
+    <path d="M868.88 106.42 h6 V125.28 h3 l-6 6 -6 -6 h3 Z" stroke="#042433" stroke-width="2.1" fill="#D1D1D1" />
+    <rect x="933.55" y="40.6" width="6" height="29.71999999999999" rx="0" fill="#D1D1D1" stroke="#042433" stroke-width="2.1" />
+    <rect x="934.3" y="106.42" width="6" height="29.86" rx="0" fill="#D1D1D1" stroke="#042433" stroke-width="2.1" />
+    <path d="M934.43 172.38 h6 V192.19 h3 l-6 6 -6 -6 h3 Z" stroke="#042433" stroke-width="2.1" fill="#D1D1D1" />
+    <rect x="999.57" y="40.6" width="6" height="29.71999999999999" rx="0" fill="#D1D1D1" stroke="#042433" stroke-width="2.1" />
+    <rect x="1000.28" y="106.42" width="6" height="29.86" rx="0" fill="#D1D1D1" stroke="#042433" stroke-width="2.1" />
+    <rect x="1000.96" y="172.38" width="6" height="30.810000000000002" rx="0" fill="#D1D1D1" stroke="#042433" stroke-width="2.1" />
+    <path d="M1000.65 239.29000000000002 h6 V258.19 h3 l-6 6 -6 -6 h3 Z" stroke="#042433" stroke-width="2.1" fill="#D1D1D1" />
+    <g id="coefficient-row-0">
+      <rect x="770.39" y="67.22" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(801.54 93.56) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[0]</text>
+      <rect x="837.04" y="67.67999999999999" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(868.1899999999999 94.02) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[7]</text>
+      <rect x="903.49" y="67.67999999999999" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(934.64 94.02) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[10]</text>
+      <rect x="970.18" y="67.22" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(1001.3299999999999 93.56) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[13]</text>
+    </g>
+    <g id="coefficient-row-1">
+      <rect x="770.75" y="133.18" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(801.9 159.52) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[1]</text>
+      <rect x="837.4" y="133.64000000000001" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(868.55 159.98000000000002) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[4]</text>
+      <rect x="903.85" y="133.64000000000001" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(935.0 159.98000000000002) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[11]</text>
+      <rect x="970.54" y="133.18" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(1001.6899999999999 159.52) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[14]</text>
+    </g>
+    <g id="coefficient-row-2">
+      <rect x="770.75" y="200.09" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(801.9 226.43) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[2]</text>
+      <rect x="837.4" y="200.55" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(868.55 226.89000000000001) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[5]</text>
+      <rect x="903.85" y="200.55" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(935.0 226.89000000000001) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[8]</text>
+      <rect x="970.54" y="200.09" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(1001.6899999999999 226.43) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[15]</text>
+    </g>
+    <g id="coefficient-row-3">
+      <rect x="771.09" y="266.09" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(802.24 292.42999999999995) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[3]</text>
+      <rect x="837.74" y="266.54999999999995" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(868.89 292.88999999999993) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[6]</text>
+      <rect x="904.19" y="266.54999999999995" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(935.34 292.88999999999993) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[9]</text>
+      <rect x="970.88" y="266.09" width="66.65" height="36.8" rx="3.5" fill="#FFFFFF" stroke="#000000" stroke-width="2.1" />
+      <text transform="translate(1002.03 292.42999999999995) scale(1 1)" text-anchor="middle" font-family="Nimbus Roman" font-size="24" font-weight="400" fill="#000000">
+        <tspan font-weight="700">c</tspan>[12]</text>
+    </g>
+    <g id="parallel-write">
+      <path d="M769 61.5 a6.5 6.5 0 0 1 6.5 -6.5 h57.900000000000006 a6.5 6.5 0 0 1 6.5 6.5 v251.89999999999998 a6.5 6.5 0 0 1 -6.5 6.5 h-57.900000000000006 a6.5 6.5 0 0 1 -6.5 -6.5 Z" fill="none" stroke="#990000" stroke-width="3.15" stroke-dasharray="25.3 9.48" />
+      <g transform="translate(804.5 340.2) rotate(-90.0)">
+        <line x1="0" y1="0" x2="12.5" y2="0" stroke="#990000" stroke-width="2.1" />
+        <path d="M 19.5 0 l -8.5 -4.5 v 9 Z" fill="#990000" />
+      </g>
+      <text transform="translate(802.3 359) scale(1.06 1)" text-anchor="middle" font-family="Inter" font-size="19.65" font-weight="700" fill="#990000">write in</text>
+      <text transform="translate(803.5 385.79) scale(1.126 1)" text-anchor="middle" font-family="Liberation Sans" font-size="19.65" font-weight="700" fill="#990000">parallel</text>
+    </g>
+    <g id="parallel-read">
+      <path d="M0 6 a6 6 0 0 1 6 -6 h30.200000000000003 a6 6 0 0 1 6 6 v337.8 a6 6 0 0 1 -6 6 h-30.200000000000003 a6 6 0 0 1 -6 -6 Z" fill="none" stroke="#FFCC01" stroke-width="3.15" stroke-dasharray="25.3 9.48" transform="translate(764.5 74.3) rotate(-44.55)" />
+      <g transform="translate(1010.2 340.2) rotate(-90.0)">
+        <line x1="0" y1="0" x2="12.5" y2="0" stroke="#FFCC01" stroke-width="2.1" />
+        <path d="M 19.5 0 l -8.5 -4.5 v 9 Z" fill="#FFCC01" />
+      </g>
+      <text transform="translate(1008.3 359) scale(1.06 1)" text-anchor="middle" font-family="Inter" font-size="19.65" font-weight="700" fill="#FFCC01">read in</text>
+      <text transform="translate(1012.0 385.79) scale(1.126 1)" text-anchor="middle" font-family="Liberation Sans" font-size="19.65" font-weight="700" fill="#FFCC01">parallel</text>
+    </g>
+    <text transform="translate(906.5 401.3) scale(1 1)" text-anchor="middle" font-family="Liberation Sans" font-size="23.5" font-weight="700" fill="#000000">(b)</text>
+  </g>
+</svg>

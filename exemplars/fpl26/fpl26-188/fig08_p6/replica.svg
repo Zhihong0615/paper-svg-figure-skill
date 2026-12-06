@@ -1,0 +1,228 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="DejaVu Sans" xmlns="http://www.w3.org/2000/svg" width="1145" height="677" viewBox="0 0 1145 677">
+  <title>SpikingFormer-2-512 latency breakdown</title>
+  <rect width="1145" height="677" fill="#ffffff" />
+  <g id="block-comparisons">
+    <g id="Enc0-SSA">
+      <g id="Enc0-SSA-B">
+        <g aria-label="Weight">
+          <rect x="176.6000" y="434.6629" width="69.5700" height="100.0871" fill="#9d9e9d" />
+          <rect x="176.6000" y="434.6629" width="69.5700" height="100.0871" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Buffer">
+          <rect x="176.6000" y="423.8451" width="69.5700" height="10.8178" fill="#f28e2b" />
+          <path d="M176.600,433.957 L177.306,434.663 M202.034,423.845 L212.852,434.663 M237.580,423.845 L246.170,432.435" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="176.6000" y="423.8451" width="69.5700" height="10.8178" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Calculation">
+          <rect x="176.6000" y="271.0759" width="69.5700" height="152.7692" fill="#4e79a7" />
+          <path d="M176.600,271.472 L176.996,271.076 M176.600,292.794 L198.318,271.076 M176.600,314.116 L219.640,271.076 M176.600,335.438 L240.962,271.076 M176.600,356.760 L246.170,287.190 M176.600,378.082 L246.170,308.512 M176.600,399.404 L246.170,329.834 M176.600,420.726 L246.170,351.156 M194.803,423.845 L246.170,372.478 M216.125,423.845 L246.170,393.800 M237.447,423.845 L246.170,415.122" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="176.6000" y="271.0759" width="69.5700" height="152.7692" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+      </g>
+      <g id="Enc0-SSA-G2">
+        <g aria-label="Weight">
+          <rect x="246.1700" y="411.7079" width="69.5700" height="123.0421" fill="#9d9e9d" />
+          <rect x="246.1700" y="411.7079" width="69.5700" height="123.0421" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Buffer">
+          <rect x="246.1700" y="395.5251" width="69.5700" height="16.1828" fill="#f28e2b" />
+          <path d="M246.170,396.889 L260.989,411.708 M280.352,395.525 L296.535,411.708" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="246.1700" y="395.5251" width="69.5700" height="16.1828" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Calculation">
+          <rect x="246.1700" y="270.0205" width="69.5700" height="125.5047" fill="#4e79a7" />
+          <path d="M246.170,287.190 L263.339,270.020 M246.170,308.512 L284.661,270.020 M246.170,329.834 L305.983,270.020 M246.170,351.156 L315.740,281.586 M246.170,372.478 L315.740,302.908 M246.170,393.800 L315.740,324.230 M265.767,395.525 L315.740,345.552 M287.089,395.525 L315.740,366.874 M308.411,395.525 L315.740,388.196" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="246.1700" y="270.0205" width="69.5700" height="125.5047" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+      </g>
+    </g>
+    <g id="Enc0-FFN">
+      <g id="Enc0-FFN-B">
+        <g aria-label="Weight">
+          <rect x="408.3500" y="513.0263" width="69.5700" height="21.7236" fill="#9d9e9d" />
+          <rect x="408.3500" y="513.0263" width="69.5700" height="21.7236" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Buffer">
+          <rect x="408.3500" y="507.7493" width="69.5700" height="5.2770" fill="#f28e2b" />
+          <path d="M428.122,507.749 L433.399,513.026 M463.668,507.749 L468.945,513.026" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="408.3500" y="507.7493" width="69.5700" height="5.2770" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Calculation">
+          <rect x="408.3500" y="402.6491" width="69.5700" height="105.1003" fill="#4e79a7" />
+          <path d="M408.350,423.518 L429.219,402.649 M408.350,444.840 L450.541,402.649 M408.350,466.162 L471.863,402.649 M408.350,487.484 L477.920,417.914 M409.407,507.749 L477.920,439.236 M430.729,507.749 L477.920,460.558 M452.051,507.749 L477.920,481.880 M473.373,507.749 L477.920,503.202" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="408.3500" y="402.6491" width="69.5700" height="105.1003" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+      </g>
+      <g id="Enc0-FFN-G2">
+        <g aria-label="Weight">
+          <rect x="477.9200" y="491.2147" width="69.5700" height="43.5352" fill="#9d9e9d" />
+          <rect x="477.9200" y="491.2147" width="69.5700" height="43.5352" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Buffer">
+          <rect x="477.9200" y="483.1233" width="69.5700" height="8.0914" fill="#f28e2b" />
+          <path d="M477.920,486.455 L482.680,491.215 M510.134,483.123 L518.226,491.215 M545.680,483.123 L547.490,484.933" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="477.9200" y="483.1233" width="69.5700" height="8.0914" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Calculation">
+          <rect x="477.9200" y="402.0334" width="69.5700" height="81.0899" fill="#4e79a7" />
+          <path d="M477.920,417.914 L493.801,402.033 M477.920,439.236 L515.123,402.033 M477.920,460.558 L536.445,402.033 M477.920,481.880 L547.490,412.310 M497.999,483.123 L547.490,433.632 M519.321,483.123 L547.490,454.954 M540.643,483.123 L547.490,476.276" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="477.9200" y="402.0334" width="69.5700" height="81.0899" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+      </g>
+    </g>
+    <g id="Enc1-SSA">
+      <g id="Enc1-SSA-B">
+        <g aria-label="Weight">
+          <rect x="640.1000" y="474.4163" width="69.5700" height="60.3337" fill="#9d9e9d" />
+          <rect x="640.1000" y="474.4163" width="69.5700" height="60.3337" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Buffer">
+          <rect x="640.1000" y="460.6081" width="69.5700" height="13.8082" fill="#f28e2b" />
+          <path d="M640.100,470.905 L643.611,474.416 M665.349,460.608 L679.157,474.416 M700.895,460.608 L709.670,469.383" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="640.1000" y="460.6081" width="69.5700" height="13.8082" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Calculation">
+          <rect x="640.1000" y="162.0179" width="69.5700" height="298.5903" fill="#4e79a7" />
+          <path d="M640.100,170.446 L648.528,162.018 M640.100,191.768 L669.850,162.018 M640.100,213.090 L691.172,162.018 M640.100,234.412 L709.670,164.842 M640.100,255.734 L709.670,186.164 M640.100,277.056 L709.670,207.486 M640.100,298.378 L709.670,228.808 M640.100,319.700 L709.670,250.130 M640.100,341.022 L709.670,271.452 M640.100,362.344 L709.670,292.774 M640.100,383.666 L709.670,314.096 M640.100,404.988 L709.670,335.418 M640.100,426.310 L709.670,356.740 M640.100,447.632 L709.670,378.062 M648.446,460.608 L709.670,399.384 M669.768,460.608 L709.670,420.706 M691.090,460.608 L709.670,442.028" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="640.1000" y="162.0179" width="69.5700" height="298.5903" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+      </g>
+      <g id="Enc1-SSA-G2">
+        <g aria-label="Weight">
+          <rect x="709.6700" y="474.0645" width="69.5700" height="60.6855" fill="#9d9e9d" />
+          <rect x="709.6700" y="474.0645" width="69.5700" height="60.6855" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Buffer">
+          <rect x="709.6700" y="455.6830" width="69.5700" height="18.3816" fill="#f28e2b" />
+          <path d="M709.670,469.383 L714.351,474.064 M731.516,455.683 L749.898,474.065 M767.062,455.683 L779.240,467.861" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="709.6700" y="455.6830" width="69.5700" height="18.3816" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Calculation">
+          <rect x="709.6700" y="237.9187" width="69.5700" height="217.7642" fill="#4e79a7" />
+          <path d="M709.670,250.130 L721.881,237.919 M709.670,271.452 L743.203,237.919 M709.670,292.774 L764.525,237.919 M709.670,314.096 L779.240,244.526 M709.670,335.418 L779.240,265.848 M709.670,356.740 L779.240,287.170 M709.670,378.062 L779.240,308.492 M709.670,399.384 L779.240,329.814 M709.670,420.706 L779.240,351.136 M709.670,442.028 L779.240,372.458 M717.337,455.683 L779.240,393.780 M738.659,455.683 L779.240,415.102 M759.981,455.683 L779.240,436.424" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="709.6700" y="237.9187" width="69.5700" height="217.7642" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+      </g>
+    </g>
+    <g id="Enc1-FFN">
+      <g id="Enc1-FFN-B">
+        <g aria-label="Weight">
+          <rect x="871.8500" y="523.5803" width="69.5700" height="11.1697" fill="#9d9e9d" />
+          <rect x="871.8500" y="523.5803" width="69.5700" height="11.1697" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Buffer">
+          <rect x="871.8500" y="518.3033" width="69.5700" height="5.2770" fill="#f28e2b" />
+          <path d="M900.774,518.303 L906.051,523.580 M936.320,518.303 L941.420,523.403" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="871.8500" y="518.3033" width="69.5700" height="5.2770" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Calculation">
+          <rect x="871.8500" y="343.3708" width="69.5700" height="174.9326" fill="#4e79a7" />
+          <path d="M871.850,343.814 L872.293,343.371 M871.850,365.136 L893.615,343.371 M871.850,386.458 L914.937,343.371 M871.850,407.780 L936.259,343.371 M871.850,429.102 L941.420,359.532 M871.850,450.424 L941.420,380.854 M871.850,471.746 L941.420,402.176 M871.850,493.068 L941.420,423.498 M871.850,514.390 L941.420,444.820 M889.259,518.303 L941.420,466.142 M910.581,518.303 L941.420,487.464 M931.903,518.303 L941.420,508.786" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="871.8500" y="343.3708" width="69.5700" height="174.9326" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+      </g>
+      <g id="Enc1-FFN-G2">
+        <g aria-label="Weight">
+          <rect x="941.4200" y="503.5278" width="69.5700" height="31.2222" fill="#9d9e9d" />
+          <rect x="941.4200" y="503.5278" width="69.5700" height="31.2222" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Buffer">
+          <rect x="941.4200" y="495.3484" width="69.5700" height="8.1793" fill="#f28e2b" />
+          <path d="M948.911,495.348 L957.091,503.528 M984.457,495.348 L992.637,503.528" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="941.4200" y="495.3484" width="69.5700" height="8.1793" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+        <g aria-label="Calculation">
+          <rect x="941.4200" y="379.6062" width="69.5700" height="115.7422" fill="#4e79a7" />
+          <path d="M941.420,380.854 L942.668,379.606 M941.420,402.176 L963.990,379.606 M941.420,423.498 L985.312,379.606 M941.420,444.820 L1006.634,379.606 M941.420,466.142 L1010.990,396.572 M941.420,487.464 L1010.990,417.894 M954.858,495.348 L1010.990,439.216 M976.180,495.348 L1010.990,460.538 M997.502,495.348 L1010.990,481.860" fill="none" stroke="#000000" stroke-width="1.7800" />
+          <rect x="941.4200" y="379.6062" width="69.5700" height="115.7422" fill="none" stroke="#000000" stroke-width="1.7800" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="category-labels">
+    <line x1="211.3850" y1="534.7500" x2="211.3850" y2="550.3000" stroke="#000000" stroke-width="3.5500" />
+    <text x="211.3850" y="589" font-size="31.1000" text-anchor="middle">B</text>
+    <line x1="280.9550" y1="534.7500" x2="280.9550" y2="550.3000" stroke="#000000" stroke-width="3.5500" />
+    <text x="280.9550" y="589" font-size="31.1000" text-anchor="middle">G2</text>
+    <text x="246.1700" y="648" font-size="31.1000" text-anchor="middle">Enc0.SSA</text>
+    <line x1="443.1350" y1="534.7500" x2="443.1350" y2="550.3000" stroke="#000000" stroke-width="3.5500" />
+    <text x="443.1350" y="589" font-size="31.1000" text-anchor="middle">B</text>
+    <line x1="512.7050" y1="534.7500" x2="512.7050" y2="550.3000" stroke="#000000" stroke-width="3.5500" />
+    <text x="512.7050" y="589" font-size="31.1000" text-anchor="middle">G2</text>
+    <text x="477.9200" y="648" font-size="31.1000" text-anchor="middle">Enc0.FFN</text>
+    <line x1="674.8850" y1="534.7500" x2="674.8850" y2="550.3000" stroke="#000000" stroke-width="3.5500" />
+    <text x="674.8850" y="589" font-size="31.1000" text-anchor="middle">B</text>
+    <line x1="744.4550" y1="534.7500" x2="744.4550" y2="550.3000" stroke="#000000" stroke-width="3.5500" />
+    <text x="744.4550" y="589" font-size="31.1000" text-anchor="middle">G2</text>
+    <text x="709.6700" y="648" font-size="31.1000" text-anchor="middle">Enc1.SSA</text>
+    <line x1="906.6350" y1="534.7500" x2="906.6350" y2="550.3000" stroke="#000000" stroke-width="3.5500" />
+    <text x="906.6350" y="589" font-size="31.1000" text-anchor="middle">B</text>
+    <line x1="976.2050" y1="534.7500" x2="976.2050" y2="550.3000" stroke="#000000" stroke-width="3.5500" />
+    <text x="976.2050" y="589" font-size="31.1000" text-anchor="middle">G2</text>
+    <text x="941.4200" y="648" font-size="31.1000" text-anchor="middle">Enc1.FFN</text>
+  </g>
+  <g id="grid">
+    <line x1="362.0450" y1="143" x2="362.0450" y2="534.7500" stroke="#d9d9d9" stroke-width="1.7800" />
+    <line x1="593.7950" y1="143" x2="593.7950" y2="534.7500" stroke="#d9d9d9" stroke-width="1.7800" />
+    <line x1="825.5450" y1="143" x2="825.5450" y2="534.7500" stroke="#d9d9d9" stroke-width="1.7800" />
+    <line x1="134.8800" y1="446.8000" x2="1054.4000" y2="446.8000" stroke="#b0b0b0" stroke-width="1.7800" stroke-dasharray="6.575 2.844" stroke-opacity=".30" />
+    <line x1="134.8800" y1="358.8500" x2="1054.4000" y2="358.8500" stroke="#b0b0b0" stroke-width="1.7800" stroke-dasharray="6.575 2.844" stroke-opacity=".30" />
+    <line x1="134.8800" y1="270.9000" x2="1054.4000" y2="270.9000" stroke="#b0b0b0" stroke-width="1.7800" stroke-dasharray="6.575 2.844" stroke-opacity=".30" />
+    <line x1="134.8800" y1="182.9500" x2="1054.4000" y2="182.9500" stroke="#b0b0b0" stroke-width="1.7800" stroke-dasharray="6.575 2.844" stroke-opacity=".30" />
+  </g>
+  <g id="axes">
+    <line x1="119.3500" y1="534.7500" x2="134.8800" y2="534.7500" stroke="#000000" stroke-width="3.5500" />
+    <text x="88.2800" y="547.9200" font-size="35.5500" text-anchor="middle">0</text>
+    <line x1="119.3500" y1="446.8000" x2="134.8800" y2="446.8000" stroke="#000000" stroke-width="3.5500" />
+    <text x="88.2800" y="459.9700" font-size="35.5500" text-anchor="middle">1</text>
+    <line x1="119.3500" y1="358.8500" x2="134.8800" y2="358.8500" stroke="#000000" stroke-width="3.5500" />
+    <text x="88.2800" y="372.0200" font-size="35.5500" text-anchor="middle">2</text>
+    <line x1="119.3500" y1="270.9000" x2="134.8800" y2="270.9000" stroke="#000000" stroke-width="3.5500" />
+    <text x="88.2800" y="284.0700" font-size="35.5500" text-anchor="middle">3</text>
+    <line x1="119.3500" y1="182.9500" x2="134.8800" y2="182.9500" stroke="#000000" stroke-width="3.5500" />
+    <text x="88.2800" y="196.1200" font-size="35.5500" text-anchor="middle">4</text>
+    <line x1="134.8800" y1="141.6500" x2="134.8800" y2="536.3000" stroke="#000000" stroke-width="3.1100" />
+    <line x1="134.8800" y1="534.7500" x2="1054.4000" y2="534.7500" stroke="#000000" stroke-width="3.1100" />
+    <text x="0" y="0" font-size="40" text-anchor="middle" transform="translate(51 339) rotate(-90)">Cycles</text>
+    <text x="135.0500" y="126" font-size="35.5500" text-anchor="start">×10</text>
+    <text x="209.7000" y="113.3000" font-size="24.9000" text-anchor="start">5</text>
+  </g>
+  <g id="legend">
+    <g aria-label="Weight">
+      <rect x="302.6500" y="79.2000" width="37.3000" height="21.8500" fill="#9d9e9d" />
+      <rect x="302.6500" y="79.2000" width="37.3000" height="21.8500" fill="none" stroke="#000000" stroke-width="1.7800" />
+    </g>
+    <text x="352.4000" y="101" font-size="31.1000" text-anchor="start">Weight</text>
+    <g aria-label="Buffer">
+      <rect x="488.9600" y="79.2000" width="37.3000" height="21.8500" fill="#f28e2b" />
+      <path d="M497.217,79.200 L519.067,101.050" fill="none" stroke="#000000" stroke-width="1.7800" />
+      <rect x="488.9600" y="79.2000" width="37.3000" height="21.8500" fill="none" stroke="#000000" stroke-width="1.7800" />
+    </g>
+    <text x="538.7100" y="101" font-size="31.1000" text-anchor="start">Buffer</text>
+    <g aria-label="Calculation">
+      <rect x="661.6200" y="79.2000" width="37.3000" height="21.8500" fill="#4e79a7" />
+      <path d="M661.620,84.960 L667.380,79.200 M666.852,101.050 L688.702,79.200 M688.174,101.050 L698.920,90.304" fill="none" stroke="#000000" stroke-width="1.7800" />
+      <rect x="661.6200" y="79.2000" width="37.3000" height="21.8500" fill="none" stroke="#000000" stroke-width="1.7800" />
+    </g>
+    <text x="711.3700" y="101" font-size="31.1000" text-anchor="start">Calculation</text>
+  </g>
+  <defs>
+    <clipPath id="page-crop">
+      <rect x="20" y="20" width="1105" height="637" />
+    </clipPath>
+  </defs>
+  <g id="page-fragments" clip-path="url(#page-crop)" font-family="Liberation Serif">
+    <text x="254" y="28" font-size="40" text-anchor="start">i</text>
+    <text x="1108" y="94" font-size="41" text-anchor="start">T</text>
+    <text x="1108" y="144" font-size="41" text-anchor="start">p</text>
+    <text x="1108" y="193" font-size="41" text-anchor="start">th</text>
+    <text x="1108" y="575" font-size="41" text-anchor="start">p</text>
+    <text x="1108" y="625" font-size="41" text-anchor="start">c</text>
+    <text x="1108" y="673" font-size="41" text-anchor="start">th</text>
+    <line x1="1117.2000" y1="214" x2="1135" y2="214" stroke="#000000" stroke-width="3.5500" />
+    <line x1="1117.2000" y1="273.9000" x2="1135" y2="273.9000" stroke="#000000" stroke-width="2" />
+    <line x1="1117.2000" y1="408.1000" x2="1135" y2="408.1000" stroke="#000000" stroke-width="3.5500" />
+    <line x1="1117.2000" y1="456.5000" x2="1135" y2="456.5000" stroke="#000000" stroke-width="3.5500" />
+  </g>
+</svg>

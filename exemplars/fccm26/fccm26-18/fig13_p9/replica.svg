@@ -1,0 +1,184 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="958" height="503" viewBox="0 0 958 503">
+  <title>End-to-end and decoding speedups of FPGA accelerators</title>
+  <rect x="0" y="0" width="958" height="503" fill="#ffffff" />
+  <g id="end-to-end">
+    <g id="end-to-end-bars">
+      <g id="end-to-end-group-1">
+        <rect x="103.4223" y="222.46" width="21.3523" height="15.3" fill="#1f77b4" stroke="#000000" stroke-width="1.85" />
+        <rect x="124.7745" y="190.177" width="21.3523" height="47.583" fill="#ff7f0e" stroke="#000000" stroke-width="1.85" />
+        <rect x="146.1268" y="143.359" width="21.3523" height="94.401" fill="#2ca02c" stroke="#000000" stroke-width="1.85" />
+        <rect x="167.479" y="97" width="21.3523" height="140.76" fill="#9467bd" stroke="#000000" stroke-width="1.85" />
+      </g>
+      <g id="end-to-end-group-2">
+        <rect x="210.1835" y="222.46" width="21.3523" height="15.3" fill="#1f77b4" stroke="#000000" stroke-width="1.85" />
+        <rect x="231.5358" y="203.641" width="21.3523" height="34.119" fill="#ff7f0e" stroke="#000000" stroke-width="1.85" />
+        <rect x="252.8881" y="174.418" width="21.3523" height="63.342" fill="#2ca02c" stroke="#000000" stroke-width="1.85" />
+        <rect x="274.2403" y="129.895" width="21.3523" height="107.865" fill="#9467bd" stroke="#000000" stroke-width="1.85" />
+      </g>
+      <g id="end-to-end-group-3">
+        <rect x="316.9448" y="222.46" width="21.3523" height="15.3" fill="#1f77b4" stroke="#000000" stroke-width="1.85" />
+        <rect x="338.2971" y="207.466" width="21.3523" height="30.294" fill="#ff7f0e" stroke="#000000" stroke-width="1.85" />
+        <rect x="359.6494" y="187.729" width="21.3523" height="50.031" fill="#2ca02c" stroke="#000000" stroke-width="1.85" />
+        <rect x="381.0016" y="140.146" width="21.3523" height="97.614" fill="#9467bd" stroke="#000000" stroke-width="1.85" />
+      </g>
+      <g id="end-to-end-group-4">
+        <rect x="423.7061" y="222.46" width="21.3523" height="15.3" fill="#1f77b4" stroke="#000000" stroke-width="1.85" />
+        <rect x="445.0584" y="150.703" width="21.3523" height="87.057" fill="#ff7f0e" stroke="#000000" stroke-width="1.85" />
+        <rect x="466.4106" y="102.508" width="21.3523" height="135.252" fill="#2ca02c" stroke="#000000" stroke-width="1.85" />
+        <rect x="487.7629" y="70.837" width="21.3523" height="166.923" fill="#9467bd" stroke="#000000" stroke-width="1.85" />
+      </g>
+      <g id="end-to-end-group-5">
+        <rect x="530.4674" y="222.46" width="21.3523" height="15.3" fill="#1f77b4" stroke="#000000" stroke-width="1.85" />
+        <rect x="551.8197" y="189.259" width="21.3523" height="48.501" fill="#ff7f0e" stroke="#000000" stroke-width="1.85" />
+        <rect x="573.1719" y="162.025" width="21.3523" height="75.735" fill="#2ca02c" stroke="#000000" stroke-width="1.85" />
+        <rect x="594.5242" y="109.699" width="21.3523" height="128.061" fill="#9467bd" stroke="#000000" stroke-width="1.85" />
+      </g>
+      <g id="end-to-end-group-6">
+        <rect x="637.2287" y="222.46" width="21.3523" height="15.3" fill="#1f77b4" stroke="#000000" stroke-width="1.85" />
+        <rect x="658.581" y="203.488" width="21.3523" height="34.272" fill="#ff7f0e" stroke="#000000" stroke-width="1.85" />
+        <rect x="679.9332" y="183.445" width="21.3523" height="54.315" fill="#2ca02c" stroke="#000000" stroke-width="1.85" />
+        <rect x="701.2855" y="133.261" width="21.3523" height="104.499" fill="#9467bd" stroke="#000000" stroke-width="1.85" />
+      </g>
+    </g>
+    <g id="end-to-end-axes">
+      <rect x="82.07" y="21.09" width="661.92" height="216.67" fill="none" stroke="black" stroke-width="1.52" />
+      <line x1="75.47" y1="237.76" x2="82.07" y2="237.76" stroke="black" stroke-width="1.52" />
+      <text x="69.17" y="244.56" text-anchor="end" font-family="DejaVu Sans" font-size="18.25">0</text>
+      <line x1="75.47" y1="161.26" x2="82.07" y2="161.26" stroke="black" stroke-width="1.52" />
+      <text x="69.17" y="168.06" text-anchor="end" font-family="DejaVu Sans" font-size="18.25">5</text>
+      <line x1="75.47" y1="84.76" x2="82.07" y2="84.76" stroke="black" stroke-width="1.52" />
+      <text x="69.17" y="91.56" text-anchor="end" font-family="DejaVu Sans" font-size="18.25">10</text>
+      <line x1="146.1268" y1="237.76" x2="146.1268" y2="244.26" stroke="black" stroke-width="1.52" />
+      <line x1="252.8881" y1="237.76" x2="252.8881" y2="244.26" stroke="black" stroke-width="1.52" />
+      <line x1="359.6494" y1="237.76" x2="359.6494" y2="244.26" stroke="black" stroke-width="1.52" />
+      <line x1="466.4106" y1="237.76" x2="466.4106" y2="244.26" stroke="black" stroke-width="1.52" />
+      <line x1="573.1719" y1="237.76" x2="573.1719" y2="244.26" stroke="black" stroke-width="1.52" />
+      <line x1="679.9332" y1="237.76" x2="679.9332" y2="244.26" stroke="black" stroke-width="1.52" />
+      <text x="34.6" y="129.925" text-anchor="middle" font-family="DejaVu Sans" font-size="18.25" transform="rotate(-90 34.6 129.92499999999998)">End-to-End Speedup</text>
+    </g>
+  </g>
+  <g id="decoding">
+    <g id="decoding-bars">
+      <g id="decoding-group-1">
+        <rect x="103.4223" y="400.64" width="21.3523" height="25.75" fill="#1f77b4" stroke="#000000" stroke-width="1.85" />
+        <rect x="124.7745" y="378.289" width="21.3523" height="48.101" fill="#ff7f0e" stroke="#000000" stroke-width="1.85" />
+        <rect x="146.1268" y="340.6425" width="21.3523" height="85.7475" fill="#2ca02c" stroke="#000000" stroke-width="1.85" />
+        <rect x="167.479" y="269.315" width="21.3523" height="157.075" fill="#9467bd" stroke="#000000" stroke-width="1.85" />
+      </g>
+      <g id="decoding-group-2">
+        <rect x="210.1835" y="400.64" width="21.3523" height="25.75" fill="#1f77b4" stroke="#000000" stroke-width="1.85" />
+        <rect x="231.5358" y="378.289" width="21.3523" height="48.101" fill="#ff7f0e" stroke="#000000" stroke-width="1.85" />
+        <rect x="252.8881" y="339.6125" width="21.3523" height="86.7775" fill="#2ca02c" stroke="#000000" stroke-width="1.85" />
+        <rect x="274.2403" y="269.5725" width="21.3523" height="156.8175" fill="#9467bd" stroke="#000000" stroke-width="1.85" />
+      </g>
+      <g id="decoding-group-3">
+        <rect x="316.9448" y="400.64" width="21.3523" height="25.75" fill="#1f77b4" stroke="#000000" stroke-width="1.85" />
+        <rect x="338.2971" y="378.289" width="21.3523" height="48.101" fill="#ff7f0e" stroke="#000000" stroke-width="1.85" />
+        <rect x="359.6494" y="346.8225" width="21.3523" height="79.5675" fill="#2ca02c" stroke="#000000" stroke-width="1.85" />
+        <rect x="381.0016" y="269.315" width="21.3523" height="157.075" fill="#9467bd" stroke="#000000" stroke-width="1.85" />
+      </g>
+      <g id="decoding-group-4">
+        <rect x="423.7061" y="400.64" width="21.3523" height="25.75" fill="#1f77b4" stroke="#000000" stroke-width="1.85" />
+        <rect x="445.0584" y="378.289" width="21.3523" height="48.101" fill="#ff7f0e" stroke="#000000" stroke-width="1.85" />
+        <rect x="466.4106" y="358.6675" width="21.3523" height="67.7225" fill="#2ca02c" stroke="#000000" stroke-width="1.85" />
+        <rect x="487.7629" y="268.8" width="21.3523" height="157.59" fill="#9467bd" stroke="#000000" stroke-width="1.85" />
+      </g>
+      <g id="decoding-group-5">
+        <rect x="530.4674" y="400.64" width="21.3523" height="25.75" fill="#1f77b4" stroke="#000000" stroke-width="1.85" />
+        <rect x="551.8197" y="378.289" width="21.3523" height="48.101" fill="#ff7f0e" stroke="#000000" stroke-width="1.85" />
+        <rect x="573.1719" y="354.0325" width="21.3523" height="72.3575" fill="#2ca02c" stroke="#000000" stroke-width="1.85" />
+        <rect x="594.5242" y="269.315" width="21.3523" height="157.075" fill="#9467bd" stroke="#000000" stroke-width="1.85" />
+      </g>
+      <g id="decoding-group-6">
+        <rect x="637.2287" y="400.64" width="21.3523" height="25.75" fill="#1f77b4" stroke="#000000" stroke-width="1.85" />
+        <rect x="658.581" y="378.289" width="21.3523" height="48.101" fill="#ff7f0e" stroke="#000000" stroke-width="1.85" />
+        <rect x="679.9332" y="350.4275" width="21.3523" height="75.9625" fill="#2ca02c" stroke="#000000" stroke-width="1.85" />
+        <rect x="701.2855" y="269.315" width="21.3523" height="157.075" fill="#9467bd" stroke="#000000" stroke-width="1.85" />
+      </g>
+    </g>
+    <g id="decoding-axes">
+      <rect x="82.07" y="253.17" width="661.92" height="173.22" fill="none" stroke="black" stroke-width="1.52" />
+      <line x1="75.47" y1="426.39" x2="82.07" y2="426.39" stroke="black" stroke-width="1.52" />
+      <text x="69.17" y="433.19" text-anchor="end" font-family="DejaVu Sans" font-size="18.25">0</text>
+      <line x1="75.47" y1="374.89" x2="82.07" y2="374.89" stroke="black" stroke-width="1.52" />
+      <text x="69.17" y="381.69" text-anchor="end" font-family="DejaVu Sans" font-size="18.25">2</text>
+      <line x1="75.47" y1="323.39" x2="82.07" y2="323.39" stroke="black" stroke-width="1.52" />
+      <text x="69.17" y="330.19" text-anchor="end" font-family="DejaVu Sans" font-size="18.25">4</text>
+      <line x1="75.47" y1="271.89" x2="82.07" y2="271.89" stroke="black" stroke-width="1.52" />
+      <text x="69.17" y="278.69" text-anchor="end" font-family="DejaVu Sans" font-size="18.25">6</text>
+      <line x1="146.1268" y1="426.39" x2="146.1268" y2="432.89" stroke="black" stroke-width="1.52" />
+      <text x="146.1268" y="453.2" text-anchor="middle" font-family="DejaVu Sans" font-size="18.25">[32,16]</text>
+      <line x1="252.8881" y1="426.39" x2="252.8881" y2="432.89" stroke="black" stroke-width="1.52" />
+      <text x="252.8881" y="453.2" text-anchor="middle" font-family="DejaVu Sans" font-size="18.25">[32,64]</text>
+      <line x1="359.6494" y1="426.39" x2="359.6494" y2="432.89" stroke="black" stroke-width="1.52" />
+      <text x="359.6494" y="453.2" text-anchor="middle" font-family="DejaVu Sans" font-size="18.25">[32,256]</text>
+      <line x1="466.4106" y1="426.39" x2="466.4106" y2="432.89" stroke="black" stroke-width="1.52" />
+      <text x="466.4106" y="453.2" text-anchor="middle" font-family="DejaVu Sans" font-size="18.25">[128,16]</text>
+      <line x1="573.1719" y1="426.39" x2="573.1719" y2="432.89" stroke="black" stroke-width="1.52" />
+      <text x="573.1719" y="453.2" text-anchor="middle" font-family="DejaVu Sans" font-size="18.25">[128,64]</text>
+      <line x1="679.9332" y1="426.39" x2="679.9332" y2="432.89" stroke="black" stroke-width="1.52" />
+      <text x="679.9332" y="453.2" text-anchor="middle" font-family="DejaVu Sans" font-size="18.25">[128,256]</text>
+      <text x="46.4" y="340.28" text-anchor="middle" font-family="DejaVu Sans" font-size="18.25" transform="rotate(-90 46.4 340.28)">Decoding Speedup</text>
+      <text x="413.03" y="478.1" text-anchor="middle" font-family="DejaVu Sans" font-size="18.25">Inference Config ([input len, output len])</text>
+    </g>
+  </g>
+  <g id="end-to-end-mean">
+    <g id="end-to-end-mean-bars">
+      <g id="end-to-end-mean-group-1">
+        <rect x="820.1183" y="208.68" width="23.2283" height="24.15" fill="#1f77b4" stroke="#000000" stroke-width="1.85" />
+        <rect x="843.3467" y="164.0025" width="23.2283" height="68.8275" fill="#ff7f0e" stroke="#000000" stroke-width="1.85" />
+        <rect x="866.575" y="116.427" width="23.2283" height="116.403" fill="#2ca02c" stroke="#000000" stroke-width="1.85" />
+        <rect x="889.8033" y="40.8375" width="23.2283" height="191.9925" fill="#9467bd" stroke="#000000" stroke-width="1.85" />
+      </g>
+    </g>
+    <g id="end-to-end-mean-axes">
+      <rect x="796.89" y="21.72" width="139.37" height="211.11" fill="none" stroke="black" stroke-width="1.52" />
+      <line x1="790.29" y1="232.83" x2="796.89" y2="232.83" stroke="black" stroke-width="1.52" />
+      <text x="783.39" y="240.13" text-anchor="end" font-family="DejaVu Sans" font-size="19.2">0</text>
+      <line x1="790.29" y1="184.53" x2="796.89" y2="184.53" stroke="black" stroke-width="1.52" />
+      <text x="783.39" y="191.83" text-anchor="end" font-family="DejaVu Sans" font-size="19.2">2</text>
+      <line x1="790.29" y1="136.23" x2="796.89" y2="136.23" stroke="black" stroke-width="1.52" />
+      <text x="783.39" y="143.53" text-anchor="end" font-family="DejaVu Sans" font-size="19.2">4</text>
+      <line x1="790.29" y1="87.93" x2="796.89" y2="87.93" stroke="black" stroke-width="1.52" />
+      <text x="783.39" y="95.23" text-anchor="end" font-family="DejaVu Sans" font-size="19.2">6</text>
+      <line x1="790.29" y1="39.63" x2="796.89" y2="39.63" stroke="black" stroke-width="1.52" />
+      <text x="783.39" y="46.93" text-anchor="end" font-family="DejaVu Sans" font-size="19.2">8</text>
+      <line x1="866.575" y1="232.83" x2="866.575" y2="239.33" stroke="black" stroke-width="1.52" />
+    </g>
+  </g>
+  <g id="decoding-mean">
+    <g id="decoding-mean-bars">
+      <g id="decoding-mean-group-1">
+        <rect x="820.1183" y="420.42" width="23.2283" height="28.55" fill="#1f77b4" stroke="#000000" stroke-width="1.85" />
+        <rect x="843.3467" y="395.5815" width="23.2283" height="53.3885" fill="#ff7f0e" stroke="#000000" stroke-width="1.85" />
+        <rect x="866.575" y="362.749" width="23.2283" height="86.221" fill="#2ca02c" stroke="#000000" stroke-width="1.85" />
+        <rect x="889.8033" y="274.244" width="23.2283" height="174.726" fill="#9467bd" stroke="#000000" stroke-width="1.85" />
+      </g>
+    </g>
+    <g id="decoding-mean-axes">
+      <rect x="796.89" y="257.22" width="139.37" height="191.75" fill="none" stroke="black" stroke-width="1.52" />
+      <line x1="790.29" y1="448.97" x2="796.89" y2="448.97" stroke="black" stroke-width="1.52" />
+      <text x="783.39" y="456.27" text-anchor="end" font-family="DejaVu Sans" font-size="19.2">0</text>
+      <line x1="790.29" y1="391.87" x2="796.89" y2="391.87" stroke="black" stroke-width="1.52" />
+      <text x="783.39" y="399.17" text-anchor="end" font-family="DejaVu Sans" font-size="19.2">2</text>
+      <line x1="790.29" y1="334.77" x2="796.89" y2="334.77" stroke="black" stroke-width="1.52" />
+      <text x="783.39" y="342.07" text-anchor="end" font-family="DejaVu Sans" font-size="19.2">4</text>
+      <line x1="790.29" y1="277.67" x2="796.89" y2="277.67" stroke="black" stroke-width="1.52" />
+      <text x="783.39" y="284.97" text-anchor="end" font-family="DejaVu Sans" font-size="19.2">6</text>
+      <line x1="866.575" y1="448.97" x2="866.575" y2="455.47" stroke="black" stroke-width="1.52" />
+      <text x="866.575" y="477.2" text-anchor="middle" font-family="DejaVu Sans" font-size="19.2">Geomean</text>
+    </g>
+  </g>
+  <g id="method-legend">
+    <rect x="91.2" y="30.2" width="454.3" height="58.9" rx="4" fill="white" fill-opacity="0.8" stroke="#cccccc" stroke-opacity="0.8" stroke-width="1.8" />
+    <rect x="98.5" y="38.45" width="36.5" height="12.8" fill="#1f77b4" stroke="black" stroke-width="1.85" />
+    <text x="149.6" y="51.6" text-anchor="start" font-family="DejaVu Sans" font-size="18.25">Allo</text>
+    <rect x="98.5" y="65.1" width="36.5" height="12.8" fill="#ff7f0e" stroke="black" stroke-width="1.85" />
+    <text x="149.6" y="78.25" text-anchor="start" font-family="DejaVu Sans" font-size="18.25">InTAR</text>
+    <rect x="237.8" y="38.45" width="36.5" height="12.8" fill="#2ca02c" stroke="black" stroke-width="1.85" />
+    <text x="288.9" y="51.6" text-anchor="start" font-family="DejaVu Sans" font-size="18.25">FlightLLM</text>
+    <rect x="412.3" y="38.45" width="36.5" height="12.8" fill="#9467bd" stroke="black" stroke-width="1.85" />
+    <text x="463.4" y="51.6" text-anchor="start" font-family="DejaVu Sans" font-size="18.25">LUT-LLM</text>
+  </g>
+</svg>

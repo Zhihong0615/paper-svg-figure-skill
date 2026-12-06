@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1083" height="394" viewBox="0 0 1083 394">
+  <defs>
+    <marker id="arrowhead" markerWidth="16" markerHeight="16" refX="10" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 .7 L15 8 L0 15.3 L6.2 8 Z" fill="#4A5467" />
+    </marker>
+  </defs>
+  <rect width="1083" height="394" fill="#FFFFFF" />
+  <g id="simulator">
+    <rect x="265.2" y="21.55" width="796.3499999999999" height="330.18" fill="#F5F6F8" stroke="#34567A" stroke-width="1.48" />
+    <text x="776.9" y="66.7" fill="#1A202B" font-family="Liberation Sans" font-size="26.4" font-weight="normal" font-style="normal" text-anchor="start">IMC-FPGA Simulator</text>
+    <g id="system-scheduler">
+      <rect x="305.41" y="53.28" width="41.589999999999975" height="290.47" fill="#DCEAF7" stroke="#5A6771" stroke-width="1.86" />
+      <text x="0" y="0" fill="#1B3A5B" font-family="Liberation Sans" font-size="23.7" font-weight="bold" font-style="normal" text-anchor="middle" transform="translate(334.07 198.6) rotate(-90)">System Scheduler</text>
+    </g>
+    <g id="hardware-primitives">
+      <rect x="482.55" y="35.7" width="246.95" height="310.85" fill="#E8F3F0" stroke="#34567A" stroke-width="1.48" stroke-dasharray="11.4 4.85" />
+      <text x="486.88" y="67" fill="#1A202B" font-family="Liberation Sans" font-size="26.48" font-weight="normal" font-style="normal" text-anchor="start">Hardware Primitives</text>
+      <g id="clbs-dsps">
+        <rect x="506.95" y="99.4" width="209.49000000000007" height="46.41999999999999" fill="none" stroke="#5A6771" stroke-width="1.86" />
+        <text x="611.695" y="127.78" fill="#1B3A5B" font-family="Liberation Sans" font-size="23.6" font-weight="bold" font-style="normal" text-anchor="middle">CLBs, DSPs</text>
+      </g>
+      <g id="on-chip-bram">
+        <rect x="506.95" y="185.11" width="209.49000000000007" height="39.70999999999998" fill="none" stroke="#5A6771" stroke-width="1.86" />
+        <text x="611.695" y="212.9" fill="#1B3A5B" font-family="Liberation Sans" font-size="23.6" font-weight="bold" font-style="normal" text-anchor="middle">On-chip BRAM</text>
+      </g>
+      <g id="imc-core">
+        <rect x="506.95" y="277.68" width="209.49000000000007" height="39.31999999999999" fill="none" stroke="#5A6771" stroke-width="1.86" />
+        <text x="611.695" y="306" fill="#1B3A5B" font-family="Liberation Sans" font-size="23.6" font-weight="bold" font-style="normal" text-anchor="middle">IMC Core</text>
+      </g>
+      <polyline points="611.9,185 611.9,157.3" fill="none" stroke="#4A5467" stroke-width="2.15" marker-end="url(#arrowhead)" />
+      <polyline points="611.9,225 611.9,272.6" fill="none" stroke="#4A5467" stroke-width="2.15" marker-end="url(#arrowhead)" />
+    </g>
+    <g id="compute-routes">
+      <polyline points="349.3,109.6 501.4,109.6" fill="none" stroke="#4A5467" stroke-width="2.15" marker-end="url(#arrowhead)" />
+      <polyline points="445.1,183.8 445.1,132.8 500,132.8" fill="none" stroke="#4A5467" stroke-width="2.15" marker-end="url(#arrowhead)" />
+      <polyline points="349,219.5 402,219.5" fill="none" stroke="#4A5467" stroke-width="2.15" marker-end="url(#arrowhead)" />
+      <polyline points="442.1,260.8 442.1,290.3 500.5,290.3" fill="none" stroke="#4A5467" stroke-width="2.15" marker-end="url(#arrowhead)" />
+      <polyline points="345.3,311 501.5,311" fill="none" stroke="#4A5467" stroke-width="2.15" marker-end="url(#arrowhead)" />
+      <polyline points="736.9,200.45 769.7,200.45" fill="none" stroke="#4A5467" stroke-width="2.15" marker-end="url(#arrowhead)" />
+      <text x="359.24" y="73.1" fill="#2D3748" font-family="Liberation Sans" font-size="17.77" font-weight="bold" font-style="italic" text-anchor="start">Layernorm</text>
+      <text x="358.94" y="94.08" fill="#2D3748" font-family="Liberation Sans" font-size="17.92" font-weight="bold" font-style="italic" text-anchor="start">Residual</text>
+      <text x="354.2" y="134.1" fill="#2D3748" font-family="Liberation Sans" font-size="17.84" font-weight="bold" font-style="italic" text-anchor="start">Maxpool</text>
+      <text x="354.48" y="155.08" fill="#2D3748" font-family="Liberation Sans" font-size="17.77" font-weight="bold" font-style="italic" text-anchor="start">Softmax</text>
+      <text x="352.78" y="194.82" fill="#47952B" font-family="Liberation Sans" font-size="14.92" font-weight="bold" font-style="italic" text-anchor="start">ACAM</text>
+      <text x="352.78" y="212.07" fill="#47952B" font-family="Liberation Sans" font-size="14.92" font-weight="bold" font-style="italic" text-anchor="start">mode</text>
+      <text x="417.6" y="204.8" fill="#2D3748" font-family="Liberation Sans" font-size="16.3" font-weight="bold" font-style="italic" text-anchor="start">DIMM</text>
+      <text x="417.69" y="222.67" fill="#2D3748" font-family="Liberation Sans" font-size="14.76" font-weight="normal" font-style="italic" text-anchor="start">QK^T</text>
+      <text x="417.3" y="240.05" fill="#2D3748" font-family="Liberation Sans" font-size="14.85" font-weight="normal" font-style="italic" text-anchor="start">Score x V</text>
+      <text x="417.68" y="258.05" fill="#2D3748" font-family="Liberation Sans" font-size="14.7" font-weight="normal" font-style="italic" text-anchor="start">softmax</text>
+      <text x="396.6" y="336.78" fill="#2D3748" font-family="Liberation Sans" font-size="17.4" font-weight="bold" font-style="italic" text-anchor="start">VMM</text>
+    </g>
+    <g id="output-analytics">
+      <rect x="777.6" y="89" width="274.6" height="188.85000000000002" fill="#EAF0F7" stroke="#34567A" stroke-width="1.48" stroke-dasharray="11.4 4.85" />
+      <text x="788.67" y="119.94" fill="#1A202B" font-family="Liberation Sans" font-size="26.4" font-weight="normal" font-style="normal" text-anchor="start">Output Analytics</text>
+      <g id="performance-profiler">
+        <rect x="791.22" y="142.25" width="252.76" height="44.55000000000001" fill="none" stroke="#5A6771" stroke-width="1.86" />
+        <text x="917.6" y="170.1" fill="#1B3A5B" font-family="Liberation Sans" font-size="23.62" font-weight="bold" font-style="normal" text-anchor="middle">Performance Profiler</text>
+      </g>
+      <g id="metrics-tracker">
+        <rect x="800.24" y="210.61" width="229.20000000000005" height="44.44" fill="none" stroke="#5A6771" stroke-width="1.86" />
+        <text x="914.84" y="239.05" fill="#1B3A5B" font-family="Liberation Sans" font-size="23.62" font-weight="bold" font-style="normal" text-anchor="middle">Metrics Tracker</text>
+      </g>
+    </g>
+  </g>
+  <g id="input-specifications">
+    <rect x="20.94" y="52.86" width="222.4" height="208.95999999999998" fill="#FCFBFA" stroke="#042433" stroke-width="1.48" />
+    <text x="31.94" y="78.03" fill="#000000" font-family="Liberation Sans" font-size="23.48" font-weight="normal" font-style="normal" text-anchor="start">Input Specs</text>
+    <g id="rtl-benchmarks">
+      <rect x="42.03" y="98.11" width="184.07" height="35.83999999999999" fill="none" stroke="#5A6771" stroke-width="1.86" />
+      <text x="134.065" y="123" fill="#000000" font-family="Liberation Sans" font-size="20.65" font-weight="normal" font-style="normal" text-anchor="middle">RTL Benchmarks</text>
+    </g>
+    <g id="mapping-strategy">
+      <rect x="42.03" y="152.25" width="184.07" height="35.78" fill="none" stroke="#5A6771" stroke-width="1.86" />
+      <text x="134.065" y="178.05" fill="#000000" font-family="Liberation Sans" font-size="20.65" font-weight="normal" font-style="normal" text-anchor="middle">Mapping Strategy</text>
+    </g>
+    <g id="imc-arch-specs">
+      <rect x="42.03" y="206.43" width="184.07" height="35.75" fill="none" stroke="#5A6771" stroke-width="1.86" />
+      <text x="134.065" y="232" fill="#000000" font-family="Liberation Sans" font-size="20.65" font-weight="normal" font-style="normal" text-anchor="middle">IMC Arch Specs</text>
+    </g>
+    <polygon transform="translate(250.4 206.4) rotate(0)" points="0,-4.6 26,-4.6 26,-9 35,0 26,9 26,4.6 0,4.6" fill="#2B5182" stroke="#042433" stroke-width="2.1" />
+    <polygon transform="translate(132.1 269.7) rotate(90)" points="0,-4.6 25.700000000000003,-4.6 25.700000000000003,-9 34.7,0 25.700000000000003,9 25.700000000000003,4.6 0,4.6" fill="#2B5182" stroke="#042433" stroke-width="2.1" />
+  </g>
+  <g id="verilog-to-routing">
+    <rect x="44" y="309.61" width="187.95" height="35.74000000000001" fill="#FFFFFF" stroke="#5A6771" stroke-width="1.86" />
+    <text x="138.08" y="335" fill="#2D3748" font-family="Liberation Sans" font-size="20.57" font-weight="normal" font-style="normal" text-anchor="middle">Verilog-to-Routing</text>
+    <polyline points="138.25,346 138.25,372.15 914.95,372.15 914.95,283" fill="none" stroke="#4A5467" stroke-width="2.15" marker-end="url(#arrowhead)" />
+    <text x="747.73" y="303.08" fill="#2D3748" font-family="Liberation Sans" font-size="20.48" font-weight="bold" font-style="italic" text-anchor="start">Resource usage</text>
+    <text x="747.16" y="327.05" fill="#2D3748" font-family="Liberation Sans" font-size="20.62" font-weight="bold" font-style="italic" text-anchor="start">Fmax</text>
+  </g>
+</svg>

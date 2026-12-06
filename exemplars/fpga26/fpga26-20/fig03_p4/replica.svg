@@ -1,0 +1,414 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="819" viewBox="0 0 1030 819">
+  <rect x="0" y="0" width="1030" height="819" fill="#ffffff" stroke="none" stroke-width="1" />
+  <g id="paper-byline">
+    <text x="208.12 222.88 0 245.38 265.75 273.88 286.5 301.38 0 316.0 334.0 349.75 358.0 371.88 386.0 401.88 0 423.75 444.0 458.38 472.0 488.38 0 501.12 519.25 526.62 535.88 549.0 0 573.0 591.0 606.88 620.0 635.88 650.38 0 663.12 681.25 688.88 702.0 0 725.62 752.38 765.0 780.88 795.38 0 809.88 823.0 838.75 0 861.38 876.75 883.12 893.88 906.5 0 929.25 950.12 966.88 980.0 995.88" y="41" font-family="Lato" font-size="26.8">Ye Qiao, Zhiheng Chen, Yifan Zhang, Yian Wang, and Sitao Huang</text>
+  </g>
+  <g id="input-activations">
+    <rect x="82.2" y="170.6" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="82.2" y="170.6" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(103.215 202.0) scale(0.98 1)">8</text>
+    <rect x="125.03" y="170.6" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="125.03" y="170.6" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(146.045 202.0) scale(0.98 1)">6</text>
+    <rect x="167.86" y="170.6" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="167.86" y="170.6" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(188.875 202.0) scale(0.98 1)">5</text>
+    <rect x="210.69" y="170.6" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="210.69" y="170.6" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(231.70499999999998 202.0) scale(0.98 1)">2</text>
+    <rect x="253.51999999999998" y="170.6" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="253.51999999999998" y="170.6" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(274.535 202.0) scale(0.98 1)">3</text>
+    <rect x="296.34999999999997" y="170.6" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="296.34999999999997" y="170.6" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.6" font-weight="normal" transform="translate(317.315 203.05) scale(1.04 1)">11</text>
+    <rect x="339.18" y="170.6" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="339.18" y="170.6" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(360.19500000000005 202.0) scale(0.98 1)">-2</text>
+    <rect x="382.01" y="170.6" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="382.01" y="170.6" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="29.95" font-weight="normal" transform="translate(402.325 201.35) scale(0.96 1)">4</text>
+    <rect x="424.84" y="170.6" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="424.84" y="170.6" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(445.855 202.0) scale(0.98 1)">6</text>
+    <rect x="467.66999999999996" y="170.6" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="467.66999999999996" y="170.6" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(488.135 203.2) scale(0.9 1)">1</text>
+    <rect x="510.49999999999994" y="170.6" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="510.49999999999994" y="170.6" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(531.515 202.0) scale(0.98 1)">5</text>
+    <rect x="553.33" y="170.6" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="553.33" y="170.6" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(574.345 202.0) scale(0.98 1)">6</text>
+    <rect x="596.1600000000001" y="170.6" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="596.1600000000001" y="170.6" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(617.1750000000001 202.0) scale(0.98 1)">2</text>
+    <rect x="638.99" y="170.6" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="638.99" y="170.6" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="29.95" font-weight="normal" transform="translate(659.305 201.35) scale(0.96 1)">4</text>
+    <rect x="681.82" y="170.6" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="681.82" y="170.6" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(702.835 202.0) scale(0.98 1)">5</text>
+    <rect x="724.65" y="170.6" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="724.65" y="170.6" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(745.665 202.0) scale(0.98 1)">6</text>
+    <rect x="767.48" y="170.6" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="767.48" y="170.6" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="29.95" font-weight="normal" transform="translate(787.795 201.35) scale(0.96 1)">4</text>
+    <rect x="810.3100000000001" y="170.6" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="810.3100000000001" y="170.6" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(831.325 202.0) scale(0.98 1)">2</text>
+    <rect x="853.14" y="170.6" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="853.14" y="170.6" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(874.155 202.0) scale(0.98 1)">2</text>
+    <rect x="895.97" y="170.6" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="895.97" y="170.6" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(916.985 202.0) scale(0.98 1)">5</text>
+    <rect x="938.8" y="170.6" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="938.8" y="170.6" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.8" font-weight="normal" transform="translate(959.8149999999999 202.0) scale(0.98 1)">9</text>
+    <rect x="82.2" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="125.03" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="167.86" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="210.69" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="253.51999999999998" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="296.34999999999997" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="339.18" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="382.01" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="424.84" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="467.66999999999996" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="510.49999999999994" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="553.33" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="596.1600000000001" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="638.99" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="681.82" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="724.65" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="767.48" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="810.3100000000001" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="853.14" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="895.97" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="938.8" y="213.43" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="82.2" y="170.6" width="385.46999999999997" height="42.83" fill="none" stroke="#ff0000" stroke-width="3.1" />
+    <g transform="translate(82.2 127.8) rotate(0)">
+      <path d="M 3 0 H 382.5" fill="none" stroke="#000000" stroke-width="3.2" />
+      <path d="M 0 0 L 17 -8.5 L 13.09 0 L 17 8.5 Z" fill="#000000" stroke="none" stroke-width="1" transform="translate(0 0) scale(1 1)" />
+      <path d="M 0 0 L 17 -8.5 L 13.09 0 L 17 8.5 Z" fill="#000000" stroke="none" stroke-width="1" transform="translate(385.5 0) scale(-1 1)" />
+    </g>
+    <g transform="translate(82.2 159.8) rotate(0)">
+      <path d="M 3 0 H 125.5" fill="none" stroke="#000000" stroke-width="3.2" />
+      <path d="M 0 0 L 17 -8.5 L 13.09 0 L 17 8.5 Z" fill="#000000" stroke="none" stroke-width="1" transform="translate(0 0) scale(1 1)" />
+      <path d="M 0 0 L 17 -8.5 L 13.09 0 L 17 8.5 Z" fill="#000000" stroke="none" stroke-width="1" transform="translate(128.5 0) scale(-1 1)" />
+    </g>
+    <g transform="translate(273 118.9) rotate(0)">
+      <text x="-26" y="0" text-anchor="middle" font-family="Liberation Serif" font-size="31" font-weight="normal" font-style="italic">T</text>
+      <path d="M -5.3 -10.4 H 13.6 M -5.3 -4.1 H 13.6" fill="none" stroke="#000000" stroke-width="1.25" />
+      <text x="31" y="0" text-anchor="middle" font-family="Liberation Serif" font-size="29" font-weight="normal">3</text>
+    </g>
+    <g transform="translate(146 151.8) rotate(0)">
+      <text x="-26" y="0" text-anchor="middle" font-family="Liberation Serif" font-size="31" font-weight="normal" font-style="italic">G</text>
+      <path d="M -5.3 -10.4 H 13.6 M -5.3 -4.1 H 13.6" fill="none" stroke="#000000" stroke-width="1.25" />
+      <text x="31" y="0" text-anchor="middle" font-family="Liberation Serif" font-size="29" font-weight="normal">3</text>
+    </g>
+    <g transform="translate(555.1 131.1) rotate(0)">
+      <path d="M 0 -6.4 L 399.5 -8.05" fill="none" stroke="#000000" stroke-width="3.2" stroke-dashoffset="-6.3" stroke-dasharray="9.64 9.64" />
+      <path d="M 0 6.5 L 399.5 4.85" fill="none" stroke="#000000" stroke-width="3.2" stroke-dashoffset="2" stroke-dasharray="9.64 9.64" />
+      <path d="M 0 -3 V 6.5 H 3" fill="none" stroke="#000000" stroke-width="3.2" />
+      <path d="M 399.5 -8.05 V -20.65 L 421 -1.65 L 399.5 17.35 V 4.85" fill="none" stroke="#000000" stroke-width="3.2" stroke-dasharray="9.64 9.64" />
+    </g>
+    <text x="749.8" y="109.06" text-anchor="middle" font-family="Liberation Sans" font-size="24.7" font-weight="bold">LUT setup loop</text>
+    <g transform="translate(60.5 170.6) rotate(90)">
+      <path d="M 0 -5.4 H 54.39999999999999" fill="none" stroke="#000000" stroke-width="3.2" stroke-dashoffset="-8.6" stroke-dasharray="9.64 9.64" />
+      <path d="M 0 5.4 H 54.39999999999999" fill="none" stroke="#000000" stroke-width="3.2" stroke-dashoffset="-8.6" stroke-dasharray="9.64 9.64" />
+      <path d="M 0 -5.4 V 5.4" fill="none" stroke="#000000" stroke-width="3.2" stroke-dasharray="9.64 9.64" />
+      <path d="M 54.39999999999999 -5.4 V -16.6 L 85.6 0 L 54.39999999999999 16.6 V 5.4" fill="none" stroke="#000000" stroke-width="3.2" stroke-dasharray="9.64 9.64" />
+    </g>
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="21.5" font-weight="bold" transform="translate(28 212.5) rotate(90)">Token Loop</text>
+  </g>
+  <g id="online-lookup-and-accumulation">
+    <rect x="20.6" y="276.5" width="550" height="493" fill="#ededed" stroke="#36383c" stroke-width="1.1" rx="74" />
+    <g id="index-routing">
+      <path d="M625.5 678.2 H518.7 V437.1 H449.9 V426.2 L429.2 442.6 L449.9 458.8 V447.9 H507.9 V689 H625.5 Z" fill="#d9e7fb" stroke="#7a9ac6" stroke-width="1" />
+      <path d="M625.5 549.6 H551.2 V603.1 H347.5 L346 430.6 H321.2 V419.4 L300.7 435.8 L321.2 452.1 V441.5 H335.6 L337 613.8 H561.9 V560.4 H625.5 Z" fill="#d5e7d4" stroke="#81b366" stroke-width="1" />
+      <path d="M625.5 421.1 H529.5 V570.9 H219.2 L218.7 425.4 H196.1 V414.1 L175.5 430.5 L196.1 446.9 V436.1 H208 L208.5 581.7 H540.3 V431.8 H625.5 Z" fill="#f7cdcc" stroke="#b8534f" stroke-width="1" />
+    </g>
+    <g id="lookup-lane-1">
+      <path d="M-5.4 0 H5.4 V97 H16.6 L0 117.4 L-16.6 97 H-5.4 Z" fill="#f5f5f5" stroke="#666" stroke-width="1" transform="translate(132.4 531)" />
+      <rect x="98.65" y="346.5" width="76.7" height="187.1" fill="#f7cdcc" stroke="#000000" stroke-width="1" />
+      <text x="135.9" y="435.96" text-anchor="middle" font-family="Liberation Sans" font-size="25.7" font-weight="bold">TL</text>
+      <text x="135.9" y="466.2" text-anchor="middle" font-family="Liberation Sans" font-size="24.7" font-weight="bold">table</text>
+      <path d="M-5.35 0 H5.35 V63.4 H16.6 L0 84.2 L-16.6 63.4 H-5.35 Z" fill="#ffe6cc" stroke="#e69900" stroke-width="1" transform="translate(136.75 213.5)" />
+      <rect x="82" y="297.9" width="109.5" height="53.4" fill="#f0f066" stroke="#bd6f00" stroke-width="1" rx="7.5" />
+      <text x="136.75" y="319.99" text-anchor="middle" font-family="Liberation Sans" font-size="17.15" font-weight="bold">ADD /</text>
+      <text x="136.75" y="340.75" text-anchor="middle" font-family="Liberation Sans" font-size="17.15" font-weight="bold">SUBSTRACT</text>
+    </g>
+    <g id="lookup-lane-2">
+      <path d="M-5.4 0 H5.4 V97 H16.6 L0 117.4 L-16.6 97 H-5.4 Z" fill="#f5f5f5" stroke="#666" stroke-width="1" transform="translate(262.5 534)" />
+      <rect x="224.15" y="346.5" width="76.7" height="187.1" fill="#d5e7d4" stroke="#000000" stroke-width="1" />
+      <text x="261.4" y="435.96" text-anchor="middle" font-family="Liberation Sans" font-size="25.7" font-weight="bold">TL</text>
+      <text x="261.4" y="466.2" text-anchor="middle" font-family="Liberation Sans" font-size="24.7" font-weight="bold">table</text>
+      <path d="M-5.35 0 H5.35 V63.4 H16.6 L0 84.2 L-16.6 63.4 H-5.35 Z" fill="#ffe6cc" stroke="#e69900" stroke-width="1" transform="translate(262.45 213.5)" />
+      <rect x="198.2" y="297.9" width="128.5" height="53.4" fill="#f0f066" stroke="#bd6f00" stroke-width="1" rx="7.5" />
+      <text x="262.45" y="319.99" text-anchor="middle" font-family="Liberation Sans" font-size="17.15" font-weight="bold">ADD /</text>
+      <text x="262.45" y="340.75" text-anchor="middle" font-family="Liberation Sans" font-size="17.15" font-weight="bold">SUBSTRACT</text>
+    </g>
+    <g id="lookup-lane-3">
+      <path d="M-5.4 0 H5.4 V97 H16.6 L0 117.4 L-16.6 97 H-5.4 Z" fill="#f5f5f5" stroke="#666" stroke-width="1" transform="translate(390.9 534)" />
+      <rect x="352.54999999999995" y="346.5" width="76.7" height="187.1" fill="#d9e7fb" stroke="#000000" stroke-width="1" />
+      <text x="389.79999999999995" y="435.96" text-anchor="middle" font-family="Liberation Sans" font-size="25.7" font-weight="bold">TL</text>
+      <text x="389.79999999999995" y="466.2" text-anchor="middle" font-family="Liberation Sans" font-size="24.7" font-weight="bold">table</text>
+      <path d="M-5.35 0 H5.35 V63.4 H16.6 L0 84.2 L-16.6 63.4 H-5.35 Z" fill="#ffe6cc" stroke="#e69900" stroke-width="1" transform="translate(395.59999999999997 213.5)" />
+      <rect x="331.4" y="297.9" width="128.4" height="53.4" fill="#f0f066" stroke="#bd6f00" stroke-width="1" rx="7.5" />
+      <text x="395.59999999999997" y="319.99" text-anchor="middle" font-family="Liberation Sans" font-size="17.15" font-weight="bold">ADD /</text>
+      <text x="395.59999999999997" y="340.75" text-anchor="middle" font-family="Liberation Sans" font-size="17.15" font-weight="bold">SUBSTRACT</text>
+    </g>
+    <g transform="translate(492 353.4) rotate(0)">
+      <text x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-size="31" font-weight="normal" font-style="italic">Q</text>
+    </g>
+    <text x="489" y="385.2" text-anchor="middle" font-family="Liberation Sans" font-size="24.7" font-weight="bold">index</text>
+    <text x="492" y="413.8" text-anchor="middle" font-family="Liberation Sans" font-size="24.7" font-weight="bold">values</text>
+    <g transform="translate(69.3 584.5) rotate(0)">
+      <text x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-size="31" font-weight="normal" font-style="italic">Q</text>
+    </g>
+    <text x="74.6" y="610.8" text-anchor="middle" font-family="Liberation Sans" font-size="24.7" font-weight="bold">return</text>
+    <text x="74.6" y="641.9" text-anchor="middle" font-family="Liberation Sans" font-size="24.7" font-weight="bold">values</text>
+    <rect x="99.9" y="651.4" width="343.5" height="53.6" fill="#b9c7d3" stroke="#39566c" stroke-width="1" />
+    <rect x="100.6" y="715.6" width="342.8" height="42.8" fill="#e1d5e7" stroke="#9573a6" stroke-width="1" />
+    <text x="271.84" y="685.71" text-anchor="middle" font-family="Liberation Sans" font-size="24.7" font-weight="bold">ACCUMULATOR</text>
+    <text x="271.35" y="745.1" text-anchor="middle" font-family="Liberation Sans" font-size="24.7" font-weight="bold">Output row buffer</text>
+    <text x="297.2" y="793.05" text-anchor="middle" font-family="Liberation Sans" font-size="25.7" font-weight="bold">Online Looking up and Accumulation</text>
+  </g>
+  <g id="offline-weight-preprocessing">
+    <rect x="625.55" y="362.25" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="625.55" y="362.25" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(646.0149999999999 394.85) scale(0.9 1)">1</text>
+    <rect x="668.38" y="362.25" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="668.38" y="362.25" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(688.8449999999999 394.85) scale(0.9 1)">1</text>
+    <rect x="711.2099999999999" y="362.25" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="711.2099999999999" y="362.25" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(731.6749999999998 394.85) scale(0.9 1)">1</text>
+    <rect x="754.04" y="362.25" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="754.04" y="362.25" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(774.5049999999999 394.85) scale(0.9 1)">1</text>
+    <rect x="796.8699999999999" y="362.25" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="796.8699999999999" y="362.25" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(817.3349999999998 394.85) scale(0.9 1)">1</text>
+    <rect x="839.6999999999999" y="362.25" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="839.6999999999999" y="362.25" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(860.1649999999998 394.85) scale(0.9 1)">1</text>
+    <rect x="625.55" y="405.08" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="625.55" y="405.08" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(637.795 437.68) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(650.545 438.53) scale(1.015 1)">1</text>
+    <rect x="668.38" y="405.08" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="668.38" y="405.08" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(680.625 437.68) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(693.375 438.53) scale(1.015 1)">1</text>
+    <rect x="711.2099999999999" y="405.08" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="711.2099999999999" y="405.08" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(723.4549999999999 437.68) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(736.2049999999999 438.53) scale(1.015 1)">1</text>
+    <rect x="754.04" y="405.08" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="754.04" y="405.08" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(766.285 437.68) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(779.035 438.53) scale(1.015 1)">1</text>
+    <rect x="796.8699999999999" y="405.08" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="796.8699999999999" y="405.08" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(809.1149999999999 437.68) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(821.8649999999999 438.53) scale(1.015 1)">1</text>
+    <rect x="839.6999999999999" y="405.08" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="839.6999999999999" y="405.08" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(851.9449999999999 437.68) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(864.6949999999999 438.53) scale(1.015 1)">1</text>
+    <rect x="625.55" y="447.90999999999997" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="625.55" y="447.90999999999997" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.45" font-weight="normal" transform="translate(646.165 479.15999999999997) scale(0.975 1)">0</text>
+    <rect x="668.38" y="447.90999999999997" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="668.38" y="447.90999999999997" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(688.8449999999999 480.51) scale(0.9 1)">1</text>
+    <rect x="711.2099999999999" y="447.90999999999997" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="711.2099999999999" y="447.90999999999997" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.45" font-weight="normal" transform="translate(731.8249999999999 479.15999999999997) scale(0.975 1)">0</text>
+    <rect x="754.04" y="447.90999999999997" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="754.04" y="447.90999999999997" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(774.5049999999999 480.51) scale(0.9 1)">1</text>
+    <rect x="796.8699999999999" y="447.90999999999997" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="796.8699999999999" y="447.90999999999997" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.45" font-weight="normal" transform="translate(817.4849999999999 479.15999999999997) scale(0.975 1)">0</text>
+    <rect x="839.6999999999999" y="447.90999999999997" width="42.83" height="42.83" fill="#f7cdcc" stroke="none" stroke-width="1" />
+    <rect x="839.6999999999999" y="447.90999999999997" width="42.83" height="42.83" fill="none" stroke="#b8534f" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(860.1649999999998 480.51) scale(0.9 1)">1</text>
+    <rect x="625.55" y="490.74" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="625.55" y="490.74" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(646.0149999999999 523.34) scale(0.9 1)">1</text>
+    <rect x="668.38" y="490.74" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="668.38" y="490.74" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(680.625 523.34) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(693.375 524.19) scale(1.015 1)">1</text>
+    <rect x="711.2099999999999" y="490.74" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="711.2099999999999" y="490.74" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(731.6749999999998 523.34) scale(0.9 1)">1</text>
+    <rect x="754.04" y="490.74" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="754.04" y="490.74" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(766.285 523.34) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(779.035 524.19) scale(1.015 1)">1</text>
+    <rect x="796.8699999999999" y="490.74" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="796.8699999999999" y="490.74" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(817.3349999999998 523.34) scale(0.9 1)">1</text>
+    <rect x="839.6999999999999" y="490.74" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="839.6999999999999" y="490.74" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(851.9449999999999 523.34) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(864.6949999999999 524.19) scale(1.015 1)">1</text>
+    <rect x="625.55" y="533.5699999999999" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="625.55" y="533.5699999999999" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(646.0149999999999 566.17) scale(0.9 1)">1</text>
+    <rect x="668.38" y="533.5699999999999" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="668.38" y="533.5699999999999" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(688.8449999999999 566.17) scale(0.9 1)">1</text>
+    <rect x="711.2099999999999" y="533.5699999999999" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="711.2099999999999" y="533.5699999999999" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(731.6749999999998 566.17) scale(0.9 1)">1</text>
+    <rect x="754.04" y="533.5699999999999" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="754.04" y="533.5699999999999" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(774.5049999999999 566.17) scale(0.9 1)">1</text>
+    <rect x="796.8699999999999" y="533.5699999999999" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="796.8699999999999" y="533.5699999999999" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(817.3349999999998 566.17) scale(0.9 1)">1</text>
+    <rect x="839.6999999999999" y="533.5699999999999" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="839.6999999999999" y="533.5699999999999" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(860.1649999999998 566.17) scale(0.9 1)">1</text>
+    <rect x="625.55" y="576.4" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="625.55" y="576.4" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(637.795 609.0) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(650.545 609.85) scale(1.015 1)">1</text>
+    <rect x="668.38" y="576.4" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="668.38" y="576.4" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.45" font-weight="normal" transform="translate(688.995 607.65) scale(0.975 1)">0</text>
+    <rect x="711.2099999999999" y="576.4" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="711.2099999999999" y="576.4" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(723.4549999999999 609.0) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(736.2049999999999 609.85) scale(1.015 1)">1</text>
+    <rect x="754.04" y="576.4" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="754.04" y="576.4" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.45" font-weight="normal" transform="translate(774.655 607.65) scale(0.975 1)">0</text>
+    <rect x="796.8699999999999" y="576.4" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="796.8699999999999" y="576.4" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(809.1149999999999 609.0) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(821.8649999999999 609.85) scale(1.015 1)">1</text>
+    <rect x="839.6999999999999" y="576.4" width="42.83" height="42.83" fill="#d5e7d4" stroke="none" stroke-width="1" />
+    <rect x="839.6999999999999" y="576.4" width="42.83" height="42.83" fill="none" stroke="#81b366" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="30.45" font-weight="normal" transform="translate(860.3149999999999 607.65) scale(0.975 1)">0</text>
+    <rect x="625.55" y="619.23" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="625.55" y="619.23" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(646.0149999999999 651.83) scale(0.9 1)">1</text>
+    <rect x="668.38" y="619.23" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="668.38" y="619.23" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(680.625 651.83) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(693.375 652.6800000000001) scale(1.015 1)">1</text>
+    <rect x="711.2099999999999" y="619.23" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="711.2099999999999" y="619.23" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(731.6749999999998 651.83) scale(0.9 1)">1</text>
+    <rect x="754.04" y="619.23" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="754.04" y="619.23" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(766.285 651.83) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(779.035 652.6800000000001) scale(1.015 1)">1</text>
+    <rect x="796.8699999999999" y="619.23" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="796.8699999999999" y="619.23" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(817.3349999999998 651.83) scale(0.9 1)">1</text>
+    <rect x="839.6999999999999" y="619.23" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="839.6999999999999" y="619.23" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(851.9449999999999 651.83) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(864.6949999999999 652.6800000000001) scale(1.015 1)">1</text>
+    <rect x="625.55" y="662.06" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="625.55" y="662.06" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(646.0149999999999 694.66) scale(0.9 1)">1</text>
+    <rect x="668.38" y="662.06" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="668.38" y="662.06" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(688.8449999999999 694.66) scale(0.9 1)">1</text>
+    <rect x="711.2099999999999" y="662.06" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="711.2099999999999" y="662.06" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(731.6749999999998 694.66) scale(0.9 1)">1</text>
+    <rect x="754.04" y="662.06" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="754.04" y="662.06" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(774.5049999999999 694.66) scale(0.9 1)">1</text>
+    <rect x="796.8699999999999" y="662.06" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="796.8699999999999" y="662.06" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(817.3349999999998 694.66) scale(0.9 1)">1</text>
+    <rect x="839.6999999999999" y="662.06" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="839.6999999999999" y="662.06" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(860.1649999999998 694.66) scale(0.9 1)">1</text>
+    <rect x="625.55" y="704.89" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="625.55" y="704.89" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(637.795 737.49) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(650.545 738.34) scale(1.015 1)">1</text>
+    <rect x="668.38" y="704.89" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="668.38" y="704.89" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(688.8449999999999 737.49) scale(0.9 1)">1</text>
+    <rect x="711.2099999999999" y="704.89" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="711.2099999999999" y="704.89" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(723.4549999999999 737.49) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(736.2049999999999 738.34) scale(1.015 1)">1</text>
+    <rect x="754.04" y="704.89" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="754.04" y="704.89" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(774.5049999999999 737.49) scale(0.9 1)">1</text>
+    <rect x="796.8699999999999" y="704.89" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="796.8699999999999" y="704.89" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="32.85" font-weight="normal" transform="translate(809.1149999999999 737.49) scale(0.965 1)">-</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="29.25" font-weight="normal" transform="translate(821.8649999999999 738.34) scale(1.015 1)">1</text>
+    <rect x="839.6999999999999" y="704.89" width="42.83" height="42.83" fill="#d9e7fb" stroke="none" stroke-width="1" />
+    <rect x="839.6999999999999" y="704.89" width="42.83" height="42.83" fill="none" stroke="#7a9ac6" stroke-width="1" />
+    <text x="0" y="0" text-anchor="middle" font-family="Inter" font-size="28.9" font-weight="normal" transform="translate(860.1649999999998 737.49) scale(0.9 1)">1</text>
+    <rect x="625.55" y="747.72" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="668.38" y="747.72" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="711.2099999999999" y="747.72" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="754.04" y="747.72" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="796.8699999999999" y="747.72" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="839.6999999999999" y="747.72" width="42.83" height="42.83" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="3.2 3.2" />
+    <rect x="625.55" y="362.25" width="128.49" height="385.46999999999997" fill="none" stroke="#ff0000" stroke-width="3.1" />
+    <g transform="translate(627.6 291.7) rotate(0)">
+      <path d="M 0 -6.4 L 337.4 -6.9" fill="none" stroke="#000000" stroke-width="3.2" stroke-dashoffset="-6.3" stroke-dasharray="9.64 9.64" />
+      <path d="M 0 6.5 L 337.4 6.0" fill="none" stroke="#000000" stroke-width="3.2" stroke-dashoffset="-8.2" stroke-dasharray="9.64 9.64" />
+      <path d="M 0 -3 V 6.5 H 3" fill="none" stroke="#000000" stroke-width="3.2" />
+      <path d="M 337.4 -6.9 V -17.5 L 359 -0.5 L 337.4 16.5 V 6.0" fill="none" stroke="#000000" stroke-width="3.2" stroke-dasharray="9.64 9.64" />
+    </g>
+    <text x="818.95" y="279.0" text-anchor="middle" font-family="Liberation Sans" font-size="24.7" font-weight="bold">Look-up loop</text>
+    <text x="842.6" y="338.06" text-anchor="middle" font-family="Liberation Sans" font-size="24.7" font-weight="bold">Feteched Index vectors</text>
+    <g transform="translate(625.55 350.6) rotate(0)">
+      <path d="M 3 0 H 125.49000000000001" fill="none" stroke="#000000" stroke-width="2.14" />
+      <path d="M 0 0 L 10 -5 L 7.7 0 L 10 5 Z" fill="#000000" stroke="none" stroke-width="1" transform="translate(0 0) scale(1 1)" />
+      <path d="M 0 0 L 10 -5 L 7.7 0 L 10 5 Z" fill="#000000" stroke="none" stroke-width="1" transform="translate(128.49 0) scale(-1 1)" />
+    </g>
+    <g transform="translate(645.9 333.2) rotate(0)">
+      <text x="-26" y="0" text-anchor="middle" font-family="Liberation Serif" font-size="31" font-weight="normal" font-style="italic">Q</text>
+      <path d="M -5.3 -10.4 H 13.6 M -5.3 -4.1 H 13.6" fill="none" stroke="#000000" stroke-width="1.25" />
+      <text x="31" y="0" text-anchor="middle" font-family="Liberation Serif" font-size="29" font-weight="normal">3</text>
+    </g>
+    <g transform="translate(906.4 362.25) rotate(90)">
+      <path d="M 3 0 H 382.46999999999997" fill="none" stroke="#000000" stroke-width="3.2" />
+      <path d="M 0 0 L 17 -8.5 L 13.09 0 L 17 8.5 Z" fill="#000000" stroke="none" stroke-width="1" transform="translate(0 0) scale(1 1)" />
+      <path d="M 0 0 L 17 -8.5 L 13.09 0 L 17 8.5 Z" fill="#000000" stroke="none" stroke-width="1" transform="translate(385.46999999999997 0) scale(-1 1)" />
+    </g>
+    <g transform="translate(938.6 362.25) rotate(90)">
+      <path d="M 3 0 H 125.49000000000001" fill="none" stroke="#000000" stroke-width="3.2" />
+      <path d="M 0 0 L 17 -8.5 L 13.09 0 L 17 8.5 Z" fill="#000000" stroke="none" stroke-width="1" transform="translate(0 0) scale(1 1)" />
+      <path d="M 0 0 L 17 -8.5 L 13.09 0 L 17 8.5 Z" fill="#000000" stroke="none" stroke-width="1" transform="translate(128.49 0) scale(-1 1)" />
+    </g>
+    <g transform="translate(912.9 427.6) rotate(90)">
+      <text x="-26" y="0" text-anchor="middle" font-family="Liberation Serif" font-size="31" font-weight="normal" font-style="italic">G</text>
+      <path d="M -5.3 -10.4 H 13.6 M -5.3 -4.1 H 13.6" fill="none" stroke="#000000" stroke-width="1.25" />
+      <text x="31" y="0" text-anchor="middle" font-family="Liberation Serif" font-size="29" font-weight="normal">3</text>
+    </g>
+    <g transform="translate(913.7 555.6) rotate(90)">
+      <text x="-26" y="0" text-anchor="middle" font-family="Liberation Serif" font-size="31" font-weight="normal" font-style="italic">T</text>
+      <path d="M -5.3 -10.4 H 13.6 M -5.3 -4.1 H 13.6" fill="none" stroke="#000000" stroke-width="1.25" />
+      <text x="31" y="0" text-anchor="middle" font-family="Liberation Serif" font-size="29" font-weight="normal">3</text>
+    </g>
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="21.5" font-weight="normal" transform="translate(974 427) rotate(90)">Group</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="21.5" font-weight="normal" transform="translate(944 424) rotate(90)">size</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="21.45" font-weight="normal" transform="translate(974 555.51) rotate(90)">Index vector</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="21.5" font-weight="normal" transform="translate(943.86 555.51) rotate(90)">length</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="25.65" font-weight="bold" transform="translate(959 699.35) rotate(90)">Offline weight</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="25.75" font-weight="bold" transform="translate(927.86 702.84) rotate(90)">preprocessing</text>
+  </g>
+</svg>

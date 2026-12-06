@@ -1,0 +1,208 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="545" viewBox="0 0 930 545">
+  <title>Vision Transformer Architecture</title>
+  <rect x="0" y="0" width="930" height="545" rx="0" fill="#ffffff" />
+  <g id="input-image">
+    <rect x="20.45" y="408.3" width="38.7" height="38.7" rx="0" fill="#f66151" />
+    <rect x="59.150000000000006" y="408.3" width="38.7" height="38.7" rx="0" fill="#ed333b" />
+    <rect x="97.85000000000001" y="408.3" width="38.7" height="38.7" rx="0" fill="#e01b24" />
+    <rect x="20.45" y="447.0" width="38.7" height="38.7" rx="0" fill="#99c1f1" />
+    <rect x="59.150000000000006" y="447.0" width="38.7" height="38.7" rx="0" fill="#62a0ea" />
+    <rect x="97.85000000000001" y="447.0" width="38.7" height="38.7" rx="0" fill="#3584e4" />
+    <rect x="20.45" y="485.70000000000005" width="38.7" height="38.7" rx="0" fill="#8ff0a4" />
+    <rect x="59.150000000000006" y="485.70000000000005" width="38.7" height="38.7" rx="0" fill="#57e389" />
+    <rect x="97.85000000000001" y="485.70000000000005" width="38.7" height="38.7" rx="0" fill="#33d17a" />
+    <text x="0" y="369.2" transform="translate(78.5 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="bold">Input</text>
+    <text x="0" y="399" transform="translate(78.5 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="bold">Image</text>
+  </g>
+  <g id="patch-sequence">
+    <g id="patch-1">
+      <rect x="213.8" y="485.7" width="38.7" height="38.7" rx="0" fill="#f66151" stroke="#be5550" stroke-width="0.9" />
+      <g transform="translate(233.15 447.5) rotate(-90.0)">
+        <line x1="-38.19999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <g transform="translate(233.15 350.45) rotate(-90.0)">
+        <line x1="-38.44999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <rect x="213.8" y="311.35" width="38.7" height="38.7" rx="0" fill="#f66151" stroke="#be5550" stroke-width="0.9" />
+      <text x="0" y="340.85" transform="translate(233.15 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="normal">1</text>
+      <g transform="translate(233.15 272.8) rotate(-90.0)">
+        <line x1="-38.55000000000001" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+    </g>
+    <g id="patch-2">
+      <rect x="291.17999999999995" y="485.7" width="38.7" height="38.7" rx="0" fill="#ed333b" stroke="#be5550" stroke-width="0.9" />
+      <g transform="translate(310.53 447.5) rotate(-90.0)">
+        <line x1="-38.19999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <g transform="translate(310.53 350.45) rotate(-90.0)">
+        <line x1="-38.44999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <rect x="291.17999999999995" y="311.35" width="38.7" height="38.7" rx="0" fill="#ed333b" stroke="#be5550" stroke-width="0.9" />
+      <text x="0" y="340.85" transform="translate(310.53 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="normal">2</text>
+      <g transform="translate(310.53 272.8) rotate(-90.0)">
+        <line x1="-38.55000000000001" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+    </g>
+    <g id="patch-3">
+      <rect x="368.55999999999995" y="485.7" width="38.7" height="38.7" rx="0" fill="#e01b24" />
+      <g transform="translate(387.90999999999997 447.5) rotate(-90.0)">
+        <line x1="-38.19999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <g transform="translate(387.90999999999997 350.45) rotate(-90.0)">
+        <line x1="-38.44999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <rect x="368.55999999999995" y="311.35" width="38.7" height="38.7" rx="0" fill="#e01b24" />
+      <text x="0" y="340.85" transform="translate(387.90999999999997 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="normal">3</text>
+      <g transform="translate(387.90999999999997 272.8) rotate(-90.0)">
+        <line x1="-38.55000000000001" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+    </g>
+    <g id="patch-4">
+      <rect x="445.93999999999994" y="485.7" width="38.7" height="38.7" rx="0" fill="#99c1f1" />
+      <g transform="translate(465.28999999999996 447.5) rotate(-90.0)">
+        <line x1="-38.19999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <g transform="translate(465.28999999999996 350.45) rotate(-90.0)">
+        <line x1="-38.44999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <rect x="445.93999999999994" y="311.35" width="38.7" height="38.7" rx="0" fill="#99c1f1" />
+      <text x="0" y="340.85" transform="translate(465.28999999999996 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="normal">4</text>
+      <g transform="translate(465.28999999999996 272.8) rotate(-90.0)">
+        <line x1="-38.55000000000001" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+    </g>
+    <g id="patch-5">
+      <rect x="523.3199999999999" y="485.7" width="38.7" height="38.7" rx="0" fill="#62a0ea" />
+      <g transform="translate(542.67 447.5) rotate(-90.0)">
+        <line x1="-38.19999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <g transform="translate(542.67 350.45) rotate(-90.0)">
+        <line x1="-38.44999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <rect x="523.3199999999999" y="311.35" width="38.7" height="38.7" rx="0" fill="#62a0ea" />
+      <text x="0" y="340.85" transform="translate(542.67 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="normal">5</text>
+      <g transform="translate(542.67 272.8) rotate(-90.0)">
+        <line x1="-38.55000000000001" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+    </g>
+    <g id="patch-6">
+      <rect x="600.6999999999999" y="485.7" width="38.7" height="38.7" rx="0" fill="#62a0ea" />
+      <g transform="translate(620.05 447.5) rotate(-90.0)">
+        <line x1="-38.19999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <g transform="translate(620.05 350.45) rotate(-90.0)">
+        <line x1="-38.44999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <rect x="600.6999999999999" y="311.35" width="38.7" height="38.7" rx="0" fill="#62a0ea" />
+      <text x="0" y="340.85" transform="translate(620.05 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="normal">6</text>
+      <g transform="translate(620.05 272.8) rotate(-90.0)">
+        <line x1="-38.55000000000001" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+    </g>
+    <g id="patch-7">
+      <rect x="678.0799999999999" y="485.7" width="38.7" height="38.7" rx="0" fill="#8ff0a4" />
+      <g transform="translate(697.43 447.5) rotate(-90.0)">
+        <line x1="-38.19999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <g transform="translate(697.43 350.45) rotate(-90.0)">
+        <line x1="-38.44999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <rect x="678.0799999999999" y="311.35" width="38.7" height="38.7" rx="0" fill="#8ff0a4" />
+      <text x="0" y="340.85" transform="translate(697.43 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="normal">7</text>
+      <g transform="translate(697.43 272.8) rotate(-90.0)">
+        <line x1="-38.55000000000001" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+    </g>
+    <g id="patch-8">
+      <rect x="755.4599999999999" y="485.7" width="38.7" height="38.7" rx="0" fill="#57e389" />
+      <g transform="translate(774.81 447.5) rotate(-90.0)">
+        <line x1="-38.19999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <g transform="translate(774.81 350.45) rotate(-90.0)">
+        <line x1="-38.44999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <rect x="755.4599999999999" y="311.35" width="38.7" height="38.7" rx="0" fill="#57e389" />
+      <text x="0" y="340.85" transform="translate(774.81 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="normal">8</text>
+      <g transform="translate(774.81 272.8) rotate(-90.0)">
+        <line x1="-38.55000000000001" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+    </g>
+    <g id="patch-9">
+      <rect x="832.8399999999999" y="485.7" width="38.7" height="38.7" rx="0" fill="#33d17a" />
+      <g transform="translate(852.1899999999999 447.5) rotate(-90.0)">
+        <line x1="-38.19999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <g transform="translate(852.1899999999999 350.45) rotate(-90.0)">
+        <line x1="-38.44999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+      <rect x="832.8399999999999" y="311.35" width="38.7" height="38.7" rx="0" fill="#33d17a" />
+      <text x="0" y="340.85" transform="translate(852.1899999999999 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="normal">9</text>
+      <g transform="translate(852.1899999999999 272.8) rotate(-90.0)">
+        <line x1="-38.55000000000001" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+        <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+      </g>
+    </g>
+  </g>
+  <g id="linear-projection">
+    <rect x="213.9" y="388.9" width="657.9" height="58.1" rx="8.7" fill="#d5e8d4" />
+    <text x="0" y="427.95" transform="translate(542.85 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="bold">Linear Projection</text>
+  </g>
+  <g id="patch-extraction">
+    <g transform="translate(213.85 505.1) rotate(0.0)">
+      <line x1="-77.29999999999998" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+      <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+    </g>
+  </g>
+  <g id="encoder-stack">
+    <rect x="175.15" y="20.8" width="735" height="252" rx="38.7" fill="#d5e8d4" />
+    <text x="0" y="50.6" transform="translate(247.5 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="bold">Encoder</text>
+    <text x="0" y="49.6" transform="translate(871 0) scale(1.0 1)" text-anchor="middle" font-family="Liberation Serif" font-size="30" font-weight="normal" font-style="italic">N ×</text>
+    <g id="attention">
+      <rect x="213.9" y="175.7" width="657.9" height="77.55" rx="11.6" fill="#ffe6cc" />
+      <text x="0" y="224.8" transform="translate(542.85 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="bold">Multi-Head Attention</text>
+    </g>
+    <g id="mlp">
+      <rect x="213.9" y="59.55" width="657.9" height="77.45" rx="11.6" fill="#fff2cc" />
+      <text x="0" y="108.4" transform="translate(542.85 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="bold">Multi-Layer Perceptron</text>
+    </g>
+    <g transform="translate(542.85 137.0) rotate(-90.0)">
+      <line x1="-38.69999999999999" y1="0" x2="-10.164000000000001" y2="0" stroke="#000000" stroke-width="2.9" />
+      <polygon points="0,0 -15.4,7.7 -10.78,0 -15.4,-7.7" />
+    </g>
+  </g>
+  <g id="cv-task">
+    <rect x="20.45" y="54.7" width="116.1" height="82.4" rx="0" fill="#f8cecc" />
+    <text x="0" y="106.65" transform="translate(78.5 0) scale(0.968 1)" text-anchor="middle" font-family="Liberation Sans" font-size="26" font-weight="bold">CV Task</text>
+    <g transform="translate(136.55 98.25) rotate(180.0)">
+      <line x1="-77.35" y1="0" x2="-5.94" y2="0" stroke="#000000" stroke-width="1.0" />
+      <polygon points="0,0 -9,4.5 -6.3,0 -9,-4.5" />
+    </g>
+  </g>
+</svg>

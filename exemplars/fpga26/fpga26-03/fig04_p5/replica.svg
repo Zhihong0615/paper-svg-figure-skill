@@ -1,0 +1,208 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="977" height="812" viewBox="0 0 977 812">
+  <title>Unique optimisation combinations by normalised sweep position</title>
+  <rect id="background" width="977" height="812" fill="#ffffff" />
+  <g id="axes">
+    <g id="horizontal-grid" stroke="#bfbfbf" stroke-width="1.6700">
+      <line x1="146.1700" y1="581.8917" x2="955.6500" y2="581.8917" />
+      <line x1="146.1700" y1="432.4539" x2="955.6500" y2="432.4539" />
+      <line x1="146.1700" y1="283.0161" x2="955.6500" y2="283.0161" />
+      <line x1="146.1700" y1="133.5783" x2="955.6500" y2="133.5783" />
+    </g>
+    <g id="tick-marks" stroke="#878787" stroke-width="0.8600">
+      <line x1="146.1700" y1="581.8917" x2="164.1700" y2="581.8917" />
+      <line x1="937.6500" y1="581.8917" x2="955.6500" y2="581.8917" />
+      <line x1="146.1700" y1="432.4539" x2="164.1700" y2="432.4539" />
+      <line x1="937.6500" y1="432.4539" x2="955.6500" y2="432.4539" />
+      <line x1="146.1700" y1="283.0161" x2="164.1700" y2="283.0161" />
+      <line x1="937.6500" y1="283.0161" x2="955.6500" y2="283.0161" />
+      <line x1="146.1700" y1="133.5783" x2="164.1700" y2="133.5783" />
+      <line x1="937.6500" y1="133.5783" x2="955.6500" y2="133.5783" />
+      <line x1="182.9645" y1="21.5000" x2="182.9645" y2="39.5000" />
+      <line x1="182.9645" y1="675.9700" x2="182.9645" y2="693.9700" />
+      <line x1="330.1427" y1="21.5000" x2="330.1427" y2="39.5000" />
+      <line x1="330.1427" y1="675.9700" x2="330.1427" y2="693.9700" />
+      <line x1="477.3209" y1="21.5000" x2="477.3209" y2="39.5000" />
+      <line x1="477.3209" y1="675.9700" x2="477.3209" y2="693.9700" />
+      <line x1="624.4991" y1="21.5000" x2="624.4991" y2="39.5000" />
+      <line x1="624.4991" y1="675.9700" x2="624.4991" y2="693.9700" />
+      <line x1="771.6773" y1="21.5000" x2="771.6773" y2="39.5000" />
+      <line x1="771.6773" y1="675.9700" x2="771.6773" y2="693.9700" />
+      <line x1="918.8555" y1="21.5000" x2="918.8555" y2="39.5000" />
+      <line x1="918.8555" y1="675.9700" x2="918.8555" y2="693.9700" />
+    </g>
+    <g id="tick-labels">
+      <text x="0" y="0" font-family="Liberation Serif" font-size="33.7600" text-anchor="end" transform="translate(132.4700 593.2417) rotate(0) scale(1.002 1)">120</text>
+      <text x="0" y="0" font-family="Liberation Serif" font-size="33.7600" text-anchor="end" transform="translate(132.4700 443.8039) rotate(0) scale(1.002 1)">140</text>
+      <text x="0" y="0" font-family="Liberation Serif" font-size="33.7600" text-anchor="end" transform="translate(132.4700 294.3661) rotate(0) scale(1.002 1)">160</text>
+      <text x="0" y="0" font-family="Liberation Serif" font-size="33.7600" text-anchor="end" transform="translate(132.4700 144.9283) rotate(0) scale(1.002 1)">180</text>
+      <text x="0" y="0" font-family="DejaVu Serif" font-size="30.5600" text-anchor="middle" transform="translate(182.9645 730.0000) rotate(0) scale(0.9294 1)">0</text>
+      <text x="0" y="0" font-family="DejaVu Serif" font-size="30.5600" text-anchor="middle" transform="translate(330.1427 730.0000) rotate(0) scale(0.9294 1)">0.2</text>
+      <text x="0" y="0" font-family="DejaVu Serif" font-size="30.5600" text-anchor="middle" transform="translate(477.3209 730.0000) rotate(0) scale(0.9294 1)">0.4</text>
+      <text x="0" y="0" font-family="DejaVu Serif" font-size="30.5600" text-anchor="middle" transform="translate(624.4991 730.0000) rotate(0) scale(0.9294 1)">0.6</text>
+      <text x="0" y="0" font-family="DejaVu Serif" font-size="30.5600" text-anchor="middle" transform="translate(771.6773 730.0000) rotate(0) scale(0.9294 1)">0.8</text>
+      <text x="0" y="0" font-family="DejaVu Serif" font-size="30.5600" text-anchor="middle" transform="translate(918.8555 730.0000) rotate(0) scale(0.9294 1)">1</text>
+    </g>
+    <rect x="146.1700" y="21.5000" width="809.4800" height="672.4700" stroke="#000000" stroke-width="1.6700" fill="none" />
+    <g id="axis-titles">
+      <text x="0" y="0" font-family="Nimbus Roman" font-size="35.8100" text-anchor="middle" transform="translate(550.9100 783.0000) rotate(0) scale(1.0611 1)">Normalised sweep position (0=lowest, 1=highest)</text>
+      <text x="0" y="0" font-family="Nimbus Roman" font-size="35.7800" text-anchor="middle" transform="translate(46.0000 358.3400) rotate(-90) scale(1.072 1)">Unique optimisation combinations</text>
+    </g>
+  </g>
+  <g id="sweep-series">
+    <g id="series-stop_iter_lambda" fill="none" stroke="#1a9e77" stroke-width="3.3300">
+      <polyline points="182.9645,664.0824 264.7302,380.1507 346.4959,260.6004 428.2615,275.5442 510.0272,96.2189 591.7928,111.1627 673.5585,275.5442 755.3241,320.3756 837.0898,350.2631 918.8555,268.0723" />
+      <g transform="translate(182.9645 664.0824)">
+        <line x1="-5.8901" y1="-5.8901" x2="5.8901" y2="5.8901" />
+        <line x1="-5.8901" y1="5.8901" x2="5.8901" y2="-5.8901" />
+      </g>
+      <g transform="translate(264.7302 380.1507)">
+        <line x1="-5.8901" y1="-5.8901" x2="5.8901" y2="5.8901" />
+        <line x1="-5.8901" y1="5.8901" x2="5.8901" y2="-5.8901" />
+      </g>
+      <g transform="translate(346.4959 260.6004)">
+        <line x1="-5.8901" y1="-5.8901" x2="5.8901" y2="5.8901" />
+        <line x1="-5.8901" y1="5.8901" x2="5.8901" y2="-5.8901" />
+      </g>
+      <g transform="translate(428.2615 275.5442)">
+        <line x1="-5.8901" y1="-5.8901" x2="5.8901" y2="5.8901" />
+        <line x1="-5.8901" y1="5.8901" x2="5.8901" y2="-5.8901" />
+      </g>
+      <g transform="translate(510.0272 96.2189)">
+        <line x1="-5.8901" y1="-5.8901" x2="5.8901" y2="5.8901" />
+        <line x1="-5.8901" y1="5.8901" x2="5.8901" y2="-5.8901" />
+      </g>
+      <g transform="translate(591.7928 111.1627)">
+        <line x1="-5.8901" y1="-5.8901" x2="5.8901" y2="5.8901" />
+        <line x1="-5.8901" y1="5.8901" x2="5.8901" y2="-5.8901" />
+      </g>
+      <g transform="translate(673.5585 275.5442)">
+        <line x1="-5.8901" y1="-5.8901" x2="5.8901" y2="5.8901" />
+        <line x1="-5.8901" y1="5.8901" x2="5.8901" y2="-5.8901" />
+      </g>
+      <g transform="translate(755.3241 320.3756)">
+        <line x1="-5.8901" y1="-5.8901" x2="5.8901" y2="5.8901" />
+        <line x1="-5.8901" y1="5.8901" x2="5.8901" y2="-5.8901" />
+      </g>
+      <g transform="translate(837.0898 350.2631)">
+        <line x1="-5.8901" y1="-5.8901" x2="5.8901" y2="5.8901" />
+        <line x1="-5.8901" y1="5.8901" x2="5.8901" y2="-5.8901" />
+      </g>
+      <g transform="translate(918.8555 268.0723)">
+        <line x1="-5.8901" y1="-5.8901" x2="5.8901" y2="5.8901" />
+        <line x1="-5.8901" y1="5.8901" x2="5.8901" y2="-5.8901" />
+      </g>
+    </g>
+    <g id="series-prob_sequential_port" fill="none" stroke="#d85f01" stroke-width="3.3300">
+      <polyline points="182.9645,43.9157 366.9373,148.5221 550.9100,81.2751 734.8827,170.9378 918.8555,111.1627" />
+      <g transform="translate(182.9645 43.9157)">
+        <line x1="0" y1="-8.3300" x2="0" y2="8.3300" />
+      </g>
+      <g transform="translate(366.9373 148.5221)">
+        <line x1="0" y1="-8.3300" x2="0" y2="8.3300" />
+      </g>
+      <g transform="translate(550.9100 81.2751)">
+        <line x1="0" y1="-8.3300" x2="0" y2="8.3300" />
+      </g>
+      <g transform="translate(734.8827 170.9378)">
+        <line x1="0" y1="-8.3300" x2="0" y2="8.3300" />
+      </g>
+      <g transform="translate(918.8555 111.1627)">
+        <line x1="0" y1="-8.3300" x2="0" y2="8.3300" />
+      </g>
+    </g>
+    <g id="series-prob_sequential_module" fill="none" stroke="#7470b3" stroke-width="3.3300">
+      <polyline points="182.9645,103.6908 366.9373,73.8032 550.9100,81.2751 734.8827,88.7470 918.8555,51.3876" />
+      <g transform="translate(182.9645 103.6908)">
+        <polygon points="0,-8.33 7.21378,4.165 -7.21378,4.165" />
+      </g>
+      <g transform="translate(366.9373 73.8032)">
+        <polygon points="0,-8.33 7.21378,4.165 -7.21378,4.165" />
+      </g>
+      <g transform="translate(550.9100 81.2751)">
+        <polygon points="0,-8.33 7.21378,4.165 -7.21378,4.165" />
+      </g>
+      <g transform="translate(734.8827 88.7470)">
+        <polygon points="0,-8.33 7.21378,4.165 -7.21378,4.165" />
+      </g>
+      <g transform="translate(918.8555 51.3876)">
+        <polygon points="0,-8.33 7.21378,4.165 -7.21378,4.165" />
+      </g>
+    </g>
+    <g id="series-start_input_lambda" fill="none" stroke="#e6288a" stroke-width="3.3300">
+      <polyline points="182.9645,230.7129 366.9373,185.8816 550.9100,223.2410 734.8827,230.7129 918.8555,305.4318" />
+      <g transform="translate(182.9645 230.7129)">
+        <rect x="-8.3300" y="-8.3300" width="16.6600" height="16.6600" />
+      </g>
+      <g transform="translate(366.9373 185.8816)">
+        <rect x="-8.3300" y="-8.3300" width="16.6600" height="16.6600" />
+      </g>
+      <g transform="translate(550.9100 223.2410)">
+        <rect x="-8.3300" y="-8.3300" width="16.6600" height="16.6600" />
+      </g>
+      <g transform="translate(734.8827 230.7129)">
+        <rect x="-8.3300" y="-8.3300" width="16.6600" height="16.6600" />
+      </g>
+      <g transform="translate(918.8555 305.4318)">
+        <rect x="-8.3300" y="-8.3300" width="16.6600" height="16.6600" />
+      </g>
+    </g>
+    <g id="series-start_undriven_lambda" fill="none" stroke="#66a61e" stroke-width="3.3300">
+      <polyline points="182.9645,148.5221 366.9373,238.1848 550.9100,193.3534 734.8827,178.4097 918.8555,290.4880" />
+      <g transform="translate(182.9645 148.5221)">
+        <circle cx="0" cy="0" r="8.3300" />
+      </g>
+      <g transform="translate(366.9373 238.1848)">
+        <circle cx="0" cy="0" r="8.3300" />
+      </g>
+      <g transform="translate(550.9100 193.3534)">
+        <circle cx="0" cy="0" r="8.3300" />
+      </g>
+      <g transform="translate(734.8827 178.4097)">
+        <circle cx="0" cy="0" r="8.3300" />
+      </g>
+      <g transform="translate(918.8555 290.4880)">
+        <circle cx="0" cy="0" r="8.3300" />
+      </g>
+    </g>
+  </g>
+  <g id="legend">
+    <rect x="403.8800" y="422.3700" width="526.6500" height="250.6000" stroke="#000000" stroke-width="1.6700" fill="#ffffff" />
+    <g id="key-stop_iter_lambda" fill="none" stroke="#1a9e77" stroke-width="3.3300">
+      <line x1="418" y1="453.9500" x2="488.8000" y2="453.9500" />
+      <g transform="translate(453.4000 453.9500)">
+        <line x1="-5.8901" y1="-5.8901" x2="5.8901" y2="5.8901" />
+        <line x1="-5.8901" y1="5.8901" x2="5.8901" y2="-5.8901" />
+      </g>
+    </g>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="32.7900" text-anchor="middle" transform="translate(704.2100 463.4300) rotate(0) scale(0.9498 1)">stop_iter_lambda</text>
+    <g id="key-prob_sequential_port" fill="none" stroke="#d85f01" stroke-width="3.3300">
+      <line x1="418" y1="500.7900" x2="488.8000" y2="500.7900" />
+      <g transform="translate(453.4000 500.7900)">
+        <line x1="0" y1="-8.3300" x2="0" y2="8.3300" />
+      </g>
+    </g>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="32.7900" text-anchor="middle" transform="translate(704.2100 510.2700) rotate(0) scale(0.9498 1)">prob_sequential_port</text>
+    <g id="key-prob_sequential_module" fill="none" stroke="#7470b3" stroke-width="3.3300">
+      <line x1="418" y1="547.6300" x2="488.8000" y2="547.6300" />
+      <g transform="translate(453.4000 547.6300)">
+        <polygon points="0,-8.33 7.21378,4.165 -7.21378,4.165" />
+      </g>
+    </g>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="32.7900" text-anchor="middle" transform="translate(704.2100 557.1100) rotate(0) scale(0.9498 1)">prob_sequential_module</text>
+    <g id="key-start_input_lambda" fill="none" stroke="#e6288a" stroke-width="3.3300">
+      <line x1="418" y1="594.4700" x2="488.8000" y2="594.4700" />
+      <g transform="translate(453.4000 594.4700)">
+        <rect x="-8.3300" y="-8.3300" width="16.6600" height="16.6600" />
+      </g>
+    </g>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="32.7900" text-anchor="middle" transform="translate(704.2100 603.9500) rotate(0) scale(0.9498 1)">start_input_lambda</text>
+    <g id="key-start_undriven_lambda" fill="none" stroke="#66a61e" stroke-width="3.3300">
+      <line x1="418" y1="641.3100" x2="488.8000" y2="641.3100" />
+      <g transform="translate(453.4000 641.3100)">
+        <circle cx="0" cy="0" r="8.3300" />
+      </g>
+    </g>
+    <text x="0" y="0" font-family="Liberation Mono" font-size="32.7900" text-anchor="middle" transform="translate(704.2100 650.7900) rotate(0) scale(0.9498 1)">start_undriven_lambda</text>
+  </g>
+</svg>

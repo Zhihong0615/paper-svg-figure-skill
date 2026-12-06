@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="DejaVu Sans" xmlns="http://www.w3.org/2000/svg" width="1063" height="570" viewBox="0 0 1063 570">
+  <title>HKS and KLSS performance breakdown and comparison</title>
+  <rect width="1063" height="570" fill="#FFFFFF" />
+  <g id="parameter-set-1">
+    <g id="axes-set-1">
+      <line x1="157.81" y1="20.7" x2="157.81" y2="235.28" stroke="#383838" stroke-width="1" />
+      <line x1="157.81" y1="235.28" x2="831.5" y2="235.28" stroke="#383838" stroke-width="1" />
+      <line x1="157.81" y1="235.28" x2="157.81" y2="238.98" stroke="#383838" stroke-width="1" />
+      <text x="157.71" y="254.28" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">0.000</text>
+      <line x1="240.63" y1="235.28" x2="240.63" y2="238.98" stroke="#383838" stroke-width="1" />
+      <text x="240.53" y="254.28" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">0.005</text>
+      <line x1="323.45" y1="235.28" x2="323.45" y2="238.98" stroke="#383838" stroke-width="1" />
+      <text x="323.35" y="254.28" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">0.010</text>
+      <line x1="406.27" y1="235.28" x2="406.27" y2="238.98" stroke="#383838" stroke-width="1" />
+      <text x="406.17" y="254.28" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">0.015</text>
+      <line x1="489.09" y1="235.28" x2="489.09" y2="238.98" stroke="#383838" stroke-width="1" />
+      <text x="488.99" y="254.28" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">0.020</text>
+      <line x1="571.91" y1="235.28" x2="571.91" y2="238.98" stroke="#383838" stroke-width="1" />
+      <text x="571.81" y="254.28" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">0.025</text>
+      <line x1="654.73" y1="235.28" x2="654.73" y2="238.98" stroke="#383838" stroke-width="1" />
+      <text x="654.63" y="254.28" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">0.030</text>
+      <line x1="737.55" y1="235.28" x2="737.55" y2="238.98" stroke="#383838" stroke-width="1" />
+      <text x="737.45" y="254.28" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">0.035</text>
+      <line x1="820.37" y1="235.28" x2="820.37" y2="238.98" stroke="#383838" stroke-width="1" />
+      <text x="820.27" y="254.28" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">0.040</text>
+      <text x="494.355" y="277.88" text-anchor="middle" font-size="19.66" fill="#000000" font-weight="bold">Latency (ms)</text>
+    </g>
+    <g id="set-1-klss">
+      <line x1="153.81" y1="85.55" x2="157.81" y2="85.55" stroke="#383838" stroke-width="1" />
+      <text x="150.41" y="83.85" text-anchor="end" font-size="17.57" fill="#000000" font-weight="bold">KLSS</text>
+      <text x="150.41" y="103.55" text-anchor="end" font-size="17.57" fill="#000000" font-weight="bold">(Set 1, L=8)</text>
+      <g id="set-1-klss-iNTT">
+        <rect x="157.81" y="70.55" width="185.6" height="30" fill="#5471AB" stroke="#000000" stroke-width="1.2" />
+        <text x="250.41" y="90.5" text-anchor="middle" font-size="17.5" fill="#FFFFFF" font-weight="bold">36%</text>
+      </g>
+      <g id="set-1-klss-NTT">
+        <rect x="343.41" y="70.55" width="74.1" height="30" fill="#D0885B" stroke="#000000" stroke-width="1.2" />
+        <text x="380.26" y="90.5" text-anchor="middle" font-size="17.5" fill="#FFFFFF" font-weight="bold">14%</text>
+      </g>
+      <g id="set-1-klss-BConv">
+        <rect x="417.51" y="70.55" width="196.3" height="30" fill="#6AA66E" stroke="#000000" stroke-width="1.2" />
+        <text x="515.46" y="90.5" text-anchor="middle" font-size="17.5" fill="#FFFFFF" font-weight="bold">38%</text>
+      </g>
+      <g id="set-1-klss-KeyInnerProd">
+        <rect x="613.81" y="70.55" width="61.9" height="30" fill="#B65555" stroke="#000000" stroke-width="1.2" />
+        <line x1="644.76" y1="102.05" x2="644.76" y2="110.35" stroke="#000000" stroke-width="1.1" />
+        <text x="644.36" y="125.75" text-anchor="middle" font-size="15.54" fill="#000000" font-weight="bold">12%</text>
+      </g>
+      <text x="690.81" y="91.2" text-anchor="start" font-size="19.76" fill="#000000" font-weight="bold">0.03 ms</text>
+    </g>
+    <g id="set-1-hks">
+      <line x1="153.81" y1="171.25" x2="157.81" y2="171.25" stroke="#383838" stroke-width="1" />
+      <text x="150.41" y="169.55" text-anchor="end" font-size="17.57" fill="#000000" font-weight="bold">HKS</text>
+      <text x="150.41" y="189.25" text-anchor="end" font-size="17.57" fill="#000000" font-weight="bold">(Set 1, L=8)</text>
+      <g id="set-1-hks-iNTT">
+        <rect x="157.81" y="156.25" width="55.7" height="30" fill="#5471AB" stroke="#000000" stroke-width="1.2" />
+        <line x1="185.66" y1="154.75" x2="185.66" y2="146.45" stroke="#000000" stroke-width="1.1" />
+        <text x="185.26" y="139.55" text-anchor="middle" font-size="15.54" fill="#000000" font-weight="bold">45%</text>
+      </g>
+      <g id="set-1-hks-NTT">
+        <rect x="213.51" y="156.25" width="31" height="30" fill="#D0885B" stroke="#000000" stroke-width="1.2" />
+        <line x1="229.01" y1="187.75" x2="229.01" y2="196.05" stroke="#000000" stroke-width="1.1" />
+        <text x="228.61" y="211.45" text-anchor="middle" font-size="15.54" fill="#000000" font-weight="bold">25%</text>
+      </g>
+      <g id="set-1-hks-BConv">
+        <rect x="244.51" y="156.25" width="17.7" height="30" fill="#6AA66E" stroke="#000000" stroke-width="1.2" />
+        <line x1="253.36" y1="154.75" x2="253.36" y2="146.45" stroke="#000000" stroke-width="1.1" />
+        <text x="252.96" y="139.55" text-anchor="middle" font-size="15.54" fill="#000000" font-weight="bold">14%</text>
+      </g>
+      <g id="set-1-hks-KeyInnerProd">
+        <rect x="262.21" y="156.25" width="18.2" height="30" fill="#B65555" stroke="#000000" stroke-width="1.2" />
+        <line x1="271.31" y1="187.75" x2="271.31" y2="196.05" stroke="#000000" stroke-width="1.1" />
+        <text x="270.91" y="211.45" text-anchor="middle" font-size="15.54" fill="#000000" font-weight="bold">15%</text>
+      </g>
+      <text x="295.51" y="176.9" text-anchor="start" font-size="19.76" fill="#000000" font-weight="bold">0.01 ms</text>
+    </g>
+  </g>
+  <g id="parameter-set-2">
+    <g id="axes-set-2">
+      <line x1="157.81" y1="288.2" x2="157.81" y2="502.62" stroke="#383838" stroke-width="1" />
+      <line x1="157.81" y1="502.62" x2="831.5" y2="502.62" stroke="#383838" stroke-width="1" />
+      <line x1="157.81" y1="502.62" x2="157.81" y2="506.32" stroke="#383838" stroke-width="1" />
+      <text x="157.71" y="521.62" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">0.00</text>
+      <line x1="238.4" y1="502.62" x2="238.4" y2="506.32" stroke="#383838" stroke-width="1" />
+      <text x="238.3" y="521.62" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">0.25</text>
+      <line x1="318.99" y1="502.62" x2="318.99" y2="506.32" stroke="#383838" stroke-width="1" />
+      <text x="318.89" y="521.62" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">0.50</text>
+      <line x1="399.58" y1="502.62" x2="399.58" y2="506.32" stroke="#383838" stroke-width="1" />
+      <text x="399.48" y="521.62" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">0.75</text>
+      <line x1="480.17" y1="502.62" x2="480.17" y2="506.32" stroke="#383838" stroke-width="1" />
+      <text x="480.07" y="521.62" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">1.00</text>
+      <line x1="560.76" y1="502.62" x2="560.76" y2="506.32" stroke="#383838" stroke-width="1" />
+      <text x="560.66" y="521.62" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">1.25</text>
+      <line x1="641.35" y1="502.62" x2="641.35" y2="506.32" stroke="#383838" stroke-width="1" />
+      <text x="641.25" y="521.62" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">1.50</text>
+      <line x1="721.94" y1="502.62" x2="721.94" y2="506.32" stroke="#383838" stroke-width="1" />
+      <text x="721.84" y="521.62" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">1.75</text>
+      <line x1="802.53" y1="502.62" x2="802.53" y2="506.32" stroke="#383838" stroke-width="1" />
+      <text x="802.43" y="521.62" text-anchor="middle" font-size="15.57" fill="#000000" font-weight="normal">2.00</text>
+      <text x="494.355" y="545.22" text-anchor="middle" font-size="19.66" fill="#000000" font-weight="bold">Latency (ms)</text>
+    </g>
+    <g id="set-2-klss">
+      <line x1="153.81" y1="353.05" x2="157.81" y2="353.05" stroke="#383838" stroke-width="1" />
+      <text x="150.41" y="351.35" text-anchor="end" font-size="17.57" fill="#000000" font-weight="bold">KLSS</text>
+      <text x="150.41" y="371.05" text-anchor="end" font-size="17.57" fill="#000000" font-weight="bold">(Set 2, L=38)</text>
+      <g id="set-2-klss-iNTT">
+        <rect x="157.81" y="338.05" width="69.3" height="30" fill="#5471AB" stroke="#000000" stroke-width="1.2" />
+        <text x="192.26" y="358" text-anchor="middle" font-size="17.5" fill="#FFFFFF" font-weight="bold">17%</text>
+      </g>
+      <g id="set-2-klss-NTT">
+        <rect x="227.11" y="338.05" width="92.4" height="30" fill="#D0885B" stroke="#000000" stroke-width="1.2" />
+        <text x="273.11" y="358" text-anchor="middle" font-size="17.5" fill="#FFFFFF" font-weight="bold">23%</text>
+      </g>
+      <g id="set-2-klss-BConv">
+        <rect x="319.51" y="338.05" width="192.1" height="30" fill="#6AA66E" stroke="#000000" stroke-width="1.2" />
+        <text x="415.36" y="358" text-anchor="middle" font-size="17.5" fill="#FFFFFF" font-weight="bold">48%</text>
+      </g>
+      <g id="set-2-klss-KeyInnerProd">
+        <rect x="511.61" y="338.05" width="43.2" height="30" fill="#B65555" stroke="#000000" stroke-width="1.2" />
+        <line x1="533.21" y1="369.55" x2="533.21" y2="377.85" stroke="#000000" stroke-width="1.1" />
+        <text x="532.81" y="393.25" text-anchor="middle" font-size="15.54" fill="#000000" font-weight="bold">11%</text>
+      </g>
+      <text x="569.91" y="358.7" text-anchor="start" font-size="19.76" fill="#000000" font-weight="bold">1.23 ms</text>
+    </g>
+    <g id="set-2-hks">
+      <line x1="153.81" y1="438.72" x2="157.81" y2="438.72" stroke="#383838" stroke-width="1" />
+      <text x="150.41" y="437.02" text-anchor="end" font-size="17.57" fill="#000000" font-weight="bold">HKS</text>
+      <text x="150.41" y="456.72" text-anchor="end" font-size="17.57" fill="#000000" font-weight="bold">(Set 2, L=38)</text>
+      <g id="set-2-hks-iNTT">
+        <rect x="157.81" y="423.72" width="37.9" height="30" fill="#5471AB" stroke="#000000" stroke-width="1.2" />
+        <line x1="176.76" y1="422.22" x2="176.76" y2="413.92" stroke="#000000" stroke-width="1.1" />
+        <text x="176.36" y="407.02" text-anchor="middle" font-size="15.54" fill="#000000" font-weight="bold">7%</text>
+      </g>
+      <g id="set-2-hks-NTT">
+        <rect x="195.71" y="423.72" width="110.6" height="30" fill="#D0885B" stroke="#000000" stroke-width="1.2" />
+        <text x="250.81" y="443.67" text-anchor="middle" font-size="17.5" fill="#FFFFFF" font-weight="bold">21%</text>
+      </g>
+      <g id="set-2-hks-BConv">
+        <rect x="306.31" y="423.72" width="195.6" height="30" fill="#6AA66E" stroke="#000000" stroke-width="1.2" />
+        <text x="403.91" y="443.67" text-anchor="middle" font-size="17.5" fill="#FFFFFF" font-weight="bold">38%</text>
+      </g>
+      <g id="set-2-hks-KeyInnerProd">
+        <rect x="501.91" y="423.72" width="173.8" height="30" fill="#B65555" stroke="#000000" stroke-width="1.2" />
+        <text x="588.61" y="443.67" text-anchor="middle" font-size="17.5" fill="#FFFFFF" font-weight="bold">34%</text>
+      </g>
+      <text x="690.81" y="444.37" text-anchor="start" font-size="19.76" fill="#000000" font-weight="bold">1.61 ms</text>
+    </g>
+  </g>
+  <g id="primitive-legend">
+    <rect x="861.25" y="228.4" width="180.65" height="108.9" rx="3.3" fill="#FFFFFF" stroke="#383838" stroke-width="1" />
+    <rect x="867.85" y="235.9" width="36.4" height="13.6" fill="#5471AB" />
+    <text x="917.95" y="248.6" text-anchor="start" font-size="17.57" fill="#000000" font-weight="normal">iNTT</text>
+    <rect x="867.85" y="261.75" width="36.4" height="13.6" fill="#D0885B" />
+    <text x="917.95" y="274.45" text-anchor="start" font-size="17.57" fill="#000000" font-weight="normal">NTT</text>
+    <rect x="867.85" y="287.6" width="36.4" height="13.6" fill="#6AA66E" />
+    <text x="917.95" y="300.3" text-anchor="start" font-size="17.57" fill="#000000" font-weight="normal">BConv</text>
+    <rect x="867.85" y="313.45" width="36.4" height="13.6" fill="#B65555" />
+    <text x="917.95" y="326.15" text-anchor="start" font-size="17.57" fill="#000000" font-weight="normal">KeyInnerProd</text>
+  </g>
+</svg>

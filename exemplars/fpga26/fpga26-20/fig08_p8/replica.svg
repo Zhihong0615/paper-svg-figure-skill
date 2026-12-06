@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1137" height="431" viewBox="0 0 1137 431">
+  <defs>
+    <marker id="arrow" markerWidth="15" markerHeight="15" refX="14.5" refY="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0.4 L14.5 7.5 L0 14.6 L4.5 7.5 Z" />
+    </marker>
+    <clipPath id="page-crop">
+      <rect x="20" y="20" width="1097" height="391" />
+    </clipPath>
+  </defs>
+  <rect width="1137" height="431" fill="#ffffff" />
+  <g id="page-text-fragments" clip-path="url(#page-crop)" font-family="Liberation Serif">
+    <text x="65.4" y="17.8" font-weight="bold" font-size="33">g</text>
+    <text x="240.4" y="17.8" font-weight="bold" font-size="33">g</text>
+    <text x="800.7" y="17.7" font-weight="bold" font-size="33">p</text>
+    <text x="855" y="17.6" font-weight="bold" font-size="33">(</text>
+    <text x="887.8" y="22.2" font-weight="bold" font-size="24">PE</text>
+    <text x="973" y="17.6" font-weight="bold" font-size="33">)</text>
+    <text x="1111.6" y="64.1" font-size="37.3">h</text>
+    <text x="1112.5" y="109.4" font-size="37.3">i</text>
+    <text x="1110.4" y="155.4" font-size="37.3">V</text>
+    <text x="1112.7" y="200.8" font-size="37.3">s</text>
+    <text x="1112.6" y="246.2" font-size="37.3">l</text>
+    <text x="1112.6" y="292.1" font-size="37.3">s</text>
+    <text x="1112.4" y="338" font-size="37.3">a</text>
+    <text x="1112.4" y="383.1" font-size="37.3">m</text>
+  </g>
+  <g id="dataflow">
+    <polyline points="90.6,272.4 113.7,272.4" fill="none" stroke="#000000" stroke-width="1.55" marker-end="url(#arrow)" />
+    <polyline points="160,272.4 186.8,272.4" fill="none" stroke="#000000" stroke-width="1.55" marker-end="url(#arrow)" />
+    <polyline points="217.6,272.4 233.1,272.4 233.1,303.2 261.7,303.2" fill="none" stroke="#000000" stroke-width="1.55" marker-end="url(#arrow)" />
+    <polyline points="316.4,234 316.4,272.5" fill="none" stroke="#000000" stroke-width="1.55" marker-end="url(#arrow)" />
+    <polyline points="371,295.5 453.9,295.5" fill="none" stroke="#000000" stroke-width="1.55" marker-end="url(#arrow)" />
+    <polyline points="487.4,295.5 556.7,295.5" fill="none" stroke="#000000" stroke-width="1.55" marker-end="url(#arrow)" />
+    <polyline points="709.8,295.5 741.6,295.5" fill="none" stroke="#000000" stroke-width="1.55" marker-end="url(#arrow)" />
+    <polyline points="772.4,295.5 797.1,295.5" fill="none" stroke="#000000" stroke-width="1.55" marker-end="url(#arrow)" />
+    <polyline points="834,234 834,264.8" fill="none" stroke="#000000" stroke-width="1.55" marker-end="url(#arrow)" />
+    <polyline points="834,326.3 834,360.2" fill="none" stroke="#000000" stroke-width="1.55" marker-end="url(#arrow)" />
+    <polyline points="405.3,368 441.1,368" fill="none" stroke="#000000" stroke-width="1.55" marker-end="url(#arrow)" />
+    <polyline points="548.4,368 564.4,368" fill="none" stroke="#000000" stroke-width="1.55" marker-end="url(#arrow)" />
+    <polyline points="618.3,294.8 646.7,294.8" fill="none" stroke="#000000" stroke-width="1.55" />
+    <polyline points="316.4,334 316.4,368 359.3,368" fill="none" stroke="#000000" stroke-width="1.55" />
+    <polyline points="487.2,368 503.4,368" fill="none" stroke="#000000" stroke-width="1.55" />
+    <polyline points="610.6,368 718.5,368 718.5,295.5" fill="none" stroke="#000000" stroke-width="1.55" />
+  </g>
+  <g id="query-input">
+    <rect x="21.3" y="164.5" width="69.3" height="215.8" rx="10.4" fill="#ccdba6" stroke="#36383c" stroke-width="1.55" />
+    <g id="port-label" transform="translate(55.6 271.2) rotate(-90)">
+      <text x="0" y="-4.6" font-family="Liberation Sans" font-size="21.6" text-anchor="middle" font-weight="normal">
+        <tspan font-weight="bold">QUERY</tspan>
+        <tspan> INPUT</tspan>
+      </text>
+      <text x="0" y="21.2" font-family="Liberation Sans" font-size="21.6" text-anchor="middle" font-weight="normal">ADDRESS PORT</text>
+    </g>
+    <rect x="113.7" y="199.2" width="46.3" height="146.4" rx="0" fill="#a1b66b" stroke="#000000" stroke-width="1.55" />
+    <text x="0" y="0" font-family="Liberation Sans" font-size="28" text-anchor="middle" font-weight="bold" transform="translate(145.2 271.4) rotate(-90)">Query</text>
+    <g id="query-heads" transform="translate(217.6 156.9) rotate(90)">
+      <rect x="0" y="0" width="77" height="30.8" rx="0" fill="#d5e7d4" stroke="#000000" stroke-width="1.55" />
+      <text x="36.6" y="22.7" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="normal">Head 1</text>
+      <rect x="77" y="0" width="77" height="30.8" rx="0" fill="#ffe6cc" stroke="#000000" stroke-width="1.55" />
+      <text x="113.6" y="22.7" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="normal">Head 2</text>
+      <rect x="154" y="0" width="77.2" height="30.8" rx="0" fill="#ededed" stroke="#36383c" stroke-width="1.55" />
+    </g>
+  </g>
+  <g id="key-cache">
+    <g id="key-axi" transform="translate(394.8 0)">
+      <polygon points="-23.2,172.3 23.2,172.3 23.2,186 46,186 0,202.2 -46,186 -23.2,186" fill="#647586" stroke="#314253" stroke-width="1.55" />
+      <text x="-1.1" y="195" font-family="Liberation Sans" font-size="17" text-anchor="middle" font-weight="bold" fill="#ffffff">AXI</text>
+    </g>
+    <rect x="277.9" y="141.5" width="234.2" height="30.8" rx="4.4" fill="#ffccff" stroke="#000000" stroke-width="1.55" />
+    <text x="394.2" y="162" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="bold">K Cache</text>
+    <rect x="277.9" y="203.1" width="77" height="30.8" rx="0" fill="#d5e7d4" stroke="#000000" stroke-width="1.55" />
+    <text x="314.5" y="224.1" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="normal">Head 1</text>
+    <rect x="354.9" y="203.1" width="77" height="30.8" rx="0" fill="#ffe6cc" stroke="#000000" stroke-width="1.55" />
+    <text x="391.5" y="224.1" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="normal">Head 2</text>
+    <rect x="431.9" y="203.1" width="77" height="30.8" rx="0" fill="#ededed" stroke="#36383c" stroke-width="1.55" />
+  </g>
+  <g id="value-cache">
+    <g id="value-axi" transform="translate(900.3 0)">
+      <polygon points="-23.2,172.3 23.2,172.3 23.2,186 46,186 0,202.2 -46,186 -23.2,186" fill="#647586" stroke="#314253" stroke-width="1.55" />
+      <text x="-1.1" y="192.6" font-family="Liberation Sans" font-size="17" text-anchor="middle" font-weight="bold" fill="#ffffff">AXI</text>
+    </g>
+    <rect x="795.5" y="141.5" width="209.6" height="30.8" rx="4.4" fill="#00cccc" stroke="#000000" stroke-width="1.55" />
+    <text x="899.6999999999999" y="162" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="bold">V Cache</text>
+    <rect x="795.5" y="203.1" width="77" height="30.8" rx="0" fill="#d5e7d4" stroke="#000000" stroke-width="1.55" />
+    <text x="832.1" y="224.1" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="normal">Head 1</text>
+    <rect x="872.5" y="203.1" width="77" height="30.8" rx="0" fill="#ffe6cc" stroke="#000000" stroke-width="1.55" />
+    <text x="909.1" y="224.1" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="normal">Head 2</text>
+    <rect x="949.5" y="203.1" width="55.6" height="30.8" rx="0" fill="#ededed" stroke="#36383c" stroke-width="1.55" />
+  </g>
+  <g id="key-multiply-accumulate">
+    <rect x="261.7" y="272.5" width="109.3" height="61.5" rx="0" fill="#f19c99" stroke="#000000" stroke-width="1.55" />
+    <text x="314.3" y="298.2" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="normal">Head-wise</text>
+    <text x="316.34999999999997" y="321.2" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="normal">MAC</text>
+  </g>
+  <g id="value-multiply-accumulate">
+    <rect x="797.1" y="264.8" width="109.3" height="61.5" rx="0" fill="#f19c99" stroke="#000000" stroke-width="1.55" />
+    <text x="849.7" y="290.5" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="normal">Head-wise</text>
+    <text x="851.75" y="313.5" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="normal">MAC</text>
+  </g>
+  <g id="score-buffers">
+    <rect x="455.1" y="280.1" width="30.7" height="30.8" rx="0" fill="#d5e7d4" stroke="#000000" stroke-width="1.55" />
+    <rect x="455.1" y="310.90000000000003" width="30.7" height="30.8" rx="0" fill="#ffe6cc" stroke="#000000" stroke-width="1.55" />
+    <rect x="741.6" y="280.1" width="30.7" height="30.8" rx="0" fill="#d5e7d4" stroke="#000000" stroke-width="1.55" />
+    <rect x="741.6" y="310.90000000000003" width="30.7" height="30.8" rx="0" fill="#ffe6cc" stroke="#000000" stroke-width="1.55" />
+    <text x="472" y="255.1" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="normal">New Score</text>
+    <rect x="556.7" y="280.1" width="15.4" height="30.8" rx="0" fill="#d4e1f5" stroke="#000000" stroke-width="1.55" />
+    <rect x="572.1" y="280.1" width="15.4" height="30.8" rx="0" fill="#d4e1f5" stroke="#000000" stroke-width="1.55" />
+    <rect x="587.5" y="280.1" width="15.4" height="30.8" rx="0" fill="#d4e1f5" stroke="#000000" stroke-width="1.55" />
+    <rect x="602.9000000000001" y="280.1" width="15.4" height="30.8" rx="0" fill="#d4e1f5" stroke="#000000" stroke-width="1.55" />
+    <text x="587.5" y="247" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold" font-style="italic">Atten. Score</text>
+    <text x="587.5" y="269" font-family="Liberation Sans" font-size="15.4" text-anchor="middle" font-weight="bold" font-style="italic">Stream</text>
+    <text x="678.2" y="301" font-family="Liberation Sans" font-size="13.85" text-anchor="middle" font-weight="normal">Projection</text>
+  </g>
+  <g id="online-softmax">
+    <rect x="356.6" y="344.8" width="258.8" height="46.2" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.55" stroke-dasharray="4.8 4.4" fill-opacity="0" />
+    <rect x="441.1" y="352.5" width="46.1" height="30.8" rx="0" fill="#ededed" stroke="#36383c" stroke-width="1.55" />
+    <text x="464.1" y="373.2" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="bold">max</text>
+    <rect x="564.4" y="352.5" width="46.2" height="30.8" rx="0" fill="#d6b15c" stroke="#3a5331" stroke-width="1.55" />
+    <text x="587.5" y="376.9" font-family="Liberation Sans" font-size="24.6" text-anchor="middle" font-weight="normal">Σ</text>
+    <text x="382.2" y="374.9" font-family="Liberation Sans" font-size="13.85" text-anchor="middle" font-weight="normal">Update</text>
+    <text x="525.8" y="373.1" font-family="Liberation Sans" font-size="13.85" text-anchor="middle" font-weight="normal">Update</text>
+    <text x="667.5" y="363.1" font-family="Liberation Sans" font-size="13.85" text-anchor="middle" font-weight="normal">After traversing</text>
+    <text x="669" y="383.8" font-family="Liberation Sans" font-size="13.85" text-anchor="middle" font-weight="normal">one token</text>
+    <text x="460.8" y="410.2" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="normal">Online Softmax</text>
+  </g>
+  <g id="decoded-output">
+    <rect x="795.5" y="360.2" width="77" height="30.8" rx="0" fill="#d5e7d4" stroke="#000000" stroke-width="1.55" />
+    <text x="832.1" y="381.2" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="normal">Out 1</text>
+    <rect x="872.5" y="360.2" width="77" height="30.8" rx="0" fill="#ffe6cc" stroke="#000000" stroke-width="1.55" />
+    <text x="909.1" y="381.2" font-family="Liberation Sans" font-size="18.5" text-anchor="middle" font-weight="normal">Out 2</text>
+    <rect x="949.5" y="360.2" width="55.6" height="30.8" rx="0" fill="#ededed" stroke="#36383c" stroke-width="1.55" />
+  </g>
+</svg>

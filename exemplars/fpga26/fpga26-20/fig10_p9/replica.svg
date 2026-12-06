@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1026" height="566" viewBox="0 0 1026 566">
+  <title>TeLLMe LLM Inference Performance</title>
+  <rect x="0" y="0" width="1026" height="566" fill="#ffffff" />
+  <g id="throughput-grid">
+    <line x1="68.3500" y1="368.7308" x2="968.1800" y2="368.7308" stroke-width="1.6000" stroke="#eeeeee" stroke-dasharray="3.25 1.28" />
+    <line x1="68.3500" y1="290.7115" x2="968.1800" y2="290.7115" stroke-width="1.6000" stroke="#eeeeee" stroke-dasharray="3.25 1.28" />
+    <line x1="68.3500" y1="212.6923" x2="968.1800" y2="212.6923" stroke-width="1.6000" stroke="#eeeeee" stroke-dasharray="3.25 1.28" />
+    <line x1="68.3500" y1="134.6731" x2="968.1800" y2="134.6731" stroke-width="1.6000" stroke="#eeeeee" stroke-dasharray="3.25 1.28" />
+    <line x1="68.3500" y1="56.6538" x2="968.1800" y2="56.6538" stroke-width="1.6000" stroke="#eeeeee" stroke-dasharray="3.25 1.28" />
+  </g>
+  <g id="configuration-pairs">
+    <g id="config-64-128">
+      <rect x="109.3800" y="420.6693" width="29.5200" height="26.0807" fill="#6585e5" stroke="#898989" stroke-width="0.3400" />
+      <text x="124.1400" y="415.5693" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">0.45</text>
+      <rect x="138.9000" y="62.8954" width="29.5200" height="383.8546" fill="#57a178" stroke="#898989" stroke-width="0.3400" />
+      <text x="153.6600" y="57.7954" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">24.6</text>
+      <line x1="138.9000" y1="446.7500" x2="138.9000" y2="450.2500" stroke-width="0.9000" stroke="#000000" />
+      <text x="136.8200" y="461.2700" fill="#000000" font-family="DejaVu Serif" font-size="14.1000" font-weight="bold" text-anchor="end" transform="rotate(-45 136.82 461.27)">[64,128]</text>
+    </g>
+    <g id="config-128-128">
+      <rect x="193.7300" y="391.1111" width="29.5200" height="55.6389" fill="#6585e5" stroke="#898989" stroke-width="0.3400" />
+      <text x="208.4900" y="386.0111" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">0.96</text>
+      <rect x="223.2500" y="83.1804" width="29.5200" height="363.5696" fill="#57a178" stroke="#898989" stroke-width="0.3400" />
+      <text x="238.0100" y="78.0804" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">23.3</text>
+      <line x1="223.2500" y1="446.7500" x2="223.2500" y2="450.2500" stroke-width="0.9000" stroke="#000000" />
+      <text x="221.1700" y="461.2700" fill="#000000" font-family="DejaVu Serif" font-size="14.1000" font-weight="bold" text-anchor="end" transform="rotate(-45 221.17 461.27)">[128,128]</text>
+    </g>
+    <g id="config-128-256">
+      <rect x="278.0800" y="391.1111" width="29.5200" height="55.6389" fill="#6585e5" stroke="#898989" stroke-width="0.3400" />
+      <text x="292.8400" y="386.0111" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">0.96</text>
+      <rect x="307.6000" y="119.0692" width="29.5200" height="327.6808" fill="#57a178" stroke="#898989" stroke-width="0.3400" />
+      <text x="322.3600" y="113.9692" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">21.0</text>
+      <line x1="307.6000" y1="446.7500" x2="307.6000" y2="450.2500" stroke-width="0.9000" stroke="#000000" />
+      <text x="305.5200" y="461.2700" fill="#000000" font-family="DejaVu Serif" font-size="14.1000" font-weight="bold" text-anchor="end" transform="rotate(-45 305.52000000000004 461.27)">[128,256]</text>
+    </g>
+    <g id="config-128-512">
+      <rect x="362.4300" y="391.1111" width="29.5200" height="55.6389" fill="#6585e5" stroke="#898989" stroke-width="0.3400" />
+      <text x="377.1900" y="386.0111" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">0.96</text>
+      <rect x="391.9500" y="172.1223" width="29.5200" height="274.6277" fill="#57a178" stroke="#898989" stroke-width="0.3400" />
+      <text x="406.7100" y="167.0223" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">17.6</text>
+      <line x1="391.9500" y1="446.7500" x2="391.9500" y2="450.2500" stroke-width="0.9000" stroke="#000000" />
+      <text x="389.8700" y="461.2700" fill="#000000" font-family="DejaVu Serif" font-size="14.1000" font-weight="bold" text-anchor="end" transform="rotate(-45 389.87 461.27)">[128,512]</text>
+    </g>
+    <g id="config-256-256">
+      <rect x="446.7800" y="316.3464" width="29.5200" height="130.4036" fill="#6585e5" stroke="#898989" stroke-width="0.3400" />
+      <text x="461.5400" y="311.2464" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">2.25</text>
+      <rect x="476.3000" y="148.7165" width="29.5200" height="298.0335" fill="#57a178" stroke="#898989" stroke-width="0.3400" />
+      <text x="491.0600" y="143.6165" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">19.1</text>
+      <line x1="476.3000" y1="446.7500" x2="476.3000" y2="450.2500" stroke-width="0.9000" stroke="#000000" />
+      <text x="474.2200" y="461.2700" fill="#000000" font-family="DejaVu Serif" font-size="14.1000" font-weight="bold" text-anchor="end" transform="rotate(-45 474.21999999999997 461.27)">[256,256]</text>
+    </g>
+    <g id="config-256-512">
+      <rect x="531.1300" y="316.3464" width="29.5200" height="130.4036" fill="#6585e5" stroke="#898989" stroke-width="0.3400" />
+      <text x="545.8900" y="311.2464" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">2.25</text>
+      <rect x="560.6500" y="193.9677" width="29.5200" height="252.7823" fill="#57a178" stroke="#898989" stroke-width="0.3400" />
+      <text x="575.4100" y="188.8677" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">16.2</text>
+      <line x1="560.6500" y1="446.7500" x2="560.6500" y2="450.2500" stroke-width="0.9000" stroke="#000000" />
+      <text x="558.5700" y="461.2700" fill="#000000" font-family="DejaVu Serif" font-size="14.1000" font-weight="bold" text-anchor="end" transform="rotate(-45 558.5699999999999 461.27)">[256,512]</text>
+    </g>
+    <g id="config-256-1024">
+      <rect x="615.4800" y="316.3464" width="29.5200" height="130.4036" fill="#6585e5" stroke="#898989" stroke-width="0.3400" />
+      <text x="630.2400" y="311.2464" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">2.25</text>
+      <rect x="645.0000" y="253.2623" width="29.5200" height="193.4877" fill="#57a178" stroke="#898989" stroke-width="0.3400" />
+      <text x="659.7600" y="248.1623" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">12.4</text>
+      <line x1="645.0000" y1="446.7500" x2="645.0000" y2="450.2500" stroke-width="0.9000" stroke="#000000" />
+      <text x="642.9200" y="461.2700" fill="#000000" font-family="DejaVu Serif" font-size="14.1000" font-weight="bold" text-anchor="end" transform="rotate(-45 642.92 461.27)">[256,1024]</text>
+    </g>
+    <g id="config-512-512">
+      <rect x="699.8300" y="105.3824" width="29.5200" height="341.3676" fill="#6585e5" stroke="#898989" stroke-width="0.3400" />
+      <text x="714.5900" y="100.2824" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">5.89</text>
+      <rect x="729.3500" y="226.7358" width="29.5200" height="220.0142" fill="#57a178" stroke="#898989" stroke-width="0.3400" />
+      <text x="744.1100" y="221.6358" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">14.1</text>
+      <line x1="729.3500" y1="446.7500" x2="729.3500" y2="450.2500" stroke-width="0.9000" stroke="#000000" />
+      <text x="727.2700" y="461.2700" fill="#000000" font-family="DejaVu Serif" font-size="14.1000" font-weight="bold" text-anchor="end" transform="rotate(-45 727.2699999999999 461.27)">[512,512]</text>
+    </g>
+    <g id="config-512-768">
+      <rect x="784.1800" y="105.3824" width="29.5200" height="341.3676" fill="#6585e5" stroke="#898989" stroke-width="0.3400" />
+      <text x="798.9400" y="100.2824" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">5.89</text>
+      <rect x="813.7000" y="253.2623" width="29.5200" height="193.4877" fill="#57a178" stroke="#898989" stroke-width="0.3400" />
+      <text x="828.4600" y="248.1623" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">12.4</text>
+      <line x1="813.7000" y1="446.7500" x2="813.7000" y2="450.2500" stroke-width="0.9000" stroke="#000000" />
+      <text x="811.6200" y="461.2700" fill="#000000" font-family="DejaVu Serif" font-size="14.1000" font-weight="bold" text-anchor="end" transform="rotate(-45 811.6199999999999 461.27)">[512,768]</text>
+    </g>
+    <g id="config-512-1024">
+      <rect x="868.5300" y="105.3824" width="29.5200" height="341.3676" fill="#6585e5" stroke="#898989" stroke-width="0.3400" />
+      <text x="883.2900" y="100.2824" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">5.89</text>
+      <rect x="898.0500" y="271.9869" width="29.5200" height="174.7631" fill="#57a178" stroke="#898989" stroke-width="0.3400" />
+      <text x="912.8100" y="266.8869" fill="#000000" font-family="DejaVu Serif" font-size="12.0600" font-weight="bold" text-anchor="middle">11.2</text>
+      <line x1="898.0500" y1="446.7500" x2="898.0500" y2="450.2500" stroke-width="0.9000" stroke="#000000" />
+      <text x="895.9700" y="461.2700" fill="#000000" font-family="DejaVu Serif" font-size="14.1000" font-weight="bold" text-anchor="end" transform="rotate(-45 895.9699999999999 461.27)">[512,1024]</text>
+    </g>
+  </g>
+  <g id="axes">
+    <line x1="68.3500" y1="446.7500" x2="968.1800" y2="446.7500" stroke-width="1.4500" stroke="#000000" />
+    <g id="decode-axis">
+      <line x1="68.3500" y1="41.0500" x2="68.3500" y2="447.4500" stroke-width="1.4500" stroke="#000000" />
+      <line x1="68.3500" y1="446.7500" x2="64.6500" y2="446.7500" stroke-width="0.8000" stroke="#000000" />
+      <text x="61.2500" y="452.0500" fill="#2e8b57" font-family="DejaVu Serif" font-size="14.0200" font-weight="bold" text-anchor="end">0</text>
+      <line x1="68.3500" y1="368.7308" x2="64.6500" y2="368.7308" stroke-width="0.8000" stroke="#000000" />
+      <text x="61.2500" y="374.0308" fill="#2e8b57" font-family="DejaVu Serif" font-size="14.0200" font-weight="bold" text-anchor="end">5</text>
+      <line x1="68.3500" y1="290.7115" x2="64.6500" y2="290.7115" stroke-width="0.8000" stroke="#000000" />
+      <text x="61.2500" y="296.0115" fill="#2e8b57" font-family="DejaVu Serif" font-size="14.0200" font-weight="bold" text-anchor="end">10</text>
+      <line x1="68.3500" y1="212.6923" x2="64.6500" y2="212.6923" stroke-width="0.8000" stroke="#000000" />
+      <text x="61.2500" y="217.9923" fill="#2e8b57" font-family="DejaVu Serif" font-size="14.0200" font-weight="bold" text-anchor="end">15</text>
+      <line x1="68.3500" y1="134.6731" x2="64.6500" y2="134.6731" stroke-width="0.8000" stroke="#000000" />
+      <text x="61.2500" y="139.9731" fill="#2e8b57" font-family="DejaVu Serif" font-size="14.0200" font-weight="bold" text-anchor="end">20</text>
+      <line x1="68.3500" y1="56.6538" x2="64.6500" y2="56.6538" stroke-width="0.8000" stroke="#000000" />
+      <text x="61.2500" y="61.9538" fill="#2e8b57" font-family="DejaVu Serif" font-size="14.0200" font-weight="bold" text-anchor="end">25</text>
+      <text x="33.9500" y="244.2000" fill="#2e8b57" font-family="DejaVu Serif" font-size="18.1000" font-weight="bold" text-anchor="middle" transform="rotate(-90 33.949999999999996 244.20000000000002)">Decoding Throughput (tokens/s)</text>
+    </g>
+    <g id="prefill-axis">
+      <line x1="968.1800" y1="41.0500" x2="968.1800" y2="447.4500" stroke-width="1.4500" stroke="#000000" />
+      <line x1="968.1800" y1="446.7500" x2="971.8800" y2="446.7500" stroke-width="0.8000" stroke="#000000" />
+      <text x="975.2800" y="452.0500" fill="#4069e1" font-family="DejaVu Serif" font-size="14.0200" font-weight="bold" text-anchor="start">0</text>
+      <line x1="968.1800" y1="388.7929" x2="971.8800" y2="388.7929" stroke-width="0.8000" stroke="#000000" />
+      <text x="975.2800" y="394.0929" fill="#4069e1" font-family="DejaVu Serif" font-size="14.0200" font-weight="bold" text-anchor="start">1</text>
+      <line x1="968.1800" y1="330.8357" x2="971.8800" y2="330.8357" stroke-width="0.8000" stroke="#000000" />
+      <text x="975.2800" y="336.1357" fill="#4069e1" font-family="DejaVu Serif" font-size="14.0200" font-weight="bold" text-anchor="start">2</text>
+      <line x1="968.1800" y1="272.8786" x2="971.8800" y2="272.8786" stroke-width="0.8000" stroke="#000000" />
+      <text x="975.2800" y="278.1786" fill="#4069e1" font-family="DejaVu Serif" font-size="14.0200" font-weight="bold" text-anchor="start">3</text>
+      <line x1="968.1800" y1="214.9214" x2="971.8800" y2="214.9214" stroke-width="0.8000" stroke="#000000" />
+      <text x="975.2800" y="220.2214" fill="#4069e1" font-family="DejaVu Serif" font-size="14.0200" font-weight="bold" text-anchor="start">4</text>
+      <line x1="968.1800" y1="156.9643" x2="971.8800" y2="156.9643" stroke-width="0.8000" stroke="#000000" />
+      <text x="975.2800" y="162.2643" fill="#4069e1" font-family="DejaVu Serif" font-size="14.0200" font-weight="bold" text-anchor="start">5</text>
+      <line x1="968.1800" y1="99.0071" x2="971.8800" y2="99.0071" stroke-width="0.8000" stroke="#000000" />
+      <text x="975.2800" y="104.3071" fill="#4069e1" font-family="DejaVu Serif" font-size="14.0200" font-weight="bold" text-anchor="start">6</text>
+      <line x1="968.1800" y1="41.0500" x2="971.8800" y2="41.0500" stroke-width="0.8000" stroke="#000000" />
+      <text x="975.2800" y="46.3500" fill="#4069e1" font-family="DejaVu Serif" font-size="14.0200" font-weight="bold" text-anchor="start">7</text>
+      <text x="1002.9800" y="244.2000" fill="#4069e1" font-family="DejaVu Serif" font-size="18.1000" font-weight="bold" text-anchor="middle" transform="rotate(-90 1002.98 244.20000000000002)">Prefill Time (s)</text>
+    </g>
+    <text x="518.9650" y="542.0000" fill="#000000" font-family="DejaVu Serif" font-size="18.1000" font-weight="bold" text-anchor="middle">Configuration [Prompt Length, Generation Length]</text>
+  </g>
+  <g id="legend">
+    <rect x="226.6000" y="23.1000" width="588" height="41.3000" fill="#c2c2c2" rx="4" />
+    <rect x="224.4000" y="20.7000" width="588" height="41.3000" fill="#ffffff" rx="4" stroke="#000000" stroke-width="1" />
+    <rect x="233.4000" y="31.3000" width="46.4000" height="16.3000" fill="#57a178" />
+    <text x="298.2000" y="48.0200" fill="#000000" font-family="DejaVu Serif" font-size="23.1400" font-weight="normal" text-anchor="start">Decoding Throughput</text>
+    <rect x="601.4000" y="31.3000" width="46.4000" height="16.3000" fill="#6585e5" />
+    <text x="666.2000" y="48.0200" fill="#000000" font-family="DejaVu Serif" font-size="23.1400" font-weight="normal" text-anchor="start">Prefill Time</text>
+  </g>
+</svg>

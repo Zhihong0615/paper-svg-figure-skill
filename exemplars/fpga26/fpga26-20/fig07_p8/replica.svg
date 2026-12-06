@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1138" height="571" viewBox="0 0 1138 571">
+  <defs>
+    <marker id="tip" viewBox="0 0 11 11" refX="10.7" refY="5.5" markerWidth="11" markerHeight="11" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 .2 L10.7 5.5 L0 10.8 L3 5.5 Z" />
+    </marker>
+    <clipPath id="page-crop">
+      <rect x="1108" y="0" width="10" height="571" />
+    </clipPath>
+  </defs>
+  <rect width="1138" height="571" fill="white" />
+  <g id="port-and-lane-connections">
+    <path d="M173 51.7 H202.6 V65.6 H232.8" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M200.6 52 V156 H228" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" stroke-dasharray="3.3 3.3" />
+    <path d="M190.5 52 V246.4 H231" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" stroke-dasharray="3.3 3.3" />
+    <path d="M179.6 52 V350.1 H233" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" stroke-dasharray="3.3 3.3" />
+    <path d="M98.5 438.4 V335.6 H52.3 V233" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M83 227 H117.5" stroke="#000000" fill="none" stroke-width="1.2" />
+    <path d="M117.5 227 V105.19999999999999 H131.7" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M117.5 227 V195.5 H131.7" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M117.5 227 V285.90000000000003 H131.7" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M117.5 227 V387.5 H134.6" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M227.7 105.19999999999999 H337.5" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M450.3 105.19999999999999 H540.6" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M676.1 82.6 H711.2 V459.1 H745.9" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M227.7 195.5 H335.29999999999995" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M448.09999999999997 212.5 H529.3" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M664.8 189.9 H701.4 V476.1 H745.9" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M227.7 285.90000000000003 H337.2" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M445.9 297.20000000000005 H520.8" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M656.3 274.6 H688.7 V493.1 H745.9" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M230.6 387.5 H330.2" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M438.9 387.5 H523.6" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M659.1 364.9 H676.4 V505.1 H745.9" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M473.9 467.7 H527.3" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M558 446.9 V341.6 H577.3 V235.1" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M577.3 341.6 V296 H588.6 V127.8" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M558 341.6 H568.8 V319.8" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M558 446.9 V423.9 H571.6 V410.1" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+  </g>
+  <g id="query-port">
+    <rect x="21.5" y="26.1" width="151.5" height="50.9" rx="7" fill="#ccdba6" stroke="#000000" stroke-width="1.15" />
+    <text x="96.85" y="46.8" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">QUERY<tspan font-weight="normal"> INPUT</tspan></text>
+    <text x="96.7" y="69.6" font-family="Liberation Sans" font-size="18.06" font-weight="normal" text-anchor="middle" fill="#000000">ADDRESS PORT</text>
+  </g>
+  <g id="key-port">
+    <rect x="21.5" y="438.4" width="154.1" height="50.9" rx="7" fill="#ffebff" stroke="#000000" stroke-width="1.15" />
+    <text x="98.14999999999999" y="459.09999999999997" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">KEY<tspan font-weight="normal"> INPUT</tspan></text>
+    <text x="98.0" y="481.9" font-family="Liberation Sans" font-size="18.06" font-weight="normal" text-anchor="middle" fill="#000000">ADDRESS PORT</text>
+  </g>
+  <g id="value-port">
+    <rect x="307.1" y="442.4" width="166.8" height="50.9" rx="7" fill="#ccffff" stroke="#000000" stroke-width="1.15" />
+    <text x="390.1" y="463.09999999999997" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">VALUE<tspan font-weight="normal"> INPUT</tspan></text>
+    <text x="389.95" y="485.9" font-family="Liberation Sans" font-size="18.06" font-weight="normal" text-anchor="middle" fill="#000000">ADDRESS PORT</text>
+  </g>
+  <g id="k-multicast">
+    <rect x="50.7" y="177.20000000000002" width="61.5" height="34.9" rx="0" fill="#ffccff" stroke="#000000" stroke-width="1.15" />
+    <rect x="38.1" y="189.9" width="61.5" height="34.9" rx="0" fill="#ffccff" stroke="#000000" stroke-width="1.15" />
+    <rect x="21.5" y="197.9" width="61.5" height="34.9" rx="0" fill="#ffccff" stroke="#000000" stroke-width="1.15" />
+    <text x="22.5" y="217.9" font-family="Liberation Serif" font-size="25" font-weight="bold" text-anchor="start" fill="#000000">k</text>
+    <text x="38.75" y="221.9" font-family="Liberation Serif" font-size="19.25" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">N</text>
+    <text x="55.0" y="221.9" font-family="Liberation Serif" font-size="18.5" font-weight="normal" text-anchor="start" fill="#000000">−3</text>
+  </g>
+  <g id="v-multicast">
+    <path d="M558 447 V410.1" stroke="#000000" fill="none" stroke-width="1.2" />
+    <rect x="563.5999999999999" y="435.59999999999997" width="61.7" height="45.1" rx="0" fill="#00cccc" stroke="#000000" stroke-width="1.15" />
+    <rect x="543.1999999999999" y="441.2" width="61.7" height="45.1" rx="0" fill="#00cccc" stroke="#000000" stroke-width="1.15" />
+    <rect x="527.3" y="446.9" width="61.7" height="45.1" rx="0" fill="#00cccc" stroke="#000000" stroke-width="1.15" />
+    <path d="M558 446.9 V410.8" stroke="#000000" fill="none" stroke-width="1.2" />
+    <text x="528.3" y="471.9" font-family="Liberation Serif" font-size="25" font-weight="bold" text-anchor="start" fill="#000000">v</text>
+    <text x="544.55" y="475.9" font-family="Liberation Serif" font-size="19.25" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">N</text>
+    <text x="560.8" y="475.9" font-family="Liberation Serif" font-size="18.5" font-weight="normal" text-anchor="start" fill="#000000">−3</text>
+  </g>
+  <g id="processing-element-1">
+    <rect x="263.90000000000003" y="26.1" width="59.3" height="33.9" rx="0" fill="#a1b66b" stroke="#36383c" stroke-width="1.15" />
+    <rect x="249.60000000000002" y="37.400000000000006" width="59.3" height="33.9" rx="0" fill="#a1b66b" stroke="#36383c" stroke-width="1.15" />
+    <rect x="232.8" y="48.7" width="59.3" height="33.9" rx="0" fill="#a1b66b" stroke="#36383c" stroke-width="1.15" />
+    <text x="244.5" y="68.2" font-family="Liberation Serif" font-size="25" font-weight="bold" text-anchor="start" fill="#000000">q</text>
+    <text x="260.75" y="72.2" font-family="Liberation Serif" font-size="19.25" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">N</text>
+    <rect x="131.7" y="82.6" width="96" height="45.2" rx="0" fill="#fad9d5" stroke="#000000" stroke-width="1.15" />
+    <text x="179.5" y="99.94999999999999" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">Head-wise</text>
+    <text x="179.5" y="122.64999999999999" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">MAC</text>
+    <rect x="382.40000000000003" y="59.99999999999999" width="108.6" height="45.2" rx="0" fill="#d4e1f5" stroke="#36383c" stroke-width="1.15" />
+    <rect x="359.8" y="71.3" width="108.6" height="45.2" rx="0" fill="#d4e1f5" stroke="#36383c" stroke-width="1.15" />
+    <rect x="341.6" y="82.6" width="108.6" height="45.2" rx="0" fill="#d4e1f5" stroke="#36383c" stroke-width="1.15" />
+    <text x="353.0" y="111.1" font-family="Liberation Serif" font-size="24.1" font-weight="bold" text-anchor="start" fill="#000000">q</text>
+    <text x="368.665" y="115.1" font-family="Liberation Serif" font-size="18.557000000000002" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">N</text>
+    <text x="385.0" y="111.1" font-family="Liberation Serif" font-size="24.1" font-weight="bold" text-anchor="start" fill="#000000">k</text>
+    <text x="400.665" y="115.1" font-family="Liberation Serif" font-size="18.557000000000002" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">N</text>
+    <text x="416.33000000000004" y="115.1" font-family="Liberation Serif" font-size="17.834" font-weight="normal" text-anchor="start" fill="#000000">−3</text>
+    <rect x="580.1" y="59.99999999999999" width="96" height="45.2" rx="0" fill="#fff1cc" stroke="#000000" stroke-width="1.15" />
+    <rect x="563.2" y="71.3" width="96" height="45.2" rx="0" fill="#fff1cc" stroke="#000000" stroke-width="1.15" />
+    <rect x="540.6" y="82.6" width="96" height="45.2" rx="0" fill="#fff1cc" stroke="#000000" stroke-width="1.15" />
+    <text x="588.25" y="99.89999999999999" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">Rescale &amp;</text>
+    <text x="588.25" y="122.6" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">Accm</text>
+  </g>
+  <g id="processing-element-2">
+    <rect x="247.1" y="116.5" width="59.3" height="33.9" rx="0" fill="#a1b66b" stroke="#000000" stroke-width="1.15" />
+    <rect x="236.5" y="127.8" width="59.3" height="33.9" rx="0" fill="#a1b66b" stroke="#000000" stroke-width="1.15" />
+    <rect x="227.9" y="139.1" width="62" height="33.9" rx="0" fill="#a1b66b" stroke="#000000" stroke-width="1.15" />
+    <text x="229.0" y="158.6" font-family="Liberation Serif" font-size="25" font-weight="bold" text-anchor="start" fill="#000000">q</text>
+    <text x="245.25" y="162.6" font-family="Liberation Serif" font-size="19.25" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">N</text>
+    <text x="261.5" y="162.6" font-family="Liberation Serif" font-size="18.5" font-weight="normal" text-anchor="start" fill="#000000">−1</text>
+    <rect x="131.7" y="172.9" width="96" height="45.2" rx="0" fill="#fad9d5" stroke="#000000" stroke-width="1.15" />
+    <text x="179.5" y="190.25" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">Head-wise</text>
+    <text x="179.5" y="212.95" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">MAC</text>
+    <rect x="380.2" y="167.3" width="108.6" height="45.2" rx="0" fill="#d4e1f5" stroke="#36383c" stroke-width="1.15" />
+    <rect x="357.59999999999997" y="178.6" width="108.6" height="45.2" rx="0" fill="#d4e1f5" stroke="#36383c" stroke-width="1.15" />
+    <rect x="339.4" y="189.9" width="108.6" height="45.2" rx="0" fill="#d4e1f5" stroke="#36383c" stroke-width="1.15" />
+    <text x="340.59999999999997" y="213.9" font-family="Liberation Serif" font-size="24.1" font-weight="bold" text-anchor="start" fill="#000000">q</text>
+    <text x="356.265" y="217.9" font-family="Liberation Serif" font-size="18.557000000000002" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">N</text>
+    <text x="371.93" y="217.9" font-family="Liberation Serif" font-size="17.834" font-weight="normal" text-anchor="start" fill="#000000">−1</text>
+    <text x="393.59999999999997" y="213.9" font-family="Liberation Serif" font-size="24.1" font-weight="bold" text-anchor="start" fill="#000000">k</text>
+    <text x="409.265" y="217.9" font-family="Liberation Serif" font-size="18.557000000000002" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">N</text>
+    <text x="424.93" y="217.9" font-family="Liberation Serif" font-size="17.834" font-weight="normal" text-anchor="start" fill="#000000">−3</text>
+    <rect x="568.8" y="167.3" width="96" height="45.2" rx="0" fill="#fff1cc" stroke="#000000" stroke-width="1.15" />
+    <rect x="551.9" y="178.6" width="96" height="45.2" rx="0" fill="#fff1cc" stroke="#000000" stroke-width="1.15" />
+    <rect x="529.3" y="189.9" width="96" height="45.2" rx="0" fill="#fff1cc" stroke="#000000" stroke-width="1.15" />
+    <text x="576.9499999999999" y="207.20000000000002" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">Rescale &amp;</text>
+    <text x="576.9499999999999" y="229.9" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">Accm</text>
+  </g>
+  <g id="processing-element-3">
+    <rect x="255.29999999999998" y="211.0" width="59.3" height="33.9" rx="0" fill="#a1b66b" stroke="#000000" stroke-width="1.15" />
+    <rect x="244.2" y="218.2" width="59.3" height="33.9" rx="0" fill="#a1b66b" stroke="#000000" stroke-width="1.15" />
+    <rect x="230.7" y="229.5" width="62" height="33.9" rx="0" fill="#a1b66b" stroke="#000000" stroke-width="1.15" />
+    <text x="231.79999999999998" y="249.0" font-family="Liberation Serif" font-size="25" font-weight="bold" text-anchor="start" fill="#000000">q</text>
+    <text x="248.04999999999998" y="253.0" font-family="Liberation Serif" font-size="19.25" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">N</text>
+    <text x="264.29999999999995" y="253.0" font-family="Liberation Serif" font-size="18.5" font-weight="normal" text-anchor="start" fill="#000000">−2</text>
+    <rect x="131.7" y="263.3" width="96" height="45.2" rx="0" fill="#fad9d5" stroke="#000000" stroke-width="1.15" />
+    <text x="179.5" y="280.65000000000003" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">Head-wise</text>
+    <text x="179.5" y="303.35" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">MAC</text>
+    <rect x="378.0" y="252.00000000000003" width="108.6" height="45.2" rx="0" fill="#d4e1f5" stroke="#36383c" stroke-width="1.15" />
+    <rect x="355.4" y="263.3" width="108.6" height="45.2" rx="0" fill="#d4e1f5" stroke="#36383c" stroke-width="1.15" />
+    <rect x="337.2" y="274.6" width="108.6" height="45.2" rx="0" fill="#d4e1f5" stroke="#36383c" stroke-width="1.15" />
+    <text x="338.4" y="303.1" font-family="Liberation Serif" font-size="24.1" font-weight="bold" text-anchor="start" fill="#000000">q</text>
+    <text x="354.065" y="307.1" font-family="Liberation Serif" font-size="18.557000000000002" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">N</text>
+    <text x="369.73" y="307.1" font-family="Liberation Serif" font-size="17.834" font-weight="normal" text-anchor="start" fill="#000000">−2</text>
+    <text x="391.4" y="303.1" font-family="Liberation Serif" font-size="24.1" font-weight="bold" text-anchor="start" fill="#000000">k</text>
+    <text x="407.065" y="307.1" font-family="Liberation Serif" font-size="18.557000000000002" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">N</text>
+    <text x="422.73" y="307.1" font-family="Liberation Serif" font-size="17.834" font-weight="normal" text-anchor="start" fill="#000000">−3</text>
+    <rect x="560.3" y="252.00000000000003" width="96" height="45.2" rx="0" fill="#fff1cc" stroke="#000000" stroke-width="1.15" />
+    <rect x="543.4" y="263.3" width="96" height="45.2" rx="0" fill="#fff1cc" stroke="#000000" stroke-width="1.15" />
+    <rect x="520.8" y="274.6" width="96" height="45.2" rx="0" fill="#fff1cc" stroke="#000000" stroke-width="1.15" />
+    <text x="568.4499999999999" y="291.90000000000003" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">Rescale &amp;</text>
+    <text x="568.4499999999999" y="314.6" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">Accm</text>
+  </g>
+  <g id="processing-element-4">
+    <rect x="258.2" y="308.5" width="59.3" height="33.9" rx="0" fill="#a1b66b" stroke="#000000" stroke-width="1.15" />
+    <rect x="245.70000000000002" y="319.8" width="59.3" height="33.9" rx="0" fill="#a1b66b" stroke="#000000" stroke-width="1.15" />
+    <rect x="232.8" y="331.1" width="56.6" height="33.9" rx="0" fill="#a1b66b" stroke="#000000" stroke-width="1.15" />
+    <text x="233.9" y="350.6" font-family="Liberation Serif" font-size="25" font-weight="bold" text-anchor="start" fill="#000000">q</text>
+    <text x="250.15" y="354.6" font-family="Liberation Serif" font-size="19.25" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">N</text>
+    <text x="266.4" y="354.6" font-family="Liberation Serif" font-size="18.5" font-weight="normal" text-anchor="start" fill="#000000">−3</text>
+    <rect x="134.6" y="364.9" width="96" height="45.2" rx="0" fill="#fad9d5" stroke="#000000" stroke-width="1.15" />
+    <text x="182.39999999999998" y="382.25" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">Head-wise</text>
+    <text x="182.39999999999998" y="404.95" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">MAC</text>
+    <rect x="371.0" y="342.29999999999995" width="108.6" height="45.2" rx="0" fill="#d4e1f5" stroke="#36383c" stroke-width="1.15" />
+    <rect x="348.4" y="353.59999999999997" width="108.6" height="45.2" rx="0" fill="#d4e1f5" stroke="#36383c" stroke-width="1.15" />
+    <rect x="330.2" y="364.9" width="108.6" height="45.2" rx="0" fill="#d4e1f5" stroke="#36383c" stroke-width="1.15" />
+    <text x="331.4" y="393.4" font-family="Liberation Serif" font-size="24.1" font-weight="bold" text-anchor="start" fill="#000000">q</text>
+    <text x="347.065" y="397.4" font-family="Liberation Serif" font-size="18.557000000000002" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">N</text>
+    <text x="362.73" y="397.4" font-family="Liberation Serif" font-size="17.834" font-weight="normal" text-anchor="start" fill="#000000">−3</text>
+    <text x="384.4" y="393.4" font-family="Liberation Serif" font-size="24.1" font-weight="bold" text-anchor="start" fill="#000000">k</text>
+    <text x="400.065" y="397.4" font-family="Liberation Serif" font-size="18.557000000000002" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">N</text>
+    <text x="415.73" y="397.4" font-family="Liberation Serif" font-size="17.834" font-weight="normal" text-anchor="start" fill="#000000">−3</text>
+    <rect x="563.1" y="342.29999999999995" width="96" height="45.2" rx="0" fill="#fff1cc" stroke="#000000" stroke-width="1.15" />
+    <rect x="546.2" y="353.59999999999997" width="96" height="45.2" rx="0" fill="#fff1cc" stroke="#000000" stroke-width="1.15" />
+    <rect x="523.6" y="364.9" width="96" height="45.2" rx="0" fill="#fff1cc" stroke="#000000" stroke-width="1.15" />
+    <text x="571.25" y="382.2" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">Rescale &amp;</text>
+    <text x="571.25" y="404.9" font-family="Liberation Sans" font-size="18.06" font-weight="bold" text-anchor="middle" fill="#000000">Accm</text>
+  </g>
+  <text x="386.3" y="36.5" font-family="Liberation Serif" font-size="16.8" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">N<tspan dy="2.5" font-size="12" font-style="normal">Head</tspan></text>
+  <path d="M385.1 82.6 C381 68.7 382.7 67.8 395.7 64.4 S414.6 61 410.7 48.4 C413.7 60.7 419 60.3 431 56.5 S448.9 49.2 450.4 65.7" stroke="#000000" fill="none" stroke-width="3.7" />
+  <g id="rescale-and-accumulate-detail">
+    <path d="M636.7 82.6 L743.7 26.1 M636.7 127.8 L743.7 435.6" stroke="#000000" fill="none" stroke-width="2.2" stroke-dasharray="2.2 6.7" />
+    <rect x="743.7" y="21" width="259.2" height="414.6" rx="29" fill="#fff1cc" stroke="#000000" stroke-width="2.25" stroke-dasharray="2.26 4.518" stroke-dashoffset="1" />
+    <path d="M821.6 43.1 H924.6" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M821.6 51.6 H844.8 V75.6 H867.6" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M789.5 110.8 V99.6 H867.6" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M885 91 H907.6" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M941.5 77.1 V60.1" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M941.5 105.2 V139.1" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M941.5 127.9 H866 V137.3 H821.6" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M787.6 156 V161.8 H924.6" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M958.4 43.1 H981.3 V178.7 H761 V252.2 H783.5" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M941.5 173 V189.9 H766.8 V353.8 H779" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M874 207 V194.4 H967.4 V207" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M817.4 252.2 H851.1" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M907.6 252.2 H930.1 V227.3 H947" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M896.4 263.5 V280.4" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M916.1 300.1 H924.8 V235.1 H835.7 V274.6" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M789.1 302.9 H743.7" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M851.3 302.9 H876.5" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M970.5 247.7 V285.9" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M813 353.8 H827" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M863.8 342.4 V336.5 H896.4 V319.9" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M900.5 353.8 H913.5 V337.9 H938.7 V350.6" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M779.1 398.9 H743.7" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M876.4 406.1 H938.7 V392" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M958.4 376.5 H970 V325.5" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <path d="M988 305.7 H991.8 V427.2 H827.7 V415.9" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <rect x="765.5" y="34.6" width="56.1" height="34" rx="0" fill="#d4e1f5" stroke="#000000" stroke-width="1.15" />
+    <text x="793" y="54.4" font-family="Liberation Serif" font-size="27" font-weight="bold" text-anchor="middle" fill="#000000">qk</text>
+    <polygon points="867.9,59.7 884.9,82.6 884.9,99.6 867.9,122.4" fill="#ededed" stroke="#36383c" stroke-width="1.15" />
+    <text x="870.2" y="91" font-family="Liberation Sans" font-size="17" font-weight="bold" text-anchor="middle" fill="#000000" transform="rotate(90 870.2 91)">&gt;?</text>
+    <rect x="907.6" y="77.1" width="67.8" height="28.1" rx="0" fill="#ededed" stroke="#36383c" stroke-width="1.15" />
+    <text x="941.1" y="96.2" font-family="Liberation Sans" font-size="13.6" font-weight="bold" text-anchor="middle" fill="#000000">New_max</text>
+    <rect x="753.7" y="110.8" width="67.9" height="45.3" rx="0" fill="#cf6e3b" stroke="#a1481f" stroke-width="1.15" />
+    <text x="787.2" y="129.54999999999998" font-family="Liberation Sans" font-size="13.6" font-weight="bold" text-anchor="middle" fill="#ffffff">Buffer</text>
+    <text x="787.2" y="146.14999999999998" font-family="Liberation Sans" font-size="13.6" font-weight="bold" text-anchor="middle" fill="#ffffff">Last_max</text>
+    <rect x="789" y="274.6" width="62.3" height="56.6" rx="0" fill="#cf6e3b" stroke="#a1481f" stroke-width="1.15" />
+    <text x="819.6999999999999" y="290.7" font-family="Liberation Sans" font-size="13.6" font-weight="bold" text-anchor="middle" fill="#ffffff">Buffer of</text>
+    <text x="819.6999999999999" y="307.3" font-family="Liberation Sans" font-size="13.6" font-weight="bold" text-anchor="middle" fill="#ffffff">denom</text>
+    <text x="819.6999999999999" y="323.9" font-family="Liberation Sans" font-size="13.6" font-weight="bold" text-anchor="middle" fill="#ffffff">value</text>
+    <rect x="779.1" y="382" width="97.4" height="33.9" rx="0" fill="#cf6e3b" stroke="#a1481f" stroke-width="1.15" />
+    <text x="827.35" y="395.04999999999995" font-family="Liberation Sans" font-size="13.6" font-weight="bold" text-anchor="middle" fill="#ffffff">Buffer of</text>
+    <text x="827.35" y="411.65" font-family="Liberation Sans" font-size="13.6" font-weight="bold" text-anchor="middle" fill="#ffffff">output vector</text>
+    <rect x="841.6" y="207" width="39.5" height="22.5" rx="0" fill="#00cccc" stroke="#36383c" stroke-width="1.15" />
+    <text x="861.3" y="220.7" font-family="Liberation Serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#000000">v</text>
+    <rect x="851.2" y="240.9" width="56.4" height="22.5" rx="0" fill="#ededed" stroke="#36383c" stroke-width="1.15" />
+    <text x="852.3000000000001" y="258.5" font-family="Liberation Serif" font-size="17.5" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">e</text>
+    <text x="859.5" y="252.4" font-family="Liberation Serif" font-size="13.3" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">s</text>
+    <text x="864.8000000000001" y="248.0" font-family="Liberation Serif" font-size="9" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">(i)</text>
+    <text x="876.5" y="252.4" font-family="Liberation Serif" font-size="13.3" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">−m</text>
+    <text x="895.6" y="248.0" font-family="Liberation Serif" font-size="9" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">(i)</text>
+    <rect x="827" y="342.4" width="73.5" height="22.5" rx="0" fill="#ededed" stroke="#36383c" stroke-width="1.15" />
+    <text x="828.1" y="360.0" font-family="Liberation Serif" font-size="17.5" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">e</text>
+    <text x="835.3" y="353.9" font-family="Liberation Serif" font-size="13.3" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">m</text>
+    <text x="845.3" y="349.5" font-family="Liberation Serif" font-size="9" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">(i−1)</text>
+    <text x="869.4" y="353.9" font-family="Liberation Serif" font-size="13.3" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">−m</text>
+    <text x="888.5" y="349.5" font-family="Liberation Serif" font-size="9" font-weight="normal" text-anchor="start" fill="#000000" font-style="italic">(i)</text>
+    <circle cx="941.5" cy="43.1" r="17" fill="#ededed" stroke="#36383c" stroke-width="1.15" />
+    <text x="941.15" y="47.074000000000005" font-family="Liberation Sans" font-size="13.6" font-weight="bold" text-anchor="middle" fill="#000000">Sub</text>
+    <circle cx="941.5" cy="156" r="17" fill="#ededed" stroke="#36383c" stroke-width="1.15" />
+    <text x="941.15" y="159.974" font-family="Liberation Sans" font-size="13.6" font-weight="bold" text-anchor="middle" fill="#000000">Sub</text>
+    <circle cx="800.5" cy="252.2" r="17" fill="#ededed" stroke="#36383c" stroke-width="1.15" />
+    <text x="800.15" y="256.174" font-family="Liberation Sans" font-size="13.6" font-weight="bold" text-anchor="middle" fill="#000000">Exp</text>
+    <circle cx="796" cy="353.8" r="17" fill="#ededed" stroke="#36383c" stroke-width="1.15" />
+    <text x="795.65" y="357.77400000000006" font-family="Liberation Sans" font-size="13.6" font-weight="bold" text-anchor="middle" fill="#000000">Exp</text>
+    <circle cx="896.4" cy="300.1" r="19.8" fill="#ededed" stroke="#36383c" stroke-width="1.15" />
+    <text x="896.05" y="304.72400000000005" font-family="Liberation Sans" font-size="13.6" font-weight="bold" text-anchor="middle" fill="#000000">FMA</text>
+    <circle cx="967.4" cy="227.3" r="20.3" fill="#ededed" stroke="#36383c" stroke-width="1.15" />
+    <text x="967.05" y="223.11800000000002" font-family="Liberation Sans" font-size="10.2" font-weight="bold" text-anchor="middle" fill="#000000">Scalar</text>
+    <text x="967.05" y="240.01800000000003" font-family="Liberation Sans" font-size="10.2" font-weight="bold" text-anchor="middle" fill="#000000">Mul</text>
+    <circle cx="968.3" cy="305.7" r="19.8" fill="#ededed" stroke="#36383c" stroke-width="1.15" />
+    <text x="967.9499999999999" y="301.874" font-family="Liberation Sans" font-size="13.6" font-weight="bold" text-anchor="middle" fill="#000000">Vec</text>
+    <text x="967.9499999999999" y="318.774" font-family="Liberation Sans" font-size="13.6" font-weight="bold" text-anchor="middle" fill="#000000">Add</text>
+    <circle cx="938.7" cy="371.4" r="20.3" fill="#ededed" stroke="#36383c" stroke-width="1.15" />
+    <text x="938.35" y="367.218" font-family="Liberation Sans" font-size="10.2" font-weight="bold" text-anchor="middle" fill="#000000">Scalar</text>
+    <text x="938.35" y="384.118" font-family="Liberation Sans" font-size="10.2" font-weight="bold" text-anchor="middle" fill="#000000">Mul</text>
+  </g>
+  <g id="division-and-output">
+    <rect x="745.9" y="442.1" width="259.3" height="67.9" rx="0" fill="#d5e7d4" stroke="#82b366" stroke-width="1.15" />
+    <text x="801" y="473.1" font-family="Liberation Sans" font-size="17" font-weight="bold" text-anchor="middle" fill="#000000">Divde&amp;</text>
+    <text x="801" y="493.40000000000003" font-family="Liberation Sans" font-size="17" font-weight="bold" text-anchor="middle" fill="#000000">Output</text>
+    <circle cx="866.1" cy="476.1" r="20.9" fill="#ededed" stroke="#36383c" stroke-width="1.15" />
+    <text x="865.75" y="472.326" font-family="Liberation Sans" font-size="11.4" font-weight="bold" text-anchor="middle" fill="#000000">Scalar</text>
+    <text x="865.75" y="489.226" font-family="Liberation Sans" font-size="11.4" font-weight="bold" text-anchor="middle" fill="#000000">Div</text>
+    <path d="M887 476.1 H931" stroke="#000000" fill="none" stroke-width="1.2" marker-end="url(#tip)" />
+    <rect x="931.1" y="459.1" width="56" height="34" rx="0" fill="#79d3ff" stroke="#000000" stroke-width="1.15" />
+    <text x="959.1" y="473.2" font-family="Liberation Sans" font-size="14.8" font-weight="bold" text-anchor="middle" fill="#000000">Output</text>
+    <text x="959.1" y="491.0" font-family="Liberation Sans" font-size="14.8" font-weight="bold" text-anchor="middle" fill="#000000">FIFO</text>
+  </g>
+  <g id="page-edge" clip-path="url(#page-crop)">
+    <text x="1110.5" y="47" font-family="Liberation Serif" font-size="31" font-weight="normal" text-anchor="start" fill="#000000">7</text>
+    <text x="1113.5" y="94" font-family="Liberation Serif" font-size="31" font-weight="normal" text-anchor="start" fill="#000000">t</text>
+    <text x="1113.4" y="139" font-family="Liberation Serif" font-size="31" font-weight="normal" text-anchor="start" fill="#000000">t</text>
+    <text x="1113" y="185" font-family="Liberation Serif" font-size="31" font-weight="normal" text-anchor="start" fill="#000000">h</text>
+    <text x="1113.5" y="230" font-family="Liberation Serif" font-size="31" font-weight="normal" text-anchor="start" fill="#000000">o</text>
+    <text x="1113.3" y="276" font-family="Liberation Serif" font-size="31" font-weight="normal" text-anchor="start" fill="#000000">t</text>
+    <text x="1113.3" y="320" font-family="Liberation Serif" font-size="31" font-weight="normal" text-anchor="start" fill="#000000">l</text>
+    <text x="1113.2" y="368" font-family="Liberation Serif" font-size="31" font-weight="normal" text-anchor="start" fill="#000000">h</text>
+    <text x="1113.6" y="413" font-family="Liberation Serif" font-size="31" font-weight="normal" text-anchor="start" fill="#000000">o</text>
+    <text x="1113.2" y="459" font-family="Liberation Serif" font-size="31" font-weight="normal" text-anchor="start" fill="#000000">h</text>
+    <text x="1111.4" y="504" font-family="Liberation Serif" font-size="31" font-weight="normal" text-anchor="start" fill="#000000">v</text>
+    <text x="1113.4" y="550" font-family="Liberation Serif" font-size="31" font-weight="normal" text-anchor="start" fill="#000000">a</text>
+  </g>
+</svg>

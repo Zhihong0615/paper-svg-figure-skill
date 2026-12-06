@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="409" viewBox="0 0 1080 409">
+  <rect x="0" y="0" width="1080" height="409" rx="0" fill="#ffffff" stroke="none" stroke-width="1.76" />
+  <g id="accelerator-overview">
+    <rect x="21.59" y="21.83" width="495.35" height="304.97" rx="15" fill="#ffffff" stroke="#042433" stroke-width="1.76" />
+    <g id="datapath-scheduler">
+      <rect x="45.32" y="34.8" width="450.51" height="29.8" rx="0" fill="#ffcc01" stroke="#000000" stroke-width="1.76" />
+      <text x="270.75" y="57" text-anchor="middle" font-size="18.75" font-family="Inter" font-weight="700" fill="#000000" textLength="190" lengthAdjust="spacingAndGlyphs">Datapath Scheduler</text>
+      <polygon points="155.4,84.5 151.65,77.0 159.15,77.0" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polyline points="155.4,65.5 155.4,77.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-dasharray="1.8 1.8" />
+      <polygon points="386.8,84.5 383.05,77.0 390.55,77.0" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polyline points="386.8,65.5 386.8,77.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-dasharray="1.8 1.8" />
+      <polyline points="45,49.7 30.5,49.7 30.5,252 43.8,252" fill="none" stroke="#000000" stroke-width="1.8" stroke-dasharray="1.8 1.8" />
+      <polygon points="44.5,199.1 37.0,202.85 37.0,195.35" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polyline points="30.5,199.1 37.0,199.1" fill="none" stroke="#000000" stroke-width="1.8" />
+    </g>
+    <g id="compute-array">
+      <rect x="45.32" y="84.53" width="216.56" height="74.74" rx="0" fill="#d1d1d1" stroke="#042433" stroke-width="1.76" />
+      <text x="125.8" y="108" text-anchor="middle" font-size="18.75" font-family="Liberation Sans" font-weight="700" fill="#000000" textLength="143.75" lengthAdjust="spacingAndGlyphs">Compute Array</text>
+      <rect x="62.91" y="121.9" width="86.2" height="27.2" rx="4.5" fill="#990000" stroke="#042433" stroke-width="1.76" />
+      <text x="106.00999999999999" y="140.70000000000002" text-anchor="middle" font-size="14.2" font-family="DejaVu Sans" font-weight="400" fill="#ffffff" textLength="64.5" lengthAdjust="spacingAndGlyphs">Registers</text>
+      <rect x="165.18" y="121.57" width="86.23" height="27.2" rx="4.5" fill="#c04e15" stroke="#042433" stroke-width="1.76" />
+      <text x="208.29500000000002" y="140.37" text-anchor="middle" font-size="14.2" font-family="DejaVu Sans" font-weight="400" fill="#ffffff" textLength="51.75" lengthAdjust="spacingAndGlyphs">Control</text>
+    </g>
+    <g id="permute-unit">
+      <rect x="278.06" y="84.53" width="216.47" height="74.74" rx="0" fill="#d1d1d1" stroke="#042433" stroke-width="1.76" />
+      <text x="349.25" y="108" text-anchor="middle" font-size="18.75" font-family="Inter" font-weight="700" fill="#000000" textLength="126.25" lengthAdjust="spacingAndGlyphs">Permute Unit</text>
+      <rect x="293.89" y="120.94" width="86.2" height="27.2" rx="4.5" fill="#990000" stroke="#042433" stroke-width="1.76" />
+      <text x="336.99" y="139.74" text-anchor="middle" font-size="14.9" font-family="Inter" font-weight="400" fill="#ffffff" textLength="32.75" lengthAdjust="spacingAndGlyphs">AGU</text>
+      <rect x="395.76" y="121.36" width="86.15" height="27.2" rx="4.5" fill="#c04e15" stroke="#042433" stroke-width="1.76" />
+      <text x="438.835" y="140.16" text-anchor="middle" font-size="14.9" font-family="Inter" font-weight="400" fill="#ffffff" textLength="53" lengthAdjust="spacingAndGlyphs">Control</text>
+    </g>
+    <g id="memory-hierarchy">
+      <polygon points="155.4,159.6 164.0,168.4 159.3,168.4 159.3,175.1 164.0,175.1 155.4,183.9 146.8,175.1 151.5,175.1 151.5,168.4 146.8,168.4" fill="#585858" stroke="#042433" stroke-width="1.8" />
+      <text x="202.2" y="177" text-anchor="middle" font-size="14.2" font-family="DejaVu Sans" font-weight="400" fill="#000000" textLength="68.75" lengthAdjust="spacingAndGlyphs">256 lanes</text>
+      <polygon points="387.8,159.6 396.40000000000003,168.4 391.7,168.4 391.7,175.1 396.40000000000003,175.1 387.8,183.9 379.2,175.1 383.90000000000003,175.1 383.90000000000003,168.4 379.2,168.4" fill="#585858" stroke="#042433" stroke-width="1.8" />
+      <text x="434.6" y="177" text-anchor="middle" font-size="14.2" font-family="DejaVu Sans" font-weight="400" fill="#000000" textLength="68.75" lengthAdjust="spacingAndGlyphs">256 lanes</text>
+      <rect x="44.09" y="184.3" width="450.44" height="29.83" rx="0" fill="#fbe3d6" stroke="#042433" stroke-width="1.76" />
+      <text x="268.95" y="206" text-anchor="middle" font-size="18.75" font-family="Inter" font-weight="700" fill="#000000" textLength="218.75" lengthAdjust="spacingAndGlyphs">Multi-bank Scratchpad</text>
+      <polygon points="270.4,213.8 279.0,222.60000000000002 274.29999999999995,222.60000000000002 274.29999999999995,228.7 279.0,228.7 270.4,237.5 261.79999999999995,228.7 266.5,228.7 266.5,222.60000000000002 261.79999999999995,222.60000000000002" fill="#585858" stroke="#042433" stroke-width="1.8" />
+      <rect x="44.09" y="237.37" width="450.44" height="29.8" rx="0" fill="#f2aa84" stroke="#042433" stroke-width="1.76" />
+      <text x="269.2" y="260" text-anchor="middle" font-size="18.5" font-family="Inter" font-weight="700" fill="#000000" textLength="186" lengthAdjust="spacingAndGlyphs">Gather-Scatter Unit</text>
+      <polygon points="82.7,267.1 86.25,274.20000000000005 79.15,274.20000000000005" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polyline points="82.7,287 82.7,274.20000000000005" fill="none" stroke="#000000" stroke-width="1.8" />
+      <polygon points="100.3,267.1 103.85,274.20000000000005 96.75,274.20000000000005" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polyline points="100.3,287 100.3,274.20000000000005" fill="none" stroke="#000000" stroke-width="1.8" />
+      <polygon points="116.7,267.1 120.25,274.20000000000005 113.15,274.20000000000005" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polyline points="116.7,287 116.7,274.20000000000005" fill="none" stroke="#000000" stroke-width="1.8" />
+      <polygon points="253.3,267.1 256.85,274.20000000000005 249.75,274.20000000000005" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polyline points="253.3,287 253.3,274.20000000000005" fill="none" stroke="#000000" stroke-width="1.8" />
+      <polygon points="270.8,267.1 274.35,274.20000000000005 267.25,274.20000000000005" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polyline points="270.8,287 270.8,274.20000000000005" fill="none" stroke="#000000" stroke-width="1.8" />
+      <polygon points="287.3,267.1 290.85,274.20000000000005 283.75,274.20000000000005" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polyline points="287.3,287 287.3,274.20000000000005" fill="none" stroke="#000000" stroke-width="1.8" />
+      <polygon points="425.6,267.1 429.15000000000003,274.20000000000005 422.05,274.20000000000005" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polyline points="425.6,287 425.6,274.20000000000005" fill="none" stroke="#000000" stroke-width="1.8" />
+      <polygon points="443,267.1 446.55,274.20000000000005 439.45,274.20000000000005" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polyline points="443,287 443.0,274.20000000000005" fill="none" stroke="#000000" stroke-width="1.8" />
+      <polygon points="459.5,267.1 463.05,274.20000000000005 455.95,274.20000000000005" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polyline points="459.5,287 459.5,274.20000000000005" fill="none" stroke="#000000" stroke-width="1.8" />
+      <text x="58.8" y="284" text-anchor="middle" font-size="14.6" font-family="DejaVu Sans" font-weight="400" fill="#000000" textLength="23" lengthAdjust="spacingAndGlyphs">AXI</text>
+      <circle cx="178.3" cy="278.7" r="1.25" />
+      <circle cx="184.8" cy="278.7" r="1.25" />
+      <circle cx="191.3" cy="278.7" r="1.25" />
+      <circle cx="350.5" cy="278.7" r="1.25" />
+      <circle cx="357" cy="278.7" r="1.25" />
+      <circle cx="363.5" cy="278.7" r="1.25" />
+      <rect x="44.5" y="286.5" width="452.2" height="31.6" rx="0" fill="#000000" stroke="none" stroke-width="1.76" />
+      <text x="271.35" y="309" text-anchor="middle" font-size="18.55" font-family="DejaVu Sans" font-weight="400" fill="#ffffff" textLength="140.75" lengthAdjust="spacingAndGlyphs">HBM Controller</text>
+      <rect x="44.5" y="333.7" width="209.5" height="35.5" rx="0" fill="#000000" stroke="none" stroke-width="1.76" />
+      <text x="149.75" y="359" text-anchor="middle" font-size="18.65" font-family="DejaVu Sans" font-weight="400" fill="#ffffff" textLength="99.25" lengthAdjust="spacingAndGlyphs">HBM Stack</text>
+      <rect x="287.1" y="333.7" width="209.6" height="35.5" rx="0" fill="#000000" stroke="none" stroke-width="1.76" />
+      <text x="392.40000000000003" y="359" text-anchor="middle" font-size="18.65" font-family="DejaVu Sans" font-weight="400" fill="#ffffff" textLength="99.25" lengthAdjust="spacingAndGlyphs">HBM Stack</text>
+    </g>
+    <text x="271.65" y="385" text-anchor="middle" font-size="18.25" font-family="Inter" font-weight="700" fill="#000000" textLength="25.75" lengthAdjust="spacingAndGlyphs">(a)</text>
+  </g>
+  <g id="compute-array-detail">
+    <rect x="534.53" y="27.73" width="524.35" height="332.8" rx="0" fill="#d1d1d1" stroke="#042433" stroke-width="1.76" />
+    <text x="591.2" y="52" text-anchor="middle" font-size="18.75" font-family="Inter" font-weight="700" fill="#000000" textLength="89.75" lengthAdjust="spacingAndGlyphs">Compute</text>
+    <text x="669.5" y="52" text-anchor="middle" font-size="18.75" font-family="Inter" font-weight="700" fill="#000000" textLength="50.75" lengthAdjust="spacingAndGlyphs">Array</text>
+    <g id="broadcast-inputs">
+      <rect x="551.71" y="79.05" width="107.64" height="75.2" rx="13" fill="#c04e15" stroke="#042433" stroke-width="1.76" />
+      <polygon points="659.35,112.0 680.35,112.0 680.35,107.7 689.65,116.7 680.35,125.7 680.35,121.4 659.35,121.4" fill="#c04e15" stroke="#042433" stroke-width="1.8" />
+      <rect x="552.29" y="179.5" width="107.64" height="75.2" rx="13" fill="#990000" stroke="#042433" stroke-width="1.76" />
+      <polygon points="659.93,216.70000000000002 680.93,216.70000000000002 680.93,212.4 690.2299999999999,221.4 680.93,230.4 680.93,226.1 659.93,226.1" fill="#990000" stroke="#042433" stroke-width="1.8" />
+      <text x="605.55" y="123" text-anchor="middle" font-size="16.55" font-family="Inter" font-weight="400" fill="#ffffff" textLength="60.75" lengthAdjust="spacingAndGlyphs">Control</text>
+      <text x="606.2" y="212" text-anchor="middle" font-size="16.3" font-family="DejaVu Sans" font-weight="400" fill="#ffffff" textLength="70.5" lengthAdjust="spacingAndGlyphs">Modulus</text>
+      <text x="606.2" y="234" text-anchor="middle" font-size="16.55" font-family="Inter" font-weight="400" fill="#ffffff" textLength="74.5" lengthAdjust="spacingAndGlyphs">Registers</text>
+    </g>
+    <g id="compute-unit">
+      <rect x="690" y="55.9" width="293.8" height="220.2" rx="27" fill="#d1d1d1" stroke="#042433" stroke-width="2.7" stroke-dasharray="10.5 8" stroke-dashoffset="5.4" />
+      <rect x="731.0" y="68.7" width="73.6" height="38.9" rx="6.4" fill="#fbe3d6" stroke="#042433" stroke-width="1.76" />
+      <text x="767.05" y="95" text-anchor="middle" font-size="16.7" font-family="Inter" font-weight="700" fill="#000000" textLength="48" lengthAdjust="spacingAndGlyphs">64-bit</text>
+      <polyline points="767.8,69 767.8,107.6" fill="none" stroke="#000000" stroke-width="1.8" stroke-dasharray="2 1.9" />
+      <polygon points="767.8,126.3 763.8499999999999,118.39999999999999 771.75,118.39999999999999" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polyline points="767.8,107.6 767.8,118.39999999999999" fill="none" stroke="#000000" stroke-width="1.8" />
+      <rect x="862.4000000000001" y="68.7" width="73.6" height="38.9" rx="6.4" fill="#fbe3d6" stroke="#042433" stroke-width="1.76" />
+      <text x="900.2" y="95" text-anchor="middle" font-size="16.7" font-family="Inter" font-weight="700" fill="#000000" textLength="48" lengthAdjust="spacingAndGlyphs">64-bit</text>
+      <polyline points="899.2,69 899.2,107.6" fill="none" stroke="#000000" stroke-width="1.8" stroke-dasharray="2 1.9" />
+      <polygon points="899.2,126.3 895.25,118.39999999999999 903.1500000000001,118.39999999999999" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polyline points="899.2,107.6 899.2,118.39999999999999" fill="none" stroke="#000000" stroke-width="1.8" />
+      <polygon points="725,125 809,125 828.5,157.2 705.5,157.2" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polygon points="858,125 942,125 961.5,157.2 838.5,157.2" fill="#000000" stroke="none" stroke-width="1.8" />
+      <polygon points="722.5,182.8 718.35,174.5 726.65,174.5" fill="#990000" stroke="none" stroke-width="1.8" />
+      <polyline points="741,157.2 741,169.5 722.5,169.5 722.5,174.5" fill="none" stroke="#990000" stroke-width="2.6" />
+      <polygon points="764.8,182.8 760.65,174.5 768.9499999999999,174.5" fill="#990000" stroke="none" stroke-width="1.8" />
+      <polyline points="745.9,157.2 745.9,169.5 764.8,169.5 764.8,174.5" fill="none" stroke="#990000" stroke-width="2.6" />
+      <polygon points="817.9,182.8 813.75,174.5 822.05,174.5" fill="#ffcc01" stroke="none" stroke-width="1.8" />
+      <polyline points="799,157.2 799,170.6 817.9,170.6 817.9,174.5" fill="none" stroke="#ffcc01" stroke-width="2.6" />
+      <polygon points="849.4,182.8 845.25,174.5 853.55,174.5" fill="#ffcc01" stroke="none" stroke-width="1.8" />
+      <polyline points="868.2,157.2 868.2,170.6 849.4,170.6 849.4,174.5" fill="none" stroke="#ffcc01" stroke-width="2.6" />
+      <polygon points="902.1,182.8 897.95,174.5 906.25,174.5" fill="#990000" stroke="none" stroke-width="1.8" />
+      <polyline points="920.9,157.2 920.9,169.5 902.1,169.5 902.1,174.5" fill="none" stroke="#990000" stroke-width="2.6" />
+      <polygon points="944.6,182.8 940.45,174.5 948.75,174.5" fill="#990000" stroke="none" stroke-width="1.8" />
+      <polyline points="925.7,157.2 925.7,169.5 944.6,169.5 944.6,174.5" fill="none" stroke="#990000" stroke-width="2.6" />
+      <g id="core-1-regular">
+        <rect x="705.53" y="182.67" width="78.24" height="77.86" rx="13.3" fill="#c1e5f5" stroke="#042433" stroke-width="1.76" />
+        <text x="744.63" y="216" text-anchor="middle" font-size="17.2" font-family="Lato" font-weight="700" fill="#000000" textLength="65.5" lengthAdjust="spacingAndGlyphs">Regular</text>
+        <text x="745.03" y="239" text-anchor="middle" font-size="16.7" font-family="Inter" font-weight="700" fill="#000000" textLength="40.75" lengthAdjust="spacingAndGlyphs">Core</text>
+      </g>
+      <g id="core-2-klss">
+        <rect x="794.2" y="182.67" width="78.24" height="77.86" rx="13.3" fill="#e59edd" stroke="#042433" stroke-width="1.76" />
+        <text x="834.9000000000001" y="216" text-anchor="middle" font-size="17.2" font-family="Inter" font-weight="700" fill="#000000" textLength="43.75" lengthAdjust="spacingAndGlyphs">KLSS</text>
+        <text x="835.2" y="239" text-anchor="middle" font-size="16.7" font-family="Inter" font-weight="700" fill="#000000" textLength="40.75" lengthAdjust="spacingAndGlyphs">Core</text>
+      </g>
+      <g id="core-3-regular">
+        <rect x="884.8" y="182.67" width="78.24" height="77.86" rx="13.3" fill="#c1e5f5" stroke="#042433" stroke-width="1.76" />
+        <text x="923.9" y="216" text-anchor="middle" font-size="17.2" font-family="Lato" font-weight="700" fill="#000000" textLength="65.5" lengthAdjust="spacingAndGlyphs">Regular</text>
+        <text x="924.3" y="239" text-anchor="middle" font-size="16.7" font-family="Inter" font-weight="700" fill="#000000" textLength="40.75" lengthAdjust="spacingAndGlyphs">Core</text>
+      </g>
+    </g>
+    <polygon points="983.8,111.89999999999999 1004.8,111.89999999999999 1004.8,107.6 1014.0999999999999,116.6 1004.8,125.6 1004.8,121.3 983.8,121.3" fill="#c04e15" stroke="#042433" stroke-width="1.8" />
+    <polygon points="983.8,216.8 1004.8,216.8 1004.8,212.5 1014.0999999999999,221.5 1004.8,230.5 1004.8,226.2 983.8,226.2" fill="#990000" stroke="#042433" stroke-width="1.8" />
+    <circle cx="1013.5" cy="168" r="2.55" />
+    <circle cx="1026.3" cy="168" r="2.55" />
+    <circle cx="1038.6" cy="168" r="2.55" />
+    <text x="809.9" y="300.1" text-anchor="middle" font-size="19" font-family="Inter" font-weight="700" fill="#000000" textLength="133.75" lengthAdjust="spacingAndGlyphs">Compute Unit</text>
+    <text x="907.9" y="299.85" text-anchor="middle" font-size="18.5" font-family="DejaVu Serif" font-weight="700" fill="#000000" textLength="53" lengthAdjust="spacingAndGlyphs">×256</text>
+    <g id="datapath-legend">
+      <polygon points="624.2,329.4 616.2,333.4 616.2,325.4" fill="#990000" stroke="none" stroke-width="1.8" />
+      <polyline points="564.2,329.4 616.2,329.4" fill="none" stroke="#990000" stroke-width="2.5" />
+      <text x="706.4" y="336" text-anchor="middle" font-size="18.5" font-family="Inter" font-weight="700" fill="#000000" textLength="150.5" lengthAdjust="spacingAndGlyphs">32-bit datapath</text>
+      <polygon points="867.8,329.4 859.8,333.4 859.8,325.4" fill="#ffcc01" stroke="none" stroke-width="1.8" />
+      <polyline points="807.8,329.4 859.8,329.4" fill="none" stroke="#ffcc01" stroke-width="2.5" />
+      <text x="950" y="336" text-anchor="middle" font-size="18.5" font-family="Inter" font-weight="700" fill="#000000" textLength="150.5" lengthAdjust="spacingAndGlyphs">62-bit datapath</text>
+    </g>
+    <text x="797.55" y="385" text-anchor="middle" font-size="18.25" font-family="Inter" font-weight="700" fill="#000000" textLength="26.5" lengthAdjust="spacingAndGlyphs">(b)</text>
+  </g>
+</svg>

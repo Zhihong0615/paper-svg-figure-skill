@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="Inter" fill="#000000" xmlns="http://www.w3.org/2000/svg" width="1015" height="257" viewBox="0 0 1015 257">
+  <defs>
+    <clipPath id="clip-hummingbird-plus">
+      <polygon points="116.750,41.250 169.650,130.150 116.750,219.050 36.750,130.150" />
+    </clipPath>
+    <clipPath id="clip-flightllm">
+      <polygon points="313.230,61.200 406.180,130.150 313.230,159.050 220.280,130.150" />
+    </clipPath>
+    <clipPath id="clip-chatopu">
+      <polygon points="507.930,79.500 580.080,130.150 507.930,159.050 414.980,130.150" />
+    </clipPath>
+    <clipPath id="clip-hummingbird">
+      <polygon points="700.460,61.200 730.610,130.150 700.460,199.100 628.310,130.150" />
+    </clipPath>
+    <clipPath id="clip-tellme">
+      <polygon points="891.050,101.250 943.950,130.150 891.050,199.100 818.900,130.150" />
+    </clipPath>
+  </defs>
+  <rect id="background" width="1015" height="257" fill="#ffffff" />
+  <g id="radar-hummingbird-plus">
+    <g id="bands-hummingbird-plus">
+      <polygon fill="#dbedf3" points="116.750,41.250 209.700,130.150 116.750,219.050 23.800,130.150" />
+      <polygon fill="#b7dde8" points="116.750,61.200 188.900,130.150 116.750,199.100 44.600,130.150" />
+      <polygon fill="#dbedf3" points="116.750,79.500 169.650,130.150 116.750,180.800 63.850,130.150" />
+      <polygon fill="#b7dde8" points="116.750,101.250 146.900,130.150 116.750,159.050 86.600,130.150" />
+    </g>
+    <g id="profile-hummingbird-plus" clip-path="url(#clip-hummingbird-plus)">
+      <polygon fill="#a1d3e0" points="116.750,41.250 209.700,130.150 116.750,219.050 23.800,130.150" />
+      <polygon fill="#8bc9da" points="116.750,61.200 188.900,130.150 116.750,199.100 44.600,130.150" />
+      <polygon fill="#a1d3e0" points="116.750,79.500 169.650,130.150 116.750,180.800 63.850,130.150" />
+      <polygon fill="#8bc9da" points="116.750,101.250 146.900,130.150 116.750,159.050 86.600,130.150" />
+    </g>
+    <polygon fill="none" stroke="#000000" stroke-width="0.55" stroke-dasharray="3.8 2.3" points="116.750,41.250 169.650,130.150 116.750,219.050 36.750,130.150" />
+    <g id="axes-hummingbird-plus">
+      <text text-anchor="middle" font-size="12.63" transform="translate(116.780 38.070) skewX(0.0) scale(0.951 1)">A</text>
+      <text text-anchor="middle" font-size="12.32" transform="translate(116.590 237.070) skewX(0.0) scale(0.985 1)">D</text>
+    </g>
+    <g id="caption-hummingbird-plus">
+      <text text-anchor="middle" font-size="17.5" transform="translate(201.060 218.830) skewX(0.0) scale(0.943 1)">Hummingbird+</text>
+    </g>
+  </g>
+  <g id="radar-flightllm">
+    <g id="bands-flightllm">
+      <polygon fill="#dbedf3" points="313.230,41.250 406.180,130.150 313.230,219.050 220.280,130.150" />
+      <polygon fill="#b7dde8" points="313.230,61.200 385.380,130.150 313.230,199.100 241.080,130.150" />
+      <polygon fill="#dbedf3" points="313.230,79.500 366.130,130.150 313.230,180.800 260.330,130.150" />
+      <polygon fill="#b7dde8" points="313.230,101.250 343.380,130.150 313.230,159.050 283.080,130.150" />
+    </g>
+    <g id="profile-flightllm" clip-path="url(#clip-flightllm)">
+      <polygon fill="#a1d3e0" points="313.230,41.250 406.180,130.150 313.230,219.050 220.280,130.150" />
+      <polygon fill="#8bc9da" points="313.230,61.200 385.380,130.150 313.230,199.100 241.080,130.150" />
+      <polygon fill="#a1d3e0" points="313.230,79.500 366.130,130.150 313.230,180.800 260.330,130.150" />
+      <polygon fill="#8bc9da" points="313.230,101.250 343.380,130.150 313.230,159.050 283.080,130.150" />
+    </g>
+    <polygon fill="none" stroke="#000000" stroke-width="0.55" stroke-dasharray="3.8 2.3" points="313.230,61.200 406.180,130.150 313.230,159.050 220.280,130.150" />
+    <g id="axes-flightllm">
+      <text text-anchor="middle" font-size="12.63" transform="translate(313.260 38.070) skewX(0.0) scale(0.951 1)">A</text>
+      <text text-anchor="middle" font-size="12.32" transform="translate(313.070 237.070) skewX(0.0) scale(0.985 1)">D</text>
+    </g>
+    <g id="caption-flightllm">
+      <text text-anchor="middle" font-size="16.68" transform="translate(403.000 194.110) skewX(0.0) scale(0.955 1)">FlightLLM</text>
+      <text text-anchor="middle" font-size="16.18" transform="translate(402.920 213.080) skewX(0.0) scale(0.949 1)">EdgeLLM</text>
+      <text text-anchor="middle" font-size="16.0" transform="translate(402.710 232.070) skewX(0.0) scale(0.908 1)">AccLLM</text>
+    </g>
+  </g>
+  <g id="radar-chatopu">
+    <g id="bands-chatopu">
+      <polygon fill="#dbedf3" points="507.930,41.250 600.880,130.150 507.930,219.050 414.980,130.150" />
+      <polygon fill="#b7dde8" points="507.930,61.200 580.080,130.150 507.930,199.100 435.780,130.150" />
+      <polygon fill="#dbedf3" points="507.930,79.500 560.830,130.150 507.930,180.800 455.030,130.150" />
+      <polygon fill="#b7dde8" points="507.930,101.250 538.080,130.150 507.930,159.050 477.780,130.150" />
+    </g>
+    <g id="profile-chatopu" clip-path="url(#clip-chatopu)">
+      <polygon fill="#a1d3e0" points="507.930,41.250 600.880,130.150 507.930,219.050 414.980,130.150" />
+      <polygon fill="#8bc9da" points="507.930,61.200 580.080,130.150 507.930,199.100 435.780,130.150" />
+      <polygon fill="#a1d3e0" points="507.930,79.500 560.830,130.150 507.930,180.800 455.030,130.150" />
+      <polygon fill="#8bc9da" points="507.930,101.250 538.080,130.150 507.930,159.050 477.780,130.150" />
+    </g>
+    <polygon fill="none" stroke="#000000" stroke-width="0.55" stroke-dasharray="3.8 2.3" points="507.930,79.500 580.080,130.150 507.930,159.050 414.980,130.150" />
+    <g id="axes-chatopu">
+      <text text-anchor="middle" font-size="12.63" transform="translate(507.960 38.070) skewX(0.0) scale(0.951 1)">A</text>
+      <text text-anchor="middle" font-size="12.32" transform="translate(507.770 237.070) skewX(0.0) scale(0.985 1)">D</text>
+    </g>
+    <g id="caption-chatopu">
+      <text text-anchor="middle" font-size="17.43" transform="translate(598.240 194.420) skewX(0.0) scale(0.891 1)">ChatOPU</text>
+      <text text-anchor="middle" font-size="16.0" transform="translate(598.260 213.080) skewX(0.0) scale(1.002 1)">LoopLynx</text>
+      <text text-anchor="middle" font-size="16.0" transform="translate(598.080 232.090) skewX(0.0) scale(0.965 1)">Chen et al.</text>
+    </g>
+  </g>
+  <g id="radar-hummingbird">
+    <g id="bands-hummingbird">
+      <polygon fill="#dbedf3" points="700.460,41.250 793.410,130.150 700.460,219.050 607.510,130.150" />
+      <polygon fill="#b7dde8" points="700.460,61.200 772.610,130.150 700.460,199.100 628.310,130.150" />
+      <polygon fill="#dbedf3" points="700.460,79.500 753.360,130.150 700.460,180.800 647.560,130.150" />
+      <polygon fill="#b7dde8" points="700.460,101.250 730.610,130.150 700.460,159.050 670.310,130.150" />
+    </g>
+    <g id="profile-hummingbird" clip-path="url(#clip-hummingbird)">
+      <polygon fill="#a1d3e0" points="700.460,41.250 793.410,130.150 700.460,219.050 607.510,130.150" />
+      <polygon fill="#8bc9da" points="700.460,61.200 772.610,130.150 700.460,199.100 628.310,130.150" />
+      <polygon fill="#a1d3e0" points="700.460,79.500 753.360,130.150 700.460,180.800 647.560,130.150" />
+      <polygon fill="#8bc9da" points="700.460,101.250 730.610,130.150 700.460,159.050 670.310,130.150" />
+    </g>
+    <polygon fill="none" stroke="#000000" stroke-width="0.55" stroke-dasharray="3.8 2.3" points="700.460,61.200 730.610,130.150 700.460,199.100 628.310,130.150" />
+    <g id="axes-hummingbird">
+      <text text-anchor="middle" font-size="12.63" transform="translate(700.490 38.070) skewX(0.0) scale(0.951 1)">A</text>
+      <text text-anchor="middle" font-size="12.32" transform="translate(700.300 237.070) skewX(0.0) scale(0.985 1)">D</text>
+    </g>
+    <g id="caption-hummingbird">
+      <text text-anchor="middle" font-size="15.82" transform="translate(786.000 208.080) skewX(0.0) scale(0.965 1)">Li et al.</text>
+      <text text-anchor="middle" font-size="16.0" transform="translate(786.000 228.070) skewX(0.0) scale(1.031 1)">Hummingbird</text>
+    </g>
+  </g>
+  <g id="radar-tellme">
+    <g id="bands-tellme">
+      <polygon fill="#dbedf3" points="891.050,41.250 984.000,130.150 891.050,219.050 798.100,130.150" />
+      <polygon fill="#b7dde8" points="891.050,61.200 963.200,130.150 891.050,199.100 818.900,130.150" />
+      <polygon fill="#dbedf3" points="891.050,79.500 943.950,130.150 891.050,180.800 838.150,130.150" />
+      <polygon fill="#b7dde8" points="891.050,101.250 921.200,130.150 891.050,159.050 860.900,130.150" />
+    </g>
+    <g id="profile-tellme" clip-path="url(#clip-tellme)">
+      <polygon fill="#a1d3e0" points="891.050,41.250 984.000,130.150 891.050,219.050 798.100,130.150" />
+      <polygon fill="#8bc9da" points="891.050,61.200 963.200,130.150 891.050,199.100 818.900,130.150" />
+      <polygon fill="#a1d3e0" points="891.050,79.500 943.950,130.150 891.050,180.800 838.150,130.150" />
+      <polygon fill="#8bc9da" points="891.050,101.250 921.200,130.150 891.050,159.050 860.900,130.150" />
+    </g>
+    <polygon fill="none" stroke="#000000" stroke-width="0.55" stroke-dasharray="3.8 2.3" points="891.050,101.250 943.950,130.150 891.050,199.100 818.900,130.150" />
+    <g id="axes-tellme">
+      <text text-anchor="middle" font-size="12.63" transform="translate(891.080 38.070) skewX(0.0) scale(0.951 1)">A</text>
+      <text text-anchor="middle" font-size="12.32" transform="translate(890.890 237.070) skewX(0.0) scale(0.985 1)">D</text>
+    </g>
+    <g id="caption-tellme">
+      <text text-anchor="middle" font-size="15.82" transform="translate(955.170 208.080) skewX(0.0) scale(0.968 1)">TeLLMe</text>
+      <text text-anchor="middle" font-size="16.18" transform="translate(955.470 228.130) skewX(0.0) scale(0.963 1)">Xiang et al.</text>
+    </g>
+  </g>
+  <g id="outer-axes">
+    <text text-anchor="middle" font-size="12" transform="translate(22.750 151.150) skewX(0) scale(1 1)">B</text>
+    <text text-anchor="middle" font-size="12" transform="translate(980.100 152.200) skewX(0) scale(1 1)">C</text>
+  </g>
+  <g id="dimension-headings">
+    <g id="dimension-A">
+      <text text-anchor="middle" font-size="16.0" transform="translate(203.830 34.090) skewX(-18.4) scale(1.002 1)">A: Supported</text>
+      <text text-anchor="middle" font-size="17.5" transform="translate(204.700 54.000) skewX(-17.2) scale(0.887 1)">LLM Quality</text>
+    </g>
+    <g id="dimension-B">
+      <text text-anchor="middle" font-size="16.14" transform="translate(404.180 34.070) skewX(-18.6) scale(0.93 1)">B: Decode</text>
+      <text text-anchor="middle" font-size="16.07" transform="translate(404.260 53.580) skewX(-17.6) scale(0.958 1)">Speed</text>
+    </g>
+    <g id="dimension-C">
+      <text text-anchor="middle" font-size="15.93" transform="translate(596.550 34.060) skewX(-18.6) scale(0.979 1)">C: Prefill</text>
+      <text text-anchor="middle" font-size="16.07" transform="translate(598.560 53.580) skewX(-17.6) scale(0.958 1)">Speed</text>
+    </g>
+    <g id="dimension-D">
+      <text text-anchor="middle" font-size="16.0" transform="translate(791.570 33.060) skewX(-18.1) scale(0.9 1)">D: Cost</text>
+      <text text-anchor="middle" font-size="16.0" transform="translate(791.940 52.570) skewX(-18.4) scale(0.95 1)">Efficiency</text>
+    </g>
+  </g>
+</svg>

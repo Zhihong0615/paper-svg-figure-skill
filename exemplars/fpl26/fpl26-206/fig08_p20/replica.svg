@@ -1,0 +1,226 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1822" height="640" viewBox="0 0 1822 640">
+  <title>Normalized MHA speedup under varying prefill and decode workloads</title>
+  <rect x="0" y="0" width="1822" height="640" fill="#ffffff" />
+  <g id="page-header" font-family="Liberation Serif">
+    <text x="18.7" y="46" font-size="34" text-anchor="start">20</text>
+    <text y="46" font-size="38.05">
+      <tspan x="1270.5">Zicheng </tspan>
+      <tspan x="1404">He </tspan>
+      <tspan x="1457">and </tspan>
+      <tspan x="1522.5">Anhao </tspan>
+      <tspan x="1634.8">Zhao, </tspan>
+      <tspan x="1730">et </tspan>
+      <tspan x="1767.5">al. </tspan>
+    </text>
+  </g>
+  <g id="mha-speedup-chart" font-family="Liberation Serif" filter="url(#print-softness)">
+    <g id="grid-and-ticks">
+      <line x1="191.95" y1="516.04" x2="1668.97" y2="516.04" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="185.95" y1="516.04" x2="191.95" y2="516.04" stroke="#626262" stroke-width="1.5" />
+      <text x="179.95" y="521.24" font-size="15" text-anchor="end">1.0</text>
+      <line x1="191.95" y1="443.18999999999994" x2="1668.97" y2="443.18999999999994" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="185.95" y1="443.18999999999994" x2="191.95" y2="443.18999999999994" stroke="#626262" stroke-width="1.5" />
+      <text x="179.95" y="448.38999999999993" font-size="15" text-anchor="end">1.1</text>
+      <line x1="191.95" y1="370.34" x2="1668.97" y2="370.34" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="185.95" y1="370.34" x2="191.95" y2="370.34" stroke="#626262" stroke-width="1.5" />
+      <text x="179.95" y="375.53999999999996" font-size="15" text-anchor="end">1.2</text>
+      <line x1="191.95" y1="297.49" x2="1668.97" y2="297.49" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="185.95" y1="297.49" x2="191.95" y2="297.49" stroke="#626262" stroke-width="1.5" />
+      <text x="179.95" y="302.69" font-size="15" text-anchor="end">1.3</text>
+      <line x1="191.95" y1="224.64" x2="1668.97" y2="224.64" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="185.95" y1="224.64" x2="191.95" y2="224.64" stroke="#626262" stroke-width="1.5" />
+      <text x="179.95" y="229.83999999999997" font-size="15" text-anchor="end">1.4</text>
+      <line x1="191.95" y1="151.78999999999996" x2="1668.97" y2="151.78999999999996" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="185.95" y1="151.78999999999996" x2="191.95" y2="151.78999999999996" stroke="#626262" stroke-width="1.5" />
+      <text x="179.95" y="156.98999999999995" font-size="15" text-anchor="end">1.5</text>
+      <line x1="293.23" y1="152.1" x2="293.23" y2="589.1" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="293.23" y1="589.1" x2="293.23" y2="595.1" stroke="#626262" stroke-width="1.5" />
+      <text x="293.23" y="615.75" font-size="21" text-anchor="middle">[128, 1]</text>
+      <line x1="408.26" y1="152.1" x2="408.26" y2="589.1" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="408.26" y1="589.1" x2="408.26" y2="595.1" stroke="#626262" stroke-width="1.5" />
+      <text x="408.26" y="615.75" font-size="21" text-anchor="middle">[128, 512]</text>
+      <line x1="524.46" y1="152.1" x2="524.46" y2="589.1" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="524.46" y1="589.1" x2="524.46" y2="595.1" stroke="#626262" stroke-width="1.5" />
+      <text x="524.46" y="615.75" font-size="21" text-anchor="middle">[128, 1024]</text>
+      <line x1="640.6" y1="152.1" x2="640.6" y2="589.1" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="640.6" y1="589.1" x2="640.6" y2="595.1" stroke="#626262" stroke-width="1.5" />
+      <text x="640.6" y="615.75" font-size="21" text-anchor="middle">[256, 1]</text>
+      <line x1="755.63" y1="152.1" x2="755.63" y2="589.1" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="755.63" y1="589.1" x2="755.63" y2="595.1" stroke="#626262" stroke-width="1.5" />
+      <text x="755.63" y="615.75" font-size="21" text-anchor="middle">[256, 512]</text>
+      <line x1="871.74" y1="152.1" x2="871.74" y2="589.1" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="871.74" y1="589.1" x2="871.74" y2="595.1" stroke="#626262" stroke-width="1.5" />
+      <text x="871.74" y="615.75" font-size="21" text-anchor="middle">[256, 1024]</text>
+      <line x1="987.98" y1="152.1" x2="987.98" y2="589.1" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="987.98" y1="589.1" x2="987.98" y2="595.1" stroke="#626262" stroke-width="1.5" />
+      <text x="987.98" y="615.75" font-size="21" text-anchor="middle">[512, 1]</text>
+      <line x1="1102.97" y1="152.1" x2="1102.97" y2="589.1" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="1102.97" y1="589.1" x2="1102.97" y2="595.1" stroke="#626262" stroke-width="1.5" />
+      <text x="1102.97" y="615.75" font-size="21" text-anchor="middle">[512, 512]</text>
+      <line x1="1219.07" y1="152.1" x2="1219.07" y2="589.1" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="1219.07" y1="589.1" x2="1219.07" y2="595.1" stroke="#626262" stroke-width="1.5" />
+      <text x="1219.07" y="615.75" font-size="21" text-anchor="middle">[512, 1024]</text>
+      <line x1="1335.27" y1="152.1" x2="1335.27" y2="589.1" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="1335.27" y1="589.1" x2="1335.27" y2="595.1" stroke="#626262" stroke-width="1.5" />
+      <text x="1335.27" y="615.75" font-size="21" text-anchor="middle">[1024, 1]</text>
+      <line x1="1450.36" y1="152.1" x2="1450.36" y2="589.1" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="1450.36" y1="589.1" x2="1450.36" y2="595.1" stroke="#626262" stroke-width="1.5" />
+      <text x="1450.36" y="615.75" font-size="21" text-anchor="middle">[1024, 512]</text>
+      <line x1="1566.46" y1="152.1" x2="1566.46" y2="589.1" stroke="#fcfcfc" stroke-width="2.4" />
+      <line x1="1566.46" y1="589.1" x2="1566.46" y2="595.1" stroke="#626262" stroke-width="1.5" />
+      <text x="1566.46" y="615.75" font-size="21" text-anchor="middle">[1024, 1024]</text>
+      <text x="0" y="0" font-size="30.6" text-anchor="middle" transform="translate(147.4 371.4) rotate(-90)">Normalized Speedup</text>
+    </g>
+    <g id="speedup-by-workload">
+      <g id="prefill-128-decode-1">
+        <rect x="258.19" y="516.04" width="17.600000000000023" height="73.06000000000006" fill="#ea5545" />
+        <rect x="275.79" y="420.61" width="17.439999999999998" height="168.49" fill="#ef9b20" />
+        <rect x="293.23" y="298.71" width="17.529999999999973" height="290.39000000000004" fill="#87bc45" />
+        <rect x="310.76" y="271.35" width="16.50999999999999" height="317.75" fill="#27aeef" />
+        <text x="266.99" y="513.54" font-size="11.2" text-anchor="middle">1×</text>
+        <text x="287.51" y="416.11" font-size="11.2" text-anchor="middle">1.13×</text>
+        <text x="304.995" y="294.21" font-size="11.2" text-anchor="middle">1.30×</text>
+        <text x="322.015" y="266.85" font-size="11.2" text-anchor="middle">1.33×</text>
+      </g>
+      <g id="prefill-128-decode-512">
+        <rect x="374.39" y="516.04" width="17.49000000000001" height="73.06000000000006" fill="#ea5545" />
+        <rect x="391.88" y="307.5" width="16.379999999999995" height="281.6" fill="#ef9b20" />
+        <rect x="408.26" y="216.41" width="17.610000000000014" height="372.69000000000005" fill="#87bc45" />
+        <rect x="425.87" y="205.45" width="17.529999999999973" height="383.65000000000003" fill="#27aeef" />
+        <text x="383.135" y="513.54" font-size="11.2" text-anchor="middle">1×</text>
+        <text x="403.07" y="303.0" font-size="11.2" text-anchor="middle">1.29×</text>
+        <text x="420.065" y="211.91" font-size="11.2" text-anchor="middle">1.41×</text>
+        <text x="437.635" y="200.95" font-size="11.2" text-anchor="middle">1.43×</text>
+      </g>
+      <g id="prefill-128-decode-1024">
+        <rect x="489.4" y="516.04" width="17.5" height="73.06000000000006" fill="#ea5545" />
+        <rect x="506.9" y="300.87" width="17.56000000000006" height="288.23" fill="#ef9b20" />
+        <rect x="524.46" y="229.58" width="17.549999999999955" height="359.52" fill="#87bc45" />
+        <rect x="542.01" y="220.85" width="17.49000000000001" height="368.25" fill="#27aeef" />
+        <text x="498.15" y="513.54" font-size="11.2" text-anchor="middle">1×</text>
+        <text x="518.6800000000001" y="296.37" font-size="11.2" text-anchor="middle">1.29×</text>
+        <text x="536.235" y="225.08" font-size="11.2" text-anchor="middle">1.39×</text>
+        <text x="553.755" y="216.35" font-size="11.2" text-anchor="middle">1.40×</text>
+      </g>
+      <g id="prefill-256-decode-1">
+        <rect x="605.5" y="516.04" width="17.629999999999995" height="73.06000000000006" fill="#ea5545" />
+        <rect x="623.13" y="421.69" width="17.470000000000027" height="167.41000000000003" fill="#ef9b20" />
+        <rect x="640.6" y="314.12" width="17.50999999999999" height="274.98" fill="#87bc45" />
+        <rect x="658.11" y="263.67" width="16.42999999999995" height="325.43" fill="#27aeef" />
+        <text x="614.315" y="513.54" font-size="11.2" text-anchor="middle">1×</text>
+        <text x="634.865" y="417.19" font-size="11.2" text-anchor="middle">1.13×</text>
+        <text x="652.355" y="309.62" font-size="11.2" text-anchor="middle">1.28×</text>
+        <text x="669.325" y="259.17" font-size="11.2" text-anchor="middle">1.35×</text>
+      </g>
+      <g id="prefill-256-decode-512">
+        <rect x="721.72" y="516.04" width="17.519999999999982" height="73.06000000000006" fill="#ea5545" />
+        <rect x="739.24" y="314.12" width="16.389999999999986" height="274.98" fill="#ef9b20" />
+        <rect x="755.63" y="230.66" width="17.519999999999982" height="358.44000000000005" fill="#87bc45" />
+        <rect x="773.15" y="214.23" width="17.620000000000005" height="374.87" fill="#27aeef" />
+        <text x="730.48" y="513.54" font-size="11.2" text-anchor="middle">1×</text>
+        <text x="750.435" y="309.62" font-size="11.2" text-anchor="middle">1.28×</text>
+        <text x="767.39" y="226.16" font-size="11.2" text-anchor="middle">1.39×</text>
+        <text x="784.96" y="209.73" font-size="11.2" text-anchor="middle">1.41×</text>
+      </g>
+      <g id="prefill-256-decode-1024">
+        <rect x="836.78" y="516.04" width="17.49000000000001" height="73.06000000000006" fill="#ea5545" />
+        <rect x="854.27" y="305.34" width="17.470000000000027" height="283.76000000000005" fill="#ef9b20" />
+        <rect x="871.74" y="240.61" width="17.649999999999977" height="348.49" fill="#87bc45" />
+        <rect x="889.39" y="230.66" width="17.470000000000027" height="358.44000000000005" fill="#27aeef" />
+        <text x="845.525" y="513.54" font-size="11.2" text-anchor="middle">1×</text>
+        <text x="866.005" y="300.84" font-size="11.2" text-anchor="middle">1.28×</text>
+        <text x="883.565" y="236.11" font-size="11.2" text-anchor="middle">1.38×</text>
+        <text x="901.125" y="226.16" font-size="11.2" text-anchor="middle">1.39×</text>
+      </g>
+      <g id="prefill-512-decode-1">
+        <rect x="952.87" y="516.04" width="17.50999999999999" height="73.06000000000006" fill="#ea5545" />
+        <rect x="970.38" y="410.77" width="17.600000000000023" height="178.33000000000004" fill="#ef9b20" />
+        <rect x="987.98" y="302.07" width="17.50999999999999" height="287.03000000000003" fill="#87bc45" />
+        <rect x="1005.49" y="248.29" width="16.389999999999986" height="340.81000000000006" fill="#27aeef" />
+        <text x="961.625" y="513.54" font-size="11.2" text-anchor="middle">1×</text>
+        <text x="982.1800000000001" y="406.27" font-size="11.2" text-anchor="middle">1.14×</text>
+        <text x="999.735" y="297.57" font-size="11.2" text-anchor="middle">1.29×</text>
+        <text x="1016.685" y="243.79" font-size="11.2" text-anchor="middle">1.37×</text>
+      </g>
+      <g id="prefill-512-decode-512">
+        <rect x="1069.0" y="516.04" width="17.59999999999991" height="73.06000000000006" fill="#ea5545" />
+        <rect x="1086.6" y="325.12" width="16.37000000000012" height="263.98" fill="#ef9b20" />
+        <rect x="1102.97" y="249.41" width="17.519999999999982" height="339.69000000000005" fill="#87bc45" />
+        <rect x="1120.49" y="230.66" width="17.579999999999927" height="358.44000000000005" fill="#27aeef" />
+        <text x="1077.8" y="513.54" font-size="11.2" text-anchor="middle">1×</text>
+        <text x="1097.7849999999999" y="320.62" font-size="11.2" text-anchor="middle">1.26×</text>
+        <text x="1114.73" y="244.91" font-size="11.2" text-anchor="middle">1.37×</text>
+        <text x="1132.28" y="226.16" font-size="11.2" text-anchor="middle">1.39×</text>
+      </g>
+      <g id="prefill-512-decode-1024">
+        <rect x="1184.12" y="516.04" width="17.51000000000022" height="73.06000000000006" fill="#ea5545" />
+        <rect x="1201.63" y="310.89" width="17.439999999999827" height="278.21000000000004" fill="#ef9b20" />
+        <rect x="1219.07" y="253.59" width="17.62000000000012" height="335.51" fill="#87bc45" />
+        <rect x="1236.69" y="240.61" width="17.549999999999955" height="348.49" fill="#27aeef" />
+        <text x="1192.875" y="513.54" font-size="11.2" text-anchor="middle">1×</text>
+        <text x="1213.35" y="306.39" font-size="11.2" text-anchor="middle">1.28×</text>
+        <text x="1230.88" y="249.09" font-size="11.2" text-anchor="middle">1.36×</text>
+        <text x="1248.4650000000001" y="236.11" font-size="11.2" text-anchor="middle">1.38×</text>
+      </g>
+      <g id="prefill-1024-decode-1">
+        <rect x="1300.24" y="516.04" width="17.49000000000001" height="73.06000000000006" fill="#ea5545" />
+        <rect x="1317.73" y="399.7" width="17.539999999999964" height="189.40000000000003" fill="#ef9b20" />
+        <rect x="1335.27" y="304.28" width="17.579999999999927" height="284.82000000000005" fill="#87bc45" />
+        <rect x="1352.85" y="227.44" width="16.410000000000082" height="361.66" fill="#27aeef" />
+        <text x="1308.9850000000001" y="513.54" font-size="11.2" text-anchor="middle">1×</text>
+        <text x="1329.5" y="395.2" font-size="11.2" text-anchor="middle">1.16×</text>
+        <text x="1347.06" y="299.78" font-size="11.2" text-anchor="middle">1.29×</text>
+        <text x="1364.0549999999998" y="222.94" font-size="11.2" text-anchor="middle">1.40×</text>
+      </g>
+      <g id="prefill-1024-decode-512">
+        <rect x="1416.33" y="516.04" width="17.590000000000146" height="73.06000000000006" fill="#ea5545" />
+        <rect x="1433.92" y="336.1" width="16.439999999999827" height="253.0" fill="#ef9b20" />
+        <rect x="1450.36" y="273.55" width="17.5" height="315.55" fill="#87bc45" />
+        <rect x="1467.86" y="240.61" width="17.5" height="348.49" fill="#27aeef" />
+        <text x="1425.125" y="513.54" font-size="11.2" text-anchor="middle">1×</text>
+        <text x="1445.1399999999999" y="331.6" font-size="11.2" text-anchor="middle">1.25×</text>
+        <text x="1462.11" y="269.05" font-size="11.2" text-anchor="middle">1.33×</text>
+        <text x="1479.61" y="236.11" font-size="11.2" text-anchor="middle">1.38×</text>
+      </g>
+      <g id="prefill-1024-decode-1024">
+        <rect x="1531.38" y="516.04" width="17.62999999999988" height="73.06000000000006" fill="#ea5545" />
+        <rect x="1549.01" y="315.19" width="17.450000000000045" height="273.91" fill="#ef9b20" />
+        <rect x="1566.46" y="264.79" width="17.519999999999982" height="324.31" fill="#87bc45" />
+        <rect x="1583.98" y="242.81" width="17.61999999999989" height="346.29" fill="#27aeef" />
+        <text x="1540.1950000000002" y="513.54" font-size="11.2" text-anchor="middle">1×</text>
+        <text x="1560.7350000000001" y="310.69" font-size="11.2" text-anchor="middle">1.27×</text>
+        <text x="1578.22" y="260.29" font-size="11.2" text-anchor="middle">1.34×</text>
+        <text x="1595.79" y="238.31" font-size="11.2" text-anchor="middle">1.37×</text>
+      </g>
+    </g>
+    <g id="plot-frame-and-breaks">
+      <rect x="191.95" y="152.1" width="1477.02" height="437.0" fill="none" stroke="#626262" stroke-width="2.1" />
+      <polygon points="176.95,558 206.95,540.7 203.95,551 174.95,568.7" fill="#ffffff" />
+      <line x1="176.95" y1="558" x2="206.95" y2="540.7" stroke="#000000" stroke-width="0.9" />
+      <line x1="203.95" y1="551" x2="174.95" y2="568.7" stroke="#000000" stroke-width="0.9" />
+      <polygon points="1653.97,558 1683.97,540.7 1680.97,551 1651.97,568.7" fill="#ffffff" />
+      <line x1="1653.97" y1="558" x2="1683.97" y2="540.7" stroke="#000000" stroke-width="0.9" />
+      <line x1="1680.97" y1="551" x2="1651.97" y2="568.7" stroke="#000000" stroke-width="0.9" />
+      <rect x="160.5" y="579.6" width="24.2" height="17.5" fill="#ffffff" rx="2" stroke="#acacac" stroke-width="0.8" />
+      <text x="172.5" y="591.5" font-size="12" text-anchor="middle">0</text>
+    </g>
+    <g id="legend">
+      <rect x="1194.1" y="151.8" width="462.1" height="62.1" fill="#ffffff" stroke="#626262" stroke-width="1.2" />
+      <rect x="1205.6" y="170.4" width="26.5" height="26.6" fill="#ea5545" stroke="#161616" stroke-width="1" />
+      <text x="1258.4" y="187.1" font-size="12.8" text-anchor="middle">Baseline</text>
+      <rect x="1293.9" y="170.4" width="26.5" height="26.6" fill="#ef9b20" stroke="#161616" stroke-width="1" />
+      <text x="1362.1" y="179.6" font-size="12.8" text-anchor="middle">PartialSkip</text>
+      <text x="1362.1" y="194.6" font-size="12.8" text-anchor="middle">Attention</text>
+      <rect x="1419.4" y="170.4" width="26.5" height="26.6" fill="#87bc45" stroke="#161616" stroke-width="1" />
+      <text x="1480.0" y="187.1" font-size="12.8" text-anchor="middle">KV reuse</text>
+      <rect x="1515.6" y="170.4" width="26.5" height="26.6" fill="#27aeef" stroke="#161616" stroke-width="1" />
+      <text x="1597.5" y="187.1" font-size="12.8" text-anchor="middle">KV reuse + OPT</text>
+    </g>
+  </g>
+  <defs>
+    <filter id="print-softness" x="-2%" y="-4%" width="104%" height="108%">
+      <feGaussianBlur stdDeviation=".46" />
+    </filter>
+  </defs>
+</svg>
