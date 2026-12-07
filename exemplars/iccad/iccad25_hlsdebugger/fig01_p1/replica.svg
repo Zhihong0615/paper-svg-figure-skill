@@ -1,0 +1,250 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1107" height="809" viewBox="0 0 1107 809">
+  <title>Traditional LLM debugging and the HLSDebugger architecture</title>
+  <g id="backgrounds">
+    <rect x="0" y="0" width="1107" height="809" rx="0" fill="#ffffff" />
+    <rect x="38.2" y="20.8" width="555.8" height="207.45" rx="0" fill="#e3e0e2" />
+    <rect x="596.69" y="20.8" width="170.01" height="207.45" rx="0" fill="#deecd6" />
+    <rect x="768.41" y="20.8" width="292.58" height="207.45" rx="0" fill="#f9ebeb" />
+    <rect x="37.12" y="364.71" width="250.67" height="252.79" rx="0" fill="#e3e0e2" />
+    <rect x="292.03" y="364.71" width="498.76" height="252.79" rx="0" fill="#deecd6" />
+    <rect x="791.96" y="363.77" width="268.33" height="253.03" rx="0" fill="#f9ebeb" />
+  </g>
+  <g id="traditional-input">
+    <polygon points="39.300,32.180 263.508,32.180 294.070,62.742 294.070,215.550 39.300,215.550" fill="none" stroke="#042333" stroke-width="1.68" />
+    <text x="46.26" y="57.08" font-family="Lato" font-size="20.506" font-weight="bold" fill="#000000" textLength="166.2" lengthAdjust="spacingAndGlyphs">Buggy HLS Code</text>
+    <text x="53.87" y="91.76" font-family="Liberation Serif" font-size="21.506" font-weight="normal" fill="#0c0c0c" textLength="183.61" lengthAdjust="spacingAndGlyphs">int Count10 (int n) {</text>
+    <text x="53.87" y="118.67" font-family="Liberation Serif" font-size="21.256" font-weight="normal" fill="#bf0000" textLength="52.78" lengthAdjust="spacingAndGlyphs">int m;</text>
+    <text x="53.87" y="145.73" font-family="Liberation Serif" font-size="21.506" font-weight="normal" fill="#0c0c0c" textLength="185.07" lengthAdjust="spacingAndGlyphs">for(int i=0;i&lt;10;++i)</text>
+    <text x="59.48" y="172.09" font-family="Liberation Serif" font-size="23.006" font-weight="normal" fill="#000000" textLength="65.67" lengthAdjust="spacingAndGlyphs">m +=n;</text>
+    <text x="53.87" y="199.3" font-family="Liberation Serif" font-size="22.756" font-weight="normal" fill="#0c0c0c" textLength="93.35" lengthAdjust="spacingAndGlyphs">return m;}</text>
+    <rect x="47.26" y="57.76" width="166.11" height="0.48" rx="0" fill="#000000" />
+  </g>
+  <g id="traditional-prompt">
+    <polygon points="333.590,31.690 557.640,31.690 588.610,62.660 588.610,217.510 333.590,217.510" fill="none" stroke="#042333" stroke-width="1.68" />
+    <text x="349.4" y="56.93" font-family="Lato" font-size="20.506" font-weight="bold" fill="#000000" textLength="75.66" lengthAdjust="spacingAndGlyphs">Prompt</text>
+    <text x="349.65" y="89.71" font-family="Liberation Serif" font-size="21.006" font-weight="normal" fill="#000000" textLength="180.52" lengthAdjust="spacingAndGlyphs">Given the following</text>
+    <text x="349.65" y="116.22" font-family="Liberation Serif" font-size="23.006" font-weight="normal" fill="#000000" textLength="204.13" lengthAdjust="spacingAndGlyphs">buggy code, tell which</text>
+    <text x="349.65" y="143.13" font-family="Liberation Serif" font-size="22.756" font-weight="normal" fill="#000000" textLength="228.93" lengthAdjust="spacingAndGlyphs">part of the code is wrong,</text>
+    <text x="349.65" y="170.04" font-family="Liberation Serif" font-size="22.506" font-weight="normal" fill="#000000" textLength="195.12" lengthAdjust="spacingAndGlyphs">and tell the right code</text>
+    <text x="349.65" y="197.1" font-family="Liberation Serif" font-size="22.256" font-weight="normal" fill="#000000" textLength="64.69" lengthAdjust="spacingAndGlyphs">snippet</text>
+    <rect x="349.65" y="57.76" width="75.34" height="0.48" rx="0" fill="#000000" />
+  </g>
+  <g id="traditional-llm">
+    <rect x="635.95" y="84.04" width="93.4" height="92.42" rx="0" fill="none" stroke="#d1d8e5" stroke-width="1.62" />
+    <g transform="translate(683.4 86.23) scale(1)">
+      <circle cx="0" cy="6.5" r="6.5" fill="#0f0f0f" />
+      <rect x="-3.3" y="10" width="6.6" height="12" rx="0" fill="#0f0f0f" />
+      <rect x="-26" y="23" width="52" height="46" rx="6.6" fill="none" stroke="#0f0f0f" stroke-width="6.5" />
+      <path d="M-13 23 L-8 33 Q-7 36 -4 36 H4 Q7 36 8 33 L13 23" stroke-linejoin="round" fill="none" stroke="#0f0f0f" stroke-width="6.4" />
+      <circle cx="-9.8" cy="49.4" r="3.25" fill="#0f0f0f" />
+      <rect x="-39.400000000000006" y="42.8" width="6.4" height="13.3" rx="3.2" fill="#0f0f0f" />
+      <circle cx="9.8" cy="49.4" r="3.25" fill="#0f0f0f" />
+      <rect x="33.0" y="42.8" width="6.4" height="13.3" rx="3.2" fill="#0f0f0f" />
+    </g>
+    <text x="655.89" y="75.04" font-family="Liberation Serif" font-size="22.256" font-weight="normal" fill="#000000" textLength="56.12" lengthAdjust="spacingAndGlyphs">LLMs</text>
+  </g>
+  <g id="traditional-response">
+    <polygon points="778.320,31.690 1020.220,31.690 1051.190,62.660 1051.190,217.510 778.320,217.510" fill="none" stroke="#042333" stroke-width="1.68" />
+    <text x="791.54" y="87.76" font-family="Liberation Serif" font-size="21.256" font-weight="normal" fill="#000000" textLength="243.43" lengthAdjust="spacingAndGlyphs">The wrong part of the code</text>
+    <text x="791.54" y="114.66" font-family="Liberation Serif" font-size="20.756" font-weight="normal" fill="#000000" textLength="79.41" lengthAdjust="spacingAndGlyphs">is: int m;</text>
+    <text x="791.54" y="168.08" font-family="Liberation Serif" font-size="22.756" font-weight="normal" fill="#000000" textLength="227.66" lengthAdjust="spacingAndGlyphs">The right code snippet is:</text>
+    <text x="791.54" y="195.09" font-family="Liberation Serif" font-size="23.006" font-weight="normal" fill="#000000" textLength="76.61" lengthAdjust="spacingAndGlyphs">int m=0;</text>
+    <text x="791.79" y="57.91" font-family="Lato" font-size="20.506" font-weight="bold" fill="#000000" textLength="137.18" lengthAdjust="spacingAndGlyphs">Identification</text>
+    <text x="791.79" y="140.99" font-family="Lato" font-size="20.506" font-weight="bold" fill="#000000" textLength="109.47" lengthAdjust="spacingAndGlyphs">Correction</text>
+    <rect x="791.54" y="58.63" width="137.24" height="0.49" rx="0" fill="#000000" />
+    <rect x="791.54" y="141.69" width="109.84" height="0.49" rx="0" fill="#000000" />
+  </g>
+  <g id="traditional-caption">
+    <text x="20.16" y="274.14" font-family="Nimbus Roman" font-size="33.709" font-weight="normal" fill="#000000" textLength="36.56" lengthAdjust="spacingAndGlyphs">(a)</text>
+    <text x="69.91" y="274.09" font-family="Nimbus Roman" font-size="33.959" font-weight="normal" fill="#000000" textLength="146.41" lengthAdjust="spacingAndGlyphs">Traditional</text>
+    <text x="228.76" y="274.09" font-family="Nimbus Roman" font-size="33.959" font-weight="normal" fill="#000000" textLength="156.78" lengthAdjust="spacingAndGlyphs">LLM-based</text>
+    <text x="398.22" y="274.09" font-family="Nimbus Roman" font-size="33.959" font-weight="normal" fill="#000000" textLength="119.95" lengthAdjust="spacingAndGlyphs">solutions</text>
+    <text x="531.11" y="274.09" font-family="Nimbus Roman" font-size="33.959" font-weight="normal" fill="#000000" textLength="38.72" lengthAdjust="spacingAndGlyphs">for</text>
+    <text x="581.73" y="274.14" font-family="Nimbus Roman" font-size="33.959" font-weight="normal" fill="#000000" textLength="139.55" lengthAdjust="spacingAndGlyphs">debugging</text>
+    <text x="734.46" y="274.09" font-family="Nimbus Roman" font-size="33.959" font-weight="normal" fill="#000000" textLength="66.42" lengthAdjust="spacingAndGlyphs">tasks</text>
+    <text x="813.81" y="274.09" font-family="Nimbus Roman" font-size="33.959" font-weight="normal" fill="#000000" textLength="112.48" lengthAdjust="spacingAndGlyphs">generate</text>
+    <text x="938.48" y="273.99" font-family="Nimbus Roman" font-size="33.959" font-weight="normal" fill="#000000" textLength="49.45" lengthAdjust="spacingAndGlyphs">bug</text>
+    <text x="1000.56" y="274.09" font-family="Nimbus Roman" font-size="33.959" font-weight="normal" fill="#000000" textLength="86.71" lengthAdjust="spacingAndGlyphs">identi-</text>
+    <text x="19.91" y="312.0" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="99.92" lengthAdjust="spacingAndGlyphs">fication</text>
+    <text x="131.16" y="311.85" font-family="Nimbus Roman" font-size="32.709" font-weight="normal" fill="#000000" textLength="47.95" lengthAdjust="spacingAndGlyphs">and</text>
+    <text x="190.73" y="311.85" font-family="Nimbus Roman" font-size="32.709" font-weight="normal" fill="#000000" textLength="134.63" lengthAdjust="spacingAndGlyphs">correction</text>
+    <text x="336.74" y="312.0" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="160.19" lengthAdjust="spacingAndGlyphs">sequentially</text>
+    <text x="509.11" y="312.0" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="26.13" lengthAdjust="spacingAndGlyphs">in</text>
+    <text x="546.57" y="312.0" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="40.58" lengthAdjust="spacingAndGlyphs">the</text>
+    <text x="598.77" y="312.0" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="84.88" lengthAdjust="spacingAndGlyphs">output</text>
+    <text x="695.52" y="311.85" font-family="Nimbus Roman" font-size="32.709" font-weight="normal" fill="#000000" textLength="57.62" lengthAdjust="spacingAndGlyphs">text.</text>
+  </g>
+  <g id="debugger-input">
+    <polygon points="38.890,380.830 247.128,380.830 284.260,417.962 284.260,603.620 38.890,603.620" fill="none" stroke="#042333" stroke-width="1.62" />
+    <text x="45.63" y="404.92" font-family="Lato" font-size="19.654" font-weight="bold" fill="#000000" textLength="159.91" lengthAdjust="spacingAndGlyphs">Buggy HLS Code</text>
+    <text x="50.45" y="437.98" font-family="Liberation Serif" font-size="21.904" font-weight="normal" fill="#0c0c0c" textLength="176.66" lengthAdjust="spacingAndGlyphs">int Count10 (int n) {</text>
+    <text x="50.7" y="464.12" font-family="Liberation Serif" font-size="21.654" font-weight="normal" fill="#bf0000" textLength="50.48" lengthAdjust="spacingAndGlyphs">int m;</text>
+    <text x="50.45" y="490.01" font-family="Liberation Serif" font-size="21.404" font-weight="normal" fill="#0c0c0c" textLength="178.06" lengthAdjust="spacingAndGlyphs">for(int i=0;i&lt;10;++i)</text>
+    <text x="55.84" y="515.9" font-family="Liberation Serif" font-size="20.654" font-weight="normal" fill="#000000" textLength="63.19" lengthAdjust="spacingAndGlyphs">m +=n;</text>
+    <text x="50.45" y="541.94" font-family="Liberation Serif" font-size="20.904" font-weight="normal" fill="#0c0c0c" textLength="79.51" lengthAdjust="spacingAndGlyphs">return m;</text>
+    <text x="50.2" y="568.58" font-family="Liberation Serif" font-size="20.404" font-weight="normal" fill="#0c0c0c" textLength="10.39" lengthAdjust="spacingAndGlyphs">}</text>
+    <rect x="46.63" y="405.5" width="159.82" height="0.47" rx="0" fill="#000000" />
+  </g>
+  <g id="context">
+    <rect x="474.56" y="417.08" width="140.68" height="68.46" rx="11.4" fill="#ebf1de" stroke="#ced5bb" stroke-width="1.62" />
+    <text x="483.63" y="445.98" font-family="Liberation Serif" font-size="21.904" font-weight="normal" fill="#000000" textLength="119.32" lengthAdjust="spacingAndGlyphs">Code Context</text>
+    <text x="483.63" y="472.12" font-family="Liberation Serif" font-size="21.654" font-weight="normal" fill="#000000" textLength="129.28" lengthAdjust="spacingAndGlyphs">Representation</text>
+  </g>
+  <g id="type-head">
+    <rect x="642.85" y="379.89" width="113.16" height="64.46" rx="10.74" fill="#d8d8d8" stroke="#612c0e" stroke-width="1.62" />
+    <text x="655.13" y="407.01" font-family="Liberation Serif" font-size="21.904" font-weight="normal" fill="#000000" textLength="88.52" lengthAdjust="spacingAndGlyphs">Prediction</text>
+    <text x="676.57" y="433.05" font-family="Liberation Serif" font-size="21.654" font-weight="normal" fill="#000000" textLength="45.33" lengthAdjust="spacingAndGlyphs">Head</text>
+  </g>
+  <g id="location-head">
+    <rect x="644.27" y="477.57" width="113.15" height="60.23" rx="10.03" fill="#d8d8d8" stroke="#612c0e" stroke-width="1.62" />
+    <text x="656.44" y="502.72" font-family="Liberation Serif" font-size="20.654" font-weight="normal" fill="#000000" textLength="88.82" lengthAdjust="spacingAndGlyphs">Prediction</text>
+    <text x="677.88" y="528.76" font-family="Liberation Serif" font-size="20.154" font-weight="normal" fill="#000000" textLength="45.63" lengthAdjust="spacingAndGlyphs">Head</text>
+  </g>
+  <g id="type-output">
+    <polygon points="796.320,367.420 1037.918,367.420 1053.680,383.182 1053.680,461.990 796.320,461.990" fill="none" stroke="#042333" stroke-width="1.62" />
+    <text x="804.07" y="386.06" font-family="Liberation Serif" font-size="20.036" font-weight="bold" fill="#000000" textLength="169.46" lengthAdjust="spacingAndGlyphs">Bug Type Prediction</text>
+    <text x="803.32" y="421.75" font-family="Liberation Serif" font-size="19.536" font-weight="bold" fill="#000000" textLength="52.89" lengthAdjust="spacingAndGlyphs">'INIT'</text>
+    <text x="856.17" y="421.75" font-family="Liberation Serif" font-size="18.536" font-weight="normal" fill="#000000" textLength="173.23" lengthAdjust="spacingAndGlyphs">: Read of uninitialized</text>
+    <text x="803.32" y="445.05" font-family="Liberation Serif" font-size="19.286" font-weight="normal" fill="#000000" textLength="62.61" lengthAdjust="spacingAndGlyphs">variable</text>
+    <rect x="804.07" y="388.22" width="169.47" height="1.88" rx="0" fill="#000000" />
+  </g>
+  <g id="location-output">
+    <polygon points="797.020,468.630 1039.100,468.630 1052.510,482.040 1052.510,549.090 797.020,549.090" fill="none" stroke="#042333" stroke-width="1.62" />
+    <rect x="805.03" y="513.59" width="61.87" height="25.17" rx="4.19" fill="#f3cfcc" stroke="#d2aba3" stroke-width="1.62" />
+    <text x="805.4" y="486.86" font-family="Lato" font-size="17.536" font-weight="bold" fill="#000000" textLength="209.18" lengthAdjust="spacingAndGlyphs">Bug Location Prediction</text>
+    <text x="812.43" y="510.72" font-family="Liberation Serif" font-size="20.654" font-weight="normal" fill="#0c0c0c" textLength="176.66" lengthAdjust="spacingAndGlyphs">int Count10 (int n) {</text>
+    <text x="812.43" y="531.1" font-family="Liberation Serif" font-size="21.904" font-weight="normal" fill="#bf0000" textLength="50.79" lengthAdjust="spacingAndGlyphs">int m;</text>
+    <text x="868.53" y="531.05" font-family="Liberation Serif" font-size="21.404" font-weight="normal" fill="#000000" textLength="42.93" lengthAdjust="spacingAndGlyphs">……</text>
+    <rect x="805.9" y="487.57" width="209.01" height="0.47" rx="0" fill="#000000" />
+  </g>
+  <g id="encoder">
+    <rect x="317.57" y="403.2" width="131.98" height="102.33" rx="0" fill="none" stroke="#d1d8e5" stroke-width="1.62" />
+    <g transform="translate(381.62 436.73) scale(0.818)">
+      <circle cx="0" cy="6.5" r="6.5" fill="#0f0f0f" />
+      <rect x="-3.3" y="10" width="6.6" height="12" rx="0" fill="#0f0f0f" />
+      <rect x="-26" y="23" width="52" height="46" rx="6.6" fill="none" stroke="#0f0f0f" stroke-width="6.5" />
+      <path d="M-13 23 L-8 33 Q-7 36 -4 36 H4 Q7 36 8 33 L13 23" stroke-linejoin="round" fill="none" stroke="#0f0f0f" stroke-width="6.4" />
+      <circle cx="-9.8" cy="49.4" r="3.25" fill="#0f0f0f" />
+      <rect x="-39.400000000000006" y="42.8" width="6.4" height="13.3" rx="3.2" fill="#0f0f0f" />
+      <circle cx="9.8" cy="49.4" r="3.25" fill="#0f0f0f" />
+      <rect x="33.0" y="42.8" width="6.4" height="13.3" rx="3.2" fill="#0f0f0f" />
+    </g>
+    <text x="319.8" y="432.02" font-family="Lato" font-size="19.654" font-weight="bold" fill="#000000" textLength="126.72" lengthAdjust="spacingAndGlyphs">HLS Encoder</text>
+  </g>
+  <g id="decoder">
+    <rect x="478.33" y="514.76" width="140.68" height="95.98" rx="0" fill="none" stroke="#d1d8e5" stroke-width="1.62" />
+    <g transform="translate(546.03 549.45) scale(0.727)">
+      <circle cx="0" cy="6.5" r="6.5" fill="#0f0f0f" />
+      <rect x="-3.3" y="10" width="6.6" height="12" rx="0" fill="#0f0f0f" />
+      <rect x="-26" y="23" width="52" height="46" rx="6.6" fill="none" stroke="#0f0f0f" stroke-width="6.5" />
+      <path d="M-13 23 L-8 33 Q-7 36 -4 36 H4 Q7 36 8 33 L13 23" stroke-linejoin="round" fill="none" stroke="#0f0f0f" stroke-width="6.4" />
+      <circle cx="-9.8" cy="49.4" r="3.25" fill="#0f0f0f" />
+      <rect x="-39.400000000000006" y="42.8" width="6.4" height="13.3" rx="3.2" fill="#0f0f0f" />
+      <circle cx="9.8" cy="49.4" r="3.25" fill="#0f0f0f" />
+      <rect x="33.0" y="42.8" width="6.4" height="13.3" rx="3.2" fill="#0f0f0f" />
+    </g>
+    <text x="484.87" y="540.93" font-family="Lato" font-size="19.904" font-weight="bold" fill="#000000" textLength="128.71" lengthAdjust="spacingAndGlyphs">HLS Decoder</text>
+  </g>
+  <g id="correction-output">
+    <polygon points="797.020,555.480 1045.368,555.480 1053.680,563.792 1053.680,605.350 797.020,605.350" fill="none" stroke="#042333" stroke-width="1.62" />
+    <text x="806.99" y="574.86" font-family="Lato" font-size="17.536" font-weight="bold" fill="#000000" textLength="191.85" lengthAdjust="spacingAndGlyphs">Buggy Part Correction</text>
+    <text x="806.06" y="599.69" font-family="Liberation Serif" font-size="20.404" font-weight="normal" fill="#000000" textLength="84.51" lengthAdjust="spacingAndGlyphs">int m = 0;</text>
+    <rect x="807.99" y="575.38" width="191.6" height="0.47" rx="0" fill="#000000" />
+  </g>
+  <g id="architecture">
+    <text x="296.88" y="389.98" font-family="Lato" font-size="19.654" font-weight="bold" fill="#000000" textLength="134.09" lengthAdjust="spacingAndGlyphs">HLSDebugger</text>
+  </g>
+  <g id="tool-information">
+    <rect x="297.91" y="519.59" width="153.94" height="93.44" rx="0" fill="#e3e0e2" />
+    <polygon points="308.390,528.410 423.390,528.410 436.840,541.860 436.840,609.110 308.390,609.110" fill="none" stroke="#042333" stroke-width="1.62" />
+    <text x="312.93" y="550.94" font-family="Lato" font-size="19.904" font-weight="bold" fill="#000000" textLength="100.62" lengthAdjust="spacingAndGlyphs">Additional</text>
+    <text x="313.93" y="577.33" font-family="Lato" font-size="20.654" font-weight="bold" fill="#000000" textLength="115.68" lengthAdjust="spacingAndGlyphs">Information</text>
+    <text x="313.43" y="602.97" font-family="Lato" font-size="20.154" font-weight="bold" fill="#000000" textLength="104.11" lengthAdjust="spacingAndGlyphs">From tools</text>
+    <rect x="313.93" y="552.29" width="101.21" height="0.47" rx="0" fill="#000000" />
+    <rect x="313.93" y="578.18" width="115.57" height="0.47" rx="0" fill="#000000" />
+    <rect x="313.93" y="604.07" width="105.22" height="0.47" rx="0" fill="#000000" />
+  </g>
+  <g id="debugger-caption">
+    <text x="19.91" y="668.71" font-family="Nimbus Roman" font-size="32.209" font-weight="normal" fill="#000000" textLength="38.72" lengthAdjust="spacingAndGlyphs">(b)</text>
+    <text x="71.42" y="668.71" font-family="Nimbus Roman" font-size="32.459" font-weight="normal" fill="#000000" textLength="51.63" lengthAdjust="spacingAndGlyphs">Our</text>
+    <text x="135.82" y="668.71" font-family="Nimbus Roman" font-size="32.209" font-weight="normal" fill="#000000" textLength="151.27" lengthAdjust="spacingAndGlyphs">customized</text>
+    <text x="299.36" y="668.86" font-family="Nimbus Roman" font-size="32.209" font-weight="normal" fill="#000000" textLength="49.15" lengthAdjust="spacingAndGlyphs">bug</text>
+    <text x="361.03" y="668.71" font-family="Nimbus Roman" font-size="32.209" font-weight="normal" fill="#000000" textLength="174.97" lengthAdjust="spacingAndGlyphs">identification</text>
+    <text x="548.82" y="668.71" font-family="Nimbus Roman" font-size="32.209" font-weight="normal" fill="#000000" textLength="115.34" lengthAdjust="spacingAndGlyphs">solution,</text>
+    <text x="676.39" y="668.71" font-family="Nimbus Roman" font-size="32.209" font-weight="normal" fill="#000000" textLength="199.39" lengthAdjust="spacingAndGlyphs">HLSDebugger,</text>
+    <text x="888.9" y="668.71" font-family="Nimbus Roman" font-size="32.459" font-weight="normal" fill="#000000" textLength="101.45" lengthAdjust="spacingAndGlyphs">directly</text>
+    <text x="1003.12" y="668.71" font-family="Nimbus Roman" font-size="31.959" font-weight="normal" fill="#000000" textLength="83.85" lengthAdjust="spacingAndGlyphs">gener-</text>
+    <text x="19.91" y="705.92" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="51.64" lengthAdjust="spacingAndGlyphs">ates</text>
+    <text x="85.81" y="705.92" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="49.15" lengthAdjust="spacingAndGlyphs">bug</text>
+    <text x="149.72" y="705.92" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="107.0" lengthAdjust="spacingAndGlyphs">location</text>
+    <text x="271.2" y="705.92" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="47.95" lengthAdjust="spacingAndGlyphs">and</text>
+    <text x="333.66" y="705.92" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="114.18" lengthAdjust="spacingAndGlyphs">provides</text>
+    <text x="461.8" y="705.92" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="49.15" lengthAdjust="spacingAndGlyphs">bug</text>
+    <text x="525.46" y="705.92" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="147.55" lengthAdjust="spacingAndGlyphs">corrections</text>
+    <text x="687.77" y="705.92" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="101.49" lengthAdjust="spacingAndGlyphs">without</text>
+    <text x="803.74" y="705.92" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="121.74" lengthAdjust="spacingAndGlyphs">requiring</text>
+    <text x="939.99" y="705.92" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="14.75" lengthAdjust="spacingAndGlyphs">a</text>
+    <text x="969.0" y="705.92" font-family="Nimbus Roman" font-size="32.959" font-weight="normal" fill="#000000" textLength="118.02" lengthAdjust="spacingAndGlyphs">carefully</text>
+    <text x="19.91" y="743.18" font-family="Nimbus Roman" font-size="33.709" font-weight="normal" fill="#000000" textLength="92.19" lengthAdjust="spacingAndGlyphs">crafted</text>
+    <text x="131.26" y="743.03" font-family="Nimbus Roman" font-size="33.709" font-weight="normal" fill="#000000" textLength="104.24" lengthAdjust="spacingAndGlyphs">prompt.</text>
+    <text x="254.41" y="743.03" font-family="Nimbus Roman" font-size="33.709" font-weight="normal" fill="#000000" textLength="51.94" lengthAdjust="spacingAndGlyphs">The</text>
+    <text x="324.71" y="743.03" font-family="Nimbus Roman" font-size="33.709" font-weight="normal" fill="#000000" textLength="193.01" lengthAdjust="spacingAndGlyphs">HLSDebugger</text>
+    <text x="537.63" y="743.03" font-family="Nimbus Roman" font-size="33.709" font-weight="normal" fill="#000000" textLength="46.1" lengthAdjust="spacingAndGlyphs">can</text>
+    <text x="602.92" y="743.03" font-family="Nimbus Roman" font-size="33.709" font-weight="normal" fill="#000000" textLength="53.8" lengthAdjust="spacingAndGlyphs">also</text>
+    <text x="675.58" y="743.03" font-family="Nimbus Roman" font-size="33.959" font-weight="normal" fill="#000000" textLength="83.02" lengthAdjust="spacingAndGlyphs">utilize</text>
+    <text x="778.02" y="743.03" font-family="Nimbus Roman" font-size="33.709" font-weight="normal" fill="#000000" textLength="156.81" lengthAdjust="spacingAndGlyphs">information</text>
+    <text x="953.49" y="743.18" font-family="Nimbus Roman" font-size="33.959" font-weight="normal" fill="#000000" textLength="59.01" lengthAdjust="spacingAndGlyphs">(e.g,</text>
+    <text x="1031.66" y="743.03" font-family="Nimbus Roman" font-size="33.709" font-weight="normal" fill="#000000" textLength="55.36" lengthAdjust="spacingAndGlyphs">Bug</text>
+    <text x="19.91" y="780.64" font-family="Nimbus Roman" font-size="32.209" font-weight="normal" fill="#000000" textLength="118.06" lengthAdjust="spacingAndGlyphs">Location</text>
+    <text x="149.59" y="780.64" font-family="Nimbus Roman" font-size="32.209" font-weight="normal" fill="#000000" textLength="145.72" lengthAdjust="spacingAndGlyphs">Indication)</text>
+    <text x="306.93" y="780.64" font-family="Nimbus Roman" font-size="32.459" font-weight="normal" fill="#000000" textLength="64.56" lengthAdjust="spacingAndGlyphs">from</text>
+    <text x="383.11" y="780.94" font-family="Nimbus Roman" font-size="32.709" font-weight="normal" fill="#000000" textLength="62.73" lengthAdjust="spacingAndGlyphs">HLS</text>
+    <text x="457.47" y="780.79" font-family="Nimbus Roman" font-size="32.209" font-weight="normal" fill="#000000" textLength="64.59" lengthAdjust="spacingAndGlyphs">tools</text>
+    <text x="533.68" y="780.79" font-family="Nimbus Roman" font-size="32.459" font-weight="normal" fill="#000000" textLength="25.84" lengthAdjust="spacingAndGlyphs">to</text>
+    <text x="571.14" y="780.79" font-family="Nimbus Roman" font-size="32.209" font-weight="normal" fill="#000000" textLength="71.96" lengthAdjust="spacingAndGlyphs">assist</text>
+    <text x="654.73" y="780.64" font-family="Nimbus Roman" font-size="32.209" font-weight="normal" fill="#000000" textLength="40.28" lengthAdjust="spacingAndGlyphs">the</text>
+    <text x="706.93" y="780.94" font-family="Nimbus Roman" font-size="32.459" font-weight="normal" fill="#000000" textLength="49.15" lengthAdjust="spacingAndGlyphs">bug</text>
+    <text x="767.45" y="780.79" font-family="Nimbus Roman" font-size="32.459" font-weight="normal" fill="#000000" textLength="134.63" lengthAdjust="spacingAndGlyphs">correction</text>
+    <text x="913.7" y="780.79" font-family="Nimbus Roman" font-size="32.209" font-weight="normal" fill="#000000" textLength="107.9" lengthAdjust="spacingAndGlyphs">process.</text>
+  </g>
+  <g id="flow-arrows">
+    <g transform="translate(597.79 133.69) rotate(0.0000)">
+      <polygon points="0.000,-6.970 22.730,-6.970 22.730,-13.940 36.670,0.000 22.730,13.940 22.730,6.970 0.000,6.970" fill="#ffffff" stroke="#042333" stroke-width="1.62" />
+    </g>
+    <g transform="translate(730.62 133.69) rotate(0.0000)">
+      <polygon points="0.000,-6.970 22.000,-6.970 22.000,-13.940 35.940,0.000 22.000,13.940 22.000,6.970 0.000,6.970" fill="#ffffff" stroke="#042333" stroke-width="1.62" />
+    </g>
+    <g transform="translate(295.68 453.91) rotate(0.0000)">
+      <polygon points="0.000,-5.117 9.060,-5.117 9.060,-10.235 18.110,0.000 9.060,10.235 9.060,5.117 0.000,5.117" fill="#ffffff" stroke="#042333" stroke-width="1.62" />
+    </g>
+    <g transform="translate(452.44 454.62) rotate(0.0000)">
+      <polygon points="0.000,-5.115 10.000,-5.115 10.000,-10.230 19.990,0.000 10.000,10.230 10.000,5.115 0.000,5.115" fill="#ffffff" stroke="#042333" stroke-width="1.62" />
+    </g>
+    <g transform="translate(618.54 438.8) rotate(-21.0649)">
+      <polygon points="0.000,-6.270 11.276,-6.270 11.276,-12.540 22.536,0.000 11.276,12.540 11.276,6.270 0.000,6.270" fill="#ffffff" stroke="#042333" stroke-width="1.62" />
+    </g>
+    <g transform="translate(623.1 467.84) rotate(38.5647)">
+      <polygon points="0.000,-6.885 11.762,-6.885 11.762,-13.770 23.532,0.000 11.762,13.770 11.762,6.885 0.000,6.885" fill="#ffffff" stroke="#042333" stroke-width="1.62" />
+    </g>
+    <g transform="translate(759.83 414.72) rotate(0.0000)">
+      <polygon points="0.000,-6.235 17.180,-6.235 17.180,-12.470 29.650,0.000 17.180,12.470 17.180,6.235 0.000,6.235" fill="#ffffff" stroke="#042333" stroke-width="1.62" />
+    </g>
+    <g transform="translate(759.83 507.11) rotate(0.0000)">
+      <polygon points="0.000,-6.293 17.060,-6.293 17.060,-12.585 29.650,0.000 17.060,12.585 17.060,6.293 0.000,6.293" fill="#ffffff" stroke="#042333" stroke-width="1.62" />
+    </g>
+    <g transform="translate(545.18 490.52) rotate(90.0000)">
+      <polygon points="0.000,-7.410 11.530,-7.410 11.530,-14.820 23.050,0.000 11.530,14.820 11.530,7.410 0.000,7.410" fill="#ffffff" stroke="#042333" stroke-width="1.62" />
+    </g>
+    <g transform="translate(625.44 580.42) rotate(0.0000)">
+      <polygon points="0.000,-7.880 144.210,-7.880 144.210,-15.760 159.970,0.000 144.210,15.760 144.210,7.880 0.000,7.880" fill="#ffffff" stroke="#042333" stroke-width="1.62" />
+    </g>
+    <g transform="translate(453.14 564.77) rotate(0.0000)">
+      <polygon points="0.000,-5.117 9.880,-5.117 9.880,-10.235 19.760,0.000 9.880,10.235 9.880,5.117 0.000,5.117" fill="#ffffff" stroke="#042333" stroke-width="1.62" />
+    </g>
+    <g transform="translate(379.82 526.3) rotate(-90.0000)">
+      <polygon points="0.000,-5.115 9.890,-5.115 9.890,-10.230 19.770,0.000 9.890,10.230 9.890,5.115 0.000,5.115" fill="#ffffff" stroke="#042333" stroke-width="1.62" />
+    </g>
+    <polygon points="295.000,130.600 310.700,130.600 310.700,114.900 316.400,114.900 316.400,130.600 332.100,130.600 332.100,136.400 316.400,136.400 316.400,152.100 310.700,152.100 310.700,136.400 295.000,136.400" fill="#a6caec" stroke="#a0a6ae" stroke-width="0.65" />
+  </g>
+</svg>

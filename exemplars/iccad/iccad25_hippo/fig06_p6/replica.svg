@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1075" height="479" viewBox="0 0 1075 479">
+  <title>Adaptive dataflow coarsening strategy in HIPPO</title>
+  <rect x="0" y="0" width="1075" height="479" rx="0" stroke="none" stroke-width="0" fill="#FFFFFF" />
+  <defs>
+    <clipPath id="caption-crop">
+      <rect x="20" y="20" width="1035" height="9" rx="0" stroke="#000000" stroke-width="1" fill="#FFFFFF" />
+    </clipPath>
+  </defs>
+  <g id="caption-fragment" clip-path="url(#caption-crop)">
+    <text x="0" y="0" font-family="Nimbus Roman" font-size="41.51" font-weight="normal" fill="#000000" font-style="normal" transform="translate(14.91 18.35) rotate(0) scale(1 1)">(b)</text>
+    <text x="0" y="0" font-family="Nimbus Roman" font-size="41.51" font-weight="normal" fill="#000000" font-style="normal" transform="translate(77.84 18.35) rotate(0) scale(1 1)">design</text>
+    <text x="0" y="0" font-family="Nimbus Roman" font-size="41.51" font-weight="normal" fill="#000000" font-style="normal" transform="translate(342.8 18.35) rotate(0) scale(1 1)">average</text>
+    <text x="0" y="0" font-family="Nimbus Roman" font-size="41.51" font-weight="normal" fill="#000000" font-style="normal" transform="translate(484.94 18.35) rotate(0) scale(1 1)">power</text>
+  </g>
+  <g id="stages">
+    <path d="M28.66 93.98 C28.66 86.430059 45.09059 80.31 65.36 80.31 H231.55 C251.81941 80.31 268.25 74.189941 268.25 66.64 C268.25 74.189941 284.68059 80.31 304.95 80.31 H471.14 C491.40941 80.31 507.84 86.430059 507.84 93.98" stroke="#000000" stroke-width="2.37" fill="none" />
+    <path d="M514.94 93.72 C514.94 86.241858 524.25216 80.18 535.74 80.18 H657.5050000000001 C668.9928400000001 80.18 678.3050000000001 74.118142 678.3050000000001 66.64 C678.3050000000001 74.118142 687.61716 80.18 699.105 80.18 H820.87 C832.35784 80.18 841.67 86.241858 841.67 93.72" stroke="#ED7C31" stroke-width="2.89" fill="none" />
+    <path d="M848.5 93.72 C848.5 86.8963335 858.147935 81.36500000000001 870.05 81.36500000000001 H929.205 C941.107065 81.36500000000001 950.755 75.8336665 950.755 69.01 C950.755 75.8336665 960.402935 81.36500000000001 972.305 81.36500000000001 H1031.46 C1043.362065 81.36500000000001 1053.01 86.8963335 1053.01 93.72" stroke="#000000" stroke-width="2.89" fill="none" />
+    <text x="0.00 11.10 23.59 36.08 46.95 54.82 66.15 78.64 90.90 96.45 108.94 121.20 133.46 142.48 150.57 158.44 170.93 180.64 188.74 194.52 206.78" y="0" font-family="Lato" font-size="20.8" font-weight="bold" fill="#000000" font-style="normal" transform="translate(160.09 59.55) rotate(0) scale(1 0.95)">Subgraph Construction</text>
+    <text x="0.00 13.88 26.37 37.70 50.19 58.29 64.07 74.94 86.50 92.06 104.55 116.80 128.14 136.00 145.02 156.59 168.85 174.63 186.89" y="0" font-family="Lato" font-size="20.8" font-weight="bold" fill="#ED7C31" font-style="normal" transform="translate(579.34 59.55) rotate(0) scale(1 0.95)">Adaptive Coarsening</text>
+    <text x="0.00 14.80 22.67 34.00 46.49 58.75 64.30 76.79 89.05 101.31 110.33 118.42 126.29 138.78 148.49 156.59 162.37 174.63" y="0" font-family="Lato" font-size="20.8" font-weight="bold" fill="#000000" font-style="normal" transform="translate(854.56 59.55) rotate(0) scale(1 0.95)">Graph Construction</text>
+  </g>
+  <g id="nested-loop-code">
+    <path d="M41.41 252.95999999999998 V184.98 A17 17 0 0 1 58.41 167.98 H288.85 A17 17 0 0 1 305.85 184.98 V252.95999999999998 A17 17 0 0 1 288.85 269.96 H58.41 A17 17 0 0 1 41.41 252.95999999999998 Z" stroke="#4472C3" stroke-width="2.89" fill="none" stroke-dasharray="11.55 8.62" />
+    <path d="M41.41 356.59 V303.46 A13 13 0 0 1 54.41 290.46 H292.85 A13 13 0 0 1 305.85 303.46 V356.59 A13 13 0 0 1 292.85 369.59 H54.41 A13 13 0 0 1 41.41 356.59 Z" stroke="#FF0000" stroke-width="2.89" fill="none" stroke-dasharray="11.55 8.62" />
+    <text x="0.00 7.59 21.25" y="0" font-family="Liberation Serif" font-size="26.81" font-weight="normal" fill="#548234" font-style="normal" transform="translate(19.59 128.42) rotate(0) scale(1.06 1)">for</text>
+    <text x="0.00 8.09 15.43 22.00 38.95 45.53 58.17 65.38 71.96 79.29 85.87 102.81 109.39 129.88 137.09 143.66 151.00 167.94 184.89 192.98" y="0" font-family="Liberation Serif" font-size="26.81" font-weight="normal" fill="#000000" font-style="normal" transform="translate(59.02 128.42) rotate(0) scale(1.06 1)">(i = 0; i &lt; N; i++){</text>
+    <text x="0.00 14.62 20.29 31.86 39.71 50.30 60.99 79.32 89.90 95.57 113.25 127.65" y="0" font-family="Liberation Serif" font-size="23.13" font-weight="normal" fill="#000000" font-style="normal" transform="translate(47.45 160.75) rotate(0) scale(1.06 1)"># pragma HLS</text>
+    <text x="0.00 12.72 26.14 35.27 47.88 54.93 61.99 66.85 74.94 86.74 96.91 105.24 117.85 126.98 142.48" y="0" font-family="Liberation Serif" font-size="23.13" font-weight="bold" fill="#4472C3" font-style="normal" transform="translate(200.57 160.75) rotate(0) scale(1 0.95)">unroll factor=2</text>
+    <text x="0.00 7.59 21.25 30.35 36.93 45.02 51.85 58.43 75.37 81.95 94.59 101.80 108.38 115.21 121.78 138.73 145.31 165.79 173.00 179.58 186.41 203.35 220.30 228.39" y="0" font-family="Liberation Serif" font-size="26.81" font-weight="normal" fill="#000000" font-style="normal" transform="translate(47.45 193.08) rotate(0) scale(1.06 1)">for (j = 0; j &lt; N; j++){</text>
+    <text x="0.00 13.15 21.25 28.58 36.80 43.38 60.32 66.90" y="0" font-family="Liberation Serif" font-size="26.81" font-weight="normal" fill="#000000" font-style="normal" transform="translate(75.32 225.42) rotate(0) scale(1.06 1)">x[i] = …</text>
+    <text x="0.00 19.48 27.57 34.90 43.12 51.22 58.05 66.27 72.84 89.79 96.36 121.66 128.23" y="0" font-family="Liberation Serif" font-size="26.81" font-weight="normal" fill="#000000" font-style="normal" transform="translate(75.32 257.48) rotate(0) scale(1.06 1)">A[i][j] = … }</text>
+    <text x="0.00 7.59 21.25 30.35 36.93 45.02 51.85 58.43 75.37 81.95 94.59 101.80 108.38 115.21 121.78 138.73 145.31 165.79 173.00 179.58 186.41 203.35 220.30 228.39" y="0" font-family="Liberation Serif" font-size="26.81" font-weight="normal" fill="#000000" font-style="normal" transform="translate(47.45 322.15) rotate(0) scale(1.06 1)">for (j = 0; j &lt; N; j++){</text>
+    <text x="0.00 13.15 21.25 28.58 36.80 43.38 60.32 66.90 92.19 98.77" y="0" font-family="Liberation Serif" font-size="26.81" font-weight="normal" fill="#000000" font-style="normal" transform="translate(75.32 354.21) rotate(0) scale(1.06 1)">x[i] = … }</text>
+    <text x="0.00" y="0" font-family="Liberation Serif" font-size="26.81" font-weight="normal" fill="#000000" font-style="normal" transform="translate(19.59 386.55) rotate(0) scale(1.06 1)">}</text>
+  </g>
+  <g id="inner-loop-subgraphs">
+    <g id="inner-one">
+      <polygon points="406.353,207.283 405.469,211.015 409.940,212.074 401.650,221.990 398.691,209.409 403.163,210.468 404.047,206.737" fill="#000000" />
+      <polygon points="473.125,184.344 464.772,187.129 466.225,191.488 453.430,189.660 462.569,180.521 464.022,184.880 472.375,182.096" fill="#000000" />
+      <polygon points="443.416,181.452 435.532,174.008 432.378,177.349 427.940,165.210 440.314,168.943 437.159,172.284 445.044,179.728" fill="#000000" />
+      <polygon points="421.877,163.573 394.066,172.913 395.529,177.269 382.730,175.470 391.848,166.311 393.311,170.666 421.123,161.327" fill="#000000" />
+      <polygon points="380.607,180.969 395.130,187.850 397.098,183.697 405.070,193.870 392.148,194.144 394.116,189.991 379.593,183.111" fill="#000000" />
+      <polygon points="421.600,199.401 432.708,208.680 435.654,205.153 440.820,217.000 428.243,214.025 431.188,210.498 420.080,201.219" fill="#000000" />
+      <ellipse cx="373.53" cy="175.6" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+      <ellipse cx="444.23" cy="189.66" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+      <ellipse cx="427.94" cy="156.01" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+      <ellipse cx="447.26" cy="223.57" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+      <ellipse cx="411.64" cy="200.44" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+      <ellipse cx="481.82" cy="183.35" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+      <ellipse cx="401.65" cy="231.19" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+      <ellipse cx="425.305" cy="193.47" rx="81.485" ry="55.86" stroke="#2D75B6" stroke-width="3.42" fill="none" />
+      <polygon points="313.330,191.630 332.260,191.630 332.260,187.690 343.820,193.470 332.260,199.250 332.260,195.310 313.330,195.310" fill="#2D75B6" />
+      <polygon points="506.790,191.630 522.570,191.630 522.570,187.690 534.130,193.470 522.570,199.250 522.570,195.310 506.790,195.310" fill="#2D75B6" />
+    </g>
+    <g id="inner-two">
+      <polygon points="440.342,326.361 446.472,316.779 442.601,314.303 453.700,307.680 452.339,320.533 448.468,318.056 442.338,327.639" fill="#000000" />
+      <polygon points="409.247,302.176 432.887,298.895 432.255,294.344 444.500,298.480 433.844,305.794 433.213,301.243 409.573,304.524" fill="#000000" />
+      <polygon points="418.782,280.912 410.685,292.160 414.415,294.845 402.970,300.850 405.032,288.091 408.762,290.776 416.858,279.528" fill="#000000" />
+      <polygon points="424.846,334.262 416.430,325.513 413.119,328.698 409.270,316.360 421.450,320.684 418.138,323.870 426.554,332.618" fill="#000000" />
+      <ellipse cx="402.97" cy="310.05" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+      <ellipse cx="424.39" cy="273.64" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+      <ellipse cx="434.77" cy="333.44" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+      <ellipse cx="453.7" cy="298.48" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+      <ellipse cx="427.94" cy="303.74" rx="58.88" ry="44.95" stroke="#FF0000" stroke-width="3.42" fill="none" />
+      <polygon points="313.330,301.900 357.500,301.900 357.500,297.960 369.060,303.740 357.500,309.520 357.500,305.580 313.330,305.580" fill="#FF0000" />
+      <polygon points="486.820,301.900 522.570,301.900 522.570,297.960 534.130,303.740 522.570,309.520 522.570,305.580 486.820,305.580" fill="#FF0000" />
+    </g>
+  </g>
+  <g id="inner-gnn-model">
+    <path d="M624.4 181.77 Q625 152 652 145.5" stroke="#4472C3" stroke-width="3.8" fill="none" />
+    <polygon points="648.618,144.439 650.174,144.120 649.395,140.319 661.880,143.660 651.716,151.643 650.937,147.842 649.382,148.161" fill="#4472C3" />
+    <path d="M623.8 303.48 Q625 338 652 347.4" stroke="#FF0000" stroke-width="3.8" fill="none" />
+    <polygon points="649.629,344.949 651.048,345.278 651.924,341.498 661.880,349.740 649.313,352.760 650.190,348.980 648.771,348.651" fill="#FF0000" />
+    <rect x="534.13" y="149.71" width="89.11" height="187.67" rx="14.85" stroke="#70AC46" stroke-width="2.89" fill="#C4DFB3" />
+    <text x="0.00 7.13 22.24 37.35 51.60" y="0" font-family="DejaVu Sans" font-size="24.1" font-weight="normal" fill="#000000" font-style="normal" transform="translate(549.65 210.43) rotate(0) scale(0.94 0.95)">Inner</text>
+    <text x="0.00 17.96 36.35" y="0" font-family="DejaVu Sans" font-size="24.1" font-weight="normal" fill="#000000" font-style="normal" transform="translate(552.8 236.19) rotate(0) scale(0.94 0.95)">GNN</text>
+    <text x="0.00 14.11 28.94 49.18 63.43" y="0" font-family="DejaVu Sans" font-size="24.1" font-weight="normal" fill="#000000" font-style="normal" transform="translate(543.86 261.95) rotate(0) scale(0.94 0.95)">Power</text>
+    <text x="0.00 24.23 39.06 54.17 68.42" y="0" font-family="DejaVu Sans" font-size="24.1" font-weight="normal" fill="#000000" font-style="normal" transform="translate(543.34 287.71) rotate(0) scale(0.94 0.95)">Model</text>
+  </g>
+  <g id="power-threshold-decision">
+    <ellipse cx="705.38" cy="143.52" rx="43.5" ry="40.81" stroke="#4472C3" stroke-width="4.73" fill="none" />
+    <text x="0.00 6.15 19.19 32.23 44.54 53.15 58.07" y="0" font-family="DejaVu Sans" font-size="20.8" font-weight="normal" fill="#000000" font-style="normal" transform="translate(672.14 142.88000000000002) rotate(0) scale(0.94 0.95)">Inner 1</text>
+    <text x="0.00 12.18 24.98 42.45 54.75" y="0" font-family="DejaVu Sans" font-size="20.8" font-weight="normal" fill="#000000" font-style="normal" transform="translate(675.55 164.95000000000002) rotate(0) scale(0.94 0.95)">Power</text>
+    <ellipse cx="705.38" cy="349.74" rx="43.5" ry="40.81" stroke="#FF0000" stroke-width="4.73" fill="none" />
+    <text x="0.00 6.15 19.19 32.23 44.54 53.15 58.07" y="0" font-family="DejaVu Sans" font-size="20.8" font-weight="normal" fill="#000000" font-style="normal" transform="translate(672.14 349.1) rotate(0) scale(0.94 0.95)">Inner 2</text>
+    <text x="0.00 12.18 24.98 42.45 54.75" y="0" font-family="DejaVu Sans" font-size="20.8" font-weight="normal" fill="#000000" font-style="normal" transform="translate(675.55 371.17) rotate(0) scale(0.94 0.95)">Power</text>
+    <path d="M744.15 277.19 L746.78 265.89 758.08 263.26 744.15 277.19 H653.2 V223.83 H758.08 V263.26" stroke="#ED7C31" stroke-width="2.89" fill="none" />
+    <text x="0.00 12.06 24.85 33.46 45.77 55.36 68.16 80.95 86.61" y="0" font-family="DejaVu Sans" font-size="20.8" font-weight="normal" fill="#000000" font-style="normal" transform="translate(658.73 247.49) rotate(0) scale(0.94 0.95)">Threshold</text>
+    <text x="0.00 12.18 24.98 42.45 54.75" y="0" font-family="DejaVu Sans" font-size="20.8" font-weight="normal" fill="#000000" font-style="normal" transform="translate(675.55 269.57) rotate(0) scale(0.94 0.95)">Power</text>
+    <polygon points="706.100,172.570 722.530,188.080 715.040,188.080 715.040,208.850 722.530,208.850 706.100,224.090 689.670,208.850 697.160,208.850 697.160,188.080 689.670,188.080" fill="#B3C6E6" />
+    <polygon points="706.650,270.360 723.080,285.870 715.590,285.870 715.590,306.640 723.080,306.640 706.650,321.880 690.220,306.640 697.710,306.640 697.710,285.870 690.220,285.870" fill="#F4B183" />
+    <path d="M715.6 296.1 Q768 297 788.5 316.9" stroke="#F4B183" stroke-width="3.15" fill="none" />
+    <polygon points="787.865,312.114 789.686,315.276 793.330,313.178 794.090,326.080 783.312,318.947 786.956,316.848 785.135,313.686" fill="#F4B183" />
+    <text x="0.00" y="0" font-family="Lato" font-size="30" font-weight="bold" fill="#000000" font-style="normal" transform="translate(723.39 208.05) rotate(0) scale(1 0.95)">&gt;</text>
+    <text x="0.00" y="0" font-family="Lato" font-size="20.8" font-weight="bold" fill="#000000" font-style="normal" transform="translate(742.84 203.6) rotate(0) scale(1 0.95)">P</text>
+    <text x="0.00 7.62" y="0" font-family="Lato" font-size="13.7" font-weight="bold" fill="#000000" font-style="normal" transform="translate(755.18 209.10999999999999) rotate(0) scale(1 0.95)">TH</text>
+    <text x="0.00" y="0" font-family="Lato" font-size="30" font-weight="bold" fill="#000000" font-style="normal" transform="translate(723.39 308.21) rotate(0) scale(1 0.95)">&lt;</text>
+    <text x="0.00" y="0" font-family="Lato" font-size="20.8" font-weight="bold" fill="#000000" font-style="normal" transform="translate(742.84 304.53) rotate(0) scale(1 0.95)">P</text>
+    <text x="0.00 7.62" y="0" font-family="Lato" font-size="13.7" font-weight="bold" fill="#000000" font-style="normal" transform="translate(755.18 310.03999999999996) rotate(0) scale(1 0.95)">TH</text>
+    <polygon points="759.377,141.293 817.943,163.418 819.555,159.152 835.620,175.200 812.957,176.617 814.568,172.352 756.003,150.227" fill="#4472C3" />
+    <polygon points="756.298,345.003 817.635,336.226 817.026,331.969 839.570,337.380 819.448,348.896 818.839,344.640 757.502,353.417" fill="#FF0000" />
+    <path d="M780.3 330.94 L810 354.6 M806.45 327.53 L783.98 358.28" stroke="#000000" stroke-width="5.7" fill="none" />
+    <text x="0" y="0" font-family="Lato" font-size="20.5" font-weight="bold" fill="#4472C3" font-style="normal" transform="translate(749.8 123.05) rotate(20.6) scale(1 0.95)">Aggregate</text>
+  </g>
+  <g id="nested-loop-dataflow">
+    <rect x="847.72" y="122.63" width="206.07" height="267.06" rx="7.9" stroke="#000000" stroke-width="1.84" fill="none" />
+    <polygon points="944.213,149.481 895.108,184.908 897.797,188.634 885.040,190.710 891.033,179.259 893.722,182.986 942.827,147.559" fill="#000000" />
+    <polygon points="957.632,148.228 1000.431,207.714 1004.161,205.031 1006.220,217.790 994.777,211.782 998.507,209.098 955.708,149.612" fill="#000000" />
+    <polygon points="879.601,205.716 930.587,286.239 934.469,283.781 935.770,296.640 924.702,289.965 928.585,287.507 877.599,206.984" fill="#000000" />
+    <polygon points="1007.078,236.997 957.480,289.085 960.808,292.254 948.650,296.640 952.436,284.282 955.763,287.451 1005.362,235.363" fill="#000000" />
+    <ellipse cx="950.23" cy="142.35" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+    <ellipse cx="878.6" cy="197.28" rx="9.2" ry="9.2" stroke="#4472C3" stroke-width="2.37" fill="none" />
+    <ellipse cx="1006.22" cy="226.98" rx="9.2" ry="9.2" stroke="#4472C3" stroke-width="2.37" fill="none" />
+    <g id="supernode-features-1">
+      <rect x="853.24" y="211.21" width="47.31" height="25.37" rx="0" stroke="#4472C3" stroke-width="0.53" fill="#B3C6E6" />
+      <text x="0.00 10.67 25.97 33.52" y="0" font-family="DejaVu Sans" font-size="18.22" font-weight="normal" fill="#000000" font-style="normal" transform="translate(858.77 233.56) rotate(0) scale(0.94 0.95)">Pwr.</text>
+      <rect x="900.29" y="211.21" width="43.5" height="25.37" rx="0" stroke="#4472C3" stroke-width="0.53" fill="#B3C6E6" />
+      <text x="0.00 5.28 10.56" y="0" font-family="DejaVu Sans" font-size="18.22" font-weight="normal" fill="#000000" font-style="normal" transform="translate(914.49 234.41) rotate(0) scale(0.94 0.95)">...</text>
+      <rect x="943.66" y="211.21" width="26.81" height="25.37" rx="0" stroke="#4472C3" stroke-width="0.53" fill="#B3C6E6" />
+      <text x="0.00" y="0" font-family="DejaVu Sans" font-size="18.22" font-weight="normal" fill="#000000" font-style="normal" transform="translate(949.97 234.41) rotate(0) scale(0.94 0.95)">…</text>
+    </g>
+    <g id="supernode-features-2">
+      <rect x="923.94" y="245.12" width="47.31" height="25.37" rx="0" stroke="#4472C3" stroke-width="0.53" fill="#B3C6E6" />
+      <text x="0.00 10.67 25.97 33.52" y="0" font-family="DejaVu Sans" font-size="18.22" font-weight="normal" fill="#000000" font-style="normal" transform="translate(929.47 267.47) rotate(0) scale(0.94 0.95)">Pwr.</text>
+      <rect x="970.99" y="245.12" width="43.5" height="25.37" rx="0" stroke="#4472C3" stroke-width="0.53" fill="#B3C6E6" />
+      <text x="0.00 5.28 10.56" y="0" font-family="DejaVu Sans" font-size="18.22" font-weight="normal" fill="#000000" font-style="normal" transform="translate(985.19 268.32) rotate(0) scale(0.94 0.95)">...</text>
+      <rect x="1014.36" y="245.12" width="26.81" height="25.37" rx="0" stroke="#4472C3" stroke-width="0.53" fill="#B3C6E6" />
+      <text x="0.00" y="0" font-family="DejaVu Sans" font-size="18.22" font-weight="normal" fill="#000000" font-style="normal" transform="translate(1020.6700000000001 268.32) rotate(0) scale(0.94 0.95)">…</text>
+    </g>
+    <g id="preserved-subgraph" transform="translate(517.82 29.44)">
+      <polygon points="440.342,326.361 446.472,316.779 442.601,314.303 453.700,307.680 452.339,320.533 448.468,318.056 442.338,327.639" fill="#000000" />
+      <polygon points="409.247,302.176 432.887,298.895 432.255,294.344 444.500,298.480 433.844,305.794 433.213,301.243 409.573,304.524" fill="#000000" />
+      <polygon points="418.782,280.912 410.685,292.160 414.415,294.845 402.970,300.850 405.032,288.091 408.762,290.776 416.858,279.528" fill="#000000" />
+      <polygon points="424.846,334.262 416.430,325.513 413.119,328.698 409.270,316.360 421.450,320.684 418.138,323.870 426.554,332.618" fill="#000000" />
+      <ellipse cx="402.97" cy="310.05" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+      <ellipse cx="424.39" cy="273.64" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+      <ellipse cx="434.77" cy="333.44" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+      <ellipse cx="453.7" cy="298.48" rx="9.2" ry="9.2" stroke="#000000" stroke-width="2.37" fill="none" />
+      <ellipse cx="427.94" cy="303.74" rx="58.88" ry="44.95" stroke="#FF0000" stroke-width="3.42" fill="none" stroke-dasharray="13.8 9.6" stroke-dashoffset="4" />
+    </g>
+  </g>
+  <g id="preserve-dependency-route">
+    <path d="M428.07 348.69 C427.4 375.3 537.6 405.7 666.08 405.86 C768.1 406.3 877.4 390 898.28 372.58" stroke="#FF0000" stroke-width="2.89" fill="none" />
+    <polygon points="893.985,375.131 895.760,372.979 892.416,370.221 904.230,364.980 901.334,377.576 897.990,374.818 896.215,376.969" fill="#FF0000" />
+    <text x="0" y="0" font-family="Lato" font-size="20.5" font-weight="bold" fill="#FF0000" font-style="normal" transform="translate(513.65 380.45) rotate(8.3) scale(1 0.95)">Preserve</text>
+  </g>
+  <g id="hierarchy-levels">
+    <path d="M635.19 93.72 V458.56" stroke="#3F3F3F" stroke-width="2.89" fill="none" stroke-dasharray="23.1 8.6" />
+    <rect x="25.51" y="416.765" width="0.52" height="7.09" rx="0" stroke="none" stroke-width="0" fill="#595959" />
+    <rect x="26.560000000000002" y="416.765" width="1.05" height="7.09" rx="0" stroke="none" stroke-width="0" fill="#595959" />
+    <polygon points="28.130,416.765 620.350,416.765 620.350,412.030 628.230,420.310 620.350,428.590 620.350,423.855 28.130,423.855" fill="#595959" />
+    <rect x="644.27" y="416.765" width="0.52" height="6.57" rx="0" stroke="none" stroke-width="0" fill="#595959" />
+    <rect x="645.3199999999999" y="416.765" width="1.05" height="6.57" rx="0" stroke="none" stroke-width="0" fill="#595959" />
+    <polygon points="646.890,416.765 1046.430,416.765 1046.430,412.160 1053.790,420.050 1046.430,427.940 1046.430,423.335 646.890,423.335" fill="#595959" />
+    <text x="0.00 7.26 22.07 36.88 50.82 60.69 67.51 79.71 94.52 109.33 124.28 131.11 143.30 157.24 170.02 183.96" y="0" font-family="Lato" font-size="27.68" font-weight="normal" fill="#000000" font-style="italic" transform="translate(228.96 451.46) rotate(0) scale(1.06 1.05)">Inner Loop Level</text>
+    <text x="0.00 18.58 32.52 43.56 53.14 67.08 81.89 88.71 100.91 115.72 130.53 145.48 152.30 164.50 178.44 191.21 205.15" y="0" font-family="Lato" font-size="27.68" font-weight="normal" fill="#000000" font-style="italic" transform="translate(746.85 451.46) rotate(0) scale(1.06 1.05)">Nested Loop Level</text>
+  </g>
+</svg>

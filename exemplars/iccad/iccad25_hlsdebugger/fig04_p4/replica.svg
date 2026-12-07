@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1104" height="619" viewBox="0 0 1104 619">
+  <g id="phase-backgrounds">
+    <rect x="0" y="0" width="1104" height="619" rx="0" fill="#ffffff" stroke="none" stroke-width="2.1" />
+    <rect x="20.7" y="229.3" width="1063" height="369.4" rx="0" fill="#f9f0cc" stroke="none" stroke-width="2.1" />
+    <rect x="951.1" y="20.8" width="132.1" height="210" rx="0" fill="#f9f0cc" stroke="none" stroke-width="2.1" />
+    <rect x="20.7" y="23.5" width="932" height="203" rx="0" fill="#ddedd6" stroke="none" stroke-width="2.1" />
+  </g>
+  <g id="inference-pipeline">
+    <g id="input_stack">
+      <rect x="41.8" y="29.4" width="92.2" height="36.7" rx="0" fill="#fdd967" stroke="#042433" stroke-width="2.1" />
+      <rect x="42" y="74.2" width="92.3" height="23.2" rx="0" fill="#fae5d4" stroke="#042433" stroke-width="2.1" />
+      <rect x="42" y="102.3" width="92.3" height="22.6" rx="0" fill="#fae5d4" stroke="#042433" stroke-width="2.1" />
+      <rect x="42" y="149.9" width="92.3" height="22.6" rx="0" fill="#fae5d4" stroke="#042433" stroke-width="2.1" />
+      <circle cx="84.4" cy="130.3" r="1.6" fill="#000000" />
+      <circle cx="84.4" cy="137.10000000000002" r="1.6" fill="#000000" />
+      <circle cx="84.4" cy="143.9" r="1.6" fill="#000000" />
+      <text id="text-input-cls" transform="translate(56.798 56.063) scale(1.140718 1)" font-family="Lato" font-size="23.405" font-weight="400" fill="#252525">[CLS]</text>
+    </g>
+    <g id="encoded_stack">
+      <rect x="367.4" y="30.2" width="92.3" height="37" rx="0" fill="#fdd967" stroke="#042433" stroke-width="2.1" />
+      <rect x="367" y="74.1" width="92.4" height="22.6" rx="0" fill="#fae5d4" stroke="#042433" stroke-width="2.1" />
+      <rect x="366.2" y="102.4" width="92.3" height="22.8" rx="0" fill="#fae5d4" stroke="#042433" stroke-width="2.1" />
+      <rect x="366.4" y="150.5" width="92.3" height="22.7" rx="0" fill="#fae5d4" stroke="#042433" stroke-width="2.1" />
+      <circle cx="410.4" cy="131.2" r="1.6" fill="#000000" />
+      <circle cx="410.4" cy="138.0" r="1.6" fill="#000000" />
+      <circle cx="410.4" cy="144.79999999999998" r="1.6" fill="#000000" />
+      <text id="text-output-cls" transform="translate(381.798 56.063) scale(1.140718 1)" font-family="Lato" font-size="23.405" font-weight="400" fill="#252525">[CLS]</text>
+    </g>
+    <g id="encoder-icon">
+      <rect x="192.2" y="69.1" width="117.9" height="90.1" rx="0" fill="#ddedd6" stroke="#d1d9e6" stroke-width="2.1" />
+      <path d="M234 83.5 L250.7 98.8 L268 83.5 M218.2 98.8 H284 V137.5 H218.2 Z M236.6 114.4 V122 M265.5 114.4 V122" fill="none" stroke="#000000" stroke-width="7.9" stroke-linecap="round" stroke-linejoin="round" />
+      <text id="text-encoder" transform="translate(188.45 56.0) scale(1.033392 1)" font-family="Inter" font-size="23.0" font-weight="700" fill="#000000">HLS Encoder</text>
+    </g>
+    <polygon points="144.7,102.7 169.6,102.7 169.6,93.75 187.1,111.4 169.6,129.05 169.6,120.10000000000001 144.7,120.10000000000001" fill="#ffffff" stroke="#042433" stroke-width="2.1" />
+    <polygon points="316.7,106.4 344.9,106.4 344.9,97.55000000000001 362.4,115.2 344.9,132.85 344.9,124.0 316.7,124.0" fill="#ffffff" stroke="#042433" stroke-width="2.1" />
+    <polygon points="473.7,39.75 502.1,39.75 502.1,31.1 519.6,48.5 502.1,65.9 502.1,57.25 473.7,57.25" fill="#ffffff" stroke="#042433" stroke-width="2.1" />
+    <polygon points="629.6,38.25 656.9,38.25 656.9,28.0 677.4,48.5 656.9,69.0 656.9,58.75 629.6,58.75" fill="#ffffff" stroke="#042433" stroke-width="2.1" />
+    <polygon points="478.8,149.45 507.1,149.45 507.1,140.6 524.6,158.2 507.1,175.79999999999998 507.1,166.95 478.8,166.95" fill="#ffffff" stroke="#042433" stroke-width="2.1" />
+    <polygon points="632.5,151.55 661.0,151.55 661.0,142.70000000000002 678.5,160.3 661.0,177.9 661.0,169.05 632.5,169.05" fill="#ffffff" stroke="#042433" stroke-width="2.1" />
+    <g id="cls-head">
+      <rect x="531.7" y="27.9" width="82" height="41.3" rx="7" fill="#f8cdcc" stroke="#612b0f" stroke-width="2.1" />
+      <text id="text-cls-head" transform="translate(549.262 57.12) scale(0.9758 1)" font-family="Liberation Serif" font-size="23.184" font-weight="400" fill="#000000">MLP</text>
+    </g>
+    <g id="token-head">
+      <rect x="531.7" y="139.8" width="82.1" height="41.8" rx="7" fill="#f8cdcc" stroke="#612b0f" stroke-width="2.1" />
+      <text id="text-token-head" transform="translate(549.262 169.12) scale(0.9758 1)" font-family="Liberation Serif" font-size="23.184" font-weight="400" fill="#000000">MLP</text>
+    </g>
+    <g id="bug-prediction">
+      <rect x="687.3" y="28.6" width="217.5" height="39.9" rx="7" fill="#fdd967" stroke="#042433" stroke-width="2.1" />
+      <text id="text-bug-prediction" transform="translate(690.505 58.066) scale(0.979738 1)" font-family="Nimbus Roman" font-size="26.288" font-weight="400" fill="#000000">Bug Type Prediction</text>
+    </g>
+    <g id="token-prediction">
+      <rect x="692.9" y="140" width="187" height="45.8" rx="7" fill="#fae5d4" stroke="#042433" stroke-width="2.1" />
+      <text id="text-token-prediction" transform="translate(697.624 172.115) scale(0.972889 1)" font-family="Nimbus Roman" font-size="26.534" font-weight="400" fill="#000000">Token Prediction</text>
+    </g>
+    <text id="text-inference" transform="translate(203.062 210.784) scale(1.050873 1)" font-family="Inter" font-size="29.214" font-weight="400" fill="#3b7d22">Inference process</text>
+  </g>
+  <g id="training-pipeline">
+    <text id="text-training" transform="translate(213.234 268.761) scale(1.033131 1)" font-family="Inter" font-size="29.348" font-weight="400" fill="#c04e15">Training process</text>
+    <g id="tokenizer">
+      <rect x="36.2" y="292.6" width="127.4" height="45" rx="7" fill="#f9f0cc" stroke="#042433" stroke-width="2.1" />
+      <text id="text-tokenizer" transform="translate(48.98 323.878) scale(1.071507 1)" font-family="Lato" font-size="23.173" font-weight="400" fill="#000000">Tokenizer</text>
+    </g>
+    <g id="word-label">
+      <rect x="443.7" y="290.4" width="131" height="44.6" rx="7" fill="#fae5d4" stroke="#042433" stroke-width="2.1" />
+      <text id="text-word-label" transform="translate(446.88 319.002) scale(0.987986 1)" font-family="Nimbus Roman" font-size="25.827" font-weight="400" fill="#000000">Word Label</text>
+    </g>
+    <g id="token-label">
+      <rect x="697.9" y="288.2" width="140.4" height="45.6" rx="7" fill="#fae5d4" stroke="#042433" stroke-width="2.1" />
+      <text id="text-token-label" transform="translate(703.2 318.1) scale(0.986 1)" font-family="Liberation Serif" font-size="25.8" font-weight="400" fill="#000000">Token Label</text>
+    </g>
+    <g id="bug-label">
+      <rect x="932.5" y="286.2" width="140.5" height="45.8" rx="7" fill="#fdd967" stroke="#042433" stroke-width="2.1" />
+      <text id="text-bug-label" transform="translate(950.505 315.0) scale(0.989439 1)" font-family="Nimbus Roman" font-size="26.0" font-weight="400" fill="#000000">Bug Label</text>
+    </g>
+    <polygon points="78.2,286.7 78.2,236.6 69.3,236.6 87.0,219.0 104.7,236.6 95.8,236.6 95.8,286.7" fill="#ffffff" stroke="#042433" stroke-width="2.1" />
+    <polygon points="78.2,388.7 78.2,360.70000000000005 69.3,360.70000000000005 87.0,343.1 104.7,360.70000000000005 95.8,360.70000000000005 95.8,388.7" fill="#ffffff" stroke="#042433" stroke-width="2.1" />
+    <polygon points="503.99999999999994,383.3 503.99999999999994,355.1 495.09999999999997,355.1 512.8,337.5 530.5,355.1 521.5999999999999,355.1 521.5999999999999,383.3" fill="#ffffff" stroke="#042433" stroke-width="2.1" />
+    <polygon points="964.4000000000001,383.3 964.4000000000001,355.1 955.5,355.1 973.2,337.5 990.9000000000001,355.1 982.0,355.1 982.0,383.3" fill="#ffffff" stroke="#042433" stroke-width="2.1" />
+    <polygon points="176.7,302.7 417.5,302.7 417.5,292.5 437.9,312.9 417.5,333.29999999999995 417.5,323.09999999999997 176.7,323.09999999999997" fill="#ffffff" stroke="#042433" stroke-width="2.1" />
+    <polygon points="583.8,301.05 665.4000000000001,301.05 665.4000000000001,289.4 688.7,312.7 665.4000000000001,336.0 665.4000000000001,324.34999999999997 583.8,324.34999999999997" fill="#ffffff" stroke="#042433" stroke-width="2.1" />
+    <g id="loss-connections">
+      <polygon points="788,188.8 805.4,206.2 796.8,206.2 796.8,266.7 805.4,266.7 788,284.3 770.2,266.7 779.2,266.7 779.2,206.2 770.2,206.2" fill="none" stroke="#042433" stroke-width="2.1" />
+      <polygon points="914.9,62.2 933.8,43.3 933.8,52.7 981.2,52.7 981.2,259.1 990.6,259.1 971.7,278.1 952.7,259.1 962.2,259.1 962.2,71.7 933.8,71.7 933.8,81.1" fill="none" stroke="#042433" stroke-width="2.1" />
+      <text id="text-token-loss" transform="translate(631.655 253.998) scale(0.967775 1)" font-family="Inter" font-size="23.176" font-weight="400" fill="#252525">Token Loss</text>
+      <text id="text-label-loss-1" transform="translate(997.435 140.115) scale(1.005447 1)" font-family="Inter" font-size="23.501" font-weight="400" fill="#252525">Label</text>
+      <text id="text-label-loss-2" transform="translate(997.891 170.998) scale(0.987035 1)" font-family="Inter" font-size="23.176" font-weight="400" fill="#252525">Loss</text>
+    </g>
+    <g id="buggy-code">
+      <polygon points="26,393.6 435.9,393.6 467.9,425.6 467.9,587.3 26,587.3" fill="#f9f0cc" stroke="#042433" stroke-width="2.1" />
+      <text id="text-code-title" transform="translate(52.823 421.922) scale(1.114679 1)" font-family="Lato" font-size="22.719" font-weight="700" fill="#000000">Buggy HLS Code</text>
+      <text id="text-code-line-1" transform="translate(53.997 483.186) scale(0.975814 1)" font-family="Nimbus Roman" font-size="26.288" font-weight="400" fill="#000000">void kStreamWriteMultiByteSize(</text>
+      <text id="text-code-args" transform="translate(411.017 482.759) scale(1.061324 1)" font-family="Liberation Serif" font-size="24.208" font-weight="700" fill="#000000">…)</text>
+      <text id="text-code-brace" transform="translate(61.148 515.713) scale(0.809947 1)" font-family="Liberation Serif" font-size="28.128" font-weight="400" fill="#000000">{</text>
+      <text id="text-code-ellipsis" transform="translate(72.023 514.0) scale(0.988506 1)" font-family="Nimbus Roman" font-size="26.0" font-weight="700" fill="#000000">…</text>
+      <text id="text-code-pragma" transform="translate(53.389 544.091) scale(0.976656 1)" font-family="Liberation Serif" font-size="26.131" font-weight="400" fill="#000000">#pragma HLS array_partition dim=2</text>
+      <text id="text-code-more" transform="translate(53.023 575.0) scale(0.988506 1)" font-family="Nimbus Roman" font-size="26.0" font-weight="700" fill="#000000">…</text>
+      <line x1="53" x2="242" y1="423.4" y2="423.4" stroke="#000000" stroke-width="0.8" />
+    </g>
+    <g id="bug-annotation">
+      <polygon points="477.6,394.1 1044.4,394.1 1077.0,426.70000000000005 1077.0,590.0 477.6,590.0" fill="#f9f0cc" stroke="#042433" stroke-width="2.1" />
+      <text id="text-annotation-title" transform="translate(502.074 422.95) scale(1.087867 1)" font-family="Lato" font-size="23.271" font-weight="700" fill="#000000">Bug Annotation</text>
+      <text id="text-snippet-title" transform="translate(504.391 454.984) scale(1.021503 1)" font-family="Nimbus Roman" font-size="24.894" font-weight="700" fill="#000000">Bug Snippet:</text>
+      <text id="text-snippet" transform="translate(504.14 485.149) scale(0.985889 1)" font-family="Liberation Serif" font-size="25.869" font-weight="400" fill="#000000">#pragma HLS array_partition dim=2</text>
+      <text id="text-info-title" transform="translate(504.267 515.795) scale(1.041465 1)" font-family="Nimbus Roman" font-size="24.606" font-weight="700" fill="#000000">Bug Information:</text>
+      <text id="text-info-1" transform="translate(503.888 547.066) scale(0.973305 1)" font-family="Nimbus Roman" font-size="26.288" font-weight="400" fill="#000000">DID:Dim incorrect dimension for the pragma '#pragma</text>
+      <text id="text-info-2" transform="translate(504.391 577.029) scale(0.982185 1)" font-family="Nimbus Roman" font-size="25.867" font-weight="400" fill="#000000">HLS array_partition'</text>
+      <line x1="502.7" x2="679.4" y1="424.4" y2="424.4" stroke="#000000" stroke-width="0.8" />
+    </g>
+  </g>
+</svg>

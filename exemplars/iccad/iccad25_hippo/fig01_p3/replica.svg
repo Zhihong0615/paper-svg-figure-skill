@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1071" height="822" viewBox="0 0 1071 822">
+  <title>The overall design flow of HIPPO</title>
+  <defs>
+    <marker id="flow-tip" orient="auto" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 5 L0 10 Q3 5 0 0Z" />
+    </marker>
+    <filter id="shadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="1.4" dy="3.5" stdDeviation="2.8" flood-color="#4F86B9" flood-opacity="0.25" />
+    </filter>
+  </defs>
+  <rect width="1071" height="822" fill="#FFFFFF" />
+  <g id="input">
+    <g fill="none" stroke="#000000" stroke-width="1.55" stroke-dasharray="14.0 4.76">
+      <path d="M30.3,171 H233.2 a9.3,9.3 0 0 1 9.3,9.3" stroke-dashoffset="0.8" />
+      <path d="M242.5,180.3 V656.7 a9.3,9.3 0 0 1 -9.3,9.3" stroke-dashoffset="13.1" />
+      <path d="M233.2,666 H30.3 a9.3,9.3 0 0 1 -9.3,-9.3" stroke-dashoffset="15.7" />
+      <path d="M21,656.7 V180.3 a9.3,9.3 0 0 1 9.3,-9.3" stroke-dashoffset="16.9" />
+    </g>
+    <text x="102.98 114.80 130.57 146.35 159.34" y="223" text-anchor="middle" font-family="Lato" font-size="26" font-weight="bold" xml:space="preserve">Input</text>
+    <g id="input-operation-programs">
+      <rect x="35.3" y="259.1" width="193.3" height="82.4" rx="9.3" fill="#DBDBDB" stroke="#000000" stroke-width="2" />
+      <text x="80.96 98.42 113.46 125.90 138.07 150.04 158.34 169.47 184.95" y="293" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Operation</text>
+      <text x="82.48 95.20 108.08 122.76 134.80 146.97 165.76 183.26" y="322" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Programs</text>
+    </g>
+    <g id="input-application-programs">
+      <rect x="35.3" y="361" width="193.3" height="81.9" rx="9.3" fill="#DBDBDB" stroke="#000000" stroke-width="2" />
+      <text x="72.71 88.94 104.39 115.49 122.24 131.83 145.09 157.06 165.36 176.49 191.97" y="395" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Application</text>
+      <text x="82.48 95.20 108.08 122.76 134.80 146.97 165.76 183.26" y="424" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Programs</text>
+    </g>
+    <g id="input-testbenches">
+      <rect x="35.3" y="462.4" width="193.3" height="82.4" rx="9.3" fill="#DBDBDB" stroke="#000000" stroke-width="2" />
+      <text x="64.19 78.67 91.73 102.41 115.06 130.10 145.14 159.08 173.02 188.06 201.12" y="511" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Testbenches</text>
+    </g>
+    <g id="input-pragma-configurations">
+      <rect x="35.3" y="564.2" width="193.3" height="82.4" rx="9.3" fill="#DBDBDB" stroke="#000000" stroke-width="2" />
+      <text x="94.07 106.79 118.96 132.92 151.59 170.38" y="599" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Pragma</text>
+      <text x="52.26 67.86 83.34 95.55 103.41 113.70 128.35 141.20 153.37 165.34 173.64 184.77 200.25 213.72" y="628" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Configurations</text>
+    </g>
+  </g>
+  <g id="design-flow">
+    <g fill="none" stroke="#000000" stroke-width="1.55" stroke-dasharray="14.0 4.76">
+      <path d="M328.7,21.6 H735.5 a9.3,9.3 0 0 1 9.3,9.3" stroke-dashoffset="16.9" />
+      <path d="M744.8,30.900000000000002 V384.2 a9.3,9.3 0 0 1 -9.3,9.3" stroke-dashoffset="7.1" />
+      <path d="M735.5,393.5 H328.7 a9.3,9.3 0 0 1 -9.3,-9.3" stroke-dashoffset="18.1" />
+      <path d="M319.4,384.2 V30.900000000000002 a9.3,9.3 0 0 1 9.3,-9.3" stroke-dashoffset="6.1" />
+    </g>
+    <text x="391.76 407.43 421.19 432.15 445.15 465.01 480.58 490.04 503.28 518.57 529.79 542.38 559.05 572.32 581.79 592.37 607.23 618.45 628.52 638.88 650.40 669.26" y="63" text-anchor="middle" font-family="Lato" font-size="26" font-weight="bold" xml:space="preserve">Customized Design Flow</text>
+    <g id="design-flow-customized-cdfg-construction">
+      <rect x="344" y="87.5" width="385.9" height="77.4" rx="9.3" fill="#9CC3E3" stroke="#000000" stroke-width="2" />
+      <text x="438.59 454.15 467.63 478.30 490.98 510.48 525.60 534.78 547.91 562.95 574.00 585.17 602.05 617.85 633.88" y="119" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Customized CDFG</text>
+      <text x="467.95 483.55 499.03 512.50 523.17 533.23 546.08 560.02 571.15 579.46 590.59 606.07" y="148" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Construction</text>
+    </g>
+    <g id="design-flow-hierarchy-preserving-power-modeling">
+      <rect x="344" y="191.9" width="385.9" height="76.8" rx="9.3" fill="#9CC3E3" stroke="#000000" stroke-width="2" />
+      <text x="379.36 391.90 402.59 415.03 427.20 439.37 450.70 464.65 479.02 490.18 502.28 515.00 527.44 540.50 553.57 566.00 577.77 587.78 598.88 613.53 623.78 634.70 650.05 668.31 686.14 698.58" y="223" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Hierarchy-Preserving Power</text>
+      <text x="492.76 513.09 528.57 543.61 554.30 561.05 572.15 586.79" y="252" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Modeling</text>
+    </g>
+    <g id="design-flow-adaptive-dataflow-coarsening">
+      <rect x="344" y="295.8" width="385.9" height="77.4" rx="9.3" fill="#9CC3E3" stroke="#000000" stroke-width="2" />
+      <text x="364.79 381.02 395.79 410.56 423.21 431.51 441.53 455.48 466.12 478.49 494.58 506.55 518.52 530.05 537.91 549.04 567.30 581.14 592.30 607.90 622.70 634.87 645.74 658.81 673.85 684.95 696.05 710.69" y="342" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Adaptive Dataflow Coarsening</text>
+    </g>
+  </g>
+  <g id="feature-graph">
+    <g fill="none" stroke="#000000" stroke-width="1.55" stroke-dasharray="14.0 4.76">
+      <path d="M782.3,21.6 H1040.6000000000001 a9.3,9.3 0 0 1 9.3,9.3" stroke-dashoffset="13.9" />
+      <path d="M1049.9,30.900000000000002 V384.2 a9.3,9.3 0 0 1 -9.3,9.3" stroke-dashoffset="5.4" />
+      <path d="M1040.6000000000001,393.5 H782.3 a9.3,9.3 0 0 1 -9.3,-9.3" stroke-dashoffset="17.0" />
+      <path d="M773,384.2 V30.900000000000002 a9.3,9.3 0 0 1 9.3,-9.3" stroke-dashoffset="2.4" />
+    </g>
+    <text x="830.22 844.37 859.03 871.38 884.37 897.49 910.11 920.84 933.53 948.12 960.61 975.76 991.54" y="63" text-anchor="middle" font-family="Lato" font-size="26" font-weight="bold" xml:space="preserve">Feature Graph</text>
+    <g id="feature-graph-hp-cdfg">
+      <rect x="791.2" y="87.5" width="241.9" height="77.4" rx="9.3" fill="#9CC3E3" stroke="#000000" stroke-width="2" />
+      <text x="867.14 883.90 895.99 908.33 925.22 941.02 957.05" y="133" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">HP-CDFG</text>
+    </g>
+    <g id="feature-graph-power-features">
+      <rect x="791.2" y="191.9" width="241.9" height="76.8" rx="9.3" fill="#9CC3E3" stroke="#000000" stroke-width="2" />
+      <text x="826.16 841.51 859.78 877.61 890.04 898.50 908.57 922.64 937.00 948.97 961.62 974.48 986.92 999.98" y="238" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Power Features</text>
+    </g>
+    <g id="feature-graph-coarsened-loop-structures">
+      <rect x="791.2" y="295.8" width="241.9" height="77.4" rx="9.3" fill="#9CC3E3" stroke="#000000" stroke-width="2" />
+      <text x="823.65 839.25 854.05 866.22 877.09 890.16 905.20 920.24 935.28 946.33 955.83 969.77 985.28 1000.76" y="327" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Coarsened Loop</text>
+      <text x="857.32 869.00 879.05 891.90 905.84 916.98 929.63 942.48 954.92 967.99" y="357" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Structures</text>
+    </g>
+  </g>
+  <g id="eda">
+    <g fill="none" stroke="#000000" stroke-width="1.55" stroke-dasharray="14.0 4.76">
+      <path d="M328.6,428.3 H531.2 a9.3,9.3 0 0 1 9.3,9.3" stroke-dashoffset="12.1" />
+      <path d="M540.5,437.6 V791.2 a9.3,9.3 0 0 1 -9.3,9.3" stroke-dashoffset="4.2" />
+      <path d="M531.2,800.5 H328.6 a9.3,9.3 0 0 1 -9.3,-9.3" stroke-dashoffset="15.6" />
+      <path d="M319.3,791.2 V437.6 a9.3,9.3 0 0 1 9.3,-9.3" stroke-dashoffset="0.3" />
+    </g>
+    <text x="351.25 367.69 385.87 398.10 404.75 415.36 430.54 446.35 457.87 466.13 474.39 485.90 504.76" y="469" text-anchor="middle" font-family="Lato" font-size="26" font-weight="bold" xml:space="preserve">EDA  Toolflow</text>
+    <g id="eda-hls">
+      <rect x="328" y="493.5" width="203.7" height="59.5" rx="9.3" fill="#B5C5E7" stroke="#000000" stroke-width="2" />
+      <text x="416.92 432.25 445.19" y="531" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">HLS</text>
+    </g>
+    <g id="eda-logic-synthesis">
+      <rect x="328" y="568.3" width="203.7" height="59.3" rx="9.3" fill="#B5C5E7" stroke="#000000" stroke-width="2" />
+      <text x="346.29 360.22 374.90 385.19 394.78 404.32 414.40 427.81 442.19 454.84 467.49 482.53 495.59 504.72 513.85" y="606" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Logic Synthesis</text>
+    </g>
+    <g id="eda-physical-design">
+      <rect x="328" y="642.6" width="203.7" height="59.6" rx="9.3" fill="#B5C5E7" stroke="#000000" stroke-width="2" />
+      <text x="346.26 361.58 375.95 388.36 397.49 407.07 420.34 430.75 437.45 449.82 466.18 479.25 488.37 498.67 513.31" y="680" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Physical Design</text>
+    </g>
+    <g id="eda-measurement">
+      <rect x="328" y="717.4" width="203.7" height="70.4" rx="9.3" fill="#B5C5E7" stroke="#000000" stroke-width="2" />
+      <text x="357.87 377.75 392.11 404.90 418.38 431.23 443.67 462.73 481.79 496.83 509.48" y="760" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Measurement</text>
+    </g>
+  </g>
+  <g id="labels">
+    <g fill="none" stroke="#000000" stroke-width="1.55" stroke-dasharray="14.0 4.76">
+      <path d="M581.9,428.3 H785.2 a9.3,9.3 0 0 1 9.3,9.3" stroke-dashoffset="11.7" />
+      <path d="M794.5,437.6 V791.2 a9.3,9.3 0 0 1 -9.3,9.3" stroke-dashoffset="4.2" />
+      <path d="M785.2,800.5 H581.9 a9.3,9.3 0 0 1 -9.3,-9.3" stroke-dashoffset="15.2" />
+      <path d="M572.6,791.2 V437.6 a9.3,9.3 0 0 1 9.3,-9.3" stroke-dashoffset="0.3" />
+    </g>
+    <text x="610.50 626.23 645.09 663.44 676.07 684.62 694.16 707.63 722.78 738.07 749.08 758.56" y="469" text-anchor="middle" font-family="Lato" font-size="26" font-weight="bold" xml:space="preserve">Power Labels</text>
+    <g id="labels-operation">
+      <rect x="586.9" y="493.5" width="192.3" height="77.4" rx="9.3" fill="#B5C5E7" stroke="#000000" stroke-width="2" />
+      <text x="632.06 649.52 664.56 677.00 689.17 701.14 709.44 720.57 736.05" y="539" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Operation</text>
+    </g>
+    <g id="labels-inner-loop">
+      <rect x="586.9" y="599.4" width="192.3" height="77.5" rx="9.3" fill="#B5C5E7" stroke="#000000" stroke-width="2" />
+      <text x="622.42 633.85 649.30 664.34 676.78 685.23 694.73 708.67 724.18 739.66" y="646" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Inner Loop</text>
+    </g>
+    <g id="labels-nested-loop">
+      <rect x="586.9" y="705.8" width="192.3" height="76.9" rx="9.3" fill="#B5C5E7" stroke="#000000" stroke-width="2" />
+      <text x="617.28 634.09 647.15 657.82 670.07 685.11 696.16 705.66 719.60 735.11 750.59" y="752" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Nested Loop</text>
+    </g>
+  </g>
+  <g id="models">
+    <g fill="none" stroke="#000000" stroke-width="1.55" stroke-dasharray="14.0 4.76">
+      <path d="M837.4,428.3 H1040.6000000000001 a9.3,9.3 0 0 1 9.3,9.3" stroke-dashoffset="12.2" />
+      <path d="M1049.9,437.6 V791.2 a9.3,9.3 0 0 1 -9.3,9.3" stroke-dashoffset="4.2" />
+      <path d="M1040.6000000000001,800.5 H837.4 a9.3,9.3 0 0 1 -9.3,-9.3" stroke-dashoffset="15.3" />
+      <path d="M828.1,791.2 V437.6 a9.3,9.3 0 0 1 9.3,-9.3" stroke-dashoffset="0.3" />
+    </g>
+    <text x="858.67 874.40 893.26 911.61 924.24 932.79 948.96 969.72 985.51 1000.80 1011.81 1021.29" y="469" text-anchor="middle" font-family="Lato" font-size="26" font-weight="bold" xml:space="preserve">Power Models</text>
+    <g id="models-analytical-model">
+      <rect x="842.9" y="493.5" width="192.3" height="77.4" rx="9.3" fill="#DEEBF6" stroke="#000000" stroke-width="2" />
+      <text x="889.31 905.54 920.31 930.74 940.76 952.34 960.64 970.24 983.49 993.91" y="525" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Analytical</text>
+      <text x="912.88 933.20 948.68 963.73 974.41" y="554" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Model</text>
+    </g>
+    <g id="models-inner-gnn-model">
+      <rect x="842.9" y="599.4" width="192.3" height="77.5" rx="9.3" fill="#DEEBF6" stroke="#000000" stroke-width="2" />
+      <text x="879.58 891.01 906.46 921.50 933.94 942.39 954.99 973.75 992.74" y="631" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Inner GNN</text>
+      <text x="912.88 933.20 948.68 963.73 974.41" y="660" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Model</text>
+    </g>
+    <g id="models-outer-gnn-model">
+      <rect x="842.9" y="705.8" width="192.3" height="76.9" rx="9.3" fill="#DEEBF6" stroke="#000000" stroke-width="2" />
+      <text x="882.38 899.84 912.49 924.73 937.17 945.62 958.22 976.99 995.97" y="737" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Outer GNN</text>
+      <text x="912.88 933.20 948.68 963.73 974.41" y="766" text-anchor="middle" font-family="Lato" font-size="26" font-weight="normal" xml:space="preserve">Model</text>
+    </g>
+  </g>
+  <g id="stage-connectors" stroke="#000000" stroke-width="1.5">
+    <line x1="536.9" y1="165" x2="536.9" y2="191.9" marker-end="url(#flow-tip)" />
+    <line x1="536.9" y1="269" x2="536.9" y2="295.8" marker-end="url(#flow-tip)" />
+    <line x1="744.8" y1="127.6" x2="773" y2="127.6" marker-end="url(#flow-tip)" />
+    <line x1="744.8" y1="215.2" x2="773" y2="215.2" marker-end="url(#flow-tip)" />
+    <line x1="744.8" y1="334" x2="773" y2="334" marker-end="url(#flow-tip)" />
+    <line x1="540.5" y1="614.5" x2="572.6" y2="614.5" marker-end="url(#flow-tip)" />
+    <line x1="779.2" y1="532.2" x2="842.9" y2="532.2" marker-end="url(#flow-tip)" />
+    <line x1="779.2" y1="638.3" x2="842.9" y2="638.3" marker-end="url(#flow-tip)" />
+    <line x1="779.2" y1="744.5" x2="842.9" y2="744.5" marker-end="url(#flow-tip)" />
+    <line x1="939" y1="571" x2="939" y2="599.4" marker-end="url(#flow-tip)" />
+    <line x1="939" y1="677" x2="939" y2="705.8" marker-end="url(#flow-tip)" />
+  </g>
+  <g id="branch-transfers" filter="url(#shadow)">
+    <polygon points="0.000,-11.750 128.196,-11.750 128.196,-23.500 151.696,0.000 128.196,23.500 128.196,11.750 0.000,11.750" transform="translate(246.3 340) rotate(-61.0188)" fill="#4F86B9" />
+    <polygon points="0.000,-11.750 116.861,-11.750 116.861,-23.500 140.361,0.000 116.861,23.500 116.861,11.750 0.000,11.750" transform="translate(243 464) rotate(61.6274)" fill="#4F86B9" />
+    <polygon points="0.000,-11.750 23.500,-11.750 23.500,-23.500 47.000,0.000 23.500,23.500 23.500,11.750 0.000,11.750" transform="translate(939 387.5) rotate(90.0000)" fill="#4F86B9" />
+  </g>
+</svg>

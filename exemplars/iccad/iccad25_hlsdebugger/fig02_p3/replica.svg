@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1963" height="355" viewBox="0 0 1963 355">
+  <g id="collection-fields">
+    <rect x="0" y="0" width="1963" height="355" fill="#ffffff" />
+    <rect x="20.4" y="20" width="1922" height="314.5" fill="#f9f0cc" />
+    <path d="M20.4 20 H1198.4 V191.5 H769.5 V334.5 H20.4 Z" fill="#ddedd6" />
+    <text x="0" y="0" font-family="Lato" font-size="32" fill="#3b7d22" transform="translate(359.0 62.7) scale(1.1046 1.006)">Unsupervised dataset collection</text>
+    <text x="0" y="0" font-family="Lato" font-size="32" fill="#c04e15" transform="translate(1232.6 308.8) scale(1.1046 1.006)">Supervised dataset collection</text>
+  </g>
+  <g id="benchmark">
+    <rect x="34.99" y="81.21" width="400.7" height="97.87" fill="#f0f0f0" rx="16.3" stroke="#585858" stroke-width="2.21" stroke-dasharray="6.63 2.21" stroke-dashoffset="-1.03" />
+    <text x="152" y="138" font-family="Liberation Serif" font-size="26.54" fill="#000000">Code in Test Benchmark</text>
+    <g id="benchmark-icon" transform="translate(57.4 87.4)">
+      <path d="M77 26 C76 4 70 3 49 3 H31 C6 3 3 6 3 32 V53 C3 76 6 79 31 79 H51 C74 79 78 77 78 53 V41" fill="none" stroke="#1c274c" stroke-width="5.8" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M27 30 Q19 38 19 41 T27 52 M45 23 L35 59 M53 30 Q61 38 61 41 T53 52" fill="none" stroke="#1c274c" stroke-width="5.8" stroke-linejoin="round" stroke-linecap="round" />
+    </g>
+  </g>
+  <g id="raw-code">
+    <rect x="35.23" y="206.99" width="400.7" height="87.24" fill="#f0f0f0" rx="15.3" stroke="#585858" stroke-width="2.21" stroke-dasharray="6.63 2.21" stroke-dashoffset="-2.63" />
+    <text x="155.8" y="269" font-family="Liberation Serif" font-size="26.54" fill="#000000">Crawled Raw Code Base</text>
+    <path id="github-mark" transform="translate(58.9 217.1) scale(.696 .707)" fill="#000000" d="M48.854 0C21.839 0 0 22 0 49.217c0 21.756 13.993 40.172 33.405 46.69 2.427.49 3.316-1.059 3.316-2.362 0-1.141-.08-5.052-.08-9.127-13.59 2.934-16.42-5.867-16.42-5.867-2.184-5.704-5.42-7.17-5.42-7.17-4.448-3.015.324-3.015.324-3.015 4.934.326 7.523 5.052 7.523 5.052 4.367 7.496 11.404 5.378 14.235 4.074.404-3.178 1.699-5.378 3.074-6.6-10.839-1.141-22.243-5.378-22.243-24.283 0-5.378 1.94-9.778 5.014-13.2-.485-1.222-2.184-6.275.486-13.038 0 0 4.125-1.304 13.426 5.052a46.97 46.97 0 0 1 12.214-1.63c4.125 0 8.33.571 12.213 1.63 9.302-6.356 13.427-5.052 13.427-5.052 2.67 6.763.97 11.816.485 13.038 3.155 3.422 5.015 7.822 5.015 13.2 0 18.905-11.404 23.06-22.324 24.283 1.78 1.548 3.316 4.481 3.316 9.126 0 6.6-.08 11.897-.08 13.526 0 1.304.89 2.853 3.316 2.364 19.412-6.52 33.405-24.935 33.405-46.691C97.707 22 75.788 0 48.854 0z" />
+  </g>
+  <g id="deduplicate">
+    <rect x="470.9" y="80.3" width="288.6" height="97.74" fill="#f8e0d1" rx="16.2" stroke="#585858" stroke-width="2.21" stroke-dasharray="6.63 2.21" stroke-dashoffset="-1.2" />
+    <text x="478.8" y="135.2" font-family="Liberation Serif" font-size="26.54" fill="#000000">Remove Similar Designs</text>
+  </g>
+  <g id="filter">
+    <rect x="468.67" y="207.9" width="292.54" height="84.56" fill="#f8e0d1" rx="14.7" stroke="#585858" stroke-width="2.21" stroke-dasharray="6.63 2.21" stroke-dashoffset="-3.5" />
+    <text x="558.1" y="261.1" font-family="Liberation Serif" font-size="26.54" fill="#000000">Filter Extractor</text>
+    <path d="M500 228.6 H540.1 Q543 228.6 543 231 V238.9 L525.1 258 V266 L515 276 V258.4 L496.8 239 V232 Q496.8 228.6 500 228.6 Z" fill="none" stroke="#000000" stroke-width="5.1" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="functional-code">
+    <rect x="791.33" y="81.23" width="400.6" height="96.94" fill="#f0f0f0" rx="16.1" stroke="#585858" stroke-width="2.21" stroke-dasharray="6.63 2.21" stroke-dashoffset="-1.2" />
+    <text x="912.1" y="134.1" font-family="Liberation Serif" font-size="26.54" fill="#000000">Functional Level Code</text>
+    <g id="functional-code-icon" transform="translate(816.6 87.7)">
+      <path d="M77 26 C76 4 70 3 49 3 H31 C6 3 3 6 3 32 V53 C3 76 6 79 31 79 H51 C74 79 78 77 78 53 V41" fill="none" stroke="#1c274c" stroke-width="5.8" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M27 30 Q19 38 19 41 T27 52 M45 23 L35 59 M53 30 Q61 38 61 41 T53 52" fill="none" stroke="#1c274c" stroke-width="5.8" stroke-linejoin="round" stroke-linecap="round" />
+    </g>
+  </g>
+  <g id="language-model">
+    <rect x="793.63" y="202.61" width="398.3" height="89.6" fill="#ddedd6" rx="15.0" stroke="#585858" stroke-width="2.21" stroke-dasharray="6.63 2.21" stroke-dashoffset="-3.29" />
+    <text x="905.5" y="259.1" font-family="Liberation Serif" font-size="26.54" fill="#000000">ChatGPT-3.5</text>
+    <g id="chatgpt-mark" transform="translate(812 211)">
+      <rect x="0" y="0" width="72" height="72" fill="#0ea982" />
+      <path d="M42.2 18.9 C37.8 10.3 25.4 12.8 25 21.8 V36.3 L35.9 42.6" fill="none" stroke="#ffffff" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 -1.5) scale(1 1.042) rotate(0 35.9 36.25)" />
+      <path d="M42.2 18.9 C37.8 10.3 25.4 12.8 25 21.8 V36.3 L35.9 42.6" fill="none" stroke="#ffffff" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 -1.5) scale(1 1.042) rotate(60 35.9 36.25)" />
+      <path d="M42.2 18.9 C37.8 10.3 25.4 12.8 25 21.8 V36.3 L35.9 42.6" fill="none" stroke="#ffffff" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 -1.5) scale(1 1.042) rotate(120 35.9 36.25)" />
+      <path d="M42.2 18.9 C37.8 10.3 25.4 12.8 25 21.8 V36.3 L35.9 42.6" fill="none" stroke="#ffffff" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 -1.5) scale(1 1.042) rotate(180 35.9 36.25)" />
+      <path d="M42.2 18.9 C37.8 10.3 25.4 12.8 25 21.8 V36.3 L35.9 42.6" fill="none" stroke="#ffffff" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 -1.5) scale(1 1.042) rotate(240 35.9 36.25)" />
+      <path d="M42.2 18.9 C37.8 10.3 25.4 12.8 25 21.8 V36.3 L35.9 42.6" fill="none" stroke="#ffffff" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 -1.5) scale(1 1.042) rotate(300 35.9 36.25)" />
+    </g>
+  </g>
+  <g id="function-analysis">
+    <rect x="1206.07" y="85.07" width="119.4" height="96.9" fill="#f8e0d1" rx="16.33" stroke="#585858" stroke-width="2.21" stroke-dasharray="6.63 2.21" stroke-dashoffset="-0.87" />
+    <circle cx="1267.4" cy="59.4" r="17.55" fill="#000000" />
+    <text x="1267.4" y="67.0" font-family="Liberation Sans" font-size="22" fill="#f9f0cc" text-anchor="middle">1</text>
+    <text x="1213.3" y="129.95" font-family="Nimbus Roman" font-size="26.66" fill="#000000" font-weight="bold">Function</text>
+    <rect x="1213.1" y="132.0" width="101.7" height="2.8" fill="#000000" />
+    <text x="1213.3" y="161.25" font-family="Nimbus Roman" font-size="26.66" fill="#000000" font-weight="bold">Analysis</text>
+    <rect x="1213.1" y="164.05" width="96" height="2.8" fill="#000000" />
+  </g>
+  <g id="bug-insertion">
+    <rect x="1346.57" y="85.07" width="171.33" height="96.9" fill="#f8e0d1" rx="16.4" stroke="#585858" stroke-width="2.21" stroke-dasharray="6.63 2.21" stroke-dashoffset="-1.04" />
+    <circle cx="1433.9" cy="59.4" r="17.55" fill="#000000" />
+    <text x="1433.9" y="67.0" font-family="Liberation Sans" font-size="22" fill="#f9f0cc" text-anchor="middle">2</text>
+    <text x="1356.1000000000001" y="129.95" font-family="Nimbus Roman" font-size="26.66" fill="#000000" font-weight="bold">Bug Insertion</text>
+    <rect x="1355.9" y="132.0" width="155.9" height="2.8" fill="#000000" />
+    <text x="1356.1000000000001" y="161.25" font-family="Nimbus Roman" font-size="26.66" fill="#000000" font-weight="bold">Procedure</text>
+    <rect x="1355.9" y="164.05" width="117.2" height="2.8" fill="#000000" />
+  </g>
+  <g id="debugging-strategy">
+    <rect x="1537.97" y="85.07" width="167.2" height="96.9" fill="#f8e0d1" rx="16.24" stroke="#585858" stroke-width="2.21" stroke-dasharray="6.63 2.21" stroke-dashoffset="-0.96" />
+    <circle cx="1626.9" cy="59.9" r="17.55" fill="#000000" />
+    <text x="1626.9" y="67.5" font-family="Liberation Sans" font-size="22" fill="#f9f0cc" text-anchor="middle">3</text>
+    <text x="1563.8" y="131.25" font-family="Nimbus Roman" font-size="26.66" fill="#000000" font-weight="bold">Debugging</text>
+    <rect x="1563.6" y="133.3" width="128.9" height="2.8" fill="#000000" />
+    <text x="1563.8" y="162.95" font-family="Nimbus Roman" font-size="26.66" fill="#000000" font-weight="bold">Strategy</text>
+    <rect x="1563.6" y="165.75" width="95.9" height="2.8" fill="#000000" />
+  </g>
+  <g id="output">
+    <rect x="1712.96" y="50.76" width="219.97" height="259.9" fill="#f0f0f0" rx="37.2" stroke="#585858" stroke-width="2.21" stroke-dasharray="6.63 2.21" stroke-dashoffset="-3.47" />
+    <text x="1730.5" y="95.2" font-family="Liberation Serif" font-size="26.54" fill="#000000">Bug Identification</text>
+    <text x="1730.5" y="158.1" font-family="Liberation Serif" font-size="26.54" fill="#000000">Correction Data</text>
+    <g id="file-icon" transform="translate(1786 190)">
+      <path d="M3 17 Q4 3 19 2.7 H40 Q45 2.7 51 8.9 L72 29 Q77 34 77 40 V47 M76.8 62 Q76 77.3 59 77.3 H25 C5 77.3 2.8 75 2.8 55 V32.5 M43.5 4 V21 Q43.5 32.2 55 32.2 H73" fill="none" stroke="#1c274c" stroke-width="5.8" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M20.8 47.6 L17.4 51.2 L21 55 M33.6 47.5 L28 62 M38.8 55 L42 58.4 L38.7 62" fill="none" stroke="#1c274c" stroke-width="5.3" stroke-linejoin="round" stroke-linecap="round" />
+    </g>
+  </g>
+  <g id="flow-connectors">
+    <path d="M436.4 130 L465.7 125.4 M455.42079003217333 132.78361987356698 L465.7 125.4 L453.6526863462979 121.52156813527372" fill="none" stroke="#000000" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M436.4 261 L465.7 261 M454.4 266.7 L465.7 261 L454.4 255.3" fill="none" stroke="#000000" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M614.9 207.3 L614.9 180.1 M620.6 191.4 L614.9 180.1 L609.1999999999999 191.4" fill="none" stroke="#000000" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M760.6 125.5 L788.3 128.6 M776.4361576172867 133.00786160378658 L788.3 128.6 L777.7040546470589 121.67858814420875" fill="none" stroke="#000000" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M991.8 179.5 L991.8 200.1 M986.0999999999999 188.79999999999998 L991.8 200.1 L997.5 188.79999999999998" fill="none" stroke="#000000" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M1326.8 133.4 L1344.2 133.4 M1335.7 138.6 L1344.2 133.4 L1335.7 128.20000000000002" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M1519 133.4 L1536.6 133.4 M1528.1 138.6 L1536.6 133.4 L1528.1 128.20000000000002" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M1265.3 186.6 L1265.3 226.6 M1260.1 217.2 L1265.3 226.6 L1270.5 217.2" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M1431.1 186.6 L1431.1 229 M1425.8999999999999 219.6 L1431.1 229 L1436.3 219.6" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M1626 186.6 L1626 229 M1620.8 219.6 L1626 229 L1631.2 219.6" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M1194.5 229.5 L1710.9 231.2 M1701.7822724890088 236.57001350420202 L1710.9 231.2 L1701.8178261305916 225.77007202572307" fill="none" stroke="#000000" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" />
+    <text x="1326.1" y="257.1" font-family="Liberation Serif" font-size="26.54" fill="#000000">Multi-Step Prompting</text>
+  </g>
+</svg>

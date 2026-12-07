@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1081" height="591" viewBox="0 0 1081 591">
+  <title>Memory access patterns: unicast and multicast</title>
+  <rect width="1081" height="591" fill="#ffffff" />
+  <g id="unicast-code">
+    <path d="M21.64 233.74999999999997 V64.58 a42.34 42.34 0 0 1 42.34 -42.34 H421.9 a42.34 42.34 0 0 1 42.34 42.34 V233.74999999999997 a42.34 42.34 0 0 1 -42.34 42.34 H63.980000000000004 a42.34 42.34 0 0 1 -42.34 -42.34 Z" fill="#ffffff" stroke="#000000" stroke-width="2.92" stroke-dasharray="11.65 8.80" />
+    <text x="1.15 17.37 25.416 39.923 48.887 61.853 75.943 98.545 112.24 119.782 141.688 158.631" transform="translate(46.6 67.96499999999999) scale(1.0027 0.9517)" font-family="Nimbus Roman" font-size="29.2" font-weight="normal" fill="#000000" xml:space="preserve"># pragma HLS</text>
+    <text x="-0.304 13.952 23.84 33.163 45.65 59.886 73.837 88.437 102.435 112.125 120.656 128.432 136.88 144.968 159.658" transform="translate(228.29999999999998 68.04499999999999) scale(0.9861 0.9479)" font-family="Nimbus Roman" font-size="29.2" font-weight="normal" fill="#4472c3" xml:space="preserve">array_partition</text>
+    <text x="0.363 8.505 23.535 37.767 51.474 69.596 89.625 102.833 115.81 123.743 131.338 144.87 150.84 160.01 173.665 186.383 195.15 210.63 220.954 238.109 252.54 260.651 274.21 288.4 297.915 305.73 319.347 333.317 341.64 355.815 373.087" transform="translate(74.8 100.55) scale(0.9676 0.9317)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#4472c3" xml:space="preserve">type=Cyclic factor=4 variable=x</text>
+    <text x="1.378 18.357 33.233 42.127 55.206 69.666 91.937 106.17 114.066 135.78 152.89" transform="translate(46.6 165.92000000000002) scale(0.9939 0.9204)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#000000" xml:space="preserve">#pragma HLS</text>
+    <text x="0.138 15.192 30.37 39.77 54.214 61.574 69.63 76.414 85.342 98.318 111.368 119.712 134.88 145.541 162.16" transform="translate(221.5 165.985) scale(0.9856 0.9274)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#ff0000" xml:space="preserve">unroll factor=2</text>
+    <text x="-0.388 7.959 22.744" transform="translate(46.6 199.04000000000002) scale(1.0179 0.9537)" font-family="Nimbus Roman" font-size="29.2" font-weight="normal" fill="#548234" xml:space="preserve">for</text>
+    <text x="0.289 9.11 17.17 24.16 40.82 48.201 62.274 70.67 76.53 86.0 91.749 109.64 116.573 138.053 145.95 152.6 160.74 178.851 195.233 205.216" transform="translate(86.0 199.29000000000002) scale(1.0123 0.9434)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#000000" xml:space="preserve">(i = 0; i &lt; N; i++){</text>
+    <text x="-0.133 12.673" transform="translate(71 231.12) scale(1.0399 1.0497)" font-family="Lato" font-size="24" font-weight="bold" fill="#000000" xml:space="preserve">x[</text>
+    <text x="0.139" transform="translate(98.3 230.875) scale(1.0701 1.0234)" font-family="Lato" font-size="24" font-weight="bold" fill="#ff0000" xml:space="preserve">i</text>
+    <text x="0.268 7.63 12.519 26.407 31.662 37.172 42.958" transform="translate(111.3 231.46) scale(1.0955 1.0389)" font-family="Lato" font-size="24" font-weight="bold" fill="#000000" xml:space="preserve">] = ...</text>
+    <text x="0.973" transform="translate(170 232.64000000000001) scale(0.943 0.9966)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#000000" xml:space="preserve">}</text>
+  </g>
+  <g id="multicast-code">
+    <path d="M609.38 270.86999999999995 V72.08 a49.8 49.8 0 0 1 49.8 -49.8 H1009.01 a49.8 49.8 0 0 1 49.8 49.8 V270.86999999999995 a49.8 49.8 0 0 1 -49.8 49.8 H659.18 a49.8 49.8 0 0 1 -49.8 -49.8 Z" fill="#ffffff" stroke="#000000" stroke-width="2.92" stroke-dasharray="11.65 8.80" />
+    <text x="1.15 17.37 25.416 39.923 48.887 61.853 75.943 98.545 112.24 119.782 141.688 158.631" transform="translate(639.4 64.865) scale(1.0027 0.9517)" font-family="Nimbus Roman" font-size="29.2" font-weight="normal" fill="#000000" xml:space="preserve"># pragma HLS</text>
+    <text x="-0.304 13.952 23.84 33.163 45.65 59.886 73.837 88.437 102.435 112.125 120.656 128.432 136.88 144.968 159.658" transform="translate(821.0999999999999 64.945) scale(0.9861 0.9479)" font-family="Nimbus Roman" font-size="29.2" font-weight="normal" fill="#4472c3" xml:space="preserve">array_partition</text>
+    <text x="0.363 8.505 23.535 37.767 51.474 69.596 89.625 102.833 115.81 123.743 131.338 144.87 150.84 160.01 173.665 186.383 195.15 210.63 220.954 238.109 252.54 260.651 274.21 288.4 297.915 305.73 319.347 333.317 341.64 355.815 373.087" transform="translate(667.6 97.45) scale(0.9676 0.9317)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#4472c3" xml:space="preserve">type=Cyclic factor=4 variable=x</text>
+    <text x="1.378 18.357 33.233 42.127 55.206 69.666 91.937 106.17 114.066 135.78 152.89" transform="translate(639.4 162.62) scale(0.9939 0.9204)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#000000" xml:space="preserve">#pragma HLS</text>
+    <text x="-0.004 15.097 30.306 39.497 53.707 61.174 69.27 75.727 84.49 97.95 110.4 119.007 133.966 144.416 161.157" transform="translate(814.3 163.09) scale(0.9937 0.9414)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#ff0000" xml:space="preserve">unroll factor=1</text>
+    <text x="-0.388 7.959 22.744" transform="translate(639.4 195.74) scale(1.0179 0.9537)" font-family="Nimbus Roman" font-size="29.2" font-weight="normal" fill="#548234" xml:space="preserve">for</text>
+    <text x="0.289 9.11 17.17 24.16 40.82 48.201 62.274 70.67 76.53 86.0 91.749 109.64 116.573 138.053 145.95 152.6 160.74 178.851 195.233 205.216" transform="translate(678.8 195.99) scale(1.0123 0.9434)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#000000" xml:space="preserve">(i = 0; i &lt; N; i++){</text>
+    <text x="1.378 18.357 33.233 42.127 55.206 69.666 91.937 106.17 114.066 135.78 152.89" transform="translate(668 227.92000000000002) scale(0.9939 0.9204)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#000000" xml:space="preserve">#pragma HLS</text>
+    <text x="0.138 15.192 30.37 39.77 54.214 61.574 69.63 76.414 85.342 98.318 111.368 119.712 134.88 145.541 162.16" transform="translate(842.9 227.985) scale(0.9856 0.9274)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#ff0000" xml:space="preserve">unroll factor=2</text>
+    <text x="-0.388 7.959 22.744" transform="translate(668 261.04) scale(1.0179 0.9537)" font-family="Nimbus Roman" font-size="29.2" font-weight="normal" fill="#548234" xml:space="preserve">for</text>
+    <text x="-0.251 8.259 16.17 23.27 39.62 47.411 60.619 69.22 74.539 84.42 90.04 107.87 114.392 135.982 143.87 149.649 157.79 175.96 192.332 201.872" transform="translate(707.4 261.28000000000003) scale(1.0184 0.9542)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#000000" xml:space="preserve">(j = 0; j &lt; N; j++){</text>
+    <text x="-0.133 12.673" transform="translate(724.2 293.22) scale(1.0399 1.0497)" font-family="Lato" font-size="24" font-weight="bold" fill="#000000" xml:space="preserve">x[</text>
+    <text x="0.139" transform="translate(751.5 292.975) scale(1.0701 1.0234)" font-family="Lato" font-size="24" font-weight="bold" fill="#ff0000" xml:space="preserve">i</text>
+    <text x="0.268 7.63 12.519 26.407 31.662 37.172 42.958" transform="translate(764.5 293.56) scale(1.0955 1.0389)" font-family="Lato" font-size="24" font-weight="bold" fill="#000000" xml:space="preserve">] = ...</text>
+    <text x="1.895 16.681 17.815" transform="translate(829.2 294.58000000000004) scale(0.8165 0.9935)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#000000" xml:space="preserve">} }</text>
+  </g>
+  <g id="array-partition-process">
+    <g transform="scale(1)">
+      <path d="M456.6 112.8 C486 112.8 511.5 140.5 526.8 182 L520.8 182 C504 150 481 132 456.6 132 Z" fill="#aeaeae" stroke="#a5a5a5" stroke-width="1.8" />
+      <path d="M522.5 286 C511 311 494 329 475.5 338 L475.5 328.6 L456.6 350.7 L475.5 366.3 L475.5 356.3 C500 347.1 517.5 322.2 528.1 286 Z" fill="#d8d8d8" stroke="#a5a5a5" stroke-width="1.8" />
+    </g>
+    <g transform="translate(1092.6 0) scale(-1 1)">
+      <path d="M456.6 112.8 C486 112.8 511.5 140.5 526.8 182 L520.8 182 C504 150 481 132 456.6 132 Z" fill="#aeaeae" stroke="#a5a5a5" stroke-width="1.8" />
+      <path d="M522.5 286 C511 311 494 329 475.5 338 L475.5 328.6 L456.6 350.7 L475.5 366.3 L475.5 356.3 C500 347.1 517.5 322.2 528.1 286 Z" fill="#d8d8d8" stroke="#a5a5a5" stroke-width="1.8" />
+    </g>
+    <rect x="487.9" y="178.1" width="112.8" height="110.2" rx="18" fill="#c4dfb3" stroke="#548234" stroke-width="1.9" />
+    <text x="-0.32 19.592 31.442 43.26 58.16" transform="translate(510.8 209.03) scale(0.9279 1.0038)" font-family="Lato" font-size="28.6" font-weight="normal" fill="#000000" xml:space="preserve">Array</text>
+    <text x="-0.354 16.315 31.135 42.25 53.15 60.35 71.25 78.73 95.785" transform="translate(490.3 238.92) scale(0.9668 0.9902)" font-family="Lato" font-size="28.6" font-weight="normal" fill="#000000" xml:space="preserve">Partition</text>
+    <text x="0.076 17.207 28.296 45.23 58.504 75.08 87.65" transform="translate(496.5 268.95000000000005) scale(0.9545 0.9995)" font-family="Lato" font-size="28.6" font-weight="normal" fill="#000000" xml:space="preserve">Process</text>
+  </g>
+  <g id="unicast-graph">
+    <line x1="97.4" y1="396.96" x2="143.73156339504848" y2="439.89334762397783" stroke="#000000" stroke-width="4.0" />
+    <polygon points="151.8,447.37 139.12380383611412,443.3945691032689 146.87233448035528,435.03273480359184" />
+    <line x1="206.2" y1="396.96" x2="304.5274029567585" y2="442.72809217959554" stroke="#000000" stroke-width="4.0" />
+    <polygon points="314.5,447.37 301.21545099134516,447.47371902742026 306.02615545976437,437.1384820916973" />
+    <line x1="287.6" y1="396.96" x2="189.17423496540627" y2="442.73161268813533" stroke="#000000" stroke-width="4.0" />
+    <polygon points="179.2,447.37 187.6774556279315,437.14147390498255 192.48451156931853,447.4784083236763" />
+    <line x1="396.3" y1="396.96" x2="349.9684366049515" y2="439.89334762397783" stroke="#000000" stroke-width="4.0" />
+    <polygon points="341.9,447.37 346.82766551964465,435.03273480359184 354.57619616388587,443.3945691032689" />
+    <g id="unicast-port-0">
+      <circle cx="83.7" cy="383.26" r="19.23" fill="#4472c3" stroke="#162b50" stroke-width="2.42" />
+      <text x="0.336 15.233 24.177 46.305" transform="translate(56.2 353.88) scale(0.9649 0.9298)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#4472c3" xml:space="preserve">x[m]</text>
+    </g>
+    <g id="unicast-port-1">
+      <circle cx="192.5" cy="383.26" r="19.23" fill="#4472c3" stroke="#162b50" stroke-width="2.42" />
+      <text x="0.169 14.906 24.11 48.098 65.172 78.481" transform="translate(148.9 353.98) scale(0.9764 0.9261)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#4472c3" xml:space="preserve">x[m+1]</text>
+    </g>
+    <g id="unicast-port-2">
+      <circle cx="301.3" cy="383.26" r="19.23" fill="#4472c3" stroke="#162b50" stroke-width="2.42" />
+      <text x="0.425 15.209 24.068 48.714 65.386 78.875" transform="translate(257.7 353.98) scale(0.9695 0.9261)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#4472c3" xml:space="preserve">x[m+2]</text>
+    </g>
+    <g id="unicast-port-3">
+      <circle cx="410.0" cy="383.26" r="19.23" fill="#4472c3" stroke="#162b50" stroke-width="2.42" />
+      <text x="0.18 15.01 24.402 48.542 65.446 79.25" transform="translate(366.4 353.955) scale(0.9688 0.9298)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#4472c3" xml:space="preserve">x[m+3]</text>
+    </g>
+    <g id="unicast-load-0">
+      <circle cx="165.5" cy="461.07" r="19.21" fill="#f29191" stroke="#ff3b3b" stroke-width="2.42" />
+      <text x="0.0 15.17 23.66 37.023" transform="translate(141.9 503.88) scale(0.9885 0.9298)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#ff0000" xml:space="preserve">x[n]</text>
+    </g>
+    <g id="unicast-load-1">
+      <circle cx="328.2" cy="461.07" r="19.21" fill="#f29191" stroke="#ff3b3b" stroke-width="2.42" />
+      <text x="0.06 15.044 24.46 40.65 57.866 71.618" transform="translate(288.7 504.01) scale(0.9589 0.9349)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#ff0000" xml:space="preserve">x[n+1]</text>
+    </g>
+    <text x="0.58 20.882 32.61 49.67 55.621 67.908 80.531 88.151 95.68 100.93 116.728 129.079 141.092" transform="translate(176 314.2) scale(1.019 1.0572)" font-family="Lato" font-size="20.6" font-weight="bold" fill="#4472c3" xml:space="preserve">Mem Port Node</text>
+    <text x="0.01 9.41 21.55 32.47 44.52 50.179 62.02 73.78 86.03" transform="translate(198.8 477.08000000000004) scale(1.0409 1.0578)" font-family="Lato" font-size="20.6" font-weight="bold" fill="#ff0000" xml:space="preserve">Load node</text>
+    <text x="1.33 12.331 31.671 41.09 51.12 71.51 92.131 101.23 116.971 135.141 149.629" transform="translate(155.6 564.1099999999999) scale(1.0273 1.0173)" font-family="Lato" font-size="35.5" font-weight="800" fill="#000000" xml:space="preserve">(a) unicast</text>
+  </g>
+  <g id="multicast-graph">
+    <line x1="685.7" y1="396.96" x2="731.8453082068191" y2="439.8785421901431" stroke="#000000" stroke-width="2.9" />
+    <polygon points="739.9,447.37 727.2311262696041,443.3712954093498 734.9950007270922,435.02370573278057" />
+    <line x1="685.7" y1="396.96" x2="891.6860715399764" y2="444.8776643577767" stroke="#000000" stroke-width="2.9" />
+    <polygon points="902.4,447.37 889.4205950290041,450.20285131958684 892.0035610582172,439.0993254610169" />
+    <line x1="767.0" y1="396.96" x2="756.7457473507122" y2="431.3193988024645" stroke="#000000" stroke-width="2.9" />
+    <polygon points="753.6,441.86 751.5697764893267,428.7310932482286 762.4936722758636,431.9912314116939" />
+    <line x1="794.4000000000001" y1="396.96" x2="892.4323391670155" y2="442.7175020130486" stroke="#000000" stroke-width="2.9" />
+    <polygon points="902.4,447.37 889.1153483162329,447.45960826405405 893.9370280481644,437.1294870371429" />
+    <line x1="875.8" y1="396.96" x2="777.2758691648106" y2="442.7351284368839" stroke="#000000" stroke-width="2.9" />
+    <polygon points="767.3000000000001,447.37 775.7810601879969,437.14446245483515 780.5844725352263,447.48309049836604" />
+    <line x1="903.2" y1="396.96" x2="913.0625213851873" y2="431.2876907127839" stroke="#000000" stroke-width="2.9" />
+    <polygon points="916.1,441.86 907.3080085168287,431.90053787798536 918.2647654144891,428.7526054953613" />
+    <line x1="984.5" y1="396.96" x2="778.0151933808739" y2="444.8831082029012" stroke="#000000" stroke-width="2.9" />
+    <polygon points="767.3000000000001,447.37 777.7006397570023,439.1046087421667 780.2779639830864,450.2094455187087" />
+    <line x1="984.5" y1="396.96" x2="937.8889015056291" y2="439.91549314627497" stroke="#000000" stroke-width="2.9" />
+    <polygon points="929.8000000000001,447.37 934.7614662728469,435.04628901574677 942.4870461030711,443.4293323943077" />
+    <g id="multicast-port-0">
+      <circle cx="672.0" cy="383.26" r="19.23" fill="#4472c3" stroke="#162b50" stroke-width="2.42" />
+      <text x="0.336 15.233 24.177 46.305" transform="translate(644.5 353.88) scale(0.9649 0.9298)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#4472c3" xml:space="preserve">x[m]</text>
+    </g>
+    <g id="multicast-port-1">
+      <circle cx="780.7" cy="383.26" r="19.23" fill="#4472c3" stroke="#162b50" stroke-width="2.42" />
+      <text x="0.169 14.906 24.11 48.098 65.172 78.481" transform="translate(737.1 353.98) scale(0.9764 0.9261)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#4472c3" xml:space="preserve">x[m+1]</text>
+    </g>
+    <g id="multicast-port-2">
+      <circle cx="889.5" cy="383.26" r="19.23" fill="#4472c3" stroke="#162b50" stroke-width="2.42" />
+      <text x="0.425 15.209 24.068 48.714 65.386 78.875" transform="translate(845.9 353.98) scale(0.9695 0.9261)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#4472c3" xml:space="preserve">x[m+2]</text>
+    </g>
+    <g id="multicast-port-3">
+      <circle cx="998.2" cy="383.26" r="19.23" fill="#4472c3" stroke="#162b50" stroke-width="2.42" />
+      <text x="0.18 15.01 24.402 48.542 65.446 79.25" transform="translate(954.6 353.955) scale(0.9688 0.9298)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#4472c3" xml:space="preserve">x[m+3]</text>
+    </g>
+    <g id="multicast-load-0">
+      <circle cx="753.6" cy="461.07" r="19.21" fill="#f29191" stroke="#ff3b3b" stroke-width="2.42" />
+      <text x="0.0 15.17 23.66 37.023" transform="translate(730.0 503.88) scale(0.9885 0.9298)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#ff0000" xml:space="preserve">x[n]</text>
+    </g>
+    <g id="multicast-load-1">
+      <circle cx="916.1" cy="461.07" r="19.21" fill="#f29191" stroke="#ff3b3b" stroke-width="2.42" />
+      <text x="0.0 15.17 23.66 37.023" transform="translate(892.5 503.88) scale(0.9885 0.9298)" font-family="Liberation Serif" font-size="29.2" font-weight="normal" fill="#ff0000" xml:space="preserve">x[n]</text>
+    </g>
+    <text x="0.85 11.29 32.69 42.36 52.9 83.0 103.56 112.21 125.79 134.85 150.46 168.39 183.47" transform="translate(759.0 563.92) scale(1.0314 0.9939)" font-family="Lato" font-size="35.5" font-weight="800" fill="#000000" xml:space="preserve">(b) multicast</text>
+  </g>
+  <g id="index-sequences">
+    <path d="M471.62 406.40000000000003 V384.59999999999997 a5.4 5.4 0 0 1 5.4 -5.4 H614.72 a5.4 5.4 0 0 1 5.4 5.4 V406.40000000000003 a5.4 5.4 0 0 1 -5.4 5.4 H477.02 a5.4 5.4 0 0 1 -5.4 -5.4 Z" fill="#ffffff" stroke="#3f3f3f" stroke-width="3.95" stroke-dasharray="11.7 3.86" />
+    <text x="0.251 16.437 21.86 33.002 37.768 48.852 54.066 58.997 69.865 75.13 80.664 91.564 96.193 102.118 106.963 111.808" transform="translate(482.79999999999995 404.98999999999995) scale(1.0828 1.0574)" font-family="Liberation Sans" font-size="20.0" font-weight="normal" fill="#000000" xml:space="preserve">m = 0, 4, 8, ...</text>
+    <path d="M380.72 485.6 V463.79999999999995 a5.4 5.4 0 0 1 5.4 -5.4 H523.82 a5.4 5.4 0 0 1 5.4 5.4 V485.6 a5.4 5.4 0 0 1 -5.4 5.4 H386.12 a5.4 5.4 0 0 1 -5.4 -5.4 Z" fill="#ffffff" stroke="#3f3f3f" stroke-width="3.95" stroke-dasharray="11.7 3.86" />
+    <text x="1.251 12.15 17.91 29.54 34.81 46.53 51.66 56.599 69.03 73.77 79.44 91.16 97.069 101.21 108.189 113.241 118.3" transform="translate(391.9 483.15999999999997) scale(1.0224 1.0557)" font-family="Lato" font-size="20.0" font-weight="normal" fill="#000000" xml:space="preserve">n = 0, 2, 4 , ...</text>
+    <path d="M565.62 485.6 V463.79999999999995 a5.4 5.4 0 0 1 5.4 -5.4 H708.72 a5.4 5.4 0 0 1 5.4 5.4 V485.6 a5.4 5.4 0 0 1 -5.4 5.4 H571.02 a5.4 5.4 0 0 1 -5.4 -5.4 Z" fill="#ffffff" stroke="#3f3f3f" stroke-width="3.95" stroke-dasharray="11.7 3.86" />
+    <text x="1.08 12.02 17.32 29.04 34.05 46.05 50.69 55.9 68.3 72.35 78.1 89.37 95.72 99.21 106.88 111.8 116.832" transform="translate(576.8 482.95) scale(1.0334 1.0399)" font-family="Lato" font-size="20.0" font-weight="normal" fill="#000000" xml:space="preserve">n = 0, 1, 2 , ...</text>
+  </g>
+</svg>

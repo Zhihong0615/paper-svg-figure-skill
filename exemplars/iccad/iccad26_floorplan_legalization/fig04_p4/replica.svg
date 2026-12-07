@@ -1,0 +1,261 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1162" height="988" viewBox="0 0 1162 988">
+  <title>TBMF construction for a six-block floorplan</title>
+  <defs>
+    <marker id="arrow-horizontal" viewBox="-1 -5 10 10" refX="7" refY="0" markerWidth="10" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 1 -3 L 7 0 L 1 3 Z" fill="#d62728" stroke="#d62728" stroke-width="1.805" stroke-linejoin="round" />
+    </marker>
+    <marker id="arrow-vertical" viewBox="-1 -5 10 10" refX="7" refY="0" markerWidth="10" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 1 -3 L 7 0 L 1 3 Z" fill="#1f77b4" stroke="#1f77b4" stroke-width="1.805" stroke-linejoin="round" />
+    </marker>
+    <clipPath id="column-clip">
+      <rect x="1080" y="0" width="62" height="968" />
+    </clipPath>
+  </defs>
+  <rect width="1162" height="988" fill="#ffffff" />
+  <g id="tree-plus">
+    <g id="branches-plus" stroke="#000000" stroke-width="1.505">
+      <line x1="267.31" y1="63.16" x2="142.74" y2="134.13400000000001" />
+      <line x1="267.31" y1="63.16" x2="391.88" y2="134.13400000000001" />
+      <line x1="142.74" y1="134.13400000000001" x2="77.96" y2="205.108" />
+      <line x1="142.74" y1="134.13400000000001" x2="207.52" y2="205.108" stroke-dasharray="5.567 2.407" />
+      <line x1="391.88" y1="134.13400000000001" x2="327.11" y2="205.108" />
+      <line x1="391.88" y1="134.13400000000001" x2="456.66" y2="205.108" stroke-dasharray="5.567 2.407" />
+      <line x1="77.96" y1="205.108" x2="48.06" y2="276.082" stroke-dasharray="5.567 2.407" />
+      <line x1="77.96" y1="205.108" x2="137.76" y2="276.082" stroke-dasharray="5.567 2.407" />
+      <line x1="327.11" y1="205.108" x2="267.31" y2="276.082" stroke-dasharray="5.567 2.407" />
+      <line x1="327.11" y1="205.108" x2="386.9" y2="276.082" />
+      <line x1="386.9" y1="276.082" x2="327.11" y2="347.05600000000004" stroke-dasharray="5.567 2.407" />
+      <line x1="386.9" y1="276.082" x2="446.7" y2="347.05600000000004" stroke-dasharray="5.567 2.407" />
+    </g>
+    <g id="vertices-plus">
+      <g id="plus-C">
+        <circle r="26.362" transform="translate(267.31 63.16) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#000000" stroke-width="2.257" />
+        <text x="267.31" y="69.8" font-size="24.07" fill="#000000" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">C</text>
+      </g>
+      <g id="plus-B">
+        <circle r="26.362" transform="translate(142.74 134.13400000000001) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#000000" stroke-width="2.257" />
+        <text x="142.74" y="140.774" font-size="24.07" fill="#000000" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">B</text>
+      </g>
+      <g id="plus-F">
+        <circle r="26.362" transform="translate(391.88 134.13400000000001) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#000000" stroke-width="2.257" />
+        <text x="391.88" y="140.774" font-size="24.07" fill="#000000" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">F</text>
+      </g>
+      <g id="plus-A">
+        <circle r="26.362" transform="translate(77.96 205.108) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#000000" stroke-width="2.257" />
+        <text x="77.96" y="211.748" font-size="24.07" fill="#000000" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">A</text>
+      </g>
+      <g id="plus-2">
+        <circle r="26.362" transform="translate(207.52 205.108) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#d62728" stroke-width="1.505" stroke-dasharray="5.567 2.407" />
+        <text x="207.52" y="210.928" font-size="21.063" fill="#d62728" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">2</text>
+      </g>
+      <g id="plus-D">
+        <circle r="26.362" transform="translate(327.11 205.108) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#000000" stroke-width="2.257" />
+        <text x="327.11" y="211.748" font-size="24.07" fill="#000000" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">D</text>
+      </g>
+      <g id="plus-e">
+        <circle r="26.362" transform="translate(456.66 205.108) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#d62728" stroke-width="1.505" stroke-dasharray="5.567 2.407" />
+        <text x="456.66" y="210.928" font-size="21.063" fill="#d62728" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">e</text>
+      </g>
+      <g id="plus-n">
+        <circle r="26.362" transform="translate(48.06 276.082) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#1f77b4" stroke-width="1.505" stroke-dasharray="5.567 2.407" />
+        <text x="48.06" y="281.902" font-size="21.063" fill="#1f77b4" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">n</text>
+      </g>
+      <g id="plus-1">
+        <circle r="26.362" transform="translate(137.76 276.082) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#d62728" stroke-width="1.505" stroke-dasharray="5.567 2.407" />
+        <text x="137.76" y="281.902" font-size="21.063" fill="#d62728" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">1</text>
+      </g>
+      <g id="plus-3">
+        <circle r="26.362" transform="translate(267.31 276.082) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#1f77b4" stroke-width="1.505" stroke-dasharray="5.567 2.407" />
+        <text x="267.31" y="281.902" font-size="21.063" fill="#1f77b4" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">3</text>
+      </g>
+      <g id="plus-E">
+        <circle r="26.362" transform="translate(386.9 276.082) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#000000" stroke-width="2.257" />
+        <text x="386.9" y="282.722" font-size="24.07" fill="#000000" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">E</text>
+      </g>
+      <g id="plus-4">
+        <circle r="26.362" transform="translate(327.11 347.05600000000004) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#1f77b4" stroke-width="1.505" stroke-dasharray="5.567 2.407" />
+        <text x="327.11" y="352.87600000000003" font-size="21.063" fill="#1f77b4" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">4</text>
+      </g>
+      <g id="plus-5">
+        <circle r="26.362" transform="translate(446.7 347.05600000000004) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#d62728" stroke-width="1.505" stroke-dasharray="5.567 2.407" />
+        <text x="446.7" y="352.87600000000003" font-size="21.063" fill="#d62728" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">5</text>
+      </g>
+    </g>
+    <text x="241.71" y="502.5" font-size="27.08" fill="#000000" font-family="DejaVu Sans" font-weight="normal" text-anchor="start" font-style="italic">τ</text>
+    <text x="259.26" y="492.13" font-size="18.96" fill="#000000" font-family="DejaVu Sans" font-weight="normal" text-anchor="start">+</text>
+    <text x="278.51" y="492.13" font-size="18.96" fill="#000000" font-family="DejaVu Sans" font-weight="normal" text-anchor="start">*</text>
+  </g>
+  <g id="tree-minus">
+    <g id="branches-minus" stroke="#000000" stroke-width="1.505">
+      <line x1="808.93" y1="63.16" x2="684.36" y2="134.13400000000001" />
+      <line x1="808.93" y1="63.16" x2="933.5" y2="134.13400000000001" />
+      <line x1="684.36" y1="134.13400000000001" x2="609.62" y2="205.108" stroke-dasharray="5.567 2.407" />
+      <line x1="684.36" y1="134.13400000000001" x2="759.1" y2="205.108" />
+      <line x1="933.5" y1="134.13400000000001" x2="868.73" y2="205.108" stroke-dasharray="5.567 2.407" />
+      <line x1="933.5" y1="134.13400000000001" x2="998.28" y2="205.108" stroke-dasharray="5.567 2.407" />
+      <line x1="759.1" y1="205.108" x2="699.31" y2="276.082" />
+      <line x1="759.1" y1="205.108" x2="818.9" y2="276.082" stroke-dasharray="5.567 2.407" />
+      <line x1="699.31" y1="276.082" x2="639.51" y2="347.05600000000004" stroke-dasharray="5.567 2.407" />
+      <line x1="699.31" y1="276.082" x2="759.1" y2="347.05600000000004" />
+      <line x1="759.1" y1="347.05600000000004" x2="699.31" y2="418.03" stroke-dasharray="5.567 2.407" />
+      <line x1="759.1" y1="347.05600000000004" x2="818.9" y2="418.03" stroke-dasharray="5.567 2.407" />
+    </g>
+    <g id="vertices-minus">
+      <g id="minus-E">
+        <circle r="26.362" transform="translate(808.93 63.16) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#000000" stroke-width="2.257" />
+        <text x="808.93" y="69.8" font-size="24.07" fill="#000000" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">E</text>
+      </g>
+      <g id="minus-A">
+        <circle r="26.362" transform="translate(684.36 134.13400000000001) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#000000" stroke-width="2.257" />
+        <text x="684.36" y="140.774" font-size="24.07" fill="#000000" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">A</text>
+      </g>
+      <g id="minus-F">
+        <circle r="26.362" transform="translate(933.5 134.13400000000001) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#000000" stroke-width="2.257" />
+        <text x="933.5" y="140.774" font-size="24.07" fill="#000000" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">F</text>
+      </g>
+      <g id="minus-w">
+        <circle r="26.362" transform="translate(609.62 205.108) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#d62728" stroke-width="1.505" stroke-dasharray="5.567 2.407" />
+        <text x="609.62" y="210.928" font-size="21.063" fill="#d62728" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">w</text>
+      </g>
+      <g id="minus-D">
+        <circle r="26.362" transform="translate(759.1 205.108) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#000000" stroke-width="2.257" />
+        <text x="759.1" y="211.748" font-size="24.07" fill="#000000" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">D</text>
+      </g>
+      <g id="minus-5">
+        <circle r="26.362" transform="translate(868.73 205.108) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#d62728" stroke-width="1.505" stroke-dasharray="5.567 2.407" />
+        <text x="868.73" y="210.928" font-size="21.063" fill="#d62728" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">5</text>
+      </g>
+      <g id="minus-s">
+        <circle r="26.362" transform="translate(998.28 205.108) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#1f77b4" stroke-width="1.505" stroke-dasharray="5.567 2.407" />
+        <text x="998.28" y="210.928" font-size="21.063" fill="#1f77b4" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">s</text>
+      </g>
+      <g id="minus-B">
+        <circle r="26.362" transform="translate(699.31 276.082) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#000000" stroke-width="2.257" />
+        <text x="699.31" y="282.722" font-size="24.07" fill="#000000" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">B</text>
+      </g>
+      <g id="minus-4">
+        <circle r="26.362" transform="translate(818.9 276.082) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#1f77b4" stroke-width="1.505" stroke-dasharray="5.567 2.407" />
+        <text x="818.9" y="281.902" font-size="21.063" fill="#1f77b4" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">4</text>
+      </g>
+      <g id="minus-1">
+        <circle r="26.362" transform="translate(639.51 347.05600000000004) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#d62728" stroke-width="1.505" stroke-dasharray="5.567 2.407" />
+        <text x="639.51" y="352.87600000000003" font-size="21.063" fill="#d62728" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">1</text>
+      </g>
+      <g id="minus-C">
+        <circle r="26.362" transform="translate(759.1 347.05600000000004) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#000000" stroke-width="2.257" />
+        <text x="759.1" y="353.696" font-size="24.07" fill="#000000" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">C</text>
+      </g>
+      <g id="minus-2">
+        <circle r="26.362" transform="translate(699.31 418.03) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#d62728" stroke-width="1.505" stroke-dasharray="5.567 2.407" />
+        <text x="699.31" y="423.84999999999997" font-size="21.063" fill="#d62728" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">2</text>
+      </g>
+      <g id="minus-3">
+        <circle r="26.362" transform="translate(818.9 418.03) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#1f77b4" stroke-width="1.505" stroke-dasharray="5.567 2.407" />
+        <text x="818.9" y="423.84999999999997" font-size="21.063" fill="#1f77b4" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">3</text>
+      </g>
+    </g>
+    <text x="783.3299999999999" y="502.5" font-size="27.08" fill="#000000" font-family="DejaVu Sans" font-weight="normal" text-anchor="start" font-style="italic">τ</text>
+    <text x="800.88" y="492.13" font-size="18.96" fill="#000000" font-family="DejaVu Sans" font-weight="normal" text-anchor="start">−</text>
+    <text x="820.13" y="492.13" font-size="18.96" fill="#000000" font-family="DejaVu Sans" font-weight="normal" text-anchor="start">*</text>
+  </g>
+  <g id="floorplan" transform="translate(374.05 569.83) scale(1.0) translate(-374.05 -569.83)">
+    <g id="block-A">
+      <rect x="374.05" y="569.83" width="82.035" height="218.76" fill="#f4f5f4" stroke="#000000" stroke-width="2.257" />
+      <text x="415.0675" y="686.6700000000001" font-size="27.08" fill="#989998" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">A</text>
+    </g>
+    <g id="block-B">
+      <rect x="456.08500000000004" y="569.83" width="82.035" height="109.38" fill="#f4f5f4" stroke="#000000" stroke-width="2.257" />
+      <text x="497.1025" y="631.98" font-size="27.08" fill="#989998" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">B</text>
+    </g>
+    <g id="block-C">
+      <rect x="538.12" y="569.83" width="164.07" height="109.38" fill="#f4f5f4" stroke="#000000" stroke-width="2.257" />
+      <text x="620.155" y="631.98" font-size="27.08" fill="#989998" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">C</text>
+    </g>
+    <g id="block-D">
+      <rect x="456.08500000000004" y="679.21" width="164.07" height="109.38" fill="#f4f5f4" stroke="#000000" stroke-width="2.257" />
+      <text x="538.12" y="741.3600000000001" font-size="27.08" fill="#989998" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">D</text>
+    </g>
+    <g id="block-E">
+      <rect x="374.05" y="788.59" width="246.105" height="109.38" fill="#f4f5f4" stroke="#000000" stroke-width="2.257" />
+      <text x="497.1025" y="850.74" font-size="27.08" fill="#989998" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">E</text>
+    </g>
+    <g id="block-F">
+      <rect x="620.155" y="679.21" width="82.035" height="218.76" fill="#f4f5f4" stroke="#000000" stroke-width="2.257" />
+      <text x="661.1725" y="796.0500000000001" font-size="27.08" fill="#989998" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">F</text>
+    </g>
+    <g id="constraints-horizontal">
+      <path id="edge-w5" d="M 385.76 747.64 C 446.98 815.26 519.01 831.67 601.86 796.86" stroke="#d62728" fill="none" stroke-width="1.805" stroke-linecap="round" marker-end="url(#arrow-horizontal)" />
+      <path id="edge-w1" d="M 391.03 727.78 C 410.93 719.43 428.07 708.16 442.46 693.95" stroke="#d62728" fill="none" stroke-width="1.805" stroke-linecap="round" marker-end="url(#arrow-horizontal)" />
+      <path id="edge-15" d="M 467.93 692.83 C 505.54 733.97 549.94 763.77 601.12 782.21" stroke="#d62728" fill="none" stroke-width="1.805" stroke-linecap="round" marker-end="url(#arrow-horizontal)" />
+      <path id="edge-5e" d="M 637.14 782.47 C 657.03 774.12 674.18 762.85 688.57 748.64" stroke="#d62728" fill="none" stroke-width="1.805" stroke-linecap="round" marker-end="url(#arrow-horizontal)" />
+      <path id="edge-12" d="M 473.07 673.08 C 492.96 664.74 510.11 653.47 524.5 639.26" stroke="#d62728" fill="none" stroke-width="1.805" stroke-linecap="round" marker-end="url(#arrow-horizontal)" />
+      <path id="edge-2e" d="M 555.95 627.36 C 614.2 638.76 659.42 668.59 691.59 716.86" stroke="#d62728" fill="none" stroke-width="1.805" stroke-linecap="round" marker-end="url(#arrow-horizontal)" />
+    </g>
+    <g id="constraints-vertical">
+      <path id="edge-s4" d="M 536.16 880.03 C 531.95 852.47 522.73 827.5 508.5 805.11" stroke="#1f77b4" fill="none" stroke-width="1.805" stroke-linecap="round" marker-end="url(#arrow-vertical)" stroke-dasharray="6.68 2.889" />
+      <path id="edge-4n" d="M 494.07 770.8 C 484.7 705.04 495.96 643.8 527.86 587.08" stroke="#1f77b4" fill="none" stroke-width="1.805" stroke-linecap="round" marker-end="url(#arrow-vertical)" stroke-dasharray="6.68 2.889" />
+      <path id="edge-43" d="M 511.24 777.36 C 537.66 754.76 557.74 728.23 571.49 697.76" stroke="#1f77b4" fill="none" stroke-width="1.805" stroke-linecap="round" marker-end="url(#arrow-vertical)" stroke-dasharray="6.68 2.889" />
+      <path id="edge-s3" d="M 546.06 881.76 C 573.16 823.16 584.74 762.31 580.79 699.22" stroke="#1f77b4" fill="none" stroke-width="1.805" stroke-linecap="round" marker-end="url(#arrow-vertical)" stroke-dasharray="6.68 2.889" />
+      <path id="edge-3n" d="M 577.18 661.27 C 572.97 633.71 563.75 608.74 549.52 586.34" stroke="#1f77b4" fill="none" stroke-width="1.805" stroke-linecap="round" marker-end="url(#arrow-vertical)" stroke-dasharray="6.68 2.889" />
+    </g>
+    <g id="boundary-w">
+      <circle r="22.183" transform="translate(374.05 733.9000000000001) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#d62728" stroke-width="2.257" />
+      <text x="374.05" y="740.5400000000001" font-size="24.07" fill="#d62728" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">w</text>
+    </g>
+    <g id="boundary-e">
+      <circle r="22.183" transform="translate(702.19 733.9000000000001) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#d62728" stroke-width="2.257" />
+      <text x="702.19" y="740.5400000000001" font-size="24.07" fill="#d62728" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">e</text>
+    </g>
+    <g id="boundary-s">
+      <circle r="22.183" transform="translate(538.12 897.97) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#1f77b4" stroke-width="2.257" />
+      <text x="538.12" y="904.61" font-size="24.07" fill="#1f77b4" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">s</text>
+    </g>
+    <g id="boundary-n">
+      <circle r="22.183" transform="translate(538.12 569.83) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#1f77b4" stroke-width="2.257" />
+      <text x="538.12" y="576.47" font-size="24.07" fill="#1f77b4" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">n</text>
+    </g>
+    <g id="boundary-1">
+      <circle r="17.065" transform="translate(456.08500000000004 679.21) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#d62728" stroke-width="2.257" />
+      <text x="456.08500000000004" y="685.0300000000001" font-size="21.063" fill="#d62728" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">1</text>
+    </g>
+    <g id="boundary-2">
+      <circle r="17.065" transform="translate(538.12 624.52) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#d62728" stroke-width="2.257" />
+      <text x="538.12" y="630.34" font-size="21.063" fill="#d62728" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">2</text>
+    </g>
+    <g id="boundary-3">
+      <circle r="17.065" transform="translate(579.1375 679.21) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#1f77b4" stroke-width="2.257" />
+      <text x="579.1375" y="685.0300000000001" font-size="21.063" fill="#1f77b4" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">3</text>
+    </g>
+    <g id="boundary-4">
+      <circle r="17.065" transform="translate(497.1025 788.59) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#1f77b4" stroke-width="2.257" />
+      <text x="497.1025" y="794.4100000000001" font-size="21.063" fill="#1f77b4" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">4</text>
+    </g>
+    <g id="boundary-5">
+      <circle r="17.065" transform="translate(620.155 788.59) rotate(90) scale(1 -1)" fill="#ffffff" stroke="#d62728" stroke-width="2.257" />
+      <text x="620.155" y="794.4100000000001" font-size="21.063" fill="#d62728" font-family="DejaVu Sans" font-weight="bold" text-anchor="middle">5</text>
+    </g>
+    <text x="302.67" y="740.35" font-size="24.07" fill="#d62728" font-family="DejaVu Sans" font-weight="normal" text-anchor="start" font-style="italic">G</text>
+    <text x="321.33000000000004" y="744.3000000000001" font-size="16.85" fill="#d62728" font-family="DejaVu Sans" font-weight="normal" text-anchor="start" font-style="italic">H</text>
+    <text x="522.32" y="959.83" font-size="24.07" fill="#1f77b4" font-family="DejaVu Sans" font-weight="normal" text-anchor="start" font-style="italic">G</text>
+    <text x="540.98" y="963.7800000000001" font-size="16.85" fill="#1f77b4" font-family="DejaVu Sans" font-weight="normal" text-anchor="start" font-style="italic">V</text>
+  </g>
+  <g id="adjacent-column" clip-path="url(#column-clip)">
+    <text x="0" y="0" font-size="34.8" fill="#000000" font-family="Nimbus Roman" font-weight="normal" text-anchor="start" transform="translate(1101.55 37.05) scale(1.1724 1)">pre</text>
+    <text x="0" y="0" font-size="35.8" fill="#000000" font-family="Nimbus Roman" font-weight="normal" text-anchor="start" transform="translate(1101.55 83.3) scale(1.095 1)">gate</text>
+    <text x="0" y="0" font-size="34.8" fill="#000000" font-family="Nimbus Roman" font-weight="normal" text-anchor="start" transform="translate(1100.3 318.05) scale(1.1264 1)">where</text>
+    <text x="0" y="0" font-size="34.8" fill="#000000" font-family="Nimbus Roman" font-weight="normal" text-anchor="start" transform="translate(1102.8 368.05) scale(1.0575 1)">tion</text>
+    <text x="0" y="0" font-size="34.8" fill="#000000" font-family="Nimbus Roman" font-weight="normal" text-anchor="start" transform="translate(1102.3 412.8) scale(1.0575 1)">is th</text>
+    <text x="0" y="0" font-size="37.8" fill="#000000" font-family="DejaVu Serif" font-weight="normal" text-anchor="start" transform="translate(1101.55 502.8) scale(1.037 1)">4</text>
+    <text x="0" y="0" font-size="35.8" fill="#000000" font-family="Liberation Serif" font-weight="normal" text-anchor="start" transform="translate(1100.8 559.8) scale(1.0056 1)">To</text>
+    <text x="0" y="0" font-size="34.8" fill="#000000" font-family="Nimbus Roman" font-weight="normal" text-anchor="start" transform="translate(1102.8 606.05) scale(1.0575 1)">exp</text>
+    <text x="0" y="0" font-size="36.8" fill="#000000" font-family="Liberation Serif" font-weight="bold" text-anchor="start" transform="translate(1102.8 651.8) scale(0.9783 1)">RQ1</text>
+    <text x="0" y="0" font-size="34.8" fill="#000000" font-family="Nimbus Roman" font-weight="normal" text-anchor="start" transform="translate(1102.55 696.8) scale(1.0575 1)">dis</text>
+    <text x="0" y="0" font-size="36.8" fill="#000000" font-family="Liberation Serif" font-weight="bold" text-anchor="start" transform="translate(1102.3 742.8) scale(0.9565 1)">RQ2</text>
+    <text x="0" y="0" font-size="35.8" fill="#000000" font-family="Nimbus Roman" font-weight="normal" text-anchor="start" transform="translate(1101.3 789.05) scale(1.095 1)">lytic</text>
+    <text x="0" y="0" font-size="34.8" fill="#000000" font-family="Nimbus Roman" font-weight="normal" text-anchor="start" transform="translate(1101.8 834.05) scale(1.1034 1)">app</text>
+    <text x="0" y="0" font-size="36.8" fill="#000000" font-family="Liberation Serif" font-weight="bold" text-anchor="start" transform="translate(1102.3 879.8) scale(0.9565 1)">RQ3</text>
+    <text x="0" y="0" font-size="33.8" fill="#000000" font-family="Liberation Serif" font-weight="normal" text-anchor="start" transform="translate(1102.8 925.55) scale(1.1361 1)">to</text>
+    <text x="0" y="0" font-size="35.8" fill="#000000" font-family="Liberation Serif" font-weight="bold" text-anchor="start" transform="translate(1102.3 970.3) scale(0.9832 1)">RQ4</text>
+  </g>
+</svg>

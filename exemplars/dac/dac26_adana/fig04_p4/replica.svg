@@ -1,0 +1,604 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2210" height="632" viewBox="0 0 2210 632">
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="190%" height="190%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.9" result="blur" />
+      <feOffset in="blur" dx="1.55" dy="2.35" result="offset" />
+      <feComponentTransfer in="offset" result="shade">
+        <feFuncA type="linear" slope=".33" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shade" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <marker id="start-ink" refX="8.08" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse" viewBox="0 0 10 10" overflow="visible">
+      <path stroke-width="2.36" d="M1 1.46 L8.08 5 L1 8.54" fill="none" stroke="#000000" />
+    </marker>
+    <marker id="end-ink" refX="8.08" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse" viewBox="0 0 10 10" overflow="visible">
+      <path stroke-width="2.36" d="M1 1.46 L8.08 5 L1 8.54" fill="none" stroke="#000000" />
+    </marker>
+    <marker id="start-acc" refX="8.08" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse" viewBox="0 0 10 10" overflow="visible">
+      <path stroke-width="2.36" d="M1 1.46 L8.08 5 L1 8.54" fill="none" stroke="#3c52de" />
+    </marker>
+    <marker id="end-acc" refX="8.08" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse" viewBox="0 0 10 10" overflow="visible">
+      <path stroke-width="2.36" d="M1 1.46 L8.08 5 L1 8.54" fill="none" stroke="#3c52de" />
+    </marker>
+    <marker id="start-scale" refX="8.08" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse" viewBox="0 0 10 10" overflow="visible">
+      <path stroke-width="2.36" d="M1 1.46 L8.08 5 L1 8.54" fill="none" stroke="#d09c32" />
+    </marker>
+    <marker id="end-scale" refX="8.08" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse" viewBox="0 0 10 10" overflow="visible">
+      <path stroke-width="2.36" d="M1 1.46 L8.08 5 L1 8.54" fill="none" stroke="#d09c32" />
+    </marker>
+  </defs>
+  <rect width="2210" height="632" fill="#ffffff" />
+  <rect x="131.9" y="109.15" width="1486.95" height="496.55" rx="15" fill="#fffdf3" stroke="#36393d" stroke-width="2.36" filter="url(#shadow)" />
+  <g id="tile-interconnect">
+    <path d="M227 274.72 L251 274.72 Q258 274.72 258 267.72 L258 203.08 Q258 196.08 265 196.08 L840.8 196.08 Q847.8 196.08 847.8 203.08 L847.8 267.72 Q847.8 274.72 854.8 274.72 L931.7 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M792 274.72 L872.2 274.72 Q879.2 274.72 879.2 267.72 L879.2 203.08 Q879.2 196.08 886.2 196.08 L1548.4 196.08 Q1555.4 196.08 1555.4 203.08 L1555.4 240.7" fill="none" stroke="#3c52de" stroke-width="2.36" marker-end="url(#end-acc)" />
+    <path d="M69.5 243 L69.5 226.71 Q69.5 219.71 76.5 219.71 L1389 219.71 Q1396 219.71 1396 226.71 L1396 240.7" fill="none" stroke="#d09c32" stroke-width="2.36" marker-end="url(#end-scale)" />
+    <path d="M731 219.71 L744 219.71 Q751 219.71 751 226.71 L751 240.7" fill="none" stroke="#d09c32" stroke-width="2.36" marker-end="url(#end-scale)" />
+    <path d="M635.8 54.5 L758.1 54.5 Q765.1 54.5 765.1 61.5 L765.1 240.7" fill="none" stroke="#d09c32" stroke-width="2.36" marker-end="url(#end-scale)" />
+    <rect x="665" y="43" width="29" height="24" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+    <text x="0" y="0" transform="translate(674 65) scale(1 1)" font-family="Lato" font-size="23" font-style="italic" fill="#d09c32" text-anchor="middle">S</text>
+    <text x="0" y="0" transform="translate(688 71) scale(1 1)" font-family="Lato" font-size="19" font-style="italic" fill="#d09c32" text-anchor="middle">T</text>
+    <rect x="649" y="207" width="29" height="24" rx="0" fill="#fffdf3" stroke="#fffdf3" stroke-width="0" />
+    <text x="0" y="0" transform="translate(658 229) scale(1 1)" font-family="Lato" font-size="23" font-style="italic" fill="#d09c32" text-anchor="middle">S</text>
+    <text x="0" y="0" transform="translate(672 235) scale(1 1)" font-family="Lato" font-size="19" font-style="italic" fill="#d09c32" text-anchor="middle">L</text>
+    <path d="M1280.65 54.5 L1402.95 54.5 Q1409.95 54.5 1409.95 61.5 L1409.95 240.7" fill="none" stroke="#d09c32" stroke-width="2.36" marker-end="url(#end-scale)" />
+    <rect x="1309.85" y="43" width="29" height="24" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+    <text x="0" y="0" transform="translate(1318.85 65) scale(1 1)" font-family="Lato" font-size="23" font-style="italic" fill="#d09c32" text-anchor="middle">S</text>
+    <text x="0" y="0" transform="translate(1332.85 71) scale(1 1)" font-family="Lato" font-size="19" font-style="italic" fill="#d09c32" text-anchor="middle">T</text>
+    <rect x="1293.85" y="207" width="29" height="24" rx="0" fill="#fffdf3" stroke="#fffdf3" stroke-width="0" />
+    <text x="0" y="0" transform="translate(1302.85 229) scale(1 1)" font-family="Lato" font-size="23" font-style="italic" fill="#d09c32" text-anchor="middle">S</text>
+    <text x="0" y="0" transform="translate(1316.85 235) scale(1 1)" font-family="Lato" font-size="19" font-style="italic" fill="#d09c32" text-anchor="middle">L</text>
+  </g>
+  <g id="input-buffer-and-row-decoders">
+    <rect x="37.199999999999996" y="243.29999999999998" width="64.2" height="346.2" rx="5.1" fill="#eeeeee" stroke="#36393d" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(67.5 426.06) scale(1.0 1.015)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">Buf</text>
+    <path d="M101.5 274.72 L160.7 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M227 274.72 L286.59999999999997 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="163.25" y="254.62000000000003" width="63.8" height="40.2" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(195.02 286.16) scale(0.97 1.06)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DEC</text>
+    <path d="M101.5 369.07 L160.7 369.07" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M227 369.07 L286.59999999999997 369.07" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="163.25" y="348.96999999999997" width="63.8" height="40.2" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(195.02 380.51) scale(0.97 1.06)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DEC</text>
+    <path d="M101.5 463.43 L160.7 463.43" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M227 463.43 L286.59999999999997 463.43" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="163.25" y="443.33" width="63.8" height="40.2" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(195.02 474.87) scale(0.97 1.06)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DEC</text>
+    <path d="M101.5 557.78 L160.7 557.78" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M227 557.78 L286.59999999999997 557.78" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="195.15" cy="542.0799999999999" r="2.7" fill="#000000" />
+    <circle cx="195.15" cy="557.78" r="2.7" fill="#000000" />
+    <circle cx="195.15" cy="573.48" r="2.7" fill="#000000" />
+  </g>
+  <g id="tile-1">
+    <rect x="289.015" y="22.299999999999997" width="346.8" height="64.26" rx="5.3" fill="#eeeeee" stroke="#36393d" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(460.615 64.09) scale(1.0 1.015)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">Buf</text>
+    <path d="M320.89 87 L320.89 129.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="288.94" y="132.29000000000002" width="63.4" height="40.22" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(320.51 163.84) scale(0.97 1.06)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DEC</text>
+    <path d="M320.89 172.5 L320.89 240.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <text x="0" y="0" transform="translate(278.29 320) scale(1.025 1.025)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">1</text>
+    <path d="M320.89 306.52000000000004 L320.89 334.97" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="288.94" y="243.24" width="63.4" height="63.370000000000005" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(318.89 285.57) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M352.69 274.72 L381.14 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M320.89 400.87 L320.89 429.31999999999994" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="288.94" y="337.19" width="63.4" height="63.379999999999995" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(318.89 379.92) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M352.69 369.07 L381.14 369.07" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M320.89 495.23 L320.89 523.6800000000001" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="288.94" y="431.49" width="63.4" height="64.14999999999998" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(318.89 474.28) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M352.69 463.43 L381.14 463.43" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="320.89" cy="542.0799999999999" r="2.7" fill="#000000" />
+    <circle cx="320.89" cy="557.78" r="2.7" fill="#000000" />
+    <circle cx="320.89" cy="573.48" r="2.7" fill="#000000" />
+    <path d="M352.69 557.78 L381.14 557.78" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M415.24 87 L415.24 129.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="383.21999999999997" y="132.29000000000002" width="64.2" height="40.22" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(415.19 163.84) scale(0.97 1.06)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DEC</text>
+    <path d="M415.24 172.5 L415.24 240.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <text x="0" y="0" transform="translate(372.64 319.25) scale(1.075 0.95)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">2</text>
+    <path d="M415.24 306.52000000000004 L415.24 334.97" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="383.21999999999997" y="243.24" width="64.2" height="63.370000000000005" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(413.57 285.57) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M447.04 274.72 L475.48999999999995 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M415.24 400.87 L415.24 429.31999999999994" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="383.21999999999997" y="337.19" width="64.2" height="63.379999999999995" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(413.57 379.92) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M447.04 369.07 L475.48999999999995 369.07" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M415.24 495.23 L415.24 523.6800000000001" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="383.21999999999997" y="431.49" width="64.2" height="64.14999999999998" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(413.57 474.28) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M447.04 463.43 L475.48999999999995 463.43" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="415.24" cy="542.0799999999999" r="2.7" fill="#000000" />
+    <circle cx="415.24" cy="557.78" r="2.7" fill="#000000" />
+    <circle cx="415.24" cy="573.48" r="2.7" fill="#000000" />
+    <path d="M447.04 557.78 L475.48999999999995 557.78" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M509.59 87 L509.59 129.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="493.89" cy="156.9" r="2.7" fill="#000000" />
+    <circle cx="509.59" cy="156.9" r="2.7" fill="#000000" />
+    <circle cx="525.29" cy="156.9" r="2.7" fill="#000000" />
+    <path d="M509.59 172.5 L509.59 240.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M509.59 306.52000000000004 L509.59 334.97" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="493.89" cy="274.72" r="2.7" fill="#000000" />
+    <circle cx="509.59" cy="274.72" r="2.7" fill="#000000" />
+    <circle cx="525.29" cy="274.72" r="2.7" fill="#000000" />
+    <path d="M541.39 274.72 L569.84 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M509.59 400.87 L509.59 429.31999999999994" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="493.89" cy="369.07" r="2.7" fill="#000000" />
+    <circle cx="509.59" cy="369.07" r="2.7" fill="#000000" />
+    <circle cx="525.29" cy="369.07" r="2.7" fill="#000000" />
+    <path d="M541.39 369.07 L569.84 369.07" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M509.59 495.23 L509.59 523.6800000000001" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="493.89" cy="463.43" r="2.7" fill="#000000" />
+    <circle cx="509.59" cy="463.43" r="2.7" fill="#000000" />
+    <circle cx="525.29" cy="463.43" r="2.7" fill="#000000" />
+    <path d="M541.39 463.43 L569.84 463.43" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="493.89" cy="557.78" r="2.7" fill="#000000" />
+    <circle cx="509.59" cy="557.78" r="2.7" fill="#000000" />
+    <circle cx="525.29" cy="557.78" r="2.7" fill="#000000" />
+    <path d="M541.39 557.78 L569.84 557.78" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M603.9399999999999 87 L603.9399999999999 129.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="572.0199999999999" y="132.29000000000002" width="63.38" height="40.22" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(603.58 163.84) scale(0.97 1.06)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DEC</text>
+    <path d="M603.9399999999999 172.5 L603.9399999999999 240.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <text x="0" y="0" transform="translate(555.79 320) scale(0.95 1.05)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">16</text>
+    <path d="M603.9399999999999 306.52000000000004 L603.9399999999999 334.97" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="572.0199999999999" y="243.24" width="63.38" height="63.370000000000005" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(601.96 285.57) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M635.7399999999999 274.72 L679.89 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M603.9399999999999 400.87 L603.9399999999999 429.31999999999994" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="572.0199999999999" y="337.19" width="63.38" height="63.379999999999995" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(601.96 379.92) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M635.7399999999999 369.07 L679.89 369.07" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M603.9399999999999 495.23 L603.9399999999999 523.6800000000001" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="572.0199999999999" y="431.49" width="63.38" height="64.14999999999998" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(601.96 474.28) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M635.7399999999999 463.43 L679.89 463.43" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="603.9399999999999" cy="542.0799999999999" r="2.7" fill="#000000" />
+    <circle cx="603.9399999999999" cy="557.78" r="2.7" fill="#000000" />
+    <circle cx="603.9399999999999" cy="573.48" r="2.7" fill="#000000" />
+    <path d="M635.7399999999999 557.78 L679.89 557.78" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <g opacity="1">
+      <rect x="682.1899999999999" y="243.24" width="40" height="63.370000000000005" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+      <text x="0" y="0" transform="translate(702.89 284.42) scale(1.16 0.945)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">AT</text>
+      <rect x="737.29" y="243.24" width="55.1" height="63.370000000000005" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+      <text x="0" y="0" transform="translate(764.47 285.56) scale(0.99 1.03)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DQ</text>
+      <path d="M722.1899999999999 274.72 L735.04 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    </g>
+    <g opacity="0.2">
+      <rect x="682.1899999999999" y="337.19" width="40" height="63.379999999999995" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+      <text x="0" y="0" transform="translate(702.89 378.77) scale(1.16 0.945)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">AT</text>
+      <rect x="737.29" y="337.19" width="55.1" height="63.379999999999995" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+      <text x="0" y="0" transform="translate(764.47 379.91) scale(0.99 1.03)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DQ</text>
+      <path d="M722.1899999999999 369.07 L735.04 369.07" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+      <path d="M764.8399999999999 306.52000000000004 L764.8399999999999 334.96999999999997" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    </g>
+    <g opacity="0.2">
+      <rect x="682.1899999999999" y="431.49" width="40" height="64.14999999999998" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+      <text x="0" y="0" transform="translate(702.89 473.13) scale(1.16 0.945)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">AT</text>
+      <rect x="737.29" y="431.49" width="55.1" height="64.14999999999998" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+      <text x="0" y="0" transform="translate(764.47 474.27) scale(0.99 1.03)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DQ</text>
+      <path d="M722.1899999999999 463.43 L735.04 463.43" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+      <path d="M764.8399999999999 400.88000000000005 L764.8399999999999 429.33" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    </g>
+    <g opacity="0.2">
+      <circle cx="702.1899999999999" cy="542.0799999999999" r="2.7" fill="#000000" />
+      <circle cx="702.1899999999999" cy="557.78" r="2.7" fill="#000000" />
+      <circle cx="702.1899999999999" cy="573.48" r="2.7" fill="#000000" />
+      <circle cx="764.8399999999999" cy="542.0799999999999" r="2.7" fill="#000000" />
+      <circle cx="764.8399999999999" cy="557.78" r="2.7" fill="#000000" />
+      <circle cx="764.8399999999999" cy="573.48" r="2.7" fill="#000000" />
+    </g>
+  </g>
+  <g id="tile-2">
+    <rect x="933.765" y="22.299999999999997" width="346.8" height="64.26" rx="5.3" fill="#eeeeee" stroke="#36393d" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(1105.37 64.09) scale(1.0 1.015)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">Buf</text>
+    <path d="M965.64 87 L965.64 129.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="933.9499999999999" y="132.29000000000002" width="63.41" height="40.22" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(965.525 163.84) scale(0.97 1.06)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DEC</text>
+    <path d="M965.64 172.5 L965.64 240.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <text x="0" y="0" transform="translate(923.04 320) scale(1.025 1.025)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">1</text>
+    <path d="M965.64 306.52000000000004 L965.64 334.97" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="933.9499999999999" y="243.24" width="63.41" height="63.370000000000005" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(963.905 285.57) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M997.4399999999999 274.72 L1025.89 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M965.64 400.87 L965.64 429.31999999999994" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="933.9499999999999" y="337.19" width="63.41" height="63.379999999999995" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(963.905 379.92) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M997.4399999999999 369.07 L1025.89 369.07" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M965.64 495.23 L965.64 523.6800000000001" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="933.9499999999999" y="431.49" width="63.41" height="64.14999999999998" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(963.905 474.28) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M997.4399999999999 463.43 L1025.89 463.43" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="965.64" cy="542.0799999999999" r="2.7" fill="#000000" />
+    <circle cx="965.64" cy="557.78" r="2.7" fill="#000000" />
+    <circle cx="965.64" cy="573.48" r="2.7" fill="#000000" />
+    <path d="M997.4399999999999 557.78 L1025.89 557.78" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1059.99 87 L1059.99 129.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="1028.1699999999998" y="132.29000000000002" width="63.36" height="40.22" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(1059.72 163.84) scale(0.97 1.06)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DEC</text>
+    <path d="M1059.99 172.5 L1059.99 240.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <text x="0" y="0" transform="translate(1017.39 319.25) scale(1.075 0.95)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">2</text>
+    <path d="M1059.99 306.52000000000004 L1059.99 334.97" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="1028.1699999999998" y="243.24" width="63.36" height="63.370000000000005" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(1058.1 285.57) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M1091.79 274.72 L1120.24 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1059.99 400.87 L1059.99 429.31999999999994" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="1028.1699999999998" y="337.19" width="63.36" height="63.379999999999995" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(1058.1 379.92) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M1091.79 369.07 L1120.24 369.07" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1059.99 495.23 L1059.99 523.6800000000001" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="1028.1699999999998" y="431.49" width="63.36" height="64.14999999999998" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(1058.1 474.28) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M1091.79 463.43 L1120.24 463.43" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="1059.99" cy="542.0799999999999" r="2.7" fill="#000000" />
+    <circle cx="1059.99" cy="557.78" r="2.7" fill="#000000" />
+    <circle cx="1059.99" cy="573.48" r="2.7" fill="#000000" />
+    <path d="M1091.79 557.78 L1120.24 557.78" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1154.34 87 L1154.34 129.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="1138.6399999999999" cy="156.9" r="2.7" fill="#000000" />
+    <circle cx="1154.34" cy="156.9" r="2.7" fill="#000000" />
+    <circle cx="1170.04" cy="156.9" r="2.7" fill="#000000" />
+    <path d="M1154.34 172.5 L1154.34 240.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1154.34 306.52000000000004 L1154.34 334.97" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="1138.6399999999999" cy="274.72" r="2.7" fill="#000000" />
+    <circle cx="1154.34" cy="274.72" r="2.7" fill="#000000" />
+    <circle cx="1170.04" cy="274.72" r="2.7" fill="#000000" />
+    <path d="M1186.1399999999999 274.72 L1214.5900000000001 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1154.34 400.87 L1154.34 429.31999999999994" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="1138.6399999999999" cy="369.07" r="2.7" fill="#000000" />
+    <circle cx="1154.34" cy="369.07" r="2.7" fill="#000000" />
+    <circle cx="1170.04" cy="369.07" r="2.7" fill="#000000" />
+    <path d="M1186.1399999999999 369.07 L1214.5900000000001 369.07" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1154.34 495.23 L1154.34 523.6800000000001" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="1138.6399999999999" cy="463.43" r="2.7" fill="#000000" />
+    <circle cx="1154.34" cy="463.43" r="2.7" fill="#000000" />
+    <circle cx="1170.04" cy="463.43" r="2.7" fill="#000000" />
+    <path d="M1186.1399999999999 463.43 L1214.5900000000001 463.43" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="1138.6399999999999" cy="557.78" r="2.7" fill="#000000" />
+    <circle cx="1154.34" cy="557.78" r="2.7" fill="#000000" />
+    <circle cx="1170.04" cy="557.78" r="2.7" fill="#000000" />
+    <path d="M1186.1399999999999 557.78 L1214.5900000000001 557.78" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1248.69 87 L1248.69 129.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="1217.05" y="132.29000000000002" width="63.36" height="40.22" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(1248.6 163.84) scale(0.97 1.06)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DEC</text>
+    <path d="M1248.69 172.5 L1248.69 240.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <text x="0" y="0" transform="translate(1200.54 320) scale(0.95 1.05)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">16</text>
+    <path d="M1248.69 306.52000000000004 L1248.69 334.97" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="1217.05" y="243.24" width="63.36" height="63.370000000000005" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(1246.98 285.57) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M1280.49 274.72 L1324.64 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1248.69 400.87 L1248.69 429.31999999999994" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="1217.05" y="337.19" width="63.36" height="63.379999999999995" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(1246.98 379.92) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M1280.49 369.07 L1324.64 369.07" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1248.69 495.23 L1248.69 523.6800000000001" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="1217.05" y="431.49" width="63.36" height="64.14999999999998" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(1246.98 474.28) scale(0.925 1.105)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">PE</text>
+    <path d="M1280.49 463.43 L1324.64 463.43" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="1248.69" cy="542.0799999999999" r="2.7" fill="#000000" />
+    <circle cx="1248.69" cy="557.78" r="2.7" fill="#000000" />
+    <circle cx="1248.69" cy="573.48" r="2.7" fill="#000000" />
+    <path d="M1280.49 557.78 L1324.64 557.78" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <g opacity="1">
+      <rect x="1326.94" y="243.24" width="40" height="63.370000000000005" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+      <text x="0" y="0" transform="translate(1347.64 284.42) scale(1.16 0.945)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">AT</text>
+      <rect x="1382.0400000000002" y="243.24" width="55.1" height="63.370000000000005" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+      <text x="0" y="0" transform="translate(1409.22 285.56) scale(0.99 1.03)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DQ</text>
+      <path d="M1366.94 274.72 L1379.7900000000002 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+      <path d="M1437.0900000000001 274.72 L1520.7 274.72" fill="none" stroke="#3c52de" stroke-width="2.36" marker-end="url(#end-acc)" />
+      <rect x="1523.25" y="243.24" width="64.3" height="63.370000000000005" rx="4.3" fill="#ffffff" stroke="#3c52de" stroke-width="2.36" filter="url(#shadow)" />
+      <text x="0" y="0" transform="translate(1556.15 284.47) scale(1.0 0.925)" font-family="Lato" font-size="24" font-style="italic" fill="#3c52de" text-anchor="middle">ACC</text>
+    </g>
+    <g opacity="0.2">
+      <rect x="1326.94" y="337.19" width="40" height="63.379999999999995" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+      <text x="0" y="0" transform="translate(1347.64 378.77) scale(1.16 0.945)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">AT</text>
+      <rect x="1382.0400000000002" y="337.19" width="55.1" height="63.379999999999995" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+      <text x="0" y="0" transform="translate(1409.22 379.91) scale(0.99 1.03)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DQ</text>
+      <path d="M1366.94 369.07 L1379.7900000000002 369.07" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+      <path d="M1409.5900000000001 306.52000000000004 L1409.5900000000001 334.96999999999997" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+      <path d="M1437.0900000000001 369.07 L1520.7 369.07" fill="none" stroke="#3c52de" stroke-width="2.36" marker-end="url(#end-acc)" />
+      <rect x="1523.25" y="337.19" width="64.3" height="63.379999999999995" rx="4.3" fill="#ffffff" stroke="#3c52de" stroke-width="2.36" filter="url(#shadow)" />
+      <text x="0" y="0" transform="translate(1556.15 378.82) scale(1.0 0.925)" font-family="Lato" font-size="24" font-style="italic" fill="#3c52de" text-anchor="middle">ACC</text>
+    </g>
+    <g opacity="0.2">
+      <rect x="1326.94" y="431.49" width="40" height="64.14999999999998" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+      <text x="0" y="0" transform="translate(1347.64 473.13) scale(1.16 0.945)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">AT</text>
+      <rect x="1382.0400000000002" y="431.49" width="55.1" height="64.14999999999998" rx="4.3" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+      <text x="0" y="0" transform="translate(1409.22 474.27) scale(0.99 1.03)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DQ</text>
+      <path d="M1366.94 463.43 L1379.7900000000002 463.43" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+      <path d="M1409.5900000000001 400.88000000000005 L1409.5900000000001 429.33" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+      <path d="M1437.0900000000001 463.43 L1520.7 463.43" fill="none" stroke="#3c52de" stroke-width="2.36" marker-end="url(#end-acc)" />
+      <rect x="1523.25" y="431.49" width="64.3" height="64.14999999999998" rx="4.3" fill="#ffffff" stroke="#3c52de" stroke-width="2.36" filter="url(#shadow)" />
+      <text x="0" y="0" transform="translate(1556.15 473.18) scale(1.0 0.925)" font-family="Lato" font-size="24" font-style="italic" fill="#3c52de" text-anchor="middle">ACC</text>
+    </g>
+    <g opacity="0.2">
+      <circle cx="1346.94" cy="542.0799999999999" r="2.7" fill="#000000" />
+      <circle cx="1346.94" cy="557.78" r="2.7" fill="#000000" />
+      <circle cx="1346.94" cy="573.48" r="2.7" fill="#000000" />
+      <circle cx="1409.5900000000001" cy="542.0799999999999" r="2.7" fill="#000000" />
+      <circle cx="1409.5900000000001" cy="557.78" r="2.7" fill="#000000" />
+      <circle cx="1409.5900000000001" cy="573.48" r="2.7" fill="#000000" />
+      <circle cx="1555.4" cy="542.0799999999999" r="2.7" fill="#000000" />
+      <circle cx="1555.4" cy="557.78" r="2.7" fill="#000000" />
+      <circle cx="1555.4" cy="573.48" r="2.7" fill="#000000" />
+    </g>
+  </g>
+  <text x="0" y="0" transform="translate(1512.11 162.85) scale(1.03 1.02)" font-family="Lato" font-size="33" font-style="italic" fill="#000000" text-anchor="middle">MM Engine</text>
+  <g id="quant-engine-and-memory">
+    <rect x="1743" y="219.25" width="158.4" height="386.5" rx="13" fill="#fffdf3" stroke="#36393d" stroke-width="2.36" filter="url(#shadow)" />
+    <rect x="1648.9" y="243.29999999999998" width="64.2" height="346.2" rx="5.1" fill="#eeeeee" stroke="#36393d" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(1679.2 426.06) scale(1.0 1.015)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">Buf</text>
+    <rect x="1932.25" y="243.15" width="78.95" height="346.35" rx="7" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" stroke-dashoffset="0.5" stroke-dasharray="7.08 7.08" />
+    <text x="0" y="0" transform="translate(1971.44 426.6) scale(0.93 0.945)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">DDR</text>
+    <rect x="2042" y="243.15" width="126.85" height="346.35" rx="11" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" stroke-dashoffset="0" stroke-dasharray="7.08 7.08" />
+    <text x="0" y="0" transform="translate(2104.12 398.11) scale(1.06 0.985)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">Vector</text>
+    <text x="0" y="0" transform="translate(2105.78 426) scale(0.925 1.025)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">&amp;</text>
+    <text x="0" y="0" transform="translate(2103.93 454) scale(1.0 0.975)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">Nonlinear</text>
+    <path d="M1589.8 274.72 L1646.7 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" marker-start="url(#start-ink)" />
+    <path d="M1767.3 274.72 L1715.3 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1880.8 274.72 L1930.1000000000001 274.72" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" marker-start="url(#start-ink)" />
+    <rect x="1767.25" y="243.24" width="111.1" height="63.370000000000005" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(1822 285.16) scale(1.0 1.005)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">Quant</text>
+    <path d="M1589.8 369.07 L1646.7 369.07" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" marker-start="url(#start-ink)" />
+    <path d="M1767.3 369.07 L1715.3 369.07" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1880.8 369.07 L1930.1000000000001 369.07" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" marker-start="url(#start-ink)" />
+    <rect x="1767.25" y="337.19" width="111.1" height="63.379999999999995" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(1822 379.51) scale(1.0 1.005)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">Quant</text>
+    <path d="M1589.8 463.43 L1646.7 463.43" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" marker-start="url(#start-ink)" />
+    <path d="M1767.3 463.43 L1715.3 463.43" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1880.8 463.43 L1930.1000000000001 463.43" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" marker-start="url(#start-ink)" />
+    <rect x="1767.25" y="431.49" width="111.1" height="64.14999999999998" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(1822 473.87) scale(1.0 1.005)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">Quant</text>
+    <path d="M1589.8 557.78 L1646.7 557.78" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" marker-start="url(#start-ink)" />
+    <path d="M1767.3 557.78 L1715.3 557.78" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1880.8 557.78 L1930.1000000000001 557.78" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" marker-start="url(#start-ink)" />
+    <path d="M1715.3 416.25 L1930.1000000000001 416.25" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" marker-start="url(#start-ink)" />
+    <path d="M2013.3999999999999 416.25 L2039.7 416.25" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" marker-start="url(#start-ink)" />
+    <text x="0" y="0" transform="translate(1823.15 544.58) scale(1.08 0.98)" font-family="Lato" font-size="30" font-style="italic" fill="#000000" text-anchor="middle">QUANT</text>
+    <text x="0" y="0" transform="translate(1823.9 580) scale(1.025 1.025)" font-family="Lato" font-size="30" font-style="italic" fill="#000000" text-anchor="middle">Engine</text>
+  </g>
+  <g id="decoder-detail">
+    <path d="M22 157 L163 255" fill="none" stroke="#000000" stroke-width="2.36" stroke-dasharray="7.08 7.08" />
+    <path d="M258.7 157 L227 255" fill="none" stroke="#000000" stroke-width="2.36" stroke-dasharray="7.08 7.08" />
+    <rect x="22.18" y="30.42" width="236.49" height="126.2" rx="10" fill="#ebf0ff" stroke="#36393d" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M22 54.5 L44.2 54.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M78 54.5 L91.6 54.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M22 86 L55.5 86 Q62.5 86 62.5 79 L62.5 72.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M22 86 L138.5 86" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M22 117.6 L91.6 117.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M125.3 117.6 L138.5 117.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M109.6 157 L109.6 135.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M93.9 49.6 L145.7 49.6 Q152.7 49.6 152.7 56.6 L152.7 66.7" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M93.9 61 L102.6 61 Q109.6 61 109.6 68 L109.6 99.4" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M164.6 101.6 L178.1 101.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M196.1 157 L196.1 119.9" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M211.8 101.6 L225.3 101.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M243.5 101.6 L256.5 101.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M94 44.8 L94 65" fill="none" stroke="#000000" stroke-width="2.36" />
+    <circle cx="62.5" cy="54.5" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M50.8 54.5 L74.2 54.5" fill="none" stroke="#000000" stroke-width="2.36" />
+    <circle cx="109.6" cy="117.6" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M97.89999999999999 117.6 L121.3 117.6" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M109.6 105.89999999999999 L109.6 129.29999999999998" fill="none" stroke="#000000" stroke-width="2.36" />
+    <circle cx="196.1" cy="101.6" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M184.4 101.6 L207.79999999999998 101.6" fill="none" stroke="#000000" stroke-width="2.36" />
+    <polygon points="141,62 164.6,77.8 164.6,125.2 141,141" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <rect x="227.6" y="77.5" width="16" height="48.4" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M228.6 108.9 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <text x="0" y="0" transform="translate(119 74) scale(1 1)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">d</text>
+    <text x="0" y="0" transform="translate(164 50) scale(1 1)" font-family="Lato" font-size="20" font-style="italic" fill="#000000" text-anchor="middle">±</text>
+    <text x="0" y="0" transform="translate(180.65 149.85) scale(1.075 1.0)" font-family="Lato" font-size="25" font-style="italic" fill="#000000" text-anchor="middle">Z</text>
+    <text x="0" y="0" transform="translate(90 140) scale(1.025 1.025)" font-family="Lato" font-size="13" font-style="normal" fill="#000000" text-anchor="middle">1</text>
+    <text x="0" y="0" transform="translate(90 153.25) scale(1.075 0.95)" font-family="Lato" font-size="13" font-style="normal" fill="#000000" text-anchor="middle">2</text>
+    <path d="M83.8 143 L95.3 143" fill="none" stroke="#000000" stroke-width="1.5" />
+  </g>
+  <g id="pe-multiplier-detail">
+    <path d="M741.2 157 L934 307" fill="none" stroke="#000000" stroke-width="2.36" stroke-dasharray="7.08 7.08" />
+    <path d="M867.6 30.4 L932.8 135" fill="none" stroke="#000000" stroke-width="2.36" stroke-dasharray="7.08 7.08" />
+    <path d="M956.2 172.5 L997.4 243" fill="none" stroke="#000000" stroke-width="2.36" stroke-dasharray="7.08 7.08" />
+    <rect x="741.0" y="30.42" width="126.7" height="126.2" rx="10" fill="#eee6ff" stroke="#36393d" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M765.15 30.4 L765.15 67.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M765.15 54.5 L778 54.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M828.8 54.5 L865.3 54.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M804.5 62.5 L804.5 75.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M773.4 93.9 L786.3 93.9" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M765.15 118 L765.15 154.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M804.5 109.6 L804.5 118.4 Q804.5 125.4 811.5 125.4 L832.7 125.4" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M851 125.4 L865.3 125.4" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="757.2" y="70" width="16.2" height="48" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M758.2 101 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="780.3" y="46.2" width="48.5" height="16.4" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M788.3 47.2 l4 8 l4 -8" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="835" y="70" width="16.1" height="72" rx="2.6" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M836 77 l8 4 -8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <circle cx="804.5" cy="93.9" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M796.7 86.10000000000001 L812.3 101.7" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M796.7 101.7 L812.3 86.10000000000001" fill="none" stroke="#000000" stroke-width="2.36" />
+  </g>
+  <g id="adder-tree-detail">
+    <path d="M682 307 L705.6 361" fill="none" stroke="#000000" stroke-width="2.36" stroke-dasharray="7.08 7.08" />
+    <path d="M722.5 307 L904 361" fill="none" stroke="#000000" stroke-width="2.36" stroke-dasharray="7.08 7.08" />
+    <rect x="706" y="361.1" width="197.7" height="204.5" rx="16" fill="#fff2e8" stroke="#36393d" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M706 381.7 L731.7 381.7" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M706 403.7 L731.7 403.7" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M761 392.7 L790.6 392.7 Q792.6 392.7 792.6 394.7 L792.6 398.3" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="745.5" cy="392.7" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M733.8 392.7 L757.2 392.7" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M745.5 381.0 L745.5 404.4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M706 428.9 L731.7 428.9" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M706 450.9 L731.7 450.9" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M761 439.9 L790.6 439.9 Q792.6 439.9 792.6 437.9 L792.6 434.3" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="745.5" cy="439.9" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M733.8 439.9 L757.2 439.9" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M745.5 428.2 L745.5 451.59999999999997" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M706 476.1 L731.7 476.1" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M706 498.1 L731.7 498.1" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M761 487.1 L790.6 487.1 Q792.6 487.1 792.6 489.1 L792.6 492.7" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="745.5" cy="487.1" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M733.8 487.1 L757.2 487.1" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M745.5 475.40000000000003 L745.5 498.8" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M706 523.3 L731.7 523.3" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M706 545.3 L731.7 545.3" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M761 534.3 L790.6 534.3 Q792.6 534.3 792.6 532.3 L792.6 528.7" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="745.5" cy="534.3" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M733.8 534.3 L757.2 534.3" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M745.5 522.5999999999999 L745.5 546.0" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M808.3 416.3 L824.8 416.3 Q831.8 416.3 831.8 423.3 L831.8 445.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="792.6" cy="416.3" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M780.9 416.3 L804.3000000000001 416.3" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M792.6 404.6 L792.6 428.0" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M808.3 510.7 L824.8 510.7 Q831.8 510.7 831.8 503.7 L831.8 481.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="792.6" cy="510.7" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M780.9 510.7 L804.3000000000001 510.7" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M792.6 499.0 L792.6 522.4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M847.5 463.5 L860.7 463.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M879 463.5 L901.6 463.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <circle cx="831.8" cy="463.5" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M820.0999999999999 463.5 L843.5 463.5" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M831.8 451.8 L831.8 475.2" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="863.2" y="431.6" width="16.1" height="64.3" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M864.2 478.90000000000003 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+  </g>
+  <g id="dequantization-detail">
+    <path d="M1382.3 307 L1350.2 368.4" fill="none" stroke="#000000" stroke-width="2.36" stroke-dasharray="7.08 7.08" />
+    <path d="M1437.8 307 L1587.5 368.4" fill="none" stroke="#000000" stroke-width="2.36" stroke-dasharray="7.08 7.08" />
+    <rect x="1350.2" y="368.5" width="237.3" height="189.4" rx="16" fill="#ffe8ed" stroke="#36393d" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1445.2 368.5 L1445.2 393.7" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1445.2 412.3 L1445.2 555.3" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1413.8 412.3 L1413.8 441.2" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1350.2 428 L1517 428 Q1524 428 1524 435 L1524 441.2" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1350.2 459.5 L1363.5 459.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1382 459.5 L1395.7 459.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1429.5 459.5 L1454 459.5 Q1461 459.5 1461 466.5 L1461 484 Q1461 491 1468 491 L1473.9 491" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1492.4 491 L1517 491 Q1524 491 1524 484 L1524 477.6" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1539.7 459.5 L1552.7 459.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1571.3 459.5 L1585.2 459.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="1366" y="443.5" width="16" height="63.5" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1367 490.0 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1476.3" y="451.5" width="16.1" height="79" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1477.3 513.5 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1555.1" y="404.3" width="16" height="110.7" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1556.1 498.0 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1397.8" y="396" width="63.7" height="16.4" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1405.8 397 l4 8 l4 -8" fill="none" stroke="#000000" stroke-width="2.36" />
+    <circle cx="1413.8" cy="459.5" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M1406.0 451.7 L1421.6 467.3" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M1406.0 467.3 L1421.6 451.7" fill="none" stroke="#000000" stroke-width="2.36" />
+    <circle cx="1524" cy="459.5" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M1516.2 451.7 L1531.8 467.3" fill="none" stroke="#000000" stroke-width="2.36" />
+    <path d="M1516.2 467.3 L1531.8 451.7" fill="none" stroke="#000000" stroke-width="2.36" />
+    <text x="0" y="0" transform="translate(1374 402) scale(1 1)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">S</text>
+    <text x="0" y="0" transform="translate(1387 407.8) scale(1 1)" font-family="Lato" font-size="19" font-style="italic" fill="#000000" text-anchor="middle">T</text>
+    <text x="0" y="0" transform="translate(1395 524) scale(1 1)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">S</text>
+    <text x="0" y="0" transform="translate(1408 529.8) scale(1 1)" font-family="Lato" font-size="19" font-style="italic" fill="#000000" text-anchor="middle">L</text>
+  </g>
+  <g id="two-stage-quantizer-detail">
+    <path d="M1649 197 L1767 243" fill="none" stroke="#000000" stroke-width="2.36" stroke-dasharray="7.08 7.08" />
+    <path d="M2185 197 L1878 243" fill="none" stroke="#000000" stroke-width="2.36" stroke-dasharray="7.08 7.08" />
+    <rect x="1648.9" y="30.4" width="535.9" height="166.5" rx="13" fill="#f0fae0" stroke="#36393d" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1814.75 31.5 V134 M1814.75 159 V195.5" fill="none" stroke="#000000" stroke-width="2.36" stroke-dasharray="7.08 7.08" />
+    <path d="M1649 74.1 L1662.7 74.1" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1681 62.4 L1717.9 62.4" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1736.2 78.1 L1736.2 83.05 Q1736.2 88 1741.15 88 L1765.7 88" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1768 62.4 L1754.3 62.4" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1705 126 L1705 134 Q1705 141 1712 141 L1717.7 141" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1736.2 156.7 L1736.2 161.85 Q1736.2 167 1741.35 167 L1765.7 167" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1768 141 L1754.3 141" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1705 113.6 L1792.2 113.6 Q1799.2 113.6 1799.2 106.6 L1799.2 81.1 Q1799.2 74.1 1806.2 74.1 L1827.7 74.1" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1848 62.4 L1890.7 62.4" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1948.5 62.4 L1927.3 62.4" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1909.1 78.2 L1909.1 90.7" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1909.1 109.5 L1909.1 123.1" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1870 141 L1890.7 141" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1925 141 L1946.1 141" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1964.7 141 L1977.7 141" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M2020 141 L2032.1 141" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1995.5 121.2 L1995.5 100.3" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1995.5 115 L1995.5 112.25 Q1995.5 109.5 1998.25 109.5 L2040.4 109.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M1995.5 73.6 L1995.5 65.5 Q1995.5 58.5 2002.5 58.5 L2094.8 58.5 Q2101.8 58.5 2101.8 65.5 L2101.8 102.7" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M2010 58.5 L2014.65 58.5 Q2019.3 58.5 2019.3 63.15 L2019.3 79 Q2019.3 86 2012.3 86 L2006.3 86" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M2073.6 117.5 L2087.1 117.5" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M2073.6 149 L2087.1 149" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M2113.5 133.2 L2126.7 133.2" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <path d="M2168.5 145 L2182.3 145" fill="none" stroke="#000000" stroke-width="2.36" marker-end="url(#end-ink)" />
+    <rect x="1664.9" y="46.2" width="16.2" height="56.1" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1665.9 86.0 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1672.7800000000002" y="54.080000000000005" width="16.2" height="56.1" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1673.7800000000002 93.88 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1680.66" y="61.96" width="16.2" height="56.1" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1681.66 101.75999999999999 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1688.5400000000002" y="69.84" width="16.2" height="56.1" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1689.5400000000002 109.64 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1830.2" y="46.2" width="16.2" height="56.1" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1831.2 86.0 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1838.0800000000002" y="54.080000000000005" width="16.2" height="56.1" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1839.0800000000002 93.88 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1845.96" y="61.96" width="16.2" height="56.1" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1846.96 101.75999999999999 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1853.8400000000001" y="69.84" width="16.2" height="56.1" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1854.8400000000001 109.64 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="2034.2" y="70.0" width="16.2" height="32.2" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M2035.2 85.9 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="2042.0800000000002" y="77.88" width="16.2" height="32.2" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M2043.0800000000002 93.78 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="2049.96" y="85.76" width="16.2" height="32.2" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M2050.96 101.66000000000001 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="2057.84" y="93.64" width="16.2" height="32.2" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M2058.84 109.54 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="2034.2" y="125.4" width="16.2" height="32" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M2035.2 141.1 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="2042.0800000000002" y="133.28" width="16.2" height="32" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M2043.0800000000002 148.98 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="2049.96" y="141.16" width="16.2" height="32" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M2050.96 156.85999999999999 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="2057.84" y="149.04000000000002" width="16.2" height="32" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M2058.84 164.74 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="2129.1" y="105.5" width="16.2" height="32.1" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M2130.1 121.3 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="2136.98" y="113.38" width="16.2" height="32.1" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M2137.98 129.18 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="2144.86" y="121.26" width="16.2" height="32.1" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M2145.86 137.06 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="2152.74" y="129.14" width="16.2" height="32.1" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M2153.74 144.94 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <circle cx="1736.2" cy="62.4" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M1729.2 54.4 l16 8 l-16 8" fill="none" stroke="#000000" stroke-width="2.36" />
+    <circle cx="1736.2" cy="141" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M1743.2 133 l-16 8 l16 8" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1768.1" y="46.2" width="16.1" height="55.9" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1769.1 86.4 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1768.1" y="125.3" width="16.1" height="55.9" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1769.1 165.5 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <circle cx="1909.1" cy="62.4" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M1897.3999999999999 62.4 L1920.8 62.4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <circle cx="1909.1" cy="55.4" r="1.8" />
+    <circle cx="1909.1" cy="69.4" r="1.8" />
+    <circle cx="1909.1" cy="141" r="15.7" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <path d="M1897.3999999999999 141 L1920.8 141" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1885.1" y="93" width="48.5" height="16.4" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1893.1 94 l4 8 l4 -8" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1948.4" y="117.3" width="16.2" height="47.6" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1949.4 152.8 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1987.3" y="73.6" width="16.3" height="24.4" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <path d="M1988.3 81.0 l8 4 l-8 4" fill="none" stroke="#000000" stroke-width="2.36" />
+    <rect x="1979.7" y="121.2" width="32.1" height="32.1" rx="5.8" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <rect x="1987.4" y="128.7" width="32.1" height="32.1" rx="5.8" fill="#ffffff" stroke="#000000" stroke-width="2.36" filter="url(#shadow)" />
+    <text x="0" y="0" transform="translate(2003.5 155.2) scale(1 1)" font-family="Lato" font-size="24" font-style="normal" fill="#000000" text-anchor="middle">R</text>
+    <polygon points="2089.9,101.7 2113.5,109.5875 2113.5,156.9125 2089.9,164.8" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <text x="0" y="0" transform="translate(1696.4 187.6) scale(1.105 1.015)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">Stage 0</text>
+    <text x="0" y="0" transform="translate(1862.87 187.45) scale(1.075 0.985)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">Stage 1</text>
+    <text x="0" y="0" transform="translate(1742 108.65) scale(1.025 1.025)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">min</text>
+    <text x="0" y="0" transform="translate(1807.5 152.6) scale(0.975 1.025)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">max</text>
+    <text x="0" y="0" transform="translate(1961.5 72.3) scale(1 1)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">S</text>
+    <text x="0" y="0" transform="translate(1853.65 151.15) scale(1.075 1.0)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">Z</text>
+    <text x="0" y="0" transform="translate(2075.5 82) scale(1 1)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">f1</text>
+    <text x="0" y="0" transform="translate(2032 187.1) scale(1 1)" font-family="Lato" font-size="24" font-style="italic" fill="#000000" text-anchor="middle">f0</text>
+  </g>
+</svg>

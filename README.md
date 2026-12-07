@@ -2,26 +2,26 @@
 
 A reusable **Agent Skill** (compatible with **Codex CLI**, **Antigravity**, and **Claude Code**) for designing and generating **publication-grade academic paper vector figures (SVG)** in Python.
 
-Backed by **340 verified 1:1 vector SVG exemplars** replicated from **55 top-venue Computer Architecture & FPGA papers (ISCA, MICRO, HPCA, ASPLOS, FPGA, FCCM, FPL 2025–2026)** — every exemplar includes parameterized Python source (`draw.py`), editable vector output (`replica.svg`), preview (`replica.png`), verification metrics (`metrics.json`), and a **Text-to-Figure design card** (`design_case.md`) mapping the original paper prose to visual design choices.
+Backed by **391 verified 1:1 vector SVG exemplars** replicated from **67 top-venue Computer Architecture, EDA & FPGA papers (ISCA, MICRO, HPCA, ASPLOS, DAC, ICCAD, FPGA, FCCM, FPL 2025–2026)** — every exemplar includes parameterized Python source (`draw.py`), editable vector output (`replica.svg`), preview (`replica.png`), verification metrics (`metrics.json`), and a **Text-to-Figure design card** (`design_case.md`) mapping the original paper prose to visual design choices.
 
 ## Benchmark Summary
-- **Exemplars**: **340** verified 1:1 templates across 9 visual archetypes (**55 papers**, 7 top venues: `ISCA` 25 · `MICRO` 23 · `HPCA` 21 · `ASPLOS` 25 · `FPGA` 75 · `FCCM` 81 · `FPL` 90)
-- **Mean `ink_iou`**: **0.9536** (Median: **0.9589**)
-- **Mean `MAE`**: **2.89** (Median: **2.76**)
+- **Exemplars**: **391** verified 1:1 templates across 9 visual archetypes (**67 papers**, **9 top venues**: `ISCA` 25 · `MICRO` 23 · `HPCA` 21 · `ASPLOS` 25 · `DAC` 22 · `ICCAD` 29 · `FPGA` 75 · `FCCM` 81 · `FPL` 90)
+- **Mean `ink_iou`**: **0.9544** (Median: **0.9594**)
+- **Mean `MAE`**: **2.90** (Median: **2.79**)
 - **100% Pure Parametric Vector SVG**: Clean `<g id="...">` groups, editable text, zero raster tracing — opens directly in Inkscape, Adobe Illustrator, or Figma.
 
 ## Archetype Breakdown
 
 | Visual Archetype | Count |
 | :--- | ---: |
-| Hardware Microarchitecture & Datapath | 97 |
-| Evaluation Chart (Line / Bar / Speedup) | 86 |
-| Compiler / System Pipeline & Workflow | 70 |
-| Bit-Level / Quantization / Encoding Diagram | 31 |
+| Hardware Microarchitecture & Datapath | 109 |
+| Compiler / System Pipeline & Workflow | 89 |
+| Evaluation Chart (Line / Bar / Speedup) | 88 |
+| Bit-Level / Quantization / Encoding Diagram | 37 |
 | Pareto / Roofline / Scatter Plot | 26 |
+| Physical Packaging / Floorplan / Board | 18 |
 | System Architecture & Teaser Overview | 17 |
-| Physical Packaging / Floorplan / Board | 8 |
-| Heatmap & Coverage Matrix | 4 |
+| Heatmap & Coverage Matrix | 6 |
 | Radar & Multi-Dimensional Comparison | 1 |
 
 Browse the full indexed catalog in [references/CATALOG.md](references/CATALOG.md).

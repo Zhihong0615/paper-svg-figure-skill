@@ -1,0 +1,240 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1037" height="426" viewBox="0 0 1037 426">
+  <defs>
+    <filter id="print-edge" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.46" />
+    </filter>
+  </defs>
+  <g id="figure" filter="url(#print-edge)">
+    <rect x="0" y="0" width="1037" height="426" fill="#ffffff" />
+    <g id="sequence-attention">
+      <path d="M94,52 L269,52" stroke="#a5a5a5" stroke-width="1.4" fill="none" />
+      <path d="M267,45.5 L280.5,52 L267,58.5 Z" stroke="none" stroke-width="0" fill="#a5a5a5" />
+      <path d="M81.5,70 L81.5,228" stroke="#a5a5a5" stroke-width="1.4" fill="none" />
+      <path d="M74.5,226 L88.5,226 L81.5,239 Z" stroke="none" stroke-width="0" fill="#a5a5a5" />
+      <g transform="translate(0 426) rotate(-90)">
+        <text transform="translate(236.25 60.19) scale(0.9911 1)" font-family="Lato" font-size="23.796" font-weight="bold" letter-spacing="0.476" fill="#000000" stroke="#000000" stroke-width="0.107">Query</text>
+        <text transform="translate(217.23 81.59) scale(0.9765 1)" font-family="Liberation Sans" font-size="19.195" font-weight="normal" letter-spacing="-0.384" fill="#000000" stroke="#000000" stroke-width="0.083">seq-len order</text>
+      </g>
+      <text transform="translate(34.44 43.66) scale(0.9665 1)" font-family="Liberation Sans" font-size="31.093" font-weight="bold" letter-spacing="0" fill="#000000">(a)</text>
+      <text transform="translate(165.19 40.9) scale(0.9694 1)" font-family="Liberation Sans" font-size="27.774" font-weight="bold" letter-spacing="-0.744" fill="#000000" stroke="#000000" stroke-width="0.089">KV</text>
+      <text transform="translate(138.8 54.39) scale(0.9378 1)" font-family="Liberation Sans" font-size="19.882" font-weight="normal" letter-spacing="-0.398" fill="#000000">seq-len order</text>
+      <text transform="translate(87.64 55.75) scale(0.7567 1)" font-family="DejaVu Sans" font-size="15.041" font-weight="bold" letter-spacing="0" fill="#000000" stroke="#000000" stroke-width="0.12">0</text>
+      <text transform="translate(283.69 56.75) scale(0.891 1)" font-family="Liberation Sans" font-size="16.938" font-weight="bold" letter-spacing="0" fill="#000000" stroke="#000000" stroke-width="0.095">L</text>
+      <text transform="translate(78.06 68.63) scale(0.7811 1)" font-family="DejaVu Sans" font-size="15.355" font-weight="bold" letter-spacing="0" fill="#000000">0</text>
+      <text transform="translate(77.05 251.54) scale(0.9355 1)" font-family="Liberation Sans" font-size="16.91" font-weight="bold" letter-spacing="0" fill="#000000" stroke="#000000" stroke-width="0.041">L</text>
+      <rect x="20.3" y="259.4" width="301" height="31.3" fill="#d8d8d8" />
+      <g id="kv-rank-bands">
+        <rect x="88.4" y="57.5" width="32.39999999999999" height="201" fill="#4a94a7" />
+        <rect x="120.8" y="57.5" width="34.2" height="201" fill="#b7dde8" />
+        <rect x="155" y="57.5" width="34.69999999999999" height="201" fill="#e9f4f8" />
+        <rect x="189.7" y="57.5" width="34.5" height="201" fill="#e9f4f8" />
+        <rect x="224.2" y="57.5" width="34.30000000000001" height="201" fill="#b7dde8" />
+        <rect x="258.5" y="57.5" width="32.10000000000002" height="201" fill="#4a94a7" />
+        <rect x="88.4" y="258.5" width="32.39999999999999" height="23" fill="#458fa2" />
+        <rect x="258" y="258.5" width="33" height="23" fill="#458fa2" />
+      </g>
+      <path d="M88.4,58.5 V57.5 H290.0 V258.5 H88.4" stroke="#000000" stroke-width="2" fill="none" />
+      <path d="M285,55.6 L292.3,55.6" stroke="#000000" stroke-width="1.9" fill="none" />
+      <g id="selected-attention">
+        <path d="M89.3,61 L89.3,281" stroke="#ea7717" stroke-width="1.8" fill="none" stroke-dasharray="15.3 8.2" />
+        <path d="M93.3,68.7 L93.3,281" stroke="#ea7717" stroke-width="1.8" fill="none" stroke-dasharray="15.3 8.2" />
+        <path d="M100.2,71.8 L100.2,281" stroke="#ea7717" stroke-width="1.8" fill="none" stroke-dasharray="15.3 8.2" />
+        <path d="M154.5,123 L154.5,258" stroke="#ea7717" stroke-width="1.8" fill="none" stroke-dasharray="15.3 8.2" />
+        <path d="M89,61.6 L315.5,281.6" stroke="#ea7717" stroke-width="1.8" fill="none" stroke-dasharray="15.3 8.2" />
+        <path d="M89,64.8 L307.2,281.6" stroke="#ea7717" stroke-width="1.8" fill="none" stroke-dasharray="15.3 8.2" />
+        <path d="M89,77.5 L298.2,281.6" stroke="#ea7717" stroke-width="1.8" fill="none" stroke-dasharray="15.3 8.2" />
+        <path d="M89,90.7 L284.6,281.6" stroke="#ea7717" stroke-width="1.8" fill="none" stroke-dasharray="15.3 8.2" />
+        <path d="M89,117.4 L230.9,258" stroke="#ea7717" stroke-width="1.8" fill="none" stroke-dasharray="15.3 8.2" />
+        <path d="M89,212.2 L134.3,258" stroke="#ea7717" stroke-width="1.8" fill="none" stroke-dasharray="15.3 8.2" />
+      </g>
+      <path d="M88.5,60 L317.5,282 H272 L104.6,115.5 V282 H87.6 Z" stroke="none" stroke-width="0" fill="#fff2cc" opacity="0.5" />
+      <path d="M121,196 L107,196" stroke="#000000" stroke-width="1.4" fill="none" />
+      <path d="M111,189 L97,196 L111,203 Z" stroke="none" stroke-width="0" fill="#000000" />
+      <path d="M208,145 L201,157" stroke="#000000" stroke-width="1.4" fill="none" />
+      <path d="M196.8,149.5 L209,156.9 L195,166 Z" stroke="none" stroke-width="0" fill="#000000" />
+      <text transform="translate(117.79 191.81) scale(1.0079 1)" font-family="Liberation Sans" font-size="19.144" font-weight="normal" letter-spacing="-0.766" fill="#000000" stroke="#000000" stroke-width="0.153">vert.</text>
+      <text transform="translate(120.84 211.15) scale(1.0337 1)" font-family="Liberation Sans" font-size="18.83" font-weight="normal" letter-spacing="-0.714" fill="#000000" stroke="#000000" stroke-width="0.175">line</text>
+      <text transform="translate(188.98 124.03) scale(0.9977 1)" font-family="Inter" font-size="18.577" font-weight="normal" letter-spacing="-0.743" fill="#000000">diag.</text>
+      <text transform="translate(188.38 143.82) scale(0.966 1)" font-family="Liberation Sans" font-size="19.185" font-weight="normal" letter-spacing="-0.384" fill="#000000" stroke="#000000" stroke-width="0.083">slash</text>
+      <text transform="translate(33.12 270.08) scale(0.9732 1)" font-family="Liberation Sans" font-size="19.269" font-weight="normal" letter-spacing="-0.385" fill="#000000" stroke="#000000" stroke-width="0.133">new</text>
+      <text transform="translate(20.25 286.05) scale(0.9829 1)" font-family="Liberation Sans" font-size="19.273" font-weight="normal" letter-spacing="-0.385" fill="#000000" stroke="#000000" stroke-width="0.108">decode</text>
+      <g id="hot-kv-cache">
+        <path d="M84,257 H106 V281 H84 Z" stroke="#c00000" stroke-width="3" fill="none" stroke-dasharray="3 6" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M247,257 H292 L317,282 H274 Z" stroke="#c00000" stroke-width="3" fill="none" stroke-dasharray="3 6" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M96,283 Q104,290 110,290.5 H274 Q283,289 289,283 M192.5,290.5 v9" stroke="#c00000" stroke-width="4" fill="none" stroke-linecap="round" />
+        <text transform="translate(94.33 315.0) scale(0.9734 1)" font-family="Liberation Sans" font-size="23.505" font-weight="bold" letter-spacing="-0.47" fill="#c00000" stroke="#c00000" stroke-width="0.071">hot KV caches are</text>
+        <text transform="translate(96.52 333.78) scale(1.0202 1)" font-family="Liberation Sans" font-size="23.375" font-weight="bold" letter-spacing="-0.935" fill="#c00000">in the same rank !</text>
+      </g>
+      <g id="sequence-legend">
+        <rect x="20.8" y="342.2" width="24" height="24" fill="#dcedf3" />
+        <rect x="128.8" y="342.2" width="24" height="24" fill="#9cd2e0" />
+        <rect x="225.3" y="342.2" width="24" height="24" fill="#4a94a7" />
+        <rect x="21.1" y="372.4" width="30.3" height="24" fill="#ffecb3" />
+        <path d="M51.4,372.4 L51.4,396.4" stroke="#a5a5a5" stroke-width="1" fill="none" />
+        <path d="M212,383.2 L234,383.2" stroke="#ea7717" stroke-width="3.2" fill="none" stroke-dasharray="3 5.5" stroke-linecap="round" />
+        <path d="M212,387.6 L234,387.6" stroke="#ea7717" stroke-width="3.2" fill="none" stroke-dasharray="3 5.5" stroke-linecap="round" />
+        <text transform="translate(48.75 359.74) scale(0.949 1)" font-family="Liberation Sans" font-size="19.948" font-weight="bold" letter-spacing="-0.399" fill="#000000">Rank 0</text>
+        <text transform="translate(157.05 359.77) scale(0.9604 1)" font-family="Liberation Sans" font-size="19.862" font-weight="bold" letter-spacing="-0.397" fill="#000000">Rank 1</text>
+        <text transform="translate(253.18 359.78) scale(0.9467 1)" font-family="Liberation Sans" font-size="20.106" font-weight="bold" letter-spacing="-0.402" fill="#000000">Rank 2</text>
+        <text transform="translate(56.22 385.59) scale(1.0243 1)" font-family="Liberation Sans" font-size="19.228" font-weight="bold" letter-spacing="-0.769" fill="#000000" stroke="#000000" stroke-width="0.132">Area with high</text>
+        <text transform="translate(75.02 401.68) scale(0.9475 1)" font-family="Liberation Sans" font-size="19.768" font-weight="bold" letter-spacing="-0.395" fill="#000000" stroke="#000000" stroke-width="-0.003">attn. prob.</text>
+        <text transform="translate(237.25 385.47) scale(1.0278 1)" font-family="Liberation Sans" font-size="19.131" font-weight="bold" letter-spacing="-0.765" fill="#000000" stroke="#000000" stroke-width="0.021">selected</text>
+        <text transform="translate(254.68 401.24) scale(1.0166 1)" font-family="Liberation Sans" font-size="19.561" font-weight="bold" letter-spacing="-0.782" fill="#000000">attn.</text>
+      </g>
+    </g>
+    <g id="head-tail-assignment">
+      <rect x="369.36" y="54.38" width="211.67999999999995" height="211.5" fill="#f2f2f2" />
+      <rect x="369.36" y="54.38" width="34.889999999999986" height="36.419999999999995" fill="#31859b" />
+      <rect x="369.36" y="90.8" width="34.889999999999986" height="34.95" fill="#3ec8d2" />
+      <rect x="404.25" y="90.8" width="35.10000000000002" height="34.95" fill="#3ec8d2" />
+      <rect x="369.36" y="125.75" width="34.889999999999986" height="35.03" fill="#d2e6f1" />
+      <rect x="404.25" y="125.75" width="35.10000000000002" height="35.03" fill="#d2e6f1" />
+      <rect x="439.35" y="125.75" width="35.339999999999975" height="35.03" fill="#d2e6f1" />
+      <rect x="369.36" y="160.78" width="34.889999999999986" height="35.109999999999985" fill="#d2e6f1" />
+      <rect x="404.25" y="160.78" width="35.10000000000002" height="35.109999999999985" fill="#d2e6f1" />
+      <rect x="439.35" y="160.78" width="35.339999999999975" height="35.109999999999985" fill="#d2e6f1" />
+      <rect x="474.69" y="160.78" width="34.870000000000005" height="35.109999999999985" fill="#d2e6f1" />
+      <rect x="369.36" y="195.89" width="34.889999999999986" height="34.910000000000025" fill="#3ec8d2" />
+      <rect x="404.25" y="195.89" width="35.10000000000002" height="34.910000000000025" fill="#3ec8d2" />
+      <rect x="439.35" y="195.89" width="35.339999999999975" height="34.910000000000025" fill="#3ec8d2" />
+      <rect x="474.69" y="195.89" width="34.870000000000005" height="34.910000000000025" fill="#3ec8d2" />
+      <rect x="509.56" y="195.89" width="35.05000000000001" height="34.910000000000025" fill="#3ec8d2" />
+      <rect x="369.36" y="230.8" width="34.889999999999986" height="35.079999999999984" fill="#31859b" />
+      <rect x="404.25" y="230.8" width="35.10000000000002" height="35.079999999999984" fill="#31859b" />
+      <rect x="439.35" y="230.8" width="35.339999999999975" height="35.079999999999984" fill="#31859b" />
+      <rect x="474.69" y="230.8" width="34.870000000000005" height="35.079999999999984" fill="#31859b" />
+      <rect x="509.56" y="230.8" width="35.05000000000001" height="35.079999999999984" fill="#31859b" />
+      <rect x="544.61" y="230.8" width="36.42999999999995" height="35.079999999999984" fill="#31859b" />
+      <path d="M404.25,54.38 L404.25,265.88" stroke="#000000" stroke-width="1.95" fill="none" />
+      <path d="M439.35,54.38 L439.35,265.88" stroke="#000000" stroke-width="2.1" fill="none" />
+      <path d="M474.69,54.38 L474.69,265.88" stroke="#000000" stroke-width="2.42" fill="none" />
+      <path d="M509.56,54.38 L509.56,265.88" stroke="#000000" stroke-width="2.05" fill="none" />
+      <path d="M544.61,54.38 L544.61,265.88" stroke="#000000" stroke-width="2.1" fill="none" />
+      <path d="M369.36,90.8 L581.04,90.8" stroke="#000000" stroke-width="1.85" fill="none" />
+      <path d="M369.36,125.75 L581.04,125.75" stroke="#000000" stroke-width="2.09" fill="none" />
+      <path d="M369.36,160.78 L581.04,160.78" stroke="#000000" stroke-width="2.12" fill="none" />
+      <path d="M369.36,195.89 L581.04,195.89" stroke="#000000" stroke-width="2.07" fill="none" />
+      <path d="M369.36,230.8 L581.04,230.8" stroke="#000000" stroke-width="2" fill="none" />
+      <rect x="369.36" y="54.38" width="211.67999999999995" height="211.5" fill="none" stroke="#000000" stroke-width="4.8" stroke-linejoin="round" />
+      <rect x="464" y="58" width="111" height="28" fill="#ffffff" opacity="0.8" />
+      <path d="M369.36,73 A33.75,89.0 0 0 0 369.36,251" stroke="#31859b" stroke-width="2.9" fill="none" />
+      <path d="M369.36,108 A22.5,55.0 0 0 0 369.36,218" stroke="#3ec8d2" stroke-width="2.9" fill="none" />
+      <path d="M369.36,143 A11.25,20.0 0 0 0 369.36,183" stroke="#d2e6f1" stroke-width="2.9" fill="none" />
+      <text transform="translate(319.97 43.47) scale(1.0111 1)" font-family="Liberation Sans" font-size="30.763" font-weight="bold" letter-spacing="-0.615" fill="#000000">(b)</text>
+      <text transform="translate(361.51 49.13) scale(0.9578 1)" font-family="Lato" font-size="23.158" font-weight="bold" letter-spacing="-0.09" fill="#000000" stroke="#000000" stroke-width="0.185">KV</text>
+      <text transform="translate(392.88 48.56) scale(1.0455 1)" font-family="Inter" font-size="17.476" font-weight="normal" letter-spacing="0" fill="#000000" stroke="#000000" stroke-width="0.098">1</text>
+      <text transform="translate(417.4 47.34) scale(1.0298 1)" font-family="Liberation Sans" font-size="19.601" font-weight="normal" letter-spacing="0" fill="#000000" stroke="#000000" stroke-width="0.226">2</text>
+      <text transform="translate(454.16 47.1) scale(0.9558 1)" font-family="Inter" font-size="18.335" font-weight="normal" letter-spacing="0" fill="#000000" stroke="#000000" stroke-width="0.235">3</text>
+      <text transform="translate(490.1 46.98) scale(0.9966 1)" font-family="DejaVu Sans" font-size="17.312" font-weight="normal" letter-spacing="0" fill="#000000" stroke="#000000" stroke-width="0.258">4</text>
+      <text transform="translate(523.35 47.09) scale(0.9426 1)" font-family="Inter" font-size="18.5" font-weight="normal" letter-spacing="0" fill="#000000" stroke="#000000" stroke-width="0.281">5</text>
+      <text transform="translate(558.47 47.12) scale(0.989 1)" font-family="Inter" font-size="18.46" font-weight="normal" letter-spacing="0" fill="#000000" stroke="#000000" stroke-width="0.083">6</text>
+      <text transform="translate(466.11 81.51) scale(0.9706 1)" font-family="Liberation Sans" font-size="27.762" font-weight="bold" letter-spacing="-0.555" fill="#000000">head-tail</text>
+      <text transform="translate(583.49 68.92) scale(1.0375 1)" font-family="Inter" font-size="23.911" font-weight="bold" letter-spacing="0" fill="#000000">Q</text>
+      <text transform="translate(585.91 87.5) scale(1.1672 1)" font-family="Inter" font-size="17.722" font-weight="normal" letter-spacing="0" fill="#31859b" stroke="#31859b" stroke-width="0.269">1</text>
+      <text transform="translate(585.98 114.33) scale(1.0392 1)" font-family="Liberation Sans" font-size="19.732" font-weight="normal" letter-spacing="0" fill="#3ec8d2" stroke="#3ec8d2" stroke-width="0.278">2</text>
+      <text transform="translate(586.15 149.01) scale(0.9467 1)" font-family="Inter" font-size="18.753" font-weight="normal" letter-spacing="0" fill="#d2e6f1" stroke="#d2e6f1" stroke-width="1.008">3</text>
+      <text transform="translate(585.26 183.72) scale(1.0377 1)" font-family="DejaVu Sans" font-size="18.699" font-weight="normal" letter-spacing="0" fill="#d2e6f1" stroke="#d2e6f1" stroke-width="0.957">4</text>
+      <text transform="translate(586.33 218.38) scale(0.9466 1)" font-family="Inter" font-size="19.083" font-weight="normal" letter-spacing="0" fill="#3ec8d2" stroke="#3ec8d2" stroke-width="0.198">5</text>
+      <text transform="translate(585.51 253.15) scale(1.0157 1)" font-family="Inter" font-size="18.891" font-weight="normal" letter-spacing="0" fill="#31859b" stroke="#31859b" stroke-width="0.236">6</text>
+    </g>
+    <g id="interleaved-assignment">
+      <rect x="647.01" y="54.38" width="211.69000000000005" height="211.5" fill="#f2f2f2" />
+      <rect x="647.01" y="54.38" width="34.930000000000064" height="36.419999999999995" fill="#31859b" />
+      <rect x="647.01" y="90.8" width="34.930000000000064" height="34.95" fill="#3ec8d2" />
+      <rect x="681.94" y="90.8" width="35.0" height="34.95" fill="#3ec8d2" />
+      <rect x="647.01" y="125.75" width="34.930000000000064" height="35.03" fill="#d2e6f1" />
+      <rect x="681.94" y="125.75" width="35.0" height="35.03" fill="#d2e6f1" />
+      <rect x="716.94" y="125.75" width="35.43999999999994" height="35.03" fill="#d2e6f1" />
+      <rect x="647.01" y="160.78" width="34.930000000000064" height="35.109999999999985" fill="#31859b" />
+      <rect x="681.94" y="160.78" width="35.0" height="35.109999999999985" fill="#31859b" />
+      <rect x="752.38" y="160.78" width="34.73000000000002" height="35.109999999999985" fill="#31859b" />
+      <rect x="647.01" y="195.89" width="34.930000000000064" height="34.910000000000025" fill="#3ec8d2" />
+      <rect x="716.94" y="195.89" width="35.43999999999994" height="34.910000000000025" fill="#3ec8d2" />
+      <rect x="787.11" y="195.89" width="35.15999999999997" height="34.910000000000025" fill="#3ec8d2" />
+      <rect x="647.01" y="230.8" width="34.930000000000064" height="35.079999999999984" fill="#d2e6f1" />
+      <rect x="752.38" y="230.8" width="34.73000000000002" height="35.079999999999984" fill="#d2e6f1" />
+      <rect x="822.27" y="230.8" width="36.430000000000064" height="35.079999999999984" fill="#d2e6f1" />
+      <path d="M681.94,54.38 L681.94,265.88" stroke="#000000" stroke-width="1.95" fill="none" />
+      <path d="M716.94,54.38 L716.94,265.88" stroke="#000000" stroke-width="2.1" fill="none" />
+      <path d="M752.38,54.38 L752.38,265.88" stroke="#000000" stroke-width="2.42" fill="none" />
+      <path d="M787.11,54.38 L787.11,265.88" stroke="#000000" stroke-width="2.05" fill="none" />
+      <path d="M822.27,54.38 L822.27,265.88" stroke="#000000" stroke-width="2.1" fill="none" />
+      <path d="M647.01,90.8 L858.7,90.8" stroke="#000000" stroke-width="1.85" fill="none" />
+      <path d="M647.01,125.75 L858.7,125.75" stroke="#000000" stroke-width="2.09" fill="none" />
+      <path d="M647.01,160.78 L858.7,160.78" stroke="#000000" stroke-width="2.12" fill="none" />
+      <path d="M647.01,195.89 L858.7,195.89" stroke="#000000" stroke-width="2.07" fill="none" />
+      <path d="M647.01,230.8 L858.7,230.8" stroke="#000000" stroke-width="2" fill="none" />
+      <rect x="647.01" y="54.38" width="211.69000000000005" height="211.5" fill="none" stroke="#000000" stroke-width="4.8" stroke-linejoin="round" />
+      <rect x="713.5" y="58" width="137" height="28" fill="#ffffff" opacity="0.8" />
+      <path d="M647.01,73 A29.25,55.0 0 0 0 647.01,183" stroke="#31859b" stroke-width="2.9" fill="none" />
+      <path d="M647.01,106 A29.25,55.0 0 0 0 647.01,216" stroke="#3ec8d2" stroke-width="2.9" fill="none" />
+      <path d="M647.01,141 A29.25,55.0 0 0 0 647.01,251" stroke="#d2e6f1" stroke-width="2.9" fill="none" />
+      <text transform="translate(594.39 43.15) scale(0.9339 1)" font-family="Liberation Sans" font-size="30.999" font-weight="bold" letter-spacing="0.62" fill="#000000">(c)</text>
+      <text transform="translate(636.59 49.3) scale(0.9609 1)" font-family="Lato" font-size="22.983" font-weight="bold" letter-spacing="0.179" fill="#000000" stroke="#000000" stroke-width="0.397">KV</text>
+      <text transform="translate(668.25 47.89) scale(1.0455 1)" font-family="Inter" font-size="17.252" font-weight="normal" letter-spacing="0" fill="#000000">1</text>
+      <text transform="translate(693.43 47.92) scale(1.124 1)" font-family="Lato" font-size="19.106" font-weight="normal" letter-spacing="0" fill="#000000">2</text>
+      <text transform="translate(729.46 47.93) scale(0.9592 1)" font-family="Inter" font-size="18.304" font-weight="normal" letter-spacing="0" fill="#000000" stroke="#000000" stroke-width="0.12">3</text>
+      <text transform="translate(762.37 48.18) scale(0.9574 1)" font-family="DejaVu Sans" font-size="17.985" font-weight="normal" letter-spacing="0" fill="#000000" stroke="#000000" stroke-width="0.245">4</text>
+      <text transform="translate(798.82 48.63) scale(0.9703 1)" font-family="Inter" font-size="18.88" font-weight="normal" letter-spacing="0" fill="#000000" stroke="#000000" stroke-width="0.106">5</text>
+      <text transform="translate(831.56 48.56) scale(1.034 1)" font-family="Inter" font-size="18.476" font-weight="normal" letter-spacing="0" fill="#000000" stroke="#000000" stroke-width="0.068">6</text>
+      <text transform="translate(715.84 81.97) scale(0.97 1)" font-family="Liberation Sans" font-size="27.724" font-weight="bold" letter-spacing="-0.554" fill="#000000" stroke="#000000" stroke-width="0.067">interleaved</text>
+      <text transform="translate(859.86 68.87) scale(1.0724 1)" font-family="Inter" font-size="23.721" font-weight="bold" letter-spacing="0" fill="#000000">Q</text>
+      <text transform="translate(862.83 87.77) scale(1.1806 1)" font-family="Inter" font-size="17.763" font-weight="normal" letter-spacing="0" fill="#31859b" stroke="#31859b" stroke-width="0.119">1</text>
+      <text transform="translate(863.12 114.3) scale(1.0475 1)" font-family="Liberation Sans" font-size="19.67" font-weight="normal" letter-spacing="0" fill="#3ec8d2" stroke="#3ec8d2" stroke-width="0.205">2</text>
+      <text transform="translate(863.18 148.83) scale(0.98 1)" font-family="Inter" font-size="18.327" font-weight="normal" letter-spacing="0" fill="#d2e6f1" stroke="#d2e6f1" stroke-width="0.249">3</text>
+      <text transform="translate(863.32 183.59) scale(0.9185 1)" font-family="DejaVu Sans" font-size="18.869" font-weight="normal" letter-spacing="0" fill="#31859b" stroke="#31859b" stroke-width="0.329">4</text>
+      <text transform="translate(863.42 218.41) scale(0.9433 1)" font-family="Inter" font-size="19.125" font-weight="normal" letter-spacing="0" fill="#3ec8d2" stroke="#3ec8d2" stroke-width="0.153">5</text>
+      <text transform="translate(862.7 253.11) scale(1.0011 1)" font-family="Inter" font-size="18.882" font-weight="normal" letter-spacing="0" fill="#d2e6f1" stroke="#d2e6f1" stroke-width="0.106">6</text>
+      <text transform="translate(910.49 92.56) scale(0.9952 1)" font-family="Liberation Sans" font-size="23.323" font-weight="bold" letter-spacing="-1.399" fill="#7f7f7f" stroke="#7f7f7f" stroke-width="0.086">Trivial for</text>
+      <text transform="translate(894.11 112.32) scale(1.0059 1)" font-family="Liberation Sans" font-size="23.052" font-weight="bold" letter-spacing="-1.383" fill="#7f7f7f" stroke="#7f7f7f" stroke-width="0.026">long context</text>
+      <text transform="translate(918.67 186.42) scale(0.9901 1)" font-family="Liberation Sans" font-size="24.022" font-weight="bold" letter-spacing="-1.441" fill="#c00000">Same</text>
+      <text transform="translate(915.68 209.74) scale(1.0423 1)" font-family="Liberation Sans" font-size="22.858" font-weight="bold" letter-spacing="-1.371" fill="#c00000">comp.</text>
+      <text transform="translate(919.63 233.54) scale(0.9799 1)" font-family="Inter" font-size="23.17" font-weight="bold" letter-spacing="-0.927" fill="#c00000">load !</text>
+      <path d="M880,54.5 Q890,57.5 891,63.5 V113.5 Q891,119.5 880,123.5" stroke="#7f7f7f" stroke-width="4" fill="none" stroke-linecap="round" />
+      <path d="M891,89.0 L901,89.0" stroke="#7f7f7f" stroke-width="4" fill="none" stroke-linecap="round" />
+      <path d="M880,131.5 Q890,134.5 891,140.5 V255.8 Q891,261.8 880,265.8" stroke="#c00000" stroke-width="4" fill="none" stroke-linecap="round" />
+      <path d="M891,198.65 L901,198.65" stroke="#c00000" stroke-width="4" fill="none" stroke-linecap="round" />
+    </g>
+    <g id="matrix-legend">
+      <rect x="369.5" y="275.3" width="24" height="24" fill="#31859b" />
+      <rect x="471.2" y="275.3" width="24" height="24" fill="#3ec8d2" />
+      <rect x="571" y="275.3" width="24" height="24" fill="#d7e9f3" />
+      <rect x="699.2" y="275.3" width="24" height="24" fill="#92cddc" stroke="#000000" stroke-width="1.9" />
+      <rect x="775" y="275.3" width="24" height="24" fill="#f2f2f2" stroke="#000000" stroke-width="1.9" />
+      <text transform="translate(397.11 293.18) scale(0.9592 1)" font-family="Liberation Sans" font-size="19.705" font-weight="bold" letter-spacing="-0.394" fill="#000000" stroke="#000000" stroke-width="0.158">Rank 0</text>
+      <text transform="translate(498.34 292.77) scale(1.0073 1)" font-family="Inter" font-size="19.048" font-weight="bold" letter-spacing="-0.381" fill="#000000">Rank 1</text>
+      <text transform="translate(599.1 292.91) scale(0.9577 1)" font-family="Liberation Sans" font-size="19.897" font-weight="bold" letter-spacing="-0.398" fill="#000000">Rank 2</text>
+      <text transform="translate(727.35 294.24) scale(1.003 1)" font-family="Inter" font-size="22.626" font-weight="bold" letter-spacing="-0.905" fill="#000000">attn</text>
+      <text transform="translate(801.49 294.24) scale(1.03 1)" font-family="Liberation Sans" font-size="23.229" font-weight="bold" letter-spacing="-0.929" fill="#000000">no attn</text>
+    </g>
+    <g id="workload-summary">
+      <path d="M339,367.9 L898.3,367.9" stroke="#31859b" stroke-width="2.8" fill="none" stroke-dasharray="3 5.822" stroke-dashoffset="-0.6" stroke-linecap="round" />
+      <path d="M339,398.8 L898.3,398.8" stroke="#31859b" stroke-width="2.8" fill="none" stroke-dasharray="3 5.822" stroke-dashoffset="1.3" stroke-linecap="round" />
+      <path d="M339,367.9 L339,398.8" stroke="#31859b" stroke-width="2.8" fill="none" stroke-dasharray="3 5.822" stroke-dashoffset="0" stroke-linecap="round" />
+      <path d="M898.3,367.9 L898.3,398.8" stroke="#31859b" stroke-width="2.8" fill="none" stroke-dasharray="3 5.822" stroke-dashoffset="0" stroke-linecap="round" />
+      <text transform="translate(340.42 358.97) scale(1.1207 1)" font-family="Lato" font-size="23.313" font-weight="bold" letter-spacing="-0.933" fill="#a5a5a5">Full At.</text>
+      <text transform="translate(348.2 389.41) scale(0.9869 1)" font-family="Liberation Sans" font-size="24.161" font-weight="bold" letter-spacing="-1.45" fill="#000000">SpAt.</text>
+      <text transform="translate(434.79 337.4) scale(1.045 1)" font-family="Liberation Sans" font-size="22.903" font-weight="bold" letter-spacing="-1.374" fill="#000000">comp</text>
+      <text transform="translate(513.6 337.47) scale(1.0228 1)" font-family="Liberation Sans" font-size="23.169" font-weight="bold" letter-spacing="-0.463" fill="#000000">mem-acc</text>
+      <text transform="translate(707.76 337.88) scale(1.0394 1)" font-family="Liberation Sans" font-size="22.903" font-weight="bold" letter-spacing="-1.374" fill="#000000">comp</text>
+      <text transform="translate(790.66 337.92) scale(1.0289 1)" font-family="Liberation Sans" font-size="23.03" font-weight="bold" letter-spacing="-0.461" fill="#000000">mem-acc</text>
+      <text transform="translate(430.22 360.19) scale(1.05 1)" font-family="Liberation Sans" font-size="22.93" font-weight="normal" letter-spacing="-1.376" fill="#a5a5a5">balance</text>
+      <text transform="translate(515.04 360.16) scale(1.0485 1)" font-family="Liberation Sans" font-size="22.942" font-weight="normal" letter-spacing="-1.377" fill="#a5a5a5">balance</text>
+      <text transform="translate(685.32 360.68) scale(1.0374 1)" font-family="Liberation Sans" font-size="23.127" font-weight="normal" letter-spacing="-1.388" fill="#a5a5a5">imbalance</text>
+      <text transform="translate(793.45 360.66) scale(1.0445 1)" font-family="Liberation Sans" font-size="23.083" font-weight="normal" letter-spacing="-1.385" fill="#a5a5a5">imbalance</text>
+      <text transform="translate(430.16 390.2) scale(1.0643 1)" font-family="Liberation Sans" font-size="22.647" font-weight="normal" letter-spacing="-1.359" fill="#2ba415">balance</text>
+      <text transform="translate(541.35 390.22) scale(1.0135 1)" font-family="Inter" font-size="22.25" font-weight="normal" letter-spacing="-1.335" fill="#c00000">imbalance</text>
+      <text transform="translate(698.41 390.71) scale(1.0619 1)" font-family="Liberation Sans" font-size="22.677" font-weight="normal" letter-spacing="-1.361" fill="#2ba415">balance</text>
+      <text transform="translate(817.1 391.19) scale(1.0613 1)" font-family="Liberation Sans" font-size="22.735" font-weight="normal" letter-spacing="-1.364" fill="#2ba415" stroke="#2ba415" stroke-width="0.127">balance</text>
+      <circle cx="528.5" cy="383.3" r="11.9" fill="none" stroke="#c00000" stroke-width="1.8" />
+      <circle cx="524.4" cy="381.2" r="1.45" fill="#c00000" />
+      <circle cx="532.6" cy="381.2" r="1.45" fill="#c00000" />
+      <path d="M522.4,390.3 Q528.5,382.8 534.6,390.3" stroke="#c00000" stroke-width="1.7" fill="none" />
+      <circle cx="805.3" cy="383.3" r="11.9" fill="none" stroke="#2ba415" stroke-width="1.8" />
+      <circle cx="801.1999999999999" cy="381.2" r="1.45" fill="#2ba415" />
+      <circle cx="809.4" cy="381.2" r="1.45" fill="#2ba415" />
+      <path d="M799.1999999999999,385.3 Q805.3,395.3 811.4,385.3" stroke="#2ba415" stroke-width="1.7" fill="none" />
+    </g>
+  </g>
+</svg>

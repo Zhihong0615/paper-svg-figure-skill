@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="Liberation Serif" fill="#000000" xmlns="http://www.w3.org/2000/svg" width="913" height="439" viewBox="0 0 913 439">
+  <title>Area breakdown of the Adana accelerator and MM engine</title>
+  <rect width="913" height="439" fill="#ffffff" />
+  <defs>
+    <clipPath id="page-crop">
+      <rect x="20" y="20" width="873" height="12" />
+    </clipPath>
+  </defs>
+  <g id="preceding-paragraph" clip-path="url(#page-crop)">
+    <text font-size="38" x="-16" y="21">breakdown</text>
+    <text font-size="38" x="164" y="21">of</text>
+    <text font-size="38" x="203" y="21">the</text>
+    <text font-size="38" x="261" y="21">components</text>
+    <text font-size="38" x="457" y="21">in</text>
+    <text font-size="38" x="497" y="21">the</text>
+    <text font-size="38" x="555" y="21">Adana</text>
+    <text font-size="38" x="657" y="21">accelerator.</text>
+  </g>
+  <g id="accelerator">
+    <g id="accelerator-sectors">
+      <g id="sector-MM">
+        <path d="M 294.87 202.43 L 358.450 92.306 A 127.16 127.16 0 0 0 171.519 171.538 Z" fill="#7f7f7f" opacity="0.5" transform="translate(4.41 4.41)" />
+        <path d="M 294.87 202.43 L 358.450 92.306 A 127.16 127.16 0 0 0 171.519 171.538 Z" fill="#ffc866" />
+      </g>
+      <g id="sector-QUANT">
+        <path d="M 290.25 210.08 L 166.899 179.188 A 127.16 127.16 0 0 0 173.522 260.520 Z" fill="#7f7f7f" opacity="0.5" transform="translate(4.41 4.41)" />
+        <path d="M 290.25 210.08 L 166.899 179.188 A 127.16 127.16 0 0 0 173.522 260.520 Z" fill="#a3a3ee" />
+      </g>
+      <g id="sector-SRAM">
+        <path d="M 302.93 215.16 L 186.202 265.600 A 127.16 127.16 0 1 0 366.510 105.036 Z" fill="#7f7f7f" opacity="0.5" transform="translate(4.41 4.41)" />
+        <path d="M 302.93 215.16 L 186.202 265.600 A 127.16 127.16 0 1 0 366.510 105.036 Z" fill="#c1e083" />
+      </g>
+    </g>
+    <g id="accelerator-labels">
+      <g id="label-MM">
+        <text font-size="26" text-anchor="middle" transform="translate(266.5 150) scale(0.955 1)">MM</text>
+        <text font-size="24" text-anchor="middle" transform="translate(211.1 94.7) scale(0.98 1)">29.4%</text>
+      </g>
+      <g id="label-QUANT">
+        <text font-size="26" text-anchor="middle" transform="translate(220.25 225.1) scale(0.955 1)">QUANT</text>
+        <text font-size="24" text-anchor="middle" transform="translate(139.4 229.6) scale(0.98 1)">10.4%</text>
+      </g>
+      <g id="label-SRAM">
+        <text font-size="26" text-anchor="middle" transform="translate(337 265) scale(0.955 1)">SRAM</text>
+        <text font-size="24" text-anchor="middle" transform="translate(405.8 336.9) scale(0.98 1)">60.2%</text>
+      </g>
+    </g>
+    <g id="accelerator-caption">
+      <text font-size="31" x="204.05 212.89 226.96 236.05 243.81 264.88 278.06 291.24 305.00 313.13 326.90 338.36 352.43 362.16 377.68" y="411">(a) Accelerator</text>
+    </g>
+  </g>
+  <g id="mm-engine">
+    <g id="mm-engine-sectors">
+      <g id="sector-DEC">
+        <path d="M 747.36 213.5 L 630.039 256.201 A 124.85 124.85 0 0 0 631.487 259.987 Z" fill="#7f7f7f" opacity="0.5" transform="translate(4.41 4.41)" />
+        <path d="M 747.36 213.5 L 630.039 256.201 A 124.85 124.85 0 0 0 631.487 259.987 Z" fill="#a5a5a5" />
+      </g>
+      <g id="sector-PE">
+        <path d="M 763.26 217.47 L 647.387 263.957 A 124.85 124.85 0 1 0 825.156 109.043 Z" fill="#7f7f7f" opacity="0.5" transform="translate(4.41 4.41)" />
+        <path d="M 763.26 217.47 L 647.387 263.957 A 124.85 124.85 0 1 0 825.156 109.043 Z" fill="#ffe24c" />
+      </g>
+      <g id="sector-AT">
+        <path d="M 758.58 200.12 L 820.476 91.693 A 124.85 124.85 0 0 0 740.945 76.522 Z" fill="#7f7f7f" opacity="0.5" transform="translate(4.41 4.41)" />
+        <path d="M 758.58 200.12 L 820.476 91.693 A 124.85 124.85 0 0 0 740.945 76.522 Z" fill="#aadcfa" />
+      </g>
+      <g id="sector-DQ">
+        <path d="M 749.33 203.18 L 731.695 79.582 A 124.85 124.85 0 0 0 624.663 196.428 Z" fill="#7f7f7f" opacity="0.5" transform="translate(4.41 4.41)" />
+        <path d="M 749.33 203.18 L 731.695 79.582 A 124.85 124.85 0 0 0 624.663 196.428 Z" fill="#f3a5a5" />
+      </g>
+      <g id="sector-ACC">
+        <path d="M 746.83 211.4 L 622.163 204.648 A 124.85 124.85 0 0 0 629.509 254.101 Z" fill="#7f7f7f" opacity="0.5" transform="translate(4.41 4.41)" />
+        <path d="M 746.83 211.4 L 622.163 204.648 A 124.85 124.85 0 0 0 629.509 254.101 Z" fill="#e6bbe6" />
+      </g>
+    </g>
+    <g id="mm-engine-labels">
+      <g id="label-DEC">
+        <text font-size="26" text-anchor="middle" transform="translate(687 260) scale(0.955 1)">DEC</text>
+        <text font-size="24" text-anchor="middle" transform="translate(608.5 274.8) scale(0.98 1)">0.5%</text>
+      </g>
+      <g id="label-PE">
+        <text font-size="26" text-anchor="middle" transform="translate(802.5 267) scale(0.955 1)">PE</text>
+        <text font-size="24" text-anchor="middle" transform="translate(863 338.1) scale(0.98 1)">60.7%</text>
+      </g>
+      <g id="label-AT">
+        <text font-size="26" text-anchor="middle" transform="translate(772 135) scale(1.05 1)">AT</text>
+        <text font-size="24" text-anchor="middle" transform="translate(837.9 97.8) scale(0.98 1)">10.5%</text>
+      </g>
+      <g id="label-DQ">
+        <text font-size="26" text-anchor="middle" transform="translate(690 159) scale(0.955 1)">DQ</text>
+        <text font-size="24" text-anchor="middle" transform="translate(640.5 109.8) scale(0.98 1)">21.9%</text>
+      </g>
+      <g id="label-ACC">
+        <text font-size="26" text-anchor="middle" transform="translate(671 232) scale(0.955 1)">ACC</text>
+        <text font-size="24" text-anchor="middle" transform="translate(599.5 241) scale(0.98 1)">6.4%</text>
+      </g>
+    </g>
+    <g id="mm-engine-caption">
+      <text font-size="31" x="660.52 670.07 685.25 695.52 702.13 727.97 754.52 761.51 778.66 795.35 810.75 819.09 835.79" y="411">(b) MM Engine</text>
+    </g>
+  </g>
+</svg>

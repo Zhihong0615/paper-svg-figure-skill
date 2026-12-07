@@ -1,0 +1,386 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="560" viewBox="0 0 941 560">
+  <title>Overall architecture of SPIMOE</title>
+  <desc>SRAM-PIM attention cores and HBM-PIM bank groups communicate through a network on chip.</desc>
+  <rect x="0" y="0" width="941" height="560" rx="0" fill="#ffffff" stroke="none" stroke-width="2.9" />
+  <g id="architecture-panels">
+    <rect x="22.4" y="21.93" width="309.54" height="516.18" rx="20" fill="#fff9eb" stroke="#be9000" stroke-width="2.9" />
+    <text x="177.17000000000002" y="58" font-family="Liberation Serif" font-size="25.65" font-weight="bold" text-anchor="middle" fill="#000000">SRAM-PIM</text>
+    <rect x="376.6" y="21.93" width="186.74" height="516.34" rx="10" fill="#f3f8fb" stroke="#2e5496" stroke-width="2.9" />
+    <text x="469.97" y="58" font-family="Liberation Serif" font-size="25.65" font-weight="bold" text-anchor="middle" fill="#000000">NoC</text>
+    <rect x="609.24" y="21.93" width="309.4" height="516.34" rx="16" fill="#f4f8f0" stroke="#638357" stroke-width="2.9" />
+    <text x="763.94" y="58" font-family="Liberation Serif" font-size="25.65" font-weight="bold" text-anchor="middle" fill="#000000">HBM-PIM</text>
+  </g>
+  <g id="sram-pim">
+    <g id="instruction-scheduler">
+      <rect x="39.06" y="76.14" width="272.52" height="44.66" rx="6.8" fill="#d6d6d6" stroke="#000000" stroke-width="2.9" />
+      <text x="175.4" y="106" font-family="Liberation Serif" font-size="20.45" font-weight="normal" text-anchor="middle" fill="#000000">Instruction Scheduler</text>
+    </g>
+    <g id="simd">
+      <rect x="39.06" y="135.21" width="272.52" height="99.13" rx="14.5" fill="#fbe1c9" stroke="#000000" stroke-width="2.9" />
+      <text x="175.4" y="162" font-family="Liberation Serif" font-size="20.45" font-weight="normal" text-anchor="middle" fill="#000000">SIMD</text>
+      <rect x="45.18" y="175.27" width="119.35" height="39.94" rx="6" fill="#f4b083" stroke="#000000" stroke-width="2.9" />
+      <text x="104.93" y="203" font-family="Liberation Serif" font-size="20.45" font-weight="normal" text-anchor="middle" fill="#000000">Vector Unit</text>
+      <rect x="180.76" y="175.27" width="119.35" height="39.94" rx="6" fill="#f4b083" stroke="#000000" stroke-width="2.9" />
+      <text x="240.51" y="203" font-family="Liberation Serif" font-size="20.45" font-weight="normal" text-anchor="middle" fill="#000000">Scalar Unit</text>
+    </g>
+    <g id="attention-units">
+      <rect x="33.85" y="256.38" width="91.21" height="73.29" rx="11" fill="#e0e6ff" stroke="#000000" stroke-width="2.9" />
+      <text x="79.45" y="275" font-family="Liberation Serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#000000">Buffer</text>
+      <rect x="57.64" y="282.85" width="28" height="28" rx="0" fill="#71a2bd" stroke="#000000" stroke-width="2.9" />
+      <rect x="63.94" y="289.15000000000003" width="28" height="28" rx="0" fill="#a8d4ba" stroke="#000000" stroke-width="2.9" />
+      <rect x="72.88" y="296.93" width="28" height="28" rx="0" fill="#d8d9d8" stroke="#000000" stroke-width="2.9" />
+      <rect x="148.2" y="256.8" width="73.4" height="73" rx="11.5" fill="#deebf7" stroke="#000000" stroke-width="2.9" />
+      <text x="184.89999999999998" y="289" font-family="Liberation Serif" font-size="20.45" font-weight="normal" text-anchor="middle" fill="#000000">Trans.</text>
+      <text x="184.89999999999998" y="313" font-family="Liberation Serif" font-size="20.45" font-weight="normal" text-anchor="middle" fill="#000000">Unit</text>
+      <rect x="239.15" y="256.8" width="76.35" height="73" rx="11.5" fill="#deebf7" stroke="#000000" stroke-width="2.9" />
+      <text x="277.325" y="289" font-family="Liberation Serif" font-size="20.45" font-weight="normal" text-anchor="middle" fill="#000000">Reduce</text>
+      <text x="277.325" y="313" font-family="Liberation Serif" font-size="20.45" font-weight="normal" text-anchor="middle" fill="#000000">Unit</text>
+      <line x1="78.85" y1="330" x2="78.85" y2="346.2" stroke="#000000" stroke-width="2.9" />
+      <polygon points="78.850,354.000 74.450,346.000 78.850,346.000 83.250,346.000" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <text x="95.35" y="347.5" font-family="Liberation Serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#000000">V</text>
+      <line x1="188.8" y1="330" x2="188.8" y2="346.2" stroke="#000000" stroke-width="2.9" />
+      <polygon points="188.800,354.000 184.400,346.000 188.800,346.000 193.200,346.000" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <text x="203.8" y="347.5" font-family="Liberation Serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#000000">K</text>
+    </g>
+    <g id="sram-pim-unit">
+      <rect x="33.85" y="353.86" width="199.09" height="164.03" rx="23.5" fill="#fbe1c9" stroke="#000000" stroke-width="2.9" />
+      <text x="133.4" y="378" font-family="Liberation Serif" font-size="20.45" font-weight="normal" text-anchor="middle" fill="#000000">PIM Unit</text>
+      <rect x="79.15" y="386.31" width="112.33" height="58.28" rx="0" fill="#ffffcd" stroke="#000000" stroke-width="2.9" />
+      <line x1="95.19714285714286" y1="386.31" x2="95.19714285714286" y2="444.59000000000003" stroke="#000000" stroke-width="2.9" />
+      <line x1="111.24428571428572" y1="386.31" x2="111.24428571428572" y2="444.59000000000003" stroke="#000000" stroke-width="2.9" />
+      <line x1="127.29142857142858" y1="386.31" x2="127.29142857142858" y2="444.59000000000003" stroke="#000000" stroke-width="2.9" />
+      <line x1="143.3385714285714" y1="386.31" x2="143.3385714285714" y2="444.59000000000003" stroke="#000000" stroke-width="2.9" />
+      <line x1="159.3857142857143" y1="386.31" x2="159.3857142857143" y2="444.59000000000003" stroke="#000000" stroke-width="2.9" />
+      <line x1="175.43285714285713" y1="386.31" x2="175.43285714285713" y2="444.59000000000003" stroke="#000000" stroke-width="2.9" />
+      <line x1="79.15" y1="401.0" x2="191.48000000000002" y2="401.0" stroke="#000000" stroke-width="2.9" />
+      <line x1="79.15" y1="415.1" x2="191.48000000000002" y2="415.1" stroke="#000000" stroke-width="2.9" />
+      <line x1="79.15" y1="429.78" x2="191.48000000000002" y2="429.78" stroke="#000000" stroke-width="2.9" />
+      <line x1="55.85" y1="457.5" x2="185.5" y2="457.5" stroke="#000000" stroke-width="2.9" />
+      <polygon points="193.300,457.500 185.300,461.900 185.300,457.500 185.300,453.100" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <text x="65" y="451" font-family="Liberation Serif" font-size="10" font-weight="normal" text-anchor="middle" fill="#000000">16</text>
+      <line x1="79.8" y1="444.5" x2="79.8" y2="462.7" stroke="#000000" stroke-width="2" />
+      <polygon points="79.800,467.500 76.100,462.500 79.800,462.500 83.500,462.500" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <line x1="75.8" y1="451.5" x2="83.8" y2="447.5" stroke="#000000" stroke-width="2" />
+      <line x1="67.8" y1="457.5" x2="73.76045860676514" y2="464.78500496382406" stroke="#000000" stroke-width="1.9" />
+      <polygon points="76.800,468.500 71.080,466.720 73.634,464.630 76.188,462.541" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <circle cx="79.8" cy="472.5" r="4.8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+      <line x1="76.6" y1="469.3" x2="83.0" y2="475.7" stroke="#000000" stroke-width="1.4" />
+      <line x1="76.6" y1="475.7" x2="83.0" y2="469.3" stroke="#000000" stroke-width="1.4" />
+      <line x1="79.8" y1="477.5" x2="79.8" y2="483.7" stroke="#000000" stroke-width="1.8" />
+      <polygon points="79.800,489.000 76.000,483.500 79.800,483.500 83.600,483.500" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <line x1="111.5" y1="444.5" x2="111.5" y2="462.7" stroke="#000000" stroke-width="2" />
+      <polygon points="111.500,467.500 107.800,462.500 111.500,462.500 115.200,462.500" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <line x1="107.5" y1="451.5" x2="115.5" y2="447.5" stroke="#000000" stroke-width="2" />
+      <line x1="99.5" y1="457.5" x2="105.46045860676514" y2="464.78500496382406" stroke="#000000" stroke-width="1.9" />
+      <polygon points="108.500,468.500 102.780,466.720 105.334,464.630 107.888,462.541" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <circle cx="111.5" cy="472.5" r="4.8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+      <line x1="108.3" y1="469.3" x2="114.7" y2="475.7" stroke="#000000" stroke-width="1.4" />
+      <line x1="108.3" y1="475.7" x2="114.7" y2="469.3" stroke="#000000" stroke-width="1.4" />
+      <line x1="111.5" y1="477.5" x2="111.5" y2="483.7" stroke="#000000" stroke-width="1.8" />
+      <polygon points="111.500,489.000 107.700,483.500 111.500,483.500 115.300,483.500" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <line x1="143.8" y1="444.5" x2="143.8" y2="462.7" stroke="#000000" stroke-width="2" />
+      <polygon points="143.800,467.500 140.100,462.500 143.800,462.500 147.500,462.500" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <line x1="139.8" y1="451.5" x2="147.8" y2="447.5" stroke="#000000" stroke-width="2" />
+      <line x1="131.8" y1="457.5" x2="137.76045860676516" y2="464.78500496382406" stroke="#000000" stroke-width="1.9" />
+      <polygon points="140.800,468.500 135.080,466.720 137.634,464.630 140.188,462.541" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <circle cx="143.8" cy="472.5" r="4.8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+      <line x1="140.60000000000002" y1="469.3" x2="147.0" y2="475.7" stroke="#000000" stroke-width="1.4" />
+      <line x1="140.60000000000002" y1="475.7" x2="147.0" y2="469.3" stroke="#000000" stroke-width="1.4" />
+      <line x1="143.8" y1="477.5" x2="143.8" y2="483.7" stroke="#000000" stroke-width="1.8" />
+      <polygon points="143.800,489.000 140.000,483.500 143.800,483.500 147.600,483.500" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <line x1="176" y1="444.5" x2="176.0" y2="462.7" stroke="#000000" stroke-width="2" />
+      <polygon points="176.000,467.500 172.300,462.500 176.000,462.500 179.700,462.500" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <line x1="172" y1="451.5" x2="180" y2="447.5" stroke="#000000" stroke-width="2" />
+      <line x1="164" y1="457.5" x2="169.96045860676514" y2="464.78500496382406" stroke="#000000" stroke-width="1.9" />
+      <polygon points="173.000,468.500 167.280,466.720 169.834,464.630 172.388,462.541" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <circle cx="176" cy="472.5" r="4.8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+      <line x1="172.8" y1="469.3" x2="179.2" y2="475.7" stroke="#000000" stroke-width="1.4" />
+      <line x1="172.8" y1="475.7" x2="179.2" y2="469.3" stroke="#000000" stroke-width="1.4" />
+      <line x1="176" y1="477.5" x2="176.0" y2="483.7" stroke="#000000" stroke-width="1.8" />
+      <polygon points="176.000,489.000 172.200,483.500 176.000,483.500 179.800,483.500" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <text x="130.65" y="477.5" font-family="Liberation Serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#000000">...</text>
+      <rect x="65.06" y="489.59" width="135.58" height="18.34" rx="0" fill="#f9a77b" stroke="#000000" stroke-width="2.9" />
+      <text x="133" y="504" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">Adder Tree</text>
+    </g>
+    <g id="register-file">
+      <rect x="245.55" y="353.85" width="76.6" height="164.2" rx="11.5" fill="#e0e6ff" stroke="#000000" stroke-width="2.9" />
+      <text x="283.85" y="377" font-family="Liberation Serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#000000">Register</text>
+      <text x="283.85" y="398" font-family="Liberation Serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#000000">File</text>
+      <rect x="255.88" y="407.86" width="55.7" height="22.029999999999973" rx="0" fill="#deebf7" stroke="#000000" stroke-width="2.9" />
+      <text x="283.9" y="426" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">Seg 0</text>
+      <rect x="255.88" y="429.89" width="55.7" height="23.44999999999999" rx="0" fill="#deebf7" stroke="#000000" stroke-width="2.9" />
+      <text x="283.9" y="448" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">Seg 1</text>
+      <rect x="255.88" y="453.34" width="55.7" height="24.260000000000048" rx="0" fill="#deebf7" stroke="#000000" stroke-width="2.9" />
+      <text x="283.9" y="470" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">⋮</text>
+      <rect x="255.88" y="477.6" width="55.7" height="24.539999999999964" rx="0" fill="#deebf7" stroke="#000000" stroke-width="2.9" />
+      <text x="283.9" y="496" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">Seg k</text>
+    </g>
+  </g>
+  <g id="network-on-chip">
+    <text x="455" y="100" font-family="Liberation Serif" font-size="20.3" font-weight="bold" text-anchor="middle" fill="#2a5a8b">Ring AllGather</text>
+    <line x1="396.5" y1="119.66" x2="396.5" y2="458.07499999999993" stroke="#7e7f7e" stroke-width="2.9" />
+    <line x1="445" y1="119.66" x2="445" y2="458.07499999999993" stroke="#7e7f7e" stroke-width="2.9" />
+    <line x1="493.45" y1="119.66" x2="493.45" y2="458.07499999999993" stroke="#7e7f7e" stroke-width="2.9" />
+    <line x1="541.95" y1="119.66" x2="541.95" y2="458.07499999999993" stroke="#7e7f7e" stroke-width="2.9" />
+    <line x1="396.5" y1="119.66" x2="541.95" y2="119.66" stroke="#7e7f7e" stroke-width="2.9" />
+    <line x1="396.5" y1="168.005" x2="541.95" y2="168.005" stroke="#7e7f7e" stroke-width="2.9" />
+    <line x1="396.5" y1="216.35" x2="541.95" y2="216.35" stroke="#7e7f7e" stroke-width="2.9" />
+    <line x1="396.5" y1="264.695" x2="541.95" y2="264.695" stroke="#7e7f7e" stroke-width="2.9" />
+    <line x1="396.5" y1="313.03999999999996" x2="541.95" y2="313.03999999999996" stroke="#7e7f7e" stroke-width="2.9" />
+    <line x1="396.5" y1="361.385" x2="541.95" y2="361.385" stroke="#7e7f7e" stroke-width="2.9" />
+    <line x1="396.5" y1="409.73" x2="541.95" y2="409.73" stroke="#7e7f7e" stroke-width="2.9" />
+    <line x1="396.5" y1="458.07499999999993" x2="541.95" y2="458.07499999999993" stroke="#7e7f7e" stroke-width="2.9" />
+    <line x1="396.5" y1="119.66" x2="428.0" y2="119.66" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="437.000,119.660 423.000,127.060 427.800,119.660 423.000,112.260" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <line x1="445" y1="119.66" x2="476.45" y2="119.66" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="485.450,119.660 471.450,127.060 476.250,119.660 471.450,112.260" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <line x1="493.45" y1="119.66" x2="524.95" y2="119.66" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="533.950,119.660 519.950,127.060 524.750,119.660 519.950,112.260" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <line x1="493.45" y1="168.005" x2="462.0" y2="168.005" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="453.000,168.005 467.000,160.605 462.200,168.005 467.000,175.405" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <line x1="541.95" y1="264.695" x2="510.45000000000005" y2="264.695" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="501.450,264.695 515.450,257.295 510.650,264.695 515.450,272.095" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <line x1="445" y1="264.695" x2="413.5" y2="264.695" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="404.500,264.695 418.500,257.295 413.700,264.695 418.500,272.095" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <line x1="396.5" y1="264.695" x2="396.5" y2="233.35" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="396.500,224.350 403.900,238.350 396.500,233.550 389.100,238.350" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <line x1="396.5" y1="216.35" x2="396.5" y2="185.005" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="396.500,176.005 403.900,190.005 396.500,185.205 389.100,190.005" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <line x1="396.5" y1="168.005" x2="396.5" y2="136.66" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="396.500,127.660 403.900,141.660 396.500,136.860 389.100,141.660" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <line x1="445" y1="168.005" x2="445.0" y2="199.35" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="445.000,208.350 437.600,194.350 445.000,199.150 452.400,194.350" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <line x1="445" y1="216.35" x2="445.0" y2="247.695" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="445.000,256.695 437.600,242.695 445.000,247.495 452.400,242.695" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <line x1="493.45" y1="264.695" x2="493.45" y2="233.35" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="493.450,224.350 500.850,238.350 493.450,233.550 486.050,238.350" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <line x1="493.45" y1="216.35" x2="493.45" y2="185.005" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="493.450,176.005 500.850,190.005 493.450,185.205 486.050,190.005" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <line x1="541.95" y1="119.66" x2="541.95" y2="151.005" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="541.950,160.005 534.550,146.005 541.950,150.805 549.350,146.005" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <line x1="541.95" y1="168.005" x2="541.95" y2="199.35" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="541.950,208.350 534.550,194.350 541.950,199.150 549.350,194.350" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <line x1="541.95" y1="216.35" x2="541.95" y2="247.695" stroke="#3673b1" stroke-width="2.9" />
+    <polygon points="541.950,256.695 534.550,242.695 541.950,247.495 549.350,242.695" fill="#3673b1" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+    <circle cx="396.5" cy="119.66" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="396.5" cy="168.005" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="396.5" cy="216.35" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="396.5" cy="264.695" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="396.5" cy="313.03999999999996" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="396.5" cy="361.385" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="396.5" cy="409.73" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="396.5" cy="458.07499999999993" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="445" cy="119.66" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="445" cy="168.005" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="445" cy="216.35" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="445" cy="264.695" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="445" cy="313.03999999999996" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="445" cy="361.385" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="445" cy="409.73" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="445" cy="458.07499999999993" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="493.45" cy="119.66" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="493.45" cy="168.005" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="493.45" cy="216.35" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="493.45" cy="264.695" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="493.45" cy="313.03999999999996" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="493.45" cy="361.385" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="493.45" cy="409.73" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="493.45" cy="458.07499999999993" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="541.95" cy="119.66" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="541.95" cy="168.005" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="541.95" cy="216.35" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="541.95" cy="264.695" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="541.95" cy="313.03999999999996" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="541.95" cy="361.385" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="541.95" cy="409.73" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+    <circle cx="541.95" cy="458.07499999999993" r="7.25" fill="#a1a1a1" stroke="#000000" stroke-width="2.9" />
+  </g>
+  <g id="hbm-pim">
+    <g id="weight-placement">
+      <text x="660" y="76" font-family="Liberation Serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#000000">Weight</text>
+      <rect x="632.3" y="83.76" width="54.14" height="54.2" rx="0" fill="#71a2bd" stroke="#000000" stroke-width="2.9" />
+      <line x1="645.8349999999999" y1="83.76" x2="645.8349999999999" y2="137.96" stroke="#000000" stroke-width="2.9" />
+      <line x1="659.37" y1="83.76" x2="659.37" y2="137.96" stroke="#000000" stroke-width="2.9" />
+      <line x1="672.905" y1="83.76" x2="672.905" y2="137.96" stroke="#000000" stroke-width="2.9" />
+      <rect x="636.5999999999999" y="90.66000000000001" width="54.14" height="54.2" rx="0" fill="#a8d4ba" stroke="#000000" stroke-width="2.9" />
+      <line x1="650.1349999999999" y1="90.66000000000001" x2="650.1349999999999" y2="144.86" stroke="#000000" stroke-width="2.9" />
+      <line x1="663.67" y1="90.66000000000001" x2="663.67" y2="144.86" stroke="#000000" stroke-width="2.9" />
+      <line x1="677.2049999999999" y1="90.66000000000001" x2="677.2049999999999" y2="144.86" stroke="#000000" stroke-width="2.9" />
+      <rect x="642.4599999999999" y="98.59" width="54.14" height="54.2" rx="0" fill="#d8d9d8" stroke="#000000" stroke-width="2.9" />
+      <line x1="655.9949999999999" y1="98.59" x2="655.9949999999999" y2="152.79000000000002" stroke="#000000" stroke-width="2.9" />
+      <line x1="669.53" y1="98.59" x2="669.53" y2="152.79000000000002" stroke="#000000" stroke-width="2.9" />
+      <line x1="683.0649999999999" y1="98.59" x2="683.0649999999999" y2="152.79000000000002" stroke="#000000" stroke-width="2.9" />
+      <line x1="700" y1="122" x2="726.4290776901811" y2="109.6927280009903" stroke="#000000" stroke-width="2.9" />
+      <polygon points="733.500,106.400 728.105,113.766 726.248,109.777 724.390,105.788" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <text x="720.7" y="101" font-family="Liberation Serif" font-size="18.0" font-weight="bold" text-anchor="middle" fill="#000000">TP</text>
+      <polygon points="736.100,160.000 756.100,140.200 901.100,140.200 881.100,160.000" fill="#44536a" stroke="#000000" stroke-width="2.9" stroke-linejoin="bevel" />
+      <polygon points="736.100,138.700 756.100,118.900 901.100,118.900 881.100,138.700" fill="#ececec" stroke="#44536a" stroke-width="2.9" stroke-linejoin="bevel" />
+      <rect x="736.1" y="138.7" width="145" height="9.2" rx="0" fill="#e9e9e9" stroke="#44536a" stroke-width="2.9" />
+      <polygon points="881.100,138.700 901.100,118.900 901.100,128.100 881.100,147.900" fill="#bababa" stroke="#44536a" stroke-width="2.9" stroke-linejoin="bevel" />
+      <polygon points="736.100,120.100 756.100,100.300 901.100,100.300 881.100,120.100" fill="#ececec" stroke="#44536a" stroke-width="2.9" stroke-linejoin="bevel" />
+      <rect x="736.1" y="120.1" width="145" height="9.2" rx="0" fill="#e9e9e9" stroke="#44536a" stroke-width="2.9" />
+      <polygon points="881.100,120.100 901.100,100.300 901.100,109.500 881.100,129.300" fill="#bababa" stroke="#44536a" stroke-width="2.9" stroke-linejoin="bevel" />
+      <polygon points="737.000,101.860 757.000,82.060 793.420,82.060 773.420,101.860" fill="#ebffff" stroke="#44536a" stroke-width="2.9" stroke-linejoin="bevel" />
+      <rect x="737" y="101.86" width="36.41999999999996" height="9.1" rx="0" fill="#e6ffff" stroke="#44536a" stroke-width="2.9" />
+      <polygon points="773.420,101.860 793.420,82.060 829.520,82.060 809.520,101.860" fill="#ebffff" stroke="#44536a" stroke-width="2.9" stroke-linejoin="bevel" />
+      <rect x="773.42" y="101.86" width="36.10000000000002" height="9.1" rx="0" fill="#e6ffff" stroke="#44536a" stroke-width="2.9" />
+      <polygon points="809.520,101.860 829.520,82.060 865.780,82.060 845.780,101.860" fill="#dddfff" stroke="#44536a" stroke-width="2.9" stroke-linejoin="bevel" />
+      <rect x="809.52" y="101.86" width="36.25999999999999" height="9.1" rx="0" fill="#d4d9ff" stroke="#44536a" stroke-width="2.9" />
+      <polygon points="845.780,101.860 865.780,82.060 903.390,82.060 883.390,101.860" fill="#dddfff" stroke="#44536a" stroke-width="2.9" stroke-linejoin="bevel" />
+      <rect x="845.78" y="101.86" width="37.610000000000014" height="9.1" rx="0" fill="#d4d9ff" stroke="#44536a" stroke-width="2.9" />
+      <polygon points="883.000,101.860 903.000,82.060 903.000,91.160 883.000,110.960" fill="#abadcd" stroke="#44536a" stroke-width="2.9" stroke-linejoin="bevel" />
+      <text x="795.5" y="77" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">Ch0</text>
+      <text x="865.4" y="77" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">Ch1</text>
+      <text x="765.4" y="97" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">Pch0</text>
+      <text x="803" y="97" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">Pch1</text>
+    </g>
+    <line x1="629.75" y1="174.1" x2="897.3" y2="174.1" stroke="#7e7f7e" stroke-width="2.9" stroke-dasharray="11.6 8.8" />
+    <line x1="629.75" y1="367.58" x2="897.3" y2="367.58" stroke="#7e7f7e" stroke-width="2.9" stroke-dasharray="11.6 8.8" />
+    <g id="hbm-bank-groups">
+      <rect x="653" y="183.85" width="215.25" height="30.45" rx="4.3" fill="#a1d2b5" stroke="#000000" stroke-width="2.9" />
+      <text x="760.6" y="206" font-family="Liberation Serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#000000">Global Buffer</text>
+      <line x1="741" y1="214.3" x2="741.0" y2="224.29999999999998" stroke="#000000" stroke-width="2.9" />
+      <polygon points="741.000,232.100 736.600,224.100 741.000,224.100 745.400,224.100" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <line x1="816.6" y1="214.3" x2="816.6" y2="224.29999999999998" stroke="#000000" stroke-width="2.9" />
+      <polygon points="816.600,232.100 812.200,224.100 816.600,224.100 821.000,224.100" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <line x1="868.4" y1="199.15" x2="909.85" y2="199.15" stroke="#000000" stroke-width="2.9" />
+      <line x1="909.85" y1="197.65" x2="909.85" y2="342.1" stroke="#000000" stroke-width="2.9" />
+      <line x1="910" y1="286.4" x2="894.4499999999999" y2="286.4" stroke="#000000" stroke-width="2.9" />
+      <polygon points="886.650,286.400 894.650,282.000 894.650,286.400 894.650,290.800" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <line x1="910" y1="340.75" x2="894.4499999999999" y2="340.75" stroke="#000000" stroke-width="2.9" />
+      <polygon points="886.650,340.750 894.650,336.350 894.650,340.750 894.650,345.150" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <g id="bank-group-0">
+        <rect x="626.97" y="232.66" width="260" height="30.4" rx="4.5" fill="#dceee4" stroke="#000000" stroke-width="2.9" />
+        <text x="680.6" y="254.04999999999998" font-family="Liberation Serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#000000">Bank Group0</text>
+        <rect x="733.18" y="237.7" width="28.7" height="19.72" rx="0" fill="#b8dec9" stroke="#000000" stroke-width="2.9" />
+        <rect x="761.88" y="237.7" width="33.3" height="19.72" rx="0" fill="#b7cddf" stroke="#000000" stroke-width="2.9" />
+        <text x="747.4799999999999" y="252.1" font-family="Liberation Serif" font-size="12.8" font-weight="normal" text-anchor="middle" fill="#000000">BA</text>
+        <text x="778.68" y="252.1" font-family="Liberation Serif" font-size="12.8" font-weight="normal" text-anchor="middle" fill="#000000">MAC</text>
+        <rect x="816.72" y="237.7" width="28.7" height="19.72" rx="0" fill="#b8dec9" stroke="#000000" stroke-width="2.9" />
+        <rect x="845.4200000000001" y="237.7" width="33.3" height="19.72" rx="0" fill="#b7cddf" stroke="#000000" stroke-width="2.9" />
+        <text x="831.02" y="252.1" font-family="Liberation Serif" font-size="12.8" font-weight="normal" text-anchor="middle" fill="#000000">BA</text>
+        <text x="862.22" y="252.1" font-family="Liberation Serif" font-size="12.8" font-weight="normal" text-anchor="middle" fill="#000000">MAC</text>
+        <text x="805" y="250.66" font-family="Liberation Serif" font-size="20.45" font-weight="normal" text-anchor="middle" fill="#000000">...</text>
+      </g>
+      <g id="bank-group-1">
+        <rect x="626.97" y="270.9" width="260" height="30.4" rx="4.5" fill="#dceee4" stroke="#000000" stroke-width="2.9" />
+        <text x="680.6" y="293.15000000000003" font-family="Liberation Serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#000000">Bank Group1</text>
+        <rect x="733.18" y="276.8" width="28.7" height="19.72" rx="0" fill="#b8dec9" stroke="#000000" stroke-width="2.9" />
+        <rect x="761.88" y="276.8" width="33.3" height="19.72" rx="0" fill="#b7cddf" stroke="#000000" stroke-width="2.9" />
+        <text x="747.4799999999999" y="291.2" font-family="Liberation Serif" font-size="12.8" font-weight="normal" text-anchor="middle" fill="#000000">BA</text>
+        <text x="778.68" y="291.2" font-family="Liberation Serif" font-size="12.8" font-weight="normal" text-anchor="middle" fill="#000000">MAC</text>
+        <rect x="816.72" y="276.8" width="28.7" height="19.72" rx="0" fill="#b8dec9" stroke="#000000" stroke-width="2.9" />
+        <rect x="845.4200000000001" y="276.8" width="33.3" height="19.72" rx="0" fill="#b7cddf" stroke="#000000" stroke-width="2.9" />
+        <text x="831.02" y="291.2" font-family="Liberation Serif" font-size="12.8" font-weight="normal" text-anchor="middle" fill="#000000">BA</text>
+        <text x="862.22" y="291.2" font-family="Liberation Serif" font-size="12.8" font-weight="normal" text-anchor="middle" fill="#000000">MAC</text>
+        <text x="805" y="288.9" font-family="Liberation Serif" font-size="20.45" font-weight="normal" text-anchor="middle" fill="#000000">...</text>
+      </g>
+      <g id="bank-group-7">
+        <rect x="626.97" y="325.35" width="260" height="30.4" rx="4.5" fill="#dceee4" stroke="#000000" stroke-width="2.9" />
+        <text x="680.6" y="347.3" font-family="Liberation Serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#000000">Bank Group7</text>
+        <rect x="733.18" y="330.95" width="28.7" height="19.72" rx="0" fill="#b8dec9" stroke="#000000" stroke-width="2.9" />
+        <rect x="761.88" y="330.95" width="33.3" height="19.72" rx="0" fill="#b7cddf" stroke="#000000" stroke-width="2.9" />
+        <text x="747.4799999999999" y="345.34999999999997" font-family="Liberation Serif" font-size="12.8" font-weight="normal" text-anchor="middle" fill="#000000">BA</text>
+        <text x="778.68" y="345.34999999999997" font-family="Liberation Serif" font-size="12.8" font-weight="normal" text-anchor="middle" fill="#000000">MAC</text>
+        <rect x="816.72" y="330.95" width="28.7" height="19.72" rx="0" fill="#b8dec9" stroke="#000000" stroke-width="2.9" />
+        <rect x="845.4200000000001" y="330.95" width="33.3" height="19.72" rx="0" fill="#b7cddf" stroke="#000000" stroke-width="2.9" />
+        <text x="831.02" y="345.34999999999997" font-family="Liberation Serif" font-size="12.8" font-weight="normal" text-anchor="middle" fill="#000000">BA</text>
+        <text x="862.22" y="345.34999999999997" font-family="Liberation Serif" font-size="12.8" font-weight="normal" text-anchor="middle" fill="#000000">MAC</text>
+        <text x="805" y="343.35" font-family="Liberation Serif" font-size="20.45" font-weight="normal" text-anchor="middle" fill="#000000">...</text>
+      </g>
+      <circle cx="754.3" cy="306.75" r="1.2" fill="#000000" stroke="#000000" stroke-width="0" />
+      <circle cx="754.3" cy="312.5" r="1.2" fill="#000000" stroke="#000000" stroke-width="0" />
+      <circle cx="754.3" cy="318.2" r="1.2" fill="#000000" stroke="#000000" stroke-width="0" />
+      <circle cx="804.7" cy="306.75" r="1.2" fill="#000000" stroke="#000000" stroke-width="0" />
+      <circle cx="804.7" cy="312.5" r="1.2" fill="#000000" stroke="#000000" stroke-width="0" />
+      <circle cx="804.7" cy="318.2" r="1.2" fill="#000000" stroke="#000000" stroke-width="0" />
+      <circle cx="829.4" cy="306.75" r="1.2" fill="#000000" stroke="#000000" stroke-width="0" />
+      <circle cx="829.4" cy="312.5" r="1.2" fill="#000000" stroke="#000000" stroke-width="0" />
+      <circle cx="829.4" cy="318.2" r="1.2" fill="#000000" stroke="#000000" stroke-width="0" />
+    </g>
+    <g id="hbm-bank-detail">
+      <rect x="639.66" y="383.52" width="127.49" height="66.89" rx="0" fill="#d1e7b8" stroke="#000000" stroke-width="2.9" />
+      <line x1="657.8728571428571" y1="383.52" x2="657.8728571428571" y2="450.40999999999997" stroke="#000000" stroke-width="2.9" />
+      <line x1="676.0857142857143" y1="383.52" x2="676.0857142857143" y2="450.40999999999997" stroke="#000000" stroke-width="2.9" />
+      <line x1="694.2985714285714" y1="383.52" x2="694.2985714285714" y2="450.40999999999997" stroke="#000000" stroke-width="2.9" />
+      <line x1="712.5114285714285" y1="383.52" x2="712.5114285714285" y2="450.40999999999997" stroke="#000000" stroke-width="2.9" />
+      <line x1="730.7242857142857" y1="383.52" x2="730.7242857142857" y2="450.40999999999997" stroke="#000000" stroke-width="2.9" />
+      <line x1="748.9371428571428" y1="383.52" x2="748.9371428571428" y2="450.40999999999997" stroke="#000000" stroke-width="2.9" />
+      <line x1="639.66" y1="400.4" x2="767.15" y2="400.4" stroke="#000000" stroke-width="2.9" />
+      <line x1="639.66" y1="416.65" x2="767.15" y2="416.65" stroke="#000000" stroke-width="2.9" />
+      <line x1="639.66" y1="433.45" x2="767.15" y2="433.45" stroke="#000000" stroke-width="2.9" />
+      <rect x="639.52" y="459.14" width="127.63" height="18.14" rx="0" fill="#a1d2b5" stroke="#000000" stroke-width="2.9" />
+      <text x="703.335" y="474" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">Row Buffer</text>
+      <rect x="639.6" y="485.45" width="127.6" height="18.05" rx="0" fill="#deebf7" stroke="#000000" stroke-width="2.9" />
+      <text x="703.4" y="500" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">DeMux</text>
+      <rect x="639.97" y="511" width="70.43" height="18.05" rx="0" fill="#deebf7" stroke="#000000" stroke-width="2.9" />
+      <text x="675.1850000000001" y="526" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">Decoder</text>
+      <rect x="720.48" y="511" width="46.52" height="18.07" rx="0" fill="#a1d2b5" stroke="#000000" stroke-width="2.9" />
+      <text x="743.74" y="526" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">PU</text>
+      <line x1="602" y1="519.8" x2="574.3493716455804" y2="519.4490047176449" stroke="#000000" stroke-width="2.9" />
+      <polygon points="566.550,519.350 574.605,515.052 574.549,519.452 574.494,523.851" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <line x1="602" y1="519.8" x2="632.000109177182" y2="519.9587307363872" stroke="#000000" stroke-width="2.9" />
+      <polygon points="639.800,520.000 631.777,524.358 631.800,519.958 631.823,515.558" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      <text x="597.4" y="505" font-family="Liberation Serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#000000">Read/Write</text>
+      <g id="processing-unit-detail">
+        <line x1="767.3" y1="510.7" x2="799.5" y2="385" stroke="#000000" stroke-width="2" stroke-dasharray="5.7 2" />
+        <line x1="767.3" y1="527.3" x2="799.4" y2="518.6" stroke="#000000" stroke-width="2" stroke-dasharray="5.7 2" />
+        <rect x="796.53" y="380.64" width="111.71" height="148.43" rx="12" fill="#f2f3f2" stroke="#000000" stroke-width="2" stroke-dasharray="5.7 2" />
+        <rect x="809.5" y="391.33" width="87.65" height="18.96" rx="0" fill="#deebf7" stroke="#000000" stroke-width="2" />
+        <text x="853.4" y="406.03" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">MUX</text>
+        <rect x="809.5" y="456.87" width="87.65" height="18.96" rx="0" fill="#deebf7" stroke="#000000" stroke-width="2" />
+        <text x="853.4" y="471.57" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">Adder Tree</text>
+        <line x1="799.8" y1="422.8" x2="899.1" y2="422.8" stroke="#000000" stroke-width="2" />
+        <polygon points="906.500,422.800 898.900,426.700 898.900,422.800 898.900,418.900" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+        <line x1="821.45" y1="410.8" x2="821.45" y2="429.09999999999997" stroke="#000000" stroke-width="2" />
+        <polygon points="821.450,433.900 817.750,428.900 821.450,428.900 825.150,428.900" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+        <line x1="817.45" y1="417.8" x2="825.45" y2="413.8" stroke="#000000" stroke-width="2" />
+        <line x1="809.45" y1="422.8" x2="815.5853011895772" y2="431.0485715993203" stroke="#000000" stroke-width="1.9" />
+        <polygon points="818.450,434.900 812.818,432.858 815.466,430.888 818.114,428.919" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+        <circle cx="821.45" cy="438.9" r="4.8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+        <line x1="818.25" y1="435.7" x2="824.6500000000001" y2="442.09999999999997" stroke="#000000" stroke-width="1.4" />
+        <line x1="818.25" y1="442.09999999999997" x2="824.6500000000001" y2="435.7" stroke="#000000" stroke-width="1.4" />
+        <line x1="821.45" y1="443.9" x2="821.45" y2="451.09999999999997" stroke="#000000" stroke-width="1.8" />
+        <polygon points="821.450,456.400 817.650,450.900 821.450,450.900 825.250,450.900" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+        <line x1="852.9" y1="410.8" x2="852.9" y2="429.09999999999997" stroke="#000000" stroke-width="2" />
+        <polygon points="852.900,433.900 849.200,428.900 852.900,428.900 856.600,428.900" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+        <line x1="848.9" y1="417.8" x2="856.9" y2="413.8" stroke="#000000" stroke-width="2" />
+        <line x1="840.9" y1="422.8" x2="847.0353011895771" y2="431.0485715993203" stroke="#000000" stroke-width="1.9" />
+        <polygon points="849.900,434.900 844.268,432.858 846.916,430.888 849.564,428.919" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+        <circle cx="852.9" cy="438.9" r="4.8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+        <line x1="849.6999999999999" y1="435.7" x2="856.1" y2="442.09999999999997" stroke="#000000" stroke-width="1.4" />
+        <line x1="849.6999999999999" y1="442.09999999999997" x2="856.1" y2="435.7" stroke="#000000" stroke-width="1.4" />
+        <line x1="852.9" y1="443.9" x2="852.9" y2="451.09999999999997" stroke="#000000" stroke-width="1.8" />
+        <polygon points="852.900,456.400 849.100,450.900 852.900,450.900 856.700,450.900" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+        <line x1="885.2" y1="410.8" x2="885.2" y2="429.09999999999997" stroke="#000000" stroke-width="2" />
+        <polygon points="885.200,433.900 881.500,428.900 885.200,428.900 888.900,428.900" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+        <line x1="881.2" y1="417.8" x2="889.2" y2="413.8" stroke="#000000" stroke-width="2" />
+        <line x1="873.2" y1="422.8" x2="879.3353011895772" y2="431.0485715993203" stroke="#000000" stroke-width="1.9" />
+        <polygon points="882.200,434.900 876.568,432.858 879.216,430.888 881.864,428.919" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+        <circle cx="885.2" cy="438.9" r="4.8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+        <line x1="882.0" y1="435.7" x2="888.4000000000001" y2="442.09999999999997" stroke="#000000" stroke-width="1.4" />
+        <line x1="882.0" y1="442.09999999999997" x2="888.4000000000001" y2="435.7" stroke="#000000" stroke-width="1.4" />
+        <line x1="885.2" y1="443.9" x2="885.2" y2="451.09999999999997" stroke="#000000" stroke-width="1.8" />
+        <polygon points="885.200,456.400 881.400,450.900 885.200,450.900 889.000,450.900" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+        <text x="872.05" y="442.9" font-family="Liberation Serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#000000">...</text>
+        <line x1="853" y1="476.6" x2="853" y2="480.6" stroke="#000000" stroke-width="2" />
+        <circle cx="853" cy="485" r="4.15" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+        <line x1="848.8" y1="485" x2="857.2" y2="485" stroke="#000000" stroke-width="1.2" />
+        <line x1="853" y1="480.8" x2="853" y2="489.2" stroke="#000000" stroke-width="1.2" />
+        <line x1="853" y1="489.2" x2="853.0" y2="492.3" stroke="#000000" stroke-width="1.9" />
+        <polygon points="853.000,497.300 849.200,492.100 853.000,492.100 856.800,492.100" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+        <rect x="818.15" y="497.5" width="70.1" height="18.95" rx="0" fill="#f8caac" stroke="#000000" stroke-width="2" />
+        <text x="853.2" y="512.75" font-family="Liberation Serif" font-size="15.3" font-weight="normal" text-anchor="middle" fill="#000000">Results</text>
+        <line x1="888.3" y1="506.5" x2="898.4" y2="506.5" stroke="#000000" stroke-width="2" />
+        <line x1="898.4" y1="507.5" x2="898.4" y2="484.1" stroke="#000000" stroke-width="2" />
+        <line x1="899.4" y1="485" x2="864.6999999999999" y2="485.0" stroke="#000000" stroke-width="2" />
+        <polygon points="857.600,485.000 864.900,481.200 864.900,485.000 864.900,488.800" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="bevel" />
+      </g>
+    </g>
+  </g>
+  <g id="interconnects">
+    <polygon points="332.000,266.800 343.000,255.000 343.000,260.800 361.600,260.800 361.600,255.000 372.800,266.800 361.600,278.600 361.600,272.800 343.000,272.800 343.000,278.600" fill="#5b9bd4" stroke="#3673b1" stroke-width="2.9" stroke-linejoin="bevel" />
+    <polygon points="565.100,266.800 576.100,255.000 576.100,260.800 594.700,260.800 594.700,255.000 605.900,266.800 594.700,278.600 594.700,272.800 576.100,272.800 576.100,278.600" fill="#5b9bd4" stroke="#3673b1" stroke-width="2.9" stroke-linejoin="bevel" />
+  </g>
+</svg>

@@ -1,0 +1,316 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg stroke-linejoin="round" stroke-linecap="round" xmlns="http://www.w3.org/2000/svg" width="1025" height="480" viewBox="0 0 1025 480">
+<title>MCM architecture and parallel strategies</title>
+<desc>A chiplet mesh and two die layouts accompany a comparison of KV block placement under H-TP and CP.</desc>
+<rect x="0" y="0" width="1025" height="480" fill="#ffffff" />
+<g id="architecture-and-strategy">
+<g id="interposer-mesh">
+<rect x="83" y="85.1" width="281.8" height="284" rx="17" fill="#ffffff" stroke="#000000" stroke-width="2" />
+<rect x="89.8" y="95.6" width="56.8" height="261" fill="#f1f9fa" />
+<rect x="170" y="95.6" width="56.8" height="261" fill="#f1f9fa" />
+<rect x="298.8" y="95.6" width="56.8" height="261" fill="#f1f9fa" />
+<rect x="89.6" y="95.7" width="266.1" height="56.8" fill="#fdf2e9" />
+<rect x="89.6" y="176.7" width="266.1" height="56.8" fill="#fef7f2" />
+<rect x="89.6" y="299.8" width="266.1" height="56.8" fill="#fef7f2" />
+<path d="M145 124L172 124.3" stroke="#794bb5" stroke-width="6" fill="none" />
+<path d="M225 123.5L242.9 123.5" stroke="#794bb5" stroke-width="6" fill="none" />
+<path d="M283 123.7L299 123.7" stroke="#794bb5" stroke-width="6" fill="none" />
+<circle cx="251.4" cy="122.75" r="2.8" fill="#000000" />
+<circle cx="261.95" cy="122.75" r="2.8" fill="#000000" />
+<circle cx="272.5" cy="122.75" r="2.8" fill="#000000" />
+<path d="M145 205L172 205.3" stroke="#794bb5" stroke-width="6" fill="none" />
+<path d="M225 203.8L242.9 203.8" stroke="#794bb5" stroke-width="6" fill="none" />
+<path d="M283 204.0L299 204.0" stroke="#794bb5" stroke-width="6" fill="none" />
+<circle cx="251.5" cy="202.5" r="2.8" fill="#000000" />
+<circle cx="262.05" cy="202.5" r="2.8" fill="#000000" />
+<circle cx="272.6" cy="202.5" r="2.8" fill="#000000" />
+<path d="M145 328.5L172 328.8" stroke="#794bb5" stroke-width="6" fill="none" />
+<path d="M225 328.5L242.9 328.5" stroke="#794bb5" stroke-width="6" fill="none" />
+<path d="M283 328.7L299 328.7" stroke="#794bb5" stroke-width="6" fill="none" />
+<circle cx="250.3" cy="326.9" r="2.8" fill="#000000" />
+<circle cx="260.85" cy="326.9" r="2.8" fill="#000000" />
+<circle cx="271.40000000000003" cy="326.9" r="2.8" fill="#000000" />
+<path d="M117.6 150L117.6 178" stroke="#794bb5" stroke-width="6" fill="none" />
+<path d="M198.1 150L198.1 178" stroke="#794bb5" stroke-width="6" fill="none" />
+<path d="M117.9 232L117.9 246.5" stroke="#794bb5" stroke-width="6" fill="none" />
+<path d="M117.7 284.5L117.7 301" stroke="#794bb5" stroke-width="6" fill="none" />
+<circle cx="117.9" cy="253.2" r="2.8" fill="#000000" />
+<circle cx="117.9" cy="263.75" r="2.8" fill="#000000" />
+<circle cx="117.9" cy="274.3" r="2.8" fill="#000000" />
+<path d="M198.65 232L198.65 246.5" stroke="#794bb5" stroke-width="6" fill="none" />
+<path d="M198.5 284.5L198.5 301" stroke="#794bb5" stroke-width="6" fill="none" />
+<circle cx="198.65" cy="253.7" r="2.8" fill="#000000" />
+<circle cx="198.65" cy="264.25" r="2.8" fill="#000000" />
+<circle cx="198.65" cy="274.8" r="2.8" fill="#000000" />
+<path d="M326.8 232L326.8 246.5" stroke="#794bb5" stroke-width="6" fill="none" />
+<path d="M325.8 284.5L325.8 301" stroke="#794bb5" stroke-width="6" fill="none" />
+<circle cx="326.8" cy="256.1" r="2.8" fill="#000000" />
+<circle cx="326.8" cy="266.65000000000003" r="2.8" fill="#000000" />
+<circle cx="326.8" cy="277.20000000000005" r="2.8" fill="#000000" />
+<g id="detail-leaders">
+<path d="M146.6 95.8L392.6 33.6" stroke="#7f7f7f" stroke-width="3" stroke-dasharray="9 9.2" fill="none" stroke-dashoffset="17.4" />
+<path d="M144.6 152L391.5 214" stroke="#7f7f7f" stroke-width="3" stroke-dasharray="9 9.2" fill="none" stroke-dashoffset="10.2" />
+<path d="M355.1 298L392 232.6" stroke="#7f7f7f" stroke-width="3" stroke-dasharray="9 9.2" fill="none" stroke-dashoffset="1.2" />
+<path d="M354 356.5L392 413.5" stroke="#7f7f7f" stroke-width="3" stroke-dasharray="9 9.2" fill="none" stroke-dashoffset="14" />
+</g>
+<g id="die-1-1">
+<rect x="127.44" y="95.8" width="18.75" height="56.52" fill="#7fb1bd" stroke="#000000" stroke-width="3.08" />
+<rect x="89.64" y="95.8" width="37.8" height="56.52" fill="#e4e4e4" stroke="#000000" stroke-width="3.08" />
+<text x="0.37 13.78 22.56" y="0" transform="translate(93.130 132.230) rotate(0) scale(0.948 0.908)" stroke="#000000" stroke-width="0.222" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#000000"><tspan font-family="Inter" font-size="24.0">1</tspan>-<tspan font-family="Inter" font-size="24.0">1</tspan></text>
+</g>
+<g id="die-1-2">
+<rect x="206.87" y="95.8" width="18.75" height="56.52" fill="#7fb1bd" stroke="#000000" stroke-width="3.08" />
+<rect x="169.07" y="95.8" width="37.8" height="56.52" fill="#e4e4e4" stroke="#000000" stroke-width="3.08" />
+<text x="0.75 14 22.41" y="0" transform="translate(171.787 132.456) rotate(0) scale(0.933 1.007)" stroke="#000000" stroke-width="0.03" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#000000"><tspan font-family="Inter" font-size="24.0">1</tspan>-2</text>
+</g>
+<g id="die-1-3">
+<rect x="335.62" y="95.8" width="18.75" height="56.52" fill="#7fb1bd" stroke="#000000" stroke-width="3.08" />
+<rect x="297.82" y="95.8" width="37.8" height="56.52" fill="#e4e4e4" stroke="#000000" stroke-width="3.08" />
+<text x="0.75 13.63 20.9" y="0" transform="translate(299.595 132.207) rotate(0) scale(0.96 0.951)" stroke="#000000" stroke-width="0.153" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#000000"><tspan font-family="Inter" font-size="24.0">1</tspan>-y</text>
+</g>
+<g id="die-2-1">
+<rect x="127.41" y="176.7" width="18.75" height="56.52" fill="#7fb1bd" stroke="#000000" stroke-width="3.08" />
+<rect x="89.61" y="176.7" width="37.8" height="56.52" fill="#e4e4e4" stroke="#000000" stroke-width="3.08" />
+<text x="0.13 14.15 22.72" y="0" transform="translate(92.070 212.955) rotate(0) scale(0.978 1.005)" stroke="#000000" stroke-width="0.165" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#000000">2-<tspan font-family="Inter" font-size="24.0">1</tspan></text>
+</g>
+<g id="die-2-2">
+<rect x="207.94" y="176.7" width="18.75" height="56.52" fill="#7fb1bd" stroke="#000000" stroke-width="3.08" />
+<rect x="170.14" y="176.7" width="37.8" height="56.52" fill="#e4e4e4" stroke="#000000" stroke-width="3.08" />
+</g>
+<g id="die-2-3">
+<rect x="336.52000000000004" y="175.68" width="18.75" height="56.52" fill="#7fb1bd" stroke="#000000" stroke-width="3.08" />
+<rect x="298.72" y="175.68" width="37.8" height="56.52" fill="#e4e4e4" stroke="#000000" stroke-width="3.08" />
+</g>
+<g id="die-3-1">
+<rect x="127.41" y="299.64" width="18.75" height="56.52" fill="#7fb1bd" stroke="#000000" stroke-width="3.08" />
+<rect x="89.61" y="299.64" width="37.8" height="56.52" fill="#e4e4e4" stroke="#000000" stroke-width="3.08" />
+<text x="0.08 13.9 22.81" y="0" transform="translate(93.920 336.240) rotate(0) scale(0.979 1.03)" stroke="#000000" stroke-width="0.114" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#000000">x-<tspan font-family="Inter" font-size="24.0">1</tspan></text>
+</g>
+<g id="die-3-2">
+<rect x="208.64999999999998" y="300.42" width="18.75" height="56.52" fill="#7fb1bd" stroke="#000000" stroke-width="3.08" />
+<rect x="170.85" y="300.42" width="37.8" height="56.52" fill="#e4e4e4" stroke="#000000" stroke-width="3.08" />
+</g>
+<g id="die-3-3">
+<rect x="335.16" y="299.7" width="18.75" height="56.52" fill="#7fb1bd" stroke="#000000" stroke-width="3.08" />
+<rect x="297.36" y="299.7" width="37.8" height="56.52" fill="#e4e4e4" stroke="#000000" stroke-width="3.08" />
+<text x="0 14.38 21.68" y="0" transform="translate(299.300 334.034) rotate(0) scale(0.962 0.96)" stroke="#000000" stroke-width="0.219" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#000000">x-y</text>
+</g>
+<text x="0 20.98 39.53" y="0" transform="translate(237.709 271.660) rotate(0) scale(0.97 0.993)" stroke="#000000" stroke-width="0.426" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#000000">MCM</text>
+</g>
+<g id="parallel-groups">
+<path d="M44.1 89.57L151.7 89.57" stroke="#31859b" stroke-width="4.1" stroke-dasharray="4.05 8.34" fill="none" stroke-dashoffset="-5.24" />
+<path d="M44.1 362.14L151.7 362.14" stroke="#31859b" stroke-width="4.1" stroke-dasharray="4.05 8.34" fill="none" stroke-dashoffset="-2.83" />
+<path d="M44.1 89.57L44.1 362.14" stroke="#31859b" stroke-width="4.1" stroke-dasharray="4.05 8.34" fill="none" stroke-dashoffset="-3.06" />
+<path d="M151.7 89.57L151.7 362.14" stroke="#31859b" stroke-width="4.1" stroke-dasharray="4.05 8.34" fill="none" stroke-dashoffset="-8.47" />
+<rect x="85.36" y="25.52" width="274.92" height="126.88" rx="1" fill="none" stroke="#ea700d" stroke-width="4.19" stroke-dasharray="3.93 8.37" stroke-dashoffset="6.24" />
+<text x="-0.04 22.95 44.87 54.43 62.88 82.08 94.08 113.56 132.75" y="0" transform="translate(91.841 56.148) rotate(0) scale(0.996 1.027)" stroke="#ea700d" stroke-width="0.159" font-family="Liberation Sans" font-size="33" font-weight="bold" fill="#ea700d">HP- group</text>
+<text x="-0.37 24.04 46.21 56.83 66.25 86.08 98.87 119.29 139.4" y="0" transform="translate(72.020 301.360) rotate(-90) scale(0.952 1.011)" stroke="#31859b" stroke-width="0.546" font-family="Liberation Sans" font-size="33" font-weight="bold" fill="#31859b">CP- group</text>
+<text x="0 11.77 25.64 43.13" y="0" transform="translate(20.960 50.550) rotate(0) scale(0.978 1.018)" stroke="#000000" stroke-width="0.132" font-family="Liberation Sans" font-size="24.5" font-weight="normal" fill="#000000">y=HP</text>
+<text x="0 11.49 24.84 41.85" y="0" transform="translate(20.770 75.500) rotate(0) scale(1.005 1.029)" stroke="#000000" stroke-width="0.039" font-family="Liberation Sans" font-size="24.5" font-weight="normal" fill="#000000">x=CP</text>
+<text x="0.08 12.83 25.69 38.23 51.3 58.56" y="0" transform="translate(89.750 82.435) rotate(0) scale(0.978 0.986)" stroke="#000000" stroke-width="0.141" font-family="Liberation Sans" font-size="24.5" font-weight="normal" fill="#000000">head <tspan font-family="Inter" font-size="23.52">1</tspan></text>
+<text x="0 12.49 24.94 37.23 49.64 55.24 71.79" y="0" transform="translate(267.720 82.240) rotate(0) scale(1.004 0.976)" stroke="#000000" stroke-width="0.186" font-family="Liberation Sans" font-size="24.5" font-weight="normal" fill="#000000">head HP</text>
+</g>
+<g id="chiplet-legend">
+<rect x="94.6" y="375" width="22" height="20.8" fill="#e4e4e4" stroke="#000000" stroke-width="2" />
+<rect x="105.3" y="402.8" width="11.4" height="21.6" fill="#7fb1bd" stroke="#000000" stroke-width="2" />
+<path d="M88 378L82 379V421.8L88 423" stroke="#5393be" stroke-width="3.8" fill="none" />
+<path d="M76 400.4L82 400.4" stroke="#5393be" stroke-width="3.8" fill="none" />
+<text x="0 12.14 16.42" y="0" transform="translate(42.985 408.301) rotate(0) scale(1.034 0.989)" stroke="#000000" stroke-width="0.12" font-family="Liberation Sans" font-size="24" font-weight="normal" fill="#000000">die</text>
+<text x="-0.37 4.01 16.28 28.31 32.48 43.36 48.71 59.59 71.66 75.71 88.17 92.23 104.54" y="0" transform="translate(119.404 393.000) rotate(0) scale(1.025 0.999)" stroke="#000000" stroke-width="0.168" font-family="Liberation Sans" font-size="24" font-weight="normal" fill="#000000">logic chiplet</text>
+<text x="0 18.79 30.94 49.73 55.33 66 78.28 82.2 94.23 98.56 110.83" y="0" transform="translate(118.700 418.310) rotate(0) scale(1.027 0.99)" stroke="#000000" stroke-width="0.213" font-family="Liberation Sans" font-size="24" font-weight="normal" fill="#000000">mem chiplet</text>
+<path d="M258.3 384.8L274 384.8" stroke="#794bb5" stroke-width="4" fill="none" />
+<text x="0.12 16.38 28.78" y="0" transform="translate(276.666 393.040) rotate(0) scale(1.011 1.016)" stroke="#000000" stroke-width="0.225" font-family="Liberation Sans" font-size="24" font-weight="normal" fill="#000000">NoI</text>
+<rect x="254.2" y="403.1" width="21.7" height="20.5" rx="6" fill="#ffffff" stroke="#000000" stroke-width="2" />
+<text x="0.12 4.13 16.41 21.75 33.98 40.69 52.84 64.94 75.78 87.81" y="0" transform="translate(282.245 421.350) rotate(0) scale(1.027 0.987)" stroke="#000000" stroke-width="0.195" font-family="Liberation Sans" font-size="24" font-weight="normal" fill="#000000">interposer</text>
+</g>
+<g id="die-detail-1">
+<rect x="392.5" y="34.5" width="199" height="179.7" fill="#ffffff" stroke="#7f7f7f" stroke-width="2" />
+<rect x="393.9" y="47.9" width="196.1" height="120" fill="#f2f2f2" />
+<path d="M391.5 46.5V34.5Q391.5 20.5 402.5 20.5H581.6Q592.6 20.5 592.6 34.5V46.5Z" stroke="none" stroke-width="0" fill="#5393be" />
+<text x="0 18.05 34.77 43.8 56.96 63.4 81.88 99 107.91" y="0" transform="translate(439.272 40.470) rotate(0) scale(0.995 0.969)" stroke="#ffffff" stroke-width="0.27" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#ffffff">HP-<tspan font-family="Inter" font-size="24.0">1</tspan> CP-<tspan font-family="Inter" font-size="24.0">1</tspan></text>
+<text x="0.08 17.82 31.32 36.76 50.14 64.02 70.44" y="0" transform="translate(401.530 66.220) rotate(0) scale(0.973 0.976)" stroke="#000000" stroke-width="0.204" font-family="Liberation Sans" font-size="24.5" font-weight="normal" fill="#000000">weight:</text>
+<text x="0.12 13.51 27 40.8 54.5 62.19" y="0" transform="translate(482.730 66.235) rotate(0) scale(1.002 0.974)" stroke="#31859b" stroke-width="0.3" font-family="Liberation Sans" font-size="24.5" font-weight="normal" fill="#31859b">head <tspan font-family="Inter" font-size="23.52">1</tspan></text>
+<rect x="397.2" y="72.91" width="85.7" height="46.7" fill="#31859b" stroke="#000000" stroke-width="2.09" />
+<rect x="491.4" y="72.91" width="41.3" height="46.7" fill="#92cddc" stroke="#000000" stroke-width="2.09" />
+<rect x="544.96" y="72.91" width="40.58" height="46.7" fill="#92cddc" stroke="#000000" stroke-width="2.09" />
+<text x="0.08 18.3" y="0" transform="translate(426.625 94.697) rotate(0) scale(0.973 1.007)" stroke="#ffffff" stroke-width="0.399" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#ffffff">Q-</text>
+<text x="0.46 13.83 21.87 35.65 49.36 63.32 69.53" y="0" transform="translate(399.030 111.270) rotate(0) scale(0.983 0.954)" stroke="#ffffff" stroke-width="0.42" font-family="Liberation Sans" font-size="24.5" font-weight="bold" fill="#ffffff">group <tspan font-family="Inter" font-size="23.52">1</tspan></text>
+<text x="-0.04 18.92" y="0" transform="translate(495.526 103.922) rotate(0) scale(1.035 1.011)" stroke="#ffffff" stroke-width="0.054" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#ffffff">K<tspan font-family="Inter" font-size="24.0">1</tspan></text>
+<text x="0 18.05" y="0" transform="translate(550.080 103.554) rotate(0) scale(0.979 0.974)" stroke="#ffffff" stroke-width="0.411" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#ffffff">V<tspan font-family="Inter" font-size="24.0">1</tspan></text>
+<path d="M398.65 123.61L585.55 123.61" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.76 6.6" fill="none" stroke-dashoffset="-3.4" />
+<path d="M398.65 164.51L585.55 164.51" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.76 6.6" fill="none" stroke-dashoffset="-8.78" />
+<path d="M398.65 123.61L398.65 164.51" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.76 6.6" fill="none" stroke-dashoffset="-0.3" />
+<path d="M585.55 123.61L585.55 164.51" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.76 6.6" fill="none" stroke-dashoffset="-2.9" />
+<path d="M443.2 124.49L443.2 162.49" stroke="#d8d8d8" stroke-width="3" stroke-dasharray="2.6 6.4" fill="none" />
+<path d="M490 124.49L490 162.49" stroke="#d8d8d8" stroke-width="3" stroke-dasharray="2.6 6.4" fill="none" />
+<path d="M535.4 124.49L535.4 162.49" stroke="#d8d8d8" stroke-width="3" stroke-dasharray="2.6 6.4" fill="none" />
+<path d="M399.5 142.59L585 142.59" stroke="#d8d8d8" stroke-width="3" stroke-dasharray="2.6 6.4" fill="none" stroke-dashoffset="6.8" />
+<rect x="397.2" y="123.39" width="45.9" height="19.4" fill="#fcebdd" stroke="#000000" stroke-width="2.1" />
+<text x="0.13 15.27 30.62" y="0" transform="translate(461.840 151.163) rotate(0) scale(0.992 0.998)" stroke="#000000" stroke-width="0.063" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#000000">FFN</text>
+<path d="M398.65 174.22L585.55 174.22" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.7 6.680000000000001" fill="none" stroke-dashoffset="-8.2" />
+<path d="M398.65 211.12L585.55 211.12" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.7 6.680000000000001" fill="none" stroke-dashoffset="0" />
+<path d="M398.65 174.22L398.65 211.12" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.7 6.680000000000001" fill="none" stroke-dashoffset="0" />
+<path d="M585.55 174.22L585.55 211.12" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.7 6.680000000000001" fill="none" stroke-dashoffset="-7.3" />
+<rect x="397.2" y="174.22" width="45.9" height="36.96" fill="#d2e6f1" stroke="#000000" stroke-width="2.1" />
+<text x="0.5 15.57 29.97 35.79 51.4 63.35 75.98 89.16 101.24 108.17 119.35 127.44" y="0" transform="translate(447.035 198.889) rotate(0) scale(0.957 0.995)" stroke="#000000" stroke-width="0.243" font-family="Liberation Sans" font-size="21" font-weight="bold" fill="#000000">KV Cache <tspan font-family="Inter" font-size="20.16">1</tspan>-<tspan font-family="Inter" font-size="20.16">1</tspan></text>
+</g>
+<g id="die-detail-2">
+<rect x="392.5" y="233.5" width="199" height="179.7" fill="#ffffff" stroke="#7f7f7f" stroke-width="2" />
+<rect x="393.9" y="246.9" width="196.1" height="120" fill="#f2f2f2" />
+<path d="M391.5 245.5V233.5Q391.5 219.5 402.5 219.5H581.6Q592.6 219.5 592.6 233.5V245.5Z" stroke="none" stroke-width="0" fill="#5393be" />
+<text x="0 18.05 34.9 42.72 56.96 63.65 82.21 99.5 106.71" y="0" transform="translate(439.350 239.159) rotate(0) scale(0.99 1.024)" stroke="#ffffff" stroke-width="0.237" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#ffffff">HP-x CP-y</text>
+<text x="0.25 18.06 31.32 36.84 50.26 64.02 70.52" y="0" transform="translate(405.560 264.930) rotate(0) scale(0.976 0.985)" stroke="#000000" stroke-width="0.204" font-family="Liberation Sans" font-size="24.5" font-weight="normal" fill="#000000">weight:</text>
+<text x="0 13.11 26.7 39.89 56.8 59.31 76.22" y="0" transform="translate(486.960 264.960) rotate(0) scale(1.02 1.003)" stroke="#ea700d" stroke-width="0.132" font-family="Liberation Sans" font-size="24.5" font-weight="normal" fill="#ea700d">head HP</text>
+<rect x="397.2" y="272.40999999999997" width="85.7" height="46.7" fill="#ea700d" stroke="#000000" stroke-width="2.09" />
+<rect x="491.4" y="272.40999999999997" width="41.3" height="46.7" fill="#f9c499" stroke="#000000" stroke-width="2.09" />
+<rect x="544.96" y="272.40999999999997" width="40.58" height="46.7" fill="#f9c499" stroke="#000000" stroke-width="2.09" />
+<text x="0 18.21" y="0" transform="translate(427.560 293.449) rotate(0) scale(0.987 1.009)" stroke="#ffffff" stroke-width="0.294" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#ffffff">Q-</text>
+<text x="0 13.56 22.25 35.81 49.54 63.24 68.6" y="0" transform="translate(400.465 310.895) rotate(0) scale(0.971 0.971)" stroke="#ffffff" stroke-width="0.324" font-family="Liberation Sans" font-size="24.5" font-weight="bold" fill="#ffffff">group x</text>
+<text x="0 17.92" y="0" transform="translate(495.720 303.334) rotate(0) scale(1.009 1.0)" stroke="#ffffff" stroke-width="0.411" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#ffffff">Kx</text>
+<text x="0 16.75" y="0" transform="translate(550.100 303.345) rotate(0) scale(0.974 0.999)" stroke="#ffffff" stroke-width="0.459" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#ffffff">Vx</text>
+<path d="M398.65 322.92L585.55 322.92" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.76 6.6" fill="none" stroke-dashoffset="-3.4" />
+<path d="M398.65 363.82L585.55 363.82" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.76 6.6" fill="none" stroke-dashoffset="-8.78" />
+<path d="M398.65 322.92L398.65 363.82" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.76 6.6" fill="none" stroke-dashoffset="-0.3" />
+<path d="M585.55 322.92L585.55 363.82" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.76 6.6" fill="none" stroke-dashoffset="-2.9" />
+<path d="M443.2 323.8L443.2 361.8" stroke="#d8d8d8" stroke-width="3" stroke-dasharray="2.6 6.4" fill="none" />
+<path d="M490 323.8L490 361.8" stroke="#d8d8d8" stroke-width="3" stroke-dasharray="2.6 6.4" fill="none" />
+<path d="M535.4 323.8L535.4 361.8" stroke="#d8d8d8" stroke-width="3" stroke-dasharray="2.6 6.4" fill="none" />
+<path d="M399.5 341.90000000000003L585 341.90000000000003" stroke="#d8d8d8" stroke-width="3" stroke-dasharray="2.6 6.4" fill="none" stroke-dashoffset="6.8" />
+<rect x="539.6" y="344.40000000000003" width="45.9" height="19.4" fill="#fcebdd" stroke="#000000" stroke-width="2.1" />
+<text x="0.37 15.82 31.4" y="0" transform="translate(461.870 349.681) rotate(0) scale(0.968 0.98)" stroke="#000000" stroke-width="0.219" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#000000">FFN</text>
+<path d="M398.65 373.64L585.55 373.64" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.7 6.680000000000001" fill="none" stroke-dashoffset="-8.2" />
+<path d="M398.65 410.53999999999996L585.55 410.53999999999996" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.7 6.680000000000001" fill="none" stroke-dashoffset="0" />
+<path d="M398.65 373.64L398.65 410.53999999999996" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.7 6.680000000000001" fill="none" stroke-dashoffset="0" />
+<path d="M585.55 373.64L585.55 410.53999999999996" stroke="#7f7f7f" stroke-width="2.12" stroke-dasharray="5.7 6.680000000000001" fill="none" stroke-dashoffset="-7.3" />
+<rect x="539.6" y="373.64" width="45.9" height="36.96" fill="#fee599" stroke="#000000" stroke-width="2.1" />
+<text x="0 15.57 29.97 35.96 51.69 63.6 75.89 89.03 101.24 107.34 119.93 126.94" y="0" transform="translate(402.869 397.633) rotate(0) scale(0.946 0.993)" stroke="#000000" stroke-width="0.294" font-family="Liberation Sans" font-size="21" font-weight="bold" fill="#000000">KV Cache x-y</text>
+</g>
+<g id="cache-comparison">
+<path d="M585.1 190.9H603.4V392.2H585.1" stroke="#c00000" stroke-width="4.2" fill="none" />
+<text x="0.12 12.83 17.55 23.65 30.17 36.68 42.45 55.52 69.48 82.17 94.74 101.14 116.62 122.64 134.24 147.05 160.38 166.03 177.79 190.7 203.69 216.76" y="0" transform="translate(612.150 177.860) rotate(90.8) scale(0.995 1.046)" stroke="#000000" stroke-width="0.138" font-family="Liberation Sans" font-size="24" font-weight="normal" fill="#000000">diff. head &amp; seq chunk</text>
+</g>
+<text x="-0.67 9.92 28.04 39.13 46.78 70.41 82.94 100.85 120.73 129.33 139.59 157.91 175.79 186.46 206.09 218.17 237.49 245.26 263.09 283.1 303.73 311.38 331.38 349.29 361.65 379.52 388.16 396.52 414.84 424.86 431.75 449.91 460.37 473.69 491.69 501.87 520.36 539.49" y="0" transform="translate(57.521 452.084) rotate(0) scale(0.969 1.011)" stroke="#000000" stroke-width="0.306" font-family="Liberation Sans" font-size="33" font-weight="bold" fill="#000000">(a) Architecture and parallel strategy</text>
+</g>
+<g id="head-tensor-parallel-access">
+<path d="M665.3 29.25L690.5 29.25" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.77 4.4" fill="none" stroke-dashoffset="-0.73" />
+<path d="M665.3 55.35L690.5 55.35" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.77 4.4" fill="none" stroke-dashoffset="0.01" />
+<path d="M665.3 29.25L665.3 55.35" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.77 4.4" fill="none" stroke-dashoffset="-3.73" />
+<path d="M690.5 29.25L690.5 55.35" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.77 4.4" fill="none" stroke-dashoffset="0.04" />
+<text x="-0.29 12.75 25.78 31.41 44.48 57.48 64.42 77.67 91.66 97.79 114.31 130.1 135.99 150.16 156.28 170.24 183.19" y="0" transform="translate(695.095 48.582) rotate(0) scale(1.005 0.97)" stroke="#000000" stroke-width="0.159" font-family="Liberation Sans" font-size="24.5" font-weight="bold" fill="#000000">selected KV block</text>
+<rect x="737.28" y="103.61" width="26.00999999999999" height="25.31" fill="#31859b" />
+<rect x="763.29" y="103.61" width="25.410000000000082" height="25.31" fill="#de700e" />
+<rect x="788.7" y="103.61" width="25.069999999999936" height="25.31" fill="#3ec8d2" />
+<rect x="813.77" y="103.61" width="25.980000000000018" height="25.31" fill="#f9c472" />
+<rect x="839.75" y="103.61" width="25.41999999999996" height="25.31" fill="#d2e6f1" />
+<rect x="865.17" y="103.61" width="25.25" height="25.31" fill="#fcebdd" />
+<rect x="890.42" y="103.61" width="25.25" height="25.31" fill="#67a7d2" />
+<rect x="915.67" y="103.61" width="25.210000000000036" height="25.31" fill="#7030a0" />
+<rect x="940.88" y="103.61" width="26.480000000000018" height="25.31" fill="#c4d6a0" />
+<rect x="737.28" y="103.61" width="230.08000000000004" height="25.31" fill="none" stroke="#000000" stroke-width="2.1" />
+<path d="M763.29 103.61L763.29 128.92" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M788.7 103.61L788.7 128.92" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M813.77 103.61L813.77 128.92" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M839.75 103.61L839.75 128.92" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M865.17 103.61L865.17 128.92" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M890.42 103.61L890.42 128.92" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M915.67 103.61L915.67 128.92" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M940.88 103.61L940.88 128.92" stroke="#000000" stroke-width="2.1" fill="none" />
+<text x="0.37 17.9 31.16 46.03 59.41" y="0" transform="translate(660.185 123.940) rotate(0) scale(0.963 1.007)" stroke="#000000" stroke-width="0.096" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#000000">Rank0</text>
+<rect x="737.28" y="141.98" width="26.00999999999999" height="25.31" fill="#31859b" />
+<rect x="763.29" y="141.98" width="25.410000000000082" height="25.31" fill="#de700e" />
+<rect x="788.7" y="141.98" width="25.069999999999936" height="25.31" fill="#3ec8d2" />
+<rect x="813.77" y="141.98" width="25.980000000000018" height="25.31" fill="#f9c472" />
+<rect x="839.75" y="141.98" width="25.41999999999996" height="25.31" fill="#d2e6f1" />
+<rect x="865.17" y="141.98" width="25.25" height="25.31" fill="#fcebdd" />
+<rect x="890.42" y="141.98" width="25.25" height="25.31" fill="#67a7d2" />
+<rect x="915.67" y="141.98" width="25.210000000000036" height="25.31" fill="#7030a0" />
+<rect x="940.88" y="141.98" width="26.480000000000018" height="25.31" fill="#c4d6a0" />
+<rect x="737.28" y="141.98" width="230.08000000000004" height="25.31" fill="none" stroke="#000000" stroke-width="2.1" />
+<path d="M763.29 141.98L763.29 167.29" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M788.7 141.98L788.7 167.29" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M813.77 141.98L813.77 167.29" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M839.75 141.98L839.75 167.29" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M865.17 141.98L865.17 167.29" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M890.42 141.98L890.42 167.29" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M915.67 141.98L915.67 167.29" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M940.88 141.98L940.88 167.29" stroke="#000000" stroke-width="2.1" fill="none" />
+<text x="0 17.65 30.96 45.91 60.66" y="0" transform="translate(660.535 163.633) rotate(0) scale(0.958 0.969)" stroke="#000000" stroke-width="0.243" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#000000">Rank<tspan font-family="Inter" font-size="24.0">1</tspan></text>
+<rect x="737.28" y="180.37" width="26.00999999999999" height="25.31" fill="#31859b" />
+<rect x="763.29" y="180.37" width="25.410000000000082" height="25.31" fill="#de700e" />
+<rect x="788.7" y="180.37" width="25.069999999999936" height="25.31" fill="#3ec8d2" />
+<rect x="813.77" y="180.37" width="25.980000000000018" height="25.31" fill="#f9c472" />
+<rect x="839.75" y="180.37" width="25.41999999999996" height="25.31" fill="#d2e6f1" />
+<rect x="865.17" y="180.37" width="25.25" height="25.31" fill="#fcebdd" />
+<rect x="890.42" y="180.37" width="25.25" height="25.31" fill="#67a7d2" />
+<rect x="915.67" y="180.37" width="25.210000000000036" height="25.31" fill="#7030a0" />
+<rect x="940.88" y="180.37" width="26.480000000000018" height="25.31" fill="#c4d6a0" />
+<rect x="737.28" y="180.37" width="230.08000000000004" height="25.31" fill="none" stroke="#000000" stroke-width="2.1" />
+<path d="M763.29 180.37L763.29 205.68" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M788.7 180.37L788.7 205.68" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M813.77 180.37L813.77 205.68" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M839.75 180.37L839.75 205.68" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M865.17 180.37L865.17 205.68" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M890.42 180.37L890.42 205.68" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M915.67 180.37L915.67 205.68" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M940.88 180.37L940.88 205.68" stroke="#000000" stroke-width="2.1" fill="none" />
+<text x="0.17 18.42 31.96 47.15 61.38" y="0" transform="translate(660.420 199.068) rotate(0) scale(0.937 1.003)" stroke="#000000" stroke-width="0.213" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#000000">Rank2</text>
+<path d="M759.45 95.22L790.82 95.22" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.75 4.42" fill="none" stroke-dashoffset="0.16" />
+<path d="M759.45 213.36L790.82 213.36" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.75 4.42" fill="none" stroke-dashoffset="0.01" />
+<path d="M759.45 95.22L759.45 213.36" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.75 4.42" fill="none" stroke-dashoffset="-3.9" />
+<path d="M790.82 95.22L790.82 213.36" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.75 4.42" fill="none" stroke-dashoffset="0.72" />
+<path d="M810.75 95.88L842.87 95.88" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.75 4.42" fill="none" stroke-dashoffset="0.47" />
+<path d="M810.75 211.75L842.87 211.75" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.75 4.42" fill="none" stroke-dashoffset="-0.15" />
+<path d="M810.75 95.88L810.75 211.75" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.75 4.42" fill="none" stroke-dashoffset="-4.87" />
+<path d="M842.87 95.88L842.87 211.75" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.75 4.42" fill="none" stroke-dashoffset="-4.06" />
+<path d="M937.88 96.67L970.17 96.67" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.75 4.42" fill="none" stroke-dashoffset="0.82" />
+<path d="M937.88 212.57L970.17 212.57" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.75 4.42" fill="none" stroke-dashoffset="0.02" />
+<path d="M937.88 96.67L937.88 212.57" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.75 4.42" fill="none" stroke-dashoffset="-5.03" />
+<path d="M970.17 96.67L970.17 212.57" stroke="#c00000" stroke-width="2.1" stroke-dasharray="1.75 4.42" fill="none" stroke-dashoffset="-4.39" />
+<path d="M774.1 95.1V83.6H953.4V96M825.1 83.6V96" stroke="#c00000" stroke-width="3" fill="none" />
+<text x="0 7.56 16.85 29.78 43.78 65.36 78.87 93.3 100.81 106.85" y="0" transform="translate(808.145 74.700) rotate(0) scale(0.983 0.966)" stroke="#c00000" stroke-width="0.186" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#c00000">fragment !</text>
+<text x="0 13.38 27.3 41.71 63.59 77.09 92.24" y="0" transform="translate(644.010 85.435) rotate(0) scale(0.962 0.963)" stroke="#a5a5a5" stroke-width="0.3" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#a5a5a5">segment</text>
+<path d="M743 81L757 97" stroke="#a5a5a5" stroke-width="3" fill="none" />
+<polygon points="747.8,99.2 760.6,86.5 766.8,103.8" fill="#a5a5a5" />
+<text x="0.25 9.11 26.35 34.63 41.89 66.87 82.12 107.19 114.61 129.89 145.1 160.43 175.72 190.96 206.41 213.88 230.59 247.75 264.16 279.54 290.23 297.62 318.13 327.11 343.44" y="0" transform="translate(646.116 243.251) rotate(0) scale(0.991 1.012)" stroke="#000000" stroke-width="0.213" font-family="Liberation Sans" font-size="29" font-weight="bold" fill="#000000">(b) mem access under H-TP</text>
+</g>
+<g id="context-parallel-access">
+<rect x="737.28" y="310.74" width="76.71000000000004" height="26.09" fill="#31859b" />
+<rect x="813.99" y="310.74" width="77.75" height="26.09" fill="#de700e" />
+<rect x="891.74" y="310.74" width="76.04999999999995" height="26.09" fill="#3ec8d2" />
+<rect x="737.28" y="310.74" width="230.51" height="26.09" fill="none" stroke="#000000" stroke-width="2.1" />
+<path d="M813.99 310.74L813.99 336.83" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M891.74 310.74L891.74 336.83" stroke="#000000" stroke-width="2.1" fill="none" />
+<text x="0 17.45 30.5 44.79 58.1" y="0" transform="translate(660.550 331.706) rotate(0) scale(0.982 0.997)" stroke="#000000" stroke-width="0.153" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#000000">Rank0</text>
+<rect x="736.78" y="352.96" width="77.32000000000005" height="25.36" fill="#f9c472" />
+<rect x="814.1" y="352.96" width="75.55999999999995" height="25.36" fill="#d2e6f1" />
+<rect x="889.66" y="352.96" width="76.66000000000008" height="25.36" fill="#fcebdd" />
+<rect x="736.78" y="352.96" width="229.54000000000008" height="25.36" fill="none" stroke="#000000" stroke-width="2.1" />
+<path d="M814.1 352.96L814.1 378.32" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M889.66 352.96L889.66 378.32" stroke="#000000" stroke-width="2.1" fill="none" />
+<text x="0.25 17.5 30.4 44.58 59.13" y="0" transform="translate(660.290 373.215) rotate(0) scale(0.991 0.996)" stroke="#000000" stroke-width="0.063" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#000000">Rank<tspan font-family="Inter" font-size="24.0">1</tspan></text>
+<rect x="738.02" y="392.13" width="75.80000000000007" height="25.29" fill="#67a7d2" />
+<rect x="813.82" y="392.13" width="77.38" height="25.29" fill="#7030a0" />
+<rect x="891.2" y="392.13" width="76.94999999999993" height="25.29" fill="#c4d6a0" />
+<rect x="738.02" y="392.13" width="230.13" height="25.29" fill="none" stroke="#000000" stroke-width="2.1" />
+<path d="M813.82 392.13L813.82 417.42" stroke="#000000" stroke-width="2.1" fill="none" />
+<path d="M891.2 392.13L891.2 417.42" stroke="#000000" stroke-width="2.1" fill="none" />
+<text x="0 17.47 30.29 44.56 58.09" y="0" transform="translate(660.550 410.084) rotate(0) scale(0.986 1.004)" stroke="#000000" stroke-width="0.156" font-family="Liberation Sans" font-size="25" font-weight="bold" fill="#000000">Rank2</text>
+<path d="M810.1999999999999 307.8L893.0 307.8" stroke="#c00000" stroke-width="3.13" stroke-dasharray="2.72 6.52" fill="none" stroke-dashoffset="-0.45" />
+<path d="M810.1999999999999 339.75L893.0 339.75" stroke="#c00000" stroke-width="3.13" stroke-dasharray="2.72 6.52" fill="none" stroke-dashoffset="-0.16" />
+<path d="M810.1999999999999 307.8L810.1999999999999 339.75" stroke="#c00000" stroke-width="3.13" stroke-dasharray="2.72 6.52" fill="none" stroke-dashoffset="-6.1" />
+<path d="M893.0 307.8L893.0 339.75" stroke="#c00000" stroke-width="3.13" stroke-dasharray="2.72 6.52" fill="none" stroke-dashoffset="-0.84" />
+<path d="M733.6999999999999 349.6L816.1999999999999 349.6" stroke="#c00000" stroke-width="3.13" stroke-dasharray="2.72 6.52" fill="none" stroke-dashoffset="-0.45" />
+<path d="M733.6999999999999 381.55L816.1999999999999 381.55" stroke="#c00000" stroke-width="3.13" stroke-dasharray="2.72 6.52" fill="none" stroke-dashoffset="-0.16" />
+<path d="M733.6999999999999 349.6L733.6999999999999 381.55" stroke="#c00000" stroke-width="3.13" stroke-dasharray="2.72 6.52" fill="none" stroke-dashoffset="-6.1" />
+<path d="M816.1999999999999 349.6L816.1999999999999 381.55" stroke="#c00000" stroke-width="3.13" stroke-dasharray="2.72 6.52" fill="none" stroke-dashoffset="-0.84" />
+<path d="M887.6999999999999 388.2L970.3 388.2" stroke="#c00000" stroke-width="3.13" stroke-dasharray="2.72 6.52" fill="none" stroke-dashoffset="-0.45" />
+<path d="M887.6999999999999 420.15L970.3 420.15" stroke="#c00000" stroke-width="3.13" stroke-dasharray="2.72 6.52" fill="none" stroke-dashoffset="-0.16" />
+<path d="M887.6999999999999 388.2L887.6999999999999 420.15" stroke="#c00000" stroke-width="3.13" stroke-dasharray="2.72 6.52" fill="none" stroke-dashoffset="-6.1" />
+<path d="M970.3 388.2L970.3 420.15" stroke="#c00000" stroke-width="3.13" stroke-dasharray="2.72 6.52" fill="none" stroke-dashoffset="-0.84" />
+<text x="-0.25 12.87 27.16 34.39 40.24 48.96 61.92 68.05 82.09 88.1 102.22 114.92" y="0" transform="translate(660.256 301.936) rotate(0) scale(1.005 0.995)" stroke="#a5a5a5" stroke-width="0.144" font-family="Liberation Sans" font-size="24.5" font-weight="bold" fill="#a5a5a5">entire block</text>
+<text x="-0.12 12.83 26.82 41.41 48.52 54.52 68.73 82.86 97.22 110.9" y="0" transform="translate(802.920 295.655) rotate(0) scale(1.004 0.979)" stroke="#00b050" stroke-width="0.153" font-family="Liberation Sans" font-size="24.5" font-weight="bold" fill="#00b050">continuous</text>
+<path d="M791.1 295.7L812.2 311.5" stroke="#a5a5a5" stroke-width="3" fill="none" />
+<polygon points="802.1,313.6 812.9,299.6 820,317" fill="#a5a5a5" />
+<text x="0.13 9.07 24.56 33.04 40.3 65.29 80.49 105.6 113.11 128.22 143.59 158.59 174 189.25 204.83 212 228.92 245.91 262.58 277.96 288.64 295.53 316.16" y="0" transform="translate(646.946 454.363) rotate(0) scale(0.991 0.969)" stroke="#000000" stroke-width="0.207" font-family="Liberation Sans" font-size="29" font-weight="bold" fill="#000000">(c) mem access under CP</text>
+</g>
+</svg>

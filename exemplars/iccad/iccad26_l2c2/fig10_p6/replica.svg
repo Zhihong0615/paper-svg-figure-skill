@@ -1,0 +1,232 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1036" height="289" viewBox="0 0 1036 289">
+  <title>Dynamic KV cache balancing methods</title>
+  <desc>Basic balancing exchanges hot and cold blocks between decoding iterations. Agile balancing transfers a hot block during sparse attention and writes it while the receiving chiplet has spare memory bandwidth.</desc>
+  <defs>
+    <filter id="print-softness" x="-2%" y="-5%" width="104%" height="110%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.46" />
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="1036" height="289" fill="#FFFFFF" stroke="none" stroke-width="2.6" stroke-linejoin="round" />
+  <g id="schedules" filter="url(#print-softness)">
+    <g id="basic-balancing">
+      <path d="M299 104 Q301 97 310 95 H520 Q528 98 530 104 M415.5 95 V86.5" fill="none" stroke="#A5A5A5" stroke-width="4.4" stroke-linecap="round" />
+      <ellipse cx="178.6" cy="162.5" rx="2.7" ry="2.241" />
+      <ellipse cx="184.5" cy="162.5" rx="2.7" ry="2.241" />
+      <ellipse cx="190.4" cy="162.5" rx="2.7" ry="2.241" />
+      <g id="basic-decode-1">
+        <rect x="82.16" y="106.9" width="72.36" height="43.9" fill="#93B1BC" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="82.16" y="178.6" width="46.44" height="43.9" fill="#93B1BC" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="154.52" y="106.9" width="23.21" height="43.9" fill="#D8D8D8" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="154.52" y="178.6" width="23.21" height="43.9" fill="#D8D8D8" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <clipPath id="idle-132-183">
+          <rect x="132.5" y="183" width="18.62" height="35" />
+        </clipPath>
+        <g clip-path="url(#idle-132-183)" stroke="#8A8A8A" stroke-width="1.35">
+          <line x1="126.84" y1="183" x2="91.84" y2="218" />
+          <line x1="134.02" y1="183" x2="99.02" y2="218" />
+          <line x1="141.2" y1="183" x2="106.2" y2="218" />
+          <line x1="148.38" y1="183" x2="113.38" y2="218" />
+          <line x1="155.56" y1="183" x2="120.56" y2="218" />
+          <line x1="162.74" y1="183" x2="127.74" y2="218" />
+          <line x1="169.92" y1="183" x2="134.92" y2="218" />
+          <line x1="177.1" y1="183" x2="142.1" y2="218" />
+          <line x1="184.28" y1="183" x2="149.28" y2="218" />
+        </g>
+        <rect x="132.5" y="183" width="18.62" height="35" fill="none" stroke="#8A8A8A" stroke-width="2.4" stroke-dasharray="2.3 4.9" stroke-linecap="round" />
+        <text transform="translate(93.46 133.96) scale(1.0323 1)" font-family="Liberation Sans" font-size="18.11" font-weight="bold" font-style="normal" letter-spacing="0.4" stroke="#FFFFFF" stroke-width="0.33" stroke-linejoin="round" fill="#FFFFFF">SpAt</text>
+        <text transform="translate(84.15 205.65) scale(1.0092 1)" font-family="Liberation Sans" font-size="18.27" font-weight="bold" font-style="normal" letter-spacing="-0.5" stroke="#FFFFFF" stroke-width="0.44" stroke-linejoin="round" fill="#FFFFFF">SpAt</text>
+        <text transform="translate(159.15 108.33) rotate(90) scale(1.0122 1)" font-family="Liberation Sans" font-size="18.81" font-weight="normal" font-style="normal" letter-spacing="0" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" fill="#000000">FFN</text>
+        <text transform="translate(159.0 180.01) rotate(90) scale(1.0026 1)" font-family="Liberation Sans" font-size="19.03" font-weight="normal" font-style="normal" letter-spacing="0" stroke="#000000" stroke-width="0.23" stroke-linejoin="round" fill="#000000">FFN</text>
+      </g>
+      <g id="basic-decode-2">
+        <rect x="192.94" y="106.9" width="72.4" height="43.9" fill="#93B1BC" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="192.94" y="178.6" width="46.48" height="43.9" fill="#93B1BC" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="265.34" y="106.9" width="23.3" height="43.9" fill="#D8D8D8" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="265.34" y="178.6" width="23.3" height="43.9" fill="#D8D8D8" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <clipPath id="idle-243-184">
+          <rect x="243.32" y="183.9" width="18.62" height="34.9" />
+        </clipPath>
+        <g clip-path="url(#idle-243-184)" stroke="#8A8A8A" stroke-width="1.35">
+          <line x1="240.32" y1="183.9" x2="205.42" y2="218.8" />
+          <line x1="247.5" y1="183.9" x2="212.6" y2="218.8" />
+          <line x1="254.68" y1="183.9" x2="219.78" y2="218.8" />
+          <line x1="261.86" y1="183.9" x2="226.96" y2="218.8" />
+          <line x1="269.04" y1="183.9" x2="234.14" y2="218.8" />
+          <line x1="276.22" y1="183.9" x2="241.32" y2="218.8" />
+          <line x1="283.4" y1="183.9" x2="248.5" y2="218.8" />
+          <line x1="290.58" y1="183.9" x2="255.68" y2="218.8" />
+        </g>
+        <rect x="243.32" y="183.9" width="18.62" height="34.9" fill="none" stroke="#8A8A8A" stroke-width="2.4" stroke-dasharray="2.3 4.9" stroke-linecap="round" />
+        <text transform="translate(203.96 133.95) scale(1.0338 1)" font-family="Liberation Sans" font-size="18.11" font-weight="bold" font-style="normal" letter-spacing="0.4" stroke="#FFFFFF" stroke-width="0.38" stroke-linejoin="round" fill="#FFFFFF">SpAt</text>
+        <text transform="translate(194.77 205.83) scale(0.9904 1)" font-family="Liberation Sans" font-size="18.64" font-weight="bold" font-style="normal" letter-spacing="-0.5" stroke="#FFFFFF" stroke-width="0.33" stroke-linejoin="round" fill="#FFFFFF">SpAt</text>
+        <text transform="translate(270.33 108.33) rotate(90) scale(1.05 1)" font-family="Liberation Sans" font-size="18.12" font-weight="normal" font-style="normal" letter-spacing="0" stroke="#000000" stroke-width="0.23" stroke-linejoin="round" fill="#000000">FFN</text>
+        <text transform="translate(270.1 179.97) rotate(90) scale(1.0383 1)" font-family="Liberation Sans" font-size="18.36" font-weight="normal" font-style="normal" letter-spacing="0" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" fill="#000000">FFN</text>
+      </g>
+      <g id="basic-block-exchange">
+        <rect x="287.68" y="150.8" width="139.51" height="27.8" fill="#DEE7C9" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="288.64" y="106.9" width="102.59" height="43.9" fill="#93B1BC" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="427.19" y="106.9" width="102.73" height="43.9" fill="#C0B7D0" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <clipPath id="idle-395-112">
+          <rect x="395.43" y="112.3" width="28.36" height="34.1" />
+        </clipPath>
+        <g clip-path="url(#idle-395-112)" stroke="#8A8A8A" stroke-width="1.35">
+          <line x1="390.35" y1="112.3" x2="356.25" y2="146.4" />
+          <line x1="397.53" y1="112.3" x2="363.43" y2="146.4" />
+          <line x1="404.71" y1="112.3" x2="370.61" y2="146.4" />
+          <line x1="411.89" y1="112.3" x2="377.79" y2="146.4" />
+          <line x1="419.07" y1="112.3" x2="384.97" y2="146.4" />
+          <line x1="426.25" y1="112.3" x2="392.15" y2="146.4" />
+          <line x1="433.43" y1="112.3" x2="399.33" y2="146.4" />
+          <line x1="440.61" y1="112.3" x2="406.51" y2="146.4" />
+          <line x1="447.79" y1="112.3" x2="413.69" y2="146.4" />
+          <line x1="454.97" y1="112.3" x2="420.87" y2="146.4" />
+        </g>
+        <rect x="395.43" y="112.3" width="28.36" height="34.1" fill="none" stroke="#8A8A8A" stroke-width="2.4" stroke-dasharray="2.3 4.9" stroke-linecap="round" />
+        <rect x="288.64" y="178.6" width="102.59" height="43.9" fill="#93B1BC" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="427.19" y="178.6" width="102.73" height="43.9" fill="#C0B7D0" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <clipPath id="idle-395-184">
+          <rect x="395.43" y="184" width="28.36" height="34.1" />
+        </clipPath>
+        <g clip-path="url(#idle-395-184)" stroke="#8A8A8A" stroke-width="1.35">
+          <line x1="390.45" y1="184" x2="356.35" y2="218.1" />
+          <line x1="397.63" y1="184" x2="363.53" y2="218.1" />
+          <line x1="404.81" y1="184" x2="370.71" y2="218.1" />
+          <line x1="411.99" y1="184" x2="377.89" y2="218.1" />
+          <line x1="419.17" y1="184" x2="385.07" y2="218.1" />
+          <line x1="426.35" y1="184" x2="392.25" y2="218.1" />
+          <line x1="433.53" y1="184" x2="399.43" y2="218.1" />
+          <line x1="440.71" y1="184" x2="406.61" y2="218.1" />
+          <line x1="447.89" y1="184" x2="413.79" y2="218.1" />
+          <line x1="455.07" y1="184" x2="420.97" y2="218.1" />
+        </g>
+        <rect x="395.43" y="184" width="28.36" height="34.1" fill="none" stroke="#8A8A8A" stroke-width="2.4" stroke-dasharray="2.3 4.9" stroke-linecap="round" />
+        <line x1="339.3" y1="150.5" x2="411.609" y2="181.924" stroke="#D5782A" stroke-width="5.8" stroke-linecap="round" />
+        <polygon points="427.20,188.70 407.10,189.78 414.28,173.27" fill="#D5782A" />
+        <line x1="339.3" y1="178.6" x2="411.615" y2="147.091" stroke="#D5782A" stroke-width="5.8" stroke-linecap="round" />
+        <polygon points="427.20,140.30 414.29,155.74 407.10,139.24" fill="#D5782A" />
+        <text transform="translate(316.79 125.96) scale(1.0354 1)" font-family="Liberation Sans" font-size="21.34" font-weight="bold" font-style="normal" letter-spacing="-0.9" stroke="#FFFFFF" stroke-width="0.15" stroke-linejoin="round" fill="#FFFFFF">read</text>
+        <text transform="translate(455.03 125.85) scale(0.9661 1)" font-family="Liberation Sans" font-size="20.8" font-weight="bold" font-style="normal" letter-spacing="-0.2" stroke="#FFFFFF" stroke-width="0.51" stroke-linejoin="round" fill="#FFFFFF">write</text>
+        <text transform="translate(316.8 197.7) scale(1.0295 1)" font-family="Liberation Sans" font-size="21.45" font-weight="bold" font-style="normal" letter-spacing="-0.9" stroke="#FFFFFF" stroke-width="0" stroke-linejoin="round" fill="#FFFFFF">read</text>
+        <text transform="translate(455.06 197.64) scale(0.9506 1)" font-family="Liberation Sans" font-size="21.1" font-weight="bold" font-style="normal" letter-spacing="-0.21" stroke="#FFFFFF" stroke-width="0.56" stroke-linejoin="round" fill="#FFFFFF">write</text>
+        <text transform="translate(293.94 143.05) scale(0.9753 1)" font-family="Liberation Sans" font-size="21.26" font-weight="bold" font-style="normal" letter-spacing="-0.21" stroke="#AA2811" stroke-width="0.38" stroke-linejoin="round" fill="#AA2811">hot</text>
+        <text transform="translate(330.64 142.97) scale(0.9902 1)" font-family="Liberation Sans" font-size="21.17" font-weight="bold" font-style="normal" letter-spacing="-0.5" stroke="#FFFFFF" stroke-width="0.28" stroke-linejoin="round" fill="#FFFFFF">block</text>
+        <text transform="translate(427.95 142.93) scale(1.0126 1)" font-family="Liberation Sans" font-size="20.91" font-weight="bold" font-style="normal" letter-spacing="-0.5" stroke="#355867" stroke-width="0.44" stroke-linejoin="round" fill="#355867">cold</text>
+        <text transform="translate(474.75 142.95) scale(0.9987 1)" font-family="Liberation Sans" font-size="21.08" font-weight="bold" font-style="normal" letter-spacing="-0.5" stroke="#FFFFFF" stroke-width="0.33" stroke-linejoin="round" fill="#FFFFFF">block</text>
+        <text transform="translate(288.78 214.69) scale(1.0051 1)" font-family="Liberation Sans" font-size="21.07" font-weight="bold" font-style="normal" letter-spacing="-0.5" stroke="#355867" stroke-width="0.38" stroke-linejoin="round" fill="#355867">cold</text>
+        <text transform="translate(335.27 214.7) scale(1.0069 1)" font-family="Liberation Sans" font-size="21.09" font-weight="bold" font-style="normal" letter-spacing="-0.5" stroke="#FFFFFF" stroke-width="0.38" stroke-linejoin="round" fill="#FFFFFF">block</text>
+        <text transform="translate(433.17 214.77) scale(0.9758 1)" font-family="Liberation Sans" font-size="21.37" font-weight="bold" font-style="normal" letter-spacing="-0.4" stroke="#AA2811" stroke-width="0.41" stroke-linejoin="round" fill="#AA2811">hot</text>
+        <text transform="translate(469.59 214.79) scale(0.9855 1)" font-family="Liberation Sans" font-size="21.4" font-weight="bold" font-style="normal" letter-spacing="-0.5" stroke="#FFFFFF" stroke-width="0.33" stroke-linejoin="round" fill="#FFFFFF">block</text>
+      </g>
+      <g id="basic-time-and-legend">
+        <line x1="78.7" y1="224" x2="537.3" y2="224" stroke="#000000" stroke-width="4.9" stroke-linecap="round" />
+        <polygon points="558.30,224.00 536.30,234.85 536.30,213.15" fill="#000000" />
+        <rect x="24.3" y="234.7" width="34.1" height="34.3" fill="#BACFD6" stroke="none" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="119.1" y="234.7" width="34.1" height="34.3" fill="#C1BCDD" stroke="none" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="224.5" y="243.7" width="34.8" height="19.8" fill="#DFE8CB" stroke="none" stroke-width="2.6" stroke-linejoin="round" />
+        <clipPath id="idle-352-239">
+          <rect x="352.1" y="238.7" width="23.8" height="28.1" />
+        </clipPath>
+        <g clip-path="url(#idle-352-239)" stroke="#8A8A8A" stroke-width="1.35">
+          <line x1="350.19" y1="238.7" x2="322.09" y2="266.8" />
+          <line x1="357.37" y1="238.7" x2="329.27" y2="266.8" />
+          <line x1="364.55" y1="238.7" x2="336.45" y2="266.8" />
+          <line x1="371.73" y1="238.7" x2="343.63" y2="266.8" />
+          <line x1="378.91" y1="238.7" x2="350.81" y2="266.8" />
+          <line x1="386.09" y1="238.7" x2="357.99" y2="266.8" />
+          <line x1="393.27" y1="238.7" x2="365.17" y2="266.8" />
+          <line x1="400.45" y1="238.7" x2="372.35" y2="266.8" />
+        </g>
+        <rect x="352.1" y="238.7" width="23.8" height="28.1" fill="none" stroke="#8A8A8A" stroke-width="2.4" stroke-dasharray="2.3 4.9" stroke-linecap="round" />
+        <text transform="translate(470.8 254.4) scale(0.9614 1)" font-family="Liberation Sans" font-size="29.11" font-weight="bold" font-style="normal" letter-spacing="-0.69" stroke="#000000" stroke-width="0" stroke-linejoin="round" fill="#000000">Time</text>
+        <text transform="translate(59.26 261.47) scale(0.9852 1)" font-family="Liberation Sans" font-size="26.7" font-weight="bold" font-style="normal" letter-spacing="0" stroke="#000000" stroke-width="0.05" stroke-linejoin="round" fill="#000000">read</text>
+        <text transform="translate(155.67 261.4) scale(0.9564 1)" font-family="Liberation Sans" font-size="26.58" font-weight="bold" font-style="normal" letter-spacing="0.4" stroke="#000000" stroke-width="0.21" stroke-linejoin="round" fill="#000000">write</text>
+        <text transform="translate(262.89 260.54) scale(0.9833 1)" font-family="Liberation Sans" font-size="26.63" font-weight="bold" font-style="normal" letter-spacing="0" stroke="#000000" stroke-width="0.05" stroke-linejoin="round" fill="#000000">comm</text>
+        <text transform="translate(377.94 261.38) scale(0.9871 1)" font-family="Liberation Sans" font-size="26.21" font-weight="bold" font-style="normal" letter-spacing="0.2" stroke="#000000" stroke-width="0.15" stroke-linejoin="round" fill="#000000">idle</text>
+      </g>
+      <text transform="translate(25.6 48.3) scale(0.9702 1)" font-family="Liberation Sans" font-size="33.29" font-weight="bold" font-style="normal" letter-spacing="0.9" stroke="#000000" stroke-width="0" stroke-linejoin="round" fill="#000000">(a)</text>
+      <text transform="translate(77.75 51.49) scale(0.974 1)" font-family="Liberation Sans" font-size="32.89" font-weight="bold" font-style="normal" letter-spacing="-0.5" stroke="#000000" stroke-width="0.44" stroke-linejoin="round" fill="#000000">Basic balancing:</text>
+      <text transform="translate(281.05 82.1) scale(0.9878 1)" font-family="Liberation Sans" font-size="28.13" font-weight="bold" font-style="italic" letter-spacing="-0.5" stroke="#AA2811" stroke-width="0.33" stroke-linejoin="round" fill="#AA2811">migration overhead!</text>
+      <text transform="translate(68.04 103.59) scale(1.0026 1)" font-family="Liberation Sans" font-size="26.37" font-weight="bold" font-style="normal" letter-spacing="0" stroke="#000000" stroke-width="0.1" stroke-linejoin="round" fill="#000000">decode1</text>
+      <text transform="translate(179.86 102.66) scale(1.0049 1)" font-family="Liberation Sans" font-size="26.2" font-weight="bold" font-style="normal" letter-spacing="0" stroke="#000000" stroke-width="0.1" stroke-linejoin="round" fill="#000000">decode n</text>
+      <text transform="translate(18.0 137.61) scale(0.9288 1)" font-family="Liberation Sans" font-size="29.14" font-weight="bold" font-style="normal" letter-spacing="-0.4" stroke="#000000" stroke-width="0.23" stroke-linejoin="round" fill="#000000">OLC</text>
+      <text transform="translate(18.71 206.63) scale(0.9173 1)" font-family="Liberation Sans" font-size="29.25" font-weight="bold" font-style="normal" letter-spacing="0" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" fill="#000000">ULC</text>
+      <text transform="translate(37.92 171.7) scale(0.9477 1)" font-family="Liberation Sans" font-size="24.75" font-weight="normal" font-style="normal" letter-spacing="-1.1" stroke="#000000" stroke-width="0.23" stroke-linejoin="round" fill="#000000">NoI</text>
+    </g>
+    <g id="agile-balancing">
+      <ellipse cx="777.2" cy="163.4" rx="4.2" ry="3.486" />
+      <ellipse cx="786.3" cy="163.4" rx="4.2" ry="3.486" />
+      <ellipse cx="795.4" cy="163.4" rx="4.2" ry="3.486" />
+      <g id="agile-decode-i">
+        <rect x="618.44" y="150.8" width="64.32" height="27.8" fill="#DEE7C9" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="618.44" y="107.75" width="125.08" height="43.05" fill="#93B1BC" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="618.44" y="178.6" width="55.37" height="43.9" fill="#93B1BC" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="683.65" y="178.6" width="59.87" height="43.9" fill="#B8ADC9" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="743.52" y="107.75" width="25.97" height="43.05" fill="#D8D8D8" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="743.52" y="178.6" width="25.97" height="43.9" fill="#D8D8D8" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="624.6" y="112.6" width="39.5" height="34.4" rx="1.7" fill="none" stroke="#AA2811" stroke-width="2.6" stroke-dasharray="2 5" stroke-linecap="round" />
+        <line x1="644.1" y1="146" x2="672.932" y2="170.891" stroke="#D5782A" stroke-width="5.7" stroke-linecap="round" />
+        <polygon points="685.80,182.00 666.62,176.67 677.73,163.80" fill="#D5782A" />
+        <text transform="translate(750.72 110.14) rotate(90) scale(0.9982 1)" font-family="Liberation Sans" font-size="18.57" font-weight="normal" font-style="normal" letter-spacing="0.4" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" fill="#000000">FFN</text>
+        <text transform="translate(750.41 181.71) rotate(90) scale(0.9894 1)" font-family="Liberation Sans" font-size="18.87" font-weight="normal" font-style="normal" letter-spacing="0.4" stroke="#000000" stroke-width="0.13" stroke-linejoin="round" fill="#000000">FFN</text>
+        <text transform="translate(687.29 134.94) scale(1.0246 1)" font-family="Liberation Sans" font-size="18.42" font-weight="bold" font-style="normal" letter-spacing="0.2" stroke="#FFFFFF" stroke-width="0.33" stroke-linejoin="round" fill="#FFFFFF">SpAt</text>
+        <text transform="translate(625.65 205.68) scale(1.003 1)" font-family="Liberation Sans" font-size="18.33" font-weight="bold" font-style="normal" letter-spacing="-0.5" stroke="#FFFFFF" stroke-width="0.33" stroke-linejoin="round" fill="#FFFFFF">SpAt</text>
+        <text transform="translate(698.21 201.44) scale(0.9437 1)" font-family="Liberation Sans" font-size="21.45" font-weight="bold" font-style="normal" letter-spacing="-0.5" stroke="#AA2811" stroke-width="0.46" stroke-linejoin="round" fill="#AA2811">hot</text>
+        <text transform="translate(687.83 218.25) scale(0.973 1)" font-family="Liberation Sans" font-size="21" font-weight="bold" font-style="normal" letter-spacing="-0.7" stroke="#FFFFFF" stroke-width="0.38" stroke-linejoin="round" fill="#FFFFFF">block</text>
+      </g>
+      <g id="agile-decode-j">
+        <rect x="836.52" y="151.69" width="64.33" height="27.82" fill="#DEE7C9" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="836.52" y="179.51" width="124.68" height="43.89" fill="#93B1BC" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="836.52" y="107.75" width="55.41" height="43.94" fill="#93B1BC" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="900.85" y="107.75" width="60.35" height="43.94" fill="#B8ADC9" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="961.2" y="107.75" width="29.1" height="43.94" fill="#D8D8D8" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="961.2" y="179.51" width="29.1" height="43.89" fill="#D8D8D8" stroke="#000000" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="840.8" y="184" width="39.5" height="34.4" rx="1.7" fill="none" stroke="#AA2811" stroke-width="2.6" stroke-dasharray="2 5" stroke-linecap="round" />
+        <line x1="859.8" y1="183.4" x2="901.617" y2="155.123" stroke="#D5782A" stroke-width="5.7" stroke-linecap="round" />
+        <polygon points="915.70,145.60 905.55,162.72 896.03,148.64" fill="#D5782A" />
+        <text transform="translate(969.06 111.0) rotate(90) scale(0.9959 1)" font-family="Liberation Sans" font-size="18.88" font-weight="normal" font-style="normal" letter-spacing="0.2" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" fill="#000000">FFN</text>
+        <text transform="translate(969.24 181.68) rotate(90) scale(1.0048 1)" font-family="Liberation Sans" font-size="18.55" font-weight="normal" font-style="normal" letter-spacing="0.4" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" fill="#000000">FFN</text>
+        <text transform="translate(908.25 207.64) scale(1.0093 1)" font-family="Liberation Sans" font-size="18.47" font-weight="bold" font-style="normal" letter-spacing="0.4" stroke="#FFFFFF" stroke-width="0.33" stroke-linejoin="round" fill="#FFFFFF">SpAt</text>
+        <text transform="translate(843.58 134.91) scale(1.0089 1)" font-family="Liberation Sans" font-size="18.25" font-weight="bold" font-style="normal" letter-spacing="-0.5" stroke="#FFFFFF" stroke-width="0.28" stroke-linejoin="round" fill="#FFFFFF">SpAt</text>
+        <text transform="translate(915.86 125.07) scale(0.966 1)" font-family="Liberation Sans" font-size="21.06" font-weight="bold" font-style="normal" letter-spacing="-0.5" stroke="#AA2811" stroke-width="0.43" stroke-linejoin="round" fill="#AA2811">hot</text>
+        <text transform="translate(905.68 142.12) scale(0.9692 1)" font-family="Liberation Sans" font-size="21.44" font-weight="bold" font-style="normal" letter-spacing="-0.9" stroke="#FFFFFF" stroke-width="0.28" stroke-linejoin="round" fill="#FFFFFF">block</text>
+      </g>
+      <g id="agile-time-and-legend">
+        <line x1="613" y1="224" x2="994.7" y2="224" stroke="#000000" stroke-width="4.9" stroke-linecap="round" />
+        <polygon points="1015.70,224.00 993.70,234.85 993.70,213.15" fill="#000000" />
+        <rect x="565.1" y="232.8" width="34" height="34.4" fill="#BACFD6" stroke="none" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="659.9" y="232.8" width="34.1" height="34.4" fill="#C1BCDD" stroke="none" stroke-width="2.6" stroke-linejoin="round" />
+        <rect x="759.8" y="242.1" width="34.8" height="19.5" fill="#DFE8CB" stroke="none" stroke-width="2.6" stroke-linejoin="round" />
+        <clipPath id="idle-877-237">
+          <rect x="876.7" y="237" width="24" height="28.5" />
+        </clipPath>
+        <g clip-path="url(#idle-877-237)" stroke="#8A8A8A" stroke-width="1.35">
+          <line x1="873.9" y1="237" x2="845.4" y2="265.5" />
+          <line x1="881.08" y1="237" x2="852.58" y2="265.5" />
+          <line x1="888.26" y1="237" x2="859.76" y2="265.5" />
+          <line x1="895.44" y1="237" x2="866.94" y2="265.5" />
+          <line x1="902.62" y1="237" x2="874.12" y2="265.5" />
+          <line x1="909.8" y1="237" x2="881.3" y2="265.5" />
+          <line x1="916.98" y1="237" x2="888.48" y2="265.5" />
+          <line x1="924.16" y1="237" x2="895.66" y2="265.5" />
+        </g>
+        <rect x="876.7" y="237" width="24" height="28.5" fill="none" stroke="#8A8A8A" stroke-width="2.4" stroke-dasharray="2.3 4.9" stroke-linecap="round" />
+        <text transform="translate(948.46 251.81) scale(0.9851 1)" font-family="Liberation Sans" font-size="29.03" font-weight="bold" font-style="normal" letter-spacing="-0.9" stroke="#000000" stroke-width="0" stroke-linejoin="round" fill="#000000">Time</text>
+        <text transform="translate(599.36 259.64) scale(0.9776 1)" font-family="Liberation Sans" font-size="26.53" font-weight="bold" font-style="normal" letter-spacing="0.21" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" fill="#000000">read</text>
+        <text transform="translate(696.02 259.66) scale(0.9702 1)" font-family="Liberation Sans" font-size="26.58" font-weight="bold" font-style="normal" letter-spacing="0.2" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" fill="#000000">write</text>
+        <text transform="translate(796.7 258.74) scale(0.9784 1)" font-family="Liberation Sans" font-size="24.88" font-weight="bold" font-style="normal" letter-spacing="-0.4" stroke="#000000" stroke-width="0.13" stroke-linejoin="round" fill="#000000">comm</text>
+        <text transform="translate(902.66 258.77) scale(0.9643 1)" font-family="Liberation Sans" font-size="24.68" font-weight="bold" font-style="normal" letter-spacing="0" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" fill="#000000">idle</text>
+      </g>
+      <text transform="translate(558.58 45.42) scale(1.0048 1)" font-family="Liberation Sans" font-size="33.47" font-weight="bold" font-style="normal" letter-spacing="0.2" stroke="#000000" stroke-width="0" stroke-linejoin="round" fill="#000000">(b)</text>
+      <text transform="translate(615.43 47.19) scale(0.9685 1)" font-family="Liberation Sans" font-size="33.47" font-weight="bold" font-style="normal" letter-spacing="-0.7" stroke="#000000" stroke-width="0.28" stroke-linejoin="round" fill="#000000">Agile balancing:</text>
+      <text transform="translate(811.36 76.79) scale(0.9991 1)" font-family="Liberation Sans" font-size="28.06" font-weight="bold" font-style="italic" letter-spacing="-0.6" stroke="#7D934A" stroke-width="0.41" stroke-linejoin="round" fill="#7D934A">latency-hidden</text>
+      <text transform="translate(643.93 102.63) scale(1.0037 1)" font-family="Liberation Sans" font-size="26.28" font-weight="bold" font-style="normal" letter-spacing="0" stroke="#000000" stroke-width="0.1" stroke-linejoin="round" fill="#000000">decode i</text>
+      <text transform="translate(868.06 99.86) scale(1.0215 1)" font-family="Liberation Sans" font-size="25.81" font-weight="bold" font-style="normal" letter-spacing="0" stroke="#000000" stroke-width="0.13" stroke-linejoin="round" fill="#000000">decode j</text>
+      <text transform="translate(559.75 137.65) scale(0.9252 1)" font-family="Liberation Sans" font-size="29.21" font-weight="bold" font-style="normal" letter-spacing="-1.11" stroke="#000000" stroke-width="0.36" stroke-linejoin="round" fill="#000000">OLC</text>
+      <text transform="translate(578.94 171.73) scale(0.9615 1)" font-family="Liberation Sans" font-size="24.9" font-weight="normal" font-style="normal" letter-spacing="-1.3" stroke="#000000" stroke-width="0.18" stroke-linejoin="round" fill="#000000">NoI</text>
+      <text transform="translate(560.41 208.41) scale(0.9093 1)" font-family="Liberation Sans" font-size="29.15" font-weight="bold" font-style="normal" letter-spacing="-0.5" stroke="#000000" stroke-width="0.44" stroke-linejoin="round" fill="#000000">ULC</text>
+      <text transform="translate(779.33 136.63) scale(0.9266 1)" font-family="Liberation Sans" font-size="28.92" font-weight="bold" font-style="normal" letter-spacing="-0.9" stroke="#000000" stroke-width="0.41" stroke-linejoin="round" fill="#000000">ULC</text>
+      <text transform="translate(778.6 209.36) scale(0.9294 1)" font-family="Liberation Sans" font-size="29.18" font-weight="bold" font-style="normal" letter-spacing="-1.1" stroke="#000000" stroke-width="0.36" stroke-linejoin="round" fill="#000000">OLC</text>
+    </g>
+  </g>
+</svg>

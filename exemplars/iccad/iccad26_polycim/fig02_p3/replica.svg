@@ -1,0 +1,226 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1035" height="832" viewBox="0 0 1035 832">
+  <rect x="0" y="0" width="1035" height="832" rx="0" fill="#ffffff" stroke="none" stroke-width="0" />
+  <g id="workload">
+    <path d="M22.28 55.63 A33.7 33.7 0 0 1 55.980000000000004 21.93 H406.94 A33.7 33.7 0 0 1 440.64 55.63 V232.88 A33.7 33.7 0 0 1 406.94 266.58 H55.980000000000004 A33.7 33.7 0 0 1 22.28 232.88 Z" fill="none" stroke="#7e7e7e" stroke-width="3.54" stroke-dasharray="14.17 10.63" />
+    <text x="74.5" y="65" fill="#000000" font-family="Liberation Sans" font-size="33" font-weight="bold" text-anchor="start">Workload Description</text>
+    <g id="operator-flow">
+      <path d="M76 125 L76.0 133.0" fill="none" stroke="#000000" stroke-width="2" />
+      <path d="M76 142.5 L71.0 133.0 L81.0 133.0 Z" fill="#000000" stroke="none" stroke-width="0" />
+      <path d="M76 165.5 L76.0 170.5" fill="none" stroke="#000000" stroke-width="2" />
+      <path d="M76 180 L71.0 170.5 L81.0 170.5 Z" fill="#000000" stroke="none" stroke-width="0" />
+      <path d="M76 202 L76.0 208.5" fill="none" stroke="#000000" stroke-width="2" />
+      <path d="M76 218 L71.0 208.5 L81.0 208.5 Z" fill="#000000" stroke="none" stroke-width="0" />
+      <path d="M76 240 L76.0 245.0" fill="none" stroke="#000000" stroke-width="2" />
+      <path d="M76 254.5 L71.0 245.0 L81.0 245.0 Z" fill="#000000" stroke="none" stroke-width="0" />
+      <path d="M76 132 H124 V173 M124 201 V229 H103" fill="none" stroke="#000000" stroke-width="2.4" />
+      <path d="M124 162 L124.0 169.5" fill="none" stroke="#000000" stroke-width="2" />
+      <path d="M124 179.5 L119.0 169.5 L129.0 169.5 Z" fill="#000000" stroke="none" stroke-width="0" />
+      <path d="M113 229 L106.0 229.0" fill="none" stroke="#000000" stroke-width="2" />
+      <path d="M96 229 L106.0 224.0 L106.0 234.0 Z" fill="#000000" stroke="none" stroke-width="0" />
+      <rect x="49" y="103.3" width="53.4" height="22" rx="2.4" fill="#cfcdcd" stroke="#000000" stroke-width="2.4" />
+      <rect x="55.4" y="143" width="41" height="22" rx="2.4" fill="#cfcdcd" stroke="#000000" stroke-width="2.4" />
+      <rect x="55.4" y="180.2" width="41" height="22" rx="2.4" fill="#cfcdcd" stroke="#000000" stroke-width="2.4" />
+      <rect x="103.2" y="179.4" width="41" height="22" rx="2.4" fill="#cfcdcd" stroke="#000000" stroke-width="2.4" />
+      <rect x="55.4" y="218.2" width="41" height="22" rx="2.4" fill="#cfcdcd" stroke="#000000" stroke-width="2.4" />
+    </g>
+    <g id="loop-nest">
+      <path d="M192 108.4 L145 190.4 L192 243.2" fill="none" stroke="#aeaaaa" stroke-width="2.8" stroke-dasharray="11.6 9.1" />
+      <rect x="191.8" y="108.4" width="225" height="134.8" rx="0" fill="#f1f1f1" stroke="#aeaaaa" stroke-width="2.8" stroke-dasharray="11.6 9.1" />
+      <text x="218.0" y="133.91" fill="#c55910" font-family="Liberation Mono" font-size="22" font-weight="bold" text-anchor="middle">for</text>
+      <rect x="244.6" y="119" width="102.8" height="19.3" rx="0" fill="#7e7e7e" stroke="none" stroke-width="0" />
+      <text x="230.93" y="167.92" fill="#c55910" font-family="Liberation Mono" font-size="22" font-weight="bold" text-anchor="middle">for</text>
+      <rect x="261.6" y="151.8" width="102.8" height="19.3" rx="0" fill="#7e7e7e" stroke="none" stroke-width="0" />
+      <text x="243.86" y="201.93" fill="#c55910" font-family="Liberation Mono" font-size="22" font-weight="bold" text-anchor="middle">for</text>
+      <rect x="276" y="186.6" width="102.8" height="19.3" rx="0" fill="#7e7e7e" stroke="none" stroke-width="0" />
+      <rect x="253" y="216" width="148.8" height="19.4" rx="0" fill="#b5c6e9" stroke="none" stroke-width="0" />
+    </g>
+  </g>
+  <g id="hardware">
+    <path d="M467.14 55.63 A33.7 33.7 0 0 1 500.84 21.93 H978.81 A33.7 33.7 0 0 1 1012.51 55.63 V232.88 A33.7 33.7 0 0 1 978.81 266.58 H500.84 A33.7 33.7 0 0 1 467.14 232.88 Z" fill="none" stroke="#7e7e7e" stroke-width="3.54" stroke-dasharray="14.17 10.63" />
+    <text x="553.9" y="62.0" fill="#000000" font-family="Liberation Sans" font-size="33" font-weight="bold" text-anchor="start">Hardware Configuration</text>
+    <text x="796.94" y="101" fill="#000000" font-family="Liberation Sans" font-size="23.59" font-weight="normal" text-anchor="start">CIM Units</text>
+    <g id="input-registers">
+      <rect x="485.2" y="105.2" width="34.3" height="77.6" rx="0" fill="#e2f1d8" stroke="#000000" stroke-width="3" />
+      <rect x="491.8" y="116" width="34.3" height="77.6" rx="0" fill="#e2f1d8" stroke="#000000" stroke-width="3" />
+      <rect x="498.8" y="126.8" width="34.3" height="77.6" rx="0" fill="#e2f1d8" stroke="#000000" stroke-width="3" />
+      <text x="0" y="0" fill="#000000" font-family="Liberation Sans" font-size="23.59" font-weight="normal" text-anchor="start" transform="translate(507.7 133.91) rotate(90)">I_Reg</text>
+    </g>
+    <g id="output-registers">
+      <rect x="944.6" y="105.2" width="34.3" height="77.6" rx="0" fill="#ccdeec" stroke="#000000" stroke-width="3" />
+      <rect x="951.6" y="116" width="34.3" height="77.6" rx="0" fill="#ccdeec" stroke="#000000" stroke-width="3" />
+      <rect x="958.6" y="126.8" width="34.3" height="77.6" rx="0" fill="#ccdeec" stroke="#000000" stroke-width="3" />
+      <text x="0" y="0" fill="#000000" font-family="Liberation Sans" font-size="23.59" font-weight="normal" text-anchor="start" transform="translate(968.55 128.25) rotate(90)">O_Reg</text>
+    </g>
+    <g id="cim-units">
+      <rect x="547.77" y="103.37" width="358.05" height="82.1" rx="0" fill="#f1f1f1" stroke="#000000" stroke-width="3" />
+      <rect x="557.79" y="113.39" width="358.05" height="82.1" rx="0" fill="#f1f1f1" stroke="#000000" stroke-width="3" />
+      <rect x="568.94" y="122.28" width="358.05" height="82.1" rx="0" fill="#f1f1f1" stroke="#000000" stroke-width="3" />
+      <rect x="581.5" y="132.7" width="75" height="59.6" rx="0" fill="#ffe4c9" stroke="#000000" stroke-width="3" />
+      <text x="585.05" y="169.14" fill="#000000" font-family="Liberation Sans" font-size="24.72" font-weight="normal" text-anchor="start">Macro</text>
+      <rect x="666.8" y="132.7" width="75" height="59.6" rx="0" fill="#ffe4c9" stroke="#000000" stroke-width="3" />
+      <text x="670.3499999999999" y="169.14" fill="#000000" font-family="Liberation Sans" font-size="24.72" font-weight="normal" text-anchor="start">Macro</text>
+      <rect x="752.1" y="132.7" width="75" height="59.6" rx="0" fill="#ffe4c9" stroke="#000000" stroke-width="3" />
+      <text x="755.65" y="169.14" fill="#000000" font-family="Liberation Sans" font-size="24.72" font-weight="normal" text-anchor="start">Macro</text>
+      <rect x="837.2" y="132.7" width="75" height="59.6" rx="0" fill="#ffe4c9" stroke="#000000" stroke-width="3" />
+      <text x="840.75" y="169.14" fill="#000000" font-family="Liberation Sans" font-size="24.72" font-weight="normal" text-anchor="start">Macro</text>
+    </g>
+    <rect x="485.2" y="212.9" width="190" height="32.3" rx="0" fill="#f4eeea" stroke="#000000" stroke-width="3" />
+    <text x="506.24" y="238" fill="#000000" font-family="Liberation Sans" font-size="23.59" font-weight="normal" text-anchor="start">Local Memory</text>
+    <rect x="692" y="212.9" width="300.8" height="32.3" rx="0" fill="#f4eeea" stroke="#000000" stroke-width="3" />
+    <text x="762.69" y="238" fill="#000000" font-family="Liberation Sans" font-size="23.59" font-weight="normal" text-anchor="start">Global Memory</text>
+  </g>
+  <path d="M214.2 275.6 h26 v16.4 h13 l-26 16.4 -26 -16.4 h13 Z" fill="#2d53a0" stroke="none" stroke-width="0" />
+  <path d="M732.7 275.6 h26 v16.4 h13 l-26 16.4 -26 -16.4 h13 Z" fill="#2d53a0" stroke="none" stroke-width="0" />
+  <g id="abstraction">
+    <path d="M22.28 326.78 A9.46 9.46 0 0 1 31.740000000000002 317.32 H1003.05 A9.46 9.46 0 0 1 1012.51 326.78 V376.37 A9.46 9.46 0 0 1 1003.05 385.83 H31.740000000000002 A9.46 9.46 0 0 1 22.28 376.37 Z" fill="none" stroke="#7e7e7e" stroke-width="3.54" stroke-dasharray="14.17 10.63" />
+    <text x="179.0" y="364" fill="#000000" font-family="Liberation Sans" font-size="33" font-weight="bold" text-anchor="start">Polyhedral Abstraction</text>
+    <text x="575.5" y="364" fill="#000000" font-family="DejaVu Math TeX Gyre" font-size="40" font-weight="normal" text-anchor="middle">&lt;</text>
+    <text x="618.5" y="364" fill="#000000" font-family="DejaVu Math TeX Gyre" font-size="39" font-weight="normal" text-anchor="middle">𝒟</text>
+    <text x="670.5" y="364" fill="#000000" font-family="DejaVu Math TeX Gyre" font-size="39" font-weight="normal" text-anchor="middle">𝒜</text>
+    <text x="744.3" y="364" fill="#000000" font-family="DejaVu Math TeX Gyre" font-size="39" font-weight="normal" text-anchor="middle">𝒜</text>
+    <text x="640" y="364" fill="#000000" font-family="DejaVu Math TeX Gyre" font-size="36" font-weight="normal" text-anchor="middle">,</text>
+    <text x="713" y="364" fill="#000000" font-family="DejaVu Math TeX Gyre" font-size="36" font-weight="normal" text-anchor="middle">,</text>
+    <text x="787" y="364" fill="#000000" font-family="DejaVu Math TeX Gyre" font-size="36" font-weight="normal" text-anchor="middle">,</text>
+    <text x="698.5" y="373" fill="#000000" font-family="DejaVu Math TeX Gyre" font-size="28" font-weight="normal" text-anchor="middle">1</text>
+    <text x="772" y="373" fill="#000000" font-family="DejaVu Math TeX Gyre" font-size="28" font-weight="normal" text-anchor="middle">2</text>
+    <text x="817" y="364" fill="#000000" font-family="Liberation Sans" font-size="38" font-weight="normal" text-anchor="middle">...</text>
+    <text x="859.5" y="364" fill="#000000" font-family="DejaVu Math TeX Gyre" font-size="40" font-weight="normal" text-anchor="middle">&gt;</text>
+  </g>
+  <path d="M483.8 392.6 h26 v16.4 h13 l-26 16.4 -26 -16.4 h13 Z" fill="#2d53a0" stroke="none" stroke-width="0" />
+  <g id="pipeline">
+    <path d="M22.28 465.5 A37.17 37.17 0 0 1 59.45 428.33 H975.34 A37.17 37.17 0 0 1 1012.51 465.5 V660.5300000000001 A37.17 37.17 0 0 1 975.34 697.7 H59.45 A37.17 37.17 0 0 1 22.28 660.5300000000001 Z" fill="none" stroke="#7e7e7e" stroke-width="3.54" stroke-dasharray="14.17 10.63" />
+    <text x="280.15" y="470" fill="#000000" font-family="Liberation Sans" font-size="33" font-weight="bold" text-anchor="start">PolyCIM Optimization Pipeline</text>
+    <g id="oblique-lattice">
+      <rect x="99.3" y="514.3" width="117.89999999999999" height="76" rx="0" fill="#f1f1f1" stroke="#64718b" stroke-width="1.2" fill-opacity="1" />
+      <path d="M99.3 514.3 L99.3 498.29999999999995" fill="none" stroke="#000000" stroke-width="2" />
+      <path d="M99.3 484.29999999999995 L106.3 498.29999999999995 L92.3 498.29999999999995 Z" fill="#000000" stroke="none" stroke-width="0" />
+      <path d="M217.2 590.3 L235.2 590.3" fill="none" stroke="#000000" stroke-width="2" />
+      <path d="M249.2 590.3 L235.2 597.3 L235.2 583.3 Z" fill="#000000" stroke="none" stroke-width="0" />
+      <path d="M99.3 590.3 L74.3 616" fill="none" stroke="#000000" stroke-width="2" />
+      <circle cx="99.3" cy="514.3" r="7" fill="#8396af" stroke="#404040" stroke-width="1.1" />
+      <circle cx="138.6" cy="514.3" r="7" fill="#be8f00" stroke="#404040" stroke-width="1.1" />
+      <circle cx="177.89999999999998" cy="514.3" r="7" fill="#ffbf00" stroke="#404040" stroke-width="1.1" />
+      <circle cx="217.2" cy="514.3" r="7" fill="#ff0000" stroke="#404040" stroke-width="1.1" />
+      <circle cx="99.3" cy="552.3" r="7" fill="#c8c8c8" stroke="#404040" stroke-width="1.1" />
+      <circle cx="138.6" cy="552.3" r="7" fill="#c8c8c8" stroke="#404040" stroke-width="1.1" />
+      <circle cx="177.89999999999998" cy="552.3" r="7" fill="#be8f00" stroke="#404040" stroke-width="1.1" />
+      <circle cx="217.2" cy="552.3" r="7" fill="#ffbf00" stroke="#404040" stroke-width="1.1" />
+      <circle cx="99.3" cy="590.3" r="7" fill="#f3b082" stroke="#404040" stroke-width="1.1" />
+      <circle cx="138.6" cy="590.3" r="7" fill="#8396af" stroke="#404040" stroke-width="1.1" />
+      <circle cx="177.89999999999998" cy="590.3" r="7" fill="#be8f00" stroke="#404040" stroke-width="1.1" />
+      <circle cx="217.2" cy="590.3" r="7" fill="#be8f00" stroke="#404040" stroke-width="1.1" />
+      <rect x="74.3" y="540" width="117.89999999999999" height="76" rx="0" fill="#f3f3f3" stroke="#64718b" stroke-width="1.2" fill-opacity="0.94" />
+      <path d="M74.3 616 L62.96666045355501 627.87302238199" fill="none" stroke="#000000" stroke-width="2" />
+      <path d="M53.3 638 L57.90317164455 623.0396921552125 L68.03014926256002 632.7063526087676 Z" fill="#000000" stroke="none" stroke-width="0" />
+      <circle cx="74.3" cy="540" r="7.6" fill="#8396af" stroke="#404040" stroke-width="1.1" />
+      <circle cx="113.6" cy="540" r="7.6" fill="#d4ab51" stroke="#404040" stroke-width="1.1" />
+      <circle cx="152.89999999999998" cy="540" r="7.6" fill="#ffbf00" stroke="#404040" stroke-width="1.1" />
+      <circle cx="192.2" cy="540" r="7.6" fill="#ff0000" stroke="#404040" stroke-width="1.1" />
+      <circle cx="74.3" cy="578" r="7.6" fill="#8ea9db" stroke="#404040" stroke-width="1.1" />
+      <circle cx="113.6" cy="578" r="7.6" fill="#8396af" stroke="#404040" stroke-width="1.1" />
+      <circle cx="152.89999999999998" cy="578" r="7.6" fill="#d4ab51" stroke="#404040" stroke-width="1.1" />
+      <circle cx="192.2" cy="578" r="7.6" fill="#ffbf00" stroke="#404040" stroke-width="1.1" />
+      <circle cx="74.3" cy="616" r="7.6" fill="#f3b082" stroke="#404040" stroke-width="1.1" />
+      <circle cx="113.6" cy="616" r="7.6" fill="#8ea9db" stroke="#404040" stroke-width="1.1" />
+      <circle cx="152.89999999999998" cy="616" r="7.6" fill="#8396af" stroke="#404040" stroke-width="1.1" />
+      <circle cx="192.2" cy="616" r="7.6" fill="#d4ab51" stroke="#404040" stroke-width="1.1" />
+      <rect x="-13.3" y="-13.3" width="136.5" height="26.6" rx="13.3" fill="#f4eaeb" stroke="#c00000" stroke-width="2.4" transform="translate(113 540) rotate(44.2)" fill-opacity="0.1" />
+    </g>
+    <g id="aligned-lattice">
+      <rect x="457" y="515.2" width="123.89999999999999" height="78.6" rx="0" fill="#f1f1f1" stroke="#64718b" stroke-width="1.2" fill-opacity="1" />
+      <path d="M457 515.2 L457.0 502.20000000000005" fill="none" stroke="#000000" stroke-width="2" />
+      <path d="M457 488.20000000000005 L464.0 502.20000000000005 L450.0 502.20000000000005 Z" fill="#000000" stroke="none" stroke-width="0" />
+      <path d="M580.9 593.8000000000001 L598.9 593.8000000000001" fill="none" stroke="#000000" stroke-width="2" />
+      <path d="M612.9 593.8000000000001 L598.9 600.8000000000001 L598.9 586.8000000000001 Z" fill="#000000" stroke="none" stroke-width="0" />
+      <path d="M457 593.8000000000001 L434 618.8000000000001" fill="none" stroke="#000000" stroke-width="2" />
+      <circle cx="457.0" cy="515.2" r="7" fill="#ffffff" stroke="#000000" stroke-width="1.1" stroke-dasharray="1 1.6" />
+      <circle cx="498.3" cy="515.2" r="7" fill="#ffffff" stroke="#000000" stroke-width="1.1" stroke-dasharray="1 1.6" />
+      <circle cx="539.6" cy="515.2" r="7" fill="#ffffff" stroke="#000000" stroke-width="1.1" stroke-dasharray="1 1.6" />
+      <circle cx="580.9" cy="515.2" r="7" fill="#8ea9db" stroke="#404040" stroke-width="1.1" />
+      <circle cx="457.0" cy="554.5" r="7" fill="#f3f3f3" stroke="#404040" stroke-width="1.1" />
+      <circle cx="498.3" cy="554.5" r="7" fill="#f3f3f3" stroke="#404040" stroke-width="1.1" />
+      <circle cx="539.6" cy="554.5" r="7" fill="#f3f3f3" stroke="#404040" stroke-width="1.1" />
+      <circle cx="580.9" cy="554.5" r="7" fill="#f3b082" stroke="#404040" stroke-width="1.1" />
+      <circle cx="457.0" cy="593.8000000000001" r="7" fill="#f3f3f3" stroke="#404040" stroke-width="1.1" />
+      <circle cx="498.3" cy="593.8000000000001" r="7" fill="#f3f3f3" stroke="#404040" stroke-width="1.1" />
+      <circle cx="539.6" cy="593.8000000000001" r="7" fill="#f3f3f3" stroke="#404040" stroke-width="1.1" />
+      <circle cx="580.9" cy="593.8000000000001" r="7" fill="#c8c8c8" stroke="#404040" stroke-width="1.1" />
+      <rect x="434" y="540.2" width="123.89999999999999" height="78.6" rx="0" fill="#f3f3f3" stroke="#64718b" stroke-width="1.2" fill-opacity="0.94" />
+      <path d="M434 618.8000000000001 L422.666660453555 630.6730223819901" fill="none" stroke="#000000" stroke-width="2" />
+      <path d="M413 640.8000000000001 L417.60317164455 625.8396921552126 L427.73014926255996 635.5063526087677 Z" fill="#000000" stroke="none" stroke-width="0" />
+      <circle cx="434.0" cy="540.2" r="7.6" fill="#ffffff" stroke="#000000" stroke-width="1.1" stroke-dasharray="1 1.6" />
+      <circle cx="475.3" cy="540.2" r="7.6" fill="#ffffff" stroke="#000000" stroke-width="1.1" stroke-dasharray="1 1.6" />
+      <circle cx="516.6" cy="540.2" r="7.6" fill="#ffffff" stroke="#000000" stroke-width="1.1" stroke-dasharray="1 1.6" />
+      <circle cx="557.9" cy="540.2" r="7.6" fill="#ff0000" stroke="#404040" stroke-width="1.1" />
+      <circle cx="434.0" cy="579.5" r="7.6" fill="#ffffff" stroke="#000000" stroke-width="1.1" stroke-dasharray="1 1.6" />
+      <circle cx="475.3" cy="579.5" r="7.6" fill="#ffffff" stroke="#000000" stroke-width="1.1" stroke-dasharray="1 1.6" />
+      <circle cx="516.6" cy="579.5" r="7.6" fill="#ffbf00" stroke="#404040" stroke-width="1.1" />
+      <circle cx="557.9" cy="579.5" r="7.6" fill="#ffbf00" stroke="#404040" stroke-width="1.1" />
+      <circle cx="434.0" cy="618.8000000000001" r="7.6" fill="#ffffff" stroke="#000000" stroke-width="1.1" stroke-dasharray="1 1.6" />
+      <circle cx="475.3" cy="618.8000000000001" r="7.6" fill="#ffbf00" stroke="#404040" stroke-width="1.1" />
+      <circle cx="516.6" cy="618.8000000000001" r="7.6" fill="#ffbf00" stroke="#404040" stroke-width="1.1" />
+      <circle cx="557.9" cy="618.8000000000001" r="7.6" fill="#ffbf00" stroke="#404040" stroke-width="1.1" />
+      <rect x="450.6" y="606.9" width="135.6" height="25.9" rx="13" fill="#effbfa" stroke="#007f00" stroke-width="2.2" fill-opacity="0.35" />
+      <circle cx="475.3" cy="618.8000000000001" r="7.8" fill="#c6b457" stroke="#8a927d" stroke-width="1.15" />
+      <circle cx="516.6" cy="618.8000000000001" r="7.8" fill="#c6b457" stroke="#8a927d" stroke-width="1.15" />
+      <circle cx="557.9" cy="618.8000000000001" r="7.8" fill="#c6b457" stroke="#8a927d" stroke-width="1.15" />
+    </g>
+    <text x="72.05" y="657.79" fill="#c00000" font-family="Liberation Sans" font-size="26.02" font-weight="bold" text-anchor="start">Non-exploitable</text>
+    <text x="130.54" y="688.97" fill="#c00000" font-family="Liberation Sans" font-size="26.02" font-weight="bold" text-anchor="start">Reuse</text>
+    <text x="414.94" y="663.44" fill="#007f00" font-family="Liberation Sans" font-size="26.02" font-weight="bold" text-anchor="start">Aligned Reuse</text>
+    <circle cx="256" cy="535.7" r="12.5" fill="#435369" stroke="none" stroke-width="0" />
+    <text x="256" y="543.7" fill="#ffffff" font-family="Liberation Serif" font-size="24" font-weight="bold" text-anchor="middle">1</text>
+    <text x="276" y="544.7" fill="#435369" font-family="Liberation Sans" font-size="26" font-weight="normal" text-anchor="start">Data Reuse</text>
+    <text x="272.91" y="576" fill="#435369" font-family="Liberation Sans" font-size="26.02" font-weight="normal" text-anchor="start">Exposure</text>
+    <circle cx="608.5" cy="535.7" r="12.5" fill="#435369" stroke="none" stroke-width="0" />
+    <text x="608.5" y="543.7" fill="#ffffff" font-family="Liberation Serif" font-size="24" font-weight="bold" text-anchor="middle">2</text>
+    <text x="628.5" y="544.7" fill="#435369" font-family="Liberation Sans" font-size="26" font-weight="normal" text-anchor="start">Computation</text>
+    <text x="635.68" y="576" fill="#435369" font-family="Liberation Sans" font-size="26.02" font-weight="normal" text-anchor="start">Mapping</text>
+    <circle cx="641" cy="659.8" r="12.5" fill="#435369" stroke="none" stroke-width="0" />
+    <text x="641" y="667.8" fill="#ffffff" font-family="Liberation Serif" font-size="24" font-weight="bold" text-anchor="middle">3</text>
+    <text x="661" y="668.8" fill="#435369" font-family="Liberation Sans" font-size="26" font-weight="normal" text-anchor="start">Data Movement Opt.</text>
+    <path d="M276 596 h128 m-21 -12.5 22 12.5 -22 12.5" fill="none" stroke="#8396af" stroke-width="7" stroke-linejoin="miter" />
+    <circle cx="383" cy="583.5" r="3.5" fill="#8396af" stroke="none" stroke-width="0" />
+    <circle cx="383" cy="608.5" r="3.5" fill="#8396af" stroke="none" stroke-width="0" />
+    <path d="M629.5 596 h128 m-21 -12.5 22 12.5 -22 12.5" fill="none" stroke="#8396af" stroke-width="7" stroke-linejoin="miter" />
+    <circle cx="736.5" cy="583.5" r="3.5" fill="#8396af" stroke="none" stroke-width="0" />
+    <circle cx="736.5" cy="608.5" r="3.5" fill="#8396af" stroke="none" stroke-width="0" />
+    <g id="register-macro-mapping">
+      <text x="791.61" y="530.61" fill="#000000" font-family="Liberation Sans" font-size="23.59" font-weight="normal" text-anchor="start">Regs</text>
+      <text x="882.91" y="529.64" fill="#000000" font-family="Liberation Sans" font-size="23.59" font-weight="normal" text-anchor="start">Macro</text>
+      <rect x="778.4" y="542.9" width="35.3" height="88.6" rx="0" fill="#ffffff" stroke="#162b50" stroke-width="2.4" />
+      <path d="M796.1999999999999 551.7 l8 13.7 h-16 Z" fill="#ff0000" stroke="#162b50" stroke-width="1.2" />
+      <path d="M796.1999999999999 579.1 l8 13.7 h-16 Z" fill="#ffbf00" stroke="#162b50" stroke-width="1.2" />
+      <path d="M796.1999999999999 606.5 l8 13.7 h-16 Z" fill="#be8f00" stroke="#162b50" stroke-width="1.2" />
+      <rect x="819.5" y="542.9" width="35.3" height="88.6" rx="0" fill="#ffffff" stroke="#162b50" stroke-width="2.4" />
+      <path d="M837.3 551.7 l8 13.7 h-16 Z" fill="#8ea9db" stroke="#162b50" stroke-width="1.2" />
+      <path d="M837.3 579.1 l8 13.7 h-16 Z" fill="#f3b082" stroke="#162b50" stroke-width="1.2" />
+      <path d="M837.3 606.5 l8 13.7 h-16 Z" fill="#c8c8c8" stroke="#162b50" stroke-width="1.2" />
+      <rect x="862.2" y="542.9" width="113.4" height="88.6" rx="0" fill="#ffffff" stroke="#162b50" stroke-width="2.3" />
+      <rect x="868.4" y="548.7" width="21.9" height="22" rx="0" fill="#ffffff" stroke="#162b50" stroke-width="1.2" />
+      <rect x="894.9" y="548.7" width="21.9" height="22" rx="0" fill="#ffffff" stroke="#162b50" stroke-width="1.2" />
+      <rect x="921.4" y="548.7" width="21.9" height="22" rx="0" fill="#ffffff" stroke="#162b50" stroke-width="1.2" />
+      <rect x="947.9" y="548.7" width="21.9" height="22" rx="0" fill="#d5dbe4" stroke="#162b50" stroke-width="1.2" />
+      <rect x="868.4" y="576.2" width="21.9" height="22" rx="0" fill="#ffffff" stroke="#162b50" stroke-width="1.2" />
+      <rect x="894.9" y="576.2" width="21.9" height="22" rx="0" fill="#ffffff" stroke="#162b50" stroke-width="1.2" />
+      <rect x="921.4" y="576.2" width="21.9" height="22" rx="0" fill="#d5dbe4" stroke="#162b50" stroke-width="1.2" />
+      <rect x="947.9" y="576.2" width="21.9" height="22" rx="0" fill="#f7caac" stroke="#162b50" stroke-width="1.2" />
+      <rect x="868.4" y="603.7" width="21.9" height="22" rx="0" fill="#ffffff" stroke="#162b50" stroke-width="1.2" />
+      <rect x="894.9" y="603.7" width="21.9" height="22" rx="0" fill="#d5dbe4" stroke="#162b50" stroke-width="1.2" />
+      <rect x="921.4" y="603.7" width="21.9" height="22" rx="0" fill="#f7caac" stroke="#162b50" stroke-width="1.2" />
+      <rect x="947.9" y="603.7" width="21.9" height="22" rx="0" fill="#ececec" stroke="#162b50" stroke-width="1.2" />
+    </g>
+    <path d="M905.7 653 V684.8 H504 V730 M491.5 711.5 L504 733 L516.5 711.5" fill="none" stroke="#8396af" stroke-width="7" />
+    <circle cx="491.5" cy="711.5" r="3.5" fill="#8396af" stroke="none" stroke-width="0" />
+    <circle cx="516.5" cy="711.5" r="3.5" fill="#8396af" stroke="none" stroke-width="0" />
+  </g>
+  <g id="schedule">
+    <path d="M22.28 750.7900000000001 A9.46 9.46 0 0 1 31.740000000000002 741.33 H1003.05 A9.46 9.46 0 0 1 1012.51 750.7900000000001 V800.38 A9.46 9.46 0 0 1 1003.05 809.84 H31.740000000000002 A9.46 9.46 0 0 1 22.28 800.38 Z" fill="none" stroke="#7e7e7e" stroke-width="3.54" stroke-dasharray="14.17 10.63" />
+    <g id="scroll-icon">
+      <path d="M240.5 800.2 Q233.5 800.2 238.2 793.5 H243 V751 Q243 747 247.2 747 H292.8 Q299 747 295 753.8 H289.8 V796.3 Q289.8 800.2 286.2 800.2 Z" fill="#e2f1d8" stroke="#000000" stroke-width="2.3" />
+      <path d="M243 754 H292 M247 747 Q253 751 248.3 754 Q244.8 754 245.8 750.5 H249 M243 793.5 V797 Q242.7 801 239.8 797.5" fill="none" stroke="#000000" stroke-width="2.1" />
+    </g>
+    <text x="307.25" y="787" fill="#000000" font-family="Liberation Sans" font-size="33" font-weight="bold" text-anchor="start">Optimized Mapping &amp; Schedule</text>
+  </g>
+</svg>

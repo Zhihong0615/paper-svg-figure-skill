@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1048" height="375" viewBox="0 0 1048 375" font-family="Liberation Sans" font-weight="bold" stroke="#221f1f" stroke-width="2.67">
+  <title>DSP-based CAM cell</title>
+  <rect width="1048" height="375" fill="#ffffff" stroke="none" />
+  <g id="slice-boundary">
+    <rect x="116.52" y="52.15" width="685.92" height="301.32" rx="12" fill="none" />
+    <text x="349.19" y="40.7" font-size="28.5" fill="#221f1f" stroke="none">DSP48E2 slice</text>
+  </g>
+  <g id="input-registers">
+    <g id="register-B">
+      <polygon points="159.000,109.700 148.300,115.050 148.300,104.350" stroke="none" fill="#221f1f" />
+      <polyline points="45.800,109.700 148.300,109.700" fill="none" stroke-linejoin="round" />
+      <polyline points="88.900,125.500 104.100,95.500" fill="none" stroke-linejoin="round" />
+      <text x="20" y="117.88" font-size="25.5" fill="#221f1f" stroke="none">B</text>
+      <text x="62" y="102.85" font-size="25.2" fill="#221f1f" stroke="none">18</text>
+      <rect x="160.5" y="85.7" width="164.47" height="45.6" rx="1.5" fill="#ffffff" />
+      <text x="196.92" y="118.04" font-size="24.9" fill="#221f1f" stroke="none">register</text>
+    </g>
+    <g id="register-A">
+      <polygon points="159.000,174.430 148.300,179.780 148.300,169.080" stroke="none" fill="#221f1f" />
+      <polyline points="45.800,174.430 148.300,174.430" fill="none" stroke-linejoin="round" />
+      <polyline points="88.900,189.100 104.100,159.100" fill="none" stroke-linejoin="round" />
+      <text x="20.07" y="181" font-size="25.5" fill="#221f1f" stroke="none">A</text>
+      <text x="61.92" y="166.73" font-size="25.2" fill="#221f1f" stroke="none">30</text>
+      <rect x="160.5" y="149.47" width="164.47" height="45.6" rx="1.5" fill="#ffffff" />
+      <text x="196.92" y="182.04" font-size="24.9" fill="#221f1f" stroke="none">register</text>
+    </g>
+    <g id="register-C">
+      <polygon points="160.500,257.770 149.800,263.120 149.800,252.420" stroke="none" fill="#221f1f" />
+      <polyline points="47.000,257.770 149.800,257.770" fill="none" stroke-linejoin="round" />
+      <polyline points="83.600,272.850 98.800,242.850" fill="none" stroke-linejoin="round" />
+      <text x="21.42" y="265.8" font-size="25.5" fill="#221f1f" stroke="none">C</text>
+      <text x="58.78" y="247.92" font-size="25.2" fill="#221f1f" stroke="none">48</text>
+      <rect x="160.5" y="233.77" width="164.47" height="45.6" rx="1.5" fill="#ffffff" />
+      <text x="196.92" y="266.04" font-size="24.9" fill="#221f1f" stroke="none">register</text>
+    </g>
+  </g>
+  <g id="register-routing">
+    <polygon points="438.300,109.700 427.600,115.050 427.600,104.350" stroke="none" fill="#221f1f" />
+    <polyline points="325.000,109.700 427.600,109.700" fill="none" stroke-linejoin="round" />
+    <polyline points="325.000,174.430 374.970,174.430 374.970,109.700" fill="none" stroke-linejoin="round" />
+    <circle cx="376.35" cy="109.7" r="9.65" stroke="none" fill="#221f1f" />
+    <polygon points="438.200,257.770 427.500,263.120 427.500,252.420" stroke="none" fill="#221f1f" />
+    <polyline points="325.000,257.770 427.500,257.770" fill="none" stroke-linejoin="round" />
+    <polyline points="452.500,165.500 453.450,210.000" fill="none" stroke-linejoin="round" />
+  </g>
+  <g id="concatenated-operand">
+    <polygon points="438.930,92.950 466.030,101.950 466.030,161.550 438.930,170.550" stroke="#062432" fill="#ffffff" />
+    <text x="391.15" y="87.7" font-size="24.9" fill="#221f1f" stroke="none">A:B</text>
+    <polygon points="585.200,160.200 573.423,158.098 579.815,149.517" stroke="none" fill="#221f1f" />
+    <polyline points="466.000,130.850 545.800,130.850 576.619,153.808" fill="none" stroke-linejoin="round" />
+    <polyline points="502.100,146.100 517.300,116.100" fill="none" stroke-linejoin="round" />
+    <text x="482.25" y="119.55" font-size="24.9" fill="#221f1f" stroke="none">48</text>
+  </g>
+  <g id="operand-c">
+    <polygon points="439.670,205.100 466.770,214.100 466.770,273.700 439.670,282.700" stroke="#062432" fill="#ffffff" />
+    <text x="400.4" y="250.74" font-size="24.9" fill="#221f1f" stroke="none">C</text>
+    <polygon points="585.300,219.200 579.543,229.687 573.457,220.887" stroke="none" fill="#221f1f" />
+    <polyline points="466.800,245.000 548.000,245.000 576.500,225.287" fill="none" stroke-linejoin="round" />
+    <polyline points="505.600,260.350 520.800,230.350" fill="none" stroke-linejoin="round" />
+    <text x="485.75000000000006" y="233.79999999999998" font-size="24.9" fill="#221f1f" stroke="none">48</text>
+  </g>
+  <g id="mode-controls">
+    <polygon points="453.300,277.700 458.650,288.400 447.950,288.400" stroke="none" fill="#221f1f" />
+    <polyline points="453.300,306.200 453.300,288.400" fill="none" stroke-linejoin="round" />
+    <text x="291.11" y="335.74" font-size="24.9" fill="#221f1f" stroke="none">OPMODE = 9'b000110011</text>
+    <polygon points="615.130,146.200 609.780,135.500 620.480,135.500" stroke="none" fill="#221f1f" />
+    <polyline points="615.130,96.200 615.130,135.500" fill="none" stroke-linejoin="round" />
+    <text x="509.34" y="87.78" font-size="25" fill="#221f1f" stroke="none">ALUMODE = 4'b0100</text>
+  </g>
+  <g id="logic-unit">
+    <circle cx="615.15" cy="188.95" r="42.9" fill="#ffffff" />
+    <text x="586.7" y="199.63" font-size="28.04" fill="#221f1f" stroke="none">ALU</text>
+  </g>
+  <g id="masked-comparison">
+    <polygon points="713.000,188.850 702.300,194.200 702.300,183.500" stroke="none" fill="#221f1f" />
+    <polyline points="658.000,188.850 702.300,188.850" fill="none" stroke-linejoin="round" />
+    <polygon points="744.500,220.300 749.850,231.000 739.150,231.000" stroke="none" fill="#221f1f" />
+    <polyline points="744.500,269.700 744.500,231.000" fill="none" stroke-linejoin="round" />
+    <polyline points="729.000,252.800 763.000,242.800" fill="none" stroke-linejoin="round" />
+    <text x="694.45" y="256.58" font-size="24.9" fill="#221f1f" stroke="none">48</text>
+    <text x="709.1" y="293.63" font-size="24.9" fill="#221f1f" stroke="none">MASK</text>
+    <g id="equality">
+      <circle cx="744.55" cy="188.95" r="31.55" fill="#ffffff" />
+      <text x="733.25" y="201.96" font-size="37.63" fill="#221f1f" stroke="none">=</text>
+    </g>
+  </g>
+  <g id="pattern-detect-output">
+    <polygon points="901.600,190.230 890.900,195.580 890.900,184.880" stroke="none" fill="#221f1f" />
+    <polyline points="776.000,190.230 890.900,190.230" fill="none" stroke-linejoin="round" />
+    <text x="815.15" y="178.4" font-size="24.8" fill="#221f1f" stroke="none">PATTERNDETECT</text>
+    <text x="814.55" y="227.03" font-size="24.82" fill="#221f1f" stroke="none">True / False</text>
+  </g>
+</svg>

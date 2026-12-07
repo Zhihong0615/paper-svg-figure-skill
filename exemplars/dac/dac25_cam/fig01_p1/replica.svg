@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1046" height="416" viewBox="0 0 1046 416">
+  <title>Characteristics of FPGA-based CAM designs</title>
+  <rect width="1046" height="416" fill="#FFFFFF" />
+  <g id="radar-grid" fill="none" stroke-width="3.108">
+    <g id="spokes" stroke="#8A8C8E">
+      <line x1="323.72" y1="226.15" x2="323.7" y2="53.27" />
+      <line x1="323.72" y1="226.15" x2="482.86" y2="168.9" />
+      <line x1="323.72" y1="226.15" x2="422.19" y2="356.0" />
+      <line x1="323.72" y1="226.15" x2="225.74" y2="356.0" />
+      <line x1="323.72" y1="226.15" x2="165.03" y2="168.9" />
+    </g>
+    <polygon points="323.95,53.27 482.86,168.9 422.19,356.0 225.74,356.0 165.03,168.9" stroke="#221F1F" />
+  </g>
+  <g id="profiles">
+    <g id="profile-bram" stroke="#116082" stroke-width="4.658">
+      <line x1="355.61" y1="266.9" x2="367.92" y2="208.36" />
+      <line x1="295.82" y1="261.62" x2="357.65" y2="266.9" />
+      <line x1="295.54" y1="257.66" x2="245.15" y2="194.43" />
+      <line x1="246" y1="196.2" x2="324.22" y2="77.44" />
+      <line x1="323.08" y1="77.44" x2="367.92" y2="211.13" />
+    </g>
+    <g id="profile-lut" stroke="#BF5127" stroke-width="4.658">
+      <line x1="323.08" y1="77.44" x2="393.33" y2="200.73" />
+      <line x1="394.04" y1="199.04" x2="376.38" y2="296.48" />
+      <line x1="294.42" y1="259.89" x2="376.38" y2="293.9" />
+      <line x1="226.88" y1="189.31" x2="295.82" y2="261.47" />
+      <line x1="225.74" y1="190.79" x2="324.22" y2="77.44" />
+    </g>
+    <g id="profile-hybrid" stroke="#1A5027" stroke-width="4.658">
+      <line x1="203.62" y1="182.38" x2="323.7" y2="182.38" />
+      <line x1="204.42" y1="182.01" x2="300.1" y2="261.02" />
+      <line x1="350.63" y1="213.35" x2="341.68" y2="252.92" />
+      <line x1="350.23" y1="216.1" x2="321.65" y2="181.91" />
+      <line x1="342.3" y1="250.29" x2="295.92" y2="261.02" />
+    </g>
+    <g id="profile-dsp" stroke="#C572AE" stroke-width="4.658">
+      <line x1="408.19" y1="337.57" x2="434.46" y2="183.7" />
+      <line x1="434.64" y1="186.18" x2="323.15" y2="147.23" />
+      <line x1="409.46" y1="337.57" x2="296.49" y2="262.13" />
+      <line x1="297.68" y1="262.76" x2="246" y2="195.52" />
+      <line x1="245.15" y1="197.1" x2="323.7" y2="146.61" />
+    </g>
+    <g id="profile-ours" stroke="#221F1F" stroke-width="4.658" stroke-dasharray="13.974 4.658">
+      <line x1="321.65" y1="97.36" x2="446.93" y2="181.76" />
+      <line x1="399.84" y1="326.96" x2="449.4" y2="181.8" />
+      <line x1="252.27" y1="324.01" x2="399.81" y2="325.23" />
+      <line x1="203.79" y1="183.52" x2="252.27" y2="324.58" />
+      <line x1="324.22" y1="97.64" x2="204.11" y2="182.38" />
+    </g>
+  </g>
+  <g id="axis-labels">
+    <text transform="translate(264.13 39.06) scale(0.9982 1)" font-size="24.92" font-family="Liberation Sans" font-weight="700" fill="#221F1F">Scalability</text>
+    <text transform="translate(494.01 180.12) scale(0.9988 1)" font-size="24.92" font-family="Liberation Sans" font-weight="700" fill="#221F1F">Performance</text>
+    <text transform="translate(367.38 390.12) scale(0.995 1)" font-size="24.92" font-family="Liberation Sans" font-weight="700" fill="#221F1F">Frequency</text>
+    <text transform="translate(119.7 389.08) scale(1 1)" font-size="24.92" font-family="Liberation Sans" font-weight="700" fill="#221F1F">Multiple queries</text>
+    <text transform="translate(19 179.08) scale(0.9985 1)" font-size="24.92" font-family="Liberation Sans" font-weight="700" fill="#221F1F">Integration</text>
+  </g>
+  <g id="legend">
+    <g id="legend-lut">
+      <g stroke="#BF5127" stroke-width="3.108">
+        <line x1="691.34" y1="128.93" x2="772.37" y2="128.93" />
+      </g>
+      <text transform="translate(792.95 136.04) scale(0.9988 1)" font-size="22.93" font-family="Liberation Sans" font-weight="700" fill="#221F1F">LUT-based CAM</text>
+    </g>
+    <g id="legend-bram">
+      <g stroke="#116082" stroke-width="3.108">
+        <line x1="691.34" y1="177.29" x2="772.37" y2="177.29" />
+      </g>
+      <text transform="translate(792.15 184.04) scale(0.9929 1)" font-size="22.93" font-family="Liberation Sans" font-weight="700" fill="#221F1F">BRAM-based CAM</text>
+    </g>
+    <g id="legend-hybrid">
+      <g stroke="#1A5027" stroke-width="3.108">
+        <line x1="692.15" y1="229.77" x2="773.17" y2="229.77" />
+      </g>
+      <text transform="translate(793.41 237.09) scale(0.9911 1)" font-size="22.93" font-family="Liberation Sans" font-weight="700" fill="#221F1F">Hybrid-resource CAM</text>
+    </g>
+    <g id="legend-dsp">
+      <g stroke="#C572AE" stroke-width="3.108">
+        <line x1="691.34" y1="281.6" x2="773.98" y2="282.8" />
+      </g>
+      <text transform="translate(793.72 290.92) scale(0.9895 1)" font-size="22.93" font-family="Liberation Sans" font-weight="700" fill="#221F1F">DSP-based CAM</text>
+    </g>
+    <g id="legend-ours">
+      <g stroke="#221F1F" stroke-width="3.108" stroke-dasharray="9.324 3.108">
+        <line x1="690.9" y1="334.03" x2="772.37" y2="334.03" />
+      </g>
+      <text transform="translate(793.63 344.99) scale(0.9901 1)" font-size="22.93" font-family="Liberation Sans" font-weight="700" fill="#221F1F">Ours</text>
+    </g>
+  </g>
+</svg>

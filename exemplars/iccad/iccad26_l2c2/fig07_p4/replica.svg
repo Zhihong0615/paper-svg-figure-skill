@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1003" height="388" viewBox="0 0 1003 388">
+  <title>Communication, computation, and memory access latency trends</title>
+  <rect width="1003" height="388" fill="#ffffff" />
+  <g id="latency-trends">
+    <g id="gpu_q">
+      <path d="M61.5 358.2 L395.6 41.5" fill="none" stroke="#dfe9cc" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5.8 11.6" />
+    </g>
+    <g id="gpu_kv">
+      <path d="M61.5 113.7 L497.3 42.6" fill="none" stroke="#aebf8c" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5.8 11.6" />
+    </g>
+    <g id="mcm_q">
+      <path d="M61.5 358.4 L691.9 222.8" fill="none" stroke="#ea700d" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5.8 11.6" />
+    </g>
+    <g id="mcm_kv">
+      <path d="M61.5 292.6 L692.0 246.3" fill="none" stroke="#9c4a09" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5.8 11.6" />
+    </g>
+    <g id="computation">
+      <path d="M88.6 269.5 L128.7 266.8 M158 264.8 L198.1 262.1 M227.5 260 L267.6 257.3 M294.7 248.3 Q315 246.3 334.9 243.4 M363.4 238.4 Q384.1 234.3 403.1 229.3 M431.2 221.3 Q450.9 215 469 207.8 M495.8 196.2 Q513.6 187.9 532 178.1 M557 163.4 Q574.6 152.7 590.4 140.5 M613.5 122.4 Q629.5 108.4 643.2 95 M663.3 73.8 Q674.4 61.8 682.5 50.8" fill="none" stroke="#7030a0" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="split">
+      <path d="M61.5 253 C67 234 109 208.4 153 191 C266 144.7 451 97.2 583 75 Q620 69 655 50.8" fill="none" stroke="#92cddc" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="ring">
+      <path d="M61.5 174 Q79.5 150.6 135 138.2 L582 76 Q620 70.5 655 50.8" fill="none" stroke="#31859b" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <circle cx="371.5" cy="62.3" r="7" fill="#c00000" opacity=".72" />
+    <circle cx="519.5" cy="259.6" r="7" fill="#c00000" opacity=".72" />
+  </g>
+  <g id="axes">
+    <path d="M61.5 31.2 H701.8 V358.2" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M61.5 36 V358.2 H697" fill="none" stroke="#000000" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M52.8 38 L61.5 20.7 70.2 38 Z M695.6 349.5 L713 358.2 695.6 366.9 Z" />
+    <text transform="translate(46.5 185.48) rotate(-90) scale(0.996 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="35" fill="#000000">Latency</text>
+    <text transform="translate(540.6 343) rotate(0) scale(0.993 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="35" fill="#000000">Input seq_len(N)</text>
+  </g>
+  <g id="annotations">
+    <polygon points="114.1,147.7 121.9,147.7 121.9,183.5 128.5,183.5 118,205.1 107.5,183.5 114.1,183.5" fill="#02459f" />
+    <rect x="129.5" y="129" width="145" height="69" fill="white" opacity=".4" />
+    <text transform="translate(202 158.9) rotate(0) scale(0.934 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23" fill="#02459f">Mem access</text>
+    <text transform="translate(202 182.5) rotate(0) scale(0.934 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23" fill="#02459f">Saving</text>
+    <g id="noi-bandwidth" opacity=".85">
+      <polygon points="425.2,66.7 436.8,66.7 436.8,226.5 445.55,226.5 431,255.5 416.45,226.5 425.2,226.5" fill="#f4e38d" />
+    </g>
+    <rect x="368.6" y="114" width="125" height="62.4" fill="white" opacity=".4" />
+    <text transform="translate(430.6 137) rotate(0) scale(0.993 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="27.5" fill="#c00000">high</text>
+    <text transform="translate(430.6 169.5) rotate(0) scale(0.993 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="27.5" fill="#c00000">Bw. NoI</text>
+  </g>
+  <g id="legend">
+    <rect x="713" y="31.5" width="269.20000000000005" height="82.9" fill="#e0f1f5" />
+    <rect x="713" y="114.4" width="269.20000000000005" height="202.70000000000002" fill="#f4f4f4" />
+    <rect x="713" y="317.1" width="269.20000000000005" height="41.599999999999966" fill="#ddd6e5" />
+    <g id="key-ring">
+      <path d="M735.3 50.6 H779.2" fill="none" stroke="#31859b" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" />
+      <text transform="translate(829.85 57.55) rotate(0) scale(0.875 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23.4" fill="#000000">Ring</text>
+    </g>
+    <g id="key-split">
+      <path d="M735.3 87.2 H779.2" fill="none" stroke="#92cddc" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" />
+      <text transform="translate(830.8 82) rotate(0) scale(0.856 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23.4" fill="#000000">Split-</text>
+      <text transform="translate(829.2 102.75) rotate(0) scale(0.9 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23.4" fill="#000000">Comm</text>
+    </g>
+    <g id="key-gpu_q">
+      <path d="M735.3 142.7 H779.2" fill="none" stroke="#dfe9cc" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5.8 11.6" />
+      <text transform="translate(829.85 137.8) rotate(0) scale(0.889 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23.4" fill="#000000">Q-Trans</text>
+      <text transform="translate(829.85 158.55) rotate(0) scale(0.89 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23.4" fill="#000000">(GPU)</text>
+    </g>
+    <g id="key-gpu_kv">
+      <path d="M735.3 190.1 H779.2" fill="none" stroke="#aebf8c" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5.8 11.6" />
+      <text transform="translate(829.85 185) rotate(0) scale(0.9 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23.4" fill="#000000">KV-Trans</text>
+      <text transform="translate(829.85 205.9) rotate(0) scale(0.89 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23.4" fill="#000000">(GPU)</text>
+    </g>
+    <g id="key-mcm_q">
+      <path d="M735.3 241.4 H779.2" fill="none" stroke="#ea700d" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5.8 11.6" />
+      <rect x="733.0999999999999" y="239.20000000000002" width="4.4" height="4.4" rx="0.3" fill="#ffffff" stroke="#a5a5a5" stroke-width="0.7" />
+      <rect x="777.0" y="239.20000000000002" width="4.4" height="4.4" rx="0.3" fill="#c5c5c5" stroke="#a5a5a5" stroke-width="0.7" />
+      <text transform="translate(829.85 236.9) rotate(0) scale(0.889 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23.4" fill="#000000">Q-Trans</text>
+      <text transform="translate(829.85 257.4) rotate(0) scale(0.9 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23.4" fill="#000000">(MCM)</text>
+    </g>
+    <g id="key-mcm_kv">
+      <path d="M735.3 287.6 H779.2" fill="none" stroke="#9c4a09" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5.8 11.6" />
+      <text transform="translate(829.85 282) rotate(0) scale(0.9 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23.4" fill="#000000">KV-Trans</text>
+      <text transform="translate(829.85 302.7) rotate(0) scale(0.9 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23.4" fill="#000000">(MCM)</text>
+    </g>
+    <g id="key-compute">
+      <path d="M735.3 340.2 H779.2" fill="none" stroke="#7030a0" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14.5 11.6" />
+      <text transform="translate(846.4 347.2) rotate(0) scale(0.996 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23.4" fill="#000000">Computing</text>
+    </g>
+    <path d="M878 38.2 Q886 39.2 886 41.300000000000004 V105.7 Q886 107.8 878 108.8 M886 73.5 h8.7" fill="none" stroke="#a5a5a5" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M878 122.6 Q886 123.6 886 129.7 V304.2 Q886 310.3 878 311.3 M886 217.6 h8.7" fill="none" stroke="#a5a5a5" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round" />
+    <text transform="translate(925 71.88) rotate(0) scale(0.908 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23.4" fill="#000000">Mem</text>
+    <text transform="translate(925 92.88) rotate(0) scale(0.872 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23.4" fill="#000000">access</text>
+    <text transform="translate(936 222.07999999999998) rotate(0) scale(0.908 1)" text-anchor="middle" font-family="Liberation Sans" font-weight="bold" font-size="23.4" fill="#000000">Comm</text>
+  </g>
+</svg>

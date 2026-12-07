@@ -1,0 +1,365 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="938" height="1127" viewBox="0 0 938 1127">
+  <title>Overview of the SPIMOE framework</title>
+  <rect x="0" y="0" width="938" height="1127" rx="0" fill="#ffffff" stroke="none" stroke-width="3.83" />
+  <g id="section-backgrounds">
+    <rect x="21.94" y="22.02" width="893.76" height="230.95" rx="19.39" fill="#f2f3f2" stroke="#c5c5c5" stroke-width="3.83" stroke-dasharray="15.318 11.489" stroke-dashoffset="30.46" />
+    <rect x="21.94" y="273.3" width="893.76" height="379.71" rx="26.39" fill="#f8efee" stroke="#e2c5a6" stroke-width="3.83" stroke-dasharray="15.318 11.489" stroke-dashoffset="41.45" />
+    <rect x="21.94" y="673.04" width="893.76" height="431.56" rx="28.06" fill="#e0ecf8" stroke="#adbbc8" stroke-width="3.83" stroke-dasharray="15.318 11.489" stroke-dashoffset="44.08" />
+  </g>
+  <g id="reasoning-layer">
+    <rect x="61.42" y="81.82" width="826" height="147.29" rx="10.24" fill="#f8f8f8" stroke="#63646a" stroke-width="3.83" />
+    <rect x="223.73" y="148.69" width="191.48" height="62.45" rx="4.35" fill="#fff1cd" stroke="#000000" stroke-width="3.83" />
+    <text x="253.92999999999998" y="190.84" font-family="Liberation Serif" font-size="34.49" fill="#000000">Attention</text>
+    <rect x="515.66" y="148.69" width="191.48" height="62.45" rx="4.35" fill="#ddecd4" stroke="#000000" stroke-width="3.83" />
+    <text x="541.26" y="191.5" font-family="Liberation Serif" font-size="34.49" fill="#000000">MoE FFN</text>
+    <g transform="translate(175.13 179.92) rotate(0.0)">
+      <line x1="0" y1="0" x2="35.44300000000001" y2="0" stroke="#000000" stroke-width="3.83" />
+      <path d="M33.97000000000001,-7.36 L48.70000000000002,0 L33.97000000000001,7.36 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+    </g>
+    <g transform="translate(415.21 179.92) rotate(0.0)">
+      <line x1="0" y1="0" x2="87.26300000000003" y2="0" stroke="#000000" stroke-width="3.83" />
+      <path d="M85.79000000000003,-7.36 L100.52000000000004,0 L85.79000000000003,7.36 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+    </g>
+    <g transform="translate(707.14 179.92) rotate(0.0)">
+      <line x1="0" y1="0" x2="49.363" y2="0" stroke="#000000" stroke-width="3.83" />
+      <path d="M47.89,-7.36 L62.620000000000005,0 L47.89,7.36 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+    </g>
+    <text x="76.71" y="127.16" font-family="Liberation Serif" font-size="34.47" font-weight="bold" fill="#000000">MoE Transformer Layer</text>
+    <text x="93.72" y="190.67" font-family="Liberation Serif" font-size="29.46" font-weight="bold" fill="#000000">Input</text>
+    <text x="777.93" y="190.32" font-family="Liberation Serif" font-size="29.46" font-weight="bold" fill="#000000">Output</text>
+    <path d="M707.14 172.67 H728.35 V126" fill="none" stroke="#000000" stroke-width="3.83" stroke-dasharray="3.83 3.83" />
+    <path d="M719.4 140.4 L728.35 126 L737.3 140.4" fill="none" stroke="#000000" stroke-width="3.83" />
+    <g id="reasoning-tokens">
+      <rect x="236.84" y="43.97" width="228.3" height="53.32" rx="0" fill="#f2f3f2" stroke="none" stroke-width="3.83" />
+      <text x="250.39" y="81.43" font-family="Liberation Serif" font-size="29.46" fill="#000000">Reasoning Phase</text>
+      <rect x="466.76" y="44.7" width="408.88" height="81.01" rx="5.62" fill="#e9e9e9" stroke="#63646a" stroke-width="3.83" />
+      <rect x="476.48" y="65.32" width="88.67" height="43.31" rx="9.89" fill="#fcd3a8" stroke="#000000" stroke-width="3.83" />
+      <text x="480.7" y="96.82" font-family="Liberation Serif" font-size="29.46" fill="#000000">[think]</text>
+      <rect x="569.57" y="65.32" width="88.67" height="43.31" rx="9.89" fill="#fcd3a8" stroke="#000000" stroke-width="3.83" />
+      <text x="573.59" y="96.82" font-family="Liberation Serif" font-size="29.46" fill="#000000">[think]</text>
+      <rect x="662.36" y="65.32" width="88.67" height="43.31" rx="9.89" fill="#fcd3a8" stroke="#000000" stroke-width="3.83" />
+      <text x="666.58" y="96.82" font-family="Liberation Serif" font-size="29.46" fill="#000000">[think]</text>
+      <rect x="755.45" y="65.91" width="111.35" height="42.42" rx="8.54" fill="#deebf7" stroke="#000000" stroke-width="3.83" />
+      <text x="759.55" y="96.82" font-family="Liberation Serif" font-size="29.46" fill="#000000">[answer]</text>
+    </g>
+  </g>
+  <g id="sparse-attention">
+    <rect x="72.91" y="328.97" width="384.42" height="299" rx="20.77" fill="#fff1cd" stroke="#e3ac00" stroke-width="3.83" stroke-dasharray="15.318 11.489" stroke-dashoffset="32.63" />
+    <text x="159.95" y="363.46" font-family="Liberation Serif" font-size="29.46" font-weight="bold" fill="#000000">Sparse Attention</text>
+    <g id="block-sparse-attention">
+      <rect x="89.7" y="378.17" width="344.66" height="99.86" rx="6.95" fill="#fff8e2" stroke="#e3ac00" stroke-width="3.83" />
+      <text x="143.75" y="408.61" font-family="Liberation Serif" font-size="24.45" font-weight="bold" fill="#000000">Block Sparse Attention</text>
+      <rect x="112.97" y="423.53" width="36.97" height="14.73" rx="0" fill="#ffd966" stroke="#000000" stroke-width="3.83" />
+      <rect x="149.94" y="423.53" width="36.97" height="14.73" rx="0" fill="#ffd966" stroke="#000000" stroke-width="3.83" />
+      <rect x="186.91" y="423.53" width="36.97" height="14.73" rx="0" fill="#e7e6e6" stroke="#000000" stroke-width="3.83" />
+      <rect x="223.88" y="423.53" width="36.97" height="14.73" rx="0" fill="#9ec1dd" stroke="#000000" stroke-width="3.83" />
+      <rect x="260.85" y="423.53" width="36.97" height="14.73" rx="0" fill="#9ec1dd" stroke="#000000" stroke-width="3.83" />
+      <rect x="297.82" y="423.53" width="36.97" height="14.73" rx="0" fill="#e7e6e6" stroke="#000000" stroke-width="3.83" />
+      <rect x="334.78999999999996" y="423.53" width="36.97" height="14.73" rx="0" fill="#74be99" stroke="#000000" stroke-width="3.83" />
+      <rect x="371.76" y="423.53" width="36.97" height="14.73" rx="0" fill="#74be99" stroke="#000000" stroke-width="3.83" />
+      <text x="113.07" y="468.75" font-family="Liberation Serif" font-size="24.45" fill="#000000">Sink</text>
+      <text x="187.11" y="468.75" font-family="Liberation Serif" font-size="24.45" fill="#000000">Top-K</text>
+      <text x="283.38" y="468.75" font-family="Liberation Serif" font-size="24.45" fill="#000000">Local Window</text>
+    </g>
+    <g id="kv-cache-eviction">
+      <rect x="89.7" y="490.7" width="344.66" height="125.78" rx="8.74" fill="#fff8e2" stroke="#e3ac00" stroke-width="3.83" />
+      <text x="117.54" y="522.19" font-family="Liberation Serif" font-size="24.45" font-weight="bold" fill="#000000">Physical KV Cache Eviction</text>
+      <rect x="105.6" y="535.47" width="75.71" height="28.87" rx="0" fill="#ffd966" stroke="#000000" stroke-width="3.83" />
+      <rect x="181.31" y="535.47" width="141.69" height="28.87" rx="0" fill="#d2e2ef" stroke="#000000" stroke-width="3.83" />
+      <rect x="323" y="535.47" width="97.22" height="28.87" rx="0" fill="#c5e3d2" stroke="#000000" stroke-width="3.83" />
+      <rect x="181.31" y="536.65" width="28.28" height="27.1" rx="0" fill="#f8cecc" stroke="#b34b47" stroke-width="3.83" />
+      <line x1="181.91" y1="537.24" x2="208.61" y2="563.24" stroke="#d60404" stroke-width="3.83" />
+      <line x1="181.91" y1="563.07" x2="208.61" y2="537.24" stroke="#d60404" stroke-width="3.83" />
+      <g transform="translate(195.51 589.95) rotate(-90.0)">
+        <line x1="0" y1="0" x2="12.970000000000045" y2="0" stroke="#000000" stroke-width="3.83" />
+        <path d="M11.500000000000046,-4.9 L26.200000000000045,0 L11.500000000000046,4.9 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+      </g>
+      <rect x="238.17" y="536.65" width="28.28" height="27.1" rx="0" fill="#f8cecc" stroke="#b34b47" stroke-width="3.83" />
+      <line x1="238.76999999999998" y1="537.24" x2="265.46999999999997" y2="563.24" stroke="#d60404" stroke-width="3.83" />
+      <line x1="238.76999999999998" y1="563.07" x2="265.46999999999997" y2="537.24" stroke="#d60404" stroke-width="3.83" />
+      <g transform="translate(252.36999999999998 589.95) rotate(-90.0)">
+        <line x1="0" y1="0" x2="12.970000000000045" y2="0" stroke="#000000" stroke-width="3.83" />
+        <path d="M11.500000000000046,-4.9 L26.200000000000045,0 L11.500000000000046,4.9 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+      </g>
+      <rect x="266.45" y="536.65" width="28.28" height="27.1" rx="0" fill="#f8cecc" stroke="#b34b47" stroke-width="3.83" />
+      <line x1="267.05" y1="537.24" x2="293.75" y2="563.24" stroke="#d60404" stroke-width="3.83" />
+      <line x1="267.05" y1="563.07" x2="293.75" y2="537.24" stroke="#d60404" stroke-width="3.83" />
+      <g transform="translate(280.65 589.95) rotate(-90.0)">
+        <line x1="0" y1="0" x2="12.970000000000045" y2="0" stroke="#000000" stroke-width="3.83" />
+        <path d="M11.500000000000046,-4.9 L26.200000000000045,0 L11.500000000000046,4.9 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+      </g>
+      <line x1="195.5" y1="588.05" x2="308.9" y2="588.05" stroke="#000000" stroke-width="3.83" />
+      <text x="126.91" y="558.65" font-family="Liberation Serif" font-size="24.45" fill="#000000">Pin</text>
+      <text x="334.3" y="558.65" font-family="Liberation Serif" font-size="24.45" fill="#000000">Current</text>
+      <text x="308.96" y="596.72" font-family="Liberation Serif" font-size="24.45" fill="#000000">Not Used</text>
+    </g>
+  </g>
+  <g id="adaptive-expert-routing">
+    <rect x="494.74" y="330.15" width="384.43" height="299" rx="20.77" fill="#ddecd4" stroke="#638357" stroke-width="3.83" stroke-dasharray="15.318 11.489" stroke-dashoffset="32.63" />
+    <text x="526.66" y="363.46" font-family="Liberation Serif" font-size="29.46" font-weight="bold" fill="#000000">Adaptive Expert Routing</text>
+    <g id="layer-coefficients">
+      <g transform="translate(719.95 393.63) rotate(0.0)">
+        <line x1="0" y1="0" x2="122.34999999999991" y2="0" stroke="#000000" stroke-width="2.45" />
+        <path d="M112.84999999999991,-6.7 L123.34999999999991,0 L112.84999999999991,6.7" fill="none" stroke="#000000" stroke-width="2.45" stroke-linecap="round" />
+      </g>
+      <text x="756.77" y="385.93" font-family="Liberation Serif" font-size="24.45" fill="#000000">Layer</text>
+      <text x="676.18" y="417.32" font-family="Liberation Serif" font-size="24.45" fill="#000000">Shallow</text>
+      <text x="820.4" y="417.32" font-family="Liberation Serif" font-size="24.45" fill="#000000">Deep</text>
+      <text x="638.89" y="452.8" font-family="Liberation Serif" font-size="24.45" fill="#000000">Think</text>
+      <text x="630.45" y="480.53" font-family="Liberation Serif" font-size="24.45" fill="#000000">Answer</text>
+      <rect x="714.94" y="427.51" width="48.12" height="33.29" rx="0" fill="#ffffcd" stroke="#000000" stroke-width="2.36" />
+      <text x="719.36" y="453.38" font-family="DejaVu Math TeX Gyre" font-size="24.45" fill="#000000">𝛼</text>
+      <text x="734.09" y="458.39" font-family="DejaVu Math TeX Gyre" font-size="17.97" fill="#000000">𝑡1</text>
+      <rect x="763.0600000000001" y="427.51" width="48.12" height="33.29" rx="0" fill="#ffe699" stroke="#000000" stroke-width="2.36" />
+      <text x="767.48" y="453.38" font-family="DejaVu Math TeX Gyre" font-size="24.45" fill="#000000">𝛼</text>
+      <text x="782.21" y="458.39" font-family="DejaVu Math TeX Gyre" font-size="17.97" fill="#000000">𝑡2</text>
+      <rect x="811.1800000000001" y="427.51" width="48.12" height="33.29" rx="0" fill="#ffd966" stroke="#000000" stroke-width="2.36" />
+      <text x="815.6" y="453.38" font-family="DejaVu Math TeX Gyre" font-size="24.45" fill="#000000">𝛼</text>
+      <text x="830.33" y="458.39" font-family="DejaVu Math TeX Gyre" font-size="17.97" fill="#000000">𝑡3</text>
+      <rect x="714.94" y="460.8" width="48.12" height="33.29" rx="0" fill="#fae4d5" stroke="#000000" stroke-width="2.36" />
+      <text x="717.8900000000001" y="486.67" font-family="DejaVu Math TeX Gyre" font-size="24.45" fill="#000000">𝛼</text>
+      <text x="732.6200000000001" y="491.68" font-family="DejaVu Math TeX Gyre" font-size="17.97" fill="#000000">𝑎1</text>
+      <rect x="763.0600000000001" y="460.8" width="48.12" height="33.29" rx="0" fill="#f8caac" stroke="#000000" stroke-width="2.36" />
+      <text x="766.0100000000001" y="486.67" font-family="DejaVu Math TeX Gyre" font-size="24.45" fill="#000000">𝛼</text>
+      <text x="780.7400000000001" y="491.68" font-family="DejaVu Math TeX Gyre" font-size="17.97" fill="#000000">𝑎2</text>
+      <rect x="811.1800000000001" y="460.8" width="48.12" height="33.29" rx="0" fill="#f4b083" stroke="#000000" stroke-width="2.36" />
+      <text x="814.1300000000001" y="486.67" font-family="DejaVu Math TeX Gyre" font-size="24.45" fill="#000000">𝛼</text>
+      <text x="828.8600000000001" y="491.68" font-family="DejaVu Math TeX Gyre" font-size="17.97" fill="#000000">𝑎3</text>
+    </g>
+    <text x="515.22" y="414.6" font-family="Liberation Serif" font-size="24.45" fill="#000000">Scores</text>
+    <ellipse cx="546.59" cy="441.8" rx="11.78" ry="11.78" fill="#f2f3f2" stroke="#000000" stroke-width="3.83" />
+    <ellipse cx="546.59" cy="475.38" rx="11.78" ry="11.78" fill="#deebf7" stroke="#000000" stroke-width="3.83" />
+    <ellipse cx="546.59" cy="508.82" rx="11.78" ry="11.78" fill="#9dc3e6" stroke="#000000" stroke-width="3.83" />
+    <ellipse cx="546.59" cy="542.25" rx="11.78" ry="11.78" fill="#deebf7" stroke="#000000" stroke-width="3.83" />
+    <ellipse cx="546.59" cy="575.83" rx="11.78" ry="11.78" fill="#f2f3f2" stroke="#000000" stroke-width="3.83" />
+    <ellipse cx="546.59" cy="609.42" rx="11.78" ry="11.78" fill="#3686cc" stroke="#000000" stroke-width="3.83" />
+    <text x="565.76" y="514.24" font-family="Liberation Serif" font-size="22.09" fill="#000000">Cognitive Expert</text>
+    <path d="M519.78 558.16 H638.5 V527.81 H519.78 Z" fill="none" stroke="#c55a11" stroke-width="3.83" stroke-dasharray="11.489 3.83" />
+    <g transform="translate(559.26 542.55) rotate(0.0)">
+      <line x1="0" y1="0" x2="16.74000000000001" y2="0" stroke="#c55a11" stroke-width="3.83" />
+      <path d="M7.54000000000001,-6.4 L17.74000000000001,0 L7.54000000000001,6.4" fill="none" stroke="#c55a11" stroke-width="3.83" stroke-linecap="round" />
+    </g>
+    <ellipse cx="591.52" cy="542.25" rx="11.78" ry="11.78" fill="#60a0d6" stroke="#000000" stroke-width="3.83" />
+    <ellipse cx="673.56" cy="542.25" rx="11.78" ry="11.78" fill="#60a0d6" stroke="#000000" stroke-width="3.83" />
+    <ellipse cx="673.56" cy="609.42" rx="11.78" ry="11.78" fill="#3686cc" stroke="#000000" stroke-width="3.83" />
+    <g transform="translate(603.44 542.55) rotate(0.0)">
+      <line x1="0" y1="0" x2="54.059999999999945" y2="0" stroke="#000000" stroke-width="3.83" />
+      <path d="M45.15999999999995,-6.2 L55.059999999999945,0 L45.15999999999995,6.2" fill="none" stroke="#000000" stroke-width="3.83" stroke-linecap="round" />
+    </g>
+    <g transform="translate(558.37 609.42) rotate(0.0)">
+      <line x1="0" y1="0" x2="99.13" y2="0" stroke="#000000" stroke-width="3.83" />
+      <path d="M90.22999999999999,-6.2 L100.13,0 L90.22999999999999,6.2" fill="none" stroke="#000000" stroke-width="3.83" stroke-linecap="round" />
+    </g>
+    <path d="M754.5 564.05 C754.5 552.7139999999999 726 542.25 689 542.25" fill="none" stroke="#000000" stroke-width="3.83" />
+    <path d="M704.8 533.85 L688.7 542.25 L704.8 550.65" fill="none" stroke="#000000" stroke-width="3.83" />
+    <path d="M754.5 592.92 C754.5 601.5 726 609.42 689 609.42" fill="none" stroke="#000000" stroke-width="3.83" />
+    <path d="M704.8 601.02 L688.7 609.42 L704.8 617.8199999999999" fill="none" stroke="#000000" stroke-width="3.83" />
+    <path d="M790.2 517.5 H811.2 V529.9 H821.7 L800.7 542.25 L779.6 529.9 H790.2 Z" fill="none" stroke="#000000" stroke-width="3.83" />
+    <rect x="752.21" y="564.05" width="96.91" height="28.87" rx="0" fill="#a9d18e" stroke="#000000" stroke-width="3.83" />
+    <text x="767.26" y="587.22" font-family="Liberation Serif" font-size="24.45" fill="#000000">Router</text>
+    <text x="590.93" y="576.15" font-family="Liberation Serif" font-size="22.09" fill="#000000">Boost</text>
+  </g>
+  <g id="algorithm-callouts">
+    <line x1="79.09" y1="333.88" x2="223.68" y2="211.14" stroke="#e3ac00" stroke-width="3.83" stroke-dasharray="11.489 3.83" />
+    <line x1="457.46" y1="352.86" x2="414.62" y2="206.43" stroke="#e3ac00" stroke-width="3.83" stroke-dasharray="11.489 3.83" />
+    <line x1="494.74" y1="338.69" x2="516.1" y2="206.13" stroke="#638357" stroke-width="3.83" stroke-dasharray="11.489 3.83" />
+    <line x1="866.31" y1="330.35" x2="709.2" y2="207.61" stroke="#638357" stroke-width="3.83" stroke-dasharray="11.489 3.83" />
+    <rect x="330.81" y="282.58" width="284.86" height="34.46" rx="0" fill="#fdf4ec" stroke="none" stroke-width="3.83" />
+    <ellipse cx="327.15" cy="302.5" rx="15.5" ry="15.5" fill="none" stroke="#000000" stroke-width="2.15" />
+    <text x="319.55499999999995" y="311.18" font-family="Liberation Serif" font-size="26.815" font-weight="bold" fill="#000000">1</text>
+    <text x="352.73" y="311.79" font-family="Liberation Serif" font-size="34.47" font-weight="bold" fill="#000000">Sparsity Algorithm</text>
+  </g>
+  <g id="algorithm-hardware-mapping">
+    <g transform="translate(252.6 629.15) rotate(90.0)">
+      <line x1="0" y1="0" x2="96.34000000000006" y2="0" stroke="#e3ac00" stroke-width="3.83" />
+      <path d="M93.90000000000006,-7.4 L118.30000000000007,0 L93.90000000000006,7.4 Z" fill="#e3ac00" stroke="none" stroke-width="3.83" />
+    </g>
+    <g transform="translate(769.59 632.69) rotate(90.0)">
+      <line x1="0" y1="0" x2="96.32999999999996" y2="0" stroke="#638357" stroke-width="3.83" />
+      <path d="M93.88999999999996,-7.4 L118.28999999999996,0 L93.88999999999996,7.4 Z" fill="#638357" stroke="none" stroke-width="3.83" />
+    </g>
+    <g transform="translate(638.51 746.86) rotate(-90.0)">
+      <line x1="0" y1="0" x2="96.34000000000006" y2="0" stroke="#638357" stroke-width="3.83" />
+      <path d="M93.90000000000006,-7.4 L118.30000000000007,0 L93.90000000000006,7.4 Z" fill="#638357" stroke="none" stroke-width="3.83" />
+    </g>
+    <text x="61.27" y="705" font-family="Liberation Serif" font-size="24.45" font-weight="bold" fill="#7e5f00">Reduce Compute</text>
+    <text x="83.95" y="728.57" font-family="Liberation Serif" font-size="24.45" font-weight="bold" fill="#7e5f00">&amp; KV Cache</text>
+    <text x="785.59" y="708.2" font-family="Liberation Serif" font-size="24.45" font-weight="bold" fill="#58754f">Pruned</text>
+    <text x="783.83" y="731.76" font-family="Liberation Serif" font-size="24.45" font-weight="bold" fill="#58754f">Experts</text>
+    <text x="530.29" y="652.57" font-family="Liberation Serif" font-size="24.45" font-weight="bold" fill="#58754f">Mapping</text>
+    <rect x="283.09" y="686.74" width="379.71" height="34.17" rx="0" fill="#e0ecf8" stroke="none" stroke-width="3.83" />
+    <ellipse cx="306.8" cy="704.18" rx="13.1" ry="13.1" fill="none" stroke="#000000" stroke-width="2.15" />
+    <text x="300.38100000000003" y="711.516" font-family="Liberation Serif" font-size="22.663" fill="#000000">2</text>
+    <text x="328.99" y="715.19" font-family="Liberation Serif" font-size="34.47" font-weight="bold" fill="#000000">SPIMOE Architecture</text>
+  </g>
+  <g id="sram-pim">
+    <rect x="76.44" y="749.34" width="384.43" height="177.93" rx="20.18" fill="#fff1cd" stroke="#e3ac00" stroke-width="3.83" />
+    <path d="M75.34 769 Q77.44 749.34 95.44 749.34 H441.44 Q457.44 749.34 460.84 770 L460.44 797.2 L76.44 798.24 Z" fill="#ffd65d" stroke="#e3ac00" stroke-width="3.83" />
+    <text x="178.46" y="786.48" font-family="Liberation Serif" font-size="34.52" font-weight="bold" fill="#000000">SRAM-PIM</text>
+    <text x="123.48" y="827.6" font-family="Liberation Serif" font-size="24.45" font-weight="bold" fill="#000000">PIM</text>
+    <text x="239.49" y="827.6" font-family="Liberation Serif" font-size="24.45" font-weight="bold" fill="#000000">SIMD</text>
+    <text x="364.1" y="827.6" font-family="Liberation Serif" font-size="24.45" font-weight="bold" fill="#000000">NoC</text>
+    <g id="memory-array">
+      <rect x="106.93" y="838.45" width="81.89" height="55.68" rx="0" fill="#e6ffff" stroke="#000000" stroke-width="2.36" />
+      <rect x="106.93" y="894.42" width="81.89" height="20.62" rx="0" fill="#deebf7" stroke="#000000" stroke-width="2.36" />
+      <line x1="120.48" y1="838.45" x2="120.48" y2="893.41" stroke="#000000" stroke-width="2.36" />
+      <line x1="134.33" y1="838.45" x2="134.33" y2="893.41" stroke="#000000" stroke-width="2.36" />
+      <line x1="147.88" y1="838.45" x2="147.88" y2="893.41" stroke="#000000" stroke-width="2.36" />
+      <line x1="160.84" y1="838.45" x2="160.84" y2="893.41" stroke="#000000" stroke-width="2.36" />
+      <line x1="174.39" y1="838.45" x2="174.39" y2="893.41" stroke="#000000" stroke-width="2.36" />
+      <line x1="106.34" y1="851.71" x2="188.36" y2="851.71" stroke="#000000" stroke-width="2.36" />
+      <line x1="106.34" y1="864.67" x2="188.36" y2="864.67" stroke="#000000" stroke-width="2.36" />
+      <line x1="106.34" y1="878.51" x2="188.36" y2="878.51" stroke="#000000" stroke-width="2.36" />
+      <rect x="108.4" y="847.88" width="78.07" height="38.59" rx="0" fill="#ffffff" stroke="none" stroke-width="3.83" />
+      <text x="113.95" y="862.19" font-family="Liberation Serif" font-size="19.74" fill="#000000">Memory</text>
+      <text x="125.15" y="881.04" font-family="Liberation Serif" font-size="19.74" fill="#000000">Array</text>
+      <text x="135.33" y="911.97" font-family="Liberation Serif" font-size="19.74" fill="#000000">PU</text>
+    </g>
+    <g id="simd">
+      <rect x="219.46" y="838.45" width="10.6" height="76.59" rx="0" fill="#d4d9ff" stroke="#000000" stroke-width="1.18" />
+      <rect x="252.45" y="838.45" width="10.31" height="76.59" rx="0" fill="#ffddec" stroke="#000000" stroke-width="1.18" />
+      <ellipse cx="241.26" cy="877.19" rx="8.54" ry="8.69" fill="none" stroke="#000000" stroke-width="1.18" />
+      <line x1="241.26" y1="868.5" x2="241.26" y2="885.68" stroke="#000000" stroke-width="1.18" />
+      <line x1="232.72" y1="877.04" x2="249.9" y2="877.04" stroke="#000000" stroke-width="1.18" />
+      <rect x="280.44" y="838.45" width="42.12" height="22.39" rx="0" fill="#ffe094" stroke="#000000" stroke-width="1.18" />
+      <text x="289.03" y="856.89" font-family="Liberation Serif" font-size="19.74" fill="#000000">PU</text>
+      <rect x="280.44" y="864.67" width="42.12" height="22.39" rx="0" fill="#ffe094" stroke="#000000" stroke-width="1.18" />
+      <text x="289.03" y="883.05" font-family="Liberation Serif" font-size="19.74" fill="#000000">PU</text>
+      <rect x="280.44" y="892.65" width="42.12" height="22.39" rx="0" fill="#ffe094" stroke="#000000" stroke-width="1.18" />
+      <text x="289.03" y="911.16" font-family="Liberation Serif" font-size="19.74" fill="#000000">PU</text>
+    </g>
+    <g id="network-on-chip">
+      <ellipse cx="414.47" cy="841.25" rx="8.25" ry="8.4" fill="#fcd3a8" stroke="#c55a11" stroke-width="1.18" />
+      <ellipse cx="349.52" cy="869.24" rx="8.4" ry="8.4" fill="#fcd3a8" stroke="#c55a11" stroke-width="1.18" />
+      <ellipse cx="389.43" cy="910.48" rx="8.25" ry="8.4" fill="#fcd3a8" stroke="#c55a11" stroke-width="1.18" />
+      <ellipse cx="438.34" cy="872.77" rx="7.37" ry="8.4" fill="#fcd3a8" stroke="#c55a11" stroke-width="1.18" />
+      <ellipse cx="391.35" cy="872.77" rx="8.4" ry="8.4" fill="#fcd3a8" stroke="#c55a11" stroke-width="1.18" />
+      <g transform="translate(391.49 864.37) rotate(-32.54662577865527)">
+        <line x1="0" y1="0" x2="19.729906866167383" y2="0" stroke="#000000" stroke-width="1.18" />
+        <path d="M18.87990686616738,-3.8 L27.37990686616738,0 L18.87990686616738,3.8 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+      </g>
+      <g transform="translate(414.57 849.64) rotate(147.45337422134475)">
+        <line x1="0" y1="0" x2="19.729906866167383" y2="0" stroke="#000000" stroke-width="1.18" />
+        <path d="M18.87990686616738,-3.8 L27.37990686616738,0 L18.87990686616738,3.8 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+      </g>
+      <g transform="translate(399.74 872.77) rotate(9.537167878687606)">
+        <line x1="0" y1="0" x2="26.329655678067127" y2="0" stroke="#000000" stroke-width="1.18" />
+        <path d="M25.479655678067125,-3.8 L33.979655678067125,0 L25.479655678067125,3.8 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+      </g>
+      <g transform="translate(433.25 878.4) rotate(-170.4628321213124)">
+        <line x1="0" y1="0" x2="26.329655678067127" y2="0" stroke="#000000" stroke-width="1.18" />
+        <path d="M25.479655678067125,-3.8 L33.979655678067125,0 L25.479655678067125,3.8 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+      </g>
+      <g transform="translate(357.91 869.24) rotate(7.986584141760743)">
+        <line x1="0" y1="0" x2="17.756426352401434" y2="0" stroke="#000000" stroke-width="1.18" />
+        <path d="M16.906426352401436,-3.8 L25.406426352401436,0 L16.906426352401436,3.8 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+      </g>
+      <g transform="translate(383.07 872.77) rotate(-172.01341585823926)">
+        <line x1="0" y1="0" x2="17.756426352401434" y2="0" stroke="#000000" stroke-width="1.18" />
+        <path d="M16.906426352401436,-3.8 L25.406426352401436,0 L16.906426352401436,3.8 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+      </g>
+      <g transform="translate(391.35 881.16) rotate(95.22642259598942)">
+        <line x1="0" y1="0" x2="13.427630322216027" y2="0" stroke="#000000" stroke-width="1.18" />
+        <path d="M12.577630322216027,-3.8 L21.077630322216027,0 L12.577630322216027,3.8 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+      </g>
+      <g transform="translate(389.43 902.15) rotate(-84.77357740401058)">
+        <line x1="0" y1="0" x2="13.427630322216027" y2="0" stroke="#000000" stroke-width="1.18" />
+        <path d="M12.577630322216027,-3.8 L21.077630322216027,0 L12.577630322216027,3.8 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+      </g>
+    </g>
+  </g>
+  <g id="hbm-pim">
+    <rect x="494.74" y="749.34" width="384.43" height="177.93" rx="20.18" fill="#ddecd4" stroke="#638357" stroke-width="3.83" />
+    <path d="M493.64 769 Q495.74 749.34 513.74 749.34 H859.74 Q875.74 749.34 879.14 770 L878.74 797.2 L494.74 798.24 Z" fill="#b8d7a3" stroke="#638357" stroke-width="3.83" />
+    <text x="606.42" y="786.48" font-family="Liberation Serif" font-size="34.52" font-weight="bold" fill="#000000">HBM-PIM</text>
+    <text x="518.46" y="830.67" font-family="Liberation Serif" font-size="24.45" font-weight="bold" fill="#000000">Channels</text>
+    <text x="670.17" y="830.67" font-family="Liberation Serif" font-size="24.45" font-weight="bold" fill="#000000">Banks</text>
+    <text x="759.47" y="835.38" font-family="Liberation Serif" font-size="24.45" fill="#000000">Read/Write</text>
+    <text x="812.99" y="914.16" font-family="Liberation Serif" font-size="24.45" fill="#000000">PIM</text>
+    <g id="stacked-channels">
+      <path d="M516.69 907.68 L534 888.82 H607.42 L589.4 907.68 Z" fill="#44536a" stroke="none" stroke-width="3.83" />
+      <rect x="521.11" y="890.11" width="73.83" height="7.26" rx="0" fill="#e9e9e9" stroke="#44536a" stroke-width="1.77" />
+      <path d="M594.94 890.11 l16 -16 v7.26 l-16 16 Z" fill="#bababa" stroke="#44536a" stroke-width="1.77" />
+      <path d="M521.11 890.11 l16 -16 h73.83 l-16 16 Z" fill="#ececec" stroke="#44536a" stroke-width="1.77" />
+      <rect x="521.11" y="875.38" width="73.83" height="7.26" rx="0" fill="#e9e9e9" stroke="#44536a" stroke-width="1.77" />
+      <path d="M594.94 875.38 l16 -16 v7.26 l-16 16 Z" fill="#bababa" stroke="#44536a" stroke-width="1.77" />
+      <path d="M521.11 875.38 l16 -16 h73.83 l-16 16 Z" fill="#ececec" stroke="#44536a" stroke-width="1.77" />
+      <rect x="521.11" y="860.94" width="73.83" height="7.26" rx="0" fill="#e9e9e9" stroke="#44536a" stroke-width="1.77" />
+      <path d="M594.94 860.94 l16 -16 v7.26 l-16 16 Z" fill="#bababa" stroke="#44536a" stroke-width="1.77" />
+      <path d="M521.11 860.94 l16 -16 h73.83 l-16 16 Z" fill="#ececec" stroke="#44536a" stroke-width="1.77" />
+    </g>
+    <g id="bank-arrays">
+      <rect x="624.8" y="841.69" width="152.01" height="30.64" rx="0" fill="#f5f9f3" stroke="#000000" stroke-width="2.36" />
+      <rect x="634.82" y="846.69" width="27.9" height="20.62" rx="0" fill="#ffe094" stroke="#000000" stroke-width="2.36" />
+      <rect x="670.46" y="846.69" width="27.9" height="20.62" rx="0" fill="#ffe094" stroke="#000000" stroke-width="2.36" />
+      <rect x="705.81" y="846.69" width="27.9" height="20.62" rx="0" fill="#ffe094" stroke="#000000" stroke-width="2.36" />
+      <rect x="741.46" y="846.69" width="27.9" height="20.62" rx="0" fill="#ffe094" stroke="#000000" stroke-width="2.36" />
+      <rect x="624.8" y="878.81" width="152.01" height="30.64" rx="0" fill="#f5f9f3" stroke="#000000" stroke-width="2.36" />
+      <rect x="634.82" y="883.81" width="27.9" height="20.62" rx="0" fill="#ffe094" stroke="#000000" stroke-width="2.36" />
+      <rect x="670.46" y="883.81" width="27.9" height="20.62" rx="0" fill="#ffe094" stroke="#000000" stroke-width="2.36" />
+      <rect x="705.81" y="883.81" width="27.9" height="20.62" rx="0" fill="#ffe094" stroke="#000000" stroke-width="2.36" />
+      <rect x="741.46" y="883.81" width="27.9" height="20.62" rx="0" fill="#ffe094" stroke="#000000" stroke-width="2.36" />
+      <path d="M781 863 Q808 863 821.8 850" fill="none" stroke="#000000" stroke-width="2.45" />
+      <g transform="translate(812 859) rotate(-42.563351753190005)">
+        <line x1="0" y1="0" x2="1.605637902783883" y2="0" stroke="#000000" stroke-width="1.5" />
+        <path d="M0.30563790278388403,-6 L13.305637902783884,0 L0.30563790278388403,6 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+      </g>
+      <path d="M781 871 Q808 871 821.8 885.66" fill="none" stroke="#000000" stroke-width="2.45" />
+      <g transform="translate(812 876) rotate(44.58780725859772)">
+        <line x1="0" y1="0" x2="2.0606540542228036" y2="0" stroke="#000000" stroke-width="1.5" />
+        <path d="M0.7606540542228046,-6 L13.760654054222805,0 L0.7606540542228046,6 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+      </g>
+      <g transform="translate(801 862) rotate(176.38903536055062)">
+        <line x1="0" y1="0" x2="8.940978658968687" y2="0" stroke="#000000" stroke-width="1.5" />
+        <path d="M7.640978658968688,-6 L20.640978658968688,0 L7.640978658968688,6 Z" fill="#000000" stroke="none" stroke-width="3.83" />
+      </g>
+    </g>
+  </g>
+  <g id="mapping-and-scheduling">
+    <rect x="72.91" y="944.06" width="806.56" height="136.68" rx="9.5" fill="#f2f3f2" stroke="#a0a1a3" stroke-width="3.83" />
+    <text x="145.47" y="981.44" font-family="Liberation Serif" font-size="29.46" font-weight="bold" fill="#000000">Static Mapping</text>
+    <text x="451.88" y="981.44" font-family="Liberation Serif" font-size="29.46" font-weight="bold" fill="#000000">&amp;</text>
+    <text x="583.27" y="981.44" font-family="Liberation Serif" font-size="29.46" font-weight="bold" fill="#000000">Dynamic Scheduling</text>
+    <g id="expert-placement">
+      <rect x="110.61" y="1000.32" width="27.8" height="27.8" rx="6.48" fill="#fae4d5" stroke="#000000" stroke-width="3.83" />
+      <rect x="143.51999999999998" y="1000.32" width="27.8" height="27.8" rx="6.48" fill="#fae4d5" stroke="#000000" stroke-width="3.83" />
+      <rect x="176.43" y="1000.32" width="27.8" height="27.8" rx="6.48" fill="#fae4d5" stroke="#000000" stroke-width="3.83" />
+      <rect x="209.33999999999997" y="1000.32" width="27.8" height="27.8" rx="6.48" fill="#fae4d5" stroke="#000000" stroke-width="3.83" />
+      <rect x="242.25" y="1000.32" width="27.8" height="27.8" rx="6.48" fill="#deebf7" stroke="#000000" stroke-width="3.83" />
+      <rect x="275.15999999999997" y="1000.32" width="27.8" height="27.8" rx="6.48" fill="#deebf7" stroke="#000000" stroke-width="3.83" />
+      <rect x="308.07" y="1000.32" width="27.8" height="27.8" rx="6.48" fill="#deebf7" stroke="#000000" stroke-width="3.83" />
+      <rect x="340.97999999999996" y="1000.32" width="27.8" height="27.8" rx="6.48" fill="#deebf7" stroke="#000000" stroke-width="3.83" />
+      <rect x="110.61" y="1032.43" width="27.8" height="27.8" rx="6.48" fill="#fae4d5" stroke="#000000" stroke-width="3.83" />
+      <rect x="143.51999999999998" y="1032.43" width="27.8" height="27.8" rx="6.48" fill="#fae4d5" stroke="#000000" stroke-width="3.83" />
+      <rect x="176.43" y="1032.43" width="27.8" height="27.8" rx="6.48" fill="#fae4d5" stroke="#000000" stroke-width="3.83" />
+      <rect x="209.33999999999997" y="1032.43" width="27.8" height="27.8" rx="6.48" fill="#fae4d5" stroke="#000000" stroke-width="3.83" />
+      <rect x="242.25" y="1032.43" width="27.8" height="27.8" rx="6.48" fill="#e1efd9" stroke="#000000" stroke-width="3.83" />
+      <rect x="275.15999999999997" y="1032.43" width="27.8" height="27.8" rx="6.48" fill="#e1efd9" stroke="#000000" stroke-width="3.83" />
+      <rect x="308.07" y="1032.43" width="27.8" height="27.8" rx="6.48" fill="#e1efd9" stroke="#000000" stroke-width="3.83" />
+      <rect x="340.97999999999996" y="1032.43" width="27.8" height="27.8" rx="6.48" fill="#e1efd9" stroke="#000000" stroke-width="3.83" />
+      <path d="M420.3 1036.3 Q417 1019 382 1015.5 M398.7 1006.5 L382 1015.5 L398.7 1025" fill="none" stroke="#000000" stroke-width="3.83" />
+      <text x="394.19" y="1056.44" font-family="Liberation Serif" font-size="24.45" fill="#000000">Experts</text>
+    </g>
+    <g id="subbatch-pipeline">
+      <rect x="513.3" y="997.08" width="83.55" height="24.45" rx="0" fill="#ffd65d" stroke="#000000" stroke-width="3.83" />
+      <text x="519.8" y="1017.4300000000001" font-family="Liberation Serif" font-size="22.09" fill="#000000">S0-Attn</text>
+      <rect x="596.8499999999999" y="997.08" width="83.55" height="24.45" rx="0" fill="#a9d18e" stroke="#000000" stroke-width="3.83" />
+      <text x="600.55" y="1017.4300000000001" font-family="Liberation Serif" font-size="22.09" fill="#000000">S0-MoE</text>
+      <rect x="604.33" y="1021.83" width="83.55" height="24.45" rx="0" fill="#ffd65d" stroke="#000000" stroke-width="3.83" />
+      <text x="610.83" y="1042.18" font-family="Liberation Serif" font-size="22.09" fill="#000000">S1-Attn</text>
+      <rect x="687.88" y="1021.83" width="83.55" height="24.45" rx="0" fill="#a9d18e" stroke="#000000" stroke-width="3.83" />
+      <text x="691.58" y="1042.18" font-family="Liberation Serif" font-size="22.09" fill="#000000">S1-MoE</text>
+      <rect x="696.53" y="1045.98" width="83.55" height="24.45" rx="0" fill="#ffd65d" stroke="#000000" stroke-width="3.83" />
+      <text x="703.03" y="1066.33" font-family="Liberation Serif" font-size="22.09" fill="#000000">S2-Attn</text>
+      <rect x="780.0799999999999" y="1045.98" width="83.55" height="24.45" rx="0" fill="#a9d18e" stroke="#000000" stroke-width="3.83" />
+      <text x="783.78" y="1066.33" font-family="Liberation Serif" font-size="22.09" fill="#000000">S2-MoE</text>
+      <g transform="translate(758.98 997.08) rotate(0.0)">
+        <line x1="0" y1="0" x2="100.06999999999994" y2="0" stroke="#000000" stroke-width="3.83" />
+        <path d="M91.06999999999994,-6.4 L101.06999999999994,0 L91.06999999999994,6.4" fill="none" stroke="#000000" stroke-width="3.83" stroke-linecap="round" />
+      </g>
+      <text x="534.83" y="1068.75" font-family="Liberation Serif" font-size="24.45" fill="#000000">Subbatch</text>
+      <text x="776.04" y="1022.56" font-family="Liberation Serif" font-size="24.45" fill="#000000">Pipeline</text>
+    </g>
+  </g>
+</svg>

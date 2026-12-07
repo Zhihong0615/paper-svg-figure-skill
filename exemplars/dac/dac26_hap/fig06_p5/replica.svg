@@ -1,0 +1,630 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1808" height="810" viewBox="0 0 1808 810">
+  <title>HAP reorder engine datapath</title>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="1.47" refY="4.41" orient="auto">
+      <path d="M0 0 L8.82 4.41 L0 8.82 Z" fill="#000000" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1808" height="810" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.47" />
+  <g id="panel-dividers">
+    <path d="M24.83 460.19 L1787.72 460.19" fill="none" stroke="#767070" stroke-width="3.31" stroke-dasharray="13.23 9.92" />
+    <path d="M792.2 20.7 L792.2 436.4" fill="none" stroke="#767070" stroke-width="3.31" stroke-dasharray="13.23 9.92" />
+    <path d="M1359.1 25.4 L1359.1 441.1" fill="none" stroke="#767070" stroke-width="3.31" stroke-dasharray="13.23 9.92" />
+    <path d="M478.8 485.92 L478.8 786.96" fill="none" stroke="#767070" stroke-width="3.31" stroke-dasharray="13.23 9.92" />
+    <path d="M829.47 489.65 L829.47 790.69" fill="none" stroke="#767070" stroke-width="3.31" stroke-dasharray="13.23 9.92" />
+    <path d="M1481.18 489.65 L1481.18 790.69" fill="none" stroke="#767070" stroke-width="3.31" stroke-dasharray="13.23 9.92" />
+  </g>
+  <g id="panel-a-overview">
+    <g id="register-page-1">
+      <rect x="339.46" y="72.0" width="340.34" height="153.2" rx="25.5" fill="#DEEBF7" stroke="#2D75B6" stroke-width="3.3" />
+      <rect x="361.03" y="85.68" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="361.03" y="117.60000000000001" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="361.03" y="149.52" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="361.03" y="181.44" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <text x="0.000" y="0" transform="translate(391.9641 107.93) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">T</text>
+      <text x="0.000" y="0" transform="translate(391.85826 139.85000000000002) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">1</text>
+      <text x="0.000 8.943 17.040 25.984" y="0" transform="translate(378.8664 171.77) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0x09</text>
+      <text x="0.000 8.943 17.040 25.984" y="0" transform="translate(378.8664 203.69) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0x82</text>
+      <rect x="437.48999999999995" y="85.68" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="437.48999999999995" y="117.60000000000001" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="437.48999999999995" y="149.52" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="437.48999999999995" y="181.44" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <text x="0.000" y="0" transform="translate(468.42409999999995 107.93) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">T</text>
+      <text x="0.000" y="0" transform="translate(468.31825999999995 139.85000000000002) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">2</text>
+      <text x="0.000 8.943 17.040 25.984" y="0" transform="translate(455.44105999999994 171.77) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0x0a</text>
+      <text x="0.000 8.943 17.040 25.984" y="0" transform="translate(455.3264 203.69) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0x83</text>
+      <rect x="513.9499999999999" y="85.68" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="513.9499999999999" y="117.60000000000001" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="513.9499999999999" y="149.52" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="513.9499999999999" y="181.44" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <text x="0.000" y="0" transform="translate(544.8840999999999 107.93) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">T</text>
+      <text x="0.000" y="0" transform="translate(544.7782599999999 139.85000000000002) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">2</text>
+      <text x="0.000 8.943 17.040 25.984" y="0" transform="translate(531.8216799999999 171.77) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0x0e</text>
+      <text x="0.000 8.943 17.040 25.984" y="0" transform="translate(531.7863999999998 203.69) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0x85</text>
+      <rect x="590.41" y="85.68" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="590.41" y="117.60000000000001" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="590.41" y="149.52" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="590.41" y="181.44" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <text x="0.000" y="0" transform="translate(621.66162 107.93) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">F</text>
+      <text x="0.000" y="0" transform="translate(621.23826 139.85000000000002) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">3</text>
+      <text x="0.000 8.943 17.040 25.984" y="0" transform="translate(608.2463999999999 171.77) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0x11</text>
+      <text x="0.000 8.943 17.040 25.984" y="0" transform="translate(608.2463999999999 203.69) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0x87</text>
+      <rect x="511.5" y="82.38000000000001" width="75.5" height="133.7" rx="0" fill="none" stroke="#FF0000" stroke-width="3.3" stroke-dasharray="13.23 9.92" />
+      <rect x="292.7" y="85.68" width="35.7" height="127.7" rx="5.95" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+      <path d="M682.6,146.6 L692.9,136.2 L692.9,141.29999999999998 L705.4,141.29999999999998 L705.4,136.2 L716,146.6 L705.4,157.0 L705.4,151.9 L692.9,151.9 L692.9,157.0 Z" fill="#4471C4" stroke="#172C51" stroke-width="1.47" />
+    </g>
+    <g id="register-page-2">
+      <rect x="339.46" y="267.9" width="340.64" height="153.2" rx="25.5" fill="#DEEBF7" stroke="#2D75B6" stroke-width="3.3" />
+      <rect x="360.78" y="280.97" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="360.78" y="312.89000000000004" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="360.78" y="344.81000000000006" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="360.78" y="376.73" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <text x="0.000" y="0" transform="translate(391.7141 303.22) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">T</text>
+      <text x="0.000" y="0" transform="translate(391.60826 335.14000000000004) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">3</text>
+      <text x="0.000 8.943 17.040 25.984" y="0" transform="translate(378.6164 367.06000000000006) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0x43</text>
+      <text x="0.000 8.943 17.040 24.414" y="0" transform="translate(379.40137999999996 398.98) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0xc1</text>
+      <rect x="437.23999999999995" y="280.97" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="437.23999999999995" y="312.89000000000004" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="437.23999999999995" y="344.81000000000006" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="437.23999999999995" y="376.73" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <text x="0.000" y="0" transform="translate(468.49161999999995 303.22) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">F</text>
+      <text x="0.000" y="0" transform="translate(468.06825999999995 335.14000000000004) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">1</text>
+      <text x="0.000 8.943 17.040 25.984" y="0" transform="translate(455.0764 367.06000000000006) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0x46</text>
+      <text x="0.000 8.943 17.040 24.414" y="0" transform="translate(455.86137999999994 398.98) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0xc5</text>
+      <rect x="513.6999999999999" y="280.97" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="513.6999999999999" y="312.89000000000004" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="513.6999999999999" y="344.81000000000006" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="513.6999999999999" y="376.73" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <text x="0.000" y="0" transform="translate(544.6340999999999 303.22) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">T</text>
+      <text x="0.000" y="0" transform="translate(544.5282599999999 335.14000000000004) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">1</text>
+      <text x="0.000 8.943 17.040 25.984" y="0" transform="translate(531.5363999999998 367.06000000000006) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0x87</text>
+      <text x="0.000 8.943 17.040 24.414" y="0" transform="translate(532.3213799999999 398.98) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0xc7</text>
+      <rect x="590.16" y="280.97" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="590.16" y="312.89000000000004" width="70.6" height="31.92" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="590.16" y="344.81000000000006" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="590.16" y="376.73" width="70.6" height="31.92" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+      <text x="0.000" y="0" transform="translate(621.0940999999999 303.22) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">T</text>
+      <text x="0.000" y="0" transform="translate(620.98826 335.14000000000004) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">2</text>
+      <text x="0.000 8.943 17.040 25.984" y="0" transform="translate(608.0316799999999 367.06000000000006) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0x4e</text>
+      <text x="0.000 8.943 17.040 24.414" y="0" transform="translate(609.5663599999999 398.98) rotate(0)" font-family="Lato" font-size="16.05" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">0xcc</text>
+      <rect x="587.4" y="277.67" width="75.5" height="133.7" rx="0" fill="none" stroke="#FF0000" stroke-width="3.3" stroke-dasharray="13.23 9.92" />
+      <rect x="292.7" y="280.97" width="35.7" height="127.7" rx="5.95" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+      <path d="M682.6,338.9 L692.9,328.5 L692.9,333.59999999999997 L705.4,333.59999999999997 L705.4,328.5 L716,338.9 L705.4,349.29999999999995 L705.4,344.2 L692.9,344.2 L692.9,349.29999999999995 Z" fill="#4471C4" stroke="#172C51" stroke-width="1.47" />
+    </g>
+    <rect x="718" y="72.2" width="50" height="349.1" rx="8.333333333333334" fill="#FFD966" stroke="#000000" stroke-width="1.47" />
+    <rect x="36.14" y="288.43" width="42.76" height="95.72" rx="7.126666666666666" fill="#A9D18E" stroke="#000000" stroke-width="1.47" />
+    <g id="weight-counter" transform="translate(0 0)">
+      <polyline points="59.40,156.70 75.05,156.70" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="152.30,156.70 126.55,156.70" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="199.00,156.30 225.65,156.30" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="62.40,152.30 71.20,161.10" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="134.50,152.30 143.30,161.10" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="208.50,152.00 217.30,160.80" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="101.10,173.50 101.10,229.00 162.30,229.00 162.30,214.35" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="191.00,229.00 191.00,214.35" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="124.40,197.20 139.85,197.20" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="175.70,191.00 175.70,177.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="158.90,218.60 167.70,227.40" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="187.20,218.40 196.00,227.20" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="171.80,179.30 180.60,188.10" fill="none" stroke="#000000" stroke-width="1.47" />
+      <path d="M138.6,207 L153,191.2 L199,191.2 L213.2,207 Z" fill="#8FAADC" stroke="#000000" stroke-width="1.47" />
+      <rect x="152.3" y="143" width="46.6" height="26.6" rx="0" fill="#8FAADC" stroke="#000000" stroke-width="1.47" />
+      <path d="M199 158 L188.8 162.4 L199 166.9" fill="none" stroke="#000000" stroke-width="1.47" />
+      <circle cx="101.1" cy="156.3" r="17.36" fill="#8FAADC" stroke="black" stroke-width="1.47" />
+      <rect x="98.8" y="144.8" width="4.6" height="23" rx="0" fill="#000000" stroke="none" stroke-width="1.47" />
+      <rect x="89.6" y="154" width="23" height="4.6" rx="0" fill="#000000" stroke="none" stroke-width="1.47" />
+    </g>
+    <g id="activation-counter" transform="translate(18.1 153.6)">
+      <polyline points="59.40,156.70 75.05,156.70" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="152.30,156.70 126.55,156.70" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="199.00,156.30 225.65,156.30" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="62.40,152.30 71.20,161.10" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="134.50,152.30 143.30,161.10" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="208.50,152.00 217.30,160.80" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="101.10,173.50 101.10,229.00 162.30,229.00 162.30,214.35" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="191.00,229.00 191.00,214.35" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="124.40,197.20 139.85,197.20" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="175.70,191.00 175.70,177.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="158.90,218.60 167.70,227.40" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="187.20,218.40 196.00,227.20" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="171.80,179.30 180.60,188.10" fill="none" stroke="#000000" stroke-width="1.47" />
+      <path d="M138.6,207 L153,191.2 L199,191.2 L213.2,207 Z" fill="#8FAADC" stroke="#000000" stroke-width="1.47" />
+      <rect x="152.3" y="143" width="46.6" height="26.6" rx="0" fill="#8FAADC" stroke="#000000" stroke-width="1.47" />
+      <path d="M199 158 L188.8 162.4 L199 166.9" fill="none" stroke="#000000" stroke-width="1.47" />
+      <circle cx="101.1" cy="156.3" r="17.36" fill="#8FAADC" stroke="black" stroke-width="1.47" />
+      <rect x="98.8" y="144.8" width="4.6" height="23" rx="0" fill="#000000" stroke="none" stroke-width="1.47" />
+      <rect x="89.6" y="154" width="23" height="4.6" rx="0" fill="#000000" stroke="none" stroke-width="1.47" />
+    </g>
+    <path d="M292.6 149.5 L168.1 94.7 M292.6 149.5 L247.2 375.6" fill="none" stroke="#3A3838" stroke-width="2.21" stroke-dasharray="8.82 6.62" />
+    <g id="labels-a">
+      <text x="0.000 14.802 28.027 40.489 46.957 57.447 66.570 79.795 89.129 95.071 109.058 122.046 134.508 147.733 153.675 167.820 176.128 182.070 194.506 208.624 222.743 244.118 257.106 266.229 275.563 282.030 294.098 300.040" y="0" transform="translate(351.58 61.27) rotate(0)" font-family="Lato" font-size="24.087699999999998" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Register Page of Submatrix 1</text>
+      <text x="0.000 14.782 27.989 40.434 46.893 57.370 66.480 79.687 89.008 94.942 108.910 121.881 134.326 147.533 153.467 167.593 175.889 181.823 194.242 208.342 222.441 243.788 256.758 265.869 275.190 281.649 293.700 299.634 305.568" y="0" transform="translate(350.92 254.36) rotate(0)" font-family="Lato" font-size="24.087699999999998" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Register Page of Submatrix  2</text>
+      <text x="0.000 13.156 24.909 37.480 45.776 58.324 70.077 78.373 83.653 98.375 104.123 113.446 125.994 137.538 145.646 155.413 167.961 179.715" y="0" transform="translate(735.08 152.53) rotate(90)" font-family="Lato" font-size="21.3577" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Reorder Dispatcher</text>
+      <text x="0.000 7.318 18.906 26.224 31.525 44.731 56.529 69.149 77.476 90.072 101.870 110.197 115.498 126.945 139.541 150.659 156.429 169.025 180.824 186.125 201.981 213.076 224.875 233.202 244.296 250.067 261.865" y="0" transform="translate(34.18 43.73) rotate(0)" font-family="Lato" font-size="21.3577" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">(a) Reorder Engine Overview</text>
+      <text x="0.000 9.384 15.646 24.518 31.892 36.231 43.269 47.608 57.098" y="0" transform="translate(62.12 303.03) rotate(90)" font-family="Lato" font-size="16.052400000000002" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Precision</text>
+      <text x="0.000 9.844 19.266 24.811 30.355 39.181" y="0" transform="translate(40.95 313.62) rotate(90)" font-family="Lato" font-size="16.052400000000002" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Buffer</text>
+      <text x="0.000 9.871 16.680 22.332 26.339 34.044 42.090 47.742 51.750 60.513" y="0" transform="translate(204.12 402.11) rotate(0)" font-family="Lato" font-size="14.769300000000001" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Activation</text>
+      <text x="0.000 7.669 13.294 21.303 27.059 32.685 36.349 46.173 54.880 63.586 69.341" y="0" transform="translate(201.83 421.52) rotate(0)" font-family="Lato" font-size="14.769300000000001" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Start Addr.</text>
+      <text x="0.000 14.725 22.900 26.899 34.602 43.330" y="0" transform="translate(202.74 235.87) rotate(0)" font-family="Lato" font-size="14.769300000000001" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Weight</text>
+      <text x="0.000 7.669 13.294 21.303 27.059 32.685 36.349 46.173 54.880 63.586 69.341" y="0" transform="translate(190.39 255.27) rotate(0)" font-family="Lato" font-size="14.769300000000001" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Start Addr.</text>
+      <text x="0.000" y="0" transform="translate(43.03 161.03) rotate(0)" font-family="Lato" font-size="14.769300000000001" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">1</text>
+      <text x="0.000 10.713 20.207 29.701 35.977 39.972 51.234 60.126" y="0" transform="translate(304.44 114.66) rotate(90)" font-family="Lato" font-size="16.052400000000002" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Addr Gen</text>
+      <text x="0.000 14.699 22.860 26.852 34.542 43.255 48.884 52.551 62.383 71.096 79.808 85.568" y="0" transform="translate(149.99 136.96) rotate(0)" font-family="Lato" font-size="14.769300000000001" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Weight Addr.</text>
+      <text x="0.000 9.818 16.591 22.213 26.199 33.862 41.866 47.488 51.474 60.191 68.891 72.553 82.371 91.072 99.772 105.524" y="0" transform="translate(140.88 287.36) rotate(0)" font-family="Lato" font-size="14.8057" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Activation Addr.</text>
+      <text x="0.000 10.732 20.242 29.752 36.039 40.041 51.322 60.230" y="0" transform="translate(304.4 309.97) rotate(90)" font-family="Lato" font-size="16.0888" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Addr Gen</text>
+    </g>
+  </g>
+  <g id="panel-b-event-generation">
+    <rect x="40.6" y="523.1" width="83.3" height="30" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+    <rect x="40.5" y="554.6" width="83.3" height="30" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+    <rect x="147.5" y="521.9" width="145.7" height="35.6" rx="5.933333333333334" fill="#9DC3E6" stroke="none" stroke-width="1.47" />
+    <polyline points="124.20,539.70 140.15,539.70" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="128.00,535.00 136.80,543.80" fill="none" stroke="#000000" stroke-width="1.47" />
+    <polyline points="124.00,563.30 281.90,564.60" fill="none" stroke="#000000" stroke-width="1.47" />
+    <polyline points="159.60,557.50 159.60,573.85" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="174.30,564.00 174.30,573.85" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <path d="M152.70000000000002,581 h29.2 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    <polyline points="167.30,610.20 167.30,615.35" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="213.10,557.50 213.10,573.85" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="227.80,564.00 227.80,573.85" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <path d="M206.20000000000002,581 h29.2 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    <polyline points="220.80,610.20 220.80,615.35" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="266.50,557.50 266.50,573.85" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="281.20,564.00 281.20,573.85" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <path d="M259.59999999999997,581 h29.2 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    <polyline points="274.20,610.20 274.20,615.35" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <circle cx="174.1" cy="564.3" r="2.8" fill="#000000" />
+    <circle cx="228" cy="564.3" r="2.8" fill="#000000" />
+    <rect x="30.4" y="636.9" width="62.5" height="45.9" rx="7.6499999999999995" fill="#9DC3E6" stroke="none" stroke-width="1.47" />
+    <rect x="31.1" y="738.1" width="62.5" height="45.9" rx="7.6499999999999995" fill="#9DC3E6" stroke="none" stroke-width="1.47" />
+    <polyline points="92.90,651.60 190.45,651.60" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="93.00,659.60 145.50,659.60 145.50,702.50 190.15,702.50" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="93.00,667.50 134.20,667.50 134.20,751.90 190.05,751.90" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="93.50,751.90 117.30,751.90 117.30,671.40 189.15,671.40" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="93.50,761.00 145.60,761.00 145.60,719.30 190.65,719.30" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="93.50,770.00 189.65,770.00" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <path d="M191.1,644.4 h16 q24,0 25.7,16.7 q-1.7,16.7 -25.7,16.7 h-16 c12,-7 12,-26 0,-33.4 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    <polyline points="232.80,661.10 247.85,661.10" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <rect x="255.3" y="638.1" width="49" height="45.9" rx="7.6499999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <path d="M191.1,694.1 h16 q24,0 25.7,16.7 q-1.7,16.7 -25.7,16.7 h-16 c12,-7 12,-26 0,-33.4 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    <polyline points="232.80,710.80 247.85,710.80" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <rect x="255.3" y="687.8000000000001" width="49" height="45.9" rx="7.6499999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <path d="M191.1,744.2 h16 q24,0 25.7,16.7 q-1.7,16.7 -25.7,16.7 h-16 c12,-7 12,-26 0,-33.4 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    <polyline points="232.80,760.90 247.85,760.90" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <rect x="255.3" y="737.9000000000001" width="49" height="45.9" rx="7.6499999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <polyline points="304.30,659.60 310.10,659.60 310.10,678.10 337.15,678.10" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="304.30,710.90 310.10,710.90 310.10,692.60 337.15,692.60" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="304.30,710.90 310.10,710.90 310.10,728.80 337.15,728.80" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="304.30,761.00 310.10,761.00 310.10,742.20 337.15,742.20" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <rect x="321" y="634.2" width="144.2" height="153.2" rx="24.1" fill="none" stroke="#2D75B6" stroke-width="3.3" />
+    <path d="M336.1,669.4 h16 q24,0 25.7,16.7 q-1.7,16.7 -25.7,16.7 h-16 c12,-7 12,-26 0,-33.4 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    <polyline points="377.80,686.10 391.05,686.10" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <rect x="398.3" y="663.0" width="53.5" height="45.9" rx="7.6499999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <path d="M336.1,719.4 h16 q24,0 25.7,16.7 q-1.7,16.7 -25.7,16.7 h-16 c12,-7 12,-26 0,-33.4 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    <polyline points="377.80,736.10 391.05,736.10" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <rect x="398.3" y="713.0" width="53.5" height="45.9" rx="7.6499999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <path d="M21.17 557.82 L61.38 636.64 M324.92 579.59 L61.38 636.64" fill="none" stroke="#3A3838" stroke-width="2.21" stroke-dasharray="8.82 6.62" />
+    <g id="labels-b">
+      <text x="0.000 7.261 19.758 27.019 32.278 44.659 56.155 67.186 78.891 84.151 95.507 106.515 118.221 130.718 138.793 144.052 158.877 170.582 183.079 194.785 203.046 214.543 222.618 228.343 240.863" y="0" transform="translate(28.78 504.72) rotate(0)" font-family="Lato" font-size="21.3577" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">(b) Page Event Generation</text>
+      <text x="0.000 10.999 18.339 28.739 37.382 42.468 50.717 55.804 66.927" y="0" transform="translate(355.56 548.55) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Precision</text>
+      <text x="0.000 11.619 16.714 27.132 38.254 49.376 54.471 65.593" y="0" transform="translate(356.8 573.25) rotate(0)" font-family="Lato" font-size="18.8188" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Blending</text>
+      <text x="0.000 6.413 21.725 29.926 40.162 56.873 67.026 76.461 86.696 97.117" y="0" transform="translate(342.86 597.98) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">(ws_max=2)</text>
+      <text x="0.000 9.960" y="0" transform="translate(51.82 655.12) rotate(0)" font-family="Lato" font-size="16.052400000000002" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">R0</text>
+      <text x="0.000 11.117 19.994" y="0" transform="translate(47.59 676.29) rotate(0)" font-family="Lato" font-size="16.052400000000002" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Dec</text>
+      <text x="0.000 11.119 19.997 27.374 36.869 46.347 55.225" y="0" transform="translate(189.36 545.66) rotate(0)" font-family="Lato" font-size="16.0888" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Decoder</text>
+      <text x="0.000 8.654 14.428 22.611 29.410 33.412 39.902 43.903 52.655" y="0" transform="translate(51.4 543.57) rotate(0)" font-family="Lato" font-size="14.769300000000001" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Precision</text>
+      <text x="0.000 9.581 17.589 21.577 25.565" y="0" transform="translate(64.95 575.15) rotate(0)" font-family="Lato" font-size="14.769300000000001" font-weight="800" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Valid</text>
+      <text x="0.000 9.960" y="0" transform="translate(52.56 756.32) rotate(0)" font-family="Lato" font-size="16.052400000000002" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">R3</text>
+      <text x="0.000 11.101 19.964" y="0" transform="translate(48.33 777.49) rotate(0)" font-family="Lato" font-size="16.0888" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Dec</text>
+      <text x="0.000 5.650 11.300" y="0" transform="translate(52.67 718.88) rotate(0)" font-family="Lato" font-size="21.3577" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">···</text>
+      <text x="0.000 5.650 11.300" y="0" transform="translate(169.54 667.29) rotate(0)" font-family="Lato" font-size="21.3577" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">···</text>
+      <text x="0.000 5.650 11.300" y="0" transform="translate(169.54 717.01) rotate(0)" font-family="Lato" font-size="21.3577" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">···</text>
+      <text x="0.000 5.650 11.300" y="0" transform="translate(170.17 766.24) rotate(0)" font-family="Lato" font-size="21.3577" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">···</text>
+      <text x="0" y="0" transform="translate(267.67 667.89) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(279.32 672.13) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">3</text>
+      <text x="0" y="0" transform="translate(279.32 660.66) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="4.77" lengthAdjust="spacingAndGlyphs" font-style="italic">l</text>
+      <text x="0" y="0" transform="translate(267.67 717.82) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(279.32 722.0600000000001) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="0" y="0" transform="translate(279.32 710.59) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="4.77" lengthAdjust="spacingAndGlyphs" font-style="italic">l</text>
+      <text x="0" y="0" transform="translate(267.67 768.04) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(279.32 772.28) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(279.32 760.81) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="4.77" lengthAdjust="spacingAndGlyphs" font-style="italic">l</text>
+      <text x="0" y="0" transform="translate(407.55 692.31) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(419.2 696.55) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="18.11" lengthAdjust="spacingAndGlyphs">3,2</text>
+      <text x="0" y="0" transform="translate(419.2 685.0799999999999) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="4.77" lengthAdjust="spacingAndGlyphs" font-style="italic">l</text>
+      <text x="0" y="0" transform="translate(407.55 742.28) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(419.2 746.52) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="18.11" lengthAdjust="spacingAndGlyphs">2,2</text>
+      <text x="0" y="0" transform="translate(419.2 735.05) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="4.77" lengthAdjust="spacingAndGlyphs" font-style="italic">l</text>
+    </g>
+  </g>
+  <g id="panel-c-global-check">
+    <g id="global-check-lane-1">
+      <rect x="821.25" y="68.4" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+      <rect x="821.25" y="122.8" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+      <rect x="821.25" y="229.0" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+      <polyline points="872.00,109.00 872.00,122.80" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="872.00,163.40 872.00,175.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="856.20,163.40 856.20,175.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="863.80,211.70 863.80,221.65" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="863.80,269.70 863.80,279.85" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <path d="M849.1999999999999,182.97 h29.2 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    </g>
+    <g id="global-check-lane-2">
+      <rect x="917.75" y="68.4" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+      <rect x="917.75" y="122.8" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+      <rect x="917.75" y="229.0" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+      <polyline points="968.50,109.00 968.50,122.80" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="968.50,163.40 968.50,175.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="952.70,163.40 952.70,175.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="960.30,211.70 960.30,221.65" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="960.30,269.70 960.30,279.85" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <path d="M945.6999999999999,182.33 h29.2 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    </g>
+    <g id="global-check-lane-3">
+      <rect x="1014.25" y="68.4" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+      <rect x="1014.25" y="122.8" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+      <rect x="1014.25" y="229.0" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+      <polyline points="1065.00,109.00 1065.00,122.80" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="1065.00,163.40 1065.00,175.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1049.20,163.40 1049.20,175.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1056.80,211.70 1056.80,221.65" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1056.80,269.70 1056.80,279.85" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <path d="M1042.2,182.61 h29.2 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    </g>
+    <g id="global-check-lane-4">
+      <rect x="1110.75" y="68.4" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+      <rect x="1110.75" y="122.8" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+      <rect x="1110.75" y="229.0" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+      <polyline points="1161.50,109.00 1161.50,122.80" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="1161.50,163.40 1161.50,175.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1145.70,163.40 1145.70,175.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1153.30,211.70 1153.30,221.65" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1153.30,269.70 1153.30,279.85" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <path d="M1138.7,181.98 h29.2 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    </g>
+    <g id="global-check-lane-5">
+      <rect x="1207.25" y="68.10000000000001" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+      <rect x="1207.25" y="122.5" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+      <rect x="1207.25" y="228.7" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+      <polyline points="1258.00,109.00 1258.00,122.80" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="1258.00,163.40 1258.00,175.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1242.20,163.40 1242.20,175.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1249.80,211.70 1249.80,221.65" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1249.80,269.70 1249.80,279.85" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <path d="M1234.6000000000001,181.98 h29.2 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    </g>
+    <polyline points="1312.70,269.00 1312.70,279.85" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <rect x="821.3" y="287.1" width="278.1" height="35.85" rx="5.9750000000000005" fill="#A9D18E" stroke="#000000" stroke-width="1.47" />
+    <rect x="1110.66" y="287.05" width="224" height="35.85" rx="5.9750000000000005" fill="#A9D18E" stroke="#000000" stroke-width="1.47" />
+    <polyline points="917.60,323.00 917.60,350.65" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1162.00,323.00 1162.00,339.70 994.20,339.70 994.20,350.65" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1023.40,323.00 1023.40,334.20 1187.80,334.20 1187.80,350.45" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1249.10,323.00 1249.10,350.45" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1183.50,338.00 1192.30,346.80" fill="none" stroke="#000000" stroke-width="1.47" />
+    <polyline points="1244.70,336.70 1253.50,345.50" fill="none" stroke="#000000" stroke-width="1.47" />
+    <rect x="876.98" y="357.91" width="166.7" height="35.8" rx="5.966666666666666" fill="#A9D18E" stroke="#000000" stroke-width="1.47" />
+    <path d="M1138.4,357.8 L1305,357.8 L1271.9,393.6 L1171.8,393.6 Z" fill="#A9D18E" stroke="#000000" stroke-width="1.47" />
+    <polyline points="1043.70,375.90 1147.45,375.90" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="960.30,394.00 960.30,411.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1222.10,393.60 1222.10,410.95" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1217.70,398.40 1226.50,407.20" fill="none" stroke="#000000" stroke-width="1.47" />
+    <g id="labels-c">
+      <text x="0.000 10.948 18.254 23.317 34.389 41.695 46.757 53.898 63.653 68.304 78.347 89.398 98.001 109.073 120.124 130.476 137.781 142.432 148.853 164.185 172.396 182.645 193.079" y="0" transform="translate(860.49 311.91) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Priority Encoder (ws=1)</text>
+      <text x="0.000 10.950 18.257 23.320 34.394 41.701 46.764 53.906 63.663 68.314 78.359 89.412 98.015 109.089 120.142 130.495 137.802 142.454 148.876 164.210 172.422 182.673 193.108" y="0" transform="translate(1123.0 311.91) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Priority Encoder (ws=2)</text>
+      <text x="0.000 10.989 18.322 23.403 34.516 41.848 46.930 54.097 63.888 68.556 78.636 89.728 98.363 109.475 120.567 130.957" y="0" transform="translate(891.12 382.78) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Priority Encoder</text>
+      <text x="0.000" y="0" transform="translate(1182.91 378.47) rotate(0)" font-family="Lato" font-size="16.0888" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">1</text>
+      <text x="0.000" y="0" transform="translate(1244.74 378.07) rotate(0)" font-family="Lato" font-size="16.0888" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">0</text>
+      <text x="0.000" y="0" transform="translate(1308.21 260.89) rotate(0)" font-family="Lato" font-size="16.052400000000002" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">0</text>
+      <text x="0.000 11.912 21.869 26.828 31.786" y="0" transform="translate(845.99 348.23) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Valid</text>
+      <text x="0.000 13.075 18.125 29.168 40.191 50.331 55.380 60.019 77.959 88.099 95.222 103.802 114.825 119.463 130.384 137.670 147.995 156.575 161.625 169.815 174.864 185.907" y="0" transform="translate(1123.35 438.53) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Global Match Precision</text>
+      <text x="0.000 10.983 18.311 28.695 37.324 42.403 50.639 55.718 66.824" y="0" transform="translate(1264.6 347.49) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Precision</text>
+      <text x="0.000 12.977 17.988 28.948 39.888 49.952 54.963 59.567 77.372 87.436 94.505 103.020 113.960 118.564 130.604 140.667 145.679 150.690" y="0" transform="translate(879.37 437.58) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Global Match Valid</text>
+      <text x="0.000 7.324 17.136 24.459 29.764 44.717 50.491 63.120 75.725 87.321 93.096 98.401 110.818 123.424 135.231 145.043" y="0" transform="translate(823.09 40.02) rotate(0)" font-family="Lato" font-size="21.3577" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">(c) Global Check</text>
+      <text x="0" y="0" transform="translate(851.77 95.37) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(863.42 99.61) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">3</text>
+      <text x="0" y="0" transform="translate(863.42 88.31) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="0" y="0" transform="translate(948.28 95.42) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(959.93 99.66) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="0" y="0" transform="translate(959.93 88.36) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="0" y="0" transform="translate(1044.79 95.42) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1056.44 99.66) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(1056.44 88.36) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="0" y="0" transform="translate(1136.16 94.9) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1147.8100000000002 99.14) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="18.11" lengthAdjust="spacingAndGlyphs">3,2</text>
+      <text x="0" y="0" transform="translate(1147.8100000000002 87.84) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="0" y="0" transform="translate(1232.67 94.62) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1244.3200000000002 98.86) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="18.11" lengthAdjust="spacingAndGlyphs">2,2</text>
+      <text x="0" y="0" transform="translate(1244.3200000000002 87.56) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="0" y="0" transform="translate(851.77 149.77) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(863.42 154.01000000000002) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">3</text>
+      <text x="0" y="0" transform="translate(863.42 142.71) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(948.28 149.84) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(959.93 154.08) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="0" y="0" transform="translate(959.93 142.78) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(1044.79 149.84) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1056.44 154.08) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(1056.44 142.78) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(1136.16 149.31) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1147.8100000000002 153.55) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="18.11" lengthAdjust="spacingAndGlyphs">3,2</text>
+      <text x="0" y="0" transform="translate(1147.8100000000002 142.25) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(1232.67 149.0) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1244.3200000000002 153.24) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="18.11" lengthAdjust="spacingAndGlyphs">2,2</text>
+      <text x="0" y="0" transform="translate(1244.3200000000002 141.94) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(851.77 255.22) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(863.42 258.75) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">3</text>
+      <text x="0" y="0" transform="translate(948.28 255.22) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(959.93 258.75) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="0" y="0" transform="translate(1044.79 255.22) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1056.44 258.75) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(1136.16 254.92) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1147.8100000000002 258.45) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="18.11" lengthAdjust="spacingAndGlyphs">3,2</text>
+      <text x="0" y="0" transform="translate(1232.67 254.64) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1244.3200000000002 258.16999999999996) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="18.11" lengthAdjust="spacingAndGlyphs">2,2</text>
+    </g>
+  </g>
+  <g id="panel-d-page-precision">
+    <path d="M527.3,547.4 L712.1,547.4 L675.3,571 L564.3,571 Z" fill="#A9D18E" stroke="#000000" stroke-width="1.47" />
+    <polyline points="559.80,532.60 559.80,540.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="620.10,532.60 620.10,540.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="674.90,532.60 674.90,540.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="725.70,563.20 699.95,563.20" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="619.60,571.00 619.60,578.40 543.30,578.40 543.30,585.45" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <rect x="512.0999999999999" y="592.8" width="62.5" height="33.4" rx="5.566666666666666" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <rect x="549.0" y="638.9" width="62.5" height="33.4" rx="5.566666666666666" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <polyline points="543.30,626.20 543.30,688.75" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="582.10,672.20 582.10,680.10 558.90,680.10 558.90,688.85" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <path d="M536.8,697 h29.2 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    <polyline points="551.40,726.20 551.40,737.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="619.60,571.00 619.60,578.40 619.55,578.40 619.55,585.45" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <rect x="588.3499999999999" y="592.8" width="62.5" height="33.4" rx="5.566666666666666" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <rect x="625.25" y="638.9" width="62.5" height="33.4" rx="5.566666666666666" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <polyline points="619.55,626.20 619.55,688.75" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="658.35,672.20 658.35,680.10 635.15,680.10 635.15,688.85" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <path d="M613.05,697 h29.2 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    <polyline points="627.65,726.20 627.65,737.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="619.60,571.00 619.60,578.40 695.80,578.40 695.80,585.45" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <rect x="664.5999999999999" y="592.8" width="62.5" height="33.4" rx="5.566666666666666" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <rect x="701.5" y="638.9" width="62.5" height="33.4" rx="5.566666666666666" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <polyline points="695.80,626.20 695.80,688.75" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="734.60,672.20 734.60,680.10 711.40,680.10 711.40,688.85" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <path d="M689.3,697 h29.2 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    <polyline points="703.90,726.20 703.90,737.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <rect x="512.1" y="744.4" width="252" height="35.9" rx="5.983333333333333" fill="#A9D18E" stroke="#000000" stroke-width="1.47" />
+    <g id="labels-d">
+      <text x="0.000 10.977 18.302 23.378 34.478 41.803 46.879 54.039 63.819 68.482 78.551 89.631 98.256 109.357 120.437 130.815" y="0" transform="translate(568.92 769.17) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Priority Encoder</text>
+      <text x="0.000 13.243 18.357 29.542 40.706 50.976" y="0" transform="translate(747.72 545.3) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Global</text>
+      <text x="0.000 17.899 28.016 35.122 43.683" y="0" transform="translate(748.25 570.01) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Match</text>
+      <text x="0.000 10.983 18.311 28.695 37.324 42.403 50.639 55.718 66.824" y="0" transform="translate(736.6 594.71) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Precision</text>
+      <text x="0.000 7.290 19.836 27.126 32.406 44.836 56.378 67.453 79.205 84.485 96.915 105.209 116.961 126.728 132.475 141.798 147.545 160.115 172.662 177.942 191.096 202.848 210.956 219.250 224.998 236.750 247.801 253.549 266.095" y="0" transform="translate(499.78 502.22) rotate(0)" font-family="Lato" font-size="21.385" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">(d) Page Precision Retrieving</text>
+      <text x="0.000 7.703 16.681 25.659 34.637" y="0" transform="translate(538.92 531.04) rotate(0)" font-family="Lato" font-size="16.052400000000002" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">“110”</text>
+      <text x="0.000 7.703 16.681 25.659 34.637" y="0" transform="translate(596.37 531.04) rotate(0)" font-family="Lato" font-size="16.052400000000002" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">“011”</text>
+      <text x="0.000 7.703 16.681 25.659 34.637" y="0" transform="translate(654.09 531.34) rotate(0)" font-family="Lato" font-size="16.052400000000002" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">“001”</text>
+      <text x="0.000" y="0" transform="translate(615.28 563.58) rotate(0)" font-family="Lato" font-size="14.769300000000001" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">1</text>
+      <text x="0.000" y="0" transform="translate(670.97 563.58) rotate(0)" font-family="Lato" font-size="14.769300000000001" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">0</text>
+      <text x="0.000" y="0" transform="translate(559.21 564.11) rotate(0)" font-family="Lato" font-size="14.769300000000001" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">2</text>
+      <text x="0" y="0" transform="translate(568.21 662.46) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(579.86 666.7) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">3</text>
+      <text x="0" y="0" transform="translate(579.86 655.23) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="4.77" lengthAdjust="spacingAndGlyphs" font-style="italic">l</text>
+      <text x="0" y="0" transform="translate(644.46 662.32) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(656.11 666.5600000000001) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="0" y="0" transform="translate(656.11 655.09) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="4.77" lengthAdjust="spacingAndGlyphs" font-style="italic">l</text>
+      <text x="0" y="0" transform="translate(720.73 662.32) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(732.38 666.5600000000001) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(732.38 655.09) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="4.77" lengthAdjust="spacingAndGlyphs" font-style="italic">l</text>
+      <text x="0" y="0" transform="translate(513.62 616.33) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="46.64" lengthAdjust="spacingAndGlyphs" font-style="italic">Mask</text>
+      <text x="0" y="0" transform="translate(560.31 620.57) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">3</text>
+      <text x="0" y="0" transform="translate(560.31 609.1) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="4.77" lengthAdjust="spacingAndGlyphs" font-style="italic">l</text>
+      <text x="0" y="0" transform="translate(589.87 616.2) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="46.64" lengthAdjust="spacingAndGlyphs" font-style="italic">Mask</text>
+      <text x="0" y="0" transform="translate(636.56 620.44) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="0" y="0" transform="translate(636.56 608.97) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="4.77" lengthAdjust="spacingAndGlyphs" font-style="italic">l</text>
+      <text x="0" y="0" transform="translate(666.13 616.2) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="46.64" lengthAdjust="spacingAndGlyphs" font-style="italic">Mask</text>
+      <text x="0" y="0" transform="translate(712.8199999999999 620.44) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(712.8199999999999 608.97) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="4.77" lengthAdjust="spacingAndGlyphs" font-style="italic">l</text>
+    </g>
+  </g>
+  <g id="panel-e-exception-logic">
+    <rect x="1389.3500000000001" y="60" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <rect x="1389.3500000000001" y="192.9" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <rect x="1389.3500000000001" y="247.4" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <rect x="1389.3500000000001" y="346.5" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <polyline points="1431.90,100.60 1431.90,111.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1437.50,233.60 1437.50,247.40" fill="none" stroke="#000000" stroke-width="1.47" />
+    <polyline points="1424.70,288.00 1424.70,299.45" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1437.50,288.00 1437.50,299.45" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <path d="M1416.7000000000003,300.0 q14.6,12 29.2,0 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    <polyline points="1431.30,329.00 1431.30,339.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1431.30,387.10 1431.30,397.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <rect x="1485.95" y="60" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <rect x="1485.95" y="192.9" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <rect x="1485.95" y="247.4" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <rect x="1485.95" y="346.5" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <polyline points="1528.50,100.60 1528.50,111.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1534.10,233.60 1534.10,247.40" fill="none" stroke="#000000" stroke-width="1.47" />
+    <polyline points="1521.30,288.00 1521.30,299.45" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1534.10,288.00 1534.10,299.45" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <path d="M1513.3000000000002,299.50251 q14.6,12 29.2,0 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    <polyline points="1527.90,329.00 1527.90,339.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1527.90,387.10 1527.90,397.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <rect x="1582.45" y="60" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <rect x="1582.45" y="192.9" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <rect x="1582.45" y="247.4" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <rect x="1582.45" y="346.5" width="85.1" height="40.65" rx="6.7749999999999995" fill="#FFD966" stroke="none" stroke-width="1.47" />
+    <polyline points="1625.00,100.60 1625.00,111.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1630.60,233.60 1630.60,247.40" fill="none" stroke="#000000" stroke-width="1.47" />
+    <polyline points="1617.80,288.00 1617.80,299.45" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1630.60,288.00 1630.60,299.45" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <path d="M1609.8000000000002,299.005535 q14.6,12 29.2,0 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#9DC3E6" stroke="#000000" stroke-width="1.47" />
+    <polyline points="1624.40,329.00 1624.40,339.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1624.40,387.10 1624.40,397.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <rect x="1389.75" y="118.13" width="278.1" height="35.9" rx="5.983333333333333" fill="#A9D18E" stroke="#000000" stroke-width="1.47" />
+    <polyline points="1667.75,135.93 1706.40,135.93" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1681.20,131.43 1690.00,140.23" fill="none" stroke="#000000" stroke-width="1.47" />
+    <rect x="1389.13" y="404.29" width="278.1" height="35.9" rx="5.983333333333333" fill="#A9D18E" stroke="#000000" stroke-width="1.47" />
+    <polyline points="1667.13,422.09 1705.78,422.09" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1681.20,417.59 1690.00,426.39" fill="none" stroke="#000000" stroke-width="1.47" />
+    <g id="labels-e">
+      <text x="0.000 10.850 20.925 30.592" y="0" transform="translate(1704.23 71.75) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Page</text>
+      <text x="0.000 10.049 19.500 28.108 38.465 49.523 56.668 61.734 72.812" y="0" transform="translate(1682.71 96.45) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Exception</text>
+      <text x="0.000 10.983 18.311 28.695 37.324 42.403 50.639 55.718 66.824" y="0" transform="translate(1685.71 121.15) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Precision</text>
+      <text x="0.000 10.977 18.302 23.378 34.478 41.803 46.879 54.039 63.819 68.482 78.551 89.631 98.256 109.357 120.437 130.815" y="0" transform="translate(1459.03 429.18) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Priority Encoder</text>
+      <text x="0.000 13.222 18.328 29.494 40.640 50.894" y="0" transform="translate(1692.76 345.4) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Global</text>
+      <text x="0.000 10.049 19.500 28.108 38.465 49.523 56.668 61.734 72.812" y="0" transform="translate(1678.83 370.1) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Exception</text>
+      <text x="0.000 10.983 18.311 28.695 37.324 42.403 50.639 55.718 66.824" y="0" transform="translate(1681.83 394.81) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Precision</text>
+      <text x="0.000 10.977 18.302 23.378 34.478 41.803 46.879 54.039 63.819 68.482 78.551 89.631 98.256 109.357 120.437 130.815" y="0" transform="translate(1459.66 142.96) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Priority Encoder</text>
+      <text x="0.000 7.296 19.057 26.353 31.638 44.078 55.629 66.713 78.475 88.530 103.425 109.177 121.758 134.314 145.866 151.618 156.903 168.314 179.047 188.821 200.583 213.140 221.254 227.006 239.587 252.144 257.428 267.319 279.900 290.983 296.736" y="0" transform="translate(1384.89 39.82) rotate(0)" font-family="Lato" font-size="21.3577" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">(e) Page/Global Exception Logic</text>
+      <text x="0" y="0" transform="translate(1419.79 219.93) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1431.44 224.17000000000002) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">3</text>
+      <text x="0" y="0" transform="translate(1431.44 212.87) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">0</text>
+      <text x="0" y="0" transform="translate(1516.27 219.78) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1527.92 224.02) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="0" y="0" transform="translate(1527.92 212.72) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">0</text>
+      <text x="0" y="0" transform="translate(1612.78 219.78) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1624.43 224.02) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(1624.43 212.72) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">0</text>
+      <text x="0" y="0" transform="translate(1419.79 274.33) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1431.44 278.57) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">3</text>
+      <text x="0" y="0" transform="translate(1431.44 267.27) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(1516.27 274.37) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1527.92 278.61) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="0" y="0" transform="translate(1527.92 267.31) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(1612.78 274.37) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1624.43 278.61) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(1624.43 267.31) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(1407.79 372.82) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="34.93" lengthAdjust="spacingAndGlyphs" font-style="italic">EXC</text>
+      <text x="0" y="0" transform="translate(1442.77 376.34999999999997) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">3</text>
+      <text x="0" y="0" transform="translate(1504.63 372.47) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="34.93" lengthAdjust="spacingAndGlyphs" font-style="italic">EXC</text>
+      <text x="0" y="0" transform="translate(1539.6100000000001 376.0) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="0" y="0" transform="translate(1601.44 372.82) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="34.93" lengthAdjust="spacingAndGlyphs" font-style="italic">EXC</text>
+      <text x="0" y="0" transform="translate(1636.42 376.34999999999997) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(1420.39 87.25) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1432.0400000000002 91.49) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">3</text>
+      <text x="0" y="0" transform="translate(1432.0400000000002 80.02) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="4.77" lengthAdjust="spacingAndGlyphs" font-style="italic">l</text>
+      <text x="0" y="0" transform="translate(1516.9 87.13) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1528.5500000000002 91.36999999999999) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">2</text>
+      <text x="0" y="0" transform="translate(1528.5500000000002 79.89999999999999) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="4.77" lengthAdjust="spacingAndGlyphs" font-style="italic">l</text>
+      <text x="0" y="0" transform="translate(1612.88 87.13) rotate(0)" font-family="Liberation Serif" font-size="18" font-weight="bold" fill="#000000" text-anchor="start" textLength="11.6" lengthAdjust="spacingAndGlyphs" font-style="italic">E</text>
+      <text x="0" y="0" transform="translate(1624.5300000000002 91.36999999999999) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="7.7" lengthAdjust="spacingAndGlyphs">1</text>
+      <text x="0" y="0" transform="translate(1624.5300000000002 79.89999999999999) rotate(0)" font-family="Liberation Serif" font-size="13.15" font-weight="bold" fill="#000000" text-anchor="start" textLength="4.77" lengthAdjust="spacingAndGlyphs" font-style="italic">l</text>
+    </g>
+  </g>
+  <g id="panel-f-associative-match">
+    <polyline points="764.00,762.30 855.40,762.30 855.40,575.90 978.05,575.90" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="784.10,757.70 792.90,766.50" fill="none" stroke="#000000" stroke-width="1.47" />
+    <polyline points="934.10,628.50 978.05,628.50" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1009.80,682.70 1009.80,662.45" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <path d="M985.3,539.3 L1027.1,565.4 L1027.1,644 L985.3,670.1 Z" fill="#FFD966" stroke="#000000" stroke-width="1.47" />
+    <g id="associative-register-1">
+      <rect x="1065" y="526.3" width="50" height="31.75" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="1065" y="558.05" width="50" height="31.75" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <polyline points="1090.00,589.80 1090.00,618.55" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1085.60,607.20 1094.40,616.00" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="1065.00,542.80 1050.50,542.80 1050.50,670.00 1083.20,670.00 1083.20,683.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1040.30,604.70 1040.30,644.20 1057.65,644.20" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <circle cx="1040.3" cy="604.7" r="2.8" fill="#000000" />
+      <rect x="1065" y="626.1" width="50" height="36.1" rx="6.016666666666667" fill="#FFD966" stroke="#000000" stroke-width="1.47" />
+      <polyline points="1096.60,662.20 1096.60,683.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <path d="M1075.4,690.6 h29.2 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#FFD966" stroke="#000000" stroke-width="1.47" />
+      <polyline points="1090.00,719.80 1090.00,732.75" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    </g>
+    <g id="associative-register-2">
+      <rect x="1154.8" y="526.3" width="50" height="31.75" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="1154.8" y="558.05" width="50" height="31.75" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <polyline points="1179.80,589.80 1179.80,618.55" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1175.40,607.20 1184.20,616.00" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="1154.80,542.80 1140.30,542.80 1140.30,670.00 1173.00,670.00 1173.00,683.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1130.10,604.70 1130.10,644.20 1147.45,644.20" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <circle cx="1130.1" cy="604.7" r="2.8" fill="#000000" />
+      <rect x="1154.8" y="626.1" width="50" height="36.1" rx="6.016666666666667" fill="#FFD966" stroke="#000000" stroke-width="1.47" />
+      <polyline points="1186.40,662.20 1186.40,683.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <path d="M1165.2,690.6 h29.2 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#FFD966" stroke="#000000" stroke-width="1.47" />
+      <polyline points="1179.80,719.80 1179.80,732.75" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    </g>
+    <g id="associative-register-3">
+      <rect x="1245.7" y="526.3" width="50" height="31.75" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="1245.7" y="558.05" width="50" height="31.75" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <polyline points="1270.70,589.80 1270.70,618.55" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1266.30,607.20 1275.10,616.00" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="1245.70,542.80 1231.20,542.80 1231.20,670.00 1263.90,670.00 1263.90,683.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1221.00,604.70 1221.00,644.20 1238.35,644.20" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <circle cx="1221.0" cy="604.7" r="2.8" fill="#000000" />
+      <rect x="1245.7" y="626.1" width="50" height="36.1" rx="6.016666666666667" fill="#FFD966" stroke="#000000" stroke-width="1.47" />
+      <polyline points="1277.30,662.20 1277.30,683.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <path d="M1256.1000000000001,690.6 h29.2 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#FFD966" stroke="#000000" stroke-width="1.47" />
+      <polyline points="1270.70,719.80 1270.70,732.75" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    </g>
+    <g id="associative-register-4">
+      <rect x="1335.5" y="526.3" width="50" height="31.75" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <rect x="1335.5" y="558.05" width="50" height="31.75" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.47" />
+      <polyline points="1360.50,589.80 1360.50,618.55" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1356.10,607.20 1364.90,616.00" fill="none" stroke="#000000" stroke-width="1.47" />
+      <polyline points="1335.50,542.80 1321.00,542.80 1321.00,670.00 1353.70,670.00 1353.70,683.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <polyline points="1310.80,604.70 1310.80,644.20 1328.15,644.20" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <circle cx="1310.8" cy="604.7" r="2.8" fill="#000000" />
+      <rect x="1335.5" y="626.1" width="50" height="36.1" rx="6.016666666666667" fill="#FFD966" stroke="#000000" stroke-width="1.47" />
+      <polyline points="1367.10,662.20 1367.10,683.05" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+      <path d="M1345.9,690.6 h29.2 v14.6 a14.6,14.6 0 0 1 -29.2,0 Z" fill="#FFD966" stroke="#000000" stroke-width="1.47" />
+      <polyline points="1360.50,719.80 1360.50,732.75" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    </g>
+    <polyline points="1027.10,604.80 1424.85,604.80" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1397.50,600.30 1406.30,609.10" fill="none" stroke="#000000" stroke-width="1.47" />
+    <rect x="1075.4" y="740.5" width="299.7" height="37.5" rx="6.25" fill="#FFD966" stroke="#000000" stroke-width="1.47" />
+    <g id="labels-f">
+      <text x="0.000 7.286 14.665 21.951 27.228 39.651 51.187 62.256 74.002 79.280 92.427 104.173 115.241 120.986 130.303 138.406 150.152 158.442 163.720 177.871 187.189 196.506 209.069 218.830 224.575 236.111 244.214 249.958 261.004 272.750 278.027 298.437 309.973 318.076 327.837 340.377 346.121 358.661" y="0" transform="translate(858.09 504.37) rotate(0)" font-family="Lato" font-size="21.3577" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">(f) Page Register Associative Matching</text>
+      <text x="0.000 10.818 20.863 30.502" y="0" transform="translate(885.9 633.24) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Page</text>
+      <text x="0.000 10.049 19.500 28.108 38.465 49.523 56.668 61.734 72.812" y="0" transform="translate(864.37 657.94) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Exception</text>
+      <text x="0.000 10.983 18.311 28.695 37.324 42.403 50.639 55.718 66.824" y="0" transform="translate(867.37 682.64) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Precision</text>
+      <text x="0.000 10.852 20.928 30.597 40.857 45.467 63.295 73.372 80.450 88.976" y="0" transform="translate(867.73 569.09) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Page Match</text>
+      <text x="0.000 10.987 18.318 28.706 37.339 42.419 50.659 55.739 66.850" y="0" transform="translate(878.66 593.79) rotate(0)" font-family="Lato" font-size="18.8188" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Precision</text>
+      <text x="0.000 13.222 18.328 29.494 40.640 50.894" y="0" transform="translate(980.32 708.75) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Global</text>
+      <text x="0.000 17.743 27.772 34.817 43.303 54.205 58.793 70.791 80.820 85.814 90.808" y="0" transform="translate(957.38 733.45) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Match Valid</text>
+      <text x="0.000" y="0" transform="translate(994.33 582.53) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">1</text>
+      <text x="0.000" y="0" transform="translate(994.33 632.54) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">0</text>
+      <text x="0.000" y="0" transform="translate(1084.77 651.06) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">=</text>
+      <text x="0.000" y="0" transform="translate(1174.58 651.06) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">=</text>
+      <text x="0.000" y="0" transform="translate(1265.51 651.06) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">=</text>
+      <text x="0.000" y="0" transform="translate(1355.29 651.06) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">=</text>
+      <text x="0.000 10.981 18.308 23.386 34.491 41.818 46.896 54.058 63.842 68.507 78.579 89.664 98.291 109.396 120.480 130.863" y="0" transform="translate(1155.95 766.02) rotate(0)" font-family="Lato" font-size="18.8188" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Priority Encoder</text>
+      <text x="0.000 10.818 20.863 30.502" y="0" transform="translate(1411.82 542.55) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Page</text>
+      <text x="0.000 12.972 18.037 26.253 37.310 47.481 54.626 63.233" y="0" transform="translate(1395.06 567.26) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Dispatch</text>
+      <text x="0.000 10.983 18.311 28.695 37.324 42.403 50.639 55.718 66.824" y="0" transform="translate(1393.12 591.96) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Precision</text>
+      <text x="0.000 10.818 20.863 30.502" y="0" transform="translate(1398.94 688.22) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Page</text>
+      <text x="0.000 11.526 21.823 31.527 36.563 44.731 51.835 62.132" y="0" transform="translate(1384.47 712.92) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Register</text>
+      <text x="0.000 5.478 16.495 27.513 37.833" y="0" transform="translate(1395.59 737.62) rotate(0)" font-family="Lato" font-size="18.8188" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Index</text>
+    </g>
+  </g>
+  <g id="panel-g-page-address">
+    <polyline points="1375.10,759.20 1465.50,759.20 1465.50,642.20 1549.05,642.20" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1419.10,754.70 1427.90,763.50" fill="none" stroke="#000000" stroke-width="1.47" />
+    <rect x="1533.7" y="538.8" width="50" height="31.9" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+    <rect x="1533.7" y="570.6999999999999" width="50" height="31.9" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+    <polyline points="1558.70,602.60 1558.70,620.35" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1554.30,605.90 1563.10,614.70" fill="none" stroke="#000000" stroke-width="1.47" />
+    <rect x="1592.6" y="538.8" width="50" height="31.9" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+    <rect x="1592.6" y="570.6999999999999" width="50" height="31.9" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+    <polyline points="1617.60,602.60 1617.60,620.35" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1613.20,605.90 1622.00,614.70" fill="none" stroke="#000000" stroke-width="1.47" />
+    <rect x="1651.5" y="538.8" width="50" height="31.9" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+    <rect x="1651.5" y="570.6999999999999" width="50" height="31.9" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+    <polyline points="1676.50,602.60 1676.50,620.35" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1672.10,605.90 1680.90,614.70" fill="none" stroke="#000000" stroke-width="1.47" />
+    <rect x="1709" y="538.8" width="50" height="31.9" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+    <rect x="1709" y="570.6999999999999" width="50" height="31.9" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.47" />
+    <polyline points="1734.00,602.60 1734.00,620.35" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1729.60,605.90 1738.40,614.70" fill="none" stroke="#000000" stroke-width="1.47" />
+    <path d="M1533.7,627.7 L1758.9,627.7 L1713.8,656.9 L1578.8,656.9 Z" fill="#FFD966" stroke="#000000" stroke-width="1.47" />
+    <polyline points="1646.50,656.90 1646.50,678.80" fill="none" stroke="#000000" stroke-width="1.47" />
+    <polyline points="1646.50,678.80 1592.90,678.80 1592.90,696.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1646.50,678.80 1700.90,678.80 1700.90,696.15" fill="none" stroke="#000000" stroke-width="1.47" marker-end="url(#arrow)" />
+    <polyline points="1642.20,663.20 1651.00,672.00" fill="none" stroke="#000000" stroke-width="1.47" />
+    <polyline points="1612.90,675.10 1621.70,683.90" fill="none" stroke="#000000" stroke-width="1.47" />
+    <polyline points="1671.90,675.10 1680.70,683.90" fill="none" stroke="#000000" stroke-width="1.47" />
+    <g id="labels-g">
+      <text x="0.000 7.294 18.376 25.670 30.954 43.391 54.940 66.022 77.781 83.065 97.232 109.787 122.341 130.641 142.400 151.728 161.057 166.340 179.502 191.262 199.374 207.674 213.425 225.185 236.243 241.994 254.548" y="0" transform="translate(1501.66 505.22) rotate(0)" font-family="Lato" font-size="21.3577" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">(g) Page Address Retrieving</text>
+      <text x="0.000 18.436 28.671 33.677 43.322 54.249" y="0" transform="translate(1562.0 730.6) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Weight</text>
+      <text x="0.000 12.514 23.603 34.693 42.024 52.411 60.650" y="0" transform="translate(1558.12 755.3) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Address</text>
+      <text x="0.000 12.463 21.060 28.197 33.257 42.985 53.145 60.281 65.341 76.406" y="0" transform="translate(1657.1 729.54) rotate(0)" font-family="Lato" font-size="18.8188" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Activation</text>
+      <text x="0.000 12.514 23.603 34.693 42.024 52.411 60.650" y="0" transform="translate(1666.45 754.27) rotate(0)" font-family="Lato" font-size="18.782400000000003" font-weight="800" fill="#000000" text-anchor="start" xml:space="preserve">Address</text>
+    </g>
+  </g>
+</svg>

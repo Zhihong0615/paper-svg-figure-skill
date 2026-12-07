@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="997" height="513" viewBox="0 0 997 513">
+  <title>Six-block mosaic floorplan and corresponding twin binary trees</title>
+  <rect id="paper" width="997" height="513" fill="#FFFFFF" />
+  <g id="mosaic-floorplan">
+    <g id="block-A">
+      <rect x="21.58" y="21.75" width="91.92" height="245.39999999999998" fill="none" stroke="#000000" stroke-width="2.65" />
+      <text x="67.82" y="152.93" font-family="DejaVu Sans" font-size="30.7" font-weight="bold" font-style="normal" text-anchor="middle">A</text>
+    </g>
+    <g id="block-B">
+      <rect x="113.5" y="21.75" width="92.1" height="122.78999999999999" fill="none" stroke="#000000" stroke-width="2.65" />
+      <text x="159.67000000000002" y="91.985" font-family="DejaVu Sans" font-size="30.7" font-weight="bold" font-style="normal" text-anchor="middle">B</text>
+    </g>
+    <g id="block-C">
+      <rect x="205.6" y="21.75" width="184.1" height="122.78999999999999" fill="none" stroke="#000000" stroke-width="2.65" />
+      <text x="297.76" y="92.005" font-family="DejaVu Sans" font-size="30.7" font-weight="bold" font-style="normal" text-anchor="middle">C</text>
+    </g>
+    <g id="block-D">
+      <rect x="113.5" y="144.54" width="184.10000000000002" height="122.60999999999999" fill="none" stroke="#000000" stroke-width="2.65" />
+      <text x="205.63000000000002" y="213.94499999999996" font-family="DejaVu Sans" font-size="30.7" font-weight="bold" font-style="normal" text-anchor="middle">D</text>
+    </g>
+    <g id="block-E">
+      <rect x="21.58" y="267.15" width="276.02000000000004" height="122.65000000000003" fill="none" stroke="#000000" stroke-width="2.65" />
+      <text x="159.34" y="336.915" font-family="DejaVu Sans" font-size="30.7" font-weight="bold" font-style="normal" text-anchor="middle">E</text>
+    </g>
+    <g id="block-F">
+      <rect x="297.6" y="144.54" width="92.09999999999997" height="245.26000000000002" fill="none" stroke="#000000" stroke-width="2.65" />
+      <text x="343.51" y="275.98" font-family="DejaVu Sans" font-size="30.7" font-weight="bold" font-style="normal" text-anchor="middle">F</text>
+    </g>
+    <g id="route-solid" stroke="#000000">
+      <line x1="106.05" y1="29.04" x2="198.15" y2="29.04" stroke-width="4.25" />
+      <line x1="198.15" y1="29.04" x2="382.25" y2="29.04" stroke-width="4.25" />
+      <line x1="382.25" y1="29.04" x2="382.25" y2="151.82999999999998" stroke-width="4.25" />
+      <line x1="290.15000000000003" y1="151.82999999999998" x2="382.25" y2="151.82999999999998" stroke-width="4.25" />
+      <line x1="290.15000000000003" y1="151.82999999999998" x2="290.15000000000003" y2="274.44" stroke-width="4.25" />
+      <circle cx="106.05" cy="29.04" r="5.9" fill="#000000" stroke-width="0" />
+      <circle cx="198.15" cy="29.04" r="5.9" fill="#000000" stroke-width="0" />
+      <circle cx="382.25" cy="29.04" r="5.9" fill="#000000" stroke-width="0" />
+      <circle cx="382.25" cy="151.82999999999998" r="5.9" fill="#000000" stroke-width="0" />
+      <circle cx="290.15000000000003" cy="151.82999999999998" r="5.9" fill="#000000" stroke-width="0" />
+      <circle cx="290.15000000000003" cy="274.44" r="5.9" fill="#000000" stroke-width="0" />
+    </g>
+    <g id="route-dashed" stroke="#000000">
+      <line x1="120.84" y1="137.26" x2="212.94" y2="137.26" stroke-width="3.45" stroke-dasharray="12.5 5.55" />
+      <line x1="120.84" y1="137.26" x2="120.84" y2="259.87" stroke-width="3.45" stroke-dasharray="12.5 5.55" stroke-dashoffset="-1.8" />
+      <line x1="28.919999999999998" y1="259.87" x2="120.84" y2="259.87" stroke-width="3.45" stroke-dasharray="12.5 5.55" />
+      <line x1="28.919999999999998" y1="259.87" x2="28.919999999999998" y2="382.52000000000004" stroke-width="3.45" stroke-dasharray="12.5 5.55" stroke-dashoffset="-1.8" />
+      <line x1="28.919999999999998" y1="382.52000000000004" x2="304.94" y2="382.52000000000004" stroke-width="3.45" stroke-dasharray="12.5 5.55" />
+      <circle cx="212.94" cy="137.26" r="5.15" fill="#FFFFFF" stroke-width="2.55" />
+      <circle cx="120.84" cy="137.26" r="5.15" fill="#FFFFFF" stroke-width="2.55" />
+      <circle cx="120.84" cy="259.87" r="5.15" fill="#FFFFFF" stroke-width="2.55" />
+      <circle cx="28.919999999999998" cy="259.87" r="5.15" fill="#FFFFFF" stroke-width="2.55" />
+      <circle cx="28.919999999999998" cy="382.52000000000004" r="5.15" fill="#FFFFFF" stroke-width="2.55" />
+      <circle cx="304.94" cy="382.52000000000004" r="5.15" fill="#FFFFFF" stroke-width="2.55" />
+    </g>
+  </g>
+  <g id="tree-plus">
+    <g id="plus-branches" stroke="#000000" stroke-width="2.0">
+      <line x1="597.1" y1="45.25" x2="537.65" y2="129.65" />
+      <line x1="597.1" y1="45.25" x2="656.5" y2="129.65" />
+      <line x1="537.65" y1="129.65" x2="505.05" y2="214.2" />
+      <line x1="656.5" y1="129.65" x2="623.85" y2="214.2" />
+      <line x1="623.85" y1="214.2" x2="641.8" y2="298.75" />
+    </g>
+    <g id="plus-node-C">
+      <circle cx="597.1" cy="45.25" r="22.03" fill="#FFFFFF" stroke="#000000" stroke-width="2.55" />
+      <text x="597.1" y="52.8" font-family="DejaVu Sans" font-size="27.2" font-weight="bold" font-style="normal" text-anchor="middle">C</text>
+    </g>
+    <g id="plus-node-B">
+      <circle cx="537.65" cy="129.65" r="22.03" fill="#FFFFFF" stroke="#000000" stroke-width="2.55" />
+      <text x="537.65" y="137.20000000000002" font-family="DejaVu Sans" font-size="27.2" font-weight="bold" font-style="normal" text-anchor="middle">B</text>
+    </g>
+    <g id="plus-node-F">
+      <circle cx="656.5" cy="129.65" r="22.03" fill="#FFFFFF" stroke="#000000" stroke-width="2.55" />
+      <text x="656.5" y="137.20000000000002" font-family="DejaVu Sans" font-size="27.2" font-weight="bold" font-style="normal" text-anchor="middle">F</text>
+    </g>
+    <g id="plus-node-A">
+      <circle cx="505.05" cy="214.2" r="22.03" fill="#FFFFFF" stroke="#000000" stroke-width="2.55" />
+      <text x="505.05" y="221.75" font-family="DejaVu Sans" font-size="27.2" font-weight="bold" font-style="normal" text-anchor="middle">A</text>
+    </g>
+    <g id="plus-node-D">
+      <circle cx="623.85" cy="214.2" r="22.03" fill="#FFFFFF" stroke="#000000" stroke-width="2.55" />
+      <text x="623.85" y="221.75" font-family="DejaVu Sans" font-size="27.2" font-weight="bold" font-style="normal" text-anchor="middle">D</text>
+    </g>
+    <g id="plus-node-E">
+      <circle cx="641.8" cy="298.75" r="22.03" fill="#FFFFFF" stroke="#000000" stroke-width="2.55" />
+      <text x="641.8" y="306.3" font-family="DejaVu Sans" font-size="27.2" font-weight="bold" font-style="normal" text-anchor="middle">E</text>
+    </g>
+    <text x="582.4000000000001" y="453" font-family="DejaVu Sans" font-size="30.5" font-weight="normal" font-style="normal" text-anchor="middle" transform="translate(0 453) skewX(-12) translate(0 -453)">τ</text>
+    <text x="606.2" y="441" font-family="DejaVu Sans" font-size="21" font-weight="normal" font-style="normal" text-anchor="middle">+</text>
+  </g>
+  <g id="tree-minus">
+    <g id="minus-branches" stroke="#000000" stroke-width="2.0">
+      <line x1="894.1" y1="45.25" x2="834.65" y2="129.65" />
+      <line x1="894.1" y1="45.25" x2="953.45" y2="129.65" />
+      <line x1="834.65" y1="129.65" x2="867.35" y2="214.2" />
+      <line x1="867.35" y1="214.2" x2="849.4" y2="298.75" />
+      <line x1="849.4" y1="298.75" x2="859.3" y2="383.3" />
+    </g>
+    <g id="minus-node-E">
+      <circle cx="894.1" cy="45.25" r="22.03" fill="#FFFFFF" stroke="#000000" stroke-width="2.55" />
+      <text x="894.1" y="52.8" font-family="DejaVu Sans" font-size="27.2" font-weight="bold" font-style="normal" text-anchor="middle">E</text>
+    </g>
+    <g id="minus-node-A">
+      <circle cx="834.65" cy="129.65" r="22.03" fill="#FFFFFF" stroke="#000000" stroke-width="2.55" />
+      <text x="834.65" y="137.20000000000002" font-family="DejaVu Sans" font-size="27.2" font-weight="bold" font-style="normal" text-anchor="middle">A</text>
+    </g>
+    <g id="minus-node-F">
+      <circle cx="953.45" cy="129.65" r="22.03" fill="#FFFFFF" stroke="#000000" stroke-width="2.55" />
+      <text x="953.45" y="137.20000000000002" font-family="DejaVu Sans" font-size="27.2" font-weight="bold" font-style="normal" text-anchor="middle">F</text>
+    </g>
+    <g id="minus-node-D">
+      <circle cx="867.35" cy="214.2" r="22.03" fill="#FFFFFF" stroke="#000000" stroke-width="2.55" />
+      <text x="867.35" y="221.75" font-family="DejaVu Sans" font-size="27.2" font-weight="bold" font-style="normal" text-anchor="middle">D</text>
+    </g>
+    <g id="minus-node-B">
+      <circle cx="849.4" cy="298.75" r="22.03" fill="#FFFFFF" stroke="#000000" stroke-width="2.55" />
+      <text x="849.4" y="306.3" font-family="DejaVu Sans" font-size="27.2" font-weight="bold" font-style="normal" text-anchor="middle">B</text>
+    </g>
+    <g id="minus-node-C">
+      <circle cx="859.3" cy="383.3" r="22.03" fill="#FFFFFF" stroke="#000000" stroke-width="2.55" />
+      <text x="859.3" y="390.85" font-family="DejaVu Sans" font-size="27.2" font-weight="bold" font-style="normal" text-anchor="middle">C</text>
+    </g>
+    <text x="879.3000000000001" y="452" font-family="DejaVu Sans" font-size="30.5" font-weight="normal" font-style="normal" text-anchor="middle" transform="translate(0 452) skewX(-12) translate(0 -452)">τ</text>
+    <text x="903.1" y="440" font-family="DejaVu Sans" font-size="21" font-weight="normal" font-style="normal" text-anchor="middle">−</text>
+  </g>
+  <g id="panel-labels">
+    <text x="205.8" y="489" font-family="DejaVu Sans" font-size="24" font-weight="bold" font-style="normal" text-anchor="middle">(a)</text>
+    <text x="745.7" y="489" font-family="DejaVu Sans" font-size="24" font-weight="bold" font-style="normal" text-anchor="middle">(b)</text>
+  </g>
+</svg>

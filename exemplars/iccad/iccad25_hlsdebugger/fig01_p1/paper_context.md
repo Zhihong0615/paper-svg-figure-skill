@@ -1,0 +1,11 @@
+# Paper Context — Figure 1
+- **Paper**: HLSDebugger: Identification and Correction of Logic Bugs in HLS Code with LLM Solutions
+- **Venue**: iccad 2025
+- **PDF**: `pdf/iccad/iccad25_hlsdebugger.pdf`
+
+## Caption
+> Fig. 1: Comparison between traditional LLM solutions on debugging tasks and our customized debugging structure on HLS code. Our solution in (b) is faster, more accurate, and offers improved perfor- mance robustness.
+
+## Citing Paragraphs in Paper
+- **[p.2]** Encoder-Decoder Debugging Structure. To better adapt the LLM structure for this multi-tasking debugging application, we propose to utilize the encoder-decoder LLM structure with a customized loss function. As Figure 1(b) summarizes, the LLM encoder performs bug identification, both pinpointing bug location within the original code context and predicting the bug type. The decoder then incorporates the intermediate representation from the encoder to generate the bug correction. Experiments demonstrate that integrating bug location identification and correction in a unified encoder-decoder structure boosts the model performance in both tasks.
+- **[p.4]** In this section, we introduce the encoder-decoder structure of HLSDebugger, illustrated in Figure 1(b). Our preliminary studies indicate that large language models (LLMs) frequently misidentify buggy code locations, leading to incorrect corrections. We define this issue as error accumulation, which presents a significant bottleneck in the traditional single decoder-only LLM approach during the localization-then-correction process. Additionally, even when they identify the correct snippets, they frequently fail to produce ap- propriate corrections. This might be because the LLMs still fail to fully understand the context and bug reason. To address this, we propose an encoder-decoder architecture. This approach allows us to train the encoder explicitly to identify bug locations more accurately. Additionally, the encoder provides a soft representation of the bug location, rather than a potentially misleading explicit string. This soft representation, integrated with the decoder through cross-attention, includes more contextual information beneficial for accurate bug correction, thereby enhancing the overall performance of the system.

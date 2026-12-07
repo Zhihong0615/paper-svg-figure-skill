@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="Liberation Serif" xmlns="http://www.w3.org/2000/svg" width="973" height="616" viewBox="0 0 973 616">
+  <rect x="0" y="0" width="973" height="616" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.1" />
+  <line x1="284.7" x2="286.75" y1="576" y2="35" stroke="#3A3838" stroke-width="1" stroke-dasharray="4.167 3.125" />
+  <line x1="709.1" x2="711.1" y1="576" y2="35" stroke="#3A3838" stroke-width="1" stroke-dasharray="4.167 3.125" />
+  <g id="top-level-operations">
+    <g id="fused-attention">
+      <text x="135.3" y="50" font-size="25" font-weight="bold" text-anchor="middle" fill="#000000">Fused Attention</text>
+      <line x1="56.5" y1="112.7" x2="99.4" y2="130.8" stroke="#000000" stroke-width="1.05" />
+      <line x1="139" y1="112.7" x2="99.4" y2="130.8" stroke="#000000" stroke-width="1.05" />
+      <line x1="99.4" y1="163.7" x2="99.4" y2="181.9" stroke="#000000" stroke-width="1.05" />
+      <line x1="99.4" y1="220.2" x2="168" y2="238.3" stroke="#000000" stroke-width="1.05" />
+      <line x1="220" y1="112.7" x2="168" y2="238.3" stroke="#000000" stroke-width="1.05" />
+      <rect x="21.1" y="79" width="70.8" height="33.6" rx="5" fill="#FBE6D4" stroke="#000000" stroke-width="1.1" />
+      <text x="56.5" y="103.9" font-size="25" font-weight="normal" text-anchor="middle" fill="#000000">MM</text>
+      <rect x="104.9" y="79" width="68.0" height="33.6" rx="5" fill="#FBE6D4" stroke="#000000" stroke-width="1.1" />
+      <text x="138.9" y="103.9" font-size="25" font-weight="normal" text-anchor="middle" fill="#000000">MM</text>
+      <rect x="186" y="79" width="68.2" height="33.6" rx="5" fill="#FBE6D4" stroke="#000000" stroke-width="1.1" />
+      <text x="220.1" y="103.9" font-size="25" font-weight="normal" text-anchor="middle" fill="#000000">MM</text>
+      <rect x="63.3" y="131" width="72.2" height="32.6" rx="5" fill="#FBE6D4" stroke="#000000" stroke-width="1.1" />
+      <text x="99.4" y="156" font-size="25" font-weight="normal" text-anchor="middle" fill="#000000">MM</text>
+      <rect x="45.8" y="181.9" width="107.2" height="38.2" rx="5" fill="#FBE6D4" stroke="#000000" stroke-width="1.1" />
+      <text x="99.4" y="210" font-size="25" font-weight="normal" text-anchor="middle" fill="#000000">Softmax</text>
+      <rect x="127.6" y="238.4" width="80.9" height="31.0" rx="5" fill="#FBE6D4" stroke="#000000" stroke-width="1.1" />
+      <text x="168.05" y="262" font-size="25" font-weight="normal" text-anchor="middle" fill="#000000">MM</text>
+    </g>
+    <g id="fused-softmax">
+      <text x="135.5" y="314.05" font-size="25" font-weight="bold" text-anchor="middle" fill="#000000">Fused Softmax</text>
+      <line x1="150.4" y1="366.5" x2="145.2" y2="382.8" stroke="#000000" stroke-width="1.05" />
+      <line x1="145.2" y1="417.5" x2="71.2" y2="434" stroke="#000000" stroke-width="1.05" />
+      <line x1="145.2" y1="417.5" x2="185.8" y2="486.7" stroke="#000000" stroke-width="1.05" />
+      <line x1="71.2" y1="470.4" x2="185.8" y2="486.7" stroke="#000000" stroke-width="1.05" />
+      <rect x="115.2" y="331.8" width="70.4" height="34.7" rx="5" fill="#FFF1C9" stroke="#000000" stroke-width="1.1" />
+      <text x="150.4" y="358" font-size="25" font-weight="normal" text-anchor="middle" fill="#000000">Max</text>
+      <rect x="104.9" y="382.8" width="80.7" height="34.7" rx="5" fill="#FFF1C9" stroke="#000000" stroke-width="1.1" />
+      <text x="145.25" y="409" font-size="25" font-weight="normal" text-anchor="middle" fill="#000000">Exp</text>
+      <rect x="27.3" y="433.8" width="87.8" height="36.4" rx="5" fill="#FFF1C9" stroke="#000000" stroke-width="1.1" />
+      <text x="71.2" y="461" font-size="25" font-weight="normal" text-anchor="middle" fill="#000000">MAdd</text>
+      <rect x="135.6" y="486.8" width="100.3" height="33.2" rx="5" fill="#FFF1C9" stroke="#000000" stroke-width="1.1" />
+      <text x="185.75" y="512" font-size="25" font-weight="normal" text-anchor="middle" fill="#000000">Div</text>
+    </g>
+  </g>
+  <g id="dataflow-and-sparsity">
+    <g id="compute-centric-algorithm">
+      <text x="320.5" y="48" font-size="25" font-weight="bold" text-anchor="start" fill="#000000">Compute-Centric Algorithm</text>
+      <rect x="305.5" y="60.5" width="367.0" height="159.0" rx="0" fill="#F1F1F1" stroke="#3A3838" stroke-width="1" />
+      <text x="313.0" y="88" font-size="25" font-weight="normal" text-anchor="start" fill="#000000"><tspan font-style="normal" fill="#00AF50">for</tspan><tspan font-style="normal" fill="#000000"> i&lt;-[0,D)</tspan></text>
+      <text x="325.7" y="118" font-size="25" font-weight="normal" text-anchor="start" fill="#000000"><tspan font-style="normal" fill="#00AF50">for</tspan><tspan font-style="normal" fill="#000000"> j&lt;-[0,M)</tspan></text>
+      <text x="338.4" y="148" font-size="25" font-weight="normal" text-anchor="start" fill="#000000"><tspan font-style="normal" fill="#00AF50">for</tspan><tspan font-style="normal" fill="#000000"> k&lt;-[0,N)</tspan></text>
+      <text x="350.5" y="178" font-size="25" font-weight="normal" text-anchor="start" fill="#000000"><tspan font-style="normal" fill="#C55F10">if</tspan><tspan font-style="normal" fill="#000000">(</tspan><tspan font-style="italic" fill="#000000">q</tspan><tspan font-style="normal" fill="#000000">(i,j) == 0)</tspan></text>
+      <text x="369.3" y="208" font-size="25" font-weight="normal" text-anchor="start" fill="#000000"><tspan font-style="italic" fill="#006FC0">S</tspan><tspan font-style="normal" fill="#000000">(i,j,k)+=</tspan><tspan font-style="italic" fill="#000000">q</tspan><tspan font-style="normal" fill="#000000">(i,j)*</tspan><tspan font-style="italic" fill="#000000">k</tspan><tspan font-style="normal" fill="#000000">(k,j)</tspan></text>
+    </g>
+    <g id="virtual-and-sparsity-tilings">
+      <path d="M325.8 238 h13.8 v27.4 h6.8 l-13.7 13.8 -13.7 -13.8 h6.8 Z" fill="#FDD960" stroke="#3A3838" />
+      <rect x="389.7" y="234.4" width="81.55" height="29.3" rx="0" fill="#B6C6EA" stroke="none" stroke-width="1.1" />
+      <rect x="504.7" y="234.4" width="77.0" height="29.3" rx="0" fill="#DAC8F4" stroke="none" stroke-width="1.1" />
+      <rect x="597.8" y="234.4" width="50.2" height="29.3" rx="0" fill="#C7E4B3" stroke="none" stroke-width="1.1" />
+      <text x="366.4" y="256" font-size="25" font-weight="normal" text-anchor="start" fill="#000000"><tspan font-style="normal" fill="#000000">θ( </tspan><tspan font-style="italic" fill="#000000">S</tspan><tspan font-style="normal" fill="#000000">(i, j,k) ) = PE(i,j)</tspan></text>
+      <text x="586.8" y="256" font-size="25" font-weight="normal" text-anchor="start" fill="#000000">|</text>
+      <text x="599.7" y="256" font-size="25" font-weight="normal" text-anchor="start" fill="#000000">T(1)</text>
+      <rect x="305.5" y="286" width="41.15" height="41.2" rx="6.6" fill="#F1F1F1" stroke="#3A3838" stroke-width="1.1" />
+      <text x="326.075" y="312.85" font-size="18.9" font-weight="normal" text-anchor="middle" fill="#000000">PE</text>
+      <text x="327.9" y="300" font-size="25" font-weight="bold" text-anchor="start" fill="#E44B5E">O</text>
+      <rect x="355.2" y="286" width="41.15" height="41.2" rx="6.6" fill="#DAC8F4" stroke="#3A3838" stroke-width="1.1" />
+      <text x="375.775" y="312.85" font-size="18.9" font-weight="normal" text-anchor="middle" fill="#000000">PE</text>
+      <path d="M381.4 294.5 c-1.8 -4 1.3 -7 4.5 -7.1 l1.1 7.2 q6.3 -7.8 11.6 -11.7 q2 -1.5 2.5 1.2 q0 1.1 -1.2 2.2 l-12.9 13.2 q-3.4 2.4 -4.8 -1.3 Z" fill="#00AF50" />
+      <rect x="305.4" y="331.5" width="41.15" height="41.2" rx="6.6" fill="#DAC8F4" stroke="#3A3838" stroke-width="1.1" />
+      <text x="325.97499999999997" y="358.35" font-size="18.9" font-weight="normal" text-anchor="middle" fill="#000000">PE</text>
+      <path d="M330.2 340.0 c-1.8 -4 1.3 -7 4.5 -7.1 l1.1 7.2 q6.3 -7.8 11.6 -11.7 q2 -1.5 2.5 1.2 q0 1.1 -1.2 2.2 l-12.9 13.2 q-3.4 2.4 -4.8 -1.3 Z" fill="#00AF50" />
+      <rect x="355.2" y="331.5" width="41.15" height="41.2" rx="6.6" fill="#F1F1F1" stroke="#3A3838" stroke-width="1.1" />
+      <text x="375.775" y="358.35" font-size="18.9" font-weight="normal" text-anchor="middle" fill="#000000">PE</text>
+      <text x="380.0" y="344.9" font-size="25" font-weight="bold" text-anchor="start" fill="#E44B5E">O</text>
+      <text x="430" y="318" font-size="25" font-weight="bold" text-anchor="start" fill="#000000">Virtual and</text>
+      <text x="430.25" y="348" font-size="25" font-weight="bold" text-anchor="start" fill="#000000">Sparsity Tilings</text>
+    </g>
+    <g id="physical-tiling-and-spacetime">
+      <path d="M325.8 392 h13.8 v27.4 h6.8 l-13.7 13.8 -13.7 -13.8 h6.8 Z" fill="#FDD960" stroke="#3A3838" />
+      <rect x="381.7" y="385.25" width="50.65" height="57.85" rx="0" fill="#B6C6EA" stroke="none" stroke-width="1.1" />
+      <rect x="466.8" y="385.25" width="133.2" height="58.55" rx="0" fill="#F8CDAC" stroke="none" stroke-width="1.1" />
+      <text x="354" y="406" font-size="25" font-weight="normal" text-anchor="start" fill="#000000">Φ(</text>
+      <text x="383.5" y="406" font-size="25" font-weight="normal" text-anchor="start" fill="#000000"><tspan font-style="normal" fill="#000000">0,0,1) = (</tspan><tspan font-style="italic" fill="#000000">q</tspan><tspan font-style="normal" fill="#000000">(0,0) == 0) (skip</tspan></text>
+      <text x="662.2" y="406" font-size="25" font-weight="bold" text-anchor="start" fill="#E44B5E">O</text>
+      <text x="681.8" y="406" font-size="25" font-weight="normal" text-anchor="start" fill="#000000">)</text>
+      <text x="354" y="436" font-size="25" font-weight="normal" text-anchor="start" fill="#000000">Φ(</text>
+      <text x="383.5" y="436" font-size="25" font-weight="normal" text-anchor="start" fill="#000000"><tspan font-style="normal" fill="#000000">0,1,1) = (</tspan><tspan font-style="italic" fill="#000000">q</tspan><tspan font-style="normal" fill="#000000">(0,1) == 0) (valid</tspan></text>
+      <path d="M667.2 431.2 c-1.8 -4 1.3 -7 4.5 -7.1 l1.1 7.2 q6.3 -7.8 11.6 -11.7 q2 -1.5 2.5 1.2 q0 1.1 -1.2 2.2 l-12.9 13.2 q-3.4 2.4 -4.8 -1.3 Z" fill="#00AF50" />
+      <text x="689" y="436" font-size="25" font-weight="normal" text-anchor="start" fill="#000000">)</text>
+      <rect x="305.5" y="458.8" width="41.15" height="41.2" rx="6.6" fill="#DAC8F4" stroke="#000000" stroke-width="1.1" />
+      <text x="326.075" y="485.65000000000003" font-size="18.9" font-weight="normal" text-anchor="middle" fill="#000000">PE</text>
+      <path d="M331.0 465.2 c-1.8 -4 1.3 -7 4.5 -7.1 l1.1 7.2 q6.3 -7.8 11.6 -11.7 q2 -1.5 2.5 1.2 q0 1.1 -1.2 2.2 l-12.9 13.2 q-3.4 2.4 -4.8 -1.3 Z" fill="#00AF50" />
+      <rect x="355.2" y="458.8" width="41.15" height="41.2" rx="6.6" fill="#DAC8F4" stroke="#000000" stroke-width="1.1" />
+      <text x="375.775" y="485.65000000000003" font-size="18.9" font-weight="normal" text-anchor="middle" fill="#000000">PE</text>
+      <path d="M380.7 465.2 c-1.8 -4 1.3 -7 4.5 -7.1 l1.1 7.2 q6.3 -7.8 11.6 -11.7 q2 -1.5 2.5 1.2 q0 1.1 -1.2 2.2 l-12.9 13.2 q-3.4 2.4 -4.8 -1.3 Z" fill="#00AF50" />
+      <text x="430.15" y="479" font-size="25" font-weight="bold" text-anchor="start" fill="#000000">Physical Tiling and</text>
+      <text x="430.15" y="509" font-size="25" font-weight="bold" text-anchor="start" fill="#000000">Spacetime Domain</text>
+    </g>
+  </g>
+  <g id="architecture-design">
+    <g id="controllers">
+      <rect x="736.7" y="21.4" width="214.9" height="58.7" rx="9.7" fill="#FBE6D4" stroke="#000000" stroke-width="1.1" />
+      <text x="844.1500000000001" y="44" font-size="25" font-weight="bold" text-anchor="middle" fill="#000000">DMA and</text>
+      <text x="844.1500000000001" y="74" font-size="25" font-weight="bold" text-anchor="middle" fill="#000000">Controllers</text>
+    </g>
+    <g id="l1-memory">
+      <rect x="735.4" y="87.5" width="216.2" height="116.7" rx="19" fill="#FFF1C9" stroke="#000000" stroke-width="1.1" />
+      <text x="849.5" y="115" font-size="25" font-weight="bold" text-anchor="middle" fill="#000000">L1 Memory</text>
+      <rect x="742" y="129" width="64.3" height="30.1" rx="4.5" fill="#FDE694" stroke="#3A3838" stroke-width="1.1" />
+      <text x="774.15" y="151" font-size="20.8" font-weight="normal" text-anchor="middle" fill="#000000">Bank</text>
+      <rect x="806.3" y="129" width="74.1" height="30.1" rx="4.5" fill="#FDE694" stroke="#3A3838" stroke-width="1.1" />
+      <text x="843.3499999999999" y="151" font-size="20.8" font-weight="normal" text-anchor="middle" fill="#000000">Bank</text>
+      <rect x="880.4" y="129" width="64.0" height="30.1" rx="4.5" fill="#FDE694" stroke="#3A3838" stroke-width="1.1" />
+      <text x="912.4" y="151" font-size="20.8" font-weight="normal" text-anchor="middle" fill="#000000">Bank</text>
+      <rect x="742" y="168.1" width="64.4" height="30.1" rx="4.5" fill="#FDE694" stroke="#3A3838" stroke-width="1.1" />
+      <text x="774.2" y="190" font-size="20.8" font-weight="normal" text-anchor="middle" fill="#000000">Bank</text>
+      <rect x="806.4" y="168.1" width="74.8" height="30.1" rx="4.5" fill="#FDE694" stroke="#3A3838" stroke-width="1.1" />
+      <text x="843.8" y="190" font-size="20.8" font-weight="normal" text-anchor="middle" fill="#000000">Bank</text>
+      <rect x="881.2" y="168.1" width="63.3" height="30.1" rx="4.5" fill="#FDE694" stroke="#3A3838" stroke-width="1.1" />
+      <text x="912.85" y="190" font-size="20.8" font-weight="normal" text-anchor="middle" fill="#000000">Bank</text>
+    </g>
+    <g id="networks">
+      <rect x="735.4" y="217.5" width="216.2" height="108.0" rx="18" fill="#C7E4B3" stroke="#000000" stroke-width="1.1" />
+      <text x="843.5" y="243" font-size="25" font-weight="bold" text-anchor="middle" fill="#000000">Networks</text>
+      <rect x="744" y="254.2" width="102.2" height="30.0" rx="4.5" fill="#E2F1D9" stroke="#3A3838" stroke-width="1.1" />
+      <text x="795.1" y="276" font-size="20.8" font-weight="normal" text-anchor="middle" fill="#000000">Crossbar</text>
+      <rect x="846.2" y="254.2" width="98.3" height="30.0" rx="4.5" fill="#E2F1D9" stroke="#3A3838" stroke-width="1.1" />
+      <text x="895.35" y="276" font-size="20.8" font-weight="normal" text-anchor="middle" fill="#000000">Systolic</text>
+      <rect x="744" y="290.5" width="102.2" height="30.0" rx="4.5" fill="#E2F1D9" stroke="#3A3838" stroke-width="1.1" />
+      <text x="795.1" y="313" font-size="20.8" font-weight="normal" text-anchor="middle" fill="#000000">Multicast</text>
+      <rect x="846.2" y="290.5" width="98.3" height="30.0" rx="4.5" fill="#E2F1D9" stroke="#3A3838" stroke-width="1.1" />
+      <text x="895.35" y="313" font-size="20.8" font-weight="normal" text-anchor="middle" fill="#000000">Serializer</text>
+    </g>
+    <g id="pe-array">
+      <rect x="735.4" y="338" width="216.2" height="182" rx="30" fill="#DAC8F4" stroke="#000000" stroke-width="1.1" />
+      <text x="843.5" y="365" font-size="25" font-weight="bold" text-anchor="middle" fill="#000000">PE Array</text>
+      <rect x="773.2" y="381.7" width="41.15" height="41.2" rx="6.6" fill="#F1F1F1" stroke="#3A3838" stroke-width="1.1" />
+      <text x="793.7750000000001" y="408.55" font-size="18.9" font-weight="normal" text-anchor="middle" fill="#000000">PE</text>
+      <rect x="822.9" y="381.7" width="41.15" height="41.2" rx="6.6" fill="#F1F1F1" stroke="#3A3838" stroke-width="1.1" />
+      <text x="843.4749999999999" y="408.55" font-size="18.9" font-weight="normal" text-anchor="middle" fill="#000000">PE</text>
+      <rect x="872.5" y="381.7" width="41.15" height="41.2" rx="6.6" fill="#F1F1F1" stroke="#3A3838" stroke-width="1.1" />
+      <text x="893.075" y="408.55" font-size="18.9" font-weight="normal" text-anchor="middle" fill="#000000">PE</text>
+      <rect x="773.2" y="427" width="41.15" height="41.2" rx="6.6" fill="#F1F1F1" stroke="#3A3838" stroke-width="1.1" />
+      <text x="793.7750000000001" y="453.85" font-size="18.9" font-weight="normal" text-anchor="middle" fill="#000000">PE</text>
+      <rect x="822.9" y="427" width="41.15" height="41.2" rx="6.6" fill="#F1F1F1" stroke="#3A3838" stroke-width="1.1" />
+      <text x="843.4749999999999" y="453.85" font-size="18.9" font-weight="normal" text-anchor="middle" fill="#000000">PE</text>
+      <rect x="872.5" y="427" width="41.15" height="41.2" rx="6.6" fill="#F1F1F1" stroke="#3A3838" stroke-width="1.1" />
+      <text x="893.075" y="453.85" font-size="18.9" font-weight="normal" text-anchor="middle" fill="#000000">PE</text>
+      <rect x="773.2" y="472.4" width="41.15" height="41.2" rx="6.6" fill="#F1F1F1" stroke="#3A3838" stroke-width="1.1" />
+      <text x="793.7750000000001" y="499.25" font-size="18.9" font-weight="normal" text-anchor="middle" fill="#000000">PE</text>
+      <rect x="822.9" y="472.4" width="41.15" height="41.2" rx="6.6" fill="#F1F1F1" stroke="#3A3838" stroke-width="1.1" />
+      <text x="843.4749999999999" y="499.25" font-size="18.9" font-weight="normal" text-anchor="middle" fill="#000000">PE</text>
+      <rect x="872.5" y="472.4" width="41.15" height="41.2" rx="6.6" fill="#F1F1F1" stroke="#3A3838" stroke-width="1.1" />
+      <text x="893.075" y="499.25" font-size="18.9" font-weight="normal" text-anchor="middle" fill="#000000">PE</text>
+    </g>
+  </g>
+  <g id="panel-captions">
+    <text x="130" y="554" font-size="29.16" font-weight="bold" text-anchor="middle" fill="#000000">(a) Top-Level</text>
+    <text x="130" y="589" font-size="29.16" font-weight="bold" text-anchor="middle" fill="#000000">Operations</text>
+    <text x="488.9" y="554" font-size="29.16" font-weight="bold" text-anchor="middle" fill="#000000">(b) Dataflow and Sparsity</text>
+    <text x="488.9" y="589" font-size="29.16" font-weight="bold" text-anchor="middle" fill="#000000">Representations</text>
+    <text x="847.25" y="554" font-size="29.16" font-weight="bold" text-anchor="middle" fill="#000000">(c) Architecture</text>
+    <text x="847.25" y="589" font-size="29.16" font-weight="bold" text-anchor="middle" fill="#000000">Design</text>
+  </g>
+</svg>

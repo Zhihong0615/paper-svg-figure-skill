@@ -2,10 +2,11 @@
 name: paper-svg-figure
 description: >
   Design and generate publication-grade academic paper vector figures (SVG) in Python
-  from paper prose, technical descriptions, or reference images. Backed by 340 verified
-  1:1 SVG exemplars (mean ink_iou 0.954) from 55 top Computer Architecture & FPGA papers
-  (ISCA, MICRO, HPCA, ASPLOS, FPGA, FCCM, FPL 2025–2026), an exemplar-transplant workflow,
-  hardware SVG primitives, and a mandatory Side-by-Side Top-Venue Benchmark Critic Loop. Use whenever asked to draw,
+  from paper prose, technical descriptions, or reference images. Backed by 391 verified
+  1:1 SVG exemplars (mean ink_iou 0.954) from 67 top Computer Architecture, EDA & FPGA
+  papers (ISCA, MICRO, HPCA, ASPLOS, DAC, ICCAD, FPGA, FCCM, FPL 2025–2026), an
+  exemplar-transplant workflow, hardware SVG primitives, and a mandatory Side-by-Side
+  Top-Venue Benchmark Critic Loop. Use whenever asked to draw,
   design, redesign, or replicate a scientific/hardware/ML paper figure as editable SVG.
 ---
 
@@ -29,22 +30,22 @@ Create crisp, publication-grade academic vector figures (`.svg`) via parameteriz
 
 **Do NOT write `draw.py` before completing Stage 1.**
 
-1. **Search the 340 Verified Exemplars** for the closest top-venue narrative & visual structure:
+1. **Search the 391 Verified Exemplars** for the closest top-venue narrative & visual structure:
    ```bash
    python3 <SKILL_DIR>/scripts/search_exemplars.py --query "<keywords from user's paper prose>" --top 5
    ```
-   Or pick from flagship benchmarks (full 340-item catalog in `<SKILL_DIR>/references/CATALOG.md`):
+   Or pick from flagship benchmarks (full 391-item catalog in `<SKILL_DIR>/references/CATALOG.md`):
    - **Central Spine + Symmetric Zoom Expansion + Fusion Overlays**: `fpga26-20_fig01_p3` (TeLLMe v2 Fig. 1)
-   - **High-Density Hardware Unit + Sub-Panels `(a)/(b)/(c)`**: `fpga26-20_fig04_p5` (TeLLMe), `isca25_oaken_fig08_p8` (Oaken), `micro25_pimba_fig08_p7` (Pimba)
-   - **Heterogeneous System / CXL-PIM / GPU-PNM / In-Switch Architecture**: `asplos25_cent_fig04_p5` (CENT), `micro26_nelssa_fig04_p5` (NELSSA), `hpca26_cais_fig05_p6` (CAIS)
-   - **NPU / Polymorphic Core / PE Array Microarchitecture**: `micro25_pytorchsim_fig02_p6` (PyTorchSim), `isca26_morphatron_fig03_p6` (Morphatron), `asplos26_attenio_fig08_p9` (AttenIO)
+   - **High-Density Hardware Unit + Sub-Panels `(a)/(b)/(c)`**: `fpga26-20_fig04_p5` (TeLLMe), `isca25_oaken_fig08_p8` (Oaken), `micro25_pimba_fig08_p7` (Pimba), `dac26_adana_fig04_p4` (Adana)
+   - **Heterogeneous System / CXL-PIM / MoE-PIM / Chiplets / In-Switch**: `asplos25_cent_fig04_p5` (CENT), `micro26_nelssa_fig04_p5` (NELSSA), `hpca26_cais_fig05_p6` (CAIS), `iccad26_spimoe_fig09_p5` (SPIMOE), `iccad26_l2c2_fig05_p3` (L²C²)
+   - **NPU / Polymorphic Core / PE Array / Agile Generator**: `micro25_pytorchsim_fig02_p6` (PyTorchSim), `isca26_morphatron_fig03_p6` (Morphatron), `asplos26_attenio_fig08_p9` (AttenIO), `dac26_fsgen_fig06_p4` (FSGen)
    - **Multi-Lane Nonlinear / Heterogeneous Engine**: `fpl26-206_fig05_p13` (SkipOPU Fig. 5)
    - **3-Stage Hierarchical Zoom (`Kernel → Layer → Chip`)**: `fccm26-27_fig01_p3` (AIE4ML Fig. 1)
    - **Near-Core Decompression & 3D Roofline**: `micro25_deca_fig06_p6` (DECA), `micro25_deca_fig07_p7`
    - **Motivation Charts + Challenge/Contribution Teaser**: `fccm26-18_fig01_p1` (LUT-LLM Fig. 1)
-   - **Compiler / Software Stack + User API Card**: `fccm26-27_fig02_p5` (AIE4ML Fig. 2)
-   - **Bit-Level DSP Packing / Quantization**: `fpl26-185_fig02_p3`
-   - **2.5D/3D Packaging Cross-Section**: `fpl26-169_fig01_p1`
+   - **EDA / Compiler / HLS / Polyhedral CIM Flow**: `fccm26-27_fig02_p5` (AIE4ML), `iccad26_polycim_fig02_p3` (PolyCIM), `iccad25_hippo_fig01_p3` (HIPPO), `iccad25_hlsdebugger_fig02_p3` (HLSDebugger)
+   - **Bit-Level DSP Packing / Quantization**: `fpl26-185_fig02_p3`, `dac26_hap_fig05_p4` (HAP)
+   - **2.5D/3D/3.5D Packaging, Floorplan Legalization & Thermal**: `fpl26-169_fig01_p1`, `dac26_cool_fig02_p2` (COOL), `iccad26_floorplan_legalization_fig02_p3`
    - **Multi-Panel Radar Comparison**: `3748173.3779189_fig02_p2`
    - **Annotated Sparse Heatmap / Coverage Matrix**: `fpga26-03_fig05_p5`
    - **Multi-Series Evaluation Line / Bar Plot**: `fpga26-03_fig04_p5`, `3748173.3779189_fig10_p10`

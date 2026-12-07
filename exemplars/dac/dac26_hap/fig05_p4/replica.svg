@@ -1,0 +1,239 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="781" height="397" viewBox="0 0 781 397">
+  <title>HAP architecture overview</title>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" />
+    </marker>
+  </defs>
+  <rect width="781" height="397" fill="white" />
+  <g id="accelerator-overview">
+    <rect x="21.8" y="22.1" width="364.8" height="352.8" rx="59" fill="#F1F2F1" stroke="#525252" stroke-width="2.8" />
+    <g id="sram-and-control">
+      <rect x="182.1" y="43.550000000000004" width="186.7" height="28.7" rx="4.5" fill="#FFE699" stroke="#000000" stroke-width="1.25" />
+      <rect x="170.1" y="37.35" width="186.7" height="28.7" rx="4.5" fill="#FFE699" stroke="#000000" stroke-width="1.25" />
+      <text transform="translate(263.4 58) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Lato" font-weight="bold" font-size="15.8" fill="#000000" textLength="101.6" lengthAdjust="spacingAndGlyphs">Weight Buffer</text>
+      <rect x="122.05" y="104.55" width="28.7" height="186.8" rx="4.5" fill="#FFE699" stroke="#000000" stroke-width="1.25" />
+      <rect x="115.05" y="95.35" width="28.7" height="186.8" rx="4.5" fill="#FFE699" stroke="#000000" stroke-width="1.25" />
+      <text transform="translate(123.8 188.8) rotate(90)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="15.8" fill="#000000" textLength="123" lengthAdjust="spacingAndGlyphs">Activation Buffer</text>
+      <rect x="39.7" y="96.1" width="28.6" height="186.8" rx="4.5" fill="#8496AF" stroke="#000000" stroke-width="1.25" />
+      <text transform="translate(47.800000000000004 189.2) rotate(90)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="15.8" fill="#000000" textLength="73.3" lengthAdjust="spacingAndGlyphs">Controller</text>
+      <rect x="77.5" y="95.35" width="28.6" height="186.8" rx="4.5" fill="#FFD966" stroke="#000000" stroke-width="1.25" />
+      <text transform="translate(85.6 188.9) rotate(90)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="15.8" fill="#000000" textLength="112.2" lengthAdjust="spacingAndGlyphs">Reorder Engine</text>
+      <rect x="46.0" y="306.2" width="111.1" height="43.1" rx="7" fill="#A9D18E" stroke="#000000" stroke-width="1.25" />
+      <rect x="39.7" y="298.8" width="111.1" height="43.1" rx="7" fill="#A9D18E" stroke="#000000" stroke-width="1.25" />
+      <text transform="translate(95.1 316.1) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Lato" font-weight="bold" font-size="15.8" fill="#000000" textLength="65.4" lengthAdjust="spacingAndGlyphs">Precision</text>
+      <text transform="translate(95.1 336.9) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Lato" font-weight="bold" font-size="15.8" fill="#000000" textLength="46" lengthAdjust="spacingAndGlyphs">Buffer</text>
+      <rect x="169.7" y="306.35" width="186.7" height="35.3" rx="5.7" fill="#FFE699" stroke="#000000" stroke-width="1.25" />
+      <text transform="translate(263.2 330) rotate(0)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="15.1" fill="#000000" textLength="101" lengthAdjust="spacingAndGlyphs">Output Buffer</text>
+    </g>
+    <g id="array-data-buses">
+      <path d="M183.05 71.9 L183.05 96.7" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M183.05 144.3 L183.05 158.8" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M196.25 71.9 L196.25 96.7" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M196.25 144.3 L196.25 158.8" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M193.75 283.4 L193.75 306" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M245.25 71.9 L245.25 96.7" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M245.25 144.3 L245.25 158.8" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M258.45 71.9 L258.45 96.7" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M258.45 144.3 L258.45 158.8" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M255.95 283.4 L255.95 306" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M322.5 71.9 L322.5 96.7" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M322.5 144.3 L322.5 158.8" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M335.70000000000005 71.9 L335.70000000000005 96.7" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M335.70000000000005 144.3 L335.70000000000005 158.8" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M333.20000000000005 283.4 L333.20000000000005 306" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M143.8 109.39999999999999 L171 109.39999999999999" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M217.5 109.39999999999999 L233.2 109.39999999999999" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M143.8 118.5 L171 118.5" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M217.5 118.5 L233.2 118.5" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M143.8 171.35 L171 171.35" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M217.5 171.35 L233.2 171.35" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M143.8 180.45 L171 180.45" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M217.5 180.45 L233.2 180.45" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M143.8 247.9 L171 247.9" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M217.5 247.9 L233.2 247.9" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M143.8 257.0 L171 257.0" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M217.5 257.0 L233.2 257.0" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M83.7 298.8 L83.7 282" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M91.6 298.8 L91.6 282" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M83.7 95.4 L83.7 42.5 L169.9 42.5" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M121.9 42.5 L121.9 95.6" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <circle cx="121.9" cy="42.5" r="2.4" />
+      <path d="M91.6 95.4 L91.6 49.5 L169.9 49.5" fill="none" stroke="#000000" stroke-width="1.25" />
+      <path d="M132.9 49.5 L132.9 95.6" fill="none" stroke="#000000" stroke-width="1.25" />
+      <circle cx="132.9" cy="49.5" r="2.4" />
+      <path d="M244.95 66.4 L244.95 72" fill="none" stroke="#000000" stroke-width="1.25" />
+      <path d="M322.5 66.4 L322.5 72" fill="none" stroke="#000000" stroke-width="1.25" />
+    </g>
+    <text transform="translate(148.3 94) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="14.1" fill="#000000" font-style="italic" textLength="21" lengthAdjust="spacingAndGlyphs">× L</text>
+    <text transform="translate(358.8 85.8) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="14.1" fill="#000000" font-style="italic" textLength="21" lengthAdjust="spacingAndGlyphs">× L</text>
+    <text transform="translate(156.7 359) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="14.1" fill="#000000" font-style="italic" textLength="21" lengthAdjust="spacingAndGlyphs">× L</text>
+    <g id="processing-array">
+      <g id="pe-1-1">
+        <rect x="171.15" y="97.61999999999999" width="46.5" height="46.5" rx="7.7" fill="#8FAADC" stroke="#172C51" stroke-width="1.25" />
+        <text transform="translate(194.4 126.91999999999999) rotate(0)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="15.5" fill="#000000" textLength="18.4" lengthAdjust="spacingAndGlyphs">PE</text>
+      </g>
+      <g id="pe-1-2">
+        <rect x="171.15" y="160.01999999999998" width="46.5" height="46.5" rx="7.7" fill="#8FAADC" stroke="#172C51" stroke-width="1.25" />
+        <text transform="translate(194.4 189.32) rotate(0)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="15.5" fill="#000000" textLength="18.4" lengthAdjust="spacingAndGlyphs">PE</text>
+      </g>
+      <g id="pe-1-3">
+        <rect x="171.15" y="236.82" width="46.5" height="46.5" rx="7.7" fill="#8FAADC" stroke="#172C51" stroke-width="1.25" />
+        <text transform="translate(194.4 266.12) rotate(0)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="15.5" fill="#000000" textLength="18.4" lengthAdjust="spacingAndGlyphs">PE</text>
+      </g>
+      <g id="pe-2-1">
+        <rect x="233.35" y="97.98" width="46.5" height="46.5" rx="7.7" fill="#8FAADC" stroke="#172C51" stroke-width="1.25" />
+        <text transform="translate(256.6 127.28) rotate(0)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="15.5" fill="#000000" textLength="18.4" lengthAdjust="spacingAndGlyphs">PE</text>
+      </g>
+      <g id="pe-2-2">
+        <rect x="233.35" y="160.38" width="46.5" height="46.5" rx="7.7" fill="#8FAADC" stroke="#172C51" stroke-width="1.25" />
+        <text transform="translate(256.6 189.68) rotate(0)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="15.5" fill="#000000" textLength="18.4" lengthAdjust="spacingAndGlyphs">PE</text>
+      </g>
+      <g id="pe-2-3">
+        <rect x="233.35" y="237.18" width="46.5" height="46.5" rx="7.7" fill="#8FAADC" stroke="#172C51" stroke-width="1.25" />
+        <text transform="translate(256.6 266.48) rotate(0)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="15.5" fill="#000000" textLength="18.4" lengthAdjust="spacingAndGlyphs">PE</text>
+      </g>
+      <g id="pe-3-1">
+        <rect x="310.6" y="97.88" width="46.5" height="46.5" rx="7.7" fill="#8FAADC" stroke="#172C51" stroke-width="1.25" />
+        <text transform="translate(333.85 127.17999999999999) rotate(0)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="15.5" fill="#000000" textLength="18.4" lengthAdjust="spacingAndGlyphs">PE</text>
+      </g>
+      <g id="pe-3-2">
+        <rect x="310.6" y="160.28" width="46.5" height="46.5" rx="7.7" fill="#8FAADC" stroke="#172C51" stroke-width="1.25" />
+        <text transform="translate(333.85 189.58) rotate(0)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="15.5" fill="#000000" textLength="18.4" lengthAdjust="spacingAndGlyphs">PE</text>
+      </g>
+      <g id="pe-3-3">
+        <rect x="310.6" y="237.08" width="46.5" height="46.5" rx="7.7" fill="#8FAADC" stroke="#172C51" stroke-width="1.25" />
+        <text transform="translate(333.85 266.38) rotate(0)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="15.5" fill="#000000" textLength="18.4" lengthAdjust="spacingAndGlyphs">PE</text>
+      </g>
+      <rect x="289.55" y="120.35" width="2.2" height="2.2" />
+      <rect x="294.0" y="120.35" width="2.2" height="2.2" />
+      <rect x="298.45" y="120.35" width="2.2" height="2.2" />
+      <rect x="289.55" y="182.75" width="2.2" height="2.2" />
+      <rect x="294.0" y="182.75" width="2.2" height="2.2" />
+      <rect x="298.45" y="182.75" width="2.2" height="2.2" />
+      <rect x="289.55" y="259.54999999999995" width="2.2" height="2.2" />
+      <rect x="294.0" y="259.54999999999995" width="2.2" height="2.2" />
+      <rect x="298.45" y="259.54999999999995" width="2.2" height="2.2" />
+      <rect x="192.05" y="215.05" width="2.2" height="2.2" />
+      <rect x="192.05" y="219.5" width="2.2" height="2.2" />
+      <rect x="192.05" y="223.95" width="2.2" height="2.2" />
+      <rect x="254.25" y="215.05" width="2.2" height="2.2" />
+      <rect x="254.25" y="219.5" width="2.2" height="2.2" />
+      <rect x="254.25" y="223.95" width="2.2" height="2.2" />
+      <rect x="331.5" y="215.05" width="2.2" height="2.2" />
+      <rect x="331.5" y="219.5" width="2.2" height="2.2" />
+      <rect x="331.5" y="223.95" width="2.2" height="2.2" />
+      <rect x="289.71999999999997" y="215.82" width="2.2" height="2.2" />
+      <rect x="292.9" y="219.0" width="2.2" height="2.2" />
+      <rect x="296.08" y="222.18" width="2.2" height="2.2" />
+    </g>
+  </g>
+  <g id="detail-leaders">
+    <path d="M108 132 L404 26" fill="none" stroke="#A7A7A7" stroke-width="1.8" stroke-dasharray="7.5 5.8" />
+    <path d="M108 142 L402 193" fill="none" stroke="#A7A7A7" stroke-width="1.8" stroke-dasharray="7.5 5.8" />
+    <path d="M357.5 260 L402 209" fill="none" stroke="#A7A7A7" stroke-width="1.8" stroke-dasharray="7.5 5.8" />
+    <path d="M357.5 260 L397 371" fill="none" stroke="#A7A7A7" stroke-width="1.8" stroke-dasharray="7.5 5.8" />
+  </g>
+  <g id="reorder-engine-detail">
+    <rect x="400.7" y="22.1" width="358.1" height="175.2" rx="29.5" fill="#FFF1CC" stroke="#BE9000" stroke-width="2.8" />
+    <text transform="translate(582.7 46) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Lato" font-weight="bold" font-size="15.8" fill="#000000" textLength="98" lengthAdjust="spacingAndGlyphs">Register Page</text>
+    <rect x="415.6" y="50.35" width="28.6" height="127.8" rx="5" fill="#FFD966" stroke="#000000" stroke-width="1.25" />
+    <text transform="translate(424.1 114.6) rotate(90)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="15.8" fill="#000000" textLength="79" lengthAdjust="spacingAndGlyphs">Dispatcher</text>
+    <rect x="477.4" y="69.4" width="236.2" height="119.0" rx="20" fill="#DEEBF7" stroke="#2D75B6" stroke-width="2.8" />
+    <rect x="462.8" y="59.9" width="236.2" height="119.0" rx="20" fill="#DEEBF7" stroke="#2D75B6" stroke-width="2.8" />
+    <g id="register-entry-fields">
+      <rect x="487.4" y="69.6" width="114" height="25.1" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.25" />
+      <rect x="635.75" y="69.6" width="36.0" height="25.1" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.25" />
+      <text transform="translate(544.4 86.19999999999999) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Lato" font-weight="bold" font-size="11.8" fill="#FFFFFF" textLength="26" lengthAdjust="spacingAndGlyphs">Valid</text>
+      <rect x="487.4" y="94.69999999999999" width="114" height="25.1" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.25" />
+      <rect x="635.75" y="94.69999999999999" width="36.0" height="25.1" rx="0" fill="#2D75B6" stroke="#FFFFFF" stroke-width="1.25" />
+      <text transform="translate(544.4 112.04999999999998) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Lato" font-weight="bold" font-size="11.8" fill="#FFFFFF" textLength="48" lengthAdjust="spacingAndGlyphs">Precision</text>
+      <rect x="487.4" y="119.8" width="114" height="25.1" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.25" />
+      <rect x="635.75" y="119.8" width="36.0" height="25.1" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.25" />
+      <text transform="translate(544.4 137.15) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Lato" font-weight="bold" font-size="11.8" fill="#FFFFFF" textLength="73" lengthAdjust="spacingAndGlyphs">WGT Address</text>
+      <rect x="487.4" y="144.9" width="114" height="25.1" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.25" />
+      <rect x="635.75" y="144.9" width="36.0" height="25.1" rx="0" fill="#9DC3E6" stroke="#FFFFFF" stroke-width="1.25" />
+      <text transform="translate(544.4 162.25) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Lato" font-weight="bold" font-size="11.8" fill="#FFFFFF" textLength="69" lengthAdjust="spacingAndGlyphs">ACT Address</text>
+    </g>
+    <text transform="translate(619.9 111.2) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="14.1" fill="#000000" font-style="italic" textLength="21.5" lengthAdjust="spacingAndGlyphs">× R</text>
+    <rect x="612.05" y="131.3" width="2.2" height="2.2" />
+    <rect x="616.5" y="131.3" width="2.2" height="2.2" />
+    <rect x="620.95" y="131.3" width="2.2" height="2.2" />
+    <text transform="translate(724.1 186.1) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="14.1" fill="#000000" font-style="italic" textLength="21" lengthAdjust="spacingAndGlyphs">× L</text>
+  </g>
+  <g id="processing-element-detail">
+    <rect x="400.35" y="206.65" width="358.45" height="168.35" rx="28" fill="#DAE2F3" stroke="#2D75B6" stroke-width="2.8" />
+    <g id="bitwise-inputs">
+      <path d="M474.6 231.9 h17.6 C515.5 231.9 515.5 256.3 492.2 256.3 H474.6 Z" fill="#8FAADC" stroke="#000000" stroke-width="1.25" />
+      <path d="M430.4 237.4 L474.5 237.4" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M430.4 249.2 L474.5 249.2" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M509.5 244.1 L528.6 244.1" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M511.50000000000006 240.4 L518.9000000000001 247.79999999999998" fill="none" stroke="#000000" stroke-width="1.25" />
+      <path d="M443.8 245.5 L451.2 252.89999999999998" fill="none" stroke="#000000" stroke-width="1.25" />
+      <text transform="translate(445.8 229.9) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="20" fill="#000000" font-style="italic">a</text>
+      <text transform="translate(454.5 222.70000000000002) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="14" fill="#000000" font-style="italic">b</text>
+      <text transform="translate(454.6 234.70000000000002) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="14" fill="#000000" font-style="italic">1</text>
+      <text transform="translate(445.4 265.9) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="20" fill="#000000" font-style="italic">w</text>
+      <text transform="translate(454.8 268.9) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="14" fill="#000000" font-style="italic">1</text>
+      <path d="M474.6 309.6 h17.6 C515.5 309.6 515.5 334.0 492.2 334.0 H474.6 Z" fill="#8FAADC" stroke="#000000" stroke-width="1.25" />
+      <path d="M430.4 316.2 L474.5 316.2" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M430.4 327.8 L474.5 327.8" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M509.5 321.8 L528.6 321.8" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M511.50000000000006 318.1 L518.9000000000001 325.5" fill="none" stroke="#000000" stroke-width="1.25" />
+      <path d="M443.8 324.1 L451.2 331.5" fill="none" stroke="#000000" stroke-width="1.25" />
+      <text transform="translate(442.8 301) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="20" fill="#000000" font-style="italic">a</text>
+      <text transform="translate(451.5 293.8) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="14" fill="#000000" font-style="italic">b</text>
+      <text transform="translate(451.6 305.8) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="14" fill="#000000" font-style="italic">L</text>
+      <text transform="translate(445.4 347) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="20" fill="#000000" font-style="italic">w</text>
+      <text transform="translate(454.8 350) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="14" fill="#000000" font-style="italic">L</text>
+      <rect x="482.2" y="277.95" width="2.2" height="2.2" />
+      <rect x="482.2" y="282.4" width="2.2" height="2.2" />
+      <rect x="482.2" y="286.84999999999997" width="2.2" height="2.2" />
+      <text transform="translate(496 282.7) rotate(90)" x="0" y="0" text-anchor="middle" font-family="Liberation Serif" font-weight="bold" font-size="14.5" fill="#000000" font-style="italic" textLength="20" lengthAdjust="spacingAndGlyphs">× L</text>
+    </g>
+    <path d="M529.6 226.8 L573.3 280.7 L529.6 334.6 Z" fill="#8FAADC" stroke="#000000" stroke-width="1.25" />
+    <rect x="534.9" y="278.175" width="25.0" height="5.25" />
+    <rect x="544.775" y="268.3" width="5.25" height="25.0" />
+    <path d="M554 228.8 L554 255.5" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+    <text transform="translate(556.2 221.1) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Lato" font-weight="bold" font-size="13.1" fill="#000000" textLength="55.3" lengthAdjust="spacingAndGlyphs">Is_Signed</text>
+    <path d="M573.3 280.7 L576.2 280.7 L576.2 244.6 L606.9 244.6 L606.9 268" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+    <path d="M627.4 241.4 L627.4 268" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+    <text transform="translate(626.8 236) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Lato" font-weight="bold" font-size="13.1" fill="#000000" textLength="36.1" lengthAdjust="spacingAndGlyphs">Offset</text>
+    <path d="M603.1999999999999 247.8 L610.6 255.2" fill="none" stroke="#000000" stroke-width="1.25" />
+    <path d="M623.6999999999999 247.8 L631.1 255.2" fill="none" stroke="#000000" stroke-width="1.25" />
+    <rect x="595.3" y="268.15" width="43.55" height="25.5" rx="0" fill="#8FAADC" stroke="#000000" stroke-width="1.25" />
+    <path d="M600.6 280.5 l12 -8.2 h8.8 l-12 8.2 12 8.2 h-8.8 Z" fill="#000000" stroke="none" stroke-width="1.25" />
+    <path d="M611.7 280.5 l12 -8.2 h8.8 l-12 8.2 12 8.2 h-8.8 Z" fill="#000000" stroke="none" stroke-width="1.25" />
+    <g id="accumulator-feedback">
+      <path d="M581.5 333.1 L601.4 315.4 H660.1 L679.4 333.1 Z" fill="#8FAADC" stroke="#000000" stroke-width="1.25" />
+      <path d="M595.3 280 L585.5 280 L585.5 315.6 L571.5 315.6 L571.5 352 L593.7 352 L593.7 333.1" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M617.6 353 L617.6 333.1" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M642.4 353 L642.4 333.1" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M667.3 353 L667.3 333.1" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M590.0 342.5 L597.4000000000001 349.9" fill="none" stroke="#000000" stroke-width="1.25" />
+      <path d="M613.9 342.5 L621.3000000000001 349.9" fill="none" stroke="#000000" stroke-width="1.25" />
+      <path d="M638.6999999999999 342.5 L646.1 349.9" fill="none" stroke="#000000" stroke-width="1.25" />
+      <path d="M663.5999999999999 342.5 L671.0 349.9" fill="none" stroke="#000000" stroke-width="1.25" />
+      <path d="M707.8 321.5 L667.7 321.5" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M687.5999999999999 318.3 L695.0 325.7" fill="none" stroke="#000000" stroke-width="1.25" />
+      <path d="M630.8 315.4 L630.8 302.9 L657.9 302.9 L657.9 281.1 L679.6 281.1" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M661.8 277.5 L669.2 284.9" fill="none" stroke="#000000" stroke-width="1.25" />
+      <circle cx="698.8" cy="281.1" r="19" fill="#8FAADC" stroke="black" stroke-width="1.25" />
+      <rect x="686.3" y="278.475" width="25.0" height="5.25" />
+      <rect x="696.175" y="268.6" width="5.25" height="25.0" />
+      <rect x="677.8" y="215.8" width="42.6" height="27.3" rx="0" fill="#8FAADC" stroke="#000000" stroke-width="1.25" />
+      <path d="M678 229 l10 5 -10 5.4" fill="none" stroke="#000000" stroke-width="1.25" />
+      <path d="M699.1 243.5 L699.1 261.7" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M717.9 281.1 L739.4 281.1 L739.4 229.5 L720.5 229.5" fill="none" stroke="#000000" stroke-width="1.25" marker-end="url(#arrow)" />
+      <path d="M695.4 246.9 L702.8000000000001 254.29999999999998" fill="none" stroke="#000000" stroke-width="1.25" />
+      <path d="M735.5999999999999 250.3 L743.0 257.7" fill="none" stroke="#000000" stroke-width="1.25" />
+    </g>
+    <rect x="651.05" y="347.4" width="2.2" height="2.2" />
+    <rect x="655.5" y="347.4" width="2.2" height="2.2" />
+    <rect x="659.95" y="347.4" width="2.2" height="2.2" />
+    <text transform="translate(597.5 368.2) rotate(0)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="12.4" fill="#000000" textLength="66.4" lengthAdjust="spacingAndGlyphs">Load Result</text>
+    <text transform="translate(696.4 368.2) rotate(0)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="12.4" fill="#000000" textLength="100.7" lengthAdjust="spacingAndGlyphs">ZP Partial Results</text>
+    <text transform="translate(727.3 316.1) rotate(0)" x="0" y="0" text-anchor="middle" font-family="Lato" font-weight="bold" font-size="13.1" fill="#000000" textLength="54" lengthAdjust="spacingAndGlyphs">Selection</text>
+  </g>
+</svg>

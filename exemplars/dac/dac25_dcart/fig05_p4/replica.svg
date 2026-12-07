@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="794" height="383" viewBox="0 0 794 383">
+  <title>DCART microarchitecture</title>
+  <rect width="794" height="383" fill="#ffffff" />
+  <g id="pcu-boundary" stroke="#7d639e" stroke-width="3.9" stroke-linecap="round" stroke-dasharray="11.7 11.7">
+    <line x1="43" y1="22.55" x2="585.95" y2="22.55" stroke-dashoffset="9.8" />
+    <line x1="585.95" y1="22.55" x2="585.95" y2="132.05" stroke-dashoffset="15.1" />
+    <line x1="585.95" y1="132.05" x2="43" y2="132.05" stroke-dashoffset="6.9" />
+    <line x1="43" y1="132.05" x2="43" y2="22.55" stroke-dashoffset="-6.2" />
+  </g>
+  <g id="sou-boundary" stroke="#d9948f" stroke-width="3.9" stroke-linecap="round" stroke-dasharray="11.7 11.7">
+    <line x1="46.1" y1="258.8" x2="678.05" y2="258.8" stroke-dashoffset="3.5" />
+    <line x1="678.05" y1="258.8" x2="678.05" y2="360.35" stroke-dashoffset="3.9" />
+    <line x1="678.05" y1="360.35" x2="46.1" y2="360.35" stroke-dashoffset="12.1" />
+    <line x1="46.1" y1="360.35" x2="46.1" y2="258.8" stroke-dashoffset="-4.4" />
+  </g>
+  <g id="pipeline-data-flow">
+    <g id="scan-prefix">
+      <polyline points="193.9,68.2 226.05,68.2" stroke="#00afef" stroke-width="9.1" fill="none" />
+      <polygon points="239.65,68.2 225.85,82.05 225.85,54.35" fill="#00afef" />
+    </g>
+    <g id="prefix-combine">
+      <polyline points="368.65,68.2 399.2,68.2" stroke="#00afef" stroke-width="9.1" fill="none" />
+      <polygon points="412.8,68.2 399,82.05 399,54.35" fill="#00afef" />
+    </g>
+    <g id="index-traverse">
+      <polyline points="536,321.3 514.3,321.3" stroke="#00afef" stroke-width="9.1" fill="none" />
+      <polygon points="501.7,321.3 514.5,308.5 514.5,334.1" fill="#00afef" />
+    </g>
+    <g id="traverse-trigger">
+      <polyline points="373.25,321.3 351.6,321.3" stroke="#00afef" stroke-width="9.1" fill="none" />
+      <polygon points="339,321.3 351.8,308.5 351.8,334.1" fill="#00afef" />
+    </g>
+    <g id="trigger-generate">
+      <polyline points="216.6,321.3 194.5,321.3" stroke="#00afef" stroke-width="9.1" fill="none" />
+      <polygon points="181.9,321.3 194.7,308.5 194.7,334.1" fill="#00afef" />
+    </g>
+  </g>
+  <g id="functional-blocks">
+    <g id="scan">
+      <rect x="56.45" y="35.8" width="137.45" height="64.8" rx="7.2" fill="#ccc2d9" stroke="#000000" stroke-width="2" stroke-linejoin="round" />
+      <text x="125.175" y="62" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Scan_</text>
+      <text x="125.175" y="88" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Operation</text>
+    </g>
+    <g id="prefix">
+      <rect x="239.65" y="36.9" width="129" height="62.65" rx="7.2" fill="#ccc2d9" stroke="#000000" stroke-width="2" stroke-linejoin="round" />
+      <text x="304.15" y="62" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Get_</text>
+      <text x="304.15" y="88" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Prefix</text>
+    </g>
+    <g id="combine">
+      <rect x="412.8" y="36.9" width="162.3" height="62.65" rx="7.2" fill="#ccc2d9" stroke="#000000" stroke-width="2" stroke-linejoin="round" />
+      <text x="493.95000000000005" y="62" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Combine_</text>
+      <text x="493.95000000000005" y="88" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Operation</text>
+    </g>
+    <g id="dispatcher">
+      <rect x="636.25" y="36" width="136.35" height="64.5" rx="7.2" fill="#92cddc" stroke="#000000" stroke-width="2" stroke-linejoin="round" />
+      <text x="704.425" y="75" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="bold" fill="#000000">Dispatcher</text>
+    </g>
+    <g id="scan-buffer">
+      <rect x="21.5" y="161.25" width="138.5" height="43.95" rx="0" fill="#f1f2f1" stroke="#000000" stroke-width="2.7" stroke-linejoin="round" />
+      <text x="90.75" y="191" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Scan_buffer</text>
+    </g>
+    <g id="tree-buffer">
+      <rect x="177.65" y="161.25" width="135.6" height="43.95" rx="0" fill="#f1f2f1" stroke="#000000" stroke-width="2.7" stroke-linejoin="round" />
+      <text x="245.45" y="191" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Tree_buffer</text>
+    </g>
+    <g id="shortcut-buffer">
+      <rect x="334.05" y="161.25" width="170.05" height="43.95" rx="0" fill="#f1f2f1" stroke="#000000" stroke-width="2.7" stroke-linejoin="round" />
+      <text x="419.07500000000005" y="191" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Shortcut_buffer</text>
+    </g>
+    <g id="bucket-buffer">
+      <rect x="522.25" y="161.25" width="162.3" height="43.95" rx="0" fill="#f1f2f1" stroke="#000000" stroke-width="2.7" stroke-linejoin="round" />
+      <text x="603.4" y="191" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Bucket_buffer</text>
+    </g>
+    <g id="generate">
+      <rect x="55.25" y="289.95" width="126.65" height="62.65" rx="7.2" fill="#e4b8b5" stroke="#000000" stroke-width="2" stroke-linejoin="round" />
+      <text x="118.575" y="315" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Generate_</text>
+      <text x="118.575" y="341" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Shortcut</text>
+    </g>
+    <g id="trigger">
+      <rect x="216.6" y="289.95" width="122.4" height="62.65" rx="7.2" fill="#e4b8b5" stroke="#000000" stroke-width="2" stroke-linejoin="round" />
+      <text x="277.8" y="315" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Trigger_</text>
+      <text x="277.8" y="341" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Operation</text>
+    </g>
+    <g id="traverse">
+      <rect x="373.25" y="289.95" width="128.45" height="62.65" rx="7.2" fill="#e4b8b5" stroke="#000000" stroke-width="2" stroke-linejoin="round" />
+      <text x="437.475" y="315" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Traverse_</text>
+      <text x="437.475" y="341" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Tree</text>
+    </g>
+    <g id="index">
+      <rect x="536" y="289.95" width="132.1" height="62.65" rx="7.2" fill="#e4b8b5" stroke="#000000" stroke-width="2" stroke-linejoin="round" />
+      <text x="602.05" y="315" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Index_</text>
+      <text x="602.05" y="341" text-anchor="middle" font-family="Liberation Serif" font-size="26.05" font-weight="normal" fill="#000000">Shortcut</text>
+    </g>
+  </g>
+  <g id="on-chip-memory-transfers">
+    <g id="read-scan">
+      <polyline points="90.6,161.3 90.6,125.6 125.3,125.6 125.3,120.3" stroke="#9dba60" stroke-width="5.2" fill="none" />
+      <polygon points="125.3,100.6 135.25,120.5 115.35,120.5" fill="#9dba60" />
+    </g>
+    <g id="write-bucket">
+      <polyline points="493.85,99.6 493.85,120.8 554.9,120.8 554.9,141.6" stroke="#9dba60" stroke-width="5.2" fill="none" />
+      <polygon points="554.9,161.3 544.95,141.4 564.85,141.4" fill="#9dba60" />
+    </g>
+    <g id="dispatch-bucket">
+      <polyline points="603.3,161.3 603.3,68.2 616.55,68.2" stroke="#9dba60" stroke-width="5.2" fill="none" />
+      <polygon points="636.25,68.2 616.35,78.15 616.35,58.25" fill="#9dba60" />
+    </g>
+    <g id="assign-operation">
+      <polyline points="704.4,100.5 704.4,321.3 687.8,321.3" stroke="#9dba60" stroke-width="5.2" fill="none" />
+      <polygon points="668.1,321.3 688,311.35 688,331.25" fill="#9dba60" />
+    </g>
+    <g id="lookup-shortcut">
+      <polyline points="459.3,205.2 459.3,224.1 602.1,224.1 602.1,270.25" stroke="#9dba60" stroke-width="5.2" fill="none" />
+      <polygon points="602.1,289.95 592.15,270.05 612.05,270.05" fill="#9dba60" />
+    </g>
+    <g id="fetch-tree">
+      <polyline points="282.25,205.2 282.25,248 437.45,248 437.45,270.25" stroke="#9dba60" stroke-width="5.2" fill="none" />
+      <polygon points="437.45,289.95 427.5,270.05 447.4,270.05" fill="#9dba60" />
+    </g>
+    <g id="update-tree">
+      <polyline points="277.75,289.95 277.75,268.5 245.45,268.5 245.45,224.9" stroke="#9dba60" stroke-width="5.2" fill="none" />
+      <polygon points="245.45,205.2 255.4,225.1 235.5,225.1" fill="#9dba60" />
+    </g>
+    <g id="write-shortcut">
+      <polyline points="118.55,289.95 118.55,231.4 373.6,231.4 373.6,224.9" stroke="#9dba60" stroke-width="5.2" fill="none" />
+      <polygon points="373.6,205.2 383.55,225.1 363.65,225.1" fill="#9dba60" />
+    </g>
+  </g>
+  <g id="unit-labels">
+    <text x="303.55" y="127" text-anchor="middle" font-family="Liberation Serif" font-size="31.4" font-weight="bold" fill="#7d639e">PCU</text>
+    <text x="359.3" y="286" text-anchor="middle" font-family="Liberation Serif" font-size="31.4" font-weight="bold" fill="#923930">SOU</text>
+  </g>
+</svg>

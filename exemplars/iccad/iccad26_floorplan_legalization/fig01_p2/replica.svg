@@ -1,0 +1,594 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="DejaVu Sans" xmlns="http://www.w3.org/2000/svg" width="2146" height="395" viewBox="0 0 2146 395">
+  <title>Five cache macro placements before and after floorplan legalization</title>
+  <defs>
+    <clipPath id="plot-clip">
+      <rect width="482.284" height="268.441" />
+    </clipPath>
+  </defs>
+  <rect width="2146" height="395" fill="#ffffff" />
+  <g id="analytical" transform="translate(80.028 21.191)">
+    <g id="analytical-floorplan" clip-path="url(#plot-clip)">
+      <polygon points="165.091,217.879 303.052,114.333 228.689,112.377 99.209,147.433 144.840,199.424" fill="#f5f5f5" />
+      <g id="analytical-background-macros" fill="#dfdfdf" fill-opacity="0.4" stroke="#ececec" stroke-width="0.55" stroke-opacity="0.36">
+        <rect x="246.2356" y="93.4357" width="35.3569" height="18.4724" />
+        <rect x="349.4626" y="207.6506" width="35.3569" height="18.4724" />
+        <rect x="275.3774" y="143.8663" width="35.3569" height="18.4724" />
+        <rect x="0.4209" y="21.2069" width="35.3569" height="18.4724" />
+        <rect x="90.8309" y="183.4955" width="35.3569" height="18.4724" />
+        <rect x="-47.9895" y="122.1589" width="35.3569" height="18.4724" />
+        <rect x="240.5892" y="121.4855" width="35.3569" height="18.4724" />
+        <rect x="362.1021" y="29.483" width="35.3569" height="18.4724" />
+        <rect x="135.1874" y="168.1352" width="35.3569" height="18.4724" />
+        <rect x="214.8143" y="61.5959" width="35.3569" height="18.4724" />
+        <rect x="387.3037" y="188.341" width="35.3569" height="18.4724" />
+        <rect x="221.7711" y="161.6971" width="35.3569" height="18.4724" />
+        <rect x="-4.543" y="61.4821" width="35.3569" height="18.4724" />
+        <rect x="18.5793" y="155.3364" width="35.3569" height="18.4724" />
+        <rect x="-17.5283" y="155.705" width="35.3569" height="18.4724" />
+        <rect x="312.9865" y="124.6022" width="35.3569" height="18.4724" />
+        <rect x="354.0625" y="88.6265" width="35.3569" height="18.4724" />
+        <rect x="169.83" y="165.064" width="35.3569" height="18.4724" />
+        <rect x="203.9766" y="121.9587" width="35.3569" height="18.4724" />
+        <rect x="390.2202" y="167.1387" width="35.3569" height="18.4724" />
+        <rect x="275.1545" y="162.6708" width="35.3569" height="18.4724" />
+        <rect x="-15.1123" y="80.3867" width="35.3569" height="18.4724" />
+        <rect x="56.293" y="183.4773" width="35.3569" height="18.4724" />
+        <rect x="-46.8521" y="141.8188" width="35.3569" height="18.4724" />
+        <rect x="375.8108" y="108.705" width="35.3569" height="18.4724" />
+        <rect x="162.0179" y="186.8669" width="35.3569" height="18.4724" />
+        <rect x="248.1374" y="71.965" width="35.3569" height="18.4724" />
+        <rect x="348.9985" y="151.4645" width="35.3569" height="18.4724" />
+        <rect x="281.3923" y="199.1469" width="35.3569" height="18.4724" />
+        <rect x="-3.2782" y="42.2317" width="35.3569" height="18.4724" />
+        <rect x="20.1627" y="173.8543" width="35.3569" height="18.4724" />
+        <rect x="318.3234" y="84.9366" width="35.3569" height="18.4724" />
+        <rect x="320.0933" y="61.0772" width="35.3569" height="18.4724" />
+        <rect x="124.5408" y="106.3709" width="35.3569" height="18.4724" />
+        <rect x="351.2279" y="132.9102" width="35.3569" height="18.4724" />
+        <rect x="310.5204" y="162.2522" width="35.3569" height="18.4724" />
+        <rect x="-9.607" y="136.3636" width="35.3569" height="18.4724" />
+        <rect x="22.6287" y="199.4518" width="35.3569" height="18.4724" />
+        <rect x="318.9513" y="105.42" width="35.3569" height="18.4724" />
+        <rect x="363.0257" y="69.6946" width="35.3569" height="18.4724" />
+        <rect x="211.866" y="82.0247" width="35.3569" height="18.4724" />
+        <rect x="356.0371" y="170.4328" width="35.3569" height="18.4724" />
+        <rect x="312.3768" y="143.3749" width="35.3569" height="18.4724" />
+        <rect x="-13.7019" y="193.0456" width="35.3569" height="18.4724" />
+        <rect x="61.084" y="202.3227" width="35.3569" height="18.4724" />
+        <rect x="282.7027" y="66.0911" width="35.3569" height="18.4724" />
+        <rect x="359.8727" y="50.3714" width="35.3569" height="18.4724" />
+        <rect x="112.4063" y="210.2395" width="35.3569" height="18.4724" />
+        <rect x="387.7814" y="142.4513" width="35.3569" height="18.4724" />
+        <rect x="262.8744" y="180.9612" width="35.3569" height="18.4724" />
+        <rect x="-15.4945" y="174.4549" width="35.3569" height="18.4724" />
+        <rect x="32.5701" y="217.9469" width="35.3569" height="18.4724" />
+        <rect x="277.3065" y="124.5931" width="35.3569" height="18.4724" />
+        <rect x="389.5604" y="89.582" width="35.3569" height="18.4724" />
+        <rect x="93.67" y="161.0783" width="35.3569" height="18.4724" />
+        <rect x="149.1236" y="91.4247" width="35.3569" height="18.4724" />
+        <rect x="351.9423" y="189.1464" width="35.3569" height="18.4724" />
+        <rect x="237.0813" y="141.2091" width="35.3569" height="18.4724" />
+        <rect x="-10.426" y="113.9191" width="35.3569" height="18.4724" />
+        <rect x="57.6398" y="162.7936" width="35.3569" height="18.4724" />
+        <rect x="-42.3341" y="62.9699" width="35.3569" height="18.4724" />
+        <rect x="283.3078" y="85.387" width="35.3569" height="18.4724" />
+        <rect x="397.8867" y="70.1223" width="35.3569" height="18.4724" />
+      </g>
+      <polygon points="165.091,217.879 303.052,114.333 228.689,112.377 99.209,147.433 144.840,199.424" fill="none" stroke="#888888" stroke-width="3.665" stroke-opacity="0.3" />
+      <g id="analytical-cache-macros">
+        <rect x="81.0761" y="137.7422" width="36.2669" height="19.3824" id="analytical-macro-A" rx="0.455" fill="#4c72b0" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="284.9184" y="104.642" width="36.2669" height="19.3824" id="analytical-macro-B" rx="0.455" fill="#55a868" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="210.5557" y="102.6856" width="36.2669" height="19.3824" id="analytical-macro-C" rx="0.455" fill="#c44e52" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="126.7065" y="189.7333" width="36.2669" height="19.3824" id="analytical-macro-D" rx="0.455" fill="#8172b2" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="146.9579" y="208.1875" width="36.2669" height="19.3824" id="analytical-macro-E" rx="0.455" fill="#ccb974" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+      </g>
+    </g>
+    <g id="analytical-axes">
+      <g id="analytical-grid" stroke="#b0b0b0" stroke-opacity="0.1" stroke-width="1.466">
+        <line x1="40.9487" x2="40.9487" y1="0" y2="268.441" />
+        <line x1="131.9457" x2="131.9457" y1="0" y2="268.441" />
+        <line x1="222.9426" x2="222.9426" y1="0" y2="268.441" />
+        <line x1="313.9396" x2="313.9396" y1="0" y2="268.441" />
+        <line x1="404.9366" x2="404.9366" y1="0" y2="268.441" />
+        <line x1="0" x2="482.284" y1="245.6919" y2="245.6919" />
+        <line x1="0" x2="482.284" y1="200.1934" y2="200.1934" />
+        <line x1="0" x2="482.284" y1="154.6949" y2="154.6949" />
+        <line x1="0" x2="482.284" y1="109.1964" y2="109.1964" />
+        <line x1="0" x2="482.284" y1="63.6979" y2="63.6979" />
+        <line x1="0" x2="482.284" y1="18.1994" y2="18.1994" />
+      </g>
+      <g id="analytical-ticks" stroke="#000000" stroke-width="1.466">
+        <line x1="40.9487" x2="40.9487" y1="268.441" y2="274.851" />
+        <line x1="131.9457" x2="131.9457" y1="268.441" y2="274.851" />
+        <line x1="222.9426" x2="222.9426" y1="268.441" y2="274.851" />
+        <line x1="313.9396" x2="313.9396" y1="268.441" y2="274.851" />
+        <line x1="404.9366" x2="404.9366" y1="268.441" y2="274.851" />
+        <line x1="-6.41" x2="0" y1="245.6919" y2="245.6919" />
+        <line x1="-6.41" x2="0" y1="200.1934" y2="200.1934" />
+        <line x1="-6.41" x2="0" y1="154.6949" y2="154.6949" />
+        <line x1="-6.41" x2="0" y1="109.1964" y2="109.1964" />
+        <line x1="-6.41" x2="0" y1="63.6979" y2="63.6979" />
+        <line x1="-6.41" x2="0" y1="18.1994" y2="18.1994" />
+      </g>
+      <g id="analytical-axis-labels">
+        <text x="40.9487" y="291.001" font-size="12.826" text-anchor="middle">400</text>
+        <text x="131.9457" y="291.001" font-size="12.826" text-anchor="middle">600</text>
+        <text x="222.9426" y="291.001" font-size="12.826" text-anchor="middle">800</text>
+        <text x="313.9396" y="291.001" font-size="12.826" text-anchor="middle">1000</text>
+        <text x="404.9366" y="291.001" font-size="12.826" text-anchor="middle">1200</text>
+        <text x="-12.85" y="250.5619" font-size="12.826" text-anchor="end">0</text>
+        <text x="-12.85" y="205.0634" font-size="12.826" text-anchor="end">100</text>
+        <text x="-12.85" y="159.5649" font-size="12.826" text-anchor="end">200</text>
+        <text x="-12.85" y="114.0664" font-size="12.826" text-anchor="end">300</text>
+        <text x="-12.85" y="68.5679" font-size="12.826" text-anchor="end">400</text>
+        <text x="-12.85" y="23.0694" font-size="12.826" text-anchor="end">500</text>
+        <text x="241.142" y="312.131" font-size="14.66" text-anchor="middle">x (μm)</text>
+        <text x="0" y="0" font-size="14.66" text-anchor="middle" transform="translate(-47.7 134.2205) rotate(-90)">y (μm)</text>
+      </g>
+      <rect x="0" y="0" width="482.284" height="268.441" fill="none" stroke="#000000" stroke-width="1.58" />
+    </g>
+    <g id="analytical-macro-labels" fill="#ffffff" font-weight="bold">
+      <text x="99.2095" y="154.5333" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">A</text>
+      <text x="99.2095" y="154.5333" font-size="25.65" text-anchor="middle">A</text>
+      <text x="303.0519" y="121.4332" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">B</text>
+      <text x="303.0519" y="121.4332" font-size="25.65" text-anchor="middle">B</text>
+      <text x="228.6891" y="119.4767" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">C</text>
+      <text x="228.6891" y="119.4767" font-size="25.65" text-anchor="middle">C</text>
+      <text x="144.8399" y="206.5245" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">D</text>
+      <text x="144.8399" y="206.5245" font-size="25.65" text-anchor="middle">D</text>
+      <text x="165.0913" y="224.9787" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">E</text>
+      <text x="165.0913" y="224.9787" font-size="25.65" text-anchor="middle">E</text>
+    </g>
+    <g id="analytical-displacements" fill="#d62728" stroke="#d62728" stroke-width="1.466" fill-opacity="0.7" stroke-opacity="0.7" stroke-linejoin="round" stroke-linecap="round" />
+    <g id="analytical-caption">
+      <text x="241.142" y="342.815" font-size="20.156" text-anchor="middle" font-weight="bold">(a) Analytical (RePlAce)</text>
+    </g>
+  </g>
+  <g id="greedy" transform="translate(600.895 21.191)">
+    <g id="greedy-floorplan" clip-path="url(#plot-clip)">
+      <polygon points="81.533,100.251 179.937,220.945 332.694,164.973 243.317,137.537" fill="#fbeeee" />
+      <g id="greedy-background-macros" fill="#dfdfdf" fill-opacity="0.4" stroke="#ececec" stroke-width="0.55" stroke-opacity="0.36">
+        <rect x="242.664" y="73.1024" width="35.3569" height="18.4724" />
+        <rect x="331.7864" y="212.205" width="35.3569" height="18.4724" />
+        <rect x="287.7257" y="128.0783" width="35.3569" height="18.4724" />
+        <rect x="23.6933" y="9.0588" width="35.3569" height="18.4724" />
+        <rect x="135.9427" y="148.8028" width="35.3569" height="18.4724" />
+        <rect x="-38.3666" y="148.2296" width="35.3569" height="18.4724" />
+        <rect x="242.9324" y="100.6927" width="35.3569" height="18.4724" />
+        <rect x="344.4259" y="16.425" width="35.3569" height="18.4724" />
+        <rect x="180.7542" y="155.9871" width="35.3569" height="18.4724" />
+        <rect x="197.1382" y="45.3529" width="35.3569" height="18.4724" />
+        <rect x="421.0408" y="207.5869" width="35.3569" height="18.4724" />
+        <rect x="225.4746" y="155.9188" width="35.3569" height="18.4724" />
+        <rect x="2.35" y="37.0494" width="35.3569" height="18.4724" />
+        <rect x="46.8521" y="120.4391" width="35.3569" height="18.4724" />
+        <rect x="-16.5546" y="204.0699" width="35.3569" height="18.4724" />
+        <rect x="332.6191" y="100.174" width="35.3569" height="18.4724" />
+        <rect x="376.8755" y="72.3836" width="35.3569" height="18.4724" />
+        <rect x="180.8179" y="128.3467" width="35.3569" height="18.4724" />
+        <rect x="198.13" y="100.7109" width="35.3569" height="18.4724" />
+        <rect x="453.5313" y="175.7835" width="35.3569" height="18.4724" />
+        <rect x="270.2179" y="155.9825" width="35.3569" height="18.4724" />
+        <rect x="-42.689" y="64.7762" width="35.3569" height="18.4724" />
+        <rect x="1.7904" y="65.0538" width="35.3569" height="18.4724" />
+        <rect x="95.9404" y="176.384" width="35.3569" height="18.4724" />
+        <rect x="-16.2998" y="176.0792" width="35.3569" height="18.4724" />
+        <rect x="421.3775" y="72.4427" width="35.3569" height="18.4724" />
+        <rect x="207.1251" y="211.5726" width="35.3569" height="18.4724" />
+        <rect x="241.8314" y="45.2574" width="35.3569" height="18.4724" />
+        <rect x="364.0813" y="183.9049" width="35.3569" height="18.4724" />
+        <rect x="274.6358" y="183.8139" width="35.3569" height="18.4724" />
+        <rect x="-20.9589" y="9.1543" width="35.3569" height="18.4724" />
+        <rect x="51.1653" y="174.4458" width="35.3569" height="18.4724" />
+        <rect x="332.0412" y="72.3381" width="35.3569" height="18.4724" />
+        <rect x="331.0767" y="44.3792" width="35.3569" height="18.4724" />
+        <rect x="108.6845" y="91.0379" width="35.3569" height="18.4724" />
+        <rect x="377.2258" y="128.0419" width="35.3569" height="18.4724" />
+        <rect x="319.2334" y="183.318" width="35.3569" height="18.4724" />
+        <rect x="2.7458" y="92.8215" width="35.3569" height="18.4724" />
+        <rect x="72.7453" y="208.6925" width="35.3569" height="18.4724" />
+        <rect x="364.0631" y="156.0599" width="35.3569" height="18.4724" />
+        <rect x="377.1985" y="100.3151" width="35.3569" height="18.4724" />
+        <rect x="197.8298" y="73.0615" width="35.3569" height="18.4724" />
+        <rect x="408.8791" y="175.5059" width="35.3569" height="18.4724" />
+        <rect x="332.4644" y="128.0419" width="35.3569" height="18.4724" />
+        <rect x="28.225" y="202.2818" width="35.3569" height="18.4724" />
+        <rect x="117.5704" y="211.5589" width="35.3569" height="18.4724" />
+        <rect x="-42.234" y="120.4573" width="35.3569" height="18.4724" />
+        <rect x="287.3208" y="72.1424" width="35.3569" height="18.4724" />
+        <rect x="375.8654" y="44.5931" width="35.3569" height="18.4724" />
+        <rect x="140.6836" y="183.9914" width="35.3569" height="18.4724" />
+        <rect x="421.9736" y="147.9111" width="35.3569" height="18.4724" />
+        <rect x="252.023" y="211.5862" width="35.3569" height="18.4724" />
+        <rect x="6.413" y="148.2023" width="35.3569" height="18.4724" />
+        <rect x="91.3314" y="146.6508" width="35.3569" height="18.4724" />
+        <rect x="-41.9246" y="92.6304" width="35.3569" height="18.4724" />
+        <rect x="287.8349" y="100.1649" width="35.3569" height="18.4724" />
+        <rect x="421.9326" y="100.1831" width="35.3569" height="18.4724" />
+        <rect x="136.0473" y="120.6984" width="35.3569" height="18.4724" />
+        <rect x="153.2867" y="93.1218" width="35.3569" height="18.4724" />
+        <rect x="376.5752" y="211.5771" width="35.3569" height="18.4724" />
+        <rect x="229.8698" y="183.6592" width="35.3569" height="18.4724" />
+        <rect x="2.3773" y="120.4254" width="35.3569" height="18.4724" />
+        <rect x="91.3769" y="118.7966" width="35.3569" height="18.4724" />
+        <rect x="-42.2658" y="37.1768" width="35.3569" height="18.4724" />
+        <rect x="286.5564" y="44.1199" width="35.3569" height="18.4724" />
+        <rect x="420.7042" y="44.7796" width="35.3569" height="18.4724" />
+      </g>
+      <polygon points="81.533,100.251 179.937,220.945 332.694,164.973 243.317,137.537" fill="none" stroke="#d62728" stroke-width="3.665" stroke-opacity="0.4" />
+      <g id="greedy-cache-macros">
+        <rect x="63.3999" y="90.5602" width="36.2669" height="19.3824" id="greedy-macro-A" rx="0.455" fill="#4c72b0" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="314.5607" y="155.2818" width="36.2669" height="19.3824" id="greedy-macro-B" rx="0.455" fill="#55a868" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="225.1835" y="127.8462" width="36.2669" height="19.3824" id="greedy-macro-C" rx="0.455" fill="#c44e52" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="161.804" y="211.2541" width="36.2669" height="19.3824" id="greedy-macro-D" rx="0.455" fill="#8172b2" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="184.7899" y="183.2998" width="36.2669" height="19.3824" id="greedy-macro-E" rx="0.455" fill="#ccb974" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+      </g>
+    </g>
+    <g id="greedy-axes">
+      <g id="greedy-grid" stroke="#b0b0b0" stroke-opacity="0.1" stroke-width="1.466">
+        <line x1="40.9487" x2="40.9487" y1="0" y2="268.441" />
+        <line x1="131.9457" x2="131.9457" y1="0" y2="268.441" />
+        <line x1="222.9426" x2="222.9426" y1="0" y2="268.441" />
+        <line x1="313.9396" x2="313.9396" y1="0" y2="268.441" />
+        <line x1="404.9366" x2="404.9366" y1="0" y2="268.441" />
+        <line x1="0" x2="482.284" y1="245.6919" y2="245.6919" />
+        <line x1="0" x2="482.284" y1="200.1934" y2="200.1934" />
+        <line x1="0" x2="482.284" y1="154.6949" y2="154.6949" />
+        <line x1="0" x2="482.284" y1="109.1964" y2="109.1964" />
+        <line x1="0" x2="482.284" y1="63.6979" y2="63.6979" />
+        <line x1="0" x2="482.284" y1="18.1994" y2="18.1994" />
+      </g>
+      <g id="greedy-ticks" stroke="#000000" stroke-width="1.466">
+        <line x1="40.9487" x2="40.9487" y1="268.441" y2="274.851" />
+        <line x1="131.9457" x2="131.9457" y1="268.441" y2="274.851" />
+        <line x1="222.9426" x2="222.9426" y1="268.441" y2="274.851" />
+        <line x1="313.9396" x2="313.9396" y1="268.441" y2="274.851" />
+        <line x1="404.9366" x2="404.9366" y1="268.441" y2="274.851" />
+        <line x1="-6.41" x2="0" y1="245.6919" y2="245.6919" />
+        <line x1="-6.41" x2="0" y1="200.1934" y2="200.1934" />
+        <line x1="-6.41" x2="0" y1="154.6949" y2="154.6949" />
+        <line x1="-6.41" x2="0" y1="109.1964" y2="109.1964" />
+        <line x1="-6.41" x2="0" y1="63.6979" y2="63.6979" />
+        <line x1="-6.41" x2="0" y1="18.1994" y2="18.1994" />
+      </g>
+      <g id="greedy-axis-labels">
+        <text x="40.9487" y="291.001" font-size="12.826" text-anchor="middle">400</text>
+        <text x="131.9457" y="291.001" font-size="12.826" text-anchor="middle">600</text>
+        <text x="222.9426" y="291.001" font-size="12.826" text-anchor="middle">800</text>
+        <text x="313.9396" y="291.001" font-size="12.826" text-anchor="middle">1000</text>
+        <text x="404.9366" y="291.001" font-size="12.826" text-anchor="middle">1200</text>
+        <text x="241.142" y="312.131" font-size="14.66" text-anchor="middle">x (μm)</text>
+      </g>
+      <rect x="0" y="0" width="482.284" height="268.441" fill="none" stroke="#000000" stroke-width="1.58" />
+    </g>
+    <g id="greedy-macro-labels" fill="#ffffff" font-weight="bold">
+      <text x="81.5333" y="107.3514" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">A</text>
+      <text x="81.5333" y="107.3514" font-size="25.65" text-anchor="middle">A</text>
+      <text x="332.6941" y="172.073" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">B</text>
+      <text x="332.6941" y="172.073" font-size="25.65" text-anchor="middle">B</text>
+      <text x="243.3169" y="144.6374" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">C</text>
+      <text x="243.3169" y="144.6374" font-size="25.65" text-anchor="middle">C</text>
+      <text x="179.9375" y="228.0453" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">D</text>
+      <text x="179.9375" y="228.0453" font-size="25.65" text-anchor="middle">D</text>
+      <text x="202.9233" y="200.091" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">E</text>
+      <text x="202.9233" y="200.091" font-size="25.65" text-anchor="middle">E</text>
+    </g>
+    <g id="greedy-displacements" fill="#d62728" stroke="#d62728" stroke-width="1.466" fill-opacity="0.7" stroke-opacity="0.7" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M 95.338,143.530 C 85.574,132.824 80.837,120.771 81.142,107.376" fill="none" />
+      <polygon points="84.639,114.788 81.142,107.376 77.311,114.621" />
+      <path d="M 307.543,117.491 C 321.552,128.092 329.678,141.555 331.916,157.880" fill="none" />
+      <polygon points="327.289,151.116 331.916,157.880 334.551,150.120" />
+      <path d="M 233.057,115.716 C 238.007,120.139 241.065,125.062 242.229,130.485" fill="none" />
+      <polygon points="237.107,124.088 242.229,130.485 244.274,122.549" />
+      <path d="M 147.975,203.938 C 154.763,212.696 163.067,218.015 172.881,219.890" fill="none" />
+      <polygon points="164.993,222.114 172.881,219.890 166.368,214.915" />
+      <path d="M 168.062,213.251 C 175.360,202.982 184.637,196.640 195.889,194.229" fill="none" />
+      <polygon points="189.490,199.348 195.889,194.229 187.954,192.181" />
+    </g>
+    <g id="greedy-caption">
+      <text x="103.902" y="348" font-size="20.156" text-anchor="start" font-weight="bold">(b) Greedy (</text>
+      <text x="240.712" y="348.05" font-size="29.1" text-anchor="start" font-family="DejaVu Sans">∑</text>
+      <text x="260.592" y="348" font-size="20.156" text-anchor="start">‖</text>
+      <text x="274.592" y="348" font-size="20.156" text-anchor="start">⋅</text>
+      <text x="284.932" y="348" font-size="20.156" text-anchor="start">‖</text>
+      <text x="295.202" y="351.3" font-size="14.109" text-anchor="start">2</text>
+      <text x="308.652" y="348" font-size="20.156" text-anchor="start">=</text>
+      <text x="329.472" y="348" font-size="20.156" text-anchor="start">494</text>
+      <text x="367.942" y="348" font-size="20.156" text-anchor="start" font-weight="bold">)</text>
+    </g>
+  </g>
+  <g id="lp" transform="translate(1121.762 21.191)">
+    <g id="lp-floorplan" clip-path="url(#plot-clip)">
+      <polygon points="103.468,93.135 192.381,230.996 414.664,37.991 281.294,37.991" fill="#fbf1e6" />
+      <g id="lp-background-macros" fill="#dfdfdf" fill-opacity="0.4" stroke="#ececec" stroke-width="0.55" stroke-opacity="0.36">
+        <rect x="308.0726" y="28.7551" width="35.3569" height="18.4724" />
+        <rect x="485.899" y="221.7597" width="35.3569" height="18.4724" />
+        <rect x="352.5292" y="111.4713" width="35.3569" height="18.4724" />
+        <rect x="130.2463" y="166.6155" width="35.3569" height="18.4724" />
+        <rect x="-47.5801" y="56.3271" width="35.3569" height="18.4724" />
+        <rect x="308.0726" y="56.3271" width="35.3569" height="18.4724" />
+        <rect x="174.7029" y="139.0434" width="35.3569" height="18.4724" />
+        <rect x="263.616" y="-26.3891" width="35.3569" height="18.4724" />
+        <rect x="308.0726" y="139.0434" width="35.3569" height="18.4724" />
+        <rect x="-3.1235" y="-26.3891" width="35.3569" height="18.4724" />
+        <rect x="41.3331" y="111.4713" width="35.3569" height="18.4724" />
+        <rect x="-3.1235" y="139.0434" width="35.3569" height="18.4724" />
+        <rect x="441.4424" y="83.8992" width="35.3569" height="18.4724" />
+        <rect x="485.899" y="1.183" width="35.3569" height="18.4724" />
+        <rect x="219.1594" y="139.0434" width="35.3569" height="18.4724" />
+        <rect x="263.616" y="56.3271" width="35.3569" height="18.4724" />
+        <rect x="352.5292" y="139.0434" width="35.3569" height="18.4724" />
+        <rect x="-3.1235" y="1.183" width="35.3569" height="18.4724" />
+        <rect x="85.7897" y="166.6155" width="35.3569" height="18.4724" />
+        <rect x="-47.5801" y="111.4713" width="35.3569" height="18.4724" />
+        <rect x="219.1594" y="166.6155" width="35.3569" height="18.4724" />
+        <rect x="308.0726" y="-26.3891" width="35.3569" height="18.4724" />
+        <rect x="485.899" y="111.4713" width="35.3569" height="18.4724" />
+        <rect x="396.9858" y="194.1876" width="35.3569" height="18.4724" />
+        <rect x="41.3331" y="166.6155" width="35.3569" height="18.4724" />
+        <rect x="-47.5801" y="139.0434" width="35.3569" height="18.4724" />
+        <rect x="441.4424" y="1.183" width="35.3569" height="18.4724" />
+        <rect x="441.4424" y="-26.3891" width="35.3569" height="18.4724" />
+        <rect x="174.7029" y="28.7551" width="35.3569" height="18.4724" />
+        <rect x="485.899" y="83.8992" width="35.3569" height="18.4724" />
+        <rect x="441.4424" y="139.0434" width="35.3569" height="18.4724" />
+        <rect x="-3.1235" y="83.8992" width="35.3569" height="18.4724" />
+        <rect x="41.3331" y="194.1876" width="35.3569" height="18.4724" />
+        <rect x="-47.5801" y="166.6155" width="35.3569" height="18.4724" />
+        <rect x="441.4424" y="28.7551" width="35.3569" height="18.4724" />
+        <rect x="485.899" y="-26.3891" width="35.3569" height="18.4724" />
+        <rect x="263.616" y="1.183" width="35.3569" height="18.4724" />
+        <rect x="485.899" y="139.0434" width="35.3569" height="18.4724" />
+        <rect x="441.4424" y="111.4713" width="35.3569" height="18.4724" />
+        <rect x="-3.1235" y="194.1876" width="35.3569" height="18.4724" />
+        <rect x="85.7897" y="194.1876" width="35.3569" height="18.4724" />
+        <rect x="-47.5801" y="28.7551" width="35.3569" height="18.4724" />
+        <rect x="396.9858" y="-26.3891" width="35.3569" height="18.4724" />
+        <rect x="130.2463" y="221.7597" width="35.3569" height="18.4724" />
+        <rect x="352.5292" y="166.6155" width="35.3569" height="18.4724" />
+        <rect x="-3.1235" y="166.6155" width="35.3569" height="18.4724" />
+        <rect x="41.3331" y="221.7597" width="35.3569" height="18.4724" />
+        <rect x="-47.5801" y="1.183" width="35.3569" height="18.4724" />
+        <rect x="352.5292" y="83.8992" width="35.3569" height="18.4724" />
+        <rect x="130.2463" y="139.0434" width="35.3569" height="18.4724" />
+        <rect x="174.7029" y="1.183" width="35.3569" height="18.4724" />
+        <rect x="485.899" y="194.1876" width="35.3569" height="18.4724" />
+        <rect x="308.0726" y="111.4713" width="35.3569" height="18.4724" />
+        <rect x="-3.1235" y="56.3271" width="35.3569" height="18.4724" />
+        <rect x="85.7897" y="139.0434" width="35.3569" height="18.4724" />
+        <rect x="-47.5801" y="-26.3891" width="35.3569" height="18.4724" />
+        <rect x="396.9858" y="1.183" width="35.3569" height="18.4724" />
+      </g>
+      <polygon points="103.468,93.135 192.381,230.996 414.664,37.991 281.294,37.991" fill="none" stroke="#e07000" stroke-width="3.665" stroke-opacity="0.5" />
+      <g id="lp-cache-macros">
+        <rect x="85.3347" y="83.4442" width="36.2669" height="19.3824" id="lp-macro-A" rx="0.455" fill="#4c72b0" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="396.5308" y="28.3001" width="36.2669" height="19.3824" id="lp-macro-B" rx="0.455" fill="#55a868" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="263.161" y="28.3001" width="36.2669" height="19.3824" id="lp-macro-C" rx="0.455" fill="#c44e52" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="174.2479" y="193.7326" width="36.2669" height="19.3824" id="lp-macro-D" rx="0.455" fill="#8172b2" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="174.2479" y="221.3047" width="36.2669" height="19.3824" id="lp-macro-E" rx="0.455" fill="#ccb974" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+      </g>
+    </g>
+    <g id="lp-axes">
+      <g id="lp-grid" stroke="#b0b0b0" stroke-opacity="0.1" stroke-width="1.466">
+        <line x1="40.9487" x2="40.9487" y1="0" y2="268.441" />
+        <line x1="131.9457" x2="131.9457" y1="0" y2="268.441" />
+        <line x1="222.9426" x2="222.9426" y1="0" y2="268.441" />
+        <line x1="313.9396" x2="313.9396" y1="0" y2="268.441" />
+        <line x1="404.9366" x2="404.9366" y1="0" y2="268.441" />
+        <line x1="0" x2="482.284" y1="245.6919" y2="245.6919" />
+        <line x1="0" x2="482.284" y1="200.1934" y2="200.1934" />
+        <line x1="0" x2="482.284" y1="154.6949" y2="154.6949" />
+        <line x1="0" x2="482.284" y1="109.1964" y2="109.1964" />
+        <line x1="0" x2="482.284" y1="63.6979" y2="63.6979" />
+        <line x1="0" x2="482.284" y1="18.1994" y2="18.1994" />
+      </g>
+      <g id="lp-ticks" stroke="#000000" stroke-width="1.466">
+        <line x1="40.9487" x2="40.9487" y1="268.441" y2="274.851" />
+        <line x1="131.9457" x2="131.9457" y1="268.441" y2="274.851" />
+        <line x1="222.9426" x2="222.9426" y1="268.441" y2="274.851" />
+        <line x1="313.9396" x2="313.9396" y1="268.441" y2="274.851" />
+        <line x1="404.9366" x2="404.9366" y1="268.441" y2="274.851" />
+        <line x1="-6.41" x2="0" y1="245.6919" y2="245.6919" />
+        <line x1="-6.41" x2="0" y1="200.1934" y2="200.1934" />
+        <line x1="-6.41" x2="0" y1="154.6949" y2="154.6949" />
+        <line x1="-6.41" x2="0" y1="109.1964" y2="109.1964" />
+        <line x1="-6.41" x2="0" y1="63.6979" y2="63.6979" />
+        <line x1="-6.41" x2="0" y1="18.1994" y2="18.1994" />
+      </g>
+      <g id="lp-axis-labels">
+        <text x="40.9487" y="291.001" font-size="12.826" text-anchor="middle">400</text>
+        <text x="131.9457" y="291.001" font-size="12.826" text-anchor="middle">600</text>
+        <text x="222.9426" y="291.001" font-size="12.826" text-anchor="middle">800</text>
+        <text x="313.9396" y="291.001" font-size="12.826" text-anchor="middle">1000</text>
+        <text x="404.9366" y="291.001" font-size="12.826" text-anchor="middle">1200</text>
+        <text x="241.142" y="312.131" font-size="14.66" text-anchor="middle">x (μm)</text>
+      </g>
+      <rect x="0" y="0" width="482.284" height="268.441" fill="none" stroke="#000000" stroke-width="1.58" />
+    </g>
+    <g id="lp-macro-labels" fill="#ffffff" font-weight="bold">
+      <text x="103.4681" y="100.2354" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">A</text>
+      <text x="103.4681" y="100.2354" font-size="25.65" text-anchor="middle">A</text>
+      <text x="414.6642" y="45.0912" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">B</text>
+      <text x="414.6642" y="45.0912" font-size="25.65" text-anchor="middle">B</text>
+      <text x="281.2945" y="45.0912" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">C</text>
+      <text x="281.2945" y="45.0912" font-size="25.65" text-anchor="middle">C</text>
+      <text x="192.3813" y="210.5238" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">D</text>
+      <text x="192.3813" y="210.5238" font-size="25.65" text-anchor="middle">D</text>
+      <text x="192.3813" y="238.0959" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">E</text>
+      <text x="192.3813" y="238.0959" font-size="25.65" text-anchor="middle">E</text>
+    </g>
+    <g id="lp-displacements" fill="#d62728" stroke="#d62728" stroke-width="1.466" fill-opacity="0.7" stroke-opacity="0.7" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M 101.867,142.620 C 109.055,128.319 110.379,114.069 105.839,99.865" fill="none" />
+      <polygon points="111.561,105.731 105.839,99.865 104.580,107.963" />
+      <path d="M 308.493,113.505 C 353.896,105.898 388.093,82.785 411.083,44.165" fill="none" />
+      <polygon points="410.483,52.339 411.083,44.165 404.185,48.589" />
+      <path d="M 233.476,109.679 C 258.937,94.546 274.456,72.989 280.021,45.012" fill="none" />
+      <polygon points="282.185,52.916 280.021,45.012 274.996,51.486" />
+      <path d="M 149.645,202.082 C 161.747,208.074 173.736,209.284 185.620,205.712" fill="none" />
+      <polygon points="179.655,211.332 185.620,205.712 177.546,204.312" />
+      <path d="M 168.754,221.983 C 173.832,226.896 179.337,229.736 185.265,230.491" fill="none" />
+      <polygon points="177.531,233.200 185.265,230.491 178.457,225.929" />
+    </g>
+    <g id="lp-caption">
+      <text x="132.032" y="348" font-size="20.156" text-anchor="start" font-weight="bold">(c) LP (</text>
+      <text x="212.582" y="348.05" font-size="29.1" text-anchor="start" font-family="DejaVu Sans">∑</text>
+      <text x="232.462" y="348" font-size="20.156" text-anchor="start">‖</text>
+      <text x="246.462" y="348" font-size="20.156" text-anchor="start">⋅</text>
+      <text x="256.802" y="348" font-size="20.156" text-anchor="start">‖</text>
+      <text x="267.072" y="351.3" font-size="14.109" text-anchor="start">2</text>
+      <text x="280.522" y="348" font-size="20.156" text-anchor="start">=</text>
+      <text x="301.342" y="348" font-size="20.156" text-anchor="start">789</text>
+      <text x="339.812" y="348" font-size="20.156" text-anchor="start" font-weight="bold">)</text>
+    </g>
+  </g>
+  <g id="ours" transform="translate(1642.629 21.191)">
+    <g id="ours-floorplan" clip-path="url(#plot-clip)">
+      <polygon points="64.267,93.613 157.266,231.455 327.721,66.032 213.447,66.032" fill="#eaf5ea" />
+      <g id="ours-background-macros" fill="#dfdfdf" fill-opacity="0.4" stroke="#ececec" stroke-width="0.55" stroke-opacity="0.36">
+        <rect x="240.2298" y="56.7958" width="35.3569" height="18.4724" />
+        <rect x="346.2231" y="222.6651" width="35.3569" height="18.4724" />
+        <rect x="273.8623" y="139.4757" width="35.3569" height="18.4724" />
+        <rect x="74.4879" y="167.0568" width="35.3569" height="18.4724" />
+        <rect x="-35.8369" y="56.7958" width="35.3569" height="18.4724" />
+        <rect x="262.9063" y="84.377" width="35.3569" height="18.4724" />
+        <rect x="347.1149" y="-26.8396" width="35.3569" height="18.4724" />
+        <rect x="135.1283" y="167.0568" width="35.3569" height="18.4724" />
+        <rect x="195.5139" y="1.1875" width="35.3569" height="18.4724" />
+        <rect x="390.6842" y="222.6651" width="35.3569" height="18.4724" />
+        <rect x="229.4012" y="139.4757" width="35.3569" height="18.4724" />
+        <rect x="18.3063" y="-26.3937" width="35.3569" height="18.4724" />
+        <rect x="46.5882" y="111.9263" width="35.3569" height="18.4724" />
+        <rect x="-35.8369" y="111.9263" width="35.3569" height="18.4724" />
+        <rect x="310.0427" y="111.9263" width="35.3569" height="18.4724" />
+        <rect x="399.3472" y="29.2146" width="35.3569" height="18.4724" />
+        <rect x="184.0483" y="195.0839" width="35.3569" height="18.4724" />
+        <rect x="204.0494" y="84.377" width="35.3569" height="18.4724" />
+        <rect x="390.0473" y="167.5027" width="35.3569" height="18.4724" />
+        <rect x="184.0483" y="167.0568" width="35.3569" height="18.4724" />
+        <rect x="-26.1548" y="1.1875" width="35.3569" height="18.4724" />
+        <rect x="23.9117" y="167.0568" width="35.3569" height="18.4724" />
+        <rect x="-35.8369" y="84.377" width="35.3569" height="18.4724" />
+        <rect x="362.6572" y="84.377" width="35.3569" height="18.4724" />
+        <rect x="184.0483" y="222.6651" width="35.3569" height="18.4724" />
+        <rect x="239.975" y="1.1875" width="35.3569" height="18.4724" />
+        <rect x="345.0765" y="167.5027" width="35.3569" height="18.4724" />
+        <rect x="269.4034" y="222.2192" width="35.3569" height="18.4724" />
+        <rect x="23.9117" y="139.4757" width="35.3569" height="18.4724" />
+        <rect x="354.886" y="29.2146" width="35.3569" height="18.4724" />
+        <rect x="284.4361" y="-26.3937" width="35.3569" height="18.4724" />
+        <rect x="114.8723" y="29.2146" width="35.3569" height="18.4724" />
+        <rect x="362.6572" y="111.9263" width="35.3569" height="18.4724" />
+        <rect x="300.7428" y="167.0568" width="35.3569" height="18.4724" />
+        <rect x="9.1338" y="56.7958" width="35.3569" height="18.4724" />
+        <rect x="24.9309" y="194.638" width="35.3569" height="18.4724" />
+        <rect x="310.0427" y="84.377" width="35.3569" height="18.4724" />
+        <rect x="391.576" y="-26.3937" width="35.3569" height="18.4724" />
+        <rect x="240.2298" y="29.2146" width="35.3569" height="18.4724" />
+        <rect x="390.6842" y="195.0839" width="35.3569" height="18.4724" />
+        <rect x="345.0765" y="139.9534" width="35.3569" height="18.4724" />
+        <rect x="-19.5302" y="222.6651" width="35.3569" height="18.4724" />
+        <rect x="69.392" y="195.0839" width="35.3569" height="18.4724" />
+        <rect x="-35.8369" y="29.2146" width="35.3569" height="18.4724" />
+        <rect x="284.4361" y="1.1875" width="35.3569" height="18.4724" />
+        <rect x="347.1149" y="0.7416" width="35.3569" height="18.4724" />
+        <rect x="95.126" y="222.6651" width="35.3569" height="18.4724" />
+        <rect x="390.0473" y="139.9534" width="35.3569" height="18.4724" />
+        <rect x="269.4034" y="194.638" width="35.3569" height="18.4724" />
+        <rect x="-20.5494" y="167.0568" width="35.3569" height="18.4724" />
+        <rect x="24.9309" y="222.6651" width="35.3569" height="18.4724" />
+        <rect x="265.5816" y="111.9263" width="35.3569" height="18.4724" />
+        <rect x="354.886" y="56.7958" width="35.3569" height="18.4724" />
+        <rect x="118.949" y="139.4757" width="35.3569" height="18.4724" />
+        <rect x="184.0483" y="29.2146" width="35.3569" height="18.4724" />
+        <rect x="346.2231" y="195.0839" width="35.3569" height="18.4724" />
+        <rect x="218.5725" y="111.9263" width="35.3569" height="18.4724" />
+        <rect x="9.1338" y="29.2146" width="35.3569" height="18.4724" />
+        <rect x="69.392" y="139.4757" width="35.3569" height="18.4724" />
+        <rect x="-46.5381" y="-26.3937" width="35.3569" height="18.4724" />
+        <rect x="310.0427" y="29.2146" width="35.3569" height="18.4724" />
+        <rect x="391.576" y="1.1875" width="35.3569" height="18.4724" />
+      </g>
+      <polygon points="64.267,93.613 157.266,231.455 327.721,66.032 213.447,66.032" fill="none" stroke="#2ca02c" stroke-width="3.665" stroke-opacity="0.5" />
+      <g id="ours-cache-macros">
+        <rect x="46.1332" y="83.922" width="36.2669" height="19.3824" id="ours-macro-A" rx="0.455" fill="#4c72b0" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="309.5877" y="56.3408" width="36.2669" height="19.3824" id="ours-macro-B" rx="0.455" fill="#55a868" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="195.3137" y="56.3408" width="36.2669" height="19.3824" id="ours-macro-C" rx="0.455" fill="#c44e52" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="139.1321" y="194.183" width="36.2669" height="19.3824" id="ours-macro-D" rx="0.455" fill="#8172b2" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+        <rect x="139.1321" y="221.7642" width="36.2669" height="19.3824" id="ours-macro-E" rx="0.455" fill="#ccb974" stroke="#333332" opacity="0.75" stroke-width="3.298" />
+      </g>
+    </g>
+    <g id="ours-axes">
+      <g id="ours-grid" stroke="#b0b0b0" stroke-opacity="0.1" stroke-width="1.466">
+        <line x1="40.9487" x2="40.9487" y1="0" y2="268.441" />
+        <line x1="131.9457" x2="131.9457" y1="0" y2="268.441" />
+        <line x1="222.9426" x2="222.9426" y1="0" y2="268.441" />
+        <line x1="313.9396" x2="313.9396" y1="0" y2="268.441" />
+        <line x1="404.9366" x2="404.9366" y1="0" y2="268.441" />
+        <line x1="0" x2="482.284" y1="245.6919" y2="245.6919" />
+        <line x1="0" x2="482.284" y1="200.1934" y2="200.1934" />
+        <line x1="0" x2="482.284" y1="154.6949" y2="154.6949" />
+        <line x1="0" x2="482.284" y1="109.1964" y2="109.1964" />
+        <line x1="0" x2="482.284" y1="63.6979" y2="63.6979" />
+        <line x1="0" x2="482.284" y1="18.1994" y2="18.1994" />
+      </g>
+      <g id="ours-ticks" stroke="#000000" stroke-width="1.466">
+        <line x1="40.9487" x2="40.9487" y1="268.441" y2="274.851" />
+        <line x1="131.9457" x2="131.9457" y1="268.441" y2="274.851" />
+        <line x1="222.9426" x2="222.9426" y1="268.441" y2="274.851" />
+        <line x1="313.9396" x2="313.9396" y1="268.441" y2="274.851" />
+        <line x1="404.9366" x2="404.9366" y1="268.441" y2="274.851" />
+        <line x1="-6.41" x2="0" y1="245.6919" y2="245.6919" />
+        <line x1="-6.41" x2="0" y1="200.1934" y2="200.1934" />
+        <line x1="-6.41" x2="0" y1="154.6949" y2="154.6949" />
+        <line x1="-6.41" x2="0" y1="109.1964" y2="109.1964" />
+        <line x1="-6.41" x2="0" y1="63.6979" y2="63.6979" />
+        <line x1="-6.41" x2="0" y1="18.1994" y2="18.1994" />
+      </g>
+      <g id="ours-axis-labels">
+        <text x="40.9487" y="291.001" font-size="12.826" text-anchor="middle">400</text>
+        <text x="131.9457" y="291.001" font-size="12.826" text-anchor="middle">600</text>
+        <text x="222.9426" y="291.001" font-size="12.826" text-anchor="middle">800</text>
+        <text x="313.9396" y="291.001" font-size="12.826" text-anchor="middle">1000</text>
+        <text x="404.9366" y="291.001" font-size="12.826" text-anchor="middle">1200</text>
+        <text x="241.142" y="312.131" font-size="14.66" text-anchor="middle">x (μm)</text>
+      </g>
+      <rect x="0" y="0" width="482.284" height="268.441" fill="none" stroke="#000000" stroke-width="1.58" />
+    </g>
+    <g id="ours-macro-labels" fill="#ffffff" font-weight="bold">
+      <text x="64.2666" y="100.7132" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">A</text>
+      <text x="64.2666" y="100.7132" font-size="25.65" text-anchor="middle">A</text>
+      <text x="327.7211" y="73.132" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">B</text>
+      <text x="327.7211" y="73.132" font-size="25.65" text-anchor="middle">B</text>
+      <text x="213.4471" y="73.132" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">C</text>
+      <text x="213.4471" y="73.132" font-size="25.65" text-anchor="middle">C</text>
+      <text x="157.2656" y="210.9742" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">D</text>
+      <text x="157.2656" y="210.9742" font-size="25.65" text-anchor="middle">D</text>
+      <text x="157.2656" y="238.5554" font-size="25.65" text-anchor="middle" stroke="#333332" stroke-width="3.665" stroke-linejoin="round">E</text>
+      <text x="157.2656" y="238.5554" font-size="25.65" text-anchor="middle">E</text>
+    </g>
+    <g id="ours-displacements" fill="#d62728" stroke="#d62728" stroke-width="1.466" fill-opacity="0.7" stroke-opacity="0.7" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M 94.564,144.503 C 78.330,133.506 68.589,118.892 65.340,100.665" fill="none" />
+      <polygon points="70.235,107.239 65.340,100.665 63.018,108.525" />
+      <path d="M 307.356,110.907 C 319.413,100.511 326.070,87.926 327.330,73.157" fill="none" />
+      <polygon points="330.358,80.772 327.330,73.157 323.055,80.149" />
+      <path d="M 229.262,106.903 C 230.100,93.031 226.414,81.183 218.202,71.351" fill="none" />
+      <polygon points="225.714,74.627 218.202,71.351 220.088,79.326" />
+      <path d="M 149.262,202.691 C 150.072,203.073 150.382,203.242 150.191,203.196" fill="none" />
+      <polygon points="142.000,202.912 150.191,203.196 145.504,196.474" />
+      <path d="M 160.983,221.523 C 159.854,222.893 159.172,223.898 158.935,224.535" fill="none" />
+      <polygon points="160.019,216.412 158.935,224.535 166.084,220.528" />
+    </g>
+    <g id="ours-caption">
+      <text x="117.887" y="348" font-size="20.156" text-anchor="start" font-weight="bold">(d) Ours (</text>
+      <text x="226.727" y="348.05" font-size="29.1" text-anchor="start" font-family="DejaVu Sans">∑</text>
+      <text x="246.607" y="348" font-size="20.156" text-anchor="start">‖</text>
+      <text x="260.607" y="348" font-size="20.156" text-anchor="start">⋅</text>
+      <text x="270.947" y="348" font-size="20.156" text-anchor="start">‖</text>
+      <text x="281.217" y="351.3" font-size="14.109" text-anchor="start">2</text>
+      <text x="294.667" y="348" font-size="20.156" text-anchor="start">=</text>
+      <text x="315.487" y="348" font-size="20.156" text-anchor="start">431</text>
+      <text x="353.957" y="348" font-size="20.156" text-anchor="start" font-weight="bold">)</text>
+    </g>
+  </g>
+</svg>

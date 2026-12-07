@@ -1,0 +1,198 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1092" height="628" viewBox="0 0 1092 628">
+  <title>HLSDebugger encoder, decoder, predictions and training losses</title>
+  <rect width="1092" height="628" fill="#ffffff" />
+  <defs>
+    <filter id="edge-softening" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="0.35" />
+    </filter>
+  </defs>
+  <g id="architecture" filter="url(#edge-softening)">
+    <g id="buggy-input">
+      <path d="M22.3 35.83 H225.07999999999998 L257.08 67.83 V227.93 H22.3 Z" stroke="#042433" fill="#ffffff" stroke-width="2.25" />
+      <text id="input-title" transform="translate(29.3995 68.4475) scale(1.12905 1.01692)" font-family="Lato" font-size="23" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.53" letter-spacing="0.0" stroke-linejoin="round" dx="0.18 -0.09 0.27 0 -0.27 -0.09 -1.24 -0.35 0.97 0.62 -1.15 1.51 0.44 0.44">Buggy HLS Code</text>
+      <path d="M30 70.15 h194" stroke="#000000" fill="none" stroke-width="1.05" />
+      <text id="input-line-0" transform="translate(34.212 96.95) scale(0.8075 0.86364)" font-family="DejaVu Serif" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.305" letter-spacing="0.0" stroke-linejoin="round">...</text>
+      <text id="input-line-1" transform="translate(34.4 128.365) scale(1.0114 1.01469)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.155" letter-spacing="0.0" stroke-linejoin="round" dx="-0.3 0.4 -0.1 -0.2 0.49 -0.2 -0.3 0.2 0.1 0 -0.2">#pragma HLS</text>
+      <text id="input-line-2" transform="translate(34.191 159.975) scale(1.01141 1.01293)" font-family="Liberation Serif" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.08" letter-spacing="0.0" stroke-linejoin="round" dx="0.1 0.1 0.2 -0.3 0.2 -0.89 0.69 -0.3 0.3 0.2 -0.1 -0.1 -0.2 -0.1 0.2">array_partition</text>
+      <text id="input-line-3" transform="translate(34.493 191.16) scale(1.01466 0.98615)" font-family="Liberation Serif" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.155" letter-spacing="-0.05" stroke-linejoin="round" dx="-0.3 0.39 0 -0.49 0">dim=2</text>
+      <text id="input-line-4" transform="translate(34.238 221.906) scale(1.02206 0.9427)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.305" letter-spacing="0.0" stroke-linejoin="round">…</text>
+      <text id="input-symbol-left" transform="translate(154.863 205.725) scale(0.76829 0.95933)" font-family="DejaVu Sans" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.001" letter-spacing="-0.05" stroke-linejoin="round">[</text>
+      <text id="input-symbol-base" transform="translate(165.359 203.987) scale(0.81765 0.95042)" font-family="Nimbus Roman" font-size="26" font-weight="bold" font-style="italic" stroke="#000000" stroke-width="0.945" letter-spacing="-0.3" stroke-linejoin="round">C</text>
+      <text id="input-symbol-sub" transform="translate(180.273 209.369) scale(1.18147 0.96535)" font-family="Nimbus Roman" font-size="21" font-weight="bold" font-style="italic" stroke="#000000" stroke-width="0.195" letter-spacing="0.0" stroke-linejoin="round" dx="0.25 -0.68 0 0.76 -0.17">buggy</text>
+      <text id="input-symbol-right" transform="translate(242.8 205.725) scale(0.75 0.95127)" font-family="DejaVu Sans" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.23" letter-spacing="0.0" stroke-linejoin="round">]</text>
+      <path d="M265 88.4 H294.5 V79.4 L312 97.4 L294.5 115.4 V106.4 H265 Z" stroke="#042433" fill="#ffffff" stroke-width="2.25" />
+    </g>
+    <g id="encoder">
+      <rect x="322.24" y="38.03" width="148.7" height="126.31" rx="21" fill="#ffffff" stroke="#042433" stroke-width="2.25" />
+      <text id="encoder-label" transform="translate(343.659 63.792) scale(1.06256 1.02035)" font-family="Inter" font-size="23" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.08" letter-spacing="0.025" stroke-linejoin="round" dx="0.09 0.09 -0.28 -0.09 0.09 -0.09 0.28">Encoder</text>
+      <rect x="345.1" y="77.1" width="30.8" height="76.4" rx="5" fill="#f8cecc" stroke="#622c0f" stroke-width="2.25" />
+      <rect x="419.4" y="77.1" width="30.8" height="76.4" rx="5" fill="#f8cecc" stroke="#622c0f" stroke-width="2.25" />
+      <text id="encoder-ellipsis" transform="translate(388.283 117.588) scale(1.07317 1.03125)" font-family="Liberation Serif" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.23" letter-spacing="0.0" stroke-linejoin="round">...</text>
+    </g>
+    <g id="encoded-representations">
+      <rect x="479.82" y="25.92" width="78.49" height="149.53" rx="13.5" fill="#f8cecc" stroke="#622c0f" stroke-width="2.25" />
+      <rect x="487.73" y="36.76" width="63.27" height="36.26" rx="6" fill="#f8cecc" stroke="#622c0f" stroke-width="2.25" />
+      <rect x="487.73" y="87.67" width="63.27" height="75.67" rx="11" fill="#f8cecc" stroke="#622c0f" stroke-width="2.25" />
+      <text id="cls-base" transform="translate(495.8 63.394) scale(0.90361 1.02874)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="italic" stroke="#000000" stroke-width="0.42" letter-spacing="0.0" stroke-linejoin="round">E</text>
+      <text id="cls-sub" transform="translate(510.299 68.6295) scale(1.06473 0.93421)" font-family="Liberation Serif" font-size="21" font-weight="normal" font-style="italic" stroke="#000000" stroke-width="0.42" letter-spacing="0.225" stroke-linejoin="round">cls</text>
+      <text id="tokens-open" transform="translate(492.697 134.495) scale(1.05591 1.04652)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.53" letter-spacing="-0.1" stroke-linejoin="round">{</text>
+      <text id="tokens-base" transform="translate(505.25 133.994) scale(0.90663 1.02874)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="italic" stroke="#000000" stroke-width="0.27" letter-spacing="0.0" stroke-linejoin="round">E</text>
+      <text id="tokens-sub" transform="translate(519.742 139.834) scale(1.04167 1.00704)" font-family="Nimbus Roman" font-size="21" font-weight="normal" font-style="italic" stroke="#000000" stroke-width="0.57" letter-spacing="-0.3" stroke-linejoin="round">i</text>
+      <text id="tokens-close" transform="translate(527.806 134.43) scale(0.89516 1.02899)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.83" letter-spacing="0.0" stroke-linejoin="round">}</text>
+    </g>
+    <g id="prediction-heads">
+      <rect x="569.4" y="21.8" width="104.3" height="195.5" rx="21" fill="#ffffff" stroke="#042433" stroke-width="2.25" stroke-dasharray="9 6.3" />
+      <rect x="580.9" y="31.1" width="82.4" height="44.3" rx="7" fill="#ffffff" stroke="#042433" stroke-width="2.25" />
+      <text id="type-base" transform="translate(589.079 59.189) scale(0.89604 1.03824)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="italic" stroke="#000000" stroke-width="0.12" letter-spacing="-0.3" stroke-linejoin="round">H</text>
+      <text id="type-sub" transform="translate(606.259 64.036) scale(1.23547 0.99229)" font-family="Nimbus Roman" font-size="21" font-weight="normal" font-style="italic" stroke="#000000" stroke-width="0.27" letter-spacing="-0.025" stroke-linejoin="round" dx="-0.4 0.65 0.32 -1.13">type</text>
+      <path d="M551 53.5 H574" stroke="#000000" fill="none" stroke-width="2.25" />
+      <path d="M573 49.0 l8 4.5 l-8 4.5 Z" stroke="none" fill="#000000" stroke-width="2.25" />
+      <path d="M666.3 41.325 H684.1999999999999 V32.45 L701.8 50.2 L684.1999999999999 67.95 V59.075 H666.3 Z" stroke="#042433" fill="#ffffff" stroke-width="2.25" />
+      <rect x="580.9" y="116.2" width="79.6" height="44.3" rx="7" fill="#ffffff" stroke="#042433" stroke-width="2.25" />
+      <text id="bug-base" transform="translate(589.179 145.04) scale(0.89604 1.04885)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="italic" stroke="#000000" stroke-width="0.12" letter-spacing="0.0" stroke-linejoin="round">H</text>
+      <text id="bug-sub" transform="translate(606.017 149.934) scale(1.12653 0.90576)" font-family="Liberation Serif" font-size="21" font-weight="normal" font-style="italic" stroke="#000000" stroke-width="0.27" letter-spacing="0.225" stroke-linejoin="round">bug</text>
+      <path d="M551 138.7 H574" stroke="#000000" fill="none" stroke-width="2.25" />
+      <path d="M573 134.2 l8 4.5 l-8 4.5 Z" stroke="none" fill="#000000" stroke-width="2.25" />
+      <path d="M666.3 130.825 H684.1999999999999 V121.94999999999999 L701.8 139.7 L684.1999999999999 157.45 V148.575 H666.3 Z" stroke="#042433" fill="#ffffff" stroke-width="2.25" />
+      <text id="heads-label" transform="translate(589.197 202.142) scale(1.01013 1.01923)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.155" letter-spacing="0.05" stroke-linejoin="round" dx="-0.2 0.4 -0.2 -0.1 0.2">Heads</text>
+    </g>
+    <g id="decoder">
+      <rect x="306.99" y="240.93" width="220.5" height="125.64" rx="21" fill="#ffffff" stroke="#042433" stroke-width="2.25" />
+      <rect x="335.85" y="255.57" width="30.8" height="76.8" rx="5" fill="#f8cecc" stroke="#622c0f" stroke-width="2.25" />
+      <rect x="394.68" y="254.91" width="30.8" height="76.8" rx="5" fill="#f8cecc" stroke="#622c0f" stroke-width="2.25" />
+      <rect x="471.84" y="250.51" width="30.8" height="76.8" rx="5" fill="#f8cecc" stroke="#622c0f" stroke-width="2.25" />
+      <text id="decoder-ellipsis" transform="translate(437.833 322.738) scale(1.07317 1.03125)" font-family="Liberation Serif" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.38" letter-spacing="0.0" stroke-linejoin="round">...</text>
+      <text id="decoder-label" transform="translate(373.803 357.036) scale(1.0693 1.01474)" font-family="Inter" font-size="23" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.155" letter-spacing="0.0" stroke-linejoin="round" dx="0.09 0.09 0 -0.19 0 -0.09 0.09">Decoder</text>
+    </g>
+    <g id="cross-attention">
+      <path d="M519 175.5 V208.4 H317.7 V294 H328" stroke="#e97132" fill="none" stroke-width="2.25" />
+      <path d="M317.7 208.4 V294 H330.8 M317.7 275.9 H330.8" stroke="#e97132" fill="none" stroke-width="2.25" />
+      <path d="M328.0 271.29999999999995 l9 4.6 l-9 4.6 Z" stroke="none" fill="#e97132" stroke-width="2.25" />
+      <path d="M328.0 289.4 l9 4.6 l-9 4.6 Z" stroke="none" fill="#e97132" stroke-width="2.25" />
+      <path d="M376.2 208.4 V293.2 H388.6 M376.2 273.5 H388.6" stroke="#e97132" fill="none" stroke-width="2.25" />
+      <path d="M385.8 268.9 l9 4.6 l-9 4.6 Z" stroke="none" fill="#e97132" stroke-width="2.25" />
+      <path d="M385.8 288.59999999999997 l9 4.6 l-9 4.6 Z" stroke="none" fill="#e97132" stroke-width="2.25" />
+      <path d="M445.9 208.4 V289.2 H465.4 M445.9 273.6 H465.4" stroke="#e97132" fill="none" stroke-width="2.25" />
+      <path d="M462.59999999999997 269.0 l9 4.6 l-9 4.6 Z" stroke="none" fill="#e97132" stroke-width="2.25" />
+      <path d="M462.59999999999997 284.59999999999997 l9 4.6 l-9 4.6 Z" stroke="none" fill="#e97132" stroke-width="2.25" />
+    </g>
+    <g id="autoregressive-decoding">
+      <text id="prefix" transform="translate(33.975 304.9) scale(1.0 1.00437)" font-family="Liberation Serif" font-size="29" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.08" letter-spacing="0.0" stroke-linejoin="round" dx="-0.2 0.2 0.3 0 -0.5 0.4 0.1 -0.2 0.2 -0.3 0.1 -1.9">&lt; start/&gt;||{</text>
+      <text id="prior-token" transform="translate(155.847 304.693) scale(0.94068 0.98592)" font-family="Liberation Serif" font-size="29" font-weight="normal" font-style="italic" stroke="#000000" stroke-width="0.495" letter-spacing="-0.25" stroke-linejoin="round">c</text>
+      <text id="token-index" transform="translate(167.786 311.948) scale(1.13636 0.9981)" font-family="Liberation Serif" font-size="22" font-weight="normal" font-style="italic" stroke="#000000" stroke-width="0.12" letter-spacing="0.0" stroke-linejoin="round">i</text>
+      <text id="token-range" transform="translate(169.521 294.741) scale(1.10737 1.05518)" font-family="Liberation Serif" font-size="23" font-weight="normal" font-style="italic" stroke="#000000" stroke-width="0.42" letter-spacing="0.025" stroke-linejoin="round">i&lt;k</text>
+      <text id="end-brace" transform="translate(207.562 306.447) scale(0.77586 1.0047)" font-family="DejaVu Serif" font-size="29" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.38" letter-spacing="0.0" stroke-linejoin="round">}</text>
+      <path d="M247.1 284.0 H274.4 V274.40000000000003 L293.9 293.6 L274.4 312.8 V303.20000000000005 H247.1 Z" stroke="#042433" fill="#ffffff" stroke-width="2.25" />
+      <path d="M537.2 279.3 H565.0 V268.6 L585.6 290 L565.0 311.4 V300.7 H537.2 Z" stroke="#042433" fill="#ffffff" stroke-width="2.25" />
+      <text id="next-token-base" transform="translate(593.4 295.417) scale(1.0 1.08333)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="italic" stroke="#000000" stroke-width="0.42" letter-spacing="-0.2" stroke-linejoin="round">c</text>
+      <text id="next-token-sub" transform="translate(604.697 301.03) scale(1.08889 0.87611)" font-family="Liberation Serif" font-size="21" font-weight="normal" font-style="italic" stroke="#000000" stroke-width="0.27" letter-spacing="-0.35" stroke-linejoin="round">k</text>
+      <path d="M638.3 279.3 H666.0 V268.6 L686.9 290 L666.0 311.4 V300.7 H638.3 Z" stroke="#042433" fill="#ffffff" stroke-width="2.25" />
+      <path d="M605.7 303 V387.9 H132 V325" stroke="#000000" fill="none" stroke-width="2.25" />
+      <path d="M127.5 327.4 L132 318.3 L136.5 327.4 Z" stroke="none" fill="#000000" stroke-width="2.25" />
+    </g>
+    <g id="bug-type-prediction">
+      <path d="M702.54 23.03 H1055.67 L1070.17 37.53 V109.27 H702.54 Z" stroke="#042433" fill="#ffffff" stroke-width="2.25" />
+      <rect x="714.6" y="26.6" width="312.35" height="42.59" rx="0" fill="#e2bca1" stroke="#c00000" stroke-width="2.25" />
+      <text id="type-title" transform="translate(725.804 56.919) scale(1.13806 1.01852)" font-family="Lato" font-size="23" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.605" letter-spacing="0.0" stroke-linejoin="round" dx="1.14 -0.09 0.26 -1.32 -0.44 -0.09 0 0.09 0.44 -1.23 -0.09 0.09 0.62 0.35 0.62 1.05 -0.35 0 0.35 0.7">Bug Type Prediction:</text>
+      <text id="type-result" transform="translate(974.577 57.2345) scale(1.00424 1.02399)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.155" letter-spacing="0.025" stroke-linejoin="round">DID</text>
+      <g id="bug-type-prediction-badge-1">
+        <circle cx="1045.4" cy="45.8" r="12.3" fill="white" stroke="#861919" stroke-width="1.15" />
+        <text x="1045.4" y="51.3" text-anchor="middle" font-size="16" font-family="Liberation Sans" fill="#861919">1</text>
+      </g>
+      <text id="pred-type-left" transform="translate(955.889 97.91) scale(0.92568 0.88211)" font-family="Liberation Sans" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.455" letter-spacing="-0.3" stroke-linejoin="round">[</text>
+      <text id="pred-type-base" transform="translate(964.766 97.987) scale(0.91456 0.97081)" font-family="Nimbus Roman" font-size="26" font-weight="bold" font-style="italic" stroke="#000000" stroke-width="0.795" letter-spacing="-0.1" stroke-linejoin="round">T</text>
+      <path d="M966.2 81.6 l6 -4 l6 4" stroke="#000000" fill="none" stroke-width="2" />
+      <text id="pred-type-right" transform="translate(980.741 99.8375) scale(0.78659 0.95127)" font-family="DejaVu Sans" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.38" letter-spacing="-0.05" stroke-linejoin="round">]</text>
+    </g>
+    <g id="bug-location-identification">
+      <path d="M701.61 116.9 H1048.52 L1069.52 137.9 V240.93 H701.61 Z" stroke="#042433" fill="#ffffff" stroke-width="2.25" />
+      <text id="location-title" transform="translate(707.412 147.79) scale(1.06321 0.9698)" font-family="Inter" font-size="23" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.38" letter-spacing="0.0" stroke-linejoin="round" dx="1.79 -0.19 -1.03 -0.56 -0.28 -0.47 0.19 -0.28 0.28 0.19 0.19 0.38 -0.19 -0.19 0.09 0 0.19 0.09 0.28 -0.19 -0.56 0.19 0 0 0.28 0.19 0.28">Bug Location Identification</text>
+      <path d="M709.4 149.75 h319" stroke="#000000" fill="none" stroke-width="1.05" />
+      <g id="bug-location-identification-badge-2">
+        <circle cx="1047.1" cy="146.2" r="12.3" fill="white" stroke="#861919" stroke-width="1.15" />
+        <text x="1047.1" y="151.7" text-anchor="middle" font-size="16" font-family="Liberation Sans" fill="#861919">2</text>
+      </g>
+      <rect x="711.45" y="166.53" width="259.59" height="66.16" rx="0" fill="#a6caed" stroke="#215f9b" stroke-width="2.25" />
+      <text id="location-line1" transform="translate(718.55 191.674) scale(1.01036 1.01783)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.23" letter-spacing="0.0" stroke-linejoin="round" dx="-0.3 0.3 0 -0.3 0.59 -0.2 -0.3 0.2 0.1 0 0">#pragma HLS</text>
+      <text id="location-line2" transform="translate(718.291 223.136) scale(1.01079 0.99375)" font-family="Liberation Serif" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.155" letter-spacing="0.0" stroke-linejoin="round" dx="0.1 0.1 -0.1 0 0.2 -0.89 0.69 -0.3 0.2 0.3 -0.3 0.1 -0.2 -0.1 -0.1 0.3 -0.3 0.3 0.1 -0.49 -0.1">array_partition dim=2</text>
+      <text id="pred-location-left" transform="translate(974.127 227.685) scale(0.78659 0.94492)" font-family="DejaVu Sans" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.305" letter-spacing="-0.05" stroke-linejoin="round">[</text>
+      <text id="pred-location-base" transform="translate(984.816 226.136) scale(1.0573 1.03516)" font-family="Liberation Serif" font-size="26" font-weight="bold" font-style="italic" stroke="#000000" stroke-width="0.42" letter-spacing="-0.1" stroke-linejoin="round">s</text>
+      <path d="M985.1 209 l6 -4 l6 4" stroke="#000000" fill="none" stroke-width="2" />
+      <text id="pred-location-sub" transform="translate(996.619 231.575) scale(1.17278 0.96131)" font-family="Nimbus Roman" font-size="21" font-weight="bold" font-style="italic" stroke="#000000" stroke-width="0.195" letter-spacing="0.075" stroke-linejoin="round" dx="0.26 -0.77 0.09 0.77 -0.17">buggy</text>
+      <text id="pred-location-right" transform="translate(1058.81 227.773) scale(0.76829 0.95325)" font-family="DejaVu Sans" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.23" letter-spacing="0.0" stroke-linejoin="round">]</text>
+    </g>
+    <g id="bug-correction-generation">
+      <path d="M695.55 255.59 H1042.89 L1068.89 281.59000000000003 V410.47 H695.55 Z" stroke="#042433" fill="#ffffff" stroke-width="2.25" />
+      <text id="correction-title" transform="translate(710.669 283.34) scale(1.05844 0.98261)" font-family="Inter" font-size="23" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.305" letter-spacing="0.0" stroke-linejoin="round" dx="0.85 -0.19 -1.04 0.38 -1.23 0.57 0.19 -0.38 -0.19 0.19 0.09 0.57 0.28 0.09 -0.19 -0.09 0.38 -0.19 0.09 0.19 -0.57 0.09 0.28 0.28 0.28">Bug Correction Generation</text>
+      <path d="M711.7 285.34999999999997 h316" stroke="#000000" fill="none" stroke-width="1.05" />
+      <g id="bug-correction-generation-badge-3">
+        <circle cx="1042" cy="278.2" r="12.3" fill="white" stroke="#861919" stroke-width="1.15" />
+        <text x="1042" y="283.7" text-anchor="middle" font-size="16" font-family="Liberation Sans" fill="#861919">3</text>
+      </g>
+      <rect x="706.98" y="303.92" width="289.74" height="67.12" rx="0" fill="#f0b3b1" stroke="#ff0000" stroke-width="2.25" />
+      <text id="generated-line1" transform="translate(723.75 333.762) scale(1.01036 1.01303)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.23" letter-spacing="0.0" stroke-linejoin="round" dx="-0.2 0.1 0.3 -0.3 0.59 -0.2 -0.3 -0 0 0.4 -0.49">#pragma HLS</text>
+      <text id="generated-line2" transform="translate(724.195 365.238) scale(1.0057 0.99282)" font-family="Liberation Serif" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.23" letter-spacing="0.0" stroke-linejoin="round" dx="-0.5 0.3 -0.1 0 0.1 0 0.1 -0.2 0.4 0 0 0.1 0 -0.1 -0.2 0.1 -0.1 0.2 0.1 -0.4 -0.1">array_partition dim=4</text>
+      <text id="generated-label-left" transform="translate(991.914 397.91) scale(0.90541 0.89773)" font-family="Liberation Sans" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.38" letter-spacing="0.0" stroke-linejoin="round">[</text>
+      <text id="generated-label-base" transform="translate(1001.77 398.141) scale(1.125 1.02344)" font-family="Liberation Serif" font-size="26" font-weight="bold" font-style="italic" stroke="#000000" stroke-width="0.42" letter-spacing="-0.2" stroke-linejoin="round">s</text>
+      <text id="generated-label-sub" transform="translate(1015 403.709) scale(1.08974 0.95086)" font-family="Liberation Serif" font-size="21" font-weight="bold" font-style="italic" stroke="#000000" stroke-width="0.27" letter-spacing="0.175" stroke-linejoin="round">gen</text>
+      <text id="generated-label-right" transform="translate(1050.95 398.048) scale(0.93216 0.9063)" font-family="Liberation Sans" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.23" letter-spacing="-0.35" stroke-linejoin="round">]</text>
+    </g>
+    <g id="supervision-examples">
+      <path d="M21.68 435.31 H1040.39 L1068.89 463.81 V605.74 H21.68 Z" stroke="#042433" fill="#ffffff" stroke-width="2.25" />
+      <text id="annotation-title" transform="translate(29.194 471.368) scale(1.12983 1.03049)" font-family="Lato" font-size="23" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.53" letter-spacing="0.0" stroke-linejoin="round" dx="0.27 0 0.27 -0.53 -0.62 -0.53 0.53 0 0.35 0.44 0.27 -0.53 0.27 0.53">Bug Annotation</text>
+      <path d="M29.9 473.25 h182" stroke="#000000" fill="none" stroke-width="1.05" />
+      <g id="supervision-examples-badge-1">
+        <circle cx="231" cy="460.9" r="12.3" fill="white" stroke="#861919" stroke-width="1.15" />
+        <text x="231" y="466.4" text-anchor="middle" font-size="16" font-family="Liberation Sans" fill="#861919">1</text>
+      </g>
+      <text id="target-type-left" transform="translate(250.989 467.604) scale(0.90485 0.89431)" font-family="Liberation Sans" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.53" letter-spacing="-0.15" stroke-linejoin="round">[</text>
+      <text id="target-type-base" transform="translate(259.764 467.846) scale(0.90506 0.98518)" font-family="Nimbus Roman" font-size="26" font-weight="bold" font-style="italic" stroke="#000000" stroke-width="0.72" letter-spacing="0.0" stroke-linejoin="round">T</text>
+      <text id="target-type-right" transform="translate(275.663 469.298) scale(0.75 0.94492)" font-family="DejaVu Sans" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.455" letter-spacing="-0.2" stroke-linejoin="round">]</text>
+      <rect x="29.59" y="489.37" width="282.48" height="42.27" rx="0" fill="#e2bca1" stroke="#c00000" stroke-width="2.25" />
+      <text id="information" transform="translate(40.295 517.576) scale(1.01249 0.99764)" font-family="Nimbus Roman" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.23" letter-spacing="0.0" stroke-linejoin="round" dx="0 -0.3 -0.2 0.49 -0.59 0 0.69 0.1 0 0 -0.4 0.59 -0.3 0 -0.2 0">Bug Information:</text>
+      <text id="information-value" transform="translate(237.399 517.497) scale(1.00112 1.01724)" font-family="Liberation Serif" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.305" letter-spacing="0.05" stroke-linejoin="round">DID</text>
+      <text id="correct-title" transform="translate(351.937 470.543) scale(1.01118 1.00218)" font-family="Nimbus Roman" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.08" letter-spacing="0.0" stroke-linejoin="round" dx="0.1 0.3 -0.1 0.2 -0.59 0 0.3 -0.2 0.2 -0.2 0.1 -0.2 -0.3 0.3 0.3 -0.59">Correct Snippet:</text>
+      <g id="supervision-examples-badge-2">
+        <circle cx="557.9" cy="460.7" r="12.3" fill="white" stroke="#861919" stroke-width="1.15" />
+        <text x="557.9" y="466.2" text-anchor="middle" font-size="16" font-family="Liberation Sans" fill="#861919">2</text>
+      </g>
+      <text id="correct-target-left" transform="translate(575.889 467.089) scale(0.92568 0.90434)" font-family="Liberation Sans" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.455" letter-spacing="-0.05" stroke-linejoin="round">[</text>
+      <text id="correct-target-base" transform="translate(586.056 467.072) scale(1.24141 1.03497)" font-family="Nimbus Roman" font-size="26" font-weight="bold" font-style="italic" stroke="#000000" stroke-width="0.495" letter-spacing="0.0" stroke-linejoin="round">s</text>
+      <text id="correct-target-sub" transform="translate(597.779 472.331) scale(1.14309 0.92308)" font-family="Nimbus Roman" font-size="21" font-weight="bold" font-style="italic" stroke="#000000" stroke-width="0.42" letter-spacing="0.025" stroke-linejoin="round" dx="0.35 -0.7 -0.17 0.7 0.26 -0.35 -0.52">correct</text>
+      <text id="correct-target-right" transform="translate(668.818 467.138) scale(0.90972 0.90384)" font-family="Liberation Sans" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.53" letter-spacing="0.0" stroke-linejoin="round">]</text>
+      <rect x="347.66" y="478.82" width="252.58" height="67.15" rx="0" fill="#a6caec" stroke="#215f9b" stroke-width="2.25" />
+      <text id="correct-line1" transform="translate(352.15 501.989) scale(1.00905 1.01059)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.155" letter-spacing="0.0" stroke-linejoin="round" dx="-0.2 -0.1 0.4 -0.3 0.59 -0.2 -0.3 0.1 0 0.4 -0.5">#pragma HLS</text>
+      <text id="correct-line2" transform="translate(352.382 533.5) scale(1.00573 0.99219)" font-family="Liberation Serif" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.23" letter-spacing="0.0" stroke-linejoin="round" dx="-0.4 0.2 0 -0.1 0.1 -1.09 1.39 -0.3 0.3 0.1 -0.1 0.1 0 -0.1 0 -0.1 0.1 0.1 0.1 0 -0.2">array_partition dim=1</text>
+      <text id="bug-title" transform="translate(740.398 471.238) scale(1.00595 1.0021)" font-family="Nimbus Roman" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.155" letter-spacing="0.0" stroke-linejoin="round" dx="-0.1 -0.2 0.2 0.1 0.1 0 0.2 -0.2 -0.3 0.3 0.4 -0.6">Bug Snippet:</text>
+      <g id="supervision-examples-badge-3">
+        <circle cx="901.6" cy="460.7" r="12.3" fill="white" stroke="#861919" stroke-width="1.15" />
+        <text x="901.6" y="466.2" text-anchor="middle" font-size="16" font-family="Liberation Sans" fill="#861919">3</text>
+      </g>
+      <text id="bug-target-left" transform="translate(920.055 465.91) scale(0.91216 0.88211)" font-family="Liberation Sans" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.68" letter-spacing="0.0" stroke-linejoin="round">[</text>
+      <text id="bug-target-base" transform="translate(930.11 466.286) scale(1.09015 1.03516)" font-family="Liberation Serif" font-size="26" font-weight="bold" font-style="italic" stroke="#000000" stroke-width="0.345" letter-spacing="0.0" stroke-linejoin="round">s</text>
+      <text id="bug-target-sub" transform="translate(941.87 471.481) scale(1.17568 0.95759)" font-family="Nimbus Roman" font-size="21" font-weight="bold" font-style="italic" stroke="#000000" stroke-width="0.195" letter-spacing="0.025" stroke-linejoin="round" dx="0.26 -0.68 0.09 0.6 0">buggy</text>
+      <text id="bug-target-right" transform="translate(1004.81 465.91) scale(0.93056 0.88211)" font-family="Liberation Sans" font-size="26" font-weight="bold" font-style="normal" stroke="#000000" stroke-width="0.455" letter-spacing="0.0" stroke-linejoin="round">]</text>
+      <rect x="733.66" y="480.44" width="252.61" height="60.1" rx="0" fill="#efb3b0" stroke="#ff0000" stroke-width="2.25" />
+      <text id="bug-line1" transform="translate(740.25 502.661) scale(1.00932 1.00453)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.23" letter-spacing="0.0" stroke-linejoin="round" dx="-0.4 0.3 0 -0.2 0.5 -0.2 -0.2 0.2 0.1 0.1 0">#pragma HLS</text>
+      <text id="bug-line2" transform="translate(740.193 534.124) scale(1.00815 0.97731)" font-family="Liberation Serif" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.305" letter-spacing="0.0" stroke-linejoin="round" dx="-0.3 0.4 -0.3 0 0.4 -0.4 0.1 -0.2 0.3 0.3 -0.4 0.2 -0.2 0 -0.1 0.2 -0.2 0.5 -0.1 0.1 -0.6">array_partition dim=2</text>
+    </g>
+    <g id="combined-loss">
+      <g id="combined-loss-badge-1">
+        <circle cx="34.2" cy="576.6" r="12.3" fill="white" stroke="#861919" stroke-width="1.15" />
+        <text x="34.2" y="582.1" text-anchor="middle" font-size="16" font-family="Liberation Sans" fill="#861919">1</text>
+      </g>
+      <text id="loss-1" transform="translate(49.545 585.825) scale(1.00866 1.01545)" font-family="Liberation Serif" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.155" letter-spacing="0.0" stroke-linejoin="round" dx="0 0.1 0.3 -0.4 0.1 -0.2 0.4 -0.1 -0.2 -0.2 0.1 0 0.1 0.1 0 0 -0.1 -0.1 0.2 -0.59 0.69 -0.1 -0.2 0.1 -0.1 -0.1 0.1 -0.1 0.3 -0.3 0.5 -0.2 0 -0.2">MLE Loss For Bug Fixing generation</text>
+      <g id="combined-loss-badge-2">
+        <circle cx="466.9" cy="578.1" r="12.3" fill="white" stroke="#861919" stroke-width="1.15" />
+        <text x="466.9" y="583.6" text-anchor="middle" font-size="16" font-family="Liberation Sans" fill="#861919">2</text>
+      </g>
+      <text id="loss-2" transform="translate(481.595 584.716) scale(1.01249 1.01261)" font-family="Nimbus Roman" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.155" letter-spacing="0.0" stroke-linejoin="round" dx="0.3 -0.2 0.4 -0.49 0.49 -0.4 -0.3 0.59 -0.4 -0.1 0 0.49 -0.4 0.3 -0.1 0.1 -0.2 -0.2 0 0.1 0 -0.3 -0.1 0.2">Bug type prediction Loss</text>
+      <g id="combined-loss-badge-3">
+        <circle cx="775.6" cy="574.2" r="12.3" fill="white" stroke="#861919" stroke-width="1.15" />
+        <text x="775.6" y="579.7" text-anchor="middle" font-size="16" font-family="Liberation Sans" fill="#861919">3</text>
+      </g>
+      <text id="loss-3" transform="translate(790.184 584.392) scale(1.00685 0.9867)" font-family="Liberation Serif" font-size="26" font-weight="normal" font-style="normal" stroke="#000000" stroke-width="0.23" letter-spacing="0.0" stroke-linejoin="round" dx="-0.3 0.1 -0.3 0.1 0.2 0.2 -0.4 0.6 -0.3 0 0 0 0.4 0 -0.6 0.1 0.5 -0.1 0 -0.1 -0.1 0.3 -0.2 0.3 -0.1">Token classification Loss</text>
+    </g>
+  </g>
+</svg>

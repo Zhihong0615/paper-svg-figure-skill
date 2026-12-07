@@ -1,0 +1,333 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1031" height="623" viewBox="0 0 1031 623">
+  <title>Typical multi-head attention flows in prefill and decode</title>
+  <defs>
+    <marker id="arrow-tip" markerWidth="9" markerHeight="9" refX="7.3" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5 0.7 L7.3 4.5 L0.5 8.3" fill="none" stroke="#000000" stroke-width="1.04" />
+    </marker>
+  </defs>
+  <rect width="1031" height="623" fill="#ffffff" />
+  <line id="stage-divider" x1="20.99" y1="301.13" x2="1010.5" y2="296.48" stroke="#434343" stroke-dasharray="4 3.5" />
+  <g id="prefill" stroke-width="1.04">
+    <g id="prefill-connections">
+      <polyline points="125.59,97.83 168,97.83" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="126.27,149.98 168.7,149.98" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="71.51,174 71.51,224.53 162.5,224.53" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="276.85,100.25 301.6,100.4" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="276.85,147.8 301.6,148" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="276.85,224.5 301.6,224.82" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="393.39,103.5 440.1,103.33" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="392.81,148 440.9,147.61" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="389,225.6 645.8,224.11" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="512.22,86.16 588.65,86.16 588.65,104.1" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="511.49,162.28 588.65,162.28 588.65,145.65" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="651.32,122.62 676.1,122.77" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="731.93,122.3 756.7,122.46" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="890.81,121.99 915.58,122.15" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="723.08,230.53 827.86,230.53 827.86,140.22" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="71.51,174 71.51,254.35 862.32,254.35 862.32,136.47" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+    </g>
+    <rect id="prefill-q" x="174.32" y="86.17" width="100.12" height="32.91" rx="5.484999999999999" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <rect id="prefill-k" x="174.34" y="135.79" width="100.11999999999998" height="28.370000000000005" rx="4.728333333333334" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <rect id="prefill-v" x="171.95" y="209.16" width="100.11000000000001" height="30.55000000000001" rx="5.091666666666669" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <rect id="prefill-transpose-q" x="305.59" y="86.16" width="83.11000000000001" height="32.92" rx="5.486666666666667" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <rect id="prefill-transpose-k" x="305.59" y="131.21" width="83.0" height="32.94999999999999" rx="5.4916666666666645" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <rect id="prefill-transpose-v" x="305.59" y="209.16" width="83.11000000000001" height="32.91" rx="5.484999999999999" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <rect id="prefill-softmax" x="511.49" y="109.93" width="137.17999999999995" height="28.409999999999997" rx="4.734999999999999" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <rect id="prefill-map" x="761.66" y="107.43" width="123.51999999999998" height="28.409999999999997" rx="4.734999999999999" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <g id="prefill-input-0" stroke-width="1.09">
+      <rect x="22.45" y="73.53" width="99.71" height="100.51" fill="#f5b7be" stroke="#000000" />
+      <line x1="47.47" x2="47.47" y1="73.53" y2="174.04000000000002" stroke="#000000" />
+      <line x1="72.12" x2="72.12" y1="73.53" y2="174.04000000000002" stroke="#000000" />
+      <line x1="97.14" x2="97.14" y1="73.53" y2="174.04000000000002" stroke="#000000" />
+      <line x1="22.45" x2="122.16" y1="98.73" y2="98.73" stroke="#000000" />
+      <line x1="22.45" x2="122.16" y1="124.0" y2="124.0" stroke="#000000" />
+      <line x1="22.45" x2="122.16" y1="149.02" y2="149.02" stroke="#000000" />
+    </g>
+    <g id="prefill-query-1" stroke-width="1.09">
+      <rect x="447.38" y="88.4" width="23.98" height="35.43" fill="#b188ee" stroke="#000000" />
+      <line x1="459.37" x2="459.37" y1="88.4" y2="123.83000000000001" stroke="#000000" />
+      <line x1="447.38" x2="471.36" y1="99.87" y2="99.87" stroke="#000000" />
+      <line x1="447.38" x2="471.36" y1="111.82000000000001" y2="111.82000000000001" stroke="#000000" />
+      <rect x="481.22" y="88.4" width="23.98" height="35.43" fill="#b188ee" stroke="#000000" />
+      <line x1="493.21000000000004" x2="493.21000000000004" y1="88.4" y2="123.83000000000001" stroke="#000000" />
+      <line x1="481.22" x2="505.20000000000005" y1="99.87" y2="99.87" stroke="#000000" />
+      <line x1="481.22" x2="505.20000000000005" y1="111.82000000000001" y2="111.82000000000001" stroke="#000000" />
+    </g>
+    <g id="prefill-key-2" stroke-width="1.09">
+      <rect x="447.38" y="126.32" width="23.98" height="47.96" fill="#c7e4b3" stroke="#000000" />
+      <line x1="459.37" x2="459.37" y1="126.32" y2="174.28" stroke="#000000" />
+      <line x1="447.38" x2="471.36" y1="138.31" y2="138.31" stroke="#000000" />
+      <line x1="447.38" x2="471.36" y1="150.29999999999998" y2="150.29999999999998" stroke="#000000" />
+      <line x1="447.38" x2="471.36" y1="162.29" y2="162.29" stroke="#000000" />
+      <rect x="481.22" y="126.32" width="23.98" height="47.96" fill="#c7e4b3" stroke="#000000" />
+      <line x1="493.21000000000004" x2="493.21000000000004" y1="126.32" y2="174.28" stroke="#000000" />
+      <line x1="481.22" x2="505.20000000000005" y1="138.31" y2="138.31" stroke="#000000" />
+      <line x1="481.22" x2="505.20000000000005" y1="150.29999999999998" y2="150.29999999999998" stroke="#000000" />
+      <line x1="481.22" x2="505.20000000000005" y1="162.29" y2="162.29" stroke="#000000" />
+    </g>
+    <g id="prefill-value-3" stroke-width="1.09">
+      <rect x="653.15" y="199.09" width="23.98" height="47.96" fill="#f9dbdf" stroke="#000000" />
+      <line x1="665.14" x2="665.14" y1="199.09" y2="247.05" stroke="#000000" />
+      <line x1="653.15" x2="677.13" y1="211.08" y2="211.08" stroke="#000000" />
+      <line x1="653.15" x2="677.13" y1="223.07" y2="223.07" stroke="#000000" />
+      <line x1="653.15" x2="677.13" y1="235.06" y2="235.06" stroke="#000000" />
+      <rect x="686.99" y="199.09" width="23.98" height="47.96" fill="#f9dbdf" stroke="#000000" />
+      <line x1="698.98" x2="698.98" y1="199.09" y2="247.05" stroke="#000000" />
+      <line x1="686.99" x2="710.97" y1="211.08" y2="211.08" stroke="#000000" />
+      <line x1="686.99" x2="710.97" y1="223.07" y2="223.07" stroke="#000000" />
+      <line x1="686.99" x2="710.97" y1="235.06" y2="235.06" stroke="#000000" />
+    </g>
+    <g id="prefill-scores-4" stroke-width="1.09">
+      <rect x="681.1" y="98.25" width="47.96" height="47.96" fill="#fde694" stroke="#000000" />
+      <line x1="693.09" x2="693.09" y1="98.25" y2="146.21" stroke="#000000" />
+      <line x1="705.08" x2="705.08" y1="98.25" y2="146.21" stroke="#000000" />
+      <line x1="717.07" x2="717.07" y1="98.25" y2="146.21" stroke="#000000" />
+      <line x1="681.1" x2="729.0600000000001" y1="110.24" y2="110.24" stroke="#000000" />
+      <line x1="681.1" x2="729.0600000000001" y1="122.23" y2="122.23" stroke="#000000" />
+      <line x1="681.1" x2="729.0600000000001" y1="134.22" y2="134.22" stroke="#000000" />
+    </g>
+    <g id="prefill-scores-5" stroke-width="1.09">
+      <rect x="691.52" y="108.68" width="47.96" height="47.96" fill="#fde694" stroke="#000000" />
+      <line x1="703.51" x2="703.51" y1="108.68" y2="156.64000000000001" stroke="#000000" />
+      <line x1="715.5" x2="715.5" y1="108.68" y2="156.64000000000001" stroke="#000000" />
+      <line x1="727.49" x2="727.49" y1="108.68" y2="156.64000000000001" stroke="#000000" />
+      <line x1="691.52" x2="739.48" y1="120.67" y2="120.67" stroke="#000000" />
+      <line x1="691.52" x2="739.48" y1="132.66" y2="132.66" stroke="#000000" />
+      <line x1="691.52" x2="739.48" y1="144.65" y2="144.65" stroke="#000000" />
+    </g>
+    <g id="prefill-output-6" stroke-width="1.09">
+      <rect x="924.34" y="97.84" width="47.96" height="47.96" fill="#d3f4f1" stroke="#000000" />
+      <line x1="936.33" x2="936.33" y1="97.84" y2="145.8" stroke="#000000" />
+      <line x1="948.32" x2="948.32" y1="97.84" y2="145.8" stroke="#000000" />
+      <line x1="960.3100000000001" x2="960.3100000000001" y1="97.84" y2="145.8" stroke="#000000" />
+      <line x1="924.34" x2="972.3000000000001" y1="109.83" y2="109.83" stroke="#000000" />
+      <line x1="924.34" x2="972.3000000000001" y1="121.82000000000001" y2="121.82000000000001" stroke="#000000" />
+      <line x1="924.34" x2="972.3000000000001" y1="133.81" y2="133.81" stroke="#000000" />
+    </g>
+    <g id="prefill-labels" font-family="Nimbus Roman">
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(184.93 107.64) scale(1 1)" font-style="italic" fill="#000000">Q = W</text>
+      <text x="0" y="0" font-size="13.5" font-family="Nimbus Roman" transform="translate(241.56 112.01) scale(1.01 1)" font-style="italic" fill="#000000">Q</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(254.25 108.14) scale(1.015 1)" font-style="italic" fill="#000000">x</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(55.57 38.08) scale(1.015 1)" font-weight="bold" font-style="italic" fill="#000000">x</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(67.78 43.08) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">n</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(75.85 43.08) scale(0.985 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(89.26 43.08) scale(1 1)" font-weight="bold" font-style="italic" fill="#000000">e</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(20.99 63.89) scale(1.005 1)" fill="#808080">Input Tokens</text>
+      <text x="0" y="0" font-size="29.14" font-family="Liberation Serif" transform="translate(308.18 283.99) scale(1 1)" fill="#000000">(a) Prefilling: Multi-head Attention</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(185.63 154.81) scale(0.995 1)" font-style="italic" fill="#000000">K = W</text>
+      <text x="0" y="0" font-size="13.5" font-family="Nimbus Roman" transform="translate(241.42 158.98) scale(0.995 1)" font-style="italic" fill="#000000">K</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(253.32 155.01) scale(1.015 1)" font-style="italic" fill="#000000">x</text>
+      <text x="0" y="0" font-size="20.91" font-family="Liberation Serif" transform="translate(184.65 228.67) scale(0.995 1)" font-style="italic" fill="#000000">V = W</text>
+      <text x="0" y="0" font-size="13.5" font-family="Nimbus Roman" transform="translate(238.81 233.14) scale(0.99 1)" font-style="italic" fill="#000000">V</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(249.57 228.97) scale(1.015 1)" font-style="italic" fill="#000000">x</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(197.67 37.17) scale(0.995 1)" font-weight="bold" font-style="italic" fill="#000000">KVQ</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(165.04 67.2) scale(0.995 1)" font-weight="bold" font-style="italic" fill="#000000">Generation</text>
+      <text x="0" y="0" font-size="18.77" font-family="Nimbus Roman" transform="translate(316.37 109.03) scale(1 1)" fill="#000000">T(1,0,2)</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(442.15 37.17) scale(1.015 1)" font-weight="bold" font-style="italic" fill="#000000">Q</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(459.94 42.18) scale(1.005 1)" font-weight="bold" font-style="italic" fill="#000000">h</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(468.02 41.88) scale(0.985 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(481.42 42.18) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">n</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(489.49 42.18) scale(0.985 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(502.9 42.18) scale(1 1)" font-weight="bold" font-style="italic" fill="#000000">d</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(451.57 79.06) scale(0.995 1)" fill="#808080">Query</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(448.21 192.06) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">K</text>
+      <text x="0" y="0" font-size="13.5" font-family="Nimbus Roman" transform="translate(462.13 196.23) scale(0.99 1)" font-weight="bold" font-style="italic" fill="#000000">h</text>
+      <text x="0" y="0" font-size="13.5" font-family="DejaVu Sans" transform="translate(468.69 195.93) scale(0.995 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="13.5" font-family="Nimbus Roman" transform="translate(479.82 195.93) scale(1.015 1)" font-weight="bold" font-style="italic" fill="#000000">n</text>
+      <text x="0" y="0" font-size="13.5" font-family="DejaVu Sans" transform="translate(486.57 196.23) scale(1.015 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="13.5" font-family="Nimbus Roman" transform="translate(497.9 196.23) scale(0.99 1)" font-weight="bold" font-style="italic" fill="#000000">d</text>
+      <text x="0" y="0" font-size="20.91" font-family="Liberation Serif" transform="translate(458.56 217.09) scale(1 1)" fill="#808080">Key</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(289.75 37.17) scale(0.995 1)" font-weight="bold" font-style="italic" fill="#000000">Multi-Head</text>
+      <text x="0" y="0" font-size="25.02" font-family="Liberation Serif" transform="translate(296.6 67.2) scale(1 1)" font-weight="bold" font-style="italic" fill="#000000">Transpose</text>
+      <text x="0" y="0" font-size="18.77" font-family="Nimbus Roman" transform="translate(316.31 153.84) scale(1 1)" fill="#000000">T(1,0,2)</text>
+      <text x="0" y="0" font-size="18.77" font-family="Nimbus Roman" transform="translate(316.37 232.03) scale(1 1)" fill="#000000">T(1,0,2)</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(526.32 131.03) scale(0.995 1)" font-style="italic" fill="#000000">P = SM(KQ)</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(684.24 37.17) scale(1.015 1)" font-weight="bold" font-style="italic" fill="#000000">P</text>
+      <text x="0" y="0" font-size="16.27" font-family="Liberation Serif" transform="translate(698.72 42.18) scale(0.995 1)" font-weight="bold" fill="#000000">h</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(707.29 42.18) scale(0.985 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(720.2 41.88) scale(0.99 1)" font-weight="bold" fill="#000000">n</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(728.77 42.18) scale(0.985 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(741.67 41.88) scale(1 1)" font-weight="bold" fill="#000000">n</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(647.26 82.06) scale(1 1)" fill="#808080">Attention Scores</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(537.34 37.17) scale(0.99 1)" font-weight="bold" font-style="italic" fill="#000000">Softmax</text>
+      <text x="0" y="0" font-size="20.91" font-family="Liberation Serif" transform="translate(780.13 128.93) scale(1 1)" font-style="italic" fill="#000000">O =</text>
+      <text x="0" y="0" font-size="20.91" font-family="Liberation Serif" transform="translate(819.4 128.73) scale(0.995 1)" fill="#000000">P</text>
+      <text x="0" y="0" font-size="20.91" font-family="Liberation Serif" transform="translate(830.97 128.93) scale(1 1)" font-style="italic" fill="#000000">V+x</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(792.35 37.17) scale(1 1)" font-weight="bold" font-style="italic" fill="#000000">Output</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(805.17 66.9) scale(1 1)" font-weight="bold" font-style="italic" fill="#000000">Map</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(925.62 37.17) scale(0.995 1)" font-weight="bold" font-style="italic" fill="#000000">O</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(943.71 42.18) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">n</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(951.78 42.18) scale(0.985 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(965.19 42.18) scale(1 1)" font-weight="bold" font-style="italic" fill="#000000">d</text>
+      <text x="0" y="0" font-size="20.91" font-family="Liberation Serif" transform="translate(920.01 88.11) scale(1 1)" fill="#808080">Output</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(653.91 170.1) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">V</text>
+      <text x="0" y="0" font-size="13.5" font-family="Nimbus Roman" transform="translate(667.83 174.07) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">h</text>
+      <text x="0" y="0" font-size="13.5" font-family="DejaVu Sans" transform="translate(674.39 173.97) scale(0.99 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="13.5" font-family="Nimbus Roman" transform="translate(685.71 174.07) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">n</text>
+      <text x="0" y="0" font-size="13.5" font-family="DejaVu Sans" transform="translate(692.27 174.07) scale(0.995 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="13.5" font-family="Nimbus Roman" transform="translate(703.59 174.07) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">d</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(657.39 194.83) scale(1 1)" fill="#808080">Value</text>
+    </g>
+  </g>
+  <g id="decode" stroke-width="1.04">
+    <g id="decode-connections">
+      <polyline points="141.3,390.65 167.8,390.65" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="139.8,410.1 167.8,410.1" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="82.72,412.78 82.72,515.28 170.46,515.28" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="276.07,384.35 300.85,384.52" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="276.07,412.62 300.85,412.78" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="276.07,517.35 300.85,517.53" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="391.61,385.65 444.13,385.36" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="391.61,414.52 444.13,414.41" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="393.18,519.87 657.02,518.9" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="521.13,381.95 589.75,381.95 589.75,395.93" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="521.13,443.32 589.75,443.32 589.75,425.64" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="660.97,409.28 685.75,409.44" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="741.58,408.97 766.36,409.13" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="900.45,408.65 925.23,408.81" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="365.65,465.58 405.62,465.58 405.62,444.21 444.76,444.21" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="604.87,543.4 657.39,543.25" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="728.29,513.46 833.08,513.46 833.08,423.15" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+      <polyline points="82.72,412.78 82.72,568.25 873.53,568.25 873.53,421.91" fill="none" stroke="#000000" marker-end="url(#arrow-tip)" />
+    </g>
+    <rect id="decode-q" x="171.16" y="369.07" width="100.15" height="25.03000000000003" rx="4.171666666666671" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <rect id="decode-k" x="171.16" y="396.84" width="100.15" height="28.400000000000034" rx="4.733333333333339" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <rect id="decode-v" x="171.16" y="499.94" width="100.15" height="30.660000000000025" rx="5.110000000000004" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <rect id="decode-transpose-q" x="304.8" y="372.82" width="83.26999999999998" height="25.660000000000025" rx="4.276666666666671" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <rect id="decode-transpose-k" x="304.8" y="400.56" width="83.12" height="26.49000000000001" rx="4.415000000000002" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <rect id="decode-transpose-v" x="304.8" y="499.94" width="83.26999999999998" height="32.95999999999998" rx="5.49333333333333" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <rect id="decode-softmax" x="521.13" y="396.59" width="137.19000000000005" height="28.400000000000034" rx="4.733333333333339" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <rect id="decode-map" x="771.35" y="394.09" width="123.44999999999993" height="28.400000000000034" rx="4.733333333333339" fill="#dae2f5" stroke="#000000" stroke-width="1.04" />
+    <rect id="decode-k-cache" x="249.16" y="448.85" width="107.85999999999999" height="34.579999999999984" rx="5.763333333333331" fill="#fdd960" stroke="#000000" stroke-width="0.78" />
+    <rect id="decode-v-cache" x="492.09" y="525.34" width="107.82999999999998" height="34.52999999999997" rx="5.7549999999999955" fill="#fdd960" stroke="#000000" stroke-width="0.78" />
+    <g id="decode-input-0" stroke-width="1.09">
+      <rect x="32.07" y="387.73" width="99.71" height="25.2" fill="#f5b7be" stroke="#000000" />
+      <line x1="57.09" x2="57.09" y1="387.73" y2="412.93" stroke="#000000" />
+      <line x1="81.74000000000001" x2="81.74000000000001" y1="387.73" y2="412.93" stroke="#000000" />
+      <line x1="106.75999999999999" x2="106.75999999999999" y1="387.73" y2="412.93" stroke="#000000" />
+    </g>
+    <g id="decode-query-1" stroke-width="1.09">
+      <rect x="457.05" y="378.58" width="23.98" height="11.99" fill="#b188ee" stroke="#000000" />
+      <line x1="469.04" x2="469.04" y1="378.58" y2="390.57" stroke="#000000" />
+      <rect x="490.89" y="378.58" width="23.98" height="11.99" fill="#b188ee" stroke="#000000" />
+      <line x1="502.88" x2="502.88" y1="378.58" y2="390.57" stroke="#000000" />
+    </g>
+    <g id="decode-key-2" stroke-width="1.09">
+      <rect x="457.05" y="408.26" width="23.98" height="11.99" fill="#c7e4b3" stroke="#000000" />
+      <line x1="469.04" x2="469.04" y1="408.26" y2="420.25" stroke="#000000" />
+      <rect x="490.89" y="408.26" width="23.98" height="11.99" fill="#c7e4b3" stroke="#000000" />
+      <line x1="502.88" x2="502.88" y1="408.26" y2="420.25" stroke="#000000" />
+    </g>
+    <g id="decode-key-3" stroke-width="1.09">
+      <rect x="457.05" y="427.04" width="23.98" height="35.97" fill="#c7e4b3" stroke="#000000" />
+      <line x1="469.04" x2="469.04" y1="427.04" y2="463.01" stroke="#000000" />
+      <line x1="457.05" x2="481.03000000000003" y1="439.03000000000003" y2="439.03000000000003" stroke="#000000" />
+      <line x1="457.05" x2="481.03000000000003" y1="451.02000000000004" y2="451.02000000000004" stroke="#000000" />
+      <rect x="490.89" y="427.04" width="23.98" height="35.97" fill="#c7e4b3" stroke="#000000" />
+      <line x1="502.88" x2="502.88" y1="427.04" y2="463.01" stroke="#000000" />
+      <line x1="490.89" x2="514.87" y1="439.03000000000003" y2="439.03000000000003" stroke="#000000" />
+      <line x1="490.89" x2="514.87" y1="451.02000000000004" y2="451.02000000000004" stroke="#000000" />
+    </g>
+    <g id="decode-value-4" stroke-width="1.09">
+      <rect x="665.93" y="509.43" width="23.98" height="11.99" fill="#f9dbdf" stroke="#000000" />
+      <line x1="677.92" x2="677.92" y1="509.43" y2="521.42" stroke="#000000" />
+      <rect x="699.77" y="509.43" width="23.98" height="11.99" fill="#f9dbdf" stroke="#000000" />
+      <line x1="711.76" x2="711.76" y1="509.43" y2="521.42" stroke="#000000" />
+    </g>
+    <g id="decode-value-5" stroke-width="1.09">
+      <rect x="665.93" y="525.33" width="23.98" height="35.97" fill="#f9dbdf" stroke="#000000" />
+      <line x1="677.92" x2="677.92" y1="525.33" y2="561.3000000000001" stroke="#000000" />
+      <line x1="665.93" x2="689.91" y1="537.32" y2="537.32" stroke="#000000" />
+      <line x1="665.93" x2="689.91" y1="549.3100000000001" y2="549.3100000000001" stroke="#000000" />
+      <rect x="699.77" y="525.33" width="23.98" height="35.97" fill="#f9dbdf" stroke="#000000" />
+      <line x1="711.76" x2="711.76" y1="525.33" y2="561.3000000000001" stroke="#000000" />
+      <line x1="699.77" x2="723.75" y1="537.32" y2="537.32" stroke="#000000" />
+      <line x1="699.77" x2="723.75" y1="549.3100000000001" y2="549.3100000000001" stroke="#000000" />
+    </g>
+    <g id="decode-scores-6" stroke-width="1.09">
+      <rect x="689.18" y="400.56" width="47.96" height="11.99" fill="#fde694" stroke="#000000" />
+      <line x1="701.17" x2="701.17" y1="400.56" y2="412.55" stroke="#000000" />
+      <line x1="713.16" x2="713.16" y1="400.56" y2="412.55" stroke="#000000" />
+      <line x1="725.15" x2="725.15" y1="400.56" y2="412.55" stroke="#000000" />
+    </g>
+    <g id="decode-scores-7" stroke-width="1.09">
+      <rect x="693.51" y="410.16" width="47.96" height="11.99" fill="#fde694" stroke="#000000" />
+      <line x1="705.5" x2="705.5" y1="410.16" y2="422.15000000000003" stroke="#000000" />
+      <line x1="717.49" x2="717.49" y1="410.16" y2="422.15000000000003" stroke="#000000" />
+      <line x1="729.48" x2="729.48" y1="410.16" y2="422.15000000000003" stroke="#000000" />
+    </g>
+    <g id="decode-output-8" stroke-width="1.09">
+      <rect x="933.98" y="401.29" width="47.96" height="11.99" fill="#d3f4f1" stroke="#000000" />
+      <line x1="945.97" x2="945.97" y1="401.29" y2="413.28000000000003" stroke="#000000" />
+      <line x1="957.96" x2="957.96" y1="401.29" y2="413.28000000000003" stroke="#000000" />
+      <line x1="969.95" x2="969.95" y1="401.29" y2="413.28000000000003" stroke="#000000" />
+    </g>
+    <g id="decode-labels" font-family="Nimbus Roman">
+      <text x="0" y="0" font-size="29.14" font-family="Liberation Serif" transform="translate(305.0 595.94) scale(1 1)" fill="#000000">(b) Decoding: Multi-head Attention</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(181.81 386.66) scale(0.995 1)" font-style="italic" fill="#000000">Q = W</text>
+      <text x="0" y="0" font-size="13.5" font-family="Nimbus Roman" transform="translate(238.44 391.03) scale(1.005 1)" font-style="italic" fill="#000000">Q</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(251.63 387.16) scale(0.985 1)" font-style="italic" fill="#000000">x</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(65.67 332.04) scale(1.015 1)" font-weight="bold" font-style="italic" fill="#000000">x</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(77.88 337.05) scale(1 1)" font-weight="bold" font-style="italic" fill="#000000">1</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(85.01 337.05) scale(0.985 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(98.42 337.05) scale(1.005 1)" font-weight="bold" font-style="italic" fill="#000000">e</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(30.62 377.88) scale(1.005 1)" fill="#808080">Input Tokens</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(182.45 415.58) scale(1 1)" font-style="italic" fill="#000000">K = W</text>
+      <text x="0" y="0" font-size="13.5" font-family="Nimbus Roman" transform="translate(238.24 419.75) scale(0.985 1)" font-style="italic" fill="#000000">K</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(250.64 416.08) scale(0.985 1)" font-style="italic" fill="#000000">x</text>
+      <text x="0" y="0" font-size="20.91" font-family="Liberation Serif" transform="translate(183.86 519.81) scale(0.995 1)" font-style="italic" fill="#000000">V = W</text>
+      <text x="0" y="0" font-size="13.5" font-family="Nimbus Roman" transform="translate(238.33 523.68) scale(0.985 1)" font-style="italic" fill="#000000">V</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(248.79 520.01) scale(1.015 1)" font-style="italic" fill="#000000">x</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(200.88 332.04) scale(1.005 1)" font-weight="bold" font-style="italic" fill="#000000">KVQ</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(168.99 362.07) scale(0.995 1)" font-weight="bold" font-style="italic" fill="#000000">Generation</text>
+      <text x="0" y="0" font-size="18.77" font-family="Nimbus Roman" transform="translate(315.65 392.11) scale(1 1)" fill="#000000">T(1,0,2)</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(451.97 332.04) scale(1.01 1)" font-weight="bold" font-style="italic" fill="#000000">Q</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(470.06 337.05) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">h</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(478.13 337.05) scale(0.985 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(491.54 337.05) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">1</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(498.67 337.05) scale(0.985 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(512.08 337.05) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">d</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(461.53 367.91) scale(0.99 1)" fill="#808080">Query</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(452.6 486.01) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">K</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(469.28 491.22) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">h</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(477.35 490.92) scale(0.985 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(490.76 490.92) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">n</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(498.83 490.92) scale(0.985 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(512.24 491.22) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">d</text>
+      <text x="0" y="0" font-size="20.91" font-family="Liberation Serif" transform="translate(468.32 511.83) scale(1 1)" fill="#808080">Key</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(298.67 332.04) scale(0.995 1)" font-weight="bold" font-style="italic" fill="#000000">Multi-Head</text>
+      <text x="0" y="0" font-size="25.02" font-family="Liberation Serif" transform="translate(305.22 362.37) scale(1 1)" font-weight="bold" font-style="italic" fill="#000000">Transpose</text>
+      <text x="0" y="0" font-size="18.77" font-family="Nimbus Roman" transform="translate(315.53 419.96) scale(1 1)" fill="#000000">T(1,0,2)</text>
+      <text x="0" y="0" font-size="18.77" font-family="Nimbus Roman" transform="translate(315.64 522.87) scale(1 1)" fill="#000000">T(1,0,2)</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(535.97 417.9) scale(0.995 1)" font-style="italic" fill="#000000">P = SM(KQ)</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(677.54 332.34) scale(1.015 1)" font-weight="bold" font-style="italic" fill="#000000">P</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(692.32 337.05) scale(0.985 1)" font-weight="bold" fill="#000000">h</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(700.89 337.05) scale(0.985 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(713.8 337.05) scale(0.99 1)" font-weight="bold" fill="#000000">1</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(721.43 337.05) scale(0.985 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(734.34 337.05) scale(0.985 1)" font-weight="bold" fill="#000000">n</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(640.69 382.89) scale(1 1)" fill="#808080">Attention Scores</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(547.11 332.04) scale(1 1)" font-weight="bold" font-style="italic" fill="#000000">Softmax</text>
+      <text x="0" y="0" font-size="20.91" font-family="Liberation Serif" transform="translate(787.52 414.92) scale(0.985 1)" font-style="italic" fill="#000000">O =</text>
+      <text x="0" y="0" font-size="20.91" font-family="Liberation Serif" transform="translate(821.38 414.62) scale(1 1)" fill="#000000">P</text>
+      <text x="0" y="0" font-size="20.91" font-family="Liberation Serif" transform="translate(832.95 414.92) scale(0.995 1)" font-style="italic" fill="#000000">V + x</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(798.9 332.34) scale(1 1)" font-weight="bold" font-style="italic" fill="#000000">Output</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(811.42 362.07) scale(1 1)" font-weight="bold" font-style="italic" fill="#000000">Map</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(936.93 332.04) scale(1.01 1)" font-weight="bold" font-style="italic" fill="#000000">O</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(955.02 337.05) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">1</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(962.16 337.05) scale(0.985 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(975.56 337.05) scale(0.985 1)" font-weight="bold" font-style="italic" fill="#000000">d</text>
+      <text x="0" y="0" font-size="20.91" font-family="Liberation Serif" transform="translate(930.86 383.19) scale(1 1)" fill="#808080">Output</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(264.51 473.21) scale(1.005 1)" font-weight="bold" fill="#6f2f9f">K Cache</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(508.22 550.2) scale(0.995 1)" font-weight="bold" fill="#6f2f9f">V Cache</text>
+      <text x="0" y="0" font-size="25.02" font-family="Nimbus Roman" transform="translate(661.0 474.88) scale(0.99 1)" font-weight="bold" font-style="italic" fill="#000000">V</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(677.68 480.19) scale(1 1)" font-weight="bold" font-style="italic" fill="#000000">h</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(685.76 479.89) scale(1 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(699.16 479.89) scale(1 1)" font-weight="bold" font-style="italic" fill="#000000">n</text>
+      <text x="0" y="0" font-size="16.27" font-family="DejaVu Sans" transform="translate(707.23 479.89) scale(1.005 1)" font-weight="bold" fill="#000000">×</text>
+      <text x="0" y="0" font-size="16.27" font-family="Nimbus Roman" transform="translate(720.64 480.09) scale(0.995 1)" font-weight="bold" font-style="italic" fill="#000000">d</text>
+      <text x="0" y="0" font-size="20.91" font-family="Nimbus Roman" transform="translate(670.17 501.0) scale(1.005 1)" fill="#808080">Value</text>
+    </g>
+  </g>
+</svg>

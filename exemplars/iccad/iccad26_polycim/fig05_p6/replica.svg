@@ -1,0 +1,560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1027" height="783" viewBox="0 0 1027 783">
+  <rect x="0" y="0" width="1027" height="783" fill="#ffffff" stroke="#162c50" stroke-width="0" />
+  <g id="legend">
+    <polygon points="463.500,21.900 451.500,42.700 475.500,42.700" fill="#ffffff" stroke="#162c50" stroke-width="2.2" />
+    <rect x="592.5" y="21.6" width="21.5" height="21.5" fill="#ffffff" stroke="#162c50" stroke-width="2.15" />
+    <circle cx="752.45" cy="32.35" r="11.15" fill="white" stroke="black" stroke-width="2.2" />
+    <text x="490.7" y="41.59" font-family="Liberation Sans" font-size="25.79" font-weight="normal">Input</text>
+    <text x="628.8" y="41.59" font-family="Liberation Sans" font-size="25.79" font-weight="normal">Weight</text>
+    <text x="778.8" y="41.59" font-family="Liberation Sans" font-size="25.79" font-weight="normal">Statement instance</text>
+  </g>
+  <g id="original-iteration-space">
+    <g id="slice-0">
+      <line x1="83.9" y1="244.6" x2="83.9" y2="58.39999999999999" stroke="#000000" stroke-width="1.1" />
+      <polygon points="83.900,45.600 90.300,58.400 77.500,58.400" fill="#000000" />
+      <line x1="83.9" y1="244.6" x2="217.1003002333846" y2="243.68766917648367" stroke="#000000" stroke-width="1.1" />
+      <polygon points="229.900,243.600 217.144,250.088 217.056,237.288" fill="#000000" />
+      <line x1="83.9" y1="244.6" x2="42.05214474796138" y2="289.2597664745076" stroke="#000000" stroke-width="1.1" />
+      <polygon points="33.300,298.600 37.382,284.884 46.722,293.636" fill="#000000" />
+      <g id="slice-0-rear">
+        <rect x="83.9" y="70.1" width="110.4" height="173.4" fill="#f2f2f2" stroke="#162c50" stroke-width="0.55" opacity="1" />
+        <circle cx="83.9" cy="69.6" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="120.78333333333333" cy="69.6" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="157.66666666666669" cy="69.6" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="194.55" cy="69.6" r="6.3" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="83.9" cy="104.6" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="120.78333333333333" cy="104.6" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="157.66666666666669" cy="104.6" r="6.3" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="194.55" cy="104.6" r="6.3" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="83.9" cy="139.6" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="120.78333333333333" cy="139.6" r="6.3" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="157.66666666666669" cy="139.6" r="6.3" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="194.55" cy="139.6" r="6.3" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="83.9" cy="174.6" r="6.3" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="120.78333333333333" cy="174.6" r="6.3" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="157.66666666666669" cy="174.6" r="6.3" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="194.55" cy="174.6" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="83.9" cy="209.6" r="6.3" fill="#ffd965" stroke="#383838" stroke-width="1.1" />
+        <circle cx="120.78333333333333" cy="209.6" r="6.3" fill="#ffd965" stroke="#383838" stroke-width="1.1" />
+        <circle cx="157.66666666666669" cy="209.6" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="194.55" cy="209.6" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="83.9" cy="244.6" r="6.3" fill="#a8d18d" stroke="#383838" stroke-width="1.1" />
+        <circle cx="120.78333333333333" cy="244.6" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="157.66666666666669" cy="244.6" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="194.55" cy="244.6" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+      </g>
+      <g id="slice-0-front">
+        <rect x="55.5" y="98.5" width="112.0" height="177.89999999999998" fill="#f2f2f2" stroke="#162c50" stroke-width="0.55" opacity="0.9" />
+        <circle cx="54.95" cy="98.85" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="91.81666666666666" cy="98.85" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="128.68333333333334" cy="98.85" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="165.55" cy="98.85" r="6.95" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="54.95" cy="133.83999999999997" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="91.81666666666666" cy="133.83999999999997" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="128.68333333333334" cy="133.83999999999997" r="6.95" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="165.55" cy="133.83999999999997" r="6.95" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="54.95" cy="168.82999999999998" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="91.81666666666666" cy="168.82999999999998" r="6.95" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="128.68333333333334" cy="168.82999999999998" r="6.95" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="165.55" cy="168.82999999999998" r="6.95" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="54.95" cy="203.82" r="6.95" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="91.81666666666666" cy="203.82" r="6.95" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="128.68333333333334" cy="203.82" r="6.95" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="165.55" cy="203.82" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="54.95" cy="238.80999999999997" r="6.95" fill="#ffd965" stroke="#383838" stroke-width="1.1" />
+        <circle cx="91.81666666666666" cy="238.80999999999997" r="6.95" fill="#ffd965" stroke="#383838" stroke-width="1.1" />
+        <circle cx="128.68333333333334" cy="238.80999999999997" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="165.55" cy="238.80999999999997" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="54.95" cy="273.79999999999995" r="6.95" fill="#a8d18d" stroke="#383838" stroke-width="1.1" />
+        <circle cx="91.81666666666666" cy="273.79999999999995" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="128.68333333333334" cy="273.79999999999995" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="165.55" cy="273.79999999999995" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+      </g>
+    </g>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(79.60000000000001 35.99999999999999) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">p</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(130.1 48.2) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">j</tspan><tspan x="6.4" y="4.51" font-size="16.126" font-style="italic">o</tspan><tspan x="22.9" y="0" font-size="22" font-style="normal">=</tspan><tspan x="45" y="0" font-size="22" font-style="normal">0</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(18.7 292.5) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">i</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(217.9 267.0) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">j</tspan><tspan x="6.6" y="4.51" font-size="16.126" font-style="italic">i</tspan></text>
+    <g id="slice-1">
+      <line x1="292.45" y1="245.55" x2="292.45" y2="59.349999999999994" stroke="#000000" stroke-width="1.1" />
+      <polygon points="292.450,46.550 298.850,59.350 286.050,59.350" fill="#000000" />
+      <line x1="292.45" y1="245.55" x2="425.6503002333846" y2="244.63766917648368" stroke="#000000" stroke-width="1.1" />
+      <polygon points="438.450,244.550 425.694,251.038 425.606,238.238" fill="#000000" />
+      <line x1="292.45" y1="245.55" x2="249.90488675258328" y2="291.41570745209316" stroke="#000000" stroke-width="1.1" />
+      <polygon points="241.200,300.800 245.213,287.063 254.597,295.768" fill="#000000" />
+      <g id="slice-1-rear">
+        <rect x="292.5" y="70.4" width="110.69999999999999" height="174.1" fill="#f2f2f2" stroke="#162c50" stroke-width="0.55" opacity="1" />
+        <circle cx="292.45" cy="70.55" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="329.3333333333333" cy="70.55" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="366.21666666666664" cy="70.55" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="403.1" cy="70.55" r="6.3" fill="#ff0000" stroke="#383838" stroke-width="1.1" />
+        <circle cx="292.45" cy="105.55" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="329.3333333333333" cy="105.55" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="366.21666666666664" cy="105.55" r="6.3" fill="#ffbf00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="403.1" cy="105.55" r="6.3" fill="#ffbf00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="292.45" cy="140.55" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="329.3333333333333" cy="140.55" r="6.3" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="366.21666666666664" cy="140.55" r="6.3" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="403.1" cy="140.55" r="6.3" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="292.45" cy="175.55" r="6.3" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="329.3333333333333" cy="175.55" r="6.3" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="366.21666666666664" cy="175.55" r="6.3" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="403.1" cy="175.55" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="292.45" cy="210.55" r="6.3" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="329.3333333333333" cy="210.55" r="6.3" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="366.21666666666664" cy="210.55" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="403.1" cy="210.55" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="292.45" cy="245.55" r="6.3" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="329.3333333333333" cy="245.55" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="366.21666666666664" cy="245.55" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="403.1" cy="245.55" r="6.3" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+      </g>
+      <g id="slice-1-front">
+        <rect x="265.5" y="98.0" width="111.80000000000001" height="178.25" fill="#f2f2f2" stroke="#162c50" stroke-width="0.55" opacity="0.9" />
+        <circle cx="265.9" cy="100.1" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="302.76666666666665" cy="100.1" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="339.6333333333333" cy="100.1" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="376.5" cy="100.1" r="6.95" fill="#ff0000" stroke="#383838" stroke-width="1.1" />
+        <circle cx="265.9" cy="135.08999999999997" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="302.76666666666665" cy="135.08999999999997" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="339.6333333333333" cy="135.08999999999997" r="6.95" fill="#ffbf00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="376.5" cy="135.08999999999997" r="6.95" fill="#ffbf00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="265.9" cy="170.07999999999998" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="302.76666666666665" cy="170.07999999999998" r="6.95" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="339.6333333333333" cy="170.07999999999998" r="6.95" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="376.5" cy="170.07999999999998" r="6.95" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="265.9" cy="205.07" r="6.95" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="302.76666666666665" cy="205.07" r="6.95" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="339.6333333333333" cy="205.07" r="6.95" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="376.5" cy="205.07" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="265.9" cy="240.05999999999997" r="6.95" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="302.76666666666665" cy="240.05999999999997" r="6.95" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="339.6333333333333" cy="240.05999999999997" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="376.5" cy="240.05999999999997" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="265.9" cy="275.04999999999995" r="6.95" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="302.76666666666665" cy="275.04999999999995" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="339.6333333333333" cy="275.04999999999995" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="376.5" cy="275.04999999999995" r="6.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+      </g>
+    </g>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(288.15 36.949999999999996) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">p</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(339.9 49.4) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">j</tspan><tspan x="6.4" y="4.51" font-size="16.126" font-style="italic">o</tspan><tspan x="22.9" y="0" font-size="22" font-style="normal">=</tspan><tspan x="45" y="0" font-size="22" font-style="normal">1</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(226.9 295.5) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">i</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(427.4 268.2) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">j</tspan><tspan x="6.6" y="4.51" font-size="16.126" font-style="italic">i</tspan></text>
+  </g>
+  <g id="coalesced-iteration-space">
+    <g id="coalesced">
+      <line x1="716.4" y1="253.4" x2="716.4" y2="80.39999999999999" stroke="#000000" stroke-width="1.1" />
+      <polygon points="716.400,67.600 722.800,80.400 710.000,80.400" fill="#000000" />
+      <line x1="716.4" y1="253.4" x2="973.0000002204574" y2="253.35237564955077" stroke="#000000" stroke-width="1.1" />
+      <polygon points="985.800,253.350 973.001,259.752 972.999,246.952" fill="#000000" />
+      <line x1="716.4" y1="253.4" x2="676.7571819082573" y2="294.7593112462306" stroke="#000000" stroke-width="1.1" />
+      <polygon points="667.900,304.000 672.137,290.331 681.378,299.188" fill="#000000" />
+      <g id="coalesced-rear">
+        <rect x="716.5" y="91.1" width="245.60000000000002" height="162.4" fill="#f2f2f2" stroke="#162c50" stroke-width="0.55" opacity="1" />
+        <circle cx="716.4" cy="90.0" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="750.8293900941466" cy="90.0" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="785.258780188293" cy="90.0" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="819.6881702824396" cy="90.0" r="5.95" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="856.9118297175604" cy="90.0" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="891.3412198117069" cy="90.0" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="925.7706099058535" cy="90.0" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="960.2" cy="90.0" r="5.95" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="716.4" cy="122.68" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="750.8293900941466" cy="122.68" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="785.258780188293" cy="122.68" r="5.95" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="819.6881702824396" cy="122.68" r="5.95" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="856.9118297175604" cy="122.68" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="891.3412198117069" cy="122.68" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="925.7706099058535" cy="122.68" r="5.95" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="960.2" cy="122.68" r="5.95" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="716.4" cy="155.36" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="750.8293900941466" cy="155.36" r="5.95" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="785.258780188293" cy="155.36" r="5.95" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="819.6881702824396" cy="155.36" r="5.95" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="856.9118297175604" cy="155.36" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="891.3412198117069" cy="155.36" r="5.95" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="925.7706099058535" cy="155.36" r="5.95" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="960.2" cy="155.36" r="5.95" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="716.4" cy="188.04000000000002" r="5.95" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="750.8293900941466" cy="188.04000000000002" r="5.95" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="785.258780188293" cy="188.04000000000002" r="5.95" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="819.6881702824396" cy="188.04000000000002" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="856.9118297175604" cy="188.04000000000002" r="5.95" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="891.3412198117069" cy="188.04000000000002" r="5.95" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="925.7706099058535" cy="188.04000000000002" r="5.95" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="960.2" cy="188.04000000000002" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="716.4" cy="220.72" r="5.95" fill="#ffd965" stroke="#383838" stroke-width="1.1" />
+        <circle cx="750.8293900941466" cy="220.72" r="5.95" fill="#ffd965" stroke="#383838" stroke-width="1.1" />
+        <circle cx="785.258780188293" cy="220.72" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="819.6881702824396" cy="220.72" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="856.9118297175604" cy="220.72" r="5.95" fill="#ffd965" stroke="#383838" stroke-width="1.1" />
+        <circle cx="891.3412198117069" cy="220.72" r="5.95" fill="#ffd965" stroke="#383838" stroke-width="1.1" />
+        <circle cx="925.7706099058535" cy="220.72" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="960.2" cy="220.72" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="716.4" cy="253.4" r="5.95" fill="#a8d18d" stroke="#383838" stroke-width="1.1" />
+        <circle cx="750.8293900941466" cy="253.4" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="785.258780188293" cy="253.4" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="819.6881702824396" cy="253.4" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="856.9118297175604" cy="253.4" r="5.95" fill="#a8d18d" stroke="#383838" stroke-width="1.1" />
+        <circle cx="891.3412198117069" cy="253.4" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="925.7706099058535" cy="253.4" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="960.2" cy="253.4" r="5.95" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+      </g>
+      <g id="coalesced-front">
+        <rect x="686.3" y="118.4" width="245.30000000000007" height="163.1" fill="#f2f2f2" stroke="#162c50" stroke-width="0.55" opacity="0.9" />
+        <circle cx="685.9" cy="118.55" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="720.4" cy="118.55" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="754.9" cy="118.55" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="789.4" cy="118.55" r="6.0" fill="#ff0000" stroke="#383838" stroke-width="1.1" />
+        <circle cx="826.7" cy="118.55" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="861.2" cy="118.55" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="895.7" cy="118.55" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="930.2" cy="118.55" r="6.0" fill="#ff0000" stroke="#383838" stroke-width="1.1" />
+        <circle cx="685.9" cy="151.39" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="720.4" cy="151.39" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="754.9" cy="151.39" r="6.0" fill="#ffbf00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="789.4" cy="151.39" r="6.0" fill="#ffbf00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="826.7" cy="151.39" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="861.2" cy="151.39" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="895.7" cy="151.39" r="6.0" fill="#ffbf00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="930.2" cy="151.39" r="6.0" fill="#ffbf00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="685.9" cy="184.23" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="720.4" cy="184.23" r="6.0" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="754.9" cy="184.23" r="6.0" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="789.4" cy="184.23" r="6.0" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="826.7" cy="184.23" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="861.2" cy="184.23" r="6.0" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="895.7" cy="184.23" r="6.0" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="930.2" cy="184.23" r="6.0" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="685.9" cy="217.07" r="6.0" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="720.4" cy="217.07" r="6.0" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="754.9" cy="217.07" r="6.0" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="789.4" cy="217.07" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="826.7" cy="217.07" r="6.0" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="861.2" cy="217.07" r="6.0" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="895.7" cy="217.07" r="6.0" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="930.2" cy="217.07" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="685.9" cy="249.90999999999997" r="6.0" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="720.4" cy="249.90999999999997" r="6.0" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="754.9" cy="249.90999999999997" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="789.4" cy="249.90999999999997" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="826.7" cy="249.90999999999997" r="6.0" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="861.2" cy="249.90999999999997" r="6.0" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="895.7" cy="249.90999999999997" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="930.2" cy="249.90999999999997" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="685.9" cy="282.75" r="6.0" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="720.4" cy="282.75" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="754.9" cy="282.75" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="789.4" cy="282.75" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="826.7" cy="282.75" r="6.0" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="861.2" cy="282.75" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="895.7" cy="282.75" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="930.2" cy="282.75" r="6.0" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+      </g>
+    </g>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(712.8 61) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">p</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(992.5 259) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">q</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(657.1 318.6) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">j</tspan><tspan x="6.6" y="4.51" font-size="16.126" font-style="italic">o</tspan></text>
+  </g>
+  <g id="tiled-iteration-space">
+    <g id="tile-0">
+      <line x1="84.55" y1="525.0500000000001" x2="84.55" y2="442.55" stroke="#000000" stroke-width="1.1" />
+      <polygon points="84.550,429.750 90.950,442.550 78.150,442.550" fill="#000000" />
+      <line x1="84.55" y1="525.0500000000001" x2="213.05092628866288" y2="523.5039874402638" stroke="#000000" stroke-width="1.1" />
+      <polygon points="225.850,523.350 213.128,529.904 212.974,517.104" fill="#000000" />
+      <line x1="84.55" y1="525.0500000000001" x2="53.48879202759231" y2="558.6508035927932" stroke="#000000" stroke-width="1.1" />
+      <polygon points="44.800,568.050 48.789,554.306 58.188,562.995" fill="#000000" />
+      <g id="tile-0-rear">
+        <rect x="84.55" y="454.5" width="112.64999999999999" height="69.0" fill="#f2f2f2" stroke="#162c50" stroke-width="0.55" opacity="1" />
+        <circle cx="84.55" cy="453.85" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="122.18333333333334" cy="453.85" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="159.81666666666666" cy="453.85" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="197.45" cy="453.85" r="6.35" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="84.55" cy="489.45000000000005" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="122.18333333333334" cy="489.45000000000005" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="159.81666666666666" cy="489.45000000000005" r="6.35" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="197.45" cy="489.45000000000005" r="6.35" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="84.55" cy="525.0500000000001" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="122.18333333333334" cy="525.0500000000001" r="6.35" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="159.81666666666666" cy="525.0500000000001" r="6.35" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="197.45" cy="525.0500000000001" r="6.35" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+      </g>
+      <g id="tile-0-front">
+        <rect x="62.2" y="477.5" width="114.39999999999999" height="69.89999999999998" fill="#f2f2f2" stroke="#162c50" stroke-width="0.55" opacity="0.9" />
+        <circle cx="62.9" cy="476.75" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="100.53333333333333" cy="476.75" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="138.16666666666666" cy="476.75" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="175.8" cy="476.75" r="7.05" fill="#ff0000" stroke="#383838" stroke-width="1.1" />
+        <circle cx="62.9" cy="512.75" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="100.53333333333333" cy="512.75" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="138.16666666666666" cy="512.75" r="7.05" fill="#ffbf00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="175.8" cy="512.75" r="7.05" fill="#ffbf00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="62.9" cy="548.75" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="100.53333333333333" cy="548.75" r="7.05" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="138.16666666666666" cy="548.75" r="7.05" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="175.8" cy="548.75" r="7.05" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+      </g>
+    </g>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(95.6 434.3) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">p</tspan><tspan x="11.22" y="4.51" font-size="16.126" font-style="italic">i</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(215.4 510.3) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">q</tspan><tspan x="11.22" y="4.51" font-size="16.126" font-style="italic">i</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(36.9 548.1) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">j</tspan><tspan x="6.6" y="4.51" font-size="16.126" font-style="italic">o</tspan></text>
+    <g id="tile-1">
+      <line x1="289" y1="524.3000000000001" x2="289.0" y2="441.8" stroke="#000000" stroke-width="1.1" />
+      <polygon points="289.000,429.000 295.400,441.800 282.600,441.800" fill="#000000" />
+      <line x1="289" y1="524.3000000000001" x2="417.20093023407986" y2="522.7543150255466" stroke="#000000" stroke-width="1.1" />
+      <polygon points="430.000,522.600 417.278,529.154 417.124,516.355" fill="#000000" />
+      <line x1="289" y1="524.3000000000001" x2="258.5391334802425" y2="558.3146342803958" stroke="#000000" stroke-width="1.1" />
+      <polygon points="250.000,567.850 253.771,554.045 263.307,562.584" fill="#000000" />
+      <g id="tile-1-rear">
+        <rect x="289.5" y="454.1" width="112.75" height="68.39999999999998" fill="#f2f2f2" stroke="#162c50" stroke-width="0.55" opacity="1" />
+        <circle cx="289.0" cy="453.1" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="326.5333333333333" cy="453.1" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="364.06666666666666" cy="453.1" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="401.6" cy="453.1" r="6.35" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="289.0" cy="488.70000000000005" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="326.5333333333333" cy="488.70000000000005" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="364.06666666666666" cy="488.70000000000005" r="6.35" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="401.6" cy="488.70000000000005" r="6.35" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="289.0" cy="524.3000000000001" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="326.5333333333333" cy="524.3000000000001" r="6.35" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="364.06666666666666" cy="524.3000000000001" r="6.35" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+        <circle cx="401.6" cy="524.3000000000001" r="6.35" fill="#c9c9c9" stroke="#383838" stroke-width="1.1" />
+      </g>
+      <g id="tile-1-front">
+        <rect x="268.1" y="477.1" width="114.54999999999995" height="70.69999999999993" fill="#f2f2f2" stroke="#162c50" stroke-width="0.55" opacity="0.9" />
+        <circle cx="268.1" cy="476.55" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="305.6333333333333" cy="476.55" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="343.1666666666667" cy="476.55" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="380.70000000000005" cy="476.55" r="7.05" fill="#ff0000" stroke="#383838" stroke-width="1.1" />
+        <circle cx="268.1" cy="512.55" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="305.6333333333333" cy="512.55" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="343.1666666666667" cy="512.55" r="7.05" fill="#ffbf00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="380.70000000000005" cy="512.55" r="7.05" fill="#ffbf00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="268.1" cy="548.55" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="305.6333333333333" cy="548.55" r="7.05" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="343.1666666666667" cy="548.55" r="7.05" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+        <circle cx="380.70000000000005" cy="548.55" r="7.05" fill="#be8f00" stroke="#383838" stroke-width="1.1" />
+      </g>
+    </g>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(298.6 432.7) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">p</tspan><tspan x="11.22" y="4.51" font-size="16.126" font-style="italic">i</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(420.1 510.2) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">q</tspan><tspan x="11.22" y="4.51" font-size="16.126" font-style="italic">i</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(237.5 548.4) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">j</tspan><tspan x="6.6" y="4.51" font-size="16.126" font-style="italic">o</tspan></text>
+    <g id="tile-2">
+      <line x1="87.3" y1="675.3000000000001" x2="87.3" y2="593.55" stroke="#000000" stroke-width="1.1" />
+      <polygon points="87.300,580.750 93.700,593.550 80.900,593.550" fill="#000000" />
+      <line x1="87.3" y1="675.3000000000001" x2="215.30093287837815" y2="673.7545341910992" stroke="#000000" stroke-width="1.1" />
+      <polygon points="228.100,673.600 215.378,680.154 215.224,667.355" fill="#000000" />
+      <line x1="87.3" y1="675.3000000000001" x2="56.568841711056166" y2="710.8648315236499" stroke="#000000" stroke-width="1.1" />
+      <polygon points="48.200,720.550 51.726,706.680 61.411,715.049" fill="#000000" />
+      <g id="tile-2-rear">
+        <rect x="87.3" y="606.8" width="113.10000000000001" height="68.70000000000005" fill="#f2f2f2" stroke="#162c50" stroke-width="0.55" opacity="1" />
+        <circle cx="87.3" cy="604.85" r="6.35" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="124.76666666666667" cy="604.85" r="6.35" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="162.23333333333335" cy="604.85" r="6.35" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="199.7" cy="604.85" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="87.3" cy="640.075" r="6.35" fill="#ffd965" stroke="#383838" stroke-width="1.1" />
+        <circle cx="124.76666666666667" cy="640.075" r="6.35" fill="#ffd965" stroke="#383838" stroke-width="1.1" />
+        <circle cx="162.23333333333335" cy="640.075" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="199.7" cy="640.075" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="87.3" cy="675.3000000000001" r="6.35" fill="#a8d18d" stroke="#383838" stroke-width="1.1" />
+        <circle cx="124.76666666666667" cy="675.3000000000001" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="162.23333333333335" cy="675.3000000000001" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="199.7" cy="675.3000000000001" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+      </g>
+      <g id="tile-2-front">
+        <rect x="64.5" y="631.05" width="115.69999999999999" height="69.5" fill="#f2f2f2" stroke="#162c50" stroke-width="0.55" opacity="0.9" />
+        <circle cx="66.3" cy="630.0" r="7.05" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="103.76666666666667" cy="630.0" r="7.05" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="141.23333333333335" cy="630.0" r="7.05" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="178.7" cy="630.0" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="66.3" cy="665.625" r="7.05" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="103.76666666666667" cy="665.625" r="7.05" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="141.23333333333335" cy="665.625" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="178.7" cy="665.625" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="66.3" cy="701.25" r="7.05" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="103.76666666666667" cy="701.25" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="141.23333333333335" cy="701.25" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="178.7" cy="701.25" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+      </g>
+    </g>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(99.0 587.3) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">p</tspan><tspan x="11.22" y="4.51" font-size="16.126" font-style="italic">i</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(220.2 662.7) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">q</tspan><tspan x="11.22" y="4.51" font-size="16.126" font-style="italic">i</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(37.5 700.9) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">j</tspan><tspan x="6.6" y="4.51" font-size="16.126" font-style="italic">o</tspan></text>
+    <g id="tile-3">
+      <line x1="289.1" y1="673.15" x2="289.1" y2="591.7499999999999" stroke="#000000" stroke-width="1.1" />
+      <polygon points="289.100,578.950 295.500,591.750 282.700,591.750" fill="#000000" />
+      <line x1="289.1" y1="673.15" x2="417.25093089409944" y2="671.604369758638" stroke="#000000" stroke-width="1.1" />
+      <polygon points="430.050,671.450 417.328,678.004 417.174,665.205" fill="#000000" />
+      <line x1="289.1" y1="673.15" x2="258.56017770125726" y2="708.5573518167942" stroke="#000000" stroke-width="1.1" />
+      <polygon points="250.200,718.250 253.714,704.377 263.407,712.737" fill="#000000" />
+      <g id="tile-3-rear">
+        <rect x="289.1" y="604.5" width="112.39999999999998" height="69.0" fill="#f2f2f2" stroke="#162c50" stroke-width="0.55" opacity="1" />
+        <circle cx="289.1" cy="603.05" r="6.35" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="326.6166666666667" cy="603.05" r="6.35" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="364.1333333333333" cy="603.05" r="6.35" fill="#9cc3e6" stroke="#383838" stroke-width="1.1" />
+        <circle cx="401.65000000000003" cy="603.05" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="289.1" cy="638.0999999999999" r="6.35" fill="#ffd965" stroke="#383838" stroke-width="1.1" />
+        <circle cx="326.6166666666667" cy="638.0999999999999" r="6.35" fill="#ffd965" stroke="#383838" stroke-width="1.1" />
+        <circle cx="364.1333333333333" cy="638.0999999999999" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="401.65000000000003" cy="638.0999999999999" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="289.1" cy="673.15" r="6.35" fill="#a8d18d" stroke="#383838" stroke-width="1.1" />
+        <circle cx="326.6166666666667" cy="673.15" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="364.1333333333333" cy="673.15" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="401.65000000000003" cy="673.15" r="6.35" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+      </g>
+      <g id="tile-3-front">
+        <rect x="267.25" y="628.5" width="114.10000000000002" height="69.75" fill="#f2f2f2" stroke="#162c50" stroke-width="0.55" opacity="0.9" />
+        <circle cx="268.3" cy="628.05" r="7.05" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="305.81666666666666" cy="628.05" r="7.05" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="343.33333333333337" cy="628.05" r="7.05" fill="#8396af" stroke="#383838" stroke-width="1.1" />
+        <circle cx="380.85" cy="628.05" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="268.3" cy="663.5" r="7.05" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="305.81666666666666" cy="663.5" r="7.05" fill="#8ea9dc" stroke="#383838" stroke-width="1.1" />
+        <circle cx="343.33333333333337" cy="663.5" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="380.85" cy="663.5" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="268.3" cy="698.9499999999999" r="7.05" fill="#f4b082" stroke="#383838" stroke-width="1.1" />
+        <circle cx="305.81666666666666" cy="698.9499999999999" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="343.33333333333337" cy="698.9499999999999" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+        <circle cx="380.85" cy="698.9499999999999" r="7.05" fill="#ffffff" stroke="#383838" stroke-width="0.94" stroke-dasharray="0.85 1.35" />
+      </g>
+    </g>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(300.8 585.2) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">p</tspan><tspan x="11.22" y="4.51" font-size="16.126" font-style="italic">i</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(422.1 660.6) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">q</tspan><tspan x="11.22" y="4.51" font-size="16.126" font-style="italic">i</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(239.5 699.0) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">j</tspan><tspan x="6.6" y="4.51" font-size="16.126" font-style="italic">o</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(97 731) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">q</tspan><tspan x="11.2" y="4.51" font-size="16.126" font-style="italic">o</tspan><tspan x="27.6" y="0" font-size="22" font-style="normal">=</tspan><tspan x="49.7" y="0" font-size="22" font-style="normal">0</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(302 731) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">q</tspan><tspan x="11.2" y="4.51" font-size="16.126" font-style="italic">o</tspan><tspan x="27.6" y="0" font-size="22" font-style="normal">=</tspan><tspan x="49.7" y="0" font-size="22" font-style="normal">1</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(35.9 527.3) rotate(-90)"><tspan x="0" y="0" font-size="22" font-style="italic">p</tspan><tspan x="11.2" y="4.51" font-size="16.126" font-style="italic">o</tspan><tspan x="27.6" y="0" font-size="22" font-style="normal">=</tspan><tspan x="49.7" y="0" font-size="22" font-style="normal">1</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(35.9 675.1) rotate(-90)"><tspan x="0" y="0" font-size="22" font-style="italic">p</tspan><tspan x="11.2" y="4.51" font-size="16.126" font-style="italic">o</tspan><tspan x="27.6" y="0" font-size="22" font-style="normal">=</tspan><tspan x="49.7" y="0" font-size="22" font-style="normal">0</tspan></text>
+  </g>
+  <g id="bound-macros">
+    <g id="macro-0-0">
+      <rect x="625.62" y="495.6" width="32.62" height="80.57" fill="#ffffff" stroke="#162c50" stroke-width="2.154" />
+      <polygon points="641.900,503.560 634.550,516.240 649.250,516.240" fill="#ff0000" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="641.900,528.680 634.550,541.360 649.250,541.360" fill="#ffbf00" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="641.900,553.800 634.550,566.480 649.250,566.480" fill="#be8f00" stroke="#162c50" stroke-width="1.15" />
+      <text font-family="Liberation Serif" font-size="30.21" transform="translate(630.57 486.15000000000003) rotate(0)"><tspan x="0" y="0" font-size="30.21" font-style="italic">T</tspan><tspan x="14.8029" y="6.1930499999999995" font-size="22.14393" font-style="normal">1</tspan></text>
+      <rect x="662.84" y="495.6" width="32.62" height="80.57" fill="#ffffff" stroke="#162c50" stroke-width="2.154" />
+      <polygon points="679.120,503.560 671.770,516.240 686.470,516.240" fill="#8ea9dc" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="679.120,528.680 671.770,541.360 686.470,541.360" fill="#f4b082" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="679.120,553.800 671.770,566.480 686.470,566.480" fill="#c9c9c9" stroke="#162c50" stroke-width="1.15" />
+      <text font-family="Liberation Serif" font-size="30.21" transform="translate(669.59 486.15000000000003) rotate(0)"><tspan x="0" y="0" font-size="30.21" font-style="italic">T</tspan><tspan x="14.8029" y="6.1930499999999995" font-size="22.14393" font-style="normal">0</tspan></text>
+      <rect x="702.02" y="495.6" width="103.4" height="80.57" fill="#ffffff" stroke="#162c50" stroke-width="2.154" />
+      <text x="712.87" y="489.22" font-family="Liberation Sans" font-size="30.21" font-weight="normal">macro</text>
+      <rect x="707.55" y="500.91" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="731.78" y="500.91" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="756.01" y="500.91" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="780.24" y="500.91" width="20.04" height="20.04" fill="#fff2cc" stroke="#162c50" stroke-width="1.06" />
+      <rect x="707.55" y="526.03" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="731.78" y="526.03" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="756.01" y="526.03" width="20.04" height="20.04" fill="#fff2cc" stroke="#162c50" stroke-width="1.06" />
+      <rect x="780.24" y="526.03" width="20.04" height="20.04" fill="#deebf7" stroke="#162c50" stroke-width="1.06" />
+      <rect x="707.55" y="551.15" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="731.78" y="551.15" width="20.04" height="20.04" fill="#fff2cc" stroke="#162c50" stroke-width="1.06" />
+      <rect x="756.01" y="551.15" width="20.04" height="20.04" fill="#deebf7" stroke="#162c50" stroke-width="1.06" />
+      <rect x="780.24" y="551.15" width="20.04" height="20.04" fill="#e2f0d9" stroke="#162c50" stroke-width="1.06" />
+    </g>
+    <g id="macro-0-1">
+      <rect x="825.29" y="495.6" width="32.62" height="80.57" fill="#ffffff" stroke="#162c50" stroke-width="2.154" />
+      <polygon points="841.570,503.560 834.220,516.240 848.920,516.240" fill="#ff0000" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="841.570,528.680 834.220,541.360 848.920,541.360" fill="#ffbf00" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="841.570,553.800 834.220,566.480 848.920,566.480" fill="#be8f00" stroke="#162c50" stroke-width="1.15" />
+      <text font-family="Liberation Serif" font-size="30.21" transform="translate(835.99 486.15000000000003) rotate(0)"><tspan x="0" y="0" font-size="30.21" font-style="italic">T</tspan><tspan x="14.8029" y="6.1930499999999995" font-size="22.14393" font-style="normal">3</tspan></text>
+      <rect x="862.51" y="495.6" width="32.62" height="80.57" fill="#ffffff" stroke="#162c50" stroke-width="2.154" />
+      <polygon points="878.790,503.560 871.440,516.240 886.140,516.240" fill="#8ea9dc" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="878.790,528.680 871.440,541.360 886.140,541.360" fill="#f4b082" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="878.790,553.800 871.440,566.480 886.140,566.480" fill="#c9c9c9" stroke="#162c50" stroke-width="1.15" />
+      <text font-family="Liberation Serif" font-size="30.21" transform="translate(869.29 486.15000000000003) rotate(0)"><tspan x="0" y="0" font-size="30.21" font-style="italic">T</tspan><tspan x="14.8029" y="6.1930499999999995" font-size="22.14393" font-style="normal">2</tspan></text>
+      <rect x="901.6899999999999" y="495.6" width="103.4" height="80.57" fill="#ffffff" stroke="#162c50" stroke-width="2.154" />
+      <text x="912.54" y="489.22" font-family="Liberation Sans" font-size="30.21" font-weight="normal">macro</text>
+      <rect x="907.22" y="500.91" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="931.45" y="500.91" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="955.6800000000001" y="500.91" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="979.9100000000001" y="500.91" width="20.04" height="20.04" fill="#d6dce5" stroke="#162c50" stroke-width="1.06" />
+      <rect x="907.22" y="526.03" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="931.45" y="526.03" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="955.6800000000001" y="526.03" width="20.04" height="20.04" fill="#d6dce5" stroke="#162c50" stroke-width="1.06" />
+      <rect x="979.9100000000001" y="526.03" width="20.04" height="20.04" fill="#f8cbac" stroke="#162c50" stroke-width="1.06" />
+      <rect x="907.22" y="551.15" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="931.45" y="551.15" width="20.04" height="20.04" fill="#d6dce5" stroke="#162c50" stroke-width="1.06" />
+      <rect x="955.6800000000001" y="551.15" width="20.04" height="20.04" fill="#f8cbac" stroke="#162c50" stroke-width="1.06" />
+      <rect x="979.9100000000001" y="551.15" width="20.04" height="20.04" fill="#ededed" stroke="#162c50" stroke-width="1.06" />
+    </g>
+    <g id="macro-1-0">
+      <rect x="625.62" y="638.83" width="32.62" height="80.57" fill="#ffffff" stroke="#162c50" stroke-width="2.154" />
+      <polygon points="641.900,646.790 634.550,659.470 649.250,659.470" fill="#8396af" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="641.900,671.910 634.550,684.590 649.250,684.590" fill="#8ea9dc" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="641.900,697.030 634.550,709.710 649.250,709.710" fill="#f4b082" stroke="#162c50" stroke-width="1.15" />
+      <text font-family="Liberation Serif" font-size="30.21" transform="translate(627.07 629.38) rotate(0)"><tspan x="0" y="0" font-size="30.21" font-style="italic">T</tspan><tspan x="14.8029" y="6.1930499999999995" font-size="22.14393" font-style="normal">5</tspan></text>
+      <rect x="662.84" y="638.83" width="32.62" height="80.57" fill="#ffffff" stroke="#162c50" stroke-width="2.154" />
+      <polygon points="679.120,646.790 671.770,659.470 686.470,659.470" fill="#9cc3e6" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="679.120,671.910 671.770,684.590 686.470,684.590" fill="#ffd965" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="679.120,697.030 671.770,709.710 686.470,709.710" fill="#a8d18d" stroke="#162c50" stroke-width="1.15" />
+      <text font-family="Liberation Serif" font-size="30.21" transform="translate(666.09 629.38) rotate(0)"><tspan x="0" y="0" font-size="30.21" font-style="italic">T</tspan><tspan x="14.8029" y="6.1930499999999995" font-size="22.14393" font-style="normal">4</tspan></text>
+      <rect x="702.02" y="638.83" width="103.4" height="80.57" fill="#ffffff" stroke="#162c50" stroke-width="2.154" />
+      <text x="712.87" y="632.45" font-family="Liberation Sans" font-size="30.21" font-weight="normal">macro</text>
+      <rect x="707.55" y="644.14" width="20.04" height="20.04" fill="#fff2cc" stroke="#162c50" stroke-width="1.06" />
+      <rect x="731.78" y="644.14" width="20.04" height="20.04" fill="#deebf7" stroke="#162c50" stroke-width="1.06" />
+      <rect x="756.01" y="644.14" width="20.04" height="20.04" fill="#e2f0d9" stroke="#162c50" stroke-width="1.06" />
+      <rect x="780.24" y="644.14" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="707.55" y="669.26" width="20.04" height="20.04" fill="#deebf7" stroke="#162c50" stroke-width="1.06" />
+      <rect x="731.78" y="669.26" width="20.04" height="20.04" fill="#e2f0d9" stroke="#162c50" stroke-width="1.06" />
+      <rect x="756.01" y="669.26" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="780.24" y="669.26" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="707.55" y="694.38" width="20.04" height="20.04" fill="#e2f0d9" stroke="#162c50" stroke-width="1.06" />
+      <rect x="731.78" y="694.38" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="756.01" y="694.38" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="780.24" y="694.38" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+    </g>
+    <g id="macro-1-1">
+      <rect x="825.29" y="638.83" width="32.62" height="80.57" fill="#ffffff" stroke="#162c50" stroke-width="2.154" />
+      <polygon points="841.570,646.790 834.220,659.470 848.920,659.470" fill="#8396af" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="841.570,671.910 834.220,684.590 848.920,684.590" fill="#8ea9dc" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="841.570,697.030 834.220,709.710 848.920,709.710" fill="#f4b082" stroke="#162c50" stroke-width="1.15" />
+      <text font-family="Liberation Serif" font-size="30.21" transform="translate(835.99 629.38) rotate(0)"><tspan x="0" y="0" font-size="30.21" font-style="italic">T</tspan><tspan x="14.8029" y="6.1930499999999995" font-size="22.14393" font-style="normal">7</tspan></text>
+      <rect x="862.51" y="638.83" width="32.62" height="80.57" fill="#ffffff" stroke="#162c50" stroke-width="2.154" />
+      <polygon points="878.790,646.790 871.440,659.470 886.140,659.470" fill="#9cc3e6" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="878.790,671.910 871.440,684.590 886.140,684.590" fill="#ffd965" stroke="#162c50" stroke-width="1.15" />
+      <polygon points="878.790,697.030 871.440,709.710 886.140,709.710" fill="#a8d18d" stroke="#162c50" stroke-width="1.15" />
+      <text font-family="Liberation Serif" font-size="30.21" transform="translate(869.29 629.38) rotate(0)"><tspan x="0" y="0" font-size="30.21" font-style="italic">T</tspan><tspan x="14.8029" y="6.1930499999999995" font-size="22.14393" font-style="normal">6</tspan></text>
+      <rect x="901.6899999999999" y="638.83" width="103.4" height="80.57" fill="#ffffff" stroke="#162c50" stroke-width="2.154" />
+      <text x="912.54" y="632.45" font-family="Liberation Sans" font-size="30.21" font-weight="normal">macro</text>
+      <rect x="907.22" y="644.14" width="20.04" height="20.04" fill="#d6dce5" stroke="#162c50" stroke-width="1.06" />
+      <rect x="931.45" y="644.14" width="20.04" height="20.04" fill="#f8cbac" stroke="#162c50" stroke-width="1.06" />
+      <rect x="955.6800000000001" y="644.14" width="20.04" height="20.04" fill="#ededed" stroke="#162c50" stroke-width="1.06" />
+      <rect x="979.9100000000001" y="644.14" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="907.22" y="669.26" width="20.04" height="20.04" fill="#f8cbac" stroke="#162c50" stroke-width="1.06" />
+      <rect x="931.45" y="669.26" width="20.04" height="20.04" fill="#ededed" stroke="#162c50" stroke-width="1.06" />
+      <rect x="955.6800000000001" y="669.26" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="979.9100000000001" y="669.26" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="907.22" y="694.38" width="20.04" height="20.04" fill="#ededed" stroke="#162c50" stroke-width="1.06" />
+      <rect x="931.45" y="694.38" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="955.6800000000001" y="694.38" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+      <rect x="979.9100000000001" y="694.38" width="20.04" height="20.04" fill="#ffffff" stroke="#162c50" stroke-width="1.06" />
+    </g>
+  </g>
+  <g id="schedules">
+    <text x="450.56" y="125.88" font-family="Liberation Sans" font-size="30.21" font-weight="bold">Coalescing</text>
+    <text x="465.59" y="161.1" font-family="Liberation Sans" font-size="30.21" font-weight="bold">schedule</text>
+    <text x="379.39" y="355.32" font-family="Liberation Sans" font-size="30.21" font-weight="bold">Post-tiling schedule</text>
+    <text x="488.87" y="579.74" font-family="Liberation Sans" font-size="30.21" font-weight="bold">Bind</text>
+    <line x1="437" y1="178" x2="618.8" y2="178.0" stroke="#8396af" stroke-width="6.35" />
+    <polygon points="638.300,178.000 618.800,187.750 618.800,168.250" fill="#8396af" />
+    <polyline points="795.8,341.2 795.8,374.9 246.3,374.9 246.3,414" fill="none" stroke="#8396af" stroke-width="6.45" />
+    <polygon points="236.500,413.100 256.100,413.100 246.300,432.850" fill="#8396af" />
+    <line x1="460.35" y1="595.35" x2="580.3" y2="595.35" stroke="#8396af" stroke-width="6.4" />
+    <polygon points="599.900,595.350 580.300,605.150 580.300,585.550" fill="#8396af" />
+    <text font-family="Liberation Serif" font-size="22" transform="translate(432.6 214.9) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="normal">{</tspan><tspan x="9" y="0" font-size="22" font-style="normal">(</tspan><tspan x="18" y="0" font-size="22" font-style="italic">i</tspan><tspan x="25" y="0" font-size="22" font-style="normal">,</tspan><tspan x="33" y="0" font-size="22" font-style="italic">j</tspan><tspan x="39.5" y="4.51" font-size="16.126" font-style="italic">o</tspan><tspan x="50" y="0" font-size="22" font-style="normal">,</tspan><tspan x="58" y="0" font-size="22" font-style="italic">j</tspan><tspan x="65" y="4.51" font-size="16.126" font-style="italic">i</tspan><tspan x="72" y="0" font-size="22" font-style="normal">,</tspan><tspan x="79.7" y="0" font-size="22" font-style="italic">p</tspan><tspan x="92.4" y="0" font-size="22" font-style="normal">)</tspan><tspan x="107" y="0" font-size="22" font-style="normal">→</tspan><tspan x="131" y="0" font-size="22" font-style="normal">(</tspan><tspan x="140" y="0" font-size="22" font-style="italic">j</tspan><tspan x="146.5" y="4.51" font-size="16.126" font-style="italic">o</tspan><tspan x="157" y="0" font-size="22" font-style="normal">,</tspan><tspan x="165" y="0" font-size="22" font-style="italic">p</tspan><tspan x="177.2" y="0" font-size="22" font-style="normal">,</tspan><tspan x="185" y="0" font-size="22" font-style="italic">q</tspan><tspan x="198" y="0" font-size="22" font-style="normal">)</tspan><tspan x="211.5" y="0" font-size="22" font-style="normal">|</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(480.3 240.5) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">q</tspan><tspan x="18.3" y="0" font-size="22" font-style="normal">=</tspan><tspan x="40.4" y="0" font-size="22" font-style="normal">4</tspan><tspan x="57.1" y="0" font-size="22" font-style="normal">∗</tspan><tspan x="72.3" y="0" font-size="22" font-style="italic">i</tspan><tspan x="84.5" y="0" font-size="22" font-style="normal">+</tspan><tspan x="105.4" y="0" font-size="22" font-style="italic">j</tspan><tspan x="112.3" y="4.51" font-size="16.126" font-style="italic">i</tspan><tspan x="119.4" y="0" font-size="22" font-style="normal">}</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(392 409.8) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="normal">{</tspan><tspan x="9" y="0" font-size="22" font-style="normal">(</tspan><tspan x="18" y="0" font-size="22" font-style="italic">j</tspan><tspan x="24.2" y="4.51" font-size="16.126" font-style="italic">o</tspan><tspan x="34.7" y="0" font-size="22" font-style="normal">,</tspan><tspan x="42.5" y="0" font-size="22" font-style="italic">p</tspan><tspan x="54.9" y="0" font-size="22" font-style="normal">,</tspan><tspan x="62.8" y="0" font-size="22" font-style="italic">q</tspan><tspan x="75" y="0" font-size="22" font-style="normal">)</tspan><tspan x="90" y="0" font-size="22" font-style="normal">→</tspan><tspan x="114" y="0" font-size="22" font-style="normal">(</tspan><tspan x="123" y="0" font-size="22" font-style="italic">j</tspan><tspan x="129.3" y="4.51" font-size="16.126" font-style="italic">o</tspan><tspan x="139.8" y="0" font-size="22" font-style="normal">,</tspan><tspan x="147.7" y="0" font-size="22" font-style="italic">p</tspan><tspan x="158.9" y="4.51" font-size="16.126" font-style="italic">o</tspan><tspan x="169.4" y="0" font-size="22" font-style="normal">,</tspan><tspan x="177.3" y="0" font-size="22" font-style="italic">q</tspan><tspan x="188.5" y="4.51" font-size="16.126" font-style="italic">o</tspan><tspan x="198.8" y="0" font-size="22" font-style="normal">,</tspan><tspan x="206.7" y="0" font-size="22" font-style="italic">p</tspan><tspan x="218" y="4.51" font-size="16.126" font-style="italic">i</tspan><tspan x="225.1" y="0" font-size="22" font-style="normal">,</tspan><tspan x="232.9" y="0" font-size="22" font-style="italic">q</tspan><tspan x="244.1" y="4.51" font-size="16.126" font-style="italic">i</tspan><tspan x="251" y="0" font-size="22" font-style="normal">)</tspan><tspan x="264" y="0" font-size="22" font-style="normal">|</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(428.5 435.9) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">q</tspan><tspan x="11.2" y="4.51" font-size="16.126" font-style="italic">o</tspan><tspan x="27.5" y="0" font-size="22" font-style="normal">=</tspan><tspan x="49.6" y="0" font-size="22" font-style="normal">⌊</tspan><tspan x="57.1" y="0" font-size="22" font-style="italic">q</tspan><tspan x="69.4" y="0" font-size="22" font-style="normal">/</tspan><tspan x="80" y="0" font-size="22" font-style="normal">4</tspan><tspan x="91" y="0" font-size="22" font-style="normal">⌋</tspan><tspan x="99.4" y="0" font-size="22" font-style="normal">,</tspan><tspan x="110.2" y="0" font-size="22" font-style="italic">q</tspan><tspan x="121.4" y="4.51" font-size="16.126" font-style="italic">i</tspan><tspan x="129.9" y="0" font-size="22" font-style="normal">=</tspan><tspan x="152" y="0" font-size="22" font-style="italic">q</tspan><tspan x="163.7" y="0" font-size="22" font-style="normal">%</tspan><tspan x="182.8" y="0" font-size="22" font-style="normal">4</tspan><tspan x="194.8" y="0" font-size="22" font-style="normal">,</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(433.2 461.1) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">p</tspan><tspan x="11" y="4.51" font-size="16.126" font-style="italic">o</tspan><tspan x="21.6" y="0" font-size="22" font-style="normal">=</tspan><tspan x="43.6" y="0" font-size="22" font-style="normal">⌊</tspan><tspan x="51.3" y="0" font-size="22" font-style="italic">p</tspan><tspan x="63.6" y="0" font-size="22" font-style="normal">/</tspan><tspan x="74.2" y="0" font-size="22" font-style="normal">3</tspan><tspan x="85.9" y="0" font-size="22" font-style="normal">⌋</tspan><tspan x="93.7" y="0" font-size="22" font-style="normal">,</tspan><tspan x="101.4" y="0" font-size="22" font-style="italic">p</tspan><tspan x="112.7" y="4.51" font-size="16.126" font-style="italic">i</tspan><tspan x="125.7" y="0" font-size="22" font-style="normal">=</tspan><tspan x="147.8" y="0" font-size="22" font-style="italic">p</tspan><tspan x="159.7" y="0" font-size="22" font-style="normal">%</tspan><tspan x="178.9" y="0" font-size="22" font-style="normal">3</tspan><tspan x="190.8" y="0" font-size="22" font-style="normal">}</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(494 630) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">q</tspan><tspan x="11.2" y="4.51" font-size="16.126" font-style="italic">i</tspan><tspan x="24.1" y="0" font-size="22" font-style="normal">→</tspan><tspan x="46" y="0" font-size="22" font-style="italic">c</tspan><tspan x="55.2" y="4.51" font-size="16.126" font-style="italic">i</tspan></text>
+    <text font-family="Liberation Serif" font-size="22" transform="translate(492 655.5) rotate(0)"><tspan x="0" y="0" font-size="22" font-style="italic">p</tspan><tspan x="11.2" y="4.51" font-size="16.126" font-style="italic">i</tspan><tspan x="24.1" y="0" font-size="22" font-style="normal">→</tspan><tspan x="46" y="0" font-size="22" font-style="italic">r</tspan><tspan x="55.2" y="4.51" font-size="16.126" font-style="italic">i</tspan></text>
+  </g>
+  <text x="207.7" y="324.3" font-family="Liberation Sans" font-size="25.79" font-weight="normal">(a)</text>
+  <text x="804.5" y="324.3" font-family="Liberation Sans" font-size="25.79" font-weight="normal">(b)</text>
+  <text x="207.7" y="757.4" font-family="Liberation Sans" font-size="25.79" font-weight="normal">(c)</text>
+  <text x="804.5" y="757.4" font-family="Liberation Sans" font-size="25.79" font-weight="normal">(d)</text>
+</svg>

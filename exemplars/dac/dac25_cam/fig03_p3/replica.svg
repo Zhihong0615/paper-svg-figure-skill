@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1048" height="386" viewBox="0 0 1048 386">
+  <title>Architecture of DSP-based CAM block</title>
+  <rect width="1048" height="386" fill="#FFFFFF" />
+  <g id="input-demultiplexer">
+    <polygon points="242.16,142.6 294.6,89.4 294.6,353 242.16,300" fill="#FFFFFF" stroke="#062432" stroke-width="2.78" />
+    <polyline points="44,210.1 232,210.1" fill="none" stroke="#221F1F" stroke-width="2.78" />
+    <polygon points="242.2,210.1 231,215.7 231,204.5" fill="#221F1F" />
+    <polyline points="108.1,210.1 108.1,114" fill="none" stroke="#221F1F" stroke-width="2.78" />
+    <polyline points="106.9,114 256.3,114" fill="none" stroke="#221F1F" stroke-width="2.78" />
+    <polygon points="266.5,114 255.3,119.6 255.3,108.4" fill="#221F1F" />
+    <polyline points="171.7,102 184.7,126" fill="none" stroke="#221F1F" stroke-width="2.78" />
+    <polyline points="170.7,199 183.7,223" fill="none" stroke="#221F1F" stroke-width="2.78" />
+    <text transform="translate(19.28 191.13) rotate(0) scale(1 1)" font-family="Liberation Sans" font-size="26.0" font-weight="700" fill="#221F1F">Input</text>
+    <text transform="translate(89.21 87.84) rotate(0) scale(1.0826 1)" font-family="Inter" font-size="22.45" font-weight="700" fill="#221F1F">Control signals</text>
+    <text transform="translate(119.47 253.86) rotate(0) scale(1.0881 1)" font-family="Inter" font-size="22.48" font-weight="700" fill="#221F1F">Data bits</text>
+    <text transform="translate(279.89 265.07) rotate(-90) scale(0.9345 1)" font-family="DejaVu Sans" font-size="23.12" font-weight="700" fill="#221F1F">DeMUX</text>
+  </g>
+  <g id="update-search-logic">
+    <rect x="317.8" y="21.66" width="201.6" height="67.8" rx="0" fill="#DBEAF7" stroke="#221F1F" stroke-width="2.78" />
+    <rect x="335.7" y="111.44" width="165.7" height="47.91" rx="0" fill="#DBEAF7" stroke="#4C4C4E" stroke-width="2.78" />
+    <rect x="335.7" y="209.71" width="165.7" height="45.13" rx="0" fill="#FBE3D5" stroke="#221F1F" stroke-width="2.78" />
+    <polyline points="418.6,90.5 418.6,101.2" fill="none" stroke="#221F1F" stroke-width="2.78" />
+    <polygon points="418.6,111.4 413,100.2 424.2,100.2" fill="#221F1F" />
+    <polyline points="295.4,135.43 325.5,135.43" fill="none" stroke="#221F1F" stroke-width="2.78" />
+    <polygon points="335.7,135.43 324.5,141.03 324.5,129.83" fill="#221F1F" />
+    <polyline points="295.4,232.3 325.5,232.3" fill="none" stroke="#221F1F" stroke-width="2.78" />
+    <polygon points="335.7,232.3 324.5,237.9 324.5,226.7" fill="#221F1F" />
+    <text transform="translate(340 50) rotate(0) scale(1 1)" font-family="Liberation Sans" font-size="26.0" font-weight="700" fill="#221F1F">Cell Address</text>
+    <text transform="translate(355.98 80.94) rotate(0) scale(1 1)" font-family="Liberation Sans" font-size="26.0" font-weight="700" fill="#221F1F">Controller</text>
+    <text transform="translate(365 145) rotate(0) scale(1 1)" font-family="Liberation Sans" font-size="26.0" font-weight="700" fill="#221F1F">Mapping</text>
+    <text transform="translate(338.54 191.96) rotate(0) scale(1 1)" font-family="Liberation Sans" font-size="26.0" font-weight="700" fill="#1B609C">Update logic</text>
+    <text transform="translate(355.28 242.01) rotate(0) scale(1 1)" font-family="Liberation Sans" font-size="26.0" font-weight="700" fill="#221F1F">Broadcast</text>
+    <text transform="translate(337.8 289.1) rotate(0) scale(1 1)" font-family="Liberation Sans" font-size="26.0" font-weight="700" fill="#BF5127">Search logic</text>
+    <polyline points="295.3,318.48 549.6,318.48" fill="none" stroke="#221F1F" stroke-width="2.78" />
+    <polygon points="559.8,318.48 548.6,324.08 548.6,312.88" fill="#221F1F" />
+    <text transform="translate(377.23 347.92) rotate(0) scale(1.0541 1)" font-family="Inter" font-size="23.11" font-weight="700" fill="#221F1F">Reset</text>
+  </g>
+  <g id="broadcast-fanout">
+    <polyline points="502.6,232.3 612.75,232.3" fill="none" stroke="#BF5127" stroke-width="2.78" />
+    <polyline points="612.75,70.25 612.75,352.39" fill="none" stroke="#BF5127" stroke-width="2.78" />
+    <polyline points="612.75,71.57 627.7,71.57" fill="none" stroke="#BF5127" stroke-width="2.78" />
+    <polygon points="637.9,71.57 626.7,77.17 626.7,65.97" fill="#BF5127" />
+    <polyline points="612.75,130.93 627.7,130.93" fill="none" stroke="#BF5127" stroke-width="2.78" />
+    <polygon points="637.9,130.93 626.7,136.53 626.7,125.33" fill="#BF5127" />
+    <circle cx="612.75" cy="130.93" r="5.8" fill="#BF5127" />
+    <polyline points="612.75,188.18 627.7,188.18" fill="none" stroke="#BF5127" stroke-width="2.78" />
+    <polygon points="637.9,188.18 626.7,193.78 626.7,182.58" fill="#BF5127" />
+    <circle cx="612.75" cy="188.18" r="5.8" fill="#BF5127" />
+    <polyline points="612.75,351.07 627.7,351.07" fill="none" stroke="#BF5127" stroke-width="2.78" />
+    <polygon points="637.9,351.07 626.7,356.67 626.7,345.47" fill="#BF5127" />
+  </g>
+  <g id="mapping-fanout">
+    <polyline points="502.6,135.43 587.54,135.43" fill="none" stroke="#1B609C" stroke-width="2.78" />
+    <polyline points="587.54,42.2 587.54,328.1" fill="none" stroke="#1B609C" stroke-width="2.78" />
+    <polyline points="587.54,43.52 627.7,43.52" fill="none" stroke="#1B609C" stroke-width="2.78" />
+    <polygon points="637.9,43.52 626.7,49.12 626.7,37.92" fill="#1B609C" />
+    <polyline points="587.54,102.18 625.8,102.18" fill="none" stroke="#1B609C" stroke-width="2.78" />
+    <polygon points="636,102.18 624.8,107.78 624.8,96.58" fill="#1B609C" />
+    <circle cx="587.54" cy="102.18" r="5.8" fill="#1B609C" />
+    <polyline points="587.54,160.15 625.8,160.15" fill="none" stroke="#1B609C" stroke-width="2.78" />
+    <polygon points="636,160.15 624.8,165.75 624.8,154.55" fill="#1B609C" />
+    <circle cx="587.54" cy="160.15" r="5.8" fill="#1B609C" />
+    <polyline points="587.54,326.78 625.8,326.78" fill="none" stroke="#1B609C" stroke-width="2.78" />
+    <polygon points="636,326.78 624.8,332.38 624.8,321.18" fill="#1B609C" />
+  </g>
+  <g id="reset-fanout">
+    <polyline points="560.56,55.94 560.56,340.39" fill="none" stroke="#221F1F" stroke-width="2.78" />
+    <polyline points="560.56,57.26 627.7,57.26" fill="none" stroke="#221F1F" stroke-width="2.78" />
+    <polygon points="637.9,57.26 626.7,62.86 626.7,51.66" fill="#221F1F" />
+    <polyline points="560.56,115.14 626.7,115.14" fill="none" stroke="#221F1F" stroke-width="2.78" />
+    <polygon points="636.9,115.14 625.7,120.74 625.7,109.54" fill="#221F1F" />
+    <polyline points="560.56,174.29 626.7,174.29" fill="none" stroke="#221F1F" stroke-width="2.78" />
+    <polygon points="636.9,174.29 625.7,179.89 625.7,168.69" fill="#221F1F" />
+    <polyline points="560.56,339.07 626.7,339.07" fill="none" stroke="#221F1F" stroke-width="2.78" />
+    <polygon points="636.9,339.07 625.7,344.67 625.7,333.47" fill="#221F1F" />
+  </g>
+  <g id="cam-array">
+    <g id="cam-cell-1">
+      <rect x="637.9" y="33.36" width="196.1" height="47.74" rx="1.7" fill="#FFFFFF" stroke="#221F1F" stroke-width="2.78" />
+      <text transform="translate(680.9 66.9) rotate(0) scale(1 1)" font-family="Liberation Sans" font-size="26.0" font-weight="700" fill="#221F1F">CAM cell</text>
+      <polyline points="835,57.36 862.9,57.36" fill="none" stroke="#1E295C" stroke-width="2.78" />
+      <polygon points="873.1,57.36 861.9,62.96 861.9,51.76" fill="#1E295C" />
+    </g>
+    <g id="cam-cell-2">
+      <rect x="637.9" y="90.29" width="196.1" height="47.74" rx="1.7" fill="#FFFFFF" stroke="#221F1F" stroke-width="2.78" />
+      <text transform="translate(680.9 123.9) rotate(0) scale(1 1)" font-family="Liberation Sans" font-size="26.0" font-weight="700" fill="#221F1F">CAM cell</text>
+      <polyline points="835,114.15 862.9,114.15" fill="none" stroke="#1E295C" stroke-width="2.78" />
+      <polygon points="873.1,114.15 861.9,119.75 861.9,108.55" fill="#1E295C" />
+    </g>
+    <g id="cam-cell-3">
+      <rect x="637.9" y="146.15" width="196.1" height="47.74" rx="1.7" fill="#FFFFFF" stroke="#221F1F" stroke-width="2.78" />
+      <text transform="translate(680.9 179.9) rotate(0) scale(1 1)" font-family="Liberation Sans" font-size="26.0" font-weight="700" fill="#221F1F">CAM cell</text>
+      <polyline points="835,169.57 862.9,169.57" fill="none" stroke="#1E295C" stroke-width="2.78" />
+      <polygon points="873.1,169.57 861.9,175.17 861.9,163.97" fill="#1E295C" />
+    </g>
+    <g id="cam-cell-4">
+      <rect x="637.9" y="315.8" width="196.1" height="47.74" rx="1.7" fill="#FFFFFF" stroke="#221F1F" stroke-width="2.78" />
+      <text transform="translate(680.9 349.9) rotate(0) scale(1 1)" font-family="Liberation Sans" font-size="26.0" font-weight="700" fill="#221F1F">CAM cell</text>
+      <polyline points="835,339.07 862.9,339.07" fill="none" stroke="#1E295C" stroke-width="2.78" />
+      <polygon points="873.1,339.07 861.9,344.67 861.9,333.47" fill="#1E295C" />
+    </g>
+    <rect x="778" y="271.7" width="5.1" height="5.1" fill="#221F1F" />
+    <rect x="778" y="284.2" width="5.1" height="5.1" fill="#221F1F" />
+    <rect x="778" y="296.6" width="5.1" height="5.1" fill="#221F1F" />
+  </g>
+  <g id="register-annotations">
+    <polyline points="653,218.3 629.4,159.4" fill="none" stroke="#1B609C" stroke-width="2.78" />
+    <polyline points="653,247.2 629.4,188.1" fill="none" stroke="#BF5127" stroke-width="2.78" />
+    <text transform="translate(666.5 226.95) rotate(0) scale(1 1)" font-family="Liberation Sans" font-size="26.0" font-weight="700" fill="#1B609C">register A:B</text>
+    <text transform="translate(666.1 256.1) rotate(0) scale(1 1)" font-family="Liberation Sans" font-size="26.0" font-weight="700" fill="#BF5127">register C</text>
+  </g>
+  <g id="output-encoder">
+    <polygon points="875.42,33.1 927.81,60.2 927.81,336.7 875.42,363.8" fill="#FFFFFF" stroke="#062432" stroke-width="2.78" />
+    <text transform="translate(892.02 149.42) rotate(90) scale(1.0552 1)" font-family="Inter" font-size="23.03" font-weight="700" fill="#221F1F">Encoder</text>
+    <polyline points="929,206.1 986.6,206.1" fill="none" stroke="#221F1F" stroke-width="2.78" />
+    <polygon points="996.8,206.1 985.6,211.7 985.6,200.5" fill="#221F1F" />
+    <text transform="translate(942.7 191.1) rotate(0) scale(1 1)" font-family="Liberation Sans" font-size="26.0" font-weight="700" fill="#221F1F">Output</text>
+  </g>
+</svg>

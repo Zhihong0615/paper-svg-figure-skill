@@ -1,0 +1,261 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1081" height="416" viewBox="0 0 1081 416">
+  <title>Dynamic power measurements over time for two FPGA designs</title>
+  <rect width="1081" height="416" fill="#FFFFFF" />
+  <g id="design-a">
+    <g id="axes-a">
+      <rect x="95.94" y="20.64" width="435.53" height="278.86" fill="none" stroke="#000000" stroke-width="0.94" />
+      <line x1="110.78" y1="299.5" x2="110.78" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="110.78" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">0</text>
+      <line x1="160.9035" y1="299.5" x2="160.9035" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="160.9035" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">5</text>
+      <line x1="211.027" y1="299.5" x2="211.027" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="211.027" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">10</text>
+      <line x1="261.1505" y1="299.5" x2="261.1505" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="261.1505" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">15</text>
+      <line x1="311.274" y1="299.5" x2="311.274" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="311.274" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">20</text>
+      <line x1="361.3975" y1="299.5" x2="361.3975" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="361.3975" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">25</text>
+      <line x1="411.521" y1="299.5" x2="411.521" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="411.521" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">30</text>
+      <line x1="461.6445" y1="299.5" x2="461.6445" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="461.6445" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">35</text>
+      <line x1="511.768" y1="299.5" x2="511.768" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="511.768" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">40</text>
+      <line x1="91.74" y1="279.9" x2="95.94" y2="279.9" stroke="#000000" stroke-width="0.87" />
+      <text x="87.69" y="290.5" text-anchor="end" font-family="DejaVu Sans" font-size="27.8">4</text>
+      <line x1="91.74" y1="232.38" x2="95.94" y2="232.38" stroke="#000000" stroke-width="0.87" />
+      <text x="87.69" y="242.98" text-anchor="end" font-family="DejaVu Sans" font-size="27.8">6</text>
+      <line x1="91.74" y1="184.86" x2="95.94" y2="184.86" stroke="#000000" stroke-width="0.87" />
+      <text x="87.69" y="195.46" text-anchor="end" font-family="DejaVu Sans" font-size="27.8">8</text>
+      <line x1="91.74" y1="137.34" x2="95.94" y2="137.34" stroke="#000000" stroke-width="0.87" />
+      <text x="87.69" y="147.94" text-anchor="end" font-family="DejaVu Sans" font-size="27.8">10</text>
+      <line x1="91.74" y1="89.82" x2="95.94" y2="89.82" stroke="#000000" stroke-width="0.87" />
+      <text x="87.69" y="100.42" text-anchor="end" font-family="DejaVu Sans" font-size="27.8">12</text>
+      <line x1="91.74" y1="42.3" x2="95.94" y2="42.3" stroke="#000000" stroke-width="0.87" />
+      <text x="87.69" y="52.9" text-anchor="end" font-family="DejaVu Sans" font-size="27.8">14</text>
+      <text x="313.705" y="361" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">Runtime (s)</text>
+      <text x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8" transform="translate(41.9 160.07) rotate(-90)">Power (mW)</text>
+    </g>
+    <text x="313.705" y="392" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">(a)</text>
+    <g id="measurements-a">
+      <polyline points="115.792,193.889 120.805,193.889 125.817,141.617 130.829,141.617 135.842,85.543 140.854,85.543 145.866,85.543 150.879,85.543 155.891,93.384 160.904,93.384 165.916,100.987 170.928,100.987 175.941,287.028 180.953,287.028 185.965,149.220 190.978,149.220 195.990,178.682 201.002,178.682 206.015,117.382 211.027,117.382 216.039,65.110 221.052,65.110 226.064,118.807 231.076,118.807 236.089,201.254 241.101,201.254 246.113,225.490 251.126,225.490 256.138,133.776 261.150,133.776 266.163,141.617 271.175,141.617 276.188,141.617 281.200,141.617 286.212,165.614 291.225,165.614 296.237,117.382 301.249,117.382 306.262,109.541 311.274,109.541 316.286,173.455 321.299,173.455 326.311,141.617 331.323,141.617 336.336,77.702 341.348,77.702 346.360,225.490 351.373,225.490 356.385,85.543 361.397,85.543 366.410,100.987 371.422,100.987 376.435,173.455 381.447,173.455 386.459,193.889 391.472,193.889 396.484,141.617 401.496,141.617 406.509,102.175 411.521,102.175 416.533,93.384 421.546,93.384 426.558,173.455 431.570,173.455 436.583,133.776 441.595,133.776 446.607,133.776 451.620,133.776 456.632,186.286 461.644,186.286 466.657,133.776 471.669,133.776 476.682,133.776 481.694,133.776 486.706,117.382 491.719,117.382 496.731,41.112 501.743,41.112 506.756,33.509 511.768,33.509" fill="none" stroke="#FFA500" stroke-width="3.48" stroke-linejoin="round" />
+      <circle cx="115.7923" cy="193.8888" r="4.46" fill="#87CEEB" />
+      <circle cx="120.8047" cy="193.8888" r="4.46" fill="#87CEEB" />
+      <circle cx="125.817" cy="141.6168" r="4.46" fill="#87CEEB" />
+      <circle cx="130.8294" cy="141.6168" r="4.46" fill="#87CEEB" />
+      <circle cx="135.8417" cy="85.5432" r="4.46" fill="#87CEEB" />
+      <circle cx="140.8541" cy="85.5432" r="4.46" fill="#87CEEB" />
+      <circle cx="145.8664" cy="85.5432" r="4.46" fill="#87CEEB" />
+      <circle cx="150.8788" cy="85.5432" r="4.46" fill="#87CEEB" />
+      <circle cx="155.8911" cy="93.384" r="4.46" fill="#87CEEB" />
+      <circle cx="160.9035" cy="93.384" r="4.46" fill="#87CEEB" />
+      <circle cx="165.9159" cy="100.9872" r="4.46" fill="#87CEEB" />
+      <circle cx="170.9282" cy="100.9872" r="4.46" fill="#87CEEB" />
+      <circle cx="175.9406" cy="287.028" r="4.46" fill="#87CEEB" />
+      <circle cx="180.9529" cy="287.028" r="4.46" fill="#87CEEB" />
+      <circle cx="185.9652" cy="149.22" r="4.46" fill="#87CEEB" />
+      <circle cx="190.9776" cy="149.22" r="4.46" fill="#87CEEB" />
+      <circle cx="195.9899" cy="178.6824" r="4.46" fill="#87CEEB" />
+      <circle cx="201.0023" cy="178.6824" r="4.46" fill="#87CEEB" />
+      <circle cx="206.0146" cy="117.3816" r="4.46" fill="#87CEEB" />
+      <circle cx="211.027" cy="117.3816" r="4.46" fill="#87CEEB" />
+      <circle cx="216.0394" cy="65.1096" r="4.46" fill="#87CEEB" />
+      <circle cx="221.0517" cy="65.1096" r="4.46" fill="#87CEEB" />
+      <circle cx="226.0641" cy="118.8072" r="4.46" fill="#87CEEB" />
+      <circle cx="231.0764" cy="118.8072" r="4.46" fill="#87CEEB" />
+      <circle cx="236.0888" cy="201.2544" r="4.46" fill="#87CEEB" />
+      <circle cx="241.1011" cy="201.2544" r="4.46" fill="#87CEEB" />
+      <circle cx="246.1135" cy="225.4896" r="4.46" fill="#87CEEB" />
+      <circle cx="251.1258" cy="225.4896" r="4.46" fill="#87CEEB" />
+      <circle cx="256.1381" cy="133.776" r="4.46" fill="#87CEEB" />
+      <circle cx="261.1505" cy="133.776" r="4.46" fill="#87CEEB" />
+      <circle cx="266.1628" cy="141.6168" r="4.46" fill="#87CEEB" />
+      <circle cx="271.1752" cy="141.6168" r="4.46" fill="#87CEEB" />
+      <circle cx="276.1875" cy="141.6168" r="4.46" fill="#87CEEB" />
+      <circle cx="281.1999" cy="141.6168" r="4.46" fill="#87CEEB" />
+      <circle cx="286.2122" cy="165.6144" r="4.46" fill="#87CEEB" />
+      <circle cx="291.2246" cy="165.6144" r="4.46" fill="#87CEEB" />
+      <circle cx="296.2369" cy="117.3816" r="4.46" fill="#87CEEB" />
+      <circle cx="301.2493" cy="117.3816" r="4.46" fill="#87CEEB" />
+      <circle cx="306.2616" cy="109.5408" r="4.46" fill="#87CEEB" />
+      <circle cx="311.274" cy="109.5408" r="4.46" fill="#87CEEB" />
+      <circle cx="316.2863" cy="173.4552" r="4.46" fill="#87CEEB" />
+      <circle cx="321.2987" cy="173.4552" r="4.46" fill="#87CEEB" />
+      <circle cx="326.3111" cy="141.6168" r="4.46" fill="#87CEEB" />
+      <circle cx="331.3234" cy="141.6168" r="4.46" fill="#87CEEB" />
+      <circle cx="336.3357" cy="77.7024" r="4.46" fill="#87CEEB" />
+      <circle cx="341.3481" cy="77.7024" r="4.46" fill="#87CEEB" />
+      <circle cx="346.3605" cy="225.4896" r="4.46" fill="#87CEEB" />
+      <circle cx="351.3728" cy="225.4896" r="4.46" fill="#87CEEB" />
+      <circle cx="356.3851" cy="85.5432" r="4.46" fill="#87CEEB" />
+      <circle cx="361.3975" cy="85.5432" r="4.46" fill="#87CEEB" />
+      <circle cx="366.4099" cy="100.9872" r="4.46" fill="#87CEEB" />
+      <circle cx="371.4222" cy="100.9872" r="4.46" fill="#87CEEB" />
+      <circle cx="376.4345" cy="173.4552" r="4.46" fill="#87CEEB" />
+      <circle cx="381.4469" cy="173.4552" r="4.46" fill="#87CEEB" />
+      <circle cx="386.4592" cy="193.8888" r="4.46" fill="#87CEEB" />
+      <circle cx="391.4716" cy="193.8888" r="4.46" fill="#87CEEB" />
+      <circle cx="396.4839" cy="141.6168" r="4.46" fill="#87CEEB" />
+      <circle cx="401.4963" cy="141.6168" r="4.46" fill="#87CEEB" />
+      <circle cx="406.5086" cy="102.1752" r="4.46" fill="#87CEEB" />
+      <circle cx="411.521" cy="102.1752" r="4.46" fill="#87CEEB" />
+      <circle cx="416.5333" cy="93.384" r="4.46" fill="#87CEEB" />
+      <circle cx="421.5457" cy="93.384" r="4.46" fill="#87CEEB" />
+      <circle cx="426.558" cy="173.4552" r="4.46" fill="#87CEEB" />
+      <circle cx="431.5704" cy="173.4552" r="4.46" fill="#87CEEB" />
+      <circle cx="436.5828" cy="133.776" r="4.46" fill="#87CEEB" />
+      <circle cx="441.5951" cy="133.776" r="4.46" fill="#87CEEB" />
+      <circle cx="446.6074" cy="133.776" r="4.46" fill="#87CEEB" />
+      <circle cx="451.6198" cy="133.776" r="4.46" fill="#87CEEB" />
+      <circle cx="456.6322" cy="186.2856" r="4.46" fill="#87CEEB" />
+      <circle cx="461.6445" cy="186.2856" r="4.46" fill="#87CEEB" />
+      <circle cx="466.6568" cy="133.776" r="4.46" fill="#87CEEB" />
+      <circle cx="471.6692" cy="133.776" r="4.46" fill="#87CEEB" />
+      <circle cx="476.6816" cy="133.776" r="4.46" fill="#87CEEB" />
+      <circle cx="481.6939" cy="133.776" r="4.46" fill="#87CEEB" />
+      <circle cx="486.7062" cy="117.3816" r="4.46" fill="#87CEEB" />
+      <circle cx="491.7186" cy="117.3816" r="4.46" fill="#87CEEB" />
+      <circle cx="496.731" cy="41.112" r="4.46" fill="#87CEEB" />
+      <circle cx="501.7433" cy="41.112" r="4.46" fill="#87CEEB" />
+      <circle cx="506.7556" cy="33.5088" r="4.46" fill="#87CEEB" />
+      <circle cx="511.768" cy="33.5088" r="4.46" fill="#87CEEB" />
+    </g>
+    <line x1="115.7923" y1="136.7935" x2="511.768" y2="136.7935" id="mean-a" stroke="#007F00" stroke-width="3.48" stroke-dasharray="12.94 5.56" />
+    <g id="legend-a">
+      <rect x="282.65" y="267.52" width="237.17" height="27.2" rx="4.2" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="0.82" />
+      <line x1="285.15" y1="279.5" x2="331.85" y2="279.5" stroke="#007F00" stroke-width="3.48" stroke-dasharray="12.94 5.56" />
+      <text x="337.35" y="288.15" text-anchor="start" font-family="DejaVu Sans" font-size="23.2">avg.</text>
+      <circle cx="417.8" cy="281.55" r="4.46" fill="#87CEEB" />
+      <text x="446.9" y="288.15" text-anchor="start" font-family="DejaVu Sans" font-size="23.2">meas.</text>
+    </g>
+  </g>
+  <g id="design-b">
+    <g id="axes-b">
+      <rect x="642.31" y="20.64" width="417.84" height="278.86" fill="none" stroke="#000000" stroke-width="0.94" />
+      <line x1="656.55" y1="299.5" x2="656.55" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="656.55" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">0</text>
+      <line x1="704.63" y1="299.5" x2="704.63" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="704.63" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">5</text>
+      <line x1="752.71" y1="299.5" x2="752.71" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="752.71" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">10</text>
+      <line x1="800.79" y1="299.5" x2="800.79" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="800.79" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">15</text>
+      <line x1="848.87" y1="299.5" x2="848.87" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="848.87" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">20</text>
+      <line x1="896.95" y1="299.5" x2="896.95" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="896.95" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">25</text>
+      <line x1="945.03" y1="299.5" x2="945.03" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="945.03" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">30</text>
+      <line x1="993.11" y1="299.5" x2="993.11" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="993.11" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">35</text>
+      <line x1="1041.19" y1="299.5" x2="1041.19" y2="303.7" stroke="#000000" stroke-width="0.87" />
+      <text x="1041.19" y="329" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">40</text>
+      <line x1="638.11" y1="250.8" x2="642.31" y2="250.8" stroke="#000000" stroke-width="0.87" />
+      <text x="634.06" y="261.4" text-anchor="end" font-family="DejaVu Sans" font-size="27.8">110</text>
+      <line x1="638.11" y1="197.9" x2="642.31" y2="197.9" stroke="#000000" stroke-width="0.87" />
+      <text x="634.06" y="208.5" text-anchor="end" font-family="DejaVu Sans" font-size="27.8">112</text>
+      <line x1="638.11" y1="145" x2="642.31" y2="145" stroke="#000000" stroke-width="0.87" />
+      <text x="634.06" y="155.6" text-anchor="end" font-family="DejaVu Sans" font-size="27.8">114</text>
+      <line x1="638.11" y1="92.1" x2="642.31" y2="92.1" stroke="#000000" stroke-width="0.87" />
+      <text x="634.06" y="102.7" text-anchor="end" font-family="DejaVu Sans" font-size="27.8">116</text>
+      <line x1="638.11" y1="39.2" x2="642.31" y2="39.2" stroke="#000000" stroke-width="0.87" />
+      <text x="634.06" y="49.8" text-anchor="end" font-family="DejaVu Sans" font-size="27.8">118</text>
+      <text x="851.23" y="361" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">Runtime (s)</text>
+      <text x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8" transform="translate(569.9 160.07) rotate(-90)">Power (mW)</text>
+    </g>
+    <text x="851.23" y="392" text-anchor="middle" font-family="DejaVu Sans" font-size="27.8">(b)</text>
+    <g id="measurements-b">
+      <polyline points="661.358,90.249 666.166,90.249 670.974,201.868 675.782,201.868 680.590,255.561 685.398,255.561 690.206,174.888 695.014,174.888 699.822,101.887 704.630,101.887 709.438,160.076 714.246,160.076 719.054,201.868 723.862,201.868 728.670,160.076 733.478,160.076 738.286,101.887 743.094,101.887 747.902,228.847 752.710,228.847 757.518,286.772 762.326,286.772 767.134,270.373 771.942,270.373 776.750,33.381 781.558,33.381 786.366,228.847 791.174,228.847 795.982,174.888 800.790,174.888 805.598,201.868 810.406,201.868 815.214,174.888 820.022,174.888 824.830,187.056 829.638,187.056 834.446,90.249 839.254,90.249 844.062,117.228 848.870,117.228 853.678,63.005 858.486,63.005 863.294,74.907 868.102,74.907 872.910,160.076 877.718,160.076 882.526,48.457 887.334,48.457 892.142,143.678 896.950,143.678 901.758,228.847 906.566,228.847 911.374,143.678 916.182,143.678 920.990,216.679 925.798,216.679 930.606,258.471 935.414,258.471 940.222,216.679 945.030,216.679 949.838,143.678 954.646,143.678 959.454,145.000 964.262,145.000 969.070,143.678 973.878,143.678 978.686,201.868 983.494,201.868 988.302,90.249 993.110,90.249 997.918,201.868 1002.726,201.868 1007.534,216.679 1012.342,216.679 1017.150,63.005 1021.958,63.005 1026.766,101.887 1031.574,101.887 1036.382,48.457 1041.190,48.457" fill="none" stroke="#FFA500" stroke-width="3.48" stroke-linejoin="round" />
+      <circle cx="661.358" cy="90.2485" r="4.46" fill="#87CEEB" />
+      <circle cx="666.166" cy="90.2485" r="4.46" fill="#87CEEB" />
+      <circle cx="670.974" cy="201.8675" r="4.46" fill="#87CEEB" />
+      <circle cx="675.782" cy="201.8675" r="4.46" fill="#87CEEB" />
+      <circle cx="680.59" cy="255.561" r="4.46" fill="#87CEEB" />
+      <circle cx="685.398" cy="255.561" r="4.46" fill="#87CEEB" />
+      <circle cx="690.206" cy="174.8885" r="4.46" fill="#87CEEB" />
+      <circle cx="695.014" cy="174.8885" r="4.46" fill="#87CEEB" />
+      <circle cx="699.822" cy="101.8865" r="4.46" fill="#87CEEB" />
+      <circle cx="704.63" cy="101.8865" r="4.46" fill="#87CEEB" />
+      <circle cx="709.438" cy="160.0765" r="4.46" fill="#87CEEB" />
+      <circle cx="714.246" cy="160.0765" r="4.46" fill="#87CEEB" />
+      <circle cx="719.054" cy="201.8675" r="4.46" fill="#87CEEB" />
+      <circle cx="723.862" cy="201.8675" r="4.46" fill="#87CEEB" />
+      <circle cx="728.67" cy="160.0765" r="4.46" fill="#87CEEB" />
+      <circle cx="733.478" cy="160.0765" r="4.46" fill="#87CEEB" />
+      <circle cx="738.286" cy="101.8865" r="4.46" fill="#87CEEB" />
+      <circle cx="743.094" cy="101.8865" r="4.46" fill="#87CEEB" />
+      <circle cx="747.902" cy="228.8465" r="4.46" fill="#87CEEB" />
+      <circle cx="752.71" cy="228.8465" r="4.46" fill="#87CEEB" />
+      <circle cx="757.518" cy="286.772" r="4.46" fill="#87CEEB" />
+      <circle cx="762.326" cy="286.772" r="4.46" fill="#87CEEB" />
+      <circle cx="767.134" cy="270.373" r="4.46" fill="#87CEEB" />
+      <circle cx="771.942" cy="270.373" r="4.46" fill="#87CEEB" />
+      <circle cx="776.75" cy="33.381" r="4.46" fill="#87CEEB" />
+      <circle cx="781.558" cy="33.381" r="4.46" fill="#87CEEB" />
+      <circle cx="786.366" cy="228.8465" r="4.46" fill="#87CEEB" />
+      <circle cx="791.174" cy="228.8465" r="4.46" fill="#87CEEB" />
+      <circle cx="795.982" cy="174.8885" r="4.46" fill="#87CEEB" />
+      <circle cx="800.79" cy="174.8885" r="4.46" fill="#87CEEB" />
+      <circle cx="805.598" cy="201.8675" r="4.46" fill="#87CEEB" />
+      <circle cx="810.406" cy="201.8675" r="4.46" fill="#87CEEB" />
+      <circle cx="815.214" cy="174.8885" r="4.46" fill="#87CEEB" />
+      <circle cx="820.022" cy="174.8885" r="4.46" fill="#87CEEB" />
+      <circle cx="824.83" cy="187.0555" r="4.46" fill="#87CEEB" />
+      <circle cx="829.638" cy="187.0555" r="4.46" fill="#87CEEB" />
+      <circle cx="834.446" cy="90.2485" r="4.46" fill="#87CEEB" />
+      <circle cx="839.254" cy="90.2485" r="4.46" fill="#87CEEB" />
+      <circle cx="844.062" cy="117.2275" r="4.46" fill="#87CEEB" />
+      <circle cx="848.87" cy="117.2275" r="4.46" fill="#87CEEB" />
+      <circle cx="853.678" cy="63.005" r="4.46" fill="#87CEEB" />
+      <circle cx="858.486" cy="63.005" r="4.46" fill="#87CEEB" />
+      <circle cx="863.294" cy="74.9075" r="4.46" fill="#87CEEB" />
+      <circle cx="868.102" cy="74.9075" r="4.46" fill="#87CEEB" />
+      <circle cx="872.91" cy="160.0765" r="4.46" fill="#87CEEB" />
+      <circle cx="877.718" cy="160.0765" r="4.46" fill="#87CEEB" />
+      <circle cx="882.526" cy="48.4575" r="4.46" fill="#87CEEB" />
+      <circle cx="887.334" cy="48.4575" r="4.46" fill="#87CEEB" />
+      <circle cx="892.142" cy="143.6775" r="4.46" fill="#87CEEB" />
+      <circle cx="896.95" cy="143.6775" r="4.46" fill="#87CEEB" />
+      <circle cx="901.758" cy="228.8465" r="4.46" fill="#87CEEB" />
+      <circle cx="906.566" cy="228.8465" r="4.46" fill="#87CEEB" />
+      <circle cx="911.374" cy="143.6775" r="4.46" fill="#87CEEB" />
+      <circle cx="916.182" cy="143.6775" r="4.46" fill="#87CEEB" />
+      <circle cx="920.99" cy="216.6795" r="4.46" fill="#87CEEB" />
+      <circle cx="925.798" cy="216.6795" r="4.46" fill="#87CEEB" />
+      <circle cx="930.606" cy="258.4705" r="4.46" fill="#87CEEB" />
+      <circle cx="935.414" cy="258.4705" r="4.46" fill="#87CEEB" />
+      <circle cx="940.222" cy="216.6795" r="4.46" fill="#87CEEB" />
+      <circle cx="945.03" cy="216.6795" r="4.46" fill="#87CEEB" />
+      <circle cx="949.838" cy="143.6775" r="4.46" fill="#87CEEB" />
+      <circle cx="954.646" cy="143.6775" r="4.46" fill="#87CEEB" />
+      <circle cx="959.454" cy="145" r="4.46" fill="#87CEEB" />
+      <circle cx="964.262" cy="145" r="4.46" fill="#87CEEB" />
+      <circle cx="969.07" cy="143.6775" r="4.46" fill="#87CEEB" />
+      <circle cx="973.878" cy="143.6775" r="4.46" fill="#87CEEB" />
+      <circle cx="978.686" cy="201.8675" r="4.46" fill="#87CEEB" />
+      <circle cx="983.494" cy="201.8675" r="4.46" fill="#87CEEB" />
+      <circle cx="988.302" cy="90.2485" r="4.46" fill="#87CEEB" />
+      <circle cx="993.11" cy="90.2485" r="4.46" fill="#87CEEB" />
+      <circle cx="997.918" cy="201.8675" r="4.46" fill="#87CEEB" />
+      <circle cx="1002.726" cy="201.8675" r="4.46" fill="#87CEEB" />
+      <circle cx="1007.534" cy="216.6795" r="4.46" fill="#87CEEB" />
+      <circle cx="1012.342" cy="216.6795" r="4.46" fill="#87CEEB" />
+      <circle cx="1017.15" cy="63.005" r="4.46" fill="#87CEEB" />
+      <circle cx="1021.958" cy="63.005" r="4.46" fill="#87CEEB" />
+      <circle cx="1026.766" cy="101.8865" r="4.46" fill="#87CEEB" />
+      <circle cx="1031.574" cy="101.8865" r="4.46" fill="#87CEEB" />
+      <circle cx="1036.382" cy="48.4575" r="4.46" fill="#87CEEB" />
+      <circle cx="1041.19" cy="48.4575" r="4.46" fill="#87CEEB" />
+    </g>
+    <line x1="661.358" y1="158.8598" x2="1041.19" y2="158.8598" id="mean-b" stroke="#007F00" stroke-width="3.48" stroke-dasharray="12.94 5.56" />
+    <g id="legend-b">
+      <rect x="808.8" y="267.52" width="239.7" height="27.2" rx="4.2" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="0.82" />
+      <line x1="811.3" y1="279.5" x2="858" y2="279.5" stroke="#007F00" stroke-width="3.48" stroke-dasharray="12.94 5.56" />
+      <text x="864.8" y="288.15" text-anchor="start" font-family="DejaVu Sans" font-size="23.2">avg.</text>
+      <circle cx="945.2" cy="281.55" r="4.46" fill="#87CEEB" />
+      <text x="975.55" y="288.15" text-anchor="start" font-family="DejaVu Sans" font-size="23.2">meas.</text>
+    </g>
+  </g>
+</svg>
