@@ -1,0 +1,218 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="969" height="437" viewBox="0 0 969 437">
+  <title>Runtime breakdown by data-access schema and form of parallelism</title>
+  <rect x="0" y="0" width="969" height="437" fill="#FFFFFF" />
+  <defs>
+    <clipPath id="left-crop">
+      <rect x="20" y="0" width="949" height="437" />
+    </clipPath>
+  </defs>
+  <g id="access">
+    <g id="access-grid">
+      <line x1="130.6" x2="467.5" y1="153.8" y2="153.8" stroke="#AAAAAA" stroke-width="1.35" />
+      <line x1="130.6" x2="467.5" y1="192.8" y2="192.8" stroke="#AAAAAA" stroke-width="1.35" />
+      <line x1="130.6" x2="467.5" y1="231.8" y2="231.8" stroke="#AAAAAA" stroke-width="1.35" />
+      <line x1="130.6" x2="467.5" y1="270.8" y2="270.8" stroke="#AAAAAA" stroke-width="1.35" />
+      <line x1="130.6" x2="467.5" y1="309.8" y2="309.8" stroke="#AAAAAA" stroke-width="1.35" />
+    </g>
+    <g id="access-stacks">
+      <g id="access-DeliBot">
+        <rect x="135.25" y="259.25600000000003" width="46.56" height="50.743999999999986" fill="#000000" />
+        <rect x="135.25" y="169.55600000000004" width="46.56" height="89.89999999999999" fill="#8D8D8D" />
+        <rect x="135.25" y="153.80000000000004" width="46.56" height="15.956" fill="#4E4E4E" />
+      </g>
+      <g id="access-PatrolBot">
+        <rect x="191.25" y="181.72400000000002" width="47.22999999999999" height="128.27599999999998" fill="#000000" />
+        <rect x="191.25" y="153.8" width="47.22999999999999" height="28.124000000000006" fill="#4E4E4E" />
+      </g>
+      <g id="access-MoveBot-PRM">
+        <rect x="247.24" y="278.6" width="47.23000000000002" height="31.399999999999988" fill="#000000" />
+        <rect x="247.24" y="175.01600000000002" width="47.23000000000002" height="103.784" fill="#8D8D8D" />
+        <rect x="247.24" y="153.8" width="47.23000000000002" height="21.416000000000007" fill="#EBEBEB" />
+        <line x1="247.24" x2="247.24" y1="153.8" y2="175.01600000000002" stroke="#B7B7B7" stroke-width="0.45" />
+        <line x1="294.47" x2="294.47" y1="153.8" y2="175.01600000000002" stroke="#B7B7B7" stroke-width="0.45" />
+      </g>
+      <g id="access-MoveBot-RRT">
+        <rect x="303.9" y="279.224" width="46.56" height="30.77600000000002" fill="#000000" />
+        <rect x="303.9" y="185.31199999999998" width="46.56" height="94.11200000000001" fill="#8D8D8D" />
+        <rect x="303.9" y="153.79999999999998" width="46.56" height="31.712" fill="#EBEBEB" />
+        <line x1="303.9" x2="303.9" y1="153.79999999999998" y2="185.31199999999998" stroke="#B7B7B7" stroke-width="0.45" />
+        <line x1="350.46" x2="350.46" y1="153.79999999999998" y2="185.31199999999998" stroke="#B7B7B7" stroke-width="0.45" />
+      </g>
+      <g id="access-HomeBot">
+        <rect x="359.89" y="184.37599999999998" width="46.56" height="125.62400000000004" fill="#000000" />
+        <rect x="359.89" y="153.79999999999998" width="46.56" height="30.775999999999993" fill="#4E4E4E" />
+      </g>
+      <g id="access-FlyBot">
+        <rect x="415.88" y="245.06" width="46.56" height="64.94000000000001" fill="#000000" />
+        <rect x="415.88" y="221.50400000000002" width="46.56" height="23.755999999999982" fill="#4E4E4E" />
+        <rect x="415.88" y="153.8" width="46.56" height="67.90400000000001" fill="#EBEBEB" />
+        <line x1="415.88" x2="415.88" y1="153.8" y2="221.50400000000002" stroke="#B7B7B7" stroke-width="0.45" />
+        <line x1="462.44" x2="462.44" y1="153.8" y2="221.50400000000002" stroke="#B7B7B7" stroke-width="0.45" />
+      </g>
+      <line x1="130.6" x2="467.5" y1="153.8" y2="153.8" stroke="#AAAAAA" stroke-width="1" />
+    </g>
+    <g id="access-axes">
+      <line x1="130.6" x2="130.6" y1="152.4" y2="311.15000000000003" stroke="#000000" stroke-width="2.85" />
+      <line x1="129.2" x2="468.5" y1="309.8" y2="309.8" stroke="#000000" stroke-width="2.8" />
+    </g>
+    <g id="access-legend">
+      <g id="access-key-0">
+        <title>Data-Dependent Irregular</title>
+        <rect x="92.6" y="21.5" width="23.25" height="23.25" fill="#EBEBEB" stroke="#B7B7B7" stroke-width="0.55" />
+      </g>
+      <g id="access-key-1">
+        <title>Data-Dependent Semi-Regular</title>
+        <rect x="92.6" y="51.2" width="23.25" height="23.25" fill="#4E4E4E" />
+      </g>
+      <g id="access-key-2">
+        <title>Data-Independent Semi-Regular</title>
+        <rect x="92.6" y="80.9" width="23.25" height="23.25" fill="#8D8D8D" />
+      </g>
+      <g id="access-key-3">
+        <title>Data-Independent Regular</title>
+        <rect x="92.6" y="110.6" width="23.25" height="23.25" fill="#000000" />
+      </g>
+    </g>
+    <g id="access-legend-labels">
+      <text transform="translate(127.577 41.476) rotate(0) scale(0.92153 0.89447)" x="0.7 18.06 31.04 40.01 52.8 60.4 77.27 91.46 104.88 118.57 132.12 146.79 160.35 173.73" font-family="Lato" font-weight="900" font-size="24">Data-Dependent</text>
+      <text transform="translate(301.05 41.863) rotate(0) scale(0.93723 0.95766)" x="-0.05 7.23 16.77 25.46 38.02 50.62 64.8 71.66 83.58" font-family="Lato" font-weight="900" font-size="24">Irregular</text>
+      <text transform="translate(127.577 71.008) rotate(0) scale(0.92153 0.91712)" x="0.7 18.06 31.04 40.01 52.8 60.4 77.27 91.46 104.88 118.57 132.12 146.79 160.35 173.73" font-family="Lato" font-weight="900" font-size="24">Data-Dependent</text>
+      <text transform="translate(301.153 71.407) rotate(0) scale(0.92294 0.94747)" x="-0.55 12.5 26.68 47.73 53.39 61.74 75.94 89.63 102.73 116.28 123.02 136.19" font-family="Lato" font-weight="900" font-size="24">Semi-Regular</text>
+      <text transform="translate(127.178 100.939) rotate(0) scale(0.93559 0.9341)" x="1.08 18.19 30.92 39.76 52.3 59.9 66.94 81.37 95.03 108.22 121.64 135.83 149.26 163.17 175.98 189.62" font-family="Lato" font-weight="900" font-size="24">Data-Independent</text>
+      <text transform="translate(318.53 100.979) rotate(0) scale(0.91861 0.93085)" x="-0.55 12.5 26.68 47.73 53.39 61.74 75.94 89.63 102.73 116.28 123.02 136.19" font-family="Lato" font-weight="900" font-size="24">Semi-Regular</text>
+      <text transform="translate(127.178 130.531) rotate(0) scale(0.93559 0.91146)" x="1.08 18.19 30.92 39.76 52.3 59.9 66.94 81.37 95.03 108.22 121.64 135.83 149.26 163.17 175.98 189.62" font-family="Lato" font-weight="900" font-size="24">Data-Independent</text>
+      <text transform="translate(318.18 130.863) rotate(0) scale(0.93471 0.95766)" x="-0.05 15.03 27.71 40.44 53.74 60.61 73.4" font-family="Lato" font-weight="900" font-size="24">Regular</text>
+    </g>
+    <g id="access-robot-labels">
+      <text transform="translate(165.16 395.553) rotate(-90) scale(0.87751 0.89662)" x="0.2 17.79 31.83 37.75 45.18 61.75 77.11" font-family="Inter" font-weight="800" font-size="24">DeliBot</text>
+      <text transform="translate(222.16 416.803) rotate(-90) scale(0.87731 0.89386)" x="-0.55 15.41 30.28 38.07 47.61 61.84 69.39 86.09 101.33" font-family="Inter" font-weight="800" font-size="24">PatrolBot</text>
+      <text transform="translate(268.037 413.043) rotate(-90) scale(0.86925 0.88682)" x="0.45 23.09 36.67 50.52 65.81 82.51 98.12" font-family="Inter" font-weight="800" font-size="24">MoveBot</text>
+      <text transform="translate(292.75 391.099) rotate(-90) scale(0.9157 0.8633)" x="0.2 15.6 31.49" font-family="Inter" font-weight="800" font-size="24">PRM</text>
+      <text transform="translate(323.535 413.043) rotate(-90) scale(0.86925 0.89386)" x="0.45 23.09 36.67 50.52 65.81 82.51 98.12" font-family="Inter" font-weight="800" font-size="24">MoveBot</text>
+      <text transform="translate(348.5 387.844) rotate(-90) scale(0.91146 0.85616)" x="-0.05 16.72 31.73" font-family="Inter" font-weight="800" font-size="24">RRT</text>
+      <text transform="translate(391.16 418.075) rotate(-90) scale(0.89583 0.89386)" x="0.7 18.67 32.9 54.4 69.32 85.64 100.5" font-family="Inter" font-weight="800" font-size="24">HomeBot</text>
+      <text transform="translate(444.532 391.292) rotate(-90) scale(0.86862 0.88652)" x="0.58 14.75 19.97 35.08 52.15 66.89" font-family="Inter" font-weight="800" font-size="24">FlyBot</text>
+    </g>
+    <g id="access-tick-labels">
+      <text transform="translate(68.11 160.083) rotate(0) scale(0.67879 0.69679)" x="-0.92 13.62 27.92 41.84" font-family="Lato" font-weight="600" font-size="24">100%</text>
+      <text transform="translate(77.301 199.449) rotate(0) scale(0.68706 0.73198)" x="0.08 13.75 27.92" font-family="Lato" font-weight="600" font-size="24">75%</text>
+      <text transform="translate(77.301 238.454) rotate(0) scale(0.68706 0.71087)" x="-0.42 14.25 27.92" font-family="Lato" font-weight="600" font-size="24">50%</text>
+      <text transform="translate(76.828 277.458) rotate(0) scale(0.69996 0.69679)" x="0.08 14.25 28.04" font-family="Lato" font-weight="600" font-size="24">25%</text>
+      <text transform="translate(87.048 316.456) rotate(0) scale(0.68139 0.70383)" x="0.2 13.87" font-family="Lato" font-weight="600" font-size="24">0%</text>
+    </g>
+    <g id="access-axis-labels">
+      <text transform="translate(49.485 284.685) rotate(-90) scale(0.81274 0.8125)" x="-0.3 16.21 24.79 38.75 52.75 64.63 79.72 94.56 114.46" font-family="Inter" font-weight="500" font-size="24">Breakdown</text>
+      <g clip-path="url(#left-crop)">
+        <text transform="translate(21.55 272.0) rotate(-90) scale(0.96 0.94)" x="0.45 15.5 29.94 43.63 52.17 58.47 79.66" font-family="Inter" font-weight="500" font-size="24">Runtime</text>
+      </g>
+    </g>
+    <g id="access-panel-labels">
+      <text transform="translate(22.06 395.0) rotate(0) scale(1.20557 1.5625)" x="0.08 11.04 26.99" font-family="DejaVu Sans" font-weight="700" font-size="24">(a)</text>
+    </g>
+  </g>
+  <g id="parallelism">
+    <g id="parallelism-grid">
+      <line x1="601.9" x2="947.5" y1="145.8" y2="145.8" stroke="#AAAAAA" stroke-width="1.35" />
+      <line x1="601.9" x2="947.5" y1="186.075" y2="186.075" stroke="#AAAAAA" stroke-width="1.35" />
+      <line x1="601.9" x2="947.5" y1="226.35" y2="226.35" stroke="#AAAAAA" stroke-width="1.35" />
+      <line x1="601.9" x2="947.5" y1="266.625" y2="266.625" stroke="#AAAAAA" stroke-width="1.35" />
+      <line x1="601.9" x2="947.5" y1="306.9" y2="306.9" stroke="#AAAAAA" stroke-width="1.35" />
+    </g>
+    <g id="parallelism-stacks">
+      <g id="parallelism-DeliBot">
+        <rect x="606.64" y="274.5189" width="48.30000000000007" height="32.581100000000006" fill="#8D8D8D" />
+        <rect x="606.64" y="181.08089999999999" width="48.30000000000007" height="93.63799999999999" fill="#4E4E4E" />
+        <rect x="606.64" y="145.79999999999998" width="48.30000000000007" height="35.480900000000005" fill="#EBEBEB" />
+        <line x1="606.64" x2="606.64" y1="145.79999999999998" y2="181.08089999999999" stroke="#B7B7B7" stroke-width="0.45" />
+        <line x1="654.94" x2="654.94" y1="145.79999999999998" y2="181.08089999999999" stroke="#B7B7B7" stroke-width="0.45" />
+      </g>
+      <g id="parallelism-PatrolBot">
+        <rect x="664.12" y="174.798" width="47.84000000000003" height="132.30199999999996" fill="#000000" />
+        <rect x="664.12" y="145.8" width="47.84000000000003" height="29.19799999999999" fill="#8D8D8D" />
+      </g>
+      <g id="parallelism-MoveBot-PRM">
+        <rect x="722.07" y="275.32439999999997" width="47.83999999999992" height="31.775600000000008" fill="#000000" />
+        <rect x="722.07" y="168.0318" width="47.83999999999992" height="107.49259999999997" fill="#8D8D8D" />
+        <rect x="722.07" y="145.8" width="47.83999999999992" height="22.431799999999992" fill="#EBEBEB" />
+        <line x1="722.07" x2="722.07" y1="145.8" y2="168.0318" stroke="#B7B7B7" stroke-width="0.45" />
+        <line x1="769.91" x2="769.91" y1="145.8" y2="168.0318" stroke="#B7B7B7" stroke-width="0.45" />
+      </g>
+      <g id="parallelism-MoveBot-RRT">
+        <rect x="779.35" y="275.9688" width="47.85000000000002" height="31.13119999999999" fill="#000000" />
+        <rect x="779.35" y="178.50330000000002" width="47.85000000000002" height="97.66549999999997" fill="#8D8D8D" />
+        <rect x="779.35" y="145.80000000000004" width="47.85000000000002" height="32.90329999999999" fill="#4E4E4E" />
+      </g>
+      <g id="parallelism-HomeBot">
+        <rect x="836.63" y="192.84120000000001" width="47.85000000000002" height="114.25879999999997" fill="#000000" />
+        <rect x="836.63" y="145.8" width="47.85000000000002" height="47.241200000000006" fill="#8D8D8D" />
+      </g>
+      <g id="parallelism-FlyBot">
+        <rect x="893.89" y="299.32829999999996" width="47.870000000000005" height="7.771700000000021" fill="#000000" />
+        <rect x="893.89" y="240.20459999999997" width="47.870000000000005" height="59.32369999999999" fill="#8D8D8D" />
+        <rect x="893.89" y="237.46589999999998" width="47.870000000000005" height="2.9386999999999945" fill="#4E4E4E" />
+        <rect x="893.89" y="145.8" width="47.870000000000005" height="91.86589999999997" fill="#EBEBEB" />
+        <line x1="893.89" x2="893.89" y1="145.8" y2="237.46589999999998" stroke="#B7B7B7" stroke-width="0.45" />
+        <line x1="941.76" x2="941.76" y1="145.8" y2="237.46589999999998" stroke="#B7B7B7" stroke-width="0.45" />
+      </g>
+      <line x1="601.9" x2="947.5" y1="145.8" y2="145.8" stroke="#AAAAAA" stroke-width="1" />
+    </g>
+    <g id="parallelism-axes">
+      <line x1="601.9" x2="601.9" y1="144.4" y2="308.25" stroke="#000000" stroke-width="2.85" />
+      <line x1="600.5" x2="948.5" y1="306.9" y2="306.9" stroke="#000000" stroke-width="2.8" />
+    </g>
+    <g id="parallelism-legend">
+      <g id="parallelism-key-0">
+        <title>Task Level Parallelism</title>
+        <rect x="594.55" y="20.8" width="23.25" height="23.25" fill="#EBEBEB" stroke="#B7B7B7" stroke-width="0.55" />
+      </g>
+      <g id="parallelism-key-1">
+        <title>Structured Parallelism</title>
+        <rect x="594.55" y="50.5" width="23.25" height="23.25" fill="#4E4E4E" />
+      </g>
+      <g id="parallelism-key-2">
+        <title>Coarse-Grained Parallelism</title>
+        <rect x="594.55" y="80.2" width="23.25" height="23.25" fill="#8D8D8D" />
+      </g>
+      <g id="parallelism-key-3">
+        <title>Fine-Grained Parallelism</title>
+        <rect x="594.55" y="109.89999999999999" width="23.25" height="23.25" fill="#000000" />
+      </g>
+    </g>
+    <g id="parallelism-legend-labels">
+      <text transform="translate(629.654 40.78) rotate(0) scale(0.92048 0.91831)" x="0.2 12.0 24.92 35.11" font-family="Lato" font-weight="900" font-size="24">Task</text>
+      <text transform="translate(678.298 41.02) rotate(0) scale(0.9389 0.95943)" x="0.83 12.28 24.73 37.25 50.18" font-family="Lato" font-weight="900" font-size="24">Level</text>
+      <text transform="translate(735.287 40.781) rotate(0) scale(0.9451 0.91315)" x="0.83 14.74 27.54 35.95 48.87 55.11 61.47 74.16 80.28 86.31 97.38" font-family="Lato" font-weight="900" font-size="24">Parallelism</text>
+      <text transform="translate(630.027 70.531) rotate(0) scale(0.92739 0.91146)" x="-0.3 12.59 22.43 31.21 45.27 56.2 65.16 79.59 88.41 101.22" font-family="Lato" font-weight="900" font-size="24">Structured</text>
+      <text transform="translate(741.162 70.531) rotate(0) scale(0.9451 0.91315)" x="0.83 14.74 27.54 35.95 48.87 55.11 61.47 74.16 80.28 86.31 97.38" font-family="Lato" font-weight="900" font-size="24">Parallelism</text>
+      <text transform="translate(629.462 99.906) rotate(0) scale(0.92044 0.91315)" x="0.83 15.04 29.74 42.28 51.31 61.88 74.69 82.54 99.98 108.89 122.06 128.59 142.4 155.83" font-family="Lato" font-weight="900" font-size="24">Coarse-Grained</text>
+      <text transform="translate(790.045 100.028) rotate(0) scale(0.94076 0.92668)" x="0.83 14.74 27.54 35.95 48.87 55.11 61.47 74.16 80.28 86.31 97.38" font-family="Lato" font-weight="900" font-size="24">Parallelism</text>
+      <text transform="translate(629.582 129.779) rotate(0) scale(0.91869 0.91991)" x="0.7 13.42 20.45 34.01 46.57 54.8 72.1 80.89 94.31 100.97 114.65 127.83" font-family="Lato" font-weight="900" font-size="24">Fine-Grained</text>
+      <text transform="translate(764.173 129.534) rotate(0) scale(0.93859 0.89962)" x="0.83 14.74 27.54 35.95 48.87 55.11 61.47 74.16 80.28 86.31 97.38" font-family="Lato" font-weight="900" font-size="24">Parallelism</text>
+    </g>
+    <g id="parallelism-robot-labels">
+      <text transform="translate(638.78 392.68) rotate(-90) scale(0.879 0.9164)" x="0.2 17.79 31.83 37.75 45.18 61.75 77.11" font-family="Inter" font-weight="800" font-size="24">DeliBot</text>
+      <text transform="translate(695.164 413.929) rotate(-90) scale(0.87847 0.87979)" x="-0.55 15.41 30.28 38.07 47.61 61.84 69.39 86.09 101.33" font-family="Inter" font-weight="800" font-size="24">PatrolBot</text>
+      <text transform="translate(743.534 410.043) rotate(-90) scale(0.86925 0.9009)" x="0.45 23.09 36.67 50.52 65.81 82.51 98.12" font-family="Inter" font-weight="800" font-size="24">MoveBot</text>
+      <text transform="translate(768.625 388.096) rotate(-90) scale(0.91328 0.8633)" x="0.2 15.6 31.49" font-family="Inter" font-weight="800" font-size="24">PRM</text>
+      <text transform="translate(799.537 410.043) rotate(-90) scale(0.86925 0.88682)" x="0.45 23.09 36.67 50.52 65.81 82.51 98.12" font-family="Inter" font-weight="800" font-size="24">MoveBot</text>
+      <text transform="translate(824.625 384.844) rotate(-90) scale(0.91146 0.85616)" x="-0.05 16.72 31.73" font-family="Inter" font-weight="800" font-size="24">RRT</text>
+      <text transform="translate(867.534 414.564) rotate(-90) scale(0.88657 0.9009)" x="0.7 18.67 32.9 54.4 69.32 85.64 100.5" font-family="Inter" font-weight="800" font-size="24">HomeBot</text>
+      <text transform="translate(923.741 383.284) rotate(-90) scale(0.8619 0.8699)" x="0.58 14.75 19.97 35.08 52.15 66.89" font-family="Inter" font-weight="800" font-size="24">FlyBot</text>
+    </g>
+    <g id="parallelism-tick-labels">
+      <text transform="translate(539.21 152.829) rotate(0) scale(0.69373 0.71087)" x="-0.92 13.62 27.92 41.84" font-family="Lato" font-weight="600" font-size="24">100%</text>
+      <text transform="translate(549.182 192.458) rotate(0) scale(0.68152 0.69679)" x="0.08 13.75 27.92" font-family="Lato" font-weight="600" font-size="24">75%</text>
+      <text transform="translate(549.051 232.833) rotate(0) scale(0.68706 0.69679)" x="-0.42 14.25 27.92" font-family="Lato" font-weight="600" font-size="24">50%</text>
+      <text transform="translate(548.323 273.451) rotate(0) scale(0.70547 0.72494)" x="0.08 14.25 28.04" font-family="Lato" font-weight="600" font-size="24">25%</text>
+      <text transform="translate(558.671 313.828) rotate(0) scale(0.68531 0.71791)" x="0.2 13.87" font-family="Lato" font-weight="600" font-size="24">0%</text>
+    </g>
+    <g id="parallelism-axis-labels">
+      <text transform="translate(491.161 268.976) rotate(-90) scale(0.89912 0.89286)" x="0.45 15.5 29.94 43.63 52.17 58.47 79.66" font-family="Inter" font-weight="500" font-size="24">Runtime</text>
+      <text transform="translate(520.577 282.02) rotate(-90) scale(0.85673 0.88194)" x="-0.3 16.21 24.79 38.75 52.75 64.63 79.72 94.56 114.46" font-family="Inter" font-weight="500" font-size="24">Breakdown</text>
+    </g>
+    <g id="parallelism-panel-labels">
+      <text transform="translate(502.014 394.894) rotate(0) scale(1.22945 1.55671)" x="-0.05 11.04 28.1" font-family="DejaVu Sans" font-weight="700" font-size="24">(b)</text>
+    </g>
+  </g>
+</svg>

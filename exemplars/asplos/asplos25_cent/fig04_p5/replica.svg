@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="905" height="393" viewBox="0 0 905 393">
+  <title>CENT Architecture</title>
+  <rect width="905" height="393" fill="#FFFFFF" />
+  <g id="cent-system">
+    <rect x="22.2" y="21.34" width="558.04" height="349.72" fill="#FFFFFF" stroke="#172B51" stroke-width="2.68" />
+    <text x="105.8" y="82.2" text-anchor="middle" font-family="Nimbus Roman" font-size="42.4" font-weight="bold" fill="#000000">CENT</text>
+    <g id="host-cpu">
+      <rect x="224.5" y="41.74" width="213.17" height="64.83" fill="#FFFFFF" stroke="#172B51" stroke-width="2.68" />
+      <text x="328.5" y="88" text-anchor="middle" font-family="Nimbus Roman" font-size="32.4" font-weight="normal" fill="#000000">Host CPU</text>
+    </g>
+    <g id="cxl-switch">
+      <rect x="256.65" y="141.14" width="148.24" height="72.46" fill="#FFFFFF" stroke="#172B51" stroke-width="2.68" />
+      <text x="152.3" y="188" text-anchor="middle" font-family="Nimbus Roman" font-size="32.4" font-weight="normal" fill="#000000">CXL Switch</text>
+      <path d="M270.2 156.3 H306.2 L358.2 200.1 H392.2 M269.4 199.5 H306.2 L355.7 156.4 H392.2" fill="none" stroke="#000000" stroke-width="4.1" />
+    </g>
+    <g id="cxl-device-1">
+      <rect x="48.59" y="254.6" width="136.3" height="97.6" fill="#FFFFFF" stroke="#172B51" stroke-width="2.68" />
+      <text x="117.44" y="297" text-anchor="middle" font-family="Nimbus Roman" font-size="32.15" font-weight="normal" fill="#000000">CXL</text>
+      <text x="116.74" y="335.2" text-anchor="middle" font-family="Nimbus Roman" font-size="32.9" font-weight="normal" fill="#000000">Device</text>
+    </g>
+    <g id="cxl-device-2">
+      <rect x="206.71" y="254.6" width="136.29" height="97.6" fill="#FFFFFF" stroke="#172B51" stroke-width="2.68" />
+      <text x="275.555" y="297" text-anchor="middle" font-family="Nimbus Roman" font-size="32.15" font-weight="normal" fill="#000000">CXL</text>
+      <text x="274.855" y="335.2" text-anchor="middle" font-family="Nimbus Roman" font-size="32.9" font-weight="normal" fill="#000000">Device</text>
+    </g>
+    <g id="cxl-device-3">
+      <rect x="415.94" y="252.4" width="136.3" height="97.6" fill="#FFFFFF" stroke="#172B51" stroke-width="2.68" />
+      <text x="484.79" y="296" text-anchor="middle" font-family="Nimbus Roman" font-size="32.15" font-weight="normal" fill="#000000">CXL</text>
+      <text x="484.09000000000003" y="333.2" text-anchor="middle" font-family="Nimbus Roman" font-size="32.9" font-weight="normal" fill="#000000">Device</text>
+    </g>
+    <g id="device-count">
+      <text x="379.8" y="304" text-anchor="middle" font-family="Nimbus Roman" font-size="32.15" font-weight="normal" fill="#000000">32x</text>
+      <circle cx="366.5" cy="335.2" r="2.34" fill="#000000" />
+      <circle cx="380.8" cy="335.2" r="2.34" fill="#000000" />
+      <circle cx="395.1" cy="335.2" r="2.34" fill="#000000" />
+    </g>
+    <g id="bidirectional-links">
+      <polygon points="331,106.57 325.6,117.36999999999999 336.4,117.36999999999999" />
+      <polygon points="331,141.14 325.6,130.33999999999997 336.4,130.33999999999997" />
+      <line x1="331.0" y1="117.36999999999999" x2="331.0" y2="130.33999999999997" stroke="#000000" stroke-width="3.3" />
+      <polygon points="258.2,216.95 246.38439597615056,214.46172719510247 249.1200193417723,224.90951953614103" />
+      <polygon points="116.7,254.0 125.7799806582277,246.04048046385896 128.51560402384945,256.4882728048975" />
+      <line x1="247.75220765896142" y1="219.68562336562175" x2="127.14779234103858" y2="251.26437663437824" stroke="#000000" stroke-width="3.3" />
+      <polygon points="330.8,213.6 318.8969271131113,215.62900365929045 325.2813591952991,224.33986050508526" />
+      <polygon points="274.86,254.6 280.3786408047009,243.86013949491473 286.7630728868887,252.57099634070954" />
+      <line x1="322.0891431542052" y1="219.98443208218785" x2="283.5708568457948" y2="248.21556791781214" stroke="#000000" stroke-width="3.3" />
+      <polygon points="404.89,215 412.35005133565437,224.4946107908329 416.961719434059,214.7287254059762" />
+      <polygon points="484.09,252.4 472.018280565941,252.6712745940238 476.6299486643456,242.9053892091671" />
+      <line x1="414.6558853848567" y1="219.61166809840455" x2="474.3241146151433" y2="247.78833190159546" stroke="#000000" stroke-width="3.3" />
+    </g>
+  </g>
+  <g id="detail-guides">
+    <line x1="601.7" y1="31" x2="552.24" y2="250.3" stroke="#000000" stroke-width="2.68" stroke-dasharray="10.8 8.1" />
+    <line x1="602.3" y1="371" x2="552.24" y2="351" stroke="#000000" stroke-width="2.68" stroke-dasharray="10.8 8.1" />
+  </g>
+  <g id="device-detail">
+    <rect x="616.36" y="21.34" width="267.16" height="349.66" fill="#FFFFFF" stroke="#172B51" stroke-width="2.68" />
+    <text x="749.9" y="63" text-anchor="middle" font-family="Nimbus Roman" font-size="32.15" font-weight="normal" fill="#000000">CXL Device</text>
+    <g id="controller">
+      <rect x="645.62" y="93.6" width="214.23" height="94.94" fill="#FFFFFF" stroke="#172B51" stroke-width="2.68" />
+      <text x="753.535" y="135" text-anchor="middle" font-family="Nimbus Roman" font-size="32.15" font-weight="normal" fill="#000000">CXL</text>
+      <text x="752.885" y="172" text-anchor="middle" font-family="Nimbus Roman" font-size="32.4" font-weight="normal" fill="#000000">Controller</text>
+    </g>
+    <g id="pnm">
+      <rect x="645.62" y="205.67" width="214.23" height="64.53" fill="#FFFFFF" stroke="#172B51" stroke-width="2.68" />
+      <text x="752.885" y="251" text-anchor="middle" font-family="Nimbus Roman" font-size="32.4" font-weight="normal" fill="#000000">PNM Units</text>
+    </g>
+    <g id="pim">
+      <rect x="645.62" y="287.2" width="214.23" height="63.7" fill="#FFFFFF" stroke="#172B51" stroke-width="2.68" />
+      <text x="752.885" y="332" text-anchor="middle" font-family="Nimbus Roman" font-size="32.15" font-weight="normal" fill="#000000">GDDR6-PIM</text>
+    </g>
+  </g>
+</svg>

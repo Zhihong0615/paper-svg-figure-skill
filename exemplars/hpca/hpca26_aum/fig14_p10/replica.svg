@@ -1,0 +1,1331 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2176" height="287" viewBox="0 0 2176 287">
+  <title>CPU performance per watt by AU sharing policy and application scenario</title>
+  <defs>
+    <g id="stitched-diamond">
+      <rect x="-0.8" y="-1.35" width="1.6" height="2.7" />
+      <rect x="-4.2225" y="1.4224999999999999" width="2.9" height="2.7" />
+      <rect x="1.3225" y="1.4224999999999999" width="2.9" height="2.7" />
+      <rect x="-6.995" y="4.195" width="2.9" height="2.7" />
+      <rect x="4.095" y="4.195" width="2.9" height="2.7" />
+      <rect x="-9.767499999999998" y="6.967499999999999" width="2.9" height="2.7" />
+      <rect x="6.867499999999999" y="6.967499999999999" width="2.9" height="2.7" />
+      <rect x="9.64" y="9.74" width="2.9" height="2.7" />
+      <rect x="-9.767499999999998" y="12.512500000000001" width="2.9" height="2.7" />
+      <rect x="6.867499999999999" y="12.512500000000001" width="2.9" height="2.7" />
+      <rect x="-6.995" y="15.284999999999998" width="2.9" height="2.7" />
+      <rect x="4.095" y="15.284999999999998" width="2.9" height="2.7" />
+      <rect x="-4.2225" y="18.057499999999997" width="2.9" height="2.7" />
+      <rect x="1.3225" y="18.057499999999997" width="2.9" height="2.7" />
+    </g>
+    <clipPath id="source-crop">
+      <rect x="0" y="20" width="2176" height="267" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="2176" height="287" fill="#ffffff" />
+  <g id="figure-14" clip-path="url(#source-crop)">
+    <g id="axes">
+      <line x1="398.75" y1="40.619999999999976" x2="2154.1499999999996" y2="40.619999999999976" stroke="#d8d9d8" stroke-width="2.8" />
+      <text transform="translate(363.5 51.21999999999998) rotate(0) translate(0.94 -0.56) scale(1.0475 1.057)" text-anchor="end" font-family="Lato" font-size="32.5" font-style="normal">1.1</text>
+      <line x1="398.75" y1="82.12" x2="2154.1499999999996" y2="82.12" stroke="#d8d9d8" stroke-width="2.8" />
+      <text transform="translate(363.5 92.72) rotate(0) translate(1.75 0.19) scale(1.0584 1.0438)" text-anchor="end" font-family="Liberation Sans" font-size="32.5" font-style="normal">1</text>
+      <line x1="398.75" y1="123.62" x2="2154.1499999999996" y2="123.62" stroke="#000000" stroke-width="2.8" />
+      <text transform="translate(363.5 134.22) rotate(0) translate(1.07 -0.12) scale(0.9733 0.9874)" text-anchor="end" font-family="Inter" font-size="32.5" font-style="normal">0.9</text>
+      <line x1="398.75" y1="-5" x2="398.75" y2="266.5" stroke="#000000" stroke-width="2.8" />
+      <line x1="925.37" y1="123.62" x2="925.37" y2="266.5" stroke="#000000" stroke-width="2.8" />
+      <line x1="1451.99" y1="123.62" x2="1451.99" y2="266.5" stroke="#000000" stroke-width="2.8" />
+      <line x1="1978.61" y1="123.62" x2="1978.61" y2="266.5" stroke="#000000" stroke-width="2.8" />
+      <line x1="2154.1499999999996" y1="-5" x2="2154.1499999999996" y2="266.5" stroke="#000000" stroke-width="2.8" />
+      <text transform="translate(251.4 141.5) rotate(-90) translate(-1.74 0.5) scale(1.0 0.9871)" text-anchor="start" font-family="Inter" font-size="33" font-style="normal">Normalized</text>
+      <text transform="translate(296.6 126.8) rotate(-90) translate(-0.25 0.0) scale(0.9433 0.9738)" text-anchor="start" font-family="Inter" font-size="33" font-style="normal">Efficiency</text>
+    </g>
+    <g id="bars-and-categories">
+      <g id="Compute-cb">
+        <rect x="416.29999999999995" y="82.2" width="35.11" height="41.42" fill="#f4b183" />
+        <clipPath id="clip-Compute-cb-ALL-AU">
+          <rect x="416.29999999999995" y="82.2" width="35.11" height="41.42" />
+        </clipPath>
+        <g clip-path="url(#clip-Compute-cb-ALL-AU)">
+          <line x1="416.29999999999995" y1="79.75999999999999" x2="451.40999999999997" y2="79.75999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="416.29999999999995" y1="90.85" x2="451.40999999999997" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="416.29999999999995" y1="101.94" x2="451.40999999999997" y2="101.94" stroke="#000000" stroke-width="2.48" />
+          <line x1="416.29999999999995" y1="113.03" x2="451.40999999999997" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="416.29999999999995" y1="124.11999999999999" x2="451.40999999999997" y2="124.11999999999999" stroke="#000000" stroke-width="2.48" />
+        </g>
+        <rect x="416.29999999999995" y="82.2" width="35.11" height="41.42" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="451.40999999999997" y="59.9" width="35.11" height="63.720000000000006" fill="#9dc3e6" />
+        <clipPath id="clip-Compute-cb-SMT-AU">
+          <rect x="451.40999999999997" y="59.9" width="35.11" height="63.720000000000006" />
+        </clipPath>
+        <g clip-path="url(#clip-Compute-cb-SMT-AU)">
+          <use href="#stitched-diamond" transform="translate(426.24 21.53)" />
+          <use href="#stitched-diamond" transform="translate(426.24 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(426.24 65.89)" />
+          <use href="#stitched-diamond" transform="translate(426.24 88.07)" />
+          <use href="#stitched-diamond" transform="translate(426.24 110.25)" />
+          <use href="#stitched-diamond" transform="translate(426.24 132.43)" />
+          <use href="#stitched-diamond" transform="translate(448.42 21.53)" />
+          <use href="#stitched-diamond" transform="translate(448.42 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(448.42 65.89)" />
+          <use href="#stitched-diamond" transform="translate(448.42 88.07)" />
+          <use href="#stitched-diamond" transform="translate(448.42 110.25)" />
+          <use href="#stitched-diamond" transform="translate(448.42 132.43)" />
+          <use href="#stitched-diamond" transform="translate(470.6 21.53)" />
+          <use href="#stitched-diamond" transform="translate(470.6 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(470.6 65.89)" />
+          <use href="#stitched-diamond" transform="translate(470.6 88.07)" />
+          <use href="#stitched-diamond" transform="translate(470.6 110.25)" />
+          <use href="#stitched-diamond" transform="translate(470.6 132.43)" />
+          <use href="#stitched-diamond" transform="translate(492.78000000000003 21.53)" />
+          <use href="#stitched-diamond" transform="translate(492.78000000000003 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(492.78000000000003 65.89)" />
+          <use href="#stitched-diamond" transform="translate(492.78000000000003 88.07)" />
+          <use href="#stitched-diamond" transform="translate(492.78000000000003 110.25)" />
+          <use href="#stitched-diamond" transform="translate(492.78000000000003 132.43)" />
+          <use href="#stitched-diamond" transform="translate(514.96 21.53)" />
+          <use href="#stitched-diamond" transform="translate(514.96 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(514.96 65.89)" />
+          <use href="#stitched-diamond" transform="translate(514.96 88.07)" />
+          <use href="#stitched-diamond" transform="translate(514.96 110.25)" />
+          <use href="#stitched-diamond" transform="translate(514.96 132.43)" />
+        </g>
+        <rect x="451.40999999999997" y="59.9" width="35.11" height="63.720000000000006" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="486.52" y="53.6" width="35.11" height="70.02000000000001" fill="#a9d18e" />
+        <clipPath id="clip-Compute-cb-RP-AU">
+          <rect x="486.52" y="53.6" width="35.11" height="70.02000000000001" />
+        </clipPath>
+        <g clip-path="url(#clip-Compute-cb-RP-AU)">
+          <line x1="486.52" y1="46.489999999999995" x2="521.63" y2="46.489999999999995" stroke="#000000" stroke-width="2.48" />
+          <line x1="486.52" y1="68.66999999999999" x2="521.63" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="486.52" y1="90.85" x2="521.63" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="486.52" y1="113.03" x2="521.63" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="486.52" y1="135.20999999999998" x2="521.63" y2="135.20999999999998" stroke="#000000" stroke-width="2.48" />
+          <line x1="472.77" y1="53.6" x2="472.77" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="494.95" y1="53.6" x2="494.95" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="517.13" y1="53.6" x2="517.13" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="539.31" y1="53.6" x2="539.31" y2="123.62" stroke="#000000" stroke-width="2.9" />
+        </g>
+        <rect x="486.52" y="53.6" width="35.11" height="70.02000000000001" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="521.63" y="43.85" width="35.11" height="79.77000000000001" fill="#ffd966" />
+        <clipPath id="clip-Compute-cb-AUM">
+          <rect x="521.63" y="43.85" width="35.11" height="79.77000000000001" />
+        </clipPath>
+        <g clip-path="url(#clip-Compute-cb-AUM)">
+          <rect x="515.8000000000001" y="23.01" width="2.84" height="2.6" />
+          <rect x="515.8000000000001" y="45.19" width="2.84" height="2.6" />
+          <rect x="515.8000000000001" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="515.8000000000001" y="89.55" width="2.84" height="2.6" />
+          <rect x="515.8000000000001" y="111.73" width="2.84" height="2.6" />
+          <rect x="515.8000000000001" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="537.98" y="23.01" width="2.84" height="2.6" />
+          <rect x="537.98" y="45.19" width="2.84" height="2.6" />
+          <rect x="537.98" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="537.98" y="89.55" width="2.84" height="2.6" />
+          <rect x="537.98" y="111.73" width="2.84" height="2.6" />
+          <rect x="537.98" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="560.16" y="23.01" width="2.84" height="2.6" />
+          <rect x="560.16" y="45.19" width="2.84" height="2.6" />
+          <rect x="560.16" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="560.16" y="89.55" width="2.84" height="2.6" />
+          <rect x="560.16" y="111.73" width="2.84" height="2.6" />
+          <rect x="560.16" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="506.1" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="506.1" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="506.1" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="506.1" y="100.65" width="2.84" height="2.6" />
+          <rect x="506.1" y="122.83" width="2.84" height="2.6" />
+          <rect x="528.2800000000001" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="528.2800000000001" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="528.2800000000001" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="528.2800000000001" y="100.65" width="2.84" height="2.6" />
+          <rect x="528.2800000000001" y="122.83" width="2.84" height="2.6" />
+          <rect x="550.46" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="550.46" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="550.46" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="550.46" y="100.65" width="2.84" height="2.6" />
+          <rect x="550.46" y="122.83" width="2.84" height="2.6" />
+          <rect x="572.6400000000001" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="572.6400000000001" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="572.6400000000001" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="572.6400000000001" y="100.65" width="2.84" height="2.6" />
+          <rect x="572.6400000000001" y="122.83" width="2.84" height="2.6" />
+        </g>
+        <rect x="521.63" y="43.85" width="35.11" height="79.77000000000001" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <text transform="translate(486.52 182.1) rotate(0) translate(-0.31 -0.06) scale(1.01 1.0196)" text-anchor="middle" font-family="Lato" font-size="33" font-style="normal">cb</text>
+      </g>
+      <g id="Compute-cc">
+        <rect x="591.8399999999999" y="69.65" width="35.11" height="53.97" fill="#f4b183" />
+        <clipPath id="clip-Compute-cc-ALL-AU">
+          <rect x="591.8399999999999" y="69.65" width="35.11" height="53.97" />
+        </clipPath>
+        <g clip-path="url(#clip-Compute-cc-ALL-AU)">
+          <line x1="591.8399999999999" y1="68.66999999999999" x2="626.9499999999999" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="591.8399999999999" y1="79.75999999999999" x2="626.9499999999999" y2="79.75999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="591.8399999999999" y1="90.85" x2="626.9499999999999" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="591.8399999999999" y1="101.94" x2="626.9499999999999" y2="101.94" stroke="#000000" stroke-width="2.48" />
+          <line x1="591.8399999999999" y1="113.03" x2="626.9499999999999" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="591.8399999999999" y1="124.11999999999999" x2="626.9499999999999" y2="124.11999999999999" stroke="#000000" stroke-width="2.48" />
+        </g>
+        <rect x="591.8399999999999" y="69.65" width="35.11" height="53.97" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="626.9499999999999" y="30.4" width="35.11" height="93.22" fill="#9dc3e6" />
+        <clipPath id="clip-Compute-cc-SMT-AU">
+          <rect x="626.9499999999999" y="30.4" width="35.11" height="93.22" />
+        </clipPath>
+        <g clip-path="url(#clip-Compute-cc-SMT-AU)">
+          <use href="#stitched-diamond" transform="translate(603.6800000000001 -0.6500000000000057)" />
+          <use href="#stitched-diamond" transform="translate(603.6800000000001 21.53)" />
+          <use href="#stitched-diamond" transform="translate(603.6800000000001 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(603.6800000000001 65.89)" />
+          <use href="#stitched-diamond" transform="translate(603.6800000000001 88.07)" />
+          <use href="#stitched-diamond" transform="translate(603.6800000000001 110.25)" />
+          <use href="#stitched-diamond" transform="translate(603.6800000000001 132.43)" />
+          <use href="#stitched-diamond" transform="translate(625.86 -0.6500000000000057)" />
+          <use href="#stitched-diamond" transform="translate(625.86 21.53)" />
+          <use href="#stitched-diamond" transform="translate(625.86 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(625.86 65.89)" />
+          <use href="#stitched-diamond" transform="translate(625.86 88.07)" />
+          <use href="#stitched-diamond" transform="translate(625.86 110.25)" />
+          <use href="#stitched-diamond" transform="translate(625.86 132.43)" />
+          <use href="#stitched-diamond" transform="translate(648.04 -0.6500000000000057)" />
+          <use href="#stitched-diamond" transform="translate(648.04 21.53)" />
+          <use href="#stitched-diamond" transform="translate(648.04 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(648.04 65.89)" />
+          <use href="#stitched-diamond" transform="translate(648.04 88.07)" />
+          <use href="#stitched-diamond" transform="translate(648.04 110.25)" />
+          <use href="#stitched-diamond" transform="translate(648.04 132.43)" />
+          <use href="#stitched-diamond" transform="translate(670.22 -0.6500000000000057)" />
+          <use href="#stitched-diamond" transform="translate(670.22 21.53)" />
+          <use href="#stitched-diamond" transform="translate(670.22 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(670.22 65.89)" />
+          <use href="#stitched-diamond" transform="translate(670.22 88.07)" />
+          <use href="#stitched-diamond" transform="translate(670.22 110.25)" />
+          <use href="#stitched-diamond" transform="translate(670.22 132.43)" />
+          <use href="#stitched-diamond" transform="translate(692.4000000000001 -0.6500000000000057)" />
+          <use href="#stitched-diamond" transform="translate(692.4000000000001 21.53)" />
+          <use href="#stitched-diamond" transform="translate(692.4000000000001 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(692.4000000000001 65.89)" />
+          <use href="#stitched-diamond" transform="translate(692.4000000000001 88.07)" />
+          <use href="#stitched-diamond" transform="translate(692.4000000000001 110.25)" />
+          <use href="#stitched-diamond" transform="translate(692.4000000000001 132.43)" />
+        </g>
+        <rect x="626.9499999999999" y="30.4" width="35.11" height="93.22" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="662.06" y="-5" width="35.11" height="128.62" fill="#a9d18e" />
+        <clipPath id="clip-Compute-cc-RP-AU">
+          <rect x="662.06" y="-5" width="35.11" height="128.62" />
+        </clipPath>
+        <g clip-path="url(#clip-Compute-cc-RP-AU)">
+          <line x1="662.06" y1="-20.05000000000001" x2="697.17" y2="-20.05000000000001" stroke="#000000" stroke-width="2.48" />
+          <line x1="662.06" y1="2.1299999999999955" x2="697.17" y2="2.1299999999999955" stroke="#000000" stroke-width="2.48" />
+          <line x1="662.06" y1="24.310000000000002" x2="697.17" y2="24.310000000000002" stroke="#000000" stroke-width="2.48" />
+          <line x1="662.06" y1="46.489999999999995" x2="697.17" y2="46.489999999999995" stroke="#000000" stroke-width="2.48" />
+          <line x1="662.06" y1="68.66999999999999" x2="697.17" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="662.06" y1="90.85" x2="697.17" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="662.06" y1="113.03" x2="697.17" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="662.06" y1="135.20999999999998" x2="697.17" y2="135.20999999999998" stroke="#000000" stroke-width="2.48" />
+          <line x1="650.21" y1="-5" x2="650.21" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="672.39" y1="-5" x2="672.39" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="694.5699999999999" y1="-5" x2="694.5699999999999" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="716.75" y1="-5" x2="716.75" y2="123.62" stroke="#000000" stroke-width="2.9" />
+        </g>
+        <rect x="662.06" y="-5" width="35.11" height="128.62" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="697.17" y="-5" width="35.11" height="128.62" fill="#ffd966" />
+        <clipPath id="clip-Compute-cc-AUM">
+          <rect x="697.17" y="-5" width="35.11" height="128.62" />
+        </clipPath>
+        <g clip-path="url(#clip-Compute-cc-AUM)">
+          <rect x="693.24" y="-21.350000000000012" width="2.84" height="2.6" />
+          <rect x="693.24" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="693.24" y="23.01" width="2.84" height="2.6" />
+          <rect x="693.24" y="45.19" width="2.84" height="2.6" />
+          <rect x="693.24" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="693.24" y="89.55" width="2.84" height="2.6" />
+          <rect x="693.24" y="111.73" width="2.84" height="2.6" />
+          <rect x="693.24" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="715.42" y="-21.350000000000012" width="2.84" height="2.6" />
+          <rect x="715.42" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="715.42" y="23.01" width="2.84" height="2.6" />
+          <rect x="715.42" y="45.19" width="2.84" height="2.6" />
+          <rect x="715.42" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="715.42" y="89.55" width="2.84" height="2.6" />
+          <rect x="715.42" y="111.73" width="2.84" height="2.6" />
+          <rect x="715.42" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="737.6" y="-21.350000000000012" width="2.84" height="2.6" />
+          <rect x="737.6" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="737.6" y="23.01" width="2.84" height="2.6" />
+          <rect x="737.6" y="45.19" width="2.84" height="2.6" />
+          <rect x="737.6" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="737.6" y="89.55" width="2.84" height="2.6" />
+          <rect x="737.6" y="111.73" width="2.84" height="2.6" />
+          <rect x="737.6" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="683.5400000000001" y="-10.250000000000004" width="2.84" height="2.6" />
+          <rect x="683.5400000000001" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="683.5400000000001" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="683.5400000000001" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="683.5400000000001" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="683.5400000000001" y="100.65" width="2.84" height="2.6" />
+          <rect x="683.5400000000001" y="122.83" width="2.84" height="2.6" />
+          <rect x="705.7200000000001" y="-10.250000000000004" width="2.84" height="2.6" />
+          <rect x="705.7200000000001" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="705.7200000000001" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="705.7200000000001" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="705.7200000000001" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="705.7200000000001" y="100.65" width="2.84" height="2.6" />
+          <rect x="705.7200000000001" y="122.83" width="2.84" height="2.6" />
+          <rect x="727.9000000000001" y="-10.250000000000004" width="2.84" height="2.6" />
+          <rect x="727.9000000000001" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="727.9000000000001" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="727.9000000000001" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="727.9000000000001" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="727.9000000000001" y="100.65" width="2.84" height="2.6" />
+          <rect x="727.9000000000001" y="122.83" width="2.84" height="2.6" />
+          <rect x="750.08" y="-10.250000000000004" width="2.84" height="2.6" />
+          <rect x="750.08" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="750.08" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="750.08" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="750.08" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="750.08" y="100.65" width="2.84" height="2.6" />
+          <rect x="750.08" y="122.83" width="2.84" height="2.6" />
+        </g>
+        <rect x="697.17" y="-5" width="35.11" height="128.62" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <text transform="translate(662.06 182.1) rotate(0) translate(0.0 -0.12) scale(0.9925 1.0287)" text-anchor="middle" font-family="Lato" font-size="33" font-style="normal">cc</text>
+      </g>
+      <g id="Compute-sm">
+        <rect x="767.3799999999999" y="32.7" width="35.11" height="90.92" fill="#f4b183" />
+        <clipPath id="clip-Compute-sm-ALL-AU">
+          <rect x="767.3799999999999" y="32.7" width="35.11" height="90.92" />
+        </clipPath>
+        <g clip-path="url(#clip-Compute-sm-ALL-AU)">
+          <line x1="767.3799999999999" y1="24.310000000000002" x2="802.4899999999999" y2="24.310000000000002" stroke="#000000" stroke-width="2.48" />
+          <line x1="767.3799999999999" y1="35.39999999999999" x2="802.4899999999999" y2="35.39999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="767.3799999999999" y1="46.489999999999995" x2="802.4899999999999" y2="46.489999999999995" stroke="#000000" stroke-width="2.48" />
+          <line x1="767.3799999999999" y1="57.58" x2="802.4899999999999" y2="57.58" stroke="#000000" stroke-width="2.48" />
+          <line x1="767.3799999999999" y1="68.66999999999999" x2="802.4899999999999" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="767.3799999999999" y1="79.75999999999999" x2="802.4899999999999" y2="79.75999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="767.3799999999999" y1="90.85" x2="802.4899999999999" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="767.3799999999999" y1="101.94" x2="802.4899999999999" y2="101.94" stroke="#000000" stroke-width="2.48" />
+          <line x1="767.3799999999999" y1="113.03" x2="802.4899999999999" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="767.3799999999999" y1="124.11999999999999" x2="802.4899999999999" y2="124.11999999999999" stroke="#000000" stroke-width="2.48" />
+        </g>
+        <rect x="767.3799999999999" y="32.7" width="35.11" height="90.92" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="802.4899999999999" y="-5" width="35.11" height="128.62" fill="#9dc3e6" />
+        <clipPath id="clip-Compute-sm-SMT-AU">
+          <rect x="802.4899999999999" y="-5" width="35.11" height="128.62" />
+        </clipPath>
+        <g clip-path="url(#clip-Compute-sm-SMT-AU)">
+          <use href="#stitched-diamond" transform="translate(781.12 -45.00999999999999)" />
+          <use href="#stitched-diamond" transform="translate(781.12 -22.829999999999984)" />
+          <use href="#stitched-diamond" transform="translate(781.12 -0.6500000000000057)" />
+          <use href="#stitched-diamond" transform="translate(781.12 21.53)" />
+          <use href="#stitched-diamond" transform="translate(781.12 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(781.12 65.89)" />
+          <use href="#stitched-diamond" transform="translate(781.12 88.07)" />
+          <use href="#stitched-diamond" transform="translate(781.12 110.25)" />
+          <use href="#stitched-diamond" transform="translate(781.12 132.43)" />
+          <use href="#stitched-diamond" transform="translate(803.3 -45.00999999999999)" />
+          <use href="#stitched-diamond" transform="translate(803.3 -22.829999999999984)" />
+          <use href="#stitched-diamond" transform="translate(803.3 -0.6500000000000057)" />
+          <use href="#stitched-diamond" transform="translate(803.3 21.53)" />
+          <use href="#stitched-diamond" transform="translate(803.3 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(803.3 65.89)" />
+          <use href="#stitched-diamond" transform="translate(803.3 88.07)" />
+          <use href="#stitched-diamond" transform="translate(803.3 110.25)" />
+          <use href="#stitched-diamond" transform="translate(803.3 132.43)" />
+          <use href="#stitched-diamond" transform="translate(825.48 -45.00999999999999)" />
+          <use href="#stitched-diamond" transform="translate(825.48 -22.829999999999984)" />
+          <use href="#stitched-diamond" transform="translate(825.48 -0.6500000000000057)" />
+          <use href="#stitched-diamond" transform="translate(825.48 21.53)" />
+          <use href="#stitched-diamond" transform="translate(825.48 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(825.48 65.89)" />
+          <use href="#stitched-diamond" transform="translate(825.48 88.07)" />
+          <use href="#stitched-diamond" transform="translate(825.48 110.25)" />
+          <use href="#stitched-diamond" transform="translate(825.48 132.43)" />
+          <use href="#stitched-diamond" transform="translate(847.6600000000001 -45.00999999999999)" />
+          <use href="#stitched-diamond" transform="translate(847.6600000000001 -22.829999999999984)" />
+          <use href="#stitched-diamond" transform="translate(847.6600000000001 -0.6500000000000057)" />
+          <use href="#stitched-diamond" transform="translate(847.6600000000001 21.53)" />
+          <use href="#stitched-diamond" transform="translate(847.6600000000001 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(847.6600000000001 65.89)" />
+          <use href="#stitched-diamond" transform="translate(847.6600000000001 88.07)" />
+          <use href="#stitched-diamond" transform="translate(847.6600000000001 110.25)" />
+          <use href="#stitched-diamond" transform="translate(847.6600000000001 132.43)" />
+          <use href="#stitched-diamond" transform="translate(869.84 -45.00999999999999)" />
+          <use href="#stitched-diamond" transform="translate(869.84 -22.829999999999984)" />
+          <use href="#stitched-diamond" transform="translate(869.84 -0.6500000000000057)" />
+          <use href="#stitched-diamond" transform="translate(869.84 21.53)" />
+          <use href="#stitched-diamond" transform="translate(869.84 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(869.84 65.89)" />
+          <use href="#stitched-diamond" transform="translate(869.84 88.07)" />
+          <use href="#stitched-diamond" transform="translate(869.84 110.25)" />
+          <use href="#stitched-diamond" transform="translate(869.84 132.43)" />
+        </g>
+        <rect x="802.4899999999999" y="-5" width="35.11" height="128.62" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="837.5999999999999" y="-5" width="35.11" height="128.62" fill="#a9d18e" />
+        <clipPath id="clip-Compute-sm-RP-AU">
+          <rect x="837.5999999999999" y="-5" width="35.11" height="128.62" />
+        </clipPath>
+        <g clip-path="url(#clip-Compute-sm-RP-AU)">
+          <line x1="837.5999999999999" y1="-20.05000000000001" x2="872.7099999999999" y2="-20.05000000000001" stroke="#000000" stroke-width="2.48" />
+          <line x1="837.5999999999999" y1="2.1299999999999955" x2="872.7099999999999" y2="2.1299999999999955" stroke="#000000" stroke-width="2.48" />
+          <line x1="837.5999999999999" y1="24.310000000000002" x2="872.7099999999999" y2="24.310000000000002" stroke="#000000" stroke-width="2.48" />
+          <line x1="837.5999999999999" y1="46.489999999999995" x2="872.7099999999999" y2="46.489999999999995" stroke="#000000" stroke-width="2.48" />
+          <line x1="837.5999999999999" y1="68.66999999999999" x2="872.7099999999999" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="837.5999999999999" y1="90.85" x2="872.7099999999999" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="837.5999999999999" y1="113.03" x2="872.7099999999999" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="837.5999999999999" y1="135.20999999999998" x2="872.7099999999999" y2="135.20999999999998" stroke="#000000" stroke-width="2.48" />
+          <line x1="827.65" y1="-5" x2="827.65" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="849.8299999999999" y1="-5" x2="849.8299999999999" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="872.01" y1="-5" x2="872.01" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="894.19" y1="-5" x2="894.19" y2="123.62" stroke="#000000" stroke-width="2.9" />
+        </g>
+        <rect x="837.5999999999999" y="-5" width="35.11" height="128.62" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="872.7099999999999" y="-5" width="35.11" height="128.62" fill="#ffd966" />
+        <clipPath id="clip-Compute-sm-AUM">
+          <rect x="872.7099999999999" y="-5" width="35.11" height="128.62" />
+        </clipPath>
+        <g clip-path="url(#clip-Compute-sm-AUM)">
+          <rect x="870.68" y="-21.350000000000012" width="2.84" height="2.6" />
+          <rect x="870.68" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="870.68" y="23.01" width="2.84" height="2.6" />
+          <rect x="870.68" y="45.19" width="2.84" height="2.6" />
+          <rect x="870.68" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="870.68" y="89.55" width="2.84" height="2.6" />
+          <rect x="870.68" y="111.73" width="2.84" height="2.6" />
+          <rect x="870.68" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="892.86" y="-21.350000000000012" width="2.84" height="2.6" />
+          <rect x="892.86" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="892.86" y="23.01" width="2.84" height="2.6" />
+          <rect x="892.86" y="45.19" width="2.84" height="2.6" />
+          <rect x="892.86" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="892.86" y="89.55" width="2.84" height="2.6" />
+          <rect x="892.86" y="111.73" width="2.84" height="2.6" />
+          <rect x="892.86" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="915.0400000000001" y="-21.350000000000012" width="2.84" height="2.6" />
+          <rect x="915.0400000000001" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="915.0400000000001" y="23.01" width="2.84" height="2.6" />
+          <rect x="915.0400000000001" y="45.19" width="2.84" height="2.6" />
+          <rect x="915.0400000000001" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="915.0400000000001" y="89.55" width="2.84" height="2.6" />
+          <rect x="915.0400000000001" y="111.73" width="2.84" height="2.6" />
+          <rect x="915.0400000000001" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="860.9800000000001" y="-10.250000000000004" width="2.84" height="2.6" />
+          <rect x="860.9800000000001" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="860.9800000000001" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="860.9800000000001" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="860.9800000000001" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="860.9800000000001" y="100.65" width="2.84" height="2.6" />
+          <rect x="860.9800000000001" y="122.83" width="2.84" height="2.6" />
+          <rect x="883.1600000000001" y="-10.250000000000004" width="2.84" height="2.6" />
+          <rect x="883.1600000000001" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="883.1600000000001" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="883.1600000000001" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="883.1600000000001" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="883.1600000000001" y="100.65" width="2.84" height="2.6" />
+          <rect x="883.1600000000001" y="122.83" width="2.84" height="2.6" />
+          <rect x="905.34" y="-10.250000000000004" width="2.84" height="2.6" />
+          <rect x="905.34" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="905.34" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="905.34" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="905.34" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="905.34" y="100.65" width="2.84" height="2.6" />
+          <rect x="905.34" y="122.83" width="2.84" height="2.6" />
+          <rect x="927.5200000000001" y="-10.250000000000004" width="2.84" height="2.6" />
+          <rect x="927.5200000000001" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="927.5200000000001" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="927.5200000000001" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="927.5200000000001" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="927.5200000000001" y="100.65" width="2.84" height="2.6" />
+          <rect x="927.5200000000001" y="122.83" width="2.84" height="2.6" />
+        </g>
+        <rect x="872.7099999999999" y="-5" width="35.11" height="128.62" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <text transform="translate(837.5999999999999 182.1) rotate(0) translate(0.0 -0.06) scale(1.0712 1.0329)" text-anchor="middle" font-family="Lato" font-size="33" font-style="normal">sm</text>
+      </g>
+      <g id="OLAP-cb">
+        <rect x="942.92" y="82.2" width="35.11" height="41.42" fill="#f4b183" />
+        <clipPath id="clip-OLAP-cb-ALL-AU">
+          <rect x="942.92" y="82.2" width="35.11" height="41.42" />
+        </clipPath>
+        <g clip-path="url(#clip-OLAP-cb-ALL-AU)">
+          <line x1="942.92" y1="79.75999999999999" x2="978.03" y2="79.75999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="942.92" y1="90.85" x2="978.03" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="942.92" y1="101.94" x2="978.03" y2="101.94" stroke="#000000" stroke-width="2.48" />
+          <line x1="942.92" y1="113.03" x2="978.03" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="942.92" y1="124.11999999999999" x2="978.03" y2="124.11999999999999" stroke="#000000" stroke-width="2.48" />
+        </g>
+        <rect x="942.92" y="82.2" width="35.11" height="41.42" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="978.03" y="96.5" width="35.11" height="27.120000000000005" fill="#9dc3e6" />
+        <clipPath id="clip-OLAP-cb-SMT-AU">
+          <rect x="978.03" y="96.5" width="35.11" height="27.120000000000005" />
+        </clipPath>
+        <g clip-path="url(#clip-OLAP-cb-SMT-AU)">
+          <use href="#stitched-diamond" transform="translate(958.56 65.89)" />
+          <use href="#stitched-diamond" transform="translate(958.56 88.07)" />
+          <use href="#stitched-diamond" transform="translate(958.56 110.25)" />
+          <use href="#stitched-diamond" transform="translate(958.56 132.43)" />
+          <use href="#stitched-diamond" transform="translate(980.74 65.89)" />
+          <use href="#stitched-diamond" transform="translate(980.74 88.07)" />
+          <use href="#stitched-diamond" transform="translate(980.74 110.25)" />
+          <use href="#stitched-diamond" transform="translate(980.74 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1002.92 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1002.92 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1002.92 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1002.92 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1025.1 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1025.1 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1025.1 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1025.1 132.43)" />
+        </g>
+        <rect x="978.03" y="96.5" width="35.11" height="27.120000000000005" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1013.14" y="89.55" width="35.11" height="34.07000000000001" fill="#a9d18e" />
+        <clipPath id="clip-OLAP-cb-RP-AU">
+          <rect x="1013.14" y="89.55" width="35.11" height="34.07000000000001" />
+        </clipPath>
+        <g clip-path="url(#clip-OLAP-cb-RP-AU)">
+          <line x1="1013.14" y1="68.66999999999999" x2="1048.25" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1013.14" y1="90.85" x2="1048.25" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="1013.14" y1="113.03" x2="1048.25" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="1013.14" y1="135.20999999999998" x2="1048.25" y2="135.20999999999998" stroke="#000000" stroke-width="2.48" />
+          <line x1="1005.0899999999999" y1="89.55" x2="1005.0899999999999" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="1027.27" y1="89.55" x2="1027.27" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="1049.45" y1="89.55" x2="1049.45" y2="123.62" stroke="#000000" stroke-width="2.9" />
+        </g>
+        <rect x="1013.14" y="89.55" width="35.11" height="34.07000000000001" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1048.25" y="68.85" width="35.11" height="54.77000000000001" fill="#ffd966" />
+        <clipPath id="clip-OLAP-cb-AUM">
+          <rect x="1048.25" y="68.85" width="35.11" height="54.77000000000001" />
+        </clipPath>
+        <g clip-path="url(#clip-OLAP-cb-AUM)">
+          <rect x="1025.9399999999998" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1025.9399999999998" y="89.55" width="2.84" height="2.6" />
+          <rect x="1025.9399999999998" y="111.73" width="2.84" height="2.6" />
+          <rect x="1025.9399999999998" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1048.12" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1048.12" y="89.55" width="2.84" height="2.6" />
+          <rect x="1048.12" y="111.73" width="2.84" height="2.6" />
+          <rect x="1048.12" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1070.2999999999997" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1070.2999999999997" y="89.55" width="2.84" height="2.6" />
+          <rect x="1070.2999999999997" y="111.73" width="2.84" height="2.6" />
+          <rect x="1070.2999999999997" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1092.48" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1092.48" y="89.55" width="2.84" height="2.6" />
+          <rect x="1092.48" y="111.73" width="2.84" height="2.6" />
+          <rect x="1092.48" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1038.42" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1038.42" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1038.42" y="100.65" width="2.84" height="2.6" />
+          <rect x="1038.42" y="122.83" width="2.84" height="2.6" />
+          <rect x="1060.6" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1060.6" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1060.6" y="100.65" width="2.84" height="2.6" />
+          <rect x="1060.6" y="122.83" width="2.84" height="2.6" />
+          <rect x="1082.78" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1082.78" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1082.78" y="100.65" width="2.84" height="2.6" />
+          <rect x="1082.78" y="122.83" width="2.84" height="2.6" />
+        </g>
+        <rect x="1048.25" y="68.85" width="35.11" height="54.77000000000001" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <text transform="translate(1013.14 182.1) rotate(0) translate(-0.31 -0.06) scale(1.01 1.0196)" text-anchor="middle" font-family="Lato" font-size="33" font-style="normal">cb</text>
+      </g>
+      <g id="OLAP-cc">
+        <rect x="1118.4599999999998" y="69.65" width="35.11" height="53.97" fill="#f4b183" />
+        <clipPath id="clip-OLAP-cc-ALL-AU">
+          <rect x="1118.4599999999998" y="69.65" width="35.11" height="53.97" />
+        </clipPath>
+        <g clip-path="url(#clip-OLAP-cc-ALL-AU)">
+          <line x1="1118.4599999999998" y1="68.66999999999999" x2="1153.5699999999997" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1118.4599999999998" y1="79.75999999999999" x2="1153.5699999999997" y2="79.75999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1118.4599999999998" y1="90.85" x2="1153.5699999999997" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="1118.4599999999998" y1="101.94" x2="1153.5699999999997" y2="101.94" stroke="#000000" stroke-width="2.48" />
+          <line x1="1118.4599999999998" y1="113.03" x2="1153.5699999999997" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="1118.4599999999998" y1="124.11999999999999" x2="1153.5699999999997" y2="124.11999999999999" stroke="#000000" stroke-width="2.48" />
+        </g>
+        <rect x="1118.4599999999998" y="69.65" width="35.11" height="53.97" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1153.57" y="86.55" width="35.11" height="37.07000000000001" fill="#9dc3e6" />
+        <clipPath id="clip-OLAP-cc-SMT-AU">
+          <rect x="1153.57" y="86.55" width="35.11" height="37.07000000000001" />
+        </clipPath>
+        <g clip-path="url(#clip-OLAP-cc-SMT-AU)">
+          <use href="#stitched-diamond" transform="translate(1136.0 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1136.0 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1136.0 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1136.0 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1136.0 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1158.18 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1158.18 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1158.18 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1158.18 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1158.18 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1180.3600000000001 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1180.3600000000001 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1180.3600000000001 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1180.3600000000001 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1180.3600000000001 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1202.54 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1202.54 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1202.54 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1202.54 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1202.54 132.43)" />
+        </g>
+        <rect x="1153.57" y="86.55" width="35.11" height="37.07000000000001" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1188.6799999999998" y="77.25" width="35.11" height="46.370000000000005" fill="#a9d18e" />
+        <clipPath id="clip-OLAP-cc-RP-AU">
+          <rect x="1188.6799999999998" y="77.25" width="35.11" height="46.370000000000005" />
+        </clipPath>
+        <g clip-path="url(#clip-OLAP-cc-RP-AU)">
+          <line x1="1188.6799999999998" y1="68.66999999999999" x2="1223.7899999999997" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1188.6799999999998" y1="90.85" x2="1223.7899999999997" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="1188.6799999999998" y1="113.03" x2="1223.7899999999997" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="1188.6799999999998" y1="135.20999999999998" x2="1223.7899999999997" y2="135.20999999999998" stroke="#000000" stroke-width="2.48" />
+          <line x1="1182.53" y1="77.25" x2="1182.53" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="1204.71" y1="77.25" x2="1204.71" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="1226.8899999999999" y1="77.25" x2="1226.8899999999999" y2="123.62" stroke="#000000" stroke-width="2.9" />
+        </g>
+        <rect x="1188.6799999999998" y="77.25" width="35.11" height="46.370000000000005" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1223.7899999999997" y="65.1" width="35.11" height="58.52000000000001" fill="#ffd966" />
+        <clipPath id="clip-OLAP-cc-AUM">
+          <rect x="1223.7899999999997" y="65.1" width="35.11" height="58.52000000000001" />
+        </clipPath>
+        <g clip-path="url(#clip-OLAP-cc-AUM)">
+          <rect x="1203.3799999999999" y="45.19" width="2.84" height="2.6" />
+          <rect x="1203.3799999999999" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1203.3799999999999" y="89.55" width="2.84" height="2.6" />
+          <rect x="1203.3799999999999" y="111.73" width="2.84" height="2.6" />
+          <rect x="1203.3799999999999" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1225.56" y="45.19" width="2.84" height="2.6" />
+          <rect x="1225.56" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1225.56" y="89.55" width="2.84" height="2.6" />
+          <rect x="1225.56" y="111.73" width="2.84" height="2.6" />
+          <rect x="1225.56" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1247.7399999999998" y="45.19" width="2.84" height="2.6" />
+          <rect x="1247.7399999999998" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1247.7399999999998" y="89.55" width="2.84" height="2.6" />
+          <rect x="1247.7399999999998" y="111.73" width="2.84" height="2.6" />
+          <rect x="1247.7399999999998" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1269.9199999999998" y="45.19" width="2.84" height="2.6" />
+          <rect x="1269.9199999999998" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1269.9199999999998" y="89.55" width="2.84" height="2.6" />
+          <rect x="1269.9199999999998" y="111.73" width="2.84" height="2.6" />
+          <rect x="1269.9199999999998" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1215.8600000000001" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1215.8600000000001" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1215.8600000000001" y="100.65" width="2.84" height="2.6" />
+          <rect x="1215.8600000000001" y="122.83" width="2.84" height="2.6" />
+          <rect x="1238.04" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1238.04" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1238.04" y="100.65" width="2.84" height="2.6" />
+          <rect x="1238.04" y="122.83" width="2.84" height="2.6" />
+          <rect x="1260.2199999999998" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1260.2199999999998" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1260.2199999999998" y="100.65" width="2.84" height="2.6" />
+          <rect x="1260.2199999999998" y="122.83" width="2.84" height="2.6" />
+        </g>
+        <rect x="1223.7899999999997" y="65.1" width="35.11" height="58.52000000000001" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <text transform="translate(1188.6799999999998 182.1) rotate(0) translate(0.0 -0.12) scale(0.9925 1.0287)" text-anchor="middle" font-family="Lato" font-size="33" font-style="normal">cc</text>
+      </g>
+      <g id="OLAP-sm">
+        <rect x="1293.9999999999998" y="32.7" width="35.11" height="90.92" fill="#f4b183" />
+        <clipPath id="clip-OLAP-sm-ALL-AU">
+          <rect x="1293.9999999999998" y="32.7" width="35.11" height="90.92" />
+        </clipPath>
+        <g clip-path="url(#clip-OLAP-sm-ALL-AU)">
+          <line x1="1293.9999999999998" y1="24.310000000000002" x2="1329.1099999999997" y2="24.310000000000002" stroke="#000000" stroke-width="2.48" />
+          <line x1="1293.9999999999998" y1="35.39999999999999" x2="1329.1099999999997" y2="35.39999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1293.9999999999998" y1="46.489999999999995" x2="1329.1099999999997" y2="46.489999999999995" stroke="#000000" stroke-width="2.48" />
+          <line x1="1293.9999999999998" y1="57.58" x2="1329.1099999999997" y2="57.58" stroke="#000000" stroke-width="2.48" />
+          <line x1="1293.9999999999998" y1="68.66999999999999" x2="1329.1099999999997" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1293.9999999999998" y1="79.75999999999999" x2="1329.1099999999997" y2="79.75999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1293.9999999999998" y1="90.85" x2="1329.1099999999997" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="1293.9999999999998" y1="101.94" x2="1329.1099999999997" y2="101.94" stroke="#000000" stroke-width="2.48" />
+          <line x1="1293.9999999999998" y1="113.03" x2="1329.1099999999997" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="1293.9999999999998" y1="124.11999999999999" x2="1329.1099999999997" y2="124.11999999999999" stroke="#000000" stroke-width="2.48" />
+        </g>
+        <rect x="1293.9999999999998" y="32.7" width="35.11" height="90.92" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1329.11" y="59.5" width="35.11" height="64.12" fill="#9dc3e6" />
+        <clipPath id="clip-OLAP-sm-SMT-AU">
+          <rect x="1329.11" y="59.5" width="35.11" height="64.12" />
+        </clipPath>
+        <g clip-path="url(#clip-OLAP-sm-SMT-AU)">
+          <use href="#stitched-diamond" transform="translate(1313.44 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1313.44 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1313.44 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1313.44 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1313.44 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1313.44 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1335.62 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1335.62 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1335.62 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1335.62 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1335.62 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1335.62 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1357.8000000000002 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1357.8000000000002 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1357.8000000000002 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1357.8000000000002 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1357.8000000000002 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1357.8000000000002 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1379.98 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1379.98 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1379.98 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1379.98 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1379.98 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1379.98 132.43)" />
+        </g>
+        <rect x="1329.11" y="59.5" width="35.11" height="64.12" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1364.2199999999998" y="39.65" width="35.11" height="83.97" fill="#a9d18e" />
+        <clipPath id="clip-OLAP-sm-RP-AU">
+          <rect x="1364.2199999999998" y="39.65" width="35.11" height="83.97" />
+        </clipPath>
+        <g clip-path="url(#clip-OLAP-sm-RP-AU)">
+          <line x1="1364.2199999999998" y1="24.310000000000002" x2="1399.3299999999997" y2="24.310000000000002" stroke="#000000" stroke-width="2.48" />
+          <line x1="1364.2199999999998" y1="46.489999999999995" x2="1399.3299999999997" y2="46.489999999999995" stroke="#000000" stroke-width="2.48" />
+          <line x1="1364.2199999999998" y1="68.66999999999999" x2="1399.3299999999997" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1364.2199999999998" y1="90.85" x2="1399.3299999999997" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="1364.2199999999998" y1="113.03" x2="1399.3299999999997" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="1364.2199999999998" y1="135.20999999999998" x2="1399.3299999999997" y2="135.20999999999998" stroke="#000000" stroke-width="2.48" />
+          <line x1="1359.97" y1="39.65" x2="1359.97" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="1382.15" y1="39.65" x2="1382.15" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="1404.33" y1="39.65" x2="1404.33" y2="123.62" stroke="#000000" stroke-width="2.9" />
+        </g>
+        <rect x="1364.2199999999998" y="39.65" width="35.11" height="83.97" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1399.3299999999997" y="26.35" width="35.11" height="97.27000000000001" fill="#ffd966" />
+        <clipPath id="clip-OLAP-sm-AUM">
+          <rect x="1399.3299999999997" y="26.35" width="35.11" height="97.27000000000001" />
+        </clipPath>
+        <g clip-path="url(#clip-OLAP-sm-AUM)">
+          <rect x="1380.82" y="23.01" width="2.84" height="2.6" />
+          <rect x="1380.82" y="45.19" width="2.84" height="2.6" />
+          <rect x="1380.82" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1380.82" y="89.55" width="2.84" height="2.6" />
+          <rect x="1380.82" y="111.73" width="2.84" height="2.6" />
+          <rect x="1380.82" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1403.0" y="23.01" width="2.84" height="2.6" />
+          <rect x="1403.0" y="45.19" width="2.84" height="2.6" />
+          <rect x="1403.0" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1403.0" y="89.55" width="2.84" height="2.6" />
+          <rect x="1403.0" y="111.73" width="2.84" height="2.6" />
+          <rect x="1403.0" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1425.1799999999998" y="23.01" width="2.84" height="2.6" />
+          <rect x="1425.1799999999998" y="45.19" width="2.84" height="2.6" />
+          <rect x="1425.1799999999998" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1425.1799999999998" y="89.55" width="2.84" height="2.6" />
+          <rect x="1425.1799999999998" y="111.73" width="2.84" height="2.6" />
+          <rect x="1425.1799999999998" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1447.36" y="23.01" width="2.84" height="2.6" />
+          <rect x="1447.36" y="45.19" width="2.84" height="2.6" />
+          <rect x="1447.36" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1447.36" y="89.55" width="2.84" height="2.6" />
+          <rect x="1447.36" y="111.73" width="2.84" height="2.6" />
+          <rect x="1447.36" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1393.3" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="1393.3" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="1393.3" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1393.3" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1393.3" y="100.65" width="2.84" height="2.6" />
+          <rect x="1393.3" y="122.83" width="2.84" height="2.6" />
+          <rect x="1415.48" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="1415.48" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="1415.48" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1415.48" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1415.48" y="100.65" width="2.84" height="2.6" />
+          <rect x="1415.48" y="122.83" width="2.84" height="2.6" />
+          <rect x="1437.6599999999999" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="1437.6599999999999" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="1437.6599999999999" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1437.6599999999999" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1437.6599999999999" y="100.65" width="2.84" height="2.6" />
+          <rect x="1437.6599999999999" y="122.83" width="2.84" height="2.6" />
+        </g>
+        <rect x="1399.3299999999997" y="26.35" width="35.11" height="97.27000000000001" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <text transform="translate(1364.2199999999998 182.1) rotate(0) translate(0.0 -0.06) scale(1.0712 1.0329)" text-anchor="middle" font-family="Lato" font-size="33" font-style="normal">sm</text>
+      </g>
+      <g id="SPECjbb-cb">
+        <rect x="1469.54" y="82.2" width="35.11" height="41.42" fill="#f4b183" />
+        <clipPath id="clip-SPECjbb-cb-ALL-AU">
+          <rect x="1469.54" y="82.2" width="35.11" height="41.42" />
+        </clipPath>
+        <g clip-path="url(#clip-SPECjbb-cb-ALL-AU)">
+          <line x1="1469.54" y1="79.75999999999999" x2="1504.6499999999999" y2="79.75999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1469.54" y1="90.85" x2="1504.6499999999999" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="1469.54" y1="101.94" x2="1504.6499999999999" y2="101.94" stroke="#000000" stroke-width="2.48" />
+          <line x1="1469.54" y1="113.03" x2="1504.6499999999999" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="1469.54" y1="124.11999999999999" x2="1504.6499999999999" y2="124.11999999999999" stroke="#000000" stroke-width="2.48" />
+        </g>
+        <rect x="1469.54" y="82.2" width="35.11" height="41.42" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1504.65" y="59.9" width="35.11" height="63.720000000000006" fill="#9dc3e6" />
+        <clipPath id="clip-SPECjbb-cb-SMT-AU">
+          <rect x="1504.65" y="59.9" width="35.11" height="63.720000000000006" />
+        </clipPath>
+        <g clip-path="url(#clip-SPECjbb-cb-SMT-AU)">
+          <use href="#stitched-diamond" transform="translate(1490.88 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1490.88 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1490.88 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1490.88 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1490.88 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1490.88 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1513.06 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1513.06 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1513.06 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1513.06 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1513.06 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1513.06 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1535.2399999999998 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1535.2399999999998 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1535.2399999999998 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1535.2399999999998 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1535.2399999999998 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1535.2399999999998 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1557.42 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1557.42 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1557.42 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1557.42 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1557.42 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1557.42 132.43)" />
+        </g>
+        <rect x="1504.65" y="59.9" width="35.11" height="63.720000000000006" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1539.76" y="51.55" width="35.11" height="72.07000000000001" fill="#a9d18e" />
+        <clipPath id="clip-SPECjbb-cb-RP-AU">
+          <rect x="1539.76" y="51.55" width="35.11" height="72.07000000000001" />
+        </clipPath>
+        <g clip-path="url(#clip-SPECjbb-cb-RP-AU)">
+          <line x1="1539.76" y1="46.489999999999995" x2="1574.87" y2="46.489999999999995" stroke="#000000" stroke-width="2.48" />
+          <line x1="1539.76" y1="68.66999999999999" x2="1574.87" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1539.76" y1="90.85" x2="1574.87" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="1539.76" y1="113.03" x2="1574.87" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="1539.76" y1="135.20999999999998" x2="1574.87" y2="135.20999999999998" stroke="#000000" stroke-width="2.48" />
+          <line x1="1537.41" y1="51.55" x2="1537.41" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="1559.59" y1="51.55" x2="1559.59" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="1581.77" y1="51.55" x2="1581.77" y2="123.62" stroke="#000000" stroke-width="2.9" />
+        </g>
+        <rect x="1539.76" y="51.55" width="35.11" height="72.07000000000001" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1574.87" y="26.35" width="35.11" height="97.27000000000001" fill="#ffd966" />
+        <clipPath id="clip-SPECjbb-cb-AUM">
+          <rect x="1574.87" y="26.35" width="35.11" height="97.27000000000001" />
+        </clipPath>
+        <g clip-path="url(#clip-SPECjbb-cb-AUM)">
+          <rect x="1558.2599999999998" y="23.01" width="2.84" height="2.6" />
+          <rect x="1558.2599999999998" y="45.19" width="2.84" height="2.6" />
+          <rect x="1558.2599999999998" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1558.2599999999998" y="89.55" width="2.84" height="2.6" />
+          <rect x="1558.2599999999998" y="111.73" width="2.84" height="2.6" />
+          <rect x="1558.2599999999998" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1580.44" y="23.01" width="2.84" height="2.6" />
+          <rect x="1580.44" y="45.19" width="2.84" height="2.6" />
+          <rect x="1580.44" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1580.44" y="89.55" width="2.84" height="2.6" />
+          <rect x="1580.44" y="111.73" width="2.84" height="2.6" />
+          <rect x="1580.44" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1602.62" y="23.01" width="2.84" height="2.6" />
+          <rect x="1602.62" y="45.19" width="2.84" height="2.6" />
+          <rect x="1602.62" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1602.62" y="89.55" width="2.84" height="2.6" />
+          <rect x="1602.62" y="111.73" width="2.84" height="2.6" />
+          <rect x="1602.62" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1624.7999999999997" y="23.01" width="2.84" height="2.6" />
+          <rect x="1624.7999999999997" y="45.19" width="2.84" height="2.6" />
+          <rect x="1624.7999999999997" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1624.7999999999997" y="89.55" width="2.84" height="2.6" />
+          <rect x="1624.7999999999997" y="111.73" width="2.84" height="2.6" />
+          <rect x="1624.7999999999997" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1570.74" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="1570.74" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="1570.74" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1570.74" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1570.74" y="100.65" width="2.84" height="2.6" />
+          <rect x="1570.74" y="122.83" width="2.84" height="2.6" />
+          <rect x="1592.9199999999998" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="1592.9199999999998" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="1592.9199999999998" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1592.9199999999998" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1592.9199999999998" y="100.65" width="2.84" height="2.6" />
+          <rect x="1592.9199999999998" y="122.83" width="2.84" height="2.6" />
+          <rect x="1615.1" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="1615.1" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="1615.1" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1615.1" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1615.1" y="100.65" width="2.84" height="2.6" />
+          <rect x="1615.1" y="122.83" width="2.84" height="2.6" />
+        </g>
+        <rect x="1574.87" y="26.35" width="35.11" height="97.27000000000001" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <text transform="translate(1539.76 182.1) rotate(0) translate(-0.31 -0.06) scale(1.01 1.0196)" text-anchor="middle" font-family="Lato" font-size="33" font-style="normal">cb</text>
+      </g>
+      <g id="SPECjbb-cc">
+        <rect x="1645.08" y="69.65" width="35.11" height="53.97" fill="#f4b183" />
+        <clipPath id="clip-SPECjbb-cc-ALL-AU">
+          <rect x="1645.08" y="69.65" width="35.11" height="53.97" />
+        </clipPath>
+        <g clip-path="url(#clip-SPECjbb-cc-ALL-AU)">
+          <line x1="1645.08" y1="68.66999999999999" x2="1680.1899999999998" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1645.08" y1="79.75999999999999" x2="1680.1899999999998" y2="79.75999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1645.08" y1="90.85" x2="1680.1899999999998" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="1645.08" y1="101.94" x2="1680.1899999999998" y2="101.94" stroke="#000000" stroke-width="2.48" />
+          <line x1="1645.08" y1="113.03" x2="1680.1899999999998" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="1645.08" y1="124.11999999999999" x2="1680.1899999999998" y2="124.11999999999999" stroke="#000000" stroke-width="2.48" />
+        </g>
+        <rect x="1645.08" y="69.65" width="35.11" height="53.97" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1680.19" y="46.15" width="35.11" height="77.47" fill="#9dc3e6" />
+        <clipPath id="clip-SPECjbb-cc-SMT-AU">
+          <rect x="1680.19" y="46.15" width="35.11" height="77.47" />
+        </clipPath>
+        <g clip-path="url(#clip-SPECjbb-cc-SMT-AU)">
+          <use href="#stitched-diamond" transform="translate(1668.3200000000002 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1668.3200000000002 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1668.3200000000002 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1668.3200000000002 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1668.3200000000002 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1668.3200000000002 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1690.5 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1690.5 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1690.5 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1690.5 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1690.5 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1690.5 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1712.6799999999998 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1712.6799999999998 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1712.6799999999998 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1712.6799999999998 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1712.6799999999998 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1712.6799999999998 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1734.8600000000001 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1734.8600000000001 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1734.8600000000001 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1734.8600000000001 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1734.8600000000001 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1734.8600000000001 132.43)" />
+        </g>
+        <rect x="1680.19" y="46.15" width="35.11" height="77.47" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1715.3" y="42.15" width="35.11" height="81.47" fill="#a9d18e" />
+        <clipPath id="clip-SPECjbb-cc-RP-AU">
+          <rect x="1715.3" y="42.15" width="35.11" height="81.47" />
+        </clipPath>
+        <g clip-path="url(#clip-SPECjbb-cc-RP-AU)">
+          <line x1="1715.3" y1="24.310000000000002" x2="1750.4099999999999" y2="24.310000000000002" stroke="#000000" stroke-width="2.48" />
+          <line x1="1715.3" y1="46.489999999999995" x2="1750.4099999999999" y2="46.489999999999995" stroke="#000000" stroke-width="2.48" />
+          <line x1="1715.3" y1="68.66999999999999" x2="1750.4099999999999" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1715.3" y1="90.85" x2="1750.4099999999999" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="1715.3" y1="113.03" x2="1750.4099999999999" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="1715.3" y1="135.20999999999998" x2="1750.4099999999999" y2="135.20999999999998" stroke="#000000" stroke-width="2.48" />
+          <line x1="1714.8500000000001" y1="42.15" x2="1714.8500000000001" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="1737.03" y1="42.15" x2="1737.03" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="1759.21" y1="42.15" x2="1759.21" y2="123.62" stroke="#000000" stroke-width="2.9" />
+        </g>
+        <rect x="1715.3" y="42.15" width="35.11" height="81.47" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1750.4099999999999" y="-5" width="35.11" height="128.62" fill="#ffd966" />
+        <clipPath id="clip-SPECjbb-cc-AUM">
+          <rect x="1750.4099999999999" y="-5" width="35.11" height="128.62" />
+        </clipPath>
+        <g clip-path="url(#clip-SPECjbb-cc-AUM)">
+          <rect x="1735.6999999999998" y="-21.350000000000012" width="2.84" height="2.6" />
+          <rect x="1735.6999999999998" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="1735.6999999999998" y="23.01" width="2.84" height="2.6" />
+          <rect x="1735.6999999999998" y="45.19" width="2.84" height="2.6" />
+          <rect x="1735.6999999999998" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1735.6999999999998" y="89.55" width="2.84" height="2.6" />
+          <rect x="1735.6999999999998" y="111.73" width="2.84" height="2.6" />
+          <rect x="1735.6999999999998" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1757.88" y="-21.350000000000012" width="2.84" height="2.6" />
+          <rect x="1757.88" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="1757.88" y="23.01" width="2.84" height="2.6" />
+          <rect x="1757.88" y="45.19" width="2.84" height="2.6" />
+          <rect x="1757.88" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1757.88" y="89.55" width="2.84" height="2.6" />
+          <rect x="1757.88" y="111.73" width="2.84" height="2.6" />
+          <rect x="1757.88" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1780.06" y="-21.350000000000012" width="2.84" height="2.6" />
+          <rect x="1780.06" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="1780.06" y="23.01" width="2.84" height="2.6" />
+          <rect x="1780.06" y="45.19" width="2.84" height="2.6" />
+          <rect x="1780.06" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1780.06" y="89.55" width="2.84" height="2.6" />
+          <rect x="1780.06" y="111.73" width="2.84" height="2.6" />
+          <rect x="1780.06" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1802.2399999999998" y="-21.350000000000012" width="2.84" height="2.6" />
+          <rect x="1802.2399999999998" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="1802.2399999999998" y="23.01" width="2.84" height="2.6" />
+          <rect x="1802.2399999999998" y="45.19" width="2.84" height="2.6" />
+          <rect x="1802.2399999999998" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1802.2399999999998" y="89.55" width="2.84" height="2.6" />
+          <rect x="1802.2399999999998" y="111.73" width="2.84" height="2.6" />
+          <rect x="1802.2399999999998" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1748.18" y="-10.250000000000004" width="2.84" height="2.6" />
+          <rect x="1748.18" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="1748.18" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="1748.18" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1748.18" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1748.18" y="100.65" width="2.84" height="2.6" />
+          <rect x="1748.18" y="122.83" width="2.84" height="2.6" />
+          <rect x="1770.36" y="-10.250000000000004" width="2.84" height="2.6" />
+          <rect x="1770.36" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="1770.36" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="1770.36" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1770.36" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1770.36" y="100.65" width="2.84" height="2.6" />
+          <rect x="1770.36" y="122.83" width="2.84" height="2.6" />
+          <rect x="1792.54" y="-10.250000000000004" width="2.84" height="2.6" />
+          <rect x="1792.54" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="1792.54" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="1792.54" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1792.54" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1792.54" y="100.65" width="2.84" height="2.6" />
+          <rect x="1792.54" y="122.83" width="2.84" height="2.6" />
+        </g>
+        <rect x="1750.4099999999999" y="-5" width="35.11" height="128.62" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <text transform="translate(1715.3 182.1) rotate(0) translate(0.0 -0.12) scale(0.9925 1.0287)" text-anchor="middle" font-family="Lato" font-size="33" font-style="normal">cc</text>
+      </g>
+      <g id="SPECjbb-sm">
+        <rect x="1820.62" y="32.7" width="35.11" height="90.92" fill="#f4b183" />
+        <clipPath id="clip-SPECjbb-sm-ALL-AU">
+          <rect x="1820.62" y="32.7" width="35.11" height="90.92" />
+        </clipPath>
+        <g clip-path="url(#clip-SPECjbb-sm-ALL-AU)">
+          <line x1="1820.62" y1="24.310000000000002" x2="1855.7299999999998" y2="24.310000000000002" stroke="#000000" stroke-width="2.48" />
+          <line x1="1820.62" y1="35.39999999999999" x2="1855.7299999999998" y2="35.39999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1820.62" y1="46.489999999999995" x2="1855.7299999999998" y2="46.489999999999995" stroke="#000000" stroke-width="2.48" />
+          <line x1="1820.62" y1="57.58" x2="1855.7299999999998" y2="57.58" stroke="#000000" stroke-width="2.48" />
+          <line x1="1820.62" y1="68.66999999999999" x2="1855.7299999999998" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1820.62" y1="79.75999999999999" x2="1855.7299999999998" y2="79.75999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1820.62" y1="90.85" x2="1855.7299999999998" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="1820.62" y1="101.94" x2="1855.7299999999998" y2="101.94" stroke="#000000" stroke-width="2.48" />
+          <line x1="1820.62" y1="113.03" x2="1855.7299999999998" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="1820.62" y1="124.11999999999999" x2="1855.7299999999998" y2="124.11999999999999" stroke="#000000" stroke-width="2.48" />
+        </g>
+        <rect x="1820.62" y="32.7" width="35.11" height="90.92" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1855.73" y="25.75" width="35.11" height="97.87" fill="#9dc3e6" />
+        <clipPath id="clip-SPECjbb-sm-SMT-AU">
+          <rect x="1855.73" y="25.75" width="35.11" height="97.87" />
+        </clipPath>
+        <g clip-path="url(#clip-SPECjbb-sm-SMT-AU)">
+          <use href="#stitched-diamond" transform="translate(1823.58 -0.6500000000000057)" />
+          <use href="#stitched-diamond" transform="translate(1823.58 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1823.58 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1823.58 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1823.58 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1823.58 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1823.58 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1845.7600000000002 -0.6500000000000057)" />
+          <use href="#stitched-diamond" transform="translate(1845.7600000000002 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1845.7600000000002 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1845.7600000000002 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1845.7600000000002 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1845.7600000000002 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1845.7600000000002 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1867.94 -0.6500000000000057)" />
+          <use href="#stitched-diamond" transform="translate(1867.94 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1867.94 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1867.94 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1867.94 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1867.94 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1867.94 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1890.12 -0.6500000000000057)" />
+          <use href="#stitched-diamond" transform="translate(1890.12 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1890.12 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1890.12 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1890.12 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1890.12 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1890.12 132.43)" />
+          <use href="#stitched-diamond" transform="translate(1912.3000000000002 -0.6500000000000057)" />
+          <use href="#stitched-diamond" transform="translate(1912.3000000000002 21.53)" />
+          <use href="#stitched-diamond" transform="translate(1912.3000000000002 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(1912.3000000000002 65.89)" />
+          <use href="#stitched-diamond" transform="translate(1912.3000000000002 88.07)" />
+          <use href="#stitched-diamond" transform="translate(1912.3000000000002 110.25)" />
+          <use href="#stitched-diamond" transform="translate(1912.3000000000002 132.43)" />
+        </g>
+        <rect x="1855.73" y="25.75" width="35.11" height="97.87" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1890.84" y="20" width="35.11" height="103.62" fill="#a9d18e" />
+        <clipPath id="clip-SPECjbb-sm-RP-AU">
+          <rect x="1890.84" y="20" width="35.11" height="103.62" />
+        </clipPath>
+        <g clip-path="url(#clip-SPECjbb-sm-RP-AU)">
+          <line x1="1890.84" y1="2.1299999999999955" x2="1925.9499999999998" y2="2.1299999999999955" stroke="#000000" stroke-width="2.48" />
+          <line x1="1890.84" y1="24.310000000000002" x2="1925.9499999999998" y2="24.310000000000002" stroke="#000000" stroke-width="2.48" />
+          <line x1="1890.84" y1="46.489999999999995" x2="1925.9499999999998" y2="46.489999999999995" stroke="#000000" stroke-width="2.48" />
+          <line x1="1890.84" y1="68.66999999999999" x2="1925.9499999999998" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1890.84" y1="90.85" x2="1925.9499999999998" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="1890.84" y1="113.03" x2="1925.9499999999998" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="1890.84" y1="135.20999999999998" x2="1925.9499999999998" y2="135.20999999999998" stroke="#000000" stroke-width="2.48" />
+          <line x1="1870.1100000000001" y1="20" x2="1870.1100000000001" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="1892.29" y1="20" x2="1892.29" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="1914.47" y1="20" x2="1914.47" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="1936.65" y1="20" x2="1936.65" y2="123.62" stroke="#000000" stroke-width="2.9" />
+        </g>
+        <rect x="1890.84" y="20" width="35.11" height="103.62" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <rect x="1925.9499999999998" y="-5" width="35.11" height="128.62" fill="#ffd966" />
+        <clipPath id="clip-SPECjbb-sm-AUM">
+          <rect x="1925.9499999999998" y="-5" width="35.11" height="128.62" />
+        </clipPath>
+        <g clip-path="url(#clip-SPECjbb-sm-AUM)">
+          <rect x="1913.1399999999999" y="-21.350000000000012" width="2.84" height="2.6" />
+          <rect x="1913.1399999999999" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="1913.1399999999999" y="23.01" width="2.84" height="2.6" />
+          <rect x="1913.1399999999999" y="45.19" width="2.84" height="2.6" />
+          <rect x="1913.1399999999999" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1913.1399999999999" y="89.55" width="2.84" height="2.6" />
+          <rect x="1913.1399999999999" y="111.73" width="2.84" height="2.6" />
+          <rect x="1913.1399999999999" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1935.3199999999997" y="-21.350000000000012" width="2.84" height="2.6" />
+          <rect x="1935.3199999999997" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="1935.3199999999997" y="23.01" width="2.84" height="2.6" />
+          <rect x="1935.3199999999997" y="45.19" width="2.84" height="2.6" />
+          <rect x="1935.3199999999997" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1935.3199999999997" y="89.55" width="2.84" height="2.6" />
+          <rect x="1935.3199999999997" y="111.73" width="2.84" height="2.6" />
+          <rect x="1935.3199999999997" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1957.5" y="-21.350000000000012" width="2.84" height="2.6" />
+          <rect x="1957.5" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="1957.5" y="23.01" width="2.84" height="2.6" />
+          <rect x="1957.5" y="45.19" width="2.84" height="2.6" />
+          <rect x="1957.5" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1957.5" y="89.55" width="2.84" height="2.6" />
+          <rect x="1957.5" y="111.73" width="2.84" height="2.6" />
+          <rect x="1957.5" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1979.6799999999998" y="-21.350000000000012" width="2.84" height="2.6" />
+          <rect x="1979.6799999999998" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="1979.6799999999998" y="23.01" width="2.84" height="2.6" />
+          <rect x="1979.6799999999998" y="45.19" width="2.84" height="2.6" />
+          <rect x="1979.6799999999998" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="1979.6799999999998" y="89.55" width="2.84" height="2.6" />
+          <rect x="1979.6799999999998" y="111.73" width="2.84" height="2.6" />
+          <rect x="1979.6799999999998" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="1903.44" y="-10.250000000000004" width="2.84" height="2.6" />
+          <rect x="1903.44" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="1903.44" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="1903.44" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1903.44" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1903.44" y="100.65" width="2.84" height="2.6" />
+          <rect x="1903.44" y="122.83" width="2.84" height="2.6" />
+          <rect x="1925.62" y="-10.250000000000004" width="2.84" height="2.6" />
+          <rect x="1925.62" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="1925.62" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="1925.62" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1925.62" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1925.62" y="100.65" width="2.84" height="2.6" />
+          <rect x="1925.62" y="122.83" width="2.84" height="2.6" />
+          <rect x="1947.8" y="-10.250000000000004" width="2.84" height="2.6" />
+          <rect x="1947.8" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="1947.8" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="1947.8" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1947.8" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1947.8" y="100.65" width="2.84" height="2.6" />
+          <rect x="1947.8" y="122.83" width="2.84" height="2.6" />
+          <rect x="1969.98" y="-10.250000000000004" width="2.84" height="2.6" />
+          <rect x="1969.98" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="1969.98" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="1969.98" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="1969.98" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="1969.98" y="100.65" width="2.84" height="2.6" />
+          <rect x="1969.98" y="122.83" width="2.84" height="2.6" />
+        </g>
+        <rect x="1925.9499999999998" y="-5" width="35.11" height="128.62" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <text transform="translate(1890.84 182.1) rotate(0) translate(0.0 -0.06) scale(1.0712 1.0329)" text-anchor="middle" font-family="Lato" font-size="33" font-style="normal">sm</text>
+      </g>
+      <g id="Average">
+        <rect x="1996.16" y="61.55" width="35.11" height="62.07000000000001" fill="#f4b183" />
+        <clipPath id="clip-Average-ALL-AU">
+          <rect x="1996.16" y="61.55" width="35.11" height="62.07000000000001" />
+        </clipPath>
+        <g clip-path="url(#clip-Average-ALL-AU)">
+          <line x1="1996.16" y1="57.58" x2="2031.27" y2="57.58" stroke="#000000" stroke-width="2.48" />
+          <line x1="1996.16" y1="68.66999999999999" x2="2031.27" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1996.16" y1="79.75999999999999" x2="2031.27" y2="79.75999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="1996.16" y1="90.85" x2="2031.27" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="1996.16" y1="101.94" x2="2031.27" y2="101.94" stroke="#000000" stroke-width="2.48" />
+          <line x1="1996.16" y1="113.03" x2="2031.27" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="1996.16" y1="124.11999999999999" x2="2031.27" y2="124.11999999999999" stroke="#000000" stroke-width="2.48" />
+        </g>
+        <rect x="1996.16" y="61.55" width="35.11" height="62.07000000000001" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <text transform="translate(2022.1150000000002 202.5) rotate(-90) translate(0.25 -0.81) scale(1.0125 1.022)" text-anchor="start" font-family="Liberation Sans" font-size="32.5" font-style="italic">1.05</text>
+        <rect x="2031.2700000000002" y="52.75" width="35.11" height="70.87" fill="#9dc3e6" />
+        <clipPath id="clip-Average-SMT-AU">
+          <rect x="2031.2700000000002" y="52.75" width="35.11" height="70.87" />
+        </clipPath>
+        <g clip-path="url(#clip-Average-SMT-AU)">
+          <use href="#stitched-diamond" transform="translate(2001.02 21.53)" />
+          <use href="#stitched-diamond" transform="translate(2001.02 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(2001.02 65.89)" />
+          <use href="#stitched-diamond" transform="translate(2001.02 88.07)" />
+          <use href="#stitched-diamond" transform="translate(2001.02 110.25)" />
+          <use href="#stitched-diamond" transform="translate(2001.02 132.43)" />
+          <use href="#stitched-diamond" transform="translate(2023.1999999999998 21.53)" />
+          <use href="#stitched-diamond" transform="translate(2023.1999999999998 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(2023.1999999999998 65.89)" />
+          <use href="#stitched-diamond" transform="translate(2023.1999999999998 88.07)" />
+          <use href="#stitched-diamond" transform="translate(2023.1999999999998 110.25)" />
+          <use href="#stitched-diamond" transform="translate(2023.1999999999998 132.43)" />
+          <use href="#stitched-diamond" transform="translate(2045.38 21.53)" />
+          <use href="#stitched-diamond" transform="translate(2045.38 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(2045.38 65.89)" />
+          <use href="#stitched-diamond" transform="translate(2045.38 88.07)" />
+          <use href="#stitched-diamond" transform="translate(2045.38 110.25)" />
+          <use href="#stitched-diamond" transform="translate(2045.38 132.43)" />
+          <use href="#stitched-diamond" transform="translate(2067.56 21.53)" />
+          <use href="#stitched-diamond" transform="translate(2067.56 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(2067.56 65.89)" />
+          <use href="#stitched-diamond" transform="translate(2067.56 88.07)" />
+          <use href="#stitched-diamond" transform="translate(2067.56 110.25)" />
+          <use href="#stitched-diamond" transform="translate(2067.56 132.43)" />
+          <use href="#stitched-diamond" transform="translate(2089.74 21.53)" />
+          <use href="#stitched-diamond" transform="translate(2089.74 43.71000000000001)" />
+          <use href="#stitched-diamond" transform="translate(2089.74 65.89)" />
+          <use href="#stitched-diamond" transform="translate(2089.74 88.07)" />
+          <use href="#stitched-diamond" transform="translate(2089.74 110.25)" />
+          <use href="#stitched-diamond" transform="translate(2089.74 132.43)" />
+        </g>
+        <rect x="2031.2700000000002" y="52.75" width="35.11" height="70.87" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <text transform="translate(2057.2250000000004 202.5) rotate(-90) translate(-0.25 0.25) scale(1.0388 1.0262)" text-anchor="start" font-family="Liberation Sans" font-size="32.5" font-style="italic">1.07</text>
+        <rect x="2066.38" y="43.55" width="35.11" height="80.07000000000001" fill="#a9d18e" />
+        <clipPath id="clip-Average-RP-AU">
+          <rect x="2066.38" y="43.55" width="35.11" height="80.07000000000001" />
+        </clipPath>
+        <g clip-path="url(#clip-Average-RP-AU)">
+          <line x1="2066.38" y1="24.310000000000002" x2="2101.4900000000002" y2="24.310000000000002" stroke="#000000" stroke-width="2.48" />
+          <line x1="2066.38" y1="46.489999999999995" x2="2101.4900000000002" y2="46.489999999999995" stroke="#000000" stroke-width="2.48" />
+          <line x1="2066.38" y1="68.66999999999999" x2="2101.4900000000002" y2="68.66999999999999" stroke="#000000" stroke-width="2.48" />
+          <line x1="2066.38" y1="90.85" x2="2101.4900000000002" y2="90.85" stroke="#000000" stroke-width="2.48" />
+          <line x1="2066.38" y1="113.03" x2="2101.4900000000002" y2="113.03" stroke="#000000" stroke-width="2.48" />
+          <line x1="2066.38" y1="135.20999999999998" x2="2101.4900000000002" y2="135.20999999999998" stroke="#000000" stroke-width="2.48" />
+          <line x1="2047.55" y1="43.55" x2="2047.55" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="2069.73" y1="43.55" x2="2069.73" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="2091.91" y1="43.55" x2="2091.91" y2="123.62" stroke="#000000" stroke-width="2.9" />
+          <line x1="2114.0899999999997" y1="43.55" x2="2114.0899999999997" y2="123.62" stroke="#000000" stroke-width="2.9" />
+        </g>
+        <rect x="2066.38" y="43.55" width="35.11" height="80.07000000000001" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <text transform="translate(2092.335 202.5) rotate(-90) translate(-0.07 0.5) scale(1.0279 1.035)" text-anchor="start" font-family="Liberation Sans" font-size="32.5" font-style="italic">1.09</text>
+        <rect x="2101.4900000000002" y="22.75" width="35.11" height="100.87" fill="#ffd966" />
+        <clipPath id="clip-Average-AUM">
+          <rect x="2101.4900000000002" y="22.75" width="35.11" height="100.87" />
+        </clipPath>
+        <g clip-path="url(#clip-Average-AUM)">
+          <rect x="2090.58" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="2090.58" y="23.01" width="2.84" height="2.6" />
+          <rect x="2090.58" y="45.19" width="2.84" height="2.6" />
+          <rect x="2090.58" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="2090.58" y="89.55" width="2.84" height="2.6" />
+          <rect x="2090.58" y="111.73" width="2.84" height="2.6" />
+          <rect x="2090.58" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="2112.7599999999998" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="2112.7599999999998" y="23.01" width="2.84" height="2.6" />
+          <rect x="2112.7599999999998" y="45.19" width="2.84" height="2.6" />
+          <rect x="2112.7599999999998" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="2112.7599999999998" y="89.55" width="2.84" height="2.6" />
+          <rect x="2112.7599999999998" y="111.73" width="2.84" height="2.6" />
+          <rect x="2112.7599999999998" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="2134.94" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="2134.94" y="23.01" width="2.84" height="2.6" />
+          <rect x="2134.94" y="45.19" width="2.84" height="2.6" />
+          <rect x="2134.94" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="2134.94" y="89.55" width="2.84" height="2.6" />
+          <rect x="2134.94" y="111.73" width="2.84" height="2.6" />
+          <rect x="2134.94" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="2157.12" y="0.8299999999999954" width="2.84" height="2.6" />
+          <rect x="2157.12" y="23.01" width="2.84" height="2.6" />
+          <rect x="2157.12" y="45.19" width="2.84" height="2.6" />
+          <rect x="2157.12" y="67.36999999999999" width="2.84" height="2.6" />
+          <rect x="2157.12" y="89.55" width="2.84" height="2.6" />
+          <rect x="2157.12" y="111.73" width="2.84" height="2.6" />
+          <rect x="2157.12" y="133.90999999999997" width="2.84" height="2.6" />
+          <rect x="2080.88" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="2080.88" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="2080.88" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="2080.88" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="2080.88" y="100.65" width="2.84" height="2.6" />
+          <rect x="2080.88" y="122.83" width="2.84" height="2.6" />
+          <rect x="2103.06" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="2103.06" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="2103.06" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="2103.06" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="2103.06" y="100.65" width="2.84" height="2.6" />
+          <rect x="2103.06" y="122.83" width="2.84" height="2.6" />
+          <rect x="2125.24" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="2125.24" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="2125.24" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="2125.24" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="2125.24" y="100.65" width="2.84" height="2.6" />
+          <rect x="2125.24" y="122.83" width="2.84" height="2.6" />
+          <rect x="2147.42" y="11.930000000000003" width="2.84" height="2.6" />
+          <rect x="2147.42" y="34.110000000000014" width="2.84" height="2.6" />
+          <rect x="2147.42" y="56.290000000000006" width="2.84" height="2.6" />
+          <rect x="2147.42" y="78.47000000000001" width="2.84" height="2.6" />
+          <rect x="2147.42" y="100.65" width="2.84" height="2.6" />
+          <rect x="2147.42" y="122.83" width="2.84" height="2.6" />
+        </g>
+        <rect x="2101.4900000000002" y="22.75" width="35.11" height="100.87" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+        <text transform="translate(2127.445 202.5) rotate(-90) translate(0.06 1.5) scale(1.0279 1.0525)" text-anchor="start" font-family="Liberation Sans" font-size="32.5" font-style="italic">1.14</text>
+      </g>
+      <text transform="translate(662.06 254.2) rotate(0) translate(-0.5 -0.37) scale(0.9237 0.9388)" text-anchor="middle" font-family="DejaVu Sans" font-size="33" font-style="normal">Compute</text>
+      <text transform="translate(1188.6799999999998 254.2) rotate(0) translate(-0.38 -0.12) scale(0.9325 0.9874)" text-anchor="middle" font-family="Lato" font-size="33" font-style="normal">OLAP</text>
+      <text transform="translate(1715.3 254.2) rotate(0) translate(-1.44 -0.12) scale(0.9675 0.9916)" text-anchor="middle" font-family="Lato" font-size="33" font-style="normal">SPECjbb</text>
+      <text transform="translate(2066.38 254.2) rotate(0) translate(-1.0 0.13) scale(1.0112 1.0438)" text-anchor="middle" font-family="Lato" font-size="33" font-style="normal">Avg.</text>
+    </g>
+    <g id="legend">
+      <rect x="21.4" y="-40" width="182.4" height="286.4" fill="none" stroke="#000000" stroke-width="2.8" />
+      <rect x="45.25" y="53.5" width="18.2" height="18.2" fill="#9dc3e6" />
+      <clipPath id="clip-legend-SMT-AU">
+        <rect x="45.25" y="53.5" width="18.2" height="18.2" />
+      </clipPath>
+      <g clip-path="url(#clip-legend-SMT-AU)">
+        <use href="#stitched-diamond" transform="translate(27.0 21.53)" />
+        <use href="#stitched-diamond" transform="translate(27.0 43.71000000000001)" />
+        <use href="#stitched-diamond" transform="translate(27.0 65.89)" />
+        <use href="#stitched-diamond" transform="translate(27.0 88.07)" />
+        <use href="#stitched-diamond" transform="translate(49.18000000000001 21.53)" />
+        <use href="#stitched-diamond" transform="translate(49.18000000000001 43.71000000000001)" />
+        <use href="#stitched-diamond" transform="translate(49.18000000000001 65.89)" />
+        <use href="#stitched-diamond" transform="translate(49.18000000000001 88.07)" />
+        <use href="#stitched-diamond" transform="translate(71.36000000000001 21.53)" />
+        <use href="#stitched-diamond" transform="translate(71.36000000000001 43.71000000000001)" />
+        <use href="#stitched-diamond" transform="translate(71.36000000000001 65.89)" />
+        <use href="#stitched-diamond" transform="translate(71.36000000000001 88.07)" />
+        <use href="#stitched-diamond" transform="translate(93.54000000000002 21.53)" />
+        <use href="#stitched-diamond" transform="translate(93.54000000000002 43.71000000000001)" />
+        <use href="#stitched-diamond" transform="translate(93.54000000000002 65.89)" />
+        <use href="#stitched-diamond" transform="translate(93.54000000000002 88.07)" />
+      </g>
+      <rect x="45.25" y="53.5" width="18.2" height="18.2" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+      <text transform="translate(71.5 72.0) rotate(0) translate(-1.5 0.12) scale(1.0004 0.9713)" text-anchor="start" font-family="Lato" font-size="30" font-style="normal">SMT-AU</text>
+      <rect x="45.25" y="126.95000000000002" width="18.2" height="18.2" fill="#a9d18e" />
+      <clipPath id="clip-legend-RP-AU">
+        <rect x="45.25" y="126.95000000000002" width="18.2" height="18.2" />
+      </clipPath>
+      <g clip-path="url(#clip-legend-RP-AU)">
+        <line x1="45.25" y1="113.03" x2="63.45" y2="113.03" stroke="#000000" stroke-width="2.48" />
+        <line x1="45.25" y1="135.20999999999998" x2="63.45" y2="135.20999999999998" stroke="#000000" stroke-width="2.48" />
+        <line x1="45.25" y1="157.39" x2="63.45" y2="157.39" stroke="#000000" stroke-width="2.48" />
+        <line x1="29.170000000000016" y1="126.95000000000002" x2="29.170000000000016" y2="145.15" stroke="#000000" stroke-width="2.9" />
+        <line x1="51.349999999999966" y1="126.95000000000002" x2="51.349999999999966" y2="145.15" stroke="#000000" stroke-width="2.9" />
+        <line x1="73.52999999999997" y1="126.95000000000002" x2="73.52999999999997" y2="145.15" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <rect x="45.25" y="126.95000000000002" width="18.2" height="18.2" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+      <text transform="translate(71.5 145.45000000000002) rotate(0) translate(-0.5 1.0) scale(0.9633 0.9958)" text-anchor="start" font-family="Lato" font-size="30" font-style="normal">RP-AU</text>
+      <rect x="45.25" y="200.4" width="18.2" height="18.2" fill="#ffd966" />
+      <clipPath id="clip-legend-AUM">
+        <rect x="45.25" y="200.4" width="18.2" height="18.2" />
+      </clipPath>
+      <g clip-path="url(#clip-legend-AUM)">
+        <rect x="27.83999999999999" y="178.26999999999998" width="2.84" height="2.6" />
+        <rect x="27.83999999999999" y="200.45" width="2.84" height="2.6" />
+        <rect x="27.83999999999999" y="222.62999999999997" width="2.84" height="2.6" />
+        <rect x="50.019999999999996" y="178.26999999999998" width="2.84" height="2.6" />
+        <rect x="50.019999999999996" y="200.45" width="2.84" height="2.6" />
+        <rect x="50.019999999999996" y="222.62999999999997" width="2.84" height="2.6" />
+        <rect x="72.2" y="178.26999999999998" width="2.84" height="2.6" />
+        <rect x="72.2" y="200.45" width="2.84" height="2.6" />
+        <rect x="72.2" y="222.62999999999997" width="2.84" height="2.6" />
+        <rect x="40.320000000000064" y="189.37" width="2.84" height="2.6" />
+        <rect x="40.320000000000064" y="211.55" width="2.84" height="2.6" />
+        <rect x="40.320000000000064" y="233.72999999999996" width="2.84" height="2.6" />
+        <rect x="62.50000000000007" y="189.37" width="2.84" height="2.6" />
+        <rect x="62.50000000000007" y="211.55" width="2.84" height="2.6" />
+        <rect x="62.50000000000007" y="233.72999999999996" width="2.84" height="2.6" />
+      </g>
+      <rect x="45.25" y="200.4" width="18.2" height="18.2" fill="none" stroke="#000000" stroke-width="3.75" stroke-linejoin="round" />
+      <text transform="translate(71.5 218.9) rotate(0) translate(-1.0 0.5) scale(1.0004 1.0108)" text-anchor="start" font-family="Lato" font-size="30" font-style="normal">AUM</text>
+    </g>
+    <g id="relative-gains">
+      <line x1="610" y1="68" x2="688" y2="14" stroke="#ff0000" stroke-width="5.6" stroke-dasharray="16 6" />
+      <line x1="1132.5" y1="68.4" x2="1229" y2="63.8" stroke="#ff0000" stroke-width="5.6" stroke-dasharray="16 6" />
+      <polygon points="1219.5,53 1242,63 1220.5,76 1226,64" fill="#ff0000" />
+      <text transform="translate(571 40) rotate(0) translate(-0.75 0.0) scale(1.025 0.9562)" text-anchor="middle" font-family="Lato" font-size="33" font-style="italic">15.3%</text>
+      <text transform="translate(1189 44) rotate(0) translate(-1.5 -0.37) scale(1.0775 0.9654)" text-anchor="middle" font-family="Lato" font-size="33" font-style="italic">1.6%</text>
+    </g>
+  </g>
+</svg>

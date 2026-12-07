@@ -1,0 +1,189 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1081" height="453" viewBox="0 0 1081 453" font-family="Lato" font-size="26">
+  <title>CPU cycle distributions across platforms and workloads</title>
+  <rect x="0" y="0" width="1081" height="453" fill="#FFFFFF" />
+  <g id="plot-and-percentage-axis">
+    <line x1="22.6" y1="20.5" x2="1032.5" y2="20.5" stroke="#434343" stroke-width="1" />
+    <text x="201.0" y="432.1" text-anchor="middle" textLength="35.5" lengthAdjust="spacingAndGlyphs">0%</text>
+    <line x1="366.6" y1="36.85" x2="366.6" y2="385.25" stroke="#D8D9D8" stroke-width="2.2" />
+    <text x="366.6" y="432.1" text-anchor="middle" textLength="50.0" lengthAdjust="spacingAndGlyphs">20%</text>
+    <line x1="532.2" y1="36.85" x2="532.2" y2="385.25" stroke="#D8D9D8" stroke-width="2.2" />
+    <text x="532.2" y="432.1" text-anchor="middle" textLength="50.0" lengthAdjust="spacingAndGlyphs">40%</text>
+    <line x1="697.8" y1="36.85" x2="697.8" y2="385.25" stroke="#D8D9D8" stroke-width="2.2" />
+    <text x="697.8" y="432.1" text-anchor="middle" textLength="50.0" lengthAdjust="spacingAndGlyphs">60%</text>
+    <line x1="863.4" y1="36.85" x2="863.4" y2="385.25" stroke="#D8D9D8" stroke-width="2.2" />
+    <text x="863.4" y="432.1" text-anchor="middle" textLength="50.0" lengthAdjust="spacingAndGlyphs">80%</text>
+    <text x="1029.0" y="432.1" text-anchor="middle" textLength="64.5" lengthAdjust="spacingAndGlyphs">100%</text>
+  </g>
+  <g id="workload-rows">
+    <g id="gena-gemm">
+      <text x="174.5" y="70.23571428571428" text-anchor="end" textLength="155.5" lengthAdjust="spacingAndGlyphs">GenA:GEMM</text>
+      <g id="gena-gemm-retiring-light">
+        <rect x="201" y="46.18571428571428" width="6.492159227985525" height="31.1" fill="#FFF1CC" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="gena-gemm-retiring-dark">
+        <rect x="207.49215922798552" y="46.18571428571428" width="21.973462002412546" height="31.1" fill="#BE9000" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="gena-gemm-speculation">
+        <rect x="229.46562123039809" y="46.18571428571428" width="2.496984318455971" height="31.1" fill="#C8C8C8" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="gena-gemm-frontend-light">
+        <rect x="231.96260554885404" y="46.18571428571428" width="6.991556091676719" height="31.1" fill="#DEEBF7" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="gena-gemm-frontend-dark">
+        <rect x="238.95416164053077" y="46.18571428571428" width="6.991556091676719" height="31.1" fill="#2D75B6" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="gena-gemm-backend-light">
+        <rect x="245.9457177322075" y="46.18571428571428" width="757.5850422195416" height="31.1" fill="#E1EFD9" stroke="#000000" stroke-width="2.9" />
+        <text x="624.7382388419783" y="72.13571428571429" text-anchor="middle" textLength="29.0" lengthAdjust="spacingAndGlyphs">92</text>
+      </g>
+      <g id="gena-gemm-backend-dark">
+        <rect x="1003.5307599517491" y="46.18571428571428" width="25.469240048250906" height="31.1" fill="#538235" stroke="#000000" stroke-width="2.9" />
+        <text x="1016.2653799758746" y="72.13571428571429" text-anchor="middle" textLength="14.5" lengthAdjust="spacingAndGlyphs">3</text>
+      </g>
+    </g>
+    <g id="gena-d">
+      <text x="174.5" y="120.00714285714284" text-anchor="end" textLength="91.5" lengthAdjust="spacingAndGlyphs">GenA:D</text>
+      <g id="gena-d-retiring-light">
+        <rect x="201" y="95.95714285714284" width="11.0" height="31.1" fill="#FFF1CC" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="gena-d-retiring-dark">
+        <rect x="212.0" y="95.95714285714284" width="13.999999999999998" height="31.1" fill="#BE9000" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="gena-d-speculation">
+        <rect x="226.0" y="95.95714285714284" width="2.5" height="31.1" fill="#C8C8C8" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="gena-d-frontend-light">
+        <rect x="228.5" y="95.95714285714284" width="3.0" height="31.1" fill="#DEEBF7" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="gena-d-frontend-dark">
+        <rect x="231.5" y="95.95714285714284" width="1.0" height="31.1" fill="#2D75B6" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="gena-d-backend-light">
+        <rect x="232.5" y="95.95714285714284" width="636.5" height="31.1" fill="#E1EFD9" stroke="#000000" stroke-width="2.9" />
+        <text x="550.75" y="121.90714285714284" text-anchor="middle" textLength="29.0" lengthAdjust="spacingAndGlyphs">77</text>
+      </g>
+      <g id="gena-d-backend-dark">
+        <rect x="869.0" y="95.95714285714284" width="160.0" height="31.1" fill="#538235" stroke="#000000" stroke-width="2.9" />
+        <text x="949.0" y="121.90714285714284" text-anchor="middle" textLength="29.0" lengthAdjust="spacingAndGlyphs">19</text>
+      </g>
+    </g>
+    <g id="gena-p">
+      <text x="174.5" y="169.7785714285714" text-anchor="end" textLength="88.5" lengthAdjust="spacingAndGlyphs">GenA:P</text>
+      <g id="gena-p-retiring-light">
+        <rect x="201" y="145.7285714285714" width="15.3" height="31.1" fill="#FFF1CC" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="gena-p-retiring-dark">
+        <rect x="216.3" y="145.7285714285714" width="21.2" height="31.1" fill="#BE9000" stroke="#000000" stroke-width="2.9" />
+        <text x="226.9" y="171.67857142857142" text-anchor="middle" textLength="14.5" lengthAdjust="spacingAndGlyphs">3</text>
+      </g>
+      <g id="gena-p-speculation">
+        <rect x="237.5" y="145.7285714285714" width="1.6" height="31.1" fill="#C8C8C8" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="gena-p-frontend-light">
+        <rect x="239.1" y="145.7285714285714" width="16.6" height="31.1" fill="#DEEBF7" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="gena-p-frontend-dark">
+        <rect x="255.7" y="145.7285714285714" width="8.5" height="31.1" fill="#2D75B6" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="gena-p-backend-light">
+        <rect x="264.2" y="145.7285714285714" width="578.5" height="31.1" fill="#E1EFD9" stroke="#000000" stroke-width="2.9" />
+        <text x="553.45" y="171.67857142857142" text-anchor="middle" textLength="29.0" lengthAdjust="spacingAndGlyphs">70</text>
+      </g>
+      <g id="gena-p-backend-dark">
+        <rect x="842.7" y="145.7285714285714" width="186.3" height="31.1" fill="#538235" stroke="#000000" stroke-width="2.9" />
+        <text x="935.85" y="171.67857142857142" text-anchor="middle" textLength="29.0" lengthAdjust="spacingAndGlyphs">22</text>
+      </g>
+    </g>
+    <g id="genb-p">
+      <text x="174.5" y="219.54999999999998" text-anchor="end" textLength="87.5" lengthAdjust="spacingAndGlyphs">GenB:P</text>
+      <g id="genb-p-retiring-light">
+        <rect x="201" y="195.49999999999997" width="16.5" height="31.1" fill="#FFF1CC" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="genb-p-retiring-dark">
+        <rect x="217.5" y="195.49999999999997" width="63.49999999999999" height="31.1" fill="#BE9000" stroke="#000000" stroke-width="2.9" />
+        <text x="249.25" y="221.45" text-anchor="middle" textLength="14.5" lengthAdjust="spacingAndGlyphs">8</text>
+      </g>
+      <g id="genb-p-frontend-light">
+        <rect x="281.0" y="195.49999999999997" width="9.0" height="31.1" fill="#DEEBF7" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="genb-p-frontend-dark">
+        <rect x="290.0" y="195.49999999999997" width="64.5" height="31.1" fill="#2D75B6" stroke="#000000" stroke-width="2.9" />
+        <text x="322.25" y="221.45" text-anchor="middle" textLength="14.5" lengthAdjust="spacingAndGlyphs">8</text>
+      </g>
+      <g id="genb-p-backend-light">
+        <rect x="354.5" y="195.49999999999997" width="489.49999999999994" height="31.1" fill="#E1EFD9" stroke="#000000" stroke-width="2.9" />
+        <text x="599.25" y="221.45" text-anchor="middle" textLength="29.0" lengthAdjust="spacingAndGlyphs">59</text>
+      </g>
+      <g id="genb-p-backend-dark">
+        <rect x="844.0" y="195.49999999999997" width="185.0" height="31.1" fill="#538235" stroke="#000000" stroke-width="2.9" />
+        <text x="936.5" y="221.45" text-anchor="middle" textLength="29.0" lengthAdjust="spacingAndGlyphs">22</text>
+      </g>
+    </g>
+    <g id="genc-p">
+      <text x="174.5" y="269.32142857142856" text-anchor="end" textLength="87.5" lengthAdjust="spacingAndGlyphs">GenC:P</text>
+      <g id="genc-p-retiring-light">
+        <rect x="201" y="245.27142857142854" width="18.5" height="31.1" fill="#FFF1CC" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="genc-p-retiring-dark">
+        <rect x="219.5" y="245.27142857142854" width="42.0" height="31.1" fill="#BE9000" stroke="#000000" stroke-width="2.9" />
+        <text x="240.5" y="271.22142857142853" text-anchor="middle" textLength="14.5" lengthAdjust="spacingAndGlyphs">5</text>
+      </g>
+      <g id="genc-p-frontend-light">
+        <rect x="261.5" y="245.27142857142854" width="16.5" height="31.1" fill="#DEEBF7" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="genc-p-frontend-dark">
+        <rect x="278.0" y="245.27142857142854" width="10.0" height="31.1" fill="#2D75B6" stroke="#000000" stroke-width="2.9" />
+      </g>
+      <g id="genc-p-backend-light">
+        <rect x="288.0" y="245.27142857142854" width="451.0" height="31.1" fill="#E1EFD9" stroke="#000000" stroke-width="2.9" />
+        <text x="513.5" y="271.22142857142853" text-anchor="middle" textLength="29.0" lengthAdjust="spacingAndGlyphs">55</text>
+      </g>
+      <g id="genc-p-backend-dark">
+        <rect x="739.0" y="245.27142857142854" width="290.0" height="31.1" fill="#538235" stroke="#000000" stroke-width="2.9" />
+        <text x="884.0" y="271.22142857142853" text-anchor="middle" textLength="29.0" lengthAdjust="spacingAndGlyphs">35</text>
+      </g>
+    </g>
+    <g id="spec-mcf">
+      <text x="174.5" y="319.09285714285716" text-anchor="end" textLength="111" lengthAdjust="spacingAndGlyphs">SPEC:mcf</text>
+      <g id="spec-mcf-retiring">
+        <rect x="201" y="295.04285714285714" width="132.5" height="31.1" fill="#FFD966" stroke="#000000" stroke-width="2.9" />
+        <text x="267.25" y="320.99285714285713" text-anchor="middle" textLength="29.0" lengthAdjust="spacingAndGlyphs">16</text>
+      </g>
+      <g id="spec-mcf-speculation">
+        <rect x="333.5" y="295.04285714285714" width="41.3" height="31.1" fill="#C8C8C8" stroke="#000000" stroke-width="2.9" />
+        <text x="354.15" y="320.99285714285713" text-anchor="middle" textLength="14.5" lengthAdjust="spacingAndGlyphs">5</text>
+      </g>
+      <g id="spec-mcf-frontend">
+        <rect x="374.8" y="295.04285714285714" width="74.5" height="31.1" fill="#9DC3E6" stroke="#000000" stroke-width="2.9" />
+        <text x="412.05" y="320.99285714285713" text-anchor="middle" textLength="14.5" lengthAdjust="spacingAndGlyphs">9</text>
+      </g>
+      <g id="spec-mcf-backend">
+        <rect x="449.3" y="295.04285714285714" width="579.7" height="31.1" fill="#A9D18E" stroke="#000000" stroke-width="2.9" />
+        <text x="739.1500000000001" y="320.99285714285713" text-anchor="middle" textLength="29.0" lengthAdjust="spacingAndGlyphs">70</text>
+      </g>
+    </g>
+    <g id="google-ads">
+      <text x="174.5" y="368.8642857142857" text-anchor="end" textLength="133.5" lengthAdjust="spacingAndGlyphs">Google:ads</text>
+      <g id="google-ads-retiring">
+        <rect x="201" y="344.8142857142857" width="116.00000000000001" height="31.1" fill="#FFD966" stroke="#000000" stroke-width="2.9" />
+        <text x="259.0" y="370.7642857142857" text-anchor="middle" textLength="29.0" lengthAdjust="spacingAndGlyphs">14</text>
+      </g>
+      <g id="google-ads-speculation">
+        <rect x="317.0" y="344.8142857142857" width="24.7" height="31.1" fill="#C8C8C8" stroke="#000000" stroke-width="2.9" />
+        <text x="329.35" y="370.7642857142857" text-anchor="middle" textLength="14.5" lengthAdjust="spacingAndGlyphs">3</text>
+      </g>
+      <g id="google-ads-frontend">
+        <rect x="341.7" y="344.8142857142857" width="165.5" height="31.1" fill="#9DC3E6" stroke="#000000" stroke-width="2.9" />
+        <text x="424.45" y="370.7642857142857" text-anchor="middle" textLength="29.0" lengthAdjust="spacingAndGlyphs">20</text>
+      </g>
+      <g id="google-ads-backend">
+        <rect x="507.2" y="344.8142857142857" width="521.8" height="31.1" fill="#A9D18E" stroke="#000000" stroke-width="2.9" />
+        <text x="768.0999999999999" y="370.7642857142857" text-anchor="middle" textLength="29.0" lengthAdjust="spacingAndGlyphs">63</text>
+      </g>
+    </g>
+  </g>
+  <g id="plot-frame">
+    <rect x="201" y="36.85" width="828" height="348.4" fill="none" stroke="#000000" stroke-width="2.9" stroke-linejoin="round" />
+  </g>
+</svg>

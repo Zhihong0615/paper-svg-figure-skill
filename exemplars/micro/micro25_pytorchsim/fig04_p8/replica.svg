@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2117" height="585" viewBox="0 0 2117 585">
+  <title>PyTorchSim compilation workflow and example TOG</title>
+  <rect width="2117" height="585" fill="#FFFFFF" />
+  <g id="stage-enclosures">
+    <path id="codegen-frame" d="M 335.73,71.14 a 46.88,46.88 0 0 1 46.88,-46.88 h 405.02 a 46.88,46.88 0 0 1 46.88,46.88 v 392.39000000000004 a 46.88,46.88 0 0 1 -46.88,46.88 h -405.02 a 46.88,46.88 0 0 1 -46.88,-46.88 Z" stroke-dasharray="9.81 7.36" fill="none" stroke="#000000" stroke-width="2.45" />
+    <path id="lowering-frame" d="M 891.49,71.09 a 46.88,46.88 0 0 1 46.88,-46.88 h 525.9300000000001 a 46.88,46.88 0 0 1 46.88,46.88 v 392.39000000000004 a 46.88,46.88 0 0 1 -46.88,46.88 h -525.9300000000001 a 46.88,46.88 0 0 1 -46.88,-46.88 Z" stroke-dasharray="9.81 7.36" fill="none" stroke="#000000" stroke-width="2.45" />
+    <path id="frontend-frame" d="M 21.54,89.07 a 23.38,23.38 0 0 1 23.38,-23.38 h 195.62000000000003 a 23.38,23.38 0 0 1 23.38,23.38 v 221.65000000000003 a 23.38,23.38 0 0 1 -23.38,23.38 h -195.62000000000003 a 23.38,23.38 0 0 1 -23.38,-23.38 Z" stroke-dasharray="9.81 7.36" fill="none" stroke="#000000" stroke-width="2.45" />
+    <path id="backend-frame" d="M 21.54,372.81 a 14.69,14.69 0 0 1 14.69,-14.69 h 213.00000000000003 a 14.69,14.69 0 0 1 14.69,14.69 v 122.86000000000001 a 14.69,14.69 0 0 1 -14.69,14.69 h -213.00000000000003 a 14.69,14.69 0 0 1 -14.69,-14.69 Z" stroke-dasharray="9.81 7.36" fill="none" stroke="#000000" stroke-width="2.45" />
+    <rect id="example-tog" x="1598.21" y="21.57" width="387.31999999999994" height="488.74" rx="0" fill="#F1F2F1" stroke="#000000" stroke-width="2.45" />
+  </g>
+  <g id="example-leaders">
+    <polyline points="525.480,323.730 366.810,291.690" fill="none" stroke="#000000" stroke-width="3.27" stroke-dasharray="3.27 3.27" />
+    <polyline points="660.310,325.020 799.400,290.460" fill="none" stroke="#000000" stroke-width="3.27" stroke-dasharray="3.27 3.27" />
+    <polyline points="1079.440,386.900 929.670,325.020" fill="none" stroke="#000000" stroke-width="3.27" stroke-dasharray="3.27 3.27" />
+    <polyline points="1176.630,386.920 1467.750,323.740" fill="none" stroke="#000000" stroke-width="3.27" stroke-dasharray="3.27 3.27" />
+    <polyline points="1493.670,439.120 1598.000,21.570" fill="none" stroke="#000000" stroke-width="3.27" stroke-dasharray="3.27 3.27" />
+    <polyline points="1493.670,476.500 1598.000,510.310" fill="none" stroke="#000000" stroke-width="3.27" stroke-dasharray="3.27 3.27" />
+  </g>
+  <g id="compilation-flow">
+    <polyline points="142.630,53.600 142.630,89.340" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="142.630,98.650 137.725,88.840 147.535,88.840" fill="#000000" />
+    <polyline points="142.630,133.410 142.630,148.660" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="142.630,157.970 137.725,148.160 147.535,148.160" fill="#000000" />
+    <polyline points="142.630,192.590 142.630,207.850" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="142.630,217.160 137.725,207.350 147.535,207.350" fill="#000000" />
+    <polyline points="142.630,251.780 142.630,266.920" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="142.630,276.230 137.725,266.420 147.535,266.420" fill="#000000" />
+    <polyline points="186.170,310.840 186.170,377.870" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="186.170,387.180 181.265,377.370 191.075,377.370" fill="#000000" />
+    <polyline points="186.170,421.800 186.170,434.430" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="186.170,443.740 181.265,433.930 191.075,433.930" fill="#000000" />
+    <polyline points="83.960,310.840 83.960,497.980 1426.460,497.980 1426.460,487.660" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="1426.460,478.350 1431.365,488.160 1421.555,488.160" fill="#000000" />
+    <polyline points="247.100,461.040 353.070,461.040" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="362.380,461.040 352.570,465.945 352.570,456.135" fill="#000000" />
+    <polyline points="458.810,432.770 492.150,432.770 492.150,438.500 514.590,438.500" fill="none" stroke="#88979E" stroke-width="3.27" />
+    <polygon points="523.900,438.500 514.090,443.405 514.090,433.595" fill="#88979E" />
+    <polyline points="458.810,432.770 492.150,432.770 492.150,384.320 514.980,384.320" fill="none" stroke="#88979E" stroke-width="3.27" />
+    <polygon points="524.290,384.320 514.480,389.225 514.480,379.415" fill="#88979E" />
+    <polyline points="458.810,432.770 492.150,432.770 492.150,341.600 516.170,341.600" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="525.480,341.600 515.670,346.505 515.670,336.695" fill="#000000" />
+    <polyline points="410.650,371.840 410.650,377.870" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="410.650,387.180 405.745,377.370 415.555,377.370" fill="#000000" />
+    <polyline points="675.890,341.600 701.457,423.879" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="704.220,432.770 696.625,424.857 705.993,421.946" fill="#000000" />
+    <polyline points="800.650,447.210 920.350,447.210" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="929.660,447.210 919.850,452.115 919.850,442.305" fill="#000000" />
+    <polyline points="965.990,392.910 965.990,406.790" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="965.990,416.100 961.085,406.290 970.895,406.290" fill="#000000" />
+    <polyline points="1174.910,432.760 1194.616,411.341" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="1200.920,404.490 1197.887,415.030 1190.668,408.388" fill="#000000" />
+    <polyline points="1174.910,432.760 1194.618,454.188" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="1200.920,461.040 1190.669,457.140 1197.889,450.499" fill="#000000" />
+    <polyline points="1341.860,404.490 1349.350,404.490" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="1358.660,404.490 1348.850,409.395 1348.850,399.585" fill="#000000" />
+    <polyline points="1341.860,461.040 1349.350,461.040" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="1358.660,461.040 1348.850,465.945 1348.850,456.135" fill="#000000" />
+  </g>
+  <g id="operation-nodes">
+    <rect id="codegen-example" x="366.81" y="56.89" width="433.84" height="233.60000000000002" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="2.45" />
+    <rect id="lowering-example" x="927.82" y="56.89" width="543.4499999999999" height="266.84000000000003" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="2.45" />
+    <rect id="loop-analysis" x="1200.92" y="443.74" width="140.93999999999983" height="34.610000000000014" rx="5.77" fill="#DCEAF7" stroke="#000000" stroke-width="2.45" />
+    <rect id="tog" x="1358.66" y="443.74" width="135.57999999999993" height="34.610000000000014" rx="0" fill="#F1F2F1" stroke="#000000" stroke-width="2.45" />
+    <rect id="npu-passes" x="929.66" y="416.1" width="126.73000000000013" height="62.26999999999998" rx="10.38" fill="#DCEAF7" stroke="#000000" stroke-width="2.45" />
+    <rect id="npu-mlir" x="1078.28" y="387.18" width="96.63000000000011" height="91.17000000000002" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="2.45" />
+    <rect id="llvm-clang" x="1200.92" y="387.18" width="140.93999999999983" height="34.620000000000005" rx="5.77" fill="#DCEAF7" stroke="#000000" stroke-width="2.45" />
+    <rect id="machine-code" x="1358.66" y="387.18" width="135.57999999999993" height="34.620000000000005" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="2.45" />
+    <rect id="fusion" x="362.38" y="387.18" width="96.43" height="91.17000000000002" rx="15.2" fill="#DCEAF7" stroke="#000000" stroke-width="2.45" />
+    <rect id="common-passes" x="704.22" y="387.18" width="96.42999999999995" height="91.17000000000002" rx="15.2" fill="#DCEAF7" stroke="#000000" stroke-width="2.45" />
+    <rect id="mlir" x="525.48" y="324.3" width="150.40999999999997" height="34.610000000000014" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="2.45" />
+    <rect id="triton" x="524.29" y="367.02" width="152.0" height="34.610000000000014" rx="0" fill="#FFFFFF" stroke="#88979E" stroke-width="2.45" />
+    <rect id="openmp" x="523.9" y="411.46" width="152.77999999999997" height="54.09000000000003" rx="0" fill="#FFFFFF" stroke="#88979E" stroke-width="2.45" />
+    <rect id="inductor" x="125.18" y="387.18" width="121.91999999999999" height="34.620000000000005" rx="5.77" fill="#DCEAF7" stroke="#000000" stroke-width="2.45" />
+    <rect id="loop-ir" x="125.3" y="443.74" width="121.8" height="34.610000000000014" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="2.45" />
+    <rect id="dynamo" x="38.16" y="98.65" width="208.94" height="34.75999999999999" rx="5.79" fill="#DCEAF7" stroke="#000000" stroke-width="2.45" />
+    <rect id="torch-ir" x="38.16" y="157.97" width="208.93" height="34.620000000000005" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="2.45" />
+    <rect id="aot" x="38.16" y="217.16" width="208.94" height="34.620000000000005" rx="5.77" fill="#DCEAF7" stroke="#000000" stroke-width="2.45" />
+    <rect id="aten-ir" x="38.16" y="276.23" width="208.93" height="34.60999999999996" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="2.45" />
+    <rect id="external" x="38.16" y="387.18" width="80.0" height="91.17000000000002" rx="10.65" fill="#DCEAF7" stroke="#000000" stroke-width="2.45" />
+    <rect id="compute-x" x="1683.74" y="248.42" width="221.0" height="33.99000000000004" rx="0" fill="#D9F1D0" stroke="#000000" stroke-width="2.45" />
+    <rect id="inner-begin" x="1715.58" y="140.67" width="157.34000000000015" height="33.99000000000001" rx="0" fill="#E8E8E8" stroke="#000000" stroke-width="2.45" />
+    <rect id="inner-end" x="1715.58" y="302.29" width="157.34000000000015" height="33.98999999999995" rx="0" fill="#E8E8E8" stroke="#000000" stroke-width="2.45" />
+    <rect id="outer-begin" x="1715.58" y="32.92" width="157.34000000000015" height="33.989999999999995" rx="0" fill="#E8E8E8" stroke="#000000" stroke-width="2.45" />
+    <rect id="load-weights" x="1613.73" y="86.79" width="157.33999999999992" height="33.989999999999995" rx="0" fill="#C9EDFA" stroke="#000000" stroke-width="2.45" />
+    <rect id="load-activations" x="1817.41" y="86.79" width="157.33999999999992" height="33.989999999999995" rx="0" fill="#C9EDFA" stroke="#000000" stroke-width="2.45" />
+    <rect id="store" x="1715.58" y="410.03" width="157.34000000000015" height="33.99000000000001" rx="0" fill="#C9EDFA" stroke="#000000" stroke-width="2.45" />
+    <rect id="outer-end" x="1715.58" y="463.9" width="157.34000000000015" height="33.99000000000001" rx="0" fill="#E8E8E8" stroke="#000000" stroke-width="2.45" />
+    <rect id="wait-weights" x="1613.73" y="194.54" width="157.33999999999992" height="34.0" rx="0" fill="#C9EDFA" stroke="#000000" stroke-width="2.45" />
+    <rect id="wait-activations" x="1817.41" y="194.54" width="157.33999999999992" height="34.0" rx="0" fill="#C9EDFA" stroke="#000000" stroke-width="2.45" />
+    <rect id="compute-y" x="1683.39" y="356.16" width="221.0" height="33.98999999999995" rx="0" fill="#D9F1D0" stroke="#000000" stroke-width="2.45" />
+  </g>
+  <g id="npu-mlir-input">
+    <polyline points="1056.390,447.210 1073.070,447.210" fill="none" stroke="#000000" stroke-width="3.27" />
+    <polygon points="1082.380,447.210 1072.570,452.115 1072.570,442.305" fill="#000000" />
+  </g>
+  <g id="tog-dependencies">
+    <polyline points="1741.850,66.910 1741.850,80.730" fill="none" stroke="#000000" stroke-width="1.64" />
+    <polygon points="1741.850,86.790 1738.570,80.230 1745.130,80.230" fill="#000000" />
+    <polyline points="1843.690,66.910 1843.690,80.730" fill="none" stroke="#000000" stroke-width="1.64" />
+    <polygon points="1843.690,86.790 1840.410,80.230 1846.970,80.230" fill="#000000" />
+    <polyline points="1742.600,120.780 1742.600,134.610" fill="none" stroke="#000000" stroke-width="1.64" />
+    <polygon points="1742.600,140.670 1739.320,134.110 1745.880,134.110" fill="#000000" />
+    <polyline points="1844.440,120.780 1844.440,134.610" fill="none" stroke="#000000" stroke-width="1.64" />
+    <polygon points="1844.440,140.670 1841.160,134.110 1847.720,134.110" fill="#000000" />
+    <polyline points="1742.600,174.660 1742.600,188.480" fill="none" stroke="#000000" stroke-width="1.64" />
+    <polygon points="1742.600,194.540 1739.320,187.980 1745.880,187.980" fill="#000000" />
+    <polyline points="1844.440,174.660 1844.440,188.480" fill="none" stroke="#000000" stroke-width="1.64" />
+    <polygon points="1844.440,194.540 1841.160,187.980 1847.720,187.980" fill="#000000" />
+    <polyline points="1743.320,228.540 1743.320,242.360" fill="none" stroke="#000000" stroke-width="1.64" />
+    <polygon points="1743.320,248.420 1740.040,241.860 1746.600,241.860" fill="#000000" />
+    <polyline points="1845.160,228.540 1845.160,242.360" fill="none" stroke="#000000" stroke-width="1.64" />
+    <polygon points="1845.160,248.420 1841.880,241.860 1848.440,241.860" fill="#000000" />
+    <polyline points="1794.550,282.410 1794.550,296.230" fill="none" stroke="#000000" stroke-width="1.64" />
+    <polygon points="1794.550,302.290 1791.270,295.730 1797.830,295.730" fill="#000000" />
+    <polyline points="1794.320,336.280 1794.320,350.100" fill="none" stroke="#000000" stroke-width="1.64" />
+    <polygon points="1794.320,356.160 1791.040,349.600 1797.600,349.600" fill="#000000" />
+    <polyline points="1794.150,390.150 1794.150,403.970" fill="none" stroke="#000000" stroke-width="1.64" />
+    <polygon points="1794.150,410.030 1790.870,403.470 1797.430,403.470" fill="#000000" />
+    <polyline points="1794.210,444.020 1794.210,457.840" fill="none" stroke="#000000" stroke-width="1.64" />
+    <polygon points="1794.210,463.900 1790.930,457.340 1797.490,457.340" fill="#000000" />
+    <path d="M 1993.0,72.6 a 8.55,12.0 0 0 1 8.55,12.0 V 91.85 a 8.55,12.0 0 0 0 8.55,12.0 a 8.55,12.0 0 0 0 -8.55,12.0 V 123.1 a 8.55,12.0 0 0 1 -8.55,12.0" fill="none" stroke="#000000" stroke-width="1.64" />
+    <path d="M 1991.9,174.0 a 9.67,13.6 0 0 1 9.67,13.6 V 262.65 a 9.67,13.6 0 0 0 9.67,13.6 a 9.67,13.6 0 0 0 -9.67,13.6 V 364.9 a 9.67,13.6 0 0 1 -9.67,13.6" fill="none" stroke="#000000" stroke-width="1.64" />
+    <path d="M 1991.9,404.5 a 9.67,13.6 0 0 1 9.67,13.6 V 425.65 a 9.67,13.6 0 0 0 9.67,13.6 a 9.67,13.6 0 0 0 -9.67,13.6 V 460.4 a 9.67,13.6 0 0 1 -9.67,13.6" fill="none" stroke="#000000" stroke-width="1.64" />
+  </g>
+  <g id="labels">
+    <g id="codegen-labels">
+      <text transform="translate(374.88 89.50999999999999) rotate(0)" x="0.00 8.50 17.01 21.86 40.54 51.01 58.33 75.78 87.26 92.28 98.90 109.54 114.55 119.57" y="0" font-family="Lato" font-size="19.665000000000003" fill="#4EA72D" xml:space="preserve">// Matmul(Tile</text>
+      <text transform="translate(505.19 94.86999999999999) rotate(0)" x="0.00 12.41" y="0" font-family="Lato" font-size="13.068" fill="#4EA72D" xml:space="preserve">MK</text>
+      <text transform="translate(525.21 89.50999999999999) rotate(0)" x="0.00 5.46 10.31 20.95 25.96 30.98" y="0" font-family="Lato" font-size="19.665000000000003" fill="#4EA72D" xml:space="preserve">, Tile</text>
+      <text transform="translate(567.08 94.86999999999999) rotate(0)" x="0.00 7.55" y="0" font-family="Lato" font-size="13.068" fill="#4EA72D" xml:space="preserve">KN</text>
+      <text transform="translate(584.09 89.50999999999999) rotate(0)" x="0.00" y="0" font-family="Lato" font-size="19.665000000000003" fill="#4EA72D" xml:space="preserve">)</text>
+      <text transform="translate(374.88 115.67) rotate(0)" x="0.00 10.47 17.13 23.79 28.80 40.27 51.15 56.66 68.13 85.59 96.05 106.93 115.48 122.79 133.26 140.89 148.21 153.06 168.68 179.15 184.00 189.85 194.70 212.16 223.04 240.50 247.82 258.70 265.37 276.25 286.89 297.77 316.45 325.91 336.55 347.43 358.79 368.25 374.92 386.00 397.12" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">affine.dma_start %a : memref&lt;T_MxT_Kxf32&gt;</text>
+      <text transform="translate(374.88 141.86) rotate(0)" x="0.00 10.47 17.13 23.79 28.80 40.27 51.15 56.66 68.13 85.59 96.05 106.93 115.48 122.79 133.26 140.89 148.21 153.06 168.68 180.15 185.00 190.86 195.71 213.17 224.05 241.51 248.83 259.71 266.37 277.25 287.89 298.77 310.13 319.60 330.24 341.12 355.23 364.69 371.36 382.43 393.56" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">affine.dma_start %b : memref&lt;T_KxT_Nxf32&gt;</text>
+      <text transform="translate(374.88 168.03) rotate(0)" x="0.00 5.03 10.03 21.50 31.97 36.99 47.28 52.79 70.25 80.71 88.03 105.49 116.96 121.99 126.84 131.84 143.31 151.86 158.48 174.10 184.57 190.03 194.88 210.50 221.97 228.63 233.48 244.99 256.46 263.78 272.33 278.95 294.57 303.81" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">linalg.matmul ins(%a, %b) outs(%c)</text>
+      <text transform="translate(374.88 220.36) rotate(0)" x="0.00 8.52 17.03 21.89 31.93 43.42 51.97 62.87 74.36 79.21 91.10 101.99 111.18 125.20 130.06 140.54 149.79 157.12 162.13 171.96 182.44 189.77 194.78 206.31" y="0" font-family="Lato" font-size="19.692" fill="#4EA72D" xml:space="preserve">// Fused ReLU activation</text>
+      <text transform="translate(374.88 246.55) rotate(0)" x="0.00 15.62 27.09 31.94 42.83 47.68 58.14 65.77 70.77 78.09 89.56 95.07 112.53 122.99 132.45 137.46 154.92 166.39 183.85 190.47 206.09 215.33 220.79 225.64 236.72" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">%d = arith.maximum(%c, 0)</text>
+      <text transform="translate(374.88 272.72) rotate(0)" x="0.00 10.47 17.13 23.79 28.80 40.27 51.15 56.66 68.13 85.59 96.05 106.93 115.48 122.79 133.26 140.89 148.21 153.06 168.68 180.15 185.00 190.86 195.71 213.17 224.05 241.51 248.83 259.71 266.37 277.25 287.89 298.77 317.45 326.92 337.56 348.44 362.55 372.01 378.68 389.75 400.88" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">affine.dma_start %d : memref&lt;T_MxT_Nxf32&gt;</text>
+      <text transform="translate(375.33 322.57) rotate(0)" x="0.00 16.78 26.19 36.49 46.80 51.29 61.60" y="0" font-family="Lato" font-size="17.666999999999998" fill="#006FC0" xml:space="preserve">Mapping</text>
+      <text transform="translate(376.51 346.12) rotate(0)" x="0.00 10.32 20.10 30.42 37.28 41.78 49.46 56.04 60.54" y="0" font-family="Lato" font-size="17.685" fill="#006FC0" xml:space="preserve">heuristic</text>
+      <text transform="translate(385.14 369.7) rotate(0)" x="0.00 8.30 18.61 28.95 33.45 41.75" y="0" font-family="Lato" font-size="17.666999999999998" fill="#006FC0" xml:space="preserve">choice</text>
+      <text transform="translate(367.47999999999996 427.19) rotate(0)" x="0.00 11.65 23.16 34.63 45.51 55.80 66.68 78.16" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">Codegen/</text>
+      <text transform="translate(381.74 453.36) rotate(0)" x="0.00 10.03 21.50 30.04 35.05 46.56" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">Fusion</text>
+      <text transform="translate(729.99 414.08) rotate(0)" x="0.00 18.71 27.90 33.41" y="0" font-family="Lato" font-size="19.692" fill="#000000" xml:space="preserve">MLIR</text>
+      <text transform="translate(713.37 440.27000000000004) rotate(0)" x="0.00 9.24 20.76 38.21 55.67 67.18" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">common</text>
+      <text transform="translate(723.45 466.44) rotate(0)" x="0.00 11.47 21.94 30.48 39.02 49.91" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">passes</text>
+      <text transform="translate(598.02 473.77) rotate(90)" x="0.00" y="0" font-family="Lato" font-size="18.452199999999998" fill="#000000" xml:space="preserve">…</text>
+      <text transform="translate(578.22 349.08) rotate(0)" x="0.00 18.68 27.86 33.36" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">MLIR</text>
+      <text transform="translate(543.57 391.5) rotate(0)" x="0.00 9.55 16.85 22.07 29.04 41.01 53.05 57.49 63.89 79.36 91.96 106.84" y="0" font-family="Lato" font-size="20.539" fill="#A5A5A5" xml:space="preserve">Triton (GPU)</text>
+      <text transform="translate(536.63 432.61) rotate(0)" x="0.00 15.12 26.79 38.46 45.80 61.79 74.05 85.56 97.60 114.86" y="0" font-family="Lato" font-size="20.539" fill="#A5A5A5" xml:space="preserve">C++/OpenMP</text>
+      <text transform="translate(572.61 458.77) rotate(0)" x="0.00 6.40 21.52 34.13 49.01" y="0" font-family="Lato" font-size="20.539" fill="#A5A5A5" xml:space="preserve">(CPU)</text>
+      <text transform="translate(503.48 49.71) rotate(0)" x="0.00 20.67 33.75 40.56 56.41 61.73 79.84 94.18 108.85 122.64 135.25 149.04" y="0" font-family="Lato" font-size="24.599800000000002" fill="#000000" xml:space="preserve">MLIR Codegen</text>
+    </g>
+    <g id="lowering-labels">
+      <text transform="translate(935.9300000000001 79.96) rotate(0)" x="0.00 5.03 10.05 19.86 37.32 42.83 47.83 59.30 64.33 69.33 80.80 91.68 102.56 113.03 121.57 139.03 143.88 152.64 158.15 163.15 174.63 183.17 194.64 199.49 207.12 211.97 223.61 237.61 247.64 258.28 272.75 291.43 302.31 313.39 318.85 323.70 334.78 344.24 355.32 360.78 365.63 376.71 382.17 387.02 402.64 413.11" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">llvm.inline_asm ".insn r CUSTOM_1, 0x3, 1, %a"</text>
+      <text transform="translate(1367.71 79.96) rotate(0)" x="0.00 8.50 17.01 21.86 39.32 49.13 54.13" y="0" font-family="Lato" font-size="19.665000000000003" fill="#4EA72D" xml:space="preserve">// mvin</text>
+      <text transform="translate(935.9300000000001 106.11999999999999) rotate(0)" x="0.00 5.03 10.05 19.86 37.32 42.83 47.83 59.30 64.33 69.33 80.80 91.68 102.56 113.03 121.57 139.03 143.88 152.64 158.15 163.15 174.63 183.17 194.64 199.49 207.12 211.97 223.61 237.61 247.64 258.28 272.75 291.43 302.31 313.39 318.85 323.70 334.78 344.24 355.32 360.78 365.63 376.75 382.21 387.06 402.69 414.16" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">llvm.inline_asm ".insn r CUSTOM_1, 0x3, 2, %b"</text>
+      <text transform="translate(1363.79 106.11999999999999) rotate(0)" x="0.00 8.50 17.01 21.86 39.32 49.13 54.13" y="0" font-family="Lato" font-size="19.665000000000003" fill="#4EA72D" xml:space="preserve">// mvin</text>
+      <text transform="translate(935.9300000000001 132.31) rotate(0)" x="0.00 8.76 18.57 27.82 32.82 42.28 47.79 52.79 62.60 71.37 77.99 93.61 104.08 110.78 126.41 136.35 143.02 148.49 153.34 168.96 173.96 185.43 194.90 205.97" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">"vcix.iv"(%a[%k], %idx1)</text>
+      <text transform="translate(1158.0800000000002 132.31) rotate(0)" x="0.00 8.50 17.01 21.86 37.48 47.29 58.76 70.23 78.78" y="0" font-family="Lato" font-size="19.665000000000003" fill="#4EA72D" xml:space="preserve">// wvpush</text>
+      <text transform="translate(935.9300000000001 158.48000000000002) rotate(0)" x="0.00 4.85 19.90" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve"> ….</text>
+      <text transform="translate(935.9300000000001 184.65) rotate(0)" x="0.00 8.76 18.57 27.82 32.82 42.28 47.79 52.79 62.60 71.37 77.99 93.61 105.08 111.79 127.41 137.35 144.03 149.49 154.34 169.96 174.97 186.44 195.90 207.02" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">"vcix.iv"(%b[%k], %idx2)</text>
+      <text transform="translate(1154.16 184.65) rotate(0)" x="0.00 8.50 17.01 21.86 26.86 36.68 48.15 59.62 68.16" y="0" font-family="Lato" font-size="19.665000000000003" fill="#4EA72D" xml:space="preserve">// ivpush</text>
+      <text transform="translate(935.9300000000001 210.81) rotate(0)" x="0.00 4.86" y="0" font-family="Lato" font-size="19.692" fill="#000000" xml:space="preserve"> …</text>
+      <text transform="translate(935.9300000000001 237.0) rotate(0)" x="0.00 15.62 24.87 29.72 40.60 45.45 54.21 64.02 73.27 78.27 87.73 93.24 103.05 108.56 113.56 122.32 128.94 144.56 149.57 161.04 170.50 181.58" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">%c = "vcix.v.i"(%idx3)</text>
+      <text transform="translate(1153.5 237.0) rotate(0)" x="0.00 8.50 17.01 21.86 31.67 43.14 54.66" y="0" font-family="Lato" font-size="19.665000000000003" fill="#4EA72D" xml:space="preserve">// vpop</text>
+      <text transform="translate(935.9300000000001 263.17) rotate(0)" x="0.00 4.85" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve"> …</text>
+      <text transform="translate(935.9300000000001 289.34000000000003) rotate(0)" x="0.00 15.62 27.09 37.98 42.83 53.29 60.92 65.92 73.24 84.71 90.22 107.68 118.14 127.60 132.61 150.07 161.54 179.00 185.62 201.24 210.48 215.94 220.79 231.87" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">%d= arith.maximum(%c, 0)</text>
+      <text transform="translate(935.9300000000001 315.5) rotate(0)" x="0.00 5.03 10.06 19.89 37.37 42.89 47.90 59.38 64.42 69.43 80.91 91.81 102.70 113.19 121.74 139.22 144.08 152.85 158.37 163.38 174.86 183.42 194.91 199.76 207.40 212.26 223.92 237.94 247.98 258.64 273.12 291.83 302.72 313.82 319.29 324.14 335.24 344.71 355.80 361.27 366.13 377.22 382.69 387.55 403.20 414.68" y="0" font-family="Lato" font-size="19.692" fill="#000000" xml:space="preserve">llvm.inline_asm ".insn r CUSTOM_1, 0x3, 3, %d"</text>
+      <text transform="translate(1363.79 315.5) rotate(0)" x="0.00 8.52 17.03 21.89 39.37 49.20 60.73 72.21" y="0" font-family="Lato" font-size="19.692" fill="#4EA72D" xml:space="preserve">// mvout</text>
+      <text transform="translate(1212.8600000000001 468.56) rotate(0)" x="0.00 9.18 20.69 32.20 43.67 48.52 58.99 70.46 80.93 85.95 95.91 104.46 109.46" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">Loop analysis</text>
+      <text transform="translate(1407.28 468.56) rotate(0)" x="0.00 10.64 25.11" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">TOG</text>
+      <text transform="translate(937.1600000000001 441.66) rotate(0)" x="0.00 14.12 25.41 39.41 46.08 54.63 66.10 76.98 86.22 91.23 97.89 102.89" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">NPU-specific</text>
+      <text transform="translate(964.11 467.83) rotate(0)" x="0.00 11.47 21.94 30.48 39.02 49.91" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">passes</text>
+      <text transform="translate(1107.19 427.19) rotate(0)" x="0.00 14.12 25.41" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">NPU</text>
+      <text transform="translate(1104.18 453.36) rotate(0)" x="0.00 18.68 27.86 33.36" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">MLIR</text>
+      <text transform="translate(1219.01 411.99) rotate(0)" x="0.00 9.18 16.74 29.13 47.81 56.31 67.96 72.98 83.45 94.92" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">LLVM/Clang</text>
+      <text transform="translate(1363.97 411.99) rotate(0)" x="0.00 18.68 29.15 38.39 49.86 54.87 66.34 77.22 82.07 91.31 102.82 114.30" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">Machine code</text>
+      <text transform="translate(914.08 388.12) rotate(0)" x="0.00 14.12 25.41 39.41 44.26 53.50 65.02 76.49 83.15 88.16 98.45" y="0" font-family="Lato" font-size="19.665000000000003" fill="#006FC0" xml:space="preserve">NPU config.</text>
+      <text transform="translate(1076.61 49.71) rotate(0)" x="0.00 20.67 33.75 40.56 56.41 61.73 74.81 89.15 107.73 121.52 130.26 136.51 150.93 163.54 168.85 183.54 197.43 210.15" y="0" font-family="Lato" font-size="24.599800000000002" fill="#000000" xml:space="preserve">MLIR Lowering pass</text>
+    </g>
+    <g id="frontend-labels">
+      <text transform="translate(152.39 411.2) rotate(0)" x="0.00 4.95 15.25 25.56 35.86 44.17 50.74 61.09" y="0" font-family="Lato" font-size="17.666999999999998" fill="#000000" xml:space="preserve">Inductor</text>
+      <text transform="translate(129.23 468.56) rotate(0)" x="0.00 9.18 20.69 32.20 43.67 50.35 55.37 66.25 76.07 86.95 91.97 96.82 102.33" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">Loop-level IR</text>
+      <text transform="translate(80.5 48.76) rotate(0)" x="0.00 16.10 33.02 49.94 55.76 78.15 91.95 105.70 118.74" y="0" font-family="Lato" font-size="23.571" fill="#006FC0" xml:space="preserve">DNN Model</text>
+      <text transform="translate(105.62 123.44) rotate(0)" x="0.00 13.44 23.40 34.87 45.33 62.79" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">Dynamo</text>
+      <text transform="translate(56.82 182.71) rotate(0)" x="0.00 10.03 21.43 26.29 40.07 47.28 57.75 69.22 80.69 85.54 92.16 102.80 114.32 121.94 131.19 142.66 147.51 153.01 164.88" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">FX Graph (Torch IR)</text>
+      <text transform="translate(80.77 241.9) rotate(0)" x="0.00 12.67 26.67 37.33 42.18 54.85 66.34 73.67 85.19 95.50 102.72 113.20" y="0" font-family="Lato" font-size="19.692" fill="#000000" xml:space="preserve">AOT Autograd</text>
+      <text transform="translate(60.75 300.98) rotate(0)" x="0.00 10.03 21.43 26.29 40.07 47.28 57.75 69.22 80.69 85.54 92.16 104.81 112.13 123.01 134.48 139.34 144.84 156.71" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">FX Graph (Aten IR)</text>
+      <text transform="translate(42.010000000000005 427.19) rotate(0)" x="0.00 10.66 20.13 27.45 38.33 45.95 57.42 67.89" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">External</text>
+      <text transform="translate(58.370000000000005 453.36) rotate(0)" x="0.00 14.46 25.94 34.48" y="0" font-family="Lato" font-size="19.665000000000003" fill="#000000" xml:space="preserve">Ops.</text>
+    </g>
+    <g id="tog-labels">
+      <text transform="translate(2062.21 185.1) rotate(90)" x="0.00 12.43 24.94 33.71 40.95 54.18 62.95 83.02 88.60 104.45 116.71 138.19 159.66 165.24" y="0" font-family="Lato" font-size="22.608" fill="#000000" xml:space="preserve">Perform GEMM &amp;</text>
+      <text transform="translate(2032.12 177.77) rotate(90)" x="0.00 5.58 17.61 28.23 36.65 42.40 53.68 65.72 74.13 79.88 93.12 106.31 111.88 119.55 132.73 145.92 156.55 164.96 170.72 183.95" y="0" font-family="Lato" font-size="22.608" fill="#000000" xml:space="preserve"> activation function</text>
+      <text transform="translate(2062.21 411.73) rotate(90)" x="0.00 11.53 19.95 33.18 41.60" y="0" font-family="Lato" font-size="22.608" fill="#000000" xml:space="preserve">Store</text>
+      <text transform="translate(2032.12 388.57) rotate(90)" x="0.00 12.03 22.66 31.07 36.83 48.11 60.14 68.55 74.31 87.54" y="0" font-family="Lato" font-size="22.608" fill="#000000" xml:space="preserve">activation</text>
+      <text transform="translate(2080.01 79.33) rotate(90)" x="0.00 10.55 23.79 35.82" y="0" font-family="Lato" font-size="22.608" fill="#000000" xml:space="preserve">Load</text>
+      <text transform="translate(2049.92 54.86) rotate(90)" x="0.00 5.58 23.53 36.04 41.80 53.63 66.82 75.23 80.81" y="0" font-family="Lato" font-size="22.608" fill="#000000" xml:space="preserve"> weight &amp;</text>
+      <text transform="translate(2019.82 50.94) rotate(90)" x="0.00 5.58 17.61 28.23 36.65 42.40 53.68 65.72 74.13 79.88 93.12" y="0" font-family="Lato" font-size="22.608" fill="#000000" xml:space="preserve"> activation</text>
+      <text transform="translate(1694.15 274.42) rotate(0)" x="0.00 11.07 24.86 45.77 59.51 73.25 82.01 95.05 100.86" y="0" font-family="Lato" font-size="23.553" fill="#000000" xml:space="preserve">compute (</text>
+      <text transform="translate(1802.8 274.37) rotate(0)" x="0.00" y="0" font-family="DejaVu Math TeX Gyre" font-size="25.9083" fill="#000000" xml:space="preserve">𝑥</text>
+      <text transform="translate(1823.41 274.42) rotate(0)" x="0.00 11.07 23.00 34.07 40.09 53.12 63.35" y="0" font-family="Lato" font-size="23.553" fill="#000000" xml:space="preserve">cycles)</text>
+      <text transform="translate(1741.14 166.52) rotate(0)" x="0.00 6.02 19.82 33.62 47.37 61.62 74.66 87.00 93.00" y="0" font-family="Lato" font-size="23.571" fill="#000000" xml:space="preserve">loopBegin</text>
+      <text transform="translate(1750.69 328.17) rotate(0)" x="0.00 6.02 19.82 33.62 47.37 60.16 73.91" y="0" font-family="Lato" font-size="23.571" fill="#000000" xml:space="preserve">loopEnd</text>
+      <text transform="translate(1741.14 58.76) rotate(0)" x="0.00 6.02 19.81 33.60 47.34 61.57 74.61 86.93 92.92" y="0" font-family="Lato" font-size="23.553" fill="#000000" xml:space="preserve">loopBegin</text>
+      <text transform="translate(1642.8300000000002 112.63) rotate(0)" x="0.00 6.02 19.81 32.34 46.08 62.17 84.55" y="0" font-family="Lato" font-size="23.553" fill="#000000" xml:space="preserve">loadDMA</text>
+      <text transform="translate(1846.52 112.63) rotate(0)" x="0.00 6.02 19.81 32.34 46.08 62.17 84.55" y="0" font-family="Lato" font-size="23.553" fill="#000000" xml:space="preserve">loadDMA</text>
+      <text transform="translate(1740.22 435.95) rotate(0)" x="0.00 10.23 19.00 32.79 41.56 54.59 70.68 93.06" y="0" font-family="Lato" font-size="23.553" fill="#000000" xml:space="preserve">storeDMA</text>
+      <text transform="translate(1750.69 489.83) rotate(0)" x="0.00 6.02 19.82 33.62 47.37 60.16 73.91" y="0" font-family="Lato" font-size="23.571" fill="#000000" xml:space="preserve">loopEnd</text>
+      <text transform="translate(1642.8300000000002 220.42000000000002) rotate(0)" x="0.00 18.71 31.24 37.24 46.00 62.10 84.47" y="0" font-family="Lato" font-size="23.553" fill="#000000" xml:space="preserve">waitDMA</text>
+      <text transform="translate(1846.52 220.42000000000002) rotate(0)" x="0.00 18.71 31.24 37.24 46.00 62.10 84.47" y="0" font-family="Lato" font-size="23.553" fill="#000000" xml:space="preserve">waitDMA</text>
+      <text transform="translate(1693.68 382.21000000000004) rotate(0)" x="0.00 11.07 24.86 45.77 59.51 73.25 82.01 95.05 100.86" y="0" font-family="Lato" font-size="23.553" fill="#000000" xml:space="preserve">compute (</text>
+      <text transform="translate(1802.33 382.16) rotate(0)" x="0.00" y="0" font-family="DejaVu Math TeX Gyre" font-size="25.9083" fill="#000000" xml:space="preserve">𝑦</text>
+      <text transform="translate(1817.5800000000002 382.21000000000004) rotate(0)" x="0.00 5.81 16.88 28.81 39.88 45.90 58.93 69.16" y="0" font-family="Lato" font-size="23.553" fill="#000000" xml:space="preserve"> cycles)</text>
+    </g>
+    <g id="panels-labels">
+      <text transform="translate(867.49 558.92) rotate(0)" x="0.00 8.66 21.94" y="0" font-family="Liberation Serif" font-size="29.06" fill="#000000" xml:space="preserve">(a)</text>
+      <text transform="translate(1722.27 558.92) rotate(0)" x="0.00 8.66 22.99" y="0" font-family="Liberation Serif" font-size="29.06" fill="#000000" xml:space="preserve">(b)</text>
+    </g>
+  </g>
+</svg>

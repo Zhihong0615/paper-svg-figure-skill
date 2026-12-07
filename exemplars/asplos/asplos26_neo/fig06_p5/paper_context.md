@@ -1,0 +1,11 @@
+# Paper Context — Figure 6
+- **Paper**: Neo: Real-Time On-Device 3D Gaussian Splatting with Reuse-and-Update Sorting Acceleration
+- **Venue**: asplos 2026
+- **PDF**: `pdf/asplos/asplos26_neo.pdf`
+
+## Caption
+> Figure 6. Temporal similarity of assigned Gaussian per tile.
+
+## Citing Paragraphs in Paper
+- **[p.5]** 3.3 Opportunity to Reduce Computation in Sorting To alleviate the bandwidth bottleneck caused by Gaussian sorting, we investigate the potential of temporally reusing Gaussians previously sorted in prior frames. Per-frame sorting in 3DGS. In the sorting stage, each tile identifies the Gaussians that intersect it, determines their depth order for the subsequent rasterization stage, and stores this order in a Gaussian table. As the camera viewpoint changes, this table becomes outdated, so the system repro- cesses the sorting stage from scratch for every frame. How- ever, per-frame sorting overlooks the temporal similarity between consecutive frames, which arises from the gradual motion of Gaussians during camera movement and results in unnecessary memory bandwidth consumption. Temporal similarity analysis. To quantify this temporal similarity, we first analyze the Gaussian retention between the Gaussian tables of consecutive frames. Figure 6 shows the cumulative distribution function (CDF) of the proportion of shared Gaussians across six real-world scenes. In all scenes, over 90% of tiles retain more than 78% of their Gaussians from the previous frame, highlighting the potential for reusing Gaussians from the previous frame’s table.
+- **[p.5]** In a second experiment, we measure how the ordering of Gaussians within each tile changes between consecutive frames. Figure 7 illustrates the sorting order differences at the 90th, 95th, and 99th percentiles. Results show that 99% of the sorting order remains largely consistent across consecutive frames. Notably, at the 99th percentile, the Gaussian with the greatest shift moves only 31 positions from its original location, a negligible deviation given that each tile contains thousands of Gaussians. Extending from the Gaussian reten- tion observed in Figure 6, this result further substantiates the opportunity to leverage temporal similarity between frames to mitigate redundant updates in the Gaussian table.

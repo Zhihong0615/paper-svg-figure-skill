@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1009" height="465" viewBox="0 0 1009 465" font-family="Nimbus Roman">
+  <title>Llama2-70B inference on four A100 80GB GPUs</title>
+  <rect width="1009" height="465" fill="#FFFFFF" />
+  <g id="grid">
+    <line x1="146.2" y1="247.12" x2="870.75" y2="247.12" stroke="#D8D9D8" stroke-width="2.15" />
+    <line x1="146.2" y1="203.8" x2="870.75" y2="203.8" stroke="#D8D9D8" stroke-width="2.15" />
+    <line x1="146.2" y1="162.06" x2="870.75" y2="162.06" stroke="#D8D9D8" stroke-width="2.15" />
+    <line x1="146.2" y1="118.76" x2="870.75" y2="118.76" stroke="#D8D9D8" stroke-width="2.15" />
+  </g>
+  <g id="memory-requirement">
+    <g id="bars-4K">
+      <rect x="159.09" y="234.2" width="17.349999999999994" height="56.35000000000002" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+      <rect x="204.65" y="212.5" width="17.349999999999994" height="78.05000000000001" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+      <rect x="250.2" y="171.0" width="17.360000000000014" height="119.55000000000001" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+      <rect x="295.73" y="84.25" width="17.539999999999964" height="206.3" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+    </g>
+    <g id="bars-8K">
+      <rect x="341.35" y="234.2" width="17.359999999999957" height="56.35000000000002" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+      <rect x="386.73" y="212.5" width="17.539999999999964" height="78.05000000000001" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+      <rect x="432.47" y="171.0" width="15.199999999999989" height="119.55000000000001" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+      <rect x="475.73" y="84.05" width="17.539999999999964" height="206.5" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+    </g>
+    <g id="bars-16K">
+      <rect x="521.44" y="234.2" width="17.3599999999999" height="56.35000000000002" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+      <rect x="567.0" y="212.5" width="17.350000000000023" height="78.05000000000001" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+      <rect x="612.56" y="171.0" width="17.350000000000023" height="119.55000000000001" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+      <rect x="658.12" y="86.25" width="17.350000000000023" height="204.3" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+    </g>
+    <g id="bars-32K">
+      <rect x="703.68" y="234.2" width="17.600000000000023" height="56.35000000000002" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+      <rect x="747.09" y="212.5" width="17.350000000000023" height="78.05000000000001" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+      <rect x="792.65" y="171.0" width="17.350000000000023" height="119.55000000000001" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+      <rect x="838.2" y="86.25" width="17.3599999999999" height="204.3" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+    </g>
+  </g>
+  <g id="batch-and-context-labels">
+    <text transform="translate(180.5 340.5) rotate(-90)" font-size="30.4" x="0 15">32</text>
+    <text transform="translate(225.5 340.5) rotate(-90)" font-size="30.4" x="0 15">64</text>
+    <text transform="translate(271.0 356.0) rotate(-90)" font-size="30.4" x="0 15.5 30.5">128</text>
+    <text transform="translate(316.5 356.0) rotate(-90)" font-size="30.4" x="0 15.5 30.5">256</text>
+    <text transform="translate(160.5 405) rotate(0)" font-size="30.4" x="0 15 37.5 45.5 65 80.5 95.5 104 117 132.5 141">4K Contexts</text>
+    <text transform="translate(361.5 340.5) rotate(-90)" font-size="30.4" x="0 15">16</text>
+    <text transform="translate(407.0 340.5) rotate(-90)" font-size="30.4" x="0 15">32</text>
+    <text transform="translate(452.5 340.5) rotate(-90)" font-size="30.4" x="0 15">64</text>
+    <text transform="translate(498.0 356.0) rotate(-90)" font-size="30.4" x="0 15.5 30.5">128</text>
+    <text transform="translate(342 405) rotate(0)" font-size="30.4" x="0 15 37.5 45.5 65 80.5 95.5 104.5 117.5 133 141.5">8K Contexts</text>
+    <text transform="translate(543.0 325.5) rotate(-90)" font-size="30.4" x="0">8</text>
+    <text transform="translate(588.5 340.5) rotate(-90)" font-size="30.4" x="0 15">16</text>
+    <text transform="translate(634.0 340.5) rotate(-90)" font-size="30.4" x="0 15">32</text>
+    <text transform="translate(679.0 340.5) rotate(-90)" font-size="30.4" x="0 15">64</text>
+    <text transform="translate(515.5 405) rotate(0)" font-size="30.4" x="0 15.5 30.5 53 61 80.5 96 111 120 133 148.5 157">16K Contexts</text>
+    <text transform="translate(724.5 325.5) rotate(-90)" font-size="30.4" x="0">4</text>
+    <text transform="translate(770.0 325.5) rotate(-90)" font-size="30.4" x="0">8</text>
+    <text transform="translate(815.0 340.5) rotate(-90)" font-size="30.4" x="0 15">16</text>
+    <text transform="translate(860.5 340.5) rotate(-90)" font-size="30.4" x="0 15">32</text>
+    <text transform="translate(697 405) rotate(0)" font-size="30.4" x="0 15 30 52.5 60.5 80 95.5 110.5 119 132 147.5 156">32K Contexts</text>
+  </g>
+  <g id="memory-capacity">
+    <line x1="137.85" y1="205.85" x2="871" y2="205.85" stroke="#000000" stroke-width="3.0" stroke-dasharray="11.6 8.7" />
+    <line x1="401.0" y1="202.6" x2="401.0" y2="174" stroke="#000000" stroke-width="4.35" />
+    <polygon points="392.3,176.4 401.0,159 409.7,176.4" />
+    <text transform="translate(348.5 115) rotate(0)" font-size="30.4" x="0 15 30.5 39 60.5 75.5 91">4x A100</text>
+    <text transform="translate(364.5 150) rotate(0)" font-size="30.4" x="0 15.5 31 52.5">80GB</text>
+    <line x1="585.4" y1="202.6" x2="585.4" y2="174" stroke="#000000" stroke-width="4.35" />
+    <polygon points="576.6999999999999,176.4 585.4,159 594.1,176.4" />
+    <text transform="translate(539 114) rotate(0)" font-size="30.4" x="0 15.5 30.5 45.5 67.5">320GB</text>
+    <text transform="translate(531 149) rotate(0)" font-size="30.4" x="0 28 41 65 80 89">Memory</text>
+  </g>
+  <g id="throughput">
+    <g id="trace-4K">
+      <polyline points="168.4,181.3 214.1,126.8 259.5,92.0 302.7,85.35" fill="none" stroke="#E97031" stroke-width="4.4" stroke-linejoin="round" />
+      <polygon points="161.88,181.15 168.4,174.63 174.92000000000002,181.15 168.4,187.67000000000002" fill="#C04F15" />
+      <polygon points="207.57999999999998,126.9 214.1,120.38000000000001 220.62,126.9 214.1,133.42000000000002" fill="#C04F15" />
+      <polygon points="252.98,92.0 259.5,85.48 266.02,92.0 259.5,98.52" fill="#C04F15" />
+      <polygon points="296.18,85.27 302.7,78.75 309.21999999999997,85.27 302.7,91.78999999999999" fill="#C04F15" />
+    </g>
+    <g id="trace-8K">
+      <polyline points="349,235.2 394.3,209.5 439.5,202.5 485.3,200.4" fill="none" stroke="#E97031" stroke-width="4.4" stroke-linejoin="round" />
+      <polygon points="342.48,235 349,228.48 355.52,235 349,241.52" fill="#C04F15" />
+      <polygon points="387.78000000000003,209.6 394.3,203.07999999999998 400.82,209.6 394.3,216.12" fill="#C04F15" />
+      <polygon points="432.98,202.5 439.5,195.98 446.02,202.5 439.5,209.02" fill="#C04F15" />
+      <polygon points="478.78000000000003,200.3 485.3,193.78 491.82,200.3 485.3,206.82000000000002" fill="#C04F15" />
+    </g>
+    <g id="trace-16K">
+      <polyline points="529,261.75 576.4,250.6 619.6,248.2 665.3,250.5" fill="none" stroke="#E97031" stroke-width="4.4" stroke-linejoin="round" />
+      <polygon points="522.48,259 529,252.48 535.52,259 529,265.52" fill="#C04F15" />
+      <polygon points="569.88,250.55 576.4,244.03 582.92,250.55 576.4,257.07" fill="#C04F15" />
+      <polygon points="613.08,248.52 619.6,242.0 626.12,248.52 619.6,255.04000000000002" fill="#C04F15" />
+      <polygon points="658.78,248.59 665.3,242.07 671.8199999999999,248.59 665.3,255.11" fill="#C04F15" />
+    </g>
+    <g id="trace-32K">
+      <polyline points="711.5,274.35 756.4,270.0 801.9,272.1 847.6,267.9" fill="none" stroke="#E97031" stroke-width="4.4" stroke-linejoin="round" />
+      <polygon points="704.98,274.5 711.5,267.98 718.02,274.5 711.5,281.02" fill="#C04F15" />
+      <polygon points="749.88,270.48 756.4,263.96000000000004 762.92,270.48 756.4,277.0" fill="#C04F15" />
+      <polygon points="795.38,270.15 801.9,263.63 808.42,270.15 801.9,276.66999999999996" fill="#C04F15" />
+      <polygon points="841.08,268.24 847.6,261.72 854.12,268.24 847.6,274.76" fill="#C04F15" />
+    </g>
+  </g>
+  <g id="axes-and-batch-groups">
+    <line x1="146.2" y1="77.45" x2="146.2" y2="290.55" stroke="#000000" stroke-width="2.15" />
+    <line x1="870.75" y1="77.45" x2="870.75" y2="290.55" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="77.45" x2="870.75" y2="77.45" stroke="#000000" stroke-width="2.3" />
+    <line x1="328.35" y1="77.45" x2="328.35" y2="371.85" stroke="#000000" stroke-width="2.15" />
+    <line x1="508.42" y1="77.45" x2="508.42" y2="371.85" stroke="#000000" stroke-width="2.15" />
+    <line x1="690.7" y1="77.45" x2="690.7" y2="371.85" stroke="#000000" stroke-width="2.15" />
+    <line x1="137.45" y1="290.55" x2="154.95" y2="290.55" stroke="#000000" stroke-width="2.15" />
+    <line x1="862.0" y1="290.55" x2="879.5" y2="290.55" stroke="#000000" stroke-width="2.15" />
+    <line x1="137.45" y1="247.12" x2="154.95" y2="247.12" stroke="#000000" stroke-width="2.15" />
+    <line x1="137.45" y1="203.8" x2="154.95" y2="203.8" stroke="#000000" stroke-width="2.15" />
+    <line x1="862.0" y1="203.8" x2="879.5" y2="203.8" stroke="#000000" stroke-width="2.15" />
+    <line x1="137.45" y1="162.06" x2="154.95" y2="162.06" stroke="#000000" stroke-width="2.15" />
+    <line x1="137.45" y1="118.76" x2="154.95" y2="118.76" stroke="#000000" stroke-width="2.15" />
+    <line x1="862.0" y1="118.76" x2="879.5" y2="118.76" stroke="#000000" stroke-width="2.15" />
+    <line x1="137.45" y1="77.45" x2="154.95" y2="77.45" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="290.55" x2="870.75" y2="290.55" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="86.1" x2="152.7" y2="86.1" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="94.9" x2="152.7" y2="94.9" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="103.55" x2="152.7" y2="103.55" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="110.05" x2="152.7" y2="110.05" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="127.45" x2="152.7" y2="127.45" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="136.15" x2="152.7" y2="136.15" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="144.8" x2="152.7" y2="144.8" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="153.5" x2="152.7" y2="153.5" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="170.7" x2="152.7" y2="170.7" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="179.45" x2="152.7" y2="179.45" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="188.1" x2="152.7" y2="188.1" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="196.8" x2="152.7" y2="196.8" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="212.0" x2="152.7" y2="212.0" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="220.7" x2="152.7" y2="220.7" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="229.4" x2="152.7" y2="229.4" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="238.1" x2="152.7" y2="238.1" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="255.8" x2="152.7" y2="255.8" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="264.45" x2="152.7" y2="264.45" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="273.1" x2="152.7" y2="273.1" stroke="#000000" stroke-width="2.15" />
+    <line x1="146.2" y1="281.8" x2="152.7" y2="281.8" stroke="#000000" stroke-width="2.15" />
+    <line x1="862.05" y1="86.1" x2="870.75" y2="86.1" stroke="#000000" stroke-width="2.15" />
+    <line x1="862.05" y1="103.55" x2="870.75" y2="103.55" stroke="#000000" stroke-width="2.15" />
+    <line x1="862.05" y1="136.15" x2="870.75" y2="136.15" stroke="#000000" stroke-width="2.15" />
+    <line x1="862.05" y1="153.5" x2="870.75" y2="153.5" stroke="#000000" stroke-width="2.15" />
+    <line x1="862.05" y1="170.7" x2="870.75" y2="170.7" stroke="#000000" stroke-width="2.15" />
+    <line x1="862.05" y1="188.1" x2="870.75" y2="188.1" stroke="#000000" stroke-width="2.15" />
+    <line x1="862.05" y1="220.7" x2="870.75" y2="220.7" stroke="#000000" stroke-width="2.15" />
+    <line x1="862.05" y1="238.1" x2="870.75" y2="238.1" stroke="#000000" stroke-width="2.15" />
+    <line x1="862.05" y1="255.8" x2="870.75" y2="255.8" stroke="#000000" stroke-width="2.15" />
+    <line x1="862.05" y1="273.1" x2="870.75" y2="273.1" stroke="#000000" stroke-width="2.15" />
+    <text transform="translate(103.5 302) rotate(0)" font-size="32.65" x="0">0</text>
+    <text transform="translate(71.5 259) rotate(0)" font-size="32.65" x="0 15 32.5">200</text>
+    <text transform="translate(71.5 216) rotate(0)" font-size="32.65" x="0 15 32.5">400</text>
+    <text transform="translate(71.5 173) rotate(0)" font-size="32.65" x="0 15 32.5">600</text>
+    <text transform="translate(71.5 130) rotate(0)" font-size="32.65" x="0 15 32.5">800</text>
+    <text transform="translate(55.5 87) rotate(0)" font-size="32.65" x="0 15 32.5 48">1000</text>
+    <text transform="translate(899 302) rotate(0)" font-size="32.65" x="0">0</text>
+    <text transform="translate(899 216) rotate(0)" font-size="32.65" x="0 15 32.5">320</text>
+    <text transform="translate(899 130) rotate(0)" font-size="32.65" x="0 15 32.5">640</text>
+    <text transform="translate(42.5 380.5) rotate(-90)" font-size="32.65" x="0 19.5 35 45.5 63.5 78.5 94 111.5 126.5 142 153 159.5 170.5 190 205.5 221 236 251.5 264.5 273 286.5">Throughput (Tokens/s)</text>
+    <text transform="translate(981 413) rotate(-90)" font-size="32.65" x="0 28.5 44 68 83.5 94 111.5 118 140 153.5 171 186 195 205.5 221 245 260.5 275.5 284 293 302 326 348">Memory Requirement (GB)</text>
+    <text transform="translate(445.5 444) rotate(0)" font-size="32.65" x="0 22 35 44 59 75 83 100.5 109.5 124.5">Batch Size</text>
+  </g>
+  <g id="legend">
+    <rect x="133.2" y="27.45" width="54.05000000000001" height="15.2" fill="#46B0E0" stroke="#000000" stroke-width="1.45" stroke-linejoin="round" />
+    <text transform="translate(194.5 44) rotate(0)" font-size="32.65" x="0 28 43.5 67 82.5 93 110.5 117 138.5 151.5 169 184 193 204 219 243 258 273 282 290.5 299 323 344.5">Memory Requirement (GB)</text>
+    <line x1="577" y1="35" x2="630.6" y2="35" stroke="#E97031" stroke-width="4.35" stroke-linecap="round" />
+    <polygon points="596.48,33 603,26.48 609.52,33 603,39.519999999999996" fill="#C04F15" />
+    <text transform="translate(639.5 43) rotate(0)" font-size="32.65" x="0 19.5 34.5 45.5 63 78 93.5 110.5 126 141 151.5 158.5 169.5 188.5 204 219 234.5 249.5 262.5 271 284">Throughput (Tokens/s)</text>
+  </g>
+</svg>

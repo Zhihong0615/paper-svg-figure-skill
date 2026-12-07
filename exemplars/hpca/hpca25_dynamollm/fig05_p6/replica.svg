@@ -1,0 +1,387 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2110" height="606" viewBox="0 0 2110 606">
+  <rect x="0" y="0" width="2110" height="606" fill="#ffffff" stroke="none" stroke-width="0" />
+  <defs>
+    <clipPath id="visible-region">
+      <rect x="0" y="20" width="2110" height="586" />
+    </clipPath>
+  </defs>
+  <g id="architecture" clip-path="url(#visible-region)" font-family="Liberation Serif">
+    <g id="storage-and-cluster">
+      <path d="M124 -20 H422.9 V69 C422.9 87.4 124 87.4 124 69 Z" fill="#f2cfed" stroke="#042433" stroke-width="1.6" />
+      <rect x="139.8" y="-30" width="124.5" height="93.5" fill="#ffffff" stroke="black" stroke-width="1.6" />
+      <rect x="283.6" y="-30" width="124.2" height="94.4" fill="#ffffff" stroke="black" stroke-width="1.6" />
+      <text x="19" y="48" text-anchor="start" font-size="32.6">Storage</text>
+      <text x="149.5" y="55" text-anchor="start" font-size="32.6">Weights</text>
+      <text x="301.5" y="55" text-anchor="start" font-size="32.6">Profile</text>
+      <text x="488.5" y="36" text-anchor="start" font-size="32.6">Requests</text>
+      <path d="M628 23.9 H671" fill="none" stroke="black" stroke-width="3.25" />
+      <path d="M668.8 16 L685 23.9 L668.8 32 Z" fill="black" stroke="black" stroke-width="0" />
+      <rect x="690" y="-50" width="801.8" height="115.6" fill="#bfbfbf" stroke="black" stroke-width="1.6" />
+      <rect x="720.3" y="-50" width="230.7" height="96.5" fill="#f2f2f2" stroke="black" stroke-width="1.6" />
+      <text x="727.5" y="40" text-anchor="start" font-size="32.6">Profile</text>
+      <rect x="977.6" y="-50" width="227.5" height="96.5" fill="#f2f2f2" stroke="black" stroke-width="1.6" />
+      <text x="1024.3" y="40" text-anchor="start" font-size="32.6">Prediction</text>
+      <rect x="1231.6" y="-50" width="227.5" height="96.5" fill="#f2f2f2" stroke="black" stroke-width="1.6" />
+      <text x="1278.5" y="40" text-anchor="start" font-size="32.6">Prediction</text>
+      <path d="M896.9 13 V26.2 H942" fill="none" stroke="black" stroke-width="4.5" />
+    </g>
+    <g id="hierarchy-connections">
+      <path d="M454 147 V95.2 H1837.4 V340" fill="none" stroke="black" stroke-width="3.25" />
+      <path d="M1090.9 65.8 V146" fill="none" stroke="black" stroke-width="3.25" />
+      <path d="M455.6 264 V358.5" fill="none" stroke="black" stroke-width="3.25" />
+      <path d="M1090.9 262.4 V298.5" fill="none" stroke="black" stroke-width="3.25" />
+      <path d="M874 360 V298.5 H1293.4 L1294.5 360" fill="none" stroke="black" stroke-width="3.25" />
+    </g>
+    <g id="pool-manager-ss">
+      <text x="254.5" y="136" text-anchor="start" font-size="32.6">Pool Manager</text>
+      <rect x="320.9" y="147.1" width="269.4" height="116.9" fill="#f6c6ad" stroke="black" stroke-width="1.6" />
+      <rect x="336.4" y="164.7" width="241.5" height="82.4" fill="#fbe3d6" stroke="black" stroke-width="1.15" />
+      <text x="344" y="199" text-anchor="start" font-size="32.6">Perf-Energy</text>
+      <text x="344" y="239" text-anchor="start" font-size="32.6">Profile</text>
+      <g transform="translate(515.7 180)">
+        <path d="M0 5 V48 H43" fill="none" stroke="black" stroke-width="4.4" />
+        <path d="M-6.8 7 L0 0 L6.8 7 Z M41 41 L48 48 L41 55 Z" fill="black" stroke="black" stroke-width="0" />
+        <path d="M7 11 Q17 36 38 41 M38 12 Q30 35 7 41" fill="none" stroke="black" stroke-width="4.2" />
+      </g>
+    </g>
+    <g id="pool-manager-mm">
+      <text x="889" y="134" text-anchor="start" font-size="32.6">Pool Manager</text>
+      <rect x="956" y="145.7" width="269.4" height="116.7" fill="#f6c6ad" stroke="black" stroke-width="1.6" />
+      <rect x="971.5" y="165" width="241.5" height="82.4" fill="#fbe3d6" stroke="black" stroke-width="1.15" />
+      <text x="979.6" y="197.8" text-anchor="start" font-size="32.6">Perf-Energy</text>
+      <text x="979.6" y="237.8" text-anchor="start" font-size="32.6">Profile</text>
+      <g transform="translate(1151.3 178.8)">
+        <path d="M0 5 V48 H43" fill="none" stroke="black" stroke-width="4.4" />
+        <path d="M-6.8 7 L0 0 L6.8 7 Z M41 41 L48 48 L41 55 Z" fill="black" stroke="black" stroke-width="0" />
+        <path d="M7 11 Q17 36 38 41 M38 12 Q30 35 7 41" fill="none" stroke="black" stroke-width="4.2" />
+      </g>
+    </g>
+    <g id="pool-manager-ll">
+      <text x="1636.5" y="137" text-anchor="start" font-size="32.6">Pool Manager</text>
+      <rect x="1702.7" y="147.5" width="269.6" height="116.9" fill="#f6c6ad" stroke="black" stroke-width="1.6" />
+      <rect x="1716.7" y="165" width="241.5" height="82.4" fill="#fbe3d6" stroke="black" stroke-width="1.15" />
+      <text x="1726.1" y="199" text-anchor="start" font-size="32.6">Perf-Energy</text>
+      <text x="1726.1" y="239" text-anchor="start" font-size="32.6">Profile</text>
+      <g transform="translate(1897.8 180)">
+        <path d="M0 5 V48 H43" fill="none" stroke="black" stroke-width="4.4" />
+        <path d="M-6.8 7 L0 0 L6.8 7 Z M41 41 L48 48 L41 55 Z" fill="black" stroke="black" stroke-width="0" />
+        <path d="M7 11 Q17 36 38 41 M38 12 Q30 35 7 41" fill="none" stroke="black" stroke-width="4.2" />
+      </g>
+    </g>
+    <g id="pool-SS">
+      <path d="M231.3 315 h322.4 v172.7 h-322.4 Z" fill="none" stroke="#042433" stroke-width="3.25" stroke-dasharray="13.02 9.77" />
+      <text x="230.9" y="530" text-anchor="start" font-size="32.6">Instance Pool (SS)</text>
+    </g>
+    <g id="pool-MM">
+      <path d="M667.4 315 h711.2 v172.7 h-711.2 Z" fill="none" stroke="#042433" stroke-width="3.25" stroke-dasharray="13.02 9.77" />
+      <text x="661.4" y="530" text-anchor="start" font-size="32.6">Instance Pool (MM)</text>
+    </g>
+    <g id="pool-LL">
+      <path d="M1475.6 294.6 h612.5 v193.1 h-612.5 Z" fill="none" stroke="#042433" stroke-width="3.25" stroke-dasharray="13.02 9.77" />
+      <text x="1844" y="530" text-anchor="start" font-size="32.6">Instance Pool (LL)</text>
+    </g>
+    <g id="instance-manager-ss">
+      <rect x="384.4" y="358.5" width="142.5" height="80.3" fill="#b4e5a1" stroke="black" stroke-width="1.6" />
+      <text x="455.5" y="392" text-anchor="middle" font-size="32.6">Instance</text>
+      <text x="455.5" y="432.0" text-anchor="middle" font-size="32.6">Manager</text>
+    </g>
+    <g id="instance-manager-mm-first">
+      <rect x="808" y="360" width="132" height="80.5" fill="#b4e5a1" stroke="black" stroke-width="1.6" />
+      <text x="874" y="394" text-anchor="middle" font-size="32.6">Instance</text>
+      <text x="874" y="433.5" text-anchor="middle" font-size="32.6">Manager</text>
+    </g>
+    <g id="instance-manager-mm-last">
+      <rect x="1217.4" y="360" width="144" height="80.5" fill="#b4e5a1" stroke="black" stroke-width="1.6" />
+      <text x="1289.4" y="394" text-anchor="middle" font-size="32.6">Instance</text>
+      <text x="1289.4" y="433.5" text-anchor="middle" font-size="32.6">Manager</text>
+    </g>
+    <g id="gpu-stack-1">
+      <g transform="translate(282.7 372.1)" stroke-linejoin="round">
+        <rect x="-2.3" y="-2.3" width="74" height="44.6" fill="#ffffff" stroke="none" stroke-width="0" />
+        <rect x="-5.5" y="8" width="6" height="18" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="9.6" y="39" width="15.8" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="41.3" y="39" width="22" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <path d="M17.4 39 V45 M48 39 V45 M55.5 39 V45" fill="none" stroke="black" stroke-width="1.45" />
+        <rect x="0" y="0" width="68.8" height="39.8" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="8" y="9.7" width="28.5" height="19" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <text x="22.3" y="24.1" font-size="12.2" font-family="Liberation Sans" text-anchor="middle" font-weight="bold" transform="translate(4.46 0) scale(.8 1)">GPU</text>
+        <g transform="translate(54.3 18.6) scale(.96 1)">
+          <circle r="9.5" fill="none" stroke="black" stroke-width="1.7" />
+          <circle r="3.2" fill="none" stroke="black" stroke-width="1.7" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(0)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(60)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(120)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(180)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(240)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(300)" />
+        </g>
+      </g>
+      <g transform="translate(261.5 387.8)" stroke-linejoin="round">
+        <rect x="-2.3" y="-2.3" width="74" height="44.6" fill="#ffffff" stroke="none" stroke-width="0" />
+        <rect x="-5.5" y="8" width="6" height="18" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="9.6" y="39" width="15.8" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="41.3" y="39" width="22" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <path d="M17.4 39 V45 M48 39 V45 M55.5 39 V45" fill="none" stroke="black" stroke-width="1.45" />
+        <rect x="0" y="0" width="68.8" height="39.8" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="8" y="9.7" width="28.5" height="19" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <text x="22.3" y="24.1" font-size="12.2" font-family="Liberation Sans" text-anchor="middle" font-weight="bold" transform="translate(4.46 0) scale(.8 1)">GPU</text>
+        <g transform="translate(54.3 18.6) scale(.96 1)">
+          <circle r="9.5" fill="none" stroke="black" stroke-width="1.7" />
+          <circle r="3.2" fill="none" stroke="black" stroke-width="1.7" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(0)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(60)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(120)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(180)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(240)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(300)" />
+        </g>
+      </g>
+    </g>
+    <g id="gpu-stack-2">
+      <g transform="translate(708.8 372.7)" stroke-linejoin="round">
+        <rect x="-2.3" y="-2.3" width="74" height="44.6" fill="#ffffff" stroke="none" stroke-width="0" />
+        <rect x="-5.5" y="8" width="6" height="18" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="9.6" y="39" width="15.8" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="41.3" y="39" width="22" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <path d="M17.4 39 V45 M48 39 V45 M55.5 39 V45" fill="none" stroke="black" stroke-width="1.45" />
+        <rect x="0" y="0" width="68.8" height="39.8" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="8" y="9.7" width="28.5" height="19" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <text x="22.3" y="24.1" font-size="12.2" font-family="Liberation Sans" text-anchor="middle" font-weight="bold" transform="translate(4.46 0) scale(.8 1)">GPU</text>
+        <g transform="translate(54.3 18.6) scale(.96 1)">
+          <circle r="9.5" fill="none" stroke="black" stroke-width="1.7" />
+          <circle r="3.2" fill="none" stroke="black" stroke-width="1.7" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(0)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(60)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(120)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(180)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(240)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(300)" />
+        </g>
+      </g>
+      <g transform="translate(688.7 389.9)" stroke-linejoin="round">
+        <rect x="-2.3" y="-2.3" width="74" height="44.6" fill="#ffffff" stroke="none" stroke-width="0" />
+        <rect x="-5.5" y="8" width="6" height="18" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="9.6" y="39" width="15.8" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="41.3" y="39" width="22" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <path d="M17.4 39 V45 M48 39 V45 M55.5 39 V45" fill="none" stroke="black" stroke-width="1.45" />
+        <rect x="0" y="0" width="68.8" height="39.8" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="8" y="9.7" width="28.5" height="19" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <text x="22.3" y="24.1" font-size="12.2" font-family="Liberation Sans" text-anchor="middle" font-weight="bold" transform="translate(4.46 0) scale(.8 1)">GPU</text>
+        <g transform="translate(54.3 18.6) scale(.96 1)">
+          <circle r="9.5" fill="none" stroke="black" stroke-width="1.7" />
+          <circle r="3.2" fill="none" stroke="black" stroke-width="1.7" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(0)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(60)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(120)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(180)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(240)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(300)" />
+        </g>
+      </g>
+    </g>
+    <g id="gpu-stack-3">
+      <g transform="translate(1130.8 355.9)" stroke-linejoin="round">
+        <rect x="-2.3" y="-2.3" width="74" height="44.6" fill="#ffffff" stroke="none" stroke-width="0" />
+        <rect x="-5.5" y="8" width="6" height="18" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="9.6" y="39" width="15.8" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="41.3" y="39" width="22" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <path d="M17.4 39 V45 M48 39 V45 M55.5 39 V45" fill="none" stroke="black" stroke-width="1.45" />
+        <rect x="0" y="0" width="68.8" height="39.8" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="8" y="9.7" width="28.5" height="19" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <text x="22.3" y="24.1" font-size="12.2" font-family="Liberation Sans" text-anchor="middle" font-weight="bold" transform="translate(4.46 0) scale(.8 1)">GPU</text>
+        <g transform="translate(54.3 18.6) scale(.96 1)">
+          <circle r="9.5" fill="none" stroke="black" stroke-width="1.7" />
+          <circle r="3.2" fill="none" stroke="black" stroke-width="1.7" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(0)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(60)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(120)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(180)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(240)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(300)" />
+        </g>
+      </g>
+      <g transform="translate(1109.9 371.7)" stroke-linejoin="round">
+        <rect x="-2.3" y="-2.3" width="74" height="44.6" fill="#ffffff" stroke="none" stroke-width="0" />
+        <rect x="-5.5" y="8" width="6" height="18" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="9.6" y="39" width="15.8" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="41.3" y="39" width="22" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <path d="M17.4 39 V45 M48 39 V45 M55.5 39 V45" fill="none" stroke="black" stroke-width="1.45" />
+        <rect x="0" y="0" width="68.8" height="39.8" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="8" y="9.7" width="28.5" height="19" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <text x="22.3" y="24.1" font-size="12.2" font-family="Liberation Sans" text-anchor="middle" font-weight="bold" transform="translate(4.46 0) scale(.8 1)">GPU</text>
+        <g transform="translate(54.3 18.6) scale(.96 1)">
+          <circle r="9.5" fill="none" stroke="black" stroke-width="1.7" />
+          <circle r="3.2" fill="none" stroke="black" stroke-width="1.7" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(0)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(60)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(120)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(180)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(240)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(300)" />
+        </g>
+      </g>
+      <g transform="translate(1088.9 388.8)" stroke-linejoin="round">
+        <rect x="-2.3" y="-2.3" width="74" height="44.6" fill="#ffffff" stroke="none" stroke-width="0" />
+        <rect x="-5.5" y="8" width="6" height="18" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="9.6" y="39" width="15.8" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="41.3" y="39" width="22" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <path d="M17.4 39 V45 M48 39 V45 M55.5 39 V45" fill="none" stroke="black" stroke-width="1.45" />
+        <rect x="0" y="0" width="68.8" height="39.8" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="8" y="9.7" width="28.5" height="19" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <text x="22.3" y="24.1" font-size="12.2" font-family="Liberation Sans" text-anchor="middle" font-weight="bold" transform="translate(4.46 0) scale(.8 1)">GPU</text>
+        <g transform="translate(54.3 18.6) scale(.96 1)">
+          <circle r="9.5" fill="none" stroke="black" stroke-width="1.7" />
+          <circle r="3.2" fill="none" stroke="black" stroke-width="1.7" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(0)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(60)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(120)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(180)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(240)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(300)" />
+        </g>
+      </g>
+      <g transform="translate(1067.9 404.9)" stroke-linejoin="round">
+        <rect x="-2.3" y="-2.3" width="74" height="44.6" fill="#ffffff" stroke="none" stroke-width="0" />
+        <rect x="-5.5" y="8" width="6" height="18" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="9.6" y="39" width="15.8" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="41.3" y="39" width="22" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <path d="M17.4 39 V45 M48 39 V45 M55.5 39 V45" fill="none" stroke="black" stroke-width="1.45" />
+        <rect x="0" y="0" width="68.8" height="39.8" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="8" y="9.7" width="28.5" height="19" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <text x="22.3" y="24.1" font-size="12.2" font-family="Liberation Sans" text-anchor="middle" font-weight="bold" transform="translate(4.46 0) scale(.8 1)">GPU</text>
+        <g transform="translate(54.3 18.6) scale(.96 1)">
+          <circle r="9.5" fill="none" stroke="black" stroke-width="1.7" />
+          <circle r="3.2" fill="none" stroke="black" stroke-width="1.7" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(0)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(60)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(120)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(180)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(240)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(300)" />
+        </g>
+      </g>
+    </g>
+    <g id="gpu-stack-4">
+      <g transform="translate(1561.9 332.9)" stroke-linejoin="round">
+        <rect x="-2.3" y="-2.3" width="74" height="44.6" fill="#ffffff" stroke="none" stroke-width="0" />
+        <rect x="-5.5" y="8" width="6" height="18" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="9.6" y="39" width="15.8" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="41.3" y="39" width="22" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <path d="M17.4 39 V45 M48 39 V45 M55.5 39 V45" fill="none" stroke="black" stroke-width="1.45" />
+        <rect x="0" y="0" width="68.8" height="39.8" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="8" y="9.7" width="28.5" height="19" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <text x="22.3" y="24.1" font-size="12.2" font-family="Liberation Sans" text-anchor="middle" font-weight="bold" transform="translate(4.46 0) scale(.8 1)">GPU</text>
+        <g transform="translate(54.3 18.6) scale(.96 1)">
+          <circle r="9.5" fill="none" stroke="black" stroke-width="1.7" />
+          <circle r="3.2" fill="none" stroke="black" stroke-width="1.7" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(0)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(60)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(120)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(180)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(240)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(300)" />
+        </g>
+      </g>
+      <g transform="translate(1540 348.9)" stroke-linejoin="round">
+        <rect x="-2.3" y="-2.3" width="74" height="44.6" fill="#ffffff" stroke="none" stroke-width="0" />
+        <rect x="-5.5" y="8" width="6" height="18" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="9.6" y="39" width="15.8" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="41.3" y="39" width="22" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <path d="M17.4 39 V45 M48 39 V45 M55.5 39 V45" fill="none" stroke="black" stroke-width="1.45" />
+        <rect x="0" y="0" width="68.8" height="39.8" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="8" y="9.7" width="28.5" height="19" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <text x="22.3" y="24.1" font-size="12.2" font-family="Liberation Sans" text-anchor="middle" font-weight="bold" transform="translate(4.46 0) scale(.8 1)">GPU</text>
+        <g transform="translate(54.3 18.6) scale(.96 1)">
+          <circle r="9.5" fill="none" stroke="black" stroke-width="1.7" />
+          <circle r="3.2" fill="none" stroke="black" stroke-width="1.7" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(0)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(60)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(120)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(180)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(240)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(300)" />
+        </g>
+      </g>
+      <g transform="translate(1520 366.9)" stroke-linejoin="round">
+        <rect x="-2.3" y="-2.3" width="74" height="44.6" fill="#ffffff" stroke="none" stroke-width="0" />
+        <rect x="-5.5" y="8" width="6" height="18" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="9.6" y="39" width="15.8" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="41.3" y="39" width="22" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <path d="M17.4 39 V45 M48 39 V45 M55.5 39 V45" fill="none" stroke="black" stroke-width="1.45" />
+        <rect x="0" y="0" width="68.8" height="39.8" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="8" y="9.7" width="28.5" height="19" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <text x="22.3" y="24.1" font-size="12.2" font-family="Liberation Sans" text-anchor="middle" font-weight="bold" transform="translate(4.46 0) scale(.8 1)">GPU</text>
+        <g transform="translate(54.3 18.6) scale(.96 1)">
+          <circle r="9.5" fill="none" stroke="black" stroke-width="1.7" />
+          <circle r="3.2" fill="none" stroke="black" stroke-width="1.7" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(0)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(60)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(120)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(180)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(240)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(300)" />
+        </g>
+      </g>
+      <g transform="translate(1497.9 382.9)" stroke-linejoin="round">
+        <rect x="-2.3" y="-2.3" width="74" height="44.6" fill="#ffffff" stroke="none" stroke-width="0" />
+        <rect x="-5.5" y="8" width="6" height="18" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="9.6" y="39" width="15.8" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="41.3" y="39" width="22" height="5.9" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <path d="M17.4 39 V45 M48 39 V45 M55.5 39 V45" fill="none" stroke="black" stroke-width="1.45" />
+        <rect x="0" y="0" width="68.8" height="39.8" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <rect x="8" y="9.7" width="28.5" height="19" fill="#ffffff" stroke="black" stroke-width="1.6" />
+        <text x="22.3" y="24.1" font-size="12.2" font-family="Liberation Sans" text-anchor="middle" font-weight="bold" transform="translate(4.46 0) scale(.8 1)">GPU</text>
+        <g transform="translate(54.3 18.6) scale(.96 1)">
+          <circle r="9.5" fill="none" stroke="black" stroke-width="1.7" />
+          <circle r="3.2" fill="none" stroke="black" stroke-width="1.7" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(0)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(60)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(120)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(180)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(240)" />
+          <path d="M0 -3.2 Q2 -6.6 -1.6 -9.3" fill="none" stroke="black" stroke-width="1.65" transform="rotate(300)" />
+        </g>
+      </g>
+    </g>
+    <g id="instance-manager-ll">
+      <rect x="1649.9" y="340" width="375" height="116.7" fill="#b4e5a1" stroke="black" stroke-width="1.6" />
+      <text x="1846.5" y="330" text-anchor="start" font-size="32.6">Instance Manager</text>
+      <rect x="1661.3" y="358.9" width="227.3" height="80.4" fill="#d9f2d0" stroke="black" stroke-width="1.15" />
+      <text x="1666.5" y="392" text-anchor="start" font-size="32.6">Perf-Energy</text>
+      <text x="1666.5" y="432" text-anchor="start" font-size="32.6">Profile</text>
+      <g transform="translate(1835.6 373)">
+        <path d="M0 5 V48 H43" fill="none" stroke="black" stroke-width="4.4" />
+        <path d="M-6.8 7 L0 0 L6.8 7 Z M41 41 L48 48 L41 55 Z" fill="black" stroke="black" stroke-width="0" />
+        <path d="M7 11 Q17 36 38 41 M38 12 Q30 35 7 41" fill="none" stroke="black" stroke-width="4.2" />
+      </g>
+      <path d="M1913.4 390.6 H2009.8 V421 H1913.4 M1945.3 390.6 V421 M1967 390.6 V421 M1988.7 390.6 V421" fill="none" stroke="black" stroke-width="2.1" />
+    </g>
+    <g id="configuration-decisions">
+      <path d="M336.4 205.6 H114.5 V466.7 H293.5 V448" fill="none" stroke="black" stroke-width="3.25" stroke-dasharray="13.02 9.77" />
+      <path d="M1427.1 50.2 V401.5 H1391" fill="none" stroke="black" stroke-width="3.25" stroke-dasharray="13.02 9.77" />
+      <path d="M1747.2 442.4 V545 H1530 V444" fill="none" stroke="black" stroke-width="3.25" stroke-dasharray="13.02 9.77" />
+      <path d="M285.5 450.7 L293.5 434.4 L301.6 450.7 Z" fill="black" stroke="black" stroke-width="0" />
+      <path d="M1395 393.4 L1378.8 401.5 L1395 409.6 Z" fill="black" stroke="black" stroke-width="0" />
+      <path d="M1522 445.5 L1530 429.2 L1538 445.5 Z" fill="black" stroke="black" stroke-width="0" />
+      <rect x="18" y="312" width="193" height="86.6" fill="#ffffff" stroke="none" stroke-width="0" />
+      <rect x="1336" y="106.6" width="201" height="86.6" fill="#ffffff" stroke="none" stroke-width="0" />
+      <rect x="1554" y="500" width="176" height="86.6" fill="#ffffff" stroke="none" stroke-width="0" />
+      <text x="19.4" y="349" text-anchor="start" font-size="32.6">Select Model</text>
+      <text x="19.9" y="388" text-anchor="start" font-size="32.6">Parallelization</text>
+      <text x="1338.4" y="143" text-anchor="start" font-size="32.6">Select Instance</text>
+      <text x="1338.4" y="183" text-anchor="start" font-size="32.6">Count</text>
+      <text x="1562.7" y="538" text-anchor="start" font-size="32.6">Select GPU</text>
+      <text x="1562.2" y="578" text-anchor="start" font-size="32.6">Frequency</text>
+      <circle cx="722.7" cy="223.2" r="2.35" />
+      <circle cx="737.1" cy="223.2" r="2.35" />
+      <circle cx="751.5" cy="223.2" r="2.35" />
+      <circle cx="1525.6" cy="224.3" r="2.35" />
+      <circle cx="1540.0" cy="224.3" r="2.35" />
+      <circle cx="1554.3999999999999" cy="224.3" r="2.35" />
+      <circle cx="985.6" cy="408.2" r="2.35" />
+      <circle cx="1000.0" cy="408.2" r="2.35" />
+      <circle cx="1014.4" cy="408.2" r="2.35" />
+    </g>
+  </g>
+</svg>

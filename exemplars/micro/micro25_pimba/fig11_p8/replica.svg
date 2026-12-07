@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1019" height="309" viewBox="0 0 1019 309">
+  <title>Pimba command scheduling</title>
+  <rect width="1019" height="309" fill="#FFFFFF" />
+  <g id="legend">
+    <rect x="111.43" y="21.93" width="822.83" height="36.36" fill="#FFFFFF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+    <g id="key-act4">
+      <polygon points="125.090,29.460 146.640,29.460 150.290,40.300 146.640,51.140 125.090,51.140 121.440,40.300" fill="#68A268" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+      <text x="156.65" y="49.9" font-family="DejaVu Sans" font-size="23.7" textLength="57.2" lengthAdjust="spacingAndGlyphs">ACT4</text>
+    </g>
+    <g id="key-reg_write">
+      <polygon points="232.030,29.460 253.580,29.460 257.230,40.300 253.580,51.140 232.030,51.140 228.380,40.300" fill="#CFEBCF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+      <text x="265.7" y="49.9" font-family="DejaVu Sans" font-size="23.7" textLength="132.7" lengthAdjust="spacingAndGlyphs">REG_WRITE</text>
+    </g>
+    <g id="key-comp">
+      <polygon points="418.270,29.460 439.820,29.460 443.470,40.300 439.820,51.140 418.270,51.140 414.620,40.300" fill="#9FADD2" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+      <text x="452.6" y="49.9" font-family="DejaVu Sans" font-size="23.7" textLength="64.1" lengthAdjust="spacingAndGlyphs">COMP</text>
+    </g>
+    <g id="key-precharges">
+      <polygon points="535.700,29.460 557.250,29.460 560.900,40.300 557.250,51.140 535.700,51.140 532.050,40.300" fill="#BB9674" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+      <text x="569.3" y="49.9" font-family="DejaVu Sans" font-size="23.7" textLength="145.2" lengthAdjust="spacingAndGlyphs">PRECHARGES</text>
+    </g>
+    <g id="key-result_read">
+      <polygon points="734.650,29.460 756.200,29.460 759.850,40.300 756.200,51.140 734.650,51.140 731.000,40.300" fill="#ECDED0" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+      <text x="770.7" y="49.9" font-family="DejaVu Sans" font-size="23.7" textLength="155.2" lengthAdjust="spacingAndGlyphs">RESULT_READ</text>
+    </g>
+  </g>
+  <g id="timing-constraints">
+    <line x1="179.32" y1="101.2" x2="368.19" y2="101.2" stroke="#000000" stroke-width="2.26" stroke-linecap="round" />
+    <polygon points="379.890,101.200 367.690,96.500 367.690,105.900" fill="#000000" />
+    <polygon points="167.120,101.200 179.320,96.500 179.320,105.900" fill="#000000" />
+    <text x="251.6" y="85.3" font-family="DejaVu Sans" font-size="23.7" textLength="9.1" lengthAdjust="spacingAndGlyphs">t</text>
+    <text x="259.8" y="92.05" font-family="DejaVu Sans" font-size="16.2" textLength="33" lengthAdjust="spacingAndGlyphs">FAW</text>
+    <line x1="435.9" y1="101.2" x2="495.05" y2="101.2" stroke="#000000" stroke-width="2.26" stroke-linecap="round" />
+    <polygon points="506.750,101.200 494.550,96.500 494.550,105.900" fill="#000000" />
+    <polygon points="423.700,101.200 435.900,96.500 435.900,105.900" fill="#000000" />
+    <text x="438.4" y="85.3" font-family="DejaVu Sans" font-size="23.7" textLength="9.1" lengthAdjust="spacingAndGlyphs">t</text>
+    <text x="446.59999999999997" y="92.05" font-family="DejaVu Sans" font-size="16.2" textLength="49" lengthAdjust="spacingAndGlyphs">CCD_L</text>
+    <line x1="605.0" y1="101.2" x2="664.0999999999999" y2="101.2" stroke="#000000" stroke-width="2.26" stroke-linecap="round" />
+    <polygon points="675.800,101.200 663.600,96.500 663.600,105.900" fill="#000000" />
+    <polygon points="592.800,101.200 605.000,96.500 605.000,105.900" fill="#000000" />
+    <text x="608.5" y="85.3" font-family="DejaVu Sans" font-size="23.7" textLength="9.1" lengthAdjust="spacingAndGlyphs">t</text>
+    <text x="616.7" y="92.05" font-family="DejaVu Sans" font-size="16.2" textLength="49" lengthAdjust="spacingAndGlyphs">CCD_L</text>
+    <line x1="816.6" y1="101.2" x2="875.75" y2="101.2" stroke="#000000" stroke-width="2.26" stroke-linecap="round" />
+    <polygon points="887.450,101.200 875.250,96.500 875.250,105.900" fill="#000000" />
+    <polygon points="804.400,101.200 816.600,96.500 816.600,105.900" fill="#000000" />
+    <text x="819.7" y="85.3" font-family="DejaVu Sans" font-size="23.7" textLength="9.1" lengthAdjust="spacingAndGlyphs">t</text>
+    <text x="827.9000000000001" y="92.05" font-family="DejaVu Sans" font-size="16.2" textLength="49" lengthAdjust="spacingAndGlyphs">CCD_L</text>
+  </g>
+  <g id="command-address-bus">
+    <text x="29.65" y="140.9" font-family="DejaVu Sans" font-size="23.7" textLength="85.95" lengthAdjust="spacingAndGlyphs">C/A Bus</text>
+    <polygon points="129.740,113.320 160.870,113.320 166.450,131.445 160.870,149.570 129.740,149.570 124.160,131.445" fill="#68A268" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="172.030,113.320 203.160,113.320 208.740,131.445 203.160,149.570 172.030,149.570 166.450,131.445" fill="#CFEBCF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="214.320,113.320 245.450,113.320 251.030,131.445 245.450,149.570 214.320,149.570 208.740,131.445" fill="#FFFFFF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12.077" />
+    <polygon points="256.610,113.320 287.740,113.320 293.320,131.445 287.740,149.570 256.610,149.570 251.030,131.445" fill="#CFEBCF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="298.900,113.320 330.030,113.320 335.610,131.445 330.030,149.570 298.900,149.570 293.320,131.445" fill="#FFFFFF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12.077" />
+    <polygon points="344.170,113.320 375.300,113.320 380.880,131.445 375.300,149.570 344.170,149.570 338.590,131.445" fill="#68A268" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="386.460,113.320 417.590,113.320 423.170,131.445 417.590,149.570 386.460,149.570 380.880,131.445" fill="#CFEBCF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="428.750,113.320 459.880,113.320 465.460,131.445 459.880,149.570 428.750,149.570 423.170,131.445" fill="#FFFFFF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12.077" />
+    <polygon points="471.040,113.320 502.170,113.320 507.750,131.445 502.170,149.570 471.040,149.570 465.460,131.445" fill="#CFEBCF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="513.330,113.320 544.460,113.320 550.040,131.445 544.460,149.570 513.330,149.570 507.750,131.445" fill="#FFFFFF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12.077" />
+    <polygon points="555.620,113.320 586.750,113.320 592.330,131.445 586.750,149.570 555.620,149.570 550.040,131.445" fill="#9FADD2" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="597.910,113.320 629.040,113.320 634.620,131.445 629.040,149.570 597.910,149.570 592.330,131.445" fill="#FFFFFF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12.077" />
+    <polygon points="640.200,113.320 671.330,113.320 676.910,131.445 671.330,149.570 640.200,149.570 634.620,131.445" fill="#9FADD2" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="682.490,113.320 713.620,113.320 719.200,131.445 713.620,149.570 682.490,149.570 676.910,131.445" fill="#FFFFFF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12.077" />
+    <polygon points="724.780,113.320 755.910,113.320 761.490,131.445 755.910,149.570 724.780,149.570 719.200,131.445" fill="#BB9674" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="767.070,113.320 798.200,113.320 803.780,131.445 798.200,149.570 767.070,149.570 761.490,131.445" fill="#ECDED0" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="809.360,113.320 840.490,113.320 846.070,131.445 840.490,149.570 809.360,149.570 803.780,131.445" fill="#FFFFFF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12.077" />
+    <polygon points="851.650,113.320 882.780,113.320 888.360,131.445 882.780,149.570 851.650,149.570 846.070,131.445" fill="#ECDED0" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="893.940,113.320 925.070,113.320 930.650,131.445 925.070,149.570 893.940,149.570 888.360,131.445" fill="#FFFFFF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12.077" />
+  </g>
+  <g id="data">
+    <text x="18.2" y="194.85" font-family="DejaVu Sans" font-size="23.7" textLength="96.4" lengthAdjust="spacingAndGlyphs">Data Bus</text>
+    <rect x="124.16" y="166.84" width="806.49" height="36.25" fill="#FFFFFF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12.077" />
+    <rect x="166.45" y="166.84" width="169.16000000000003" height="36.25" fill="#CFEBCF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="380.88" y="166.84" width="169.15999999999997" height="36.25" fill="#CFEBCF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="761.49" y="166.84" width="169.15999999999997" height="36.25" fill="#ECDED0" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="pim">
+    <text x="74.2" y="247.9" font-family="DejaVu Sans" font-size="23.7" textLength="40.2" lengthAdjust="spacingAndGlyphs">PIM</text>
+    <rect x="124.16" y="220.32" width="806.49" height="36.25" fill="#FFFFFF" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12.077" />
+    <rect x="550.04" y="220.32" width="169.15999999999997" height="36.25" fill="#9FADD2" stroke="#000000" stroke-width="3.02" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="time-axis">
+    <line x1="126" y1="277.76" x2="918.1999999999999" y2="277.76" stroke="#000000" stroke-width="2.26" stroke-linecap="round" />
+    <polygon points="929.900,277.760 917.700,273.060 917.700,282.460" fill="#000000" />
+    <text x="946.3" y="287.9" font-family="DejaVu Sans" font-size="23.7" textLength="53.7" lengthAdjust="spacingAndGlyphs">Time</text>
+  </g>
+</svg>

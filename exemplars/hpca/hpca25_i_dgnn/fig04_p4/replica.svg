@@ -1,0 +1,1134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="761" viewBox="0 0 1050 761">
+  <title>Recomputing and incremental DGNN execution</title>
+  <defs>
+    <clipPath id="reference-crop">
+      <rect x="0" y="20" width="1050" height="741" fill="#ffffff" stroke="none" stroke-width="1.71" />
+    </clipPath>
+    <linearGradient id="grad-input-pink">
+      <stop offset="0%" stop-color="#bf7992" />
+      <stop offset="52%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="grad-input-gray">
+      <stop offset="0%" stop-color="#7f7f7f" />
+      <stop offset="52%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="grad-input-blue">
+      <stop offset="0%" stop-color="#778bbe" />
+      <stop offset="52%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="grad-input-orange">
+      <stop offset="0%" stop-color="#ec7d31" />
+      <stop offset="52%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="grad-input-yellow">
+      <stop offset="0%" stop-color="#ffbf00" />
+      <stop offset="52%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="grad-first-pink">
+      <stop offset="33%" stop-color="#bf7992" />
+      <stop offset="60%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="grad-first-gray">
+      <stop offset="33%" stop-color="#7f7f7f" />
+      <stop offset="60%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="grad-first-blue">
+      <stop offset="33%" stop-color="#778bbe" />
+      <stop offset="60%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="grad-first-orange">
+      <stop offset="33%" stop-color="#ec7d31" />
+      <stop offset="60%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="grad-first-yellow">
+      <stop offset="33%" stop-color="#ffbf00" />
+      <stop offset="60%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="grad-second-pink">
+      <stop offset="42%" stop-color="#bf7992" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="grad-second-gray">
+      <stop offset="42%" stop-color="#7f7f7f" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="grad-second-blue">
+      <stop offset="42%" stop-color="#778bbe" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="grad-second-orange">
+      <stop offset="42%" stop-color="#ec7d31" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="grad-second-yellow">
+      <stop offset="42%" stop-color="#ffbf00" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1050" height="761" fill="#ffffff" stroke="none" stroke-width="1.71" />
+  <g clip-path="url(#reference-crop)">
+    <g id="recomputing">
+      <path d="M328.11 324.01 h597.06 v-283.07 h-597.06 Z" fill="#f1f2f1" stroke="#000000" stroke-width="2.13" stroke-dasharray="6.405 2.135" />
+      <path d="M21.9 331.7 h1005.78 v-381.7 h-1005.78 Z" fill="none" stroke="#172c51" stroke-width="2.99" stroke-dasharray="8.97 2.99" />
+      <line x1="60.33" y1="-52.56" x2="60.33" y2="334.64" stroke="#000000" stroke-width="2.99" stroke-dasharray="8.97 2.99" />
+      <g id="full-snapshot">
+        <path d="M68.02 321.45 h207.56 v-277.95 h-207.56 Z" fill="none" stroke="#172c51" stroke-width="2.13" stroke-dasharray="6.405 2.135" />
+        <line x1="69.3" y1="133.15" x2="274.18" y2="133.15" stroke="#000000" stroke-width="2.13" stroke-dasharray="6.405 2.135" />
+        <line x1="251.88" y1="60.16" x2="251.88" y2="122.91" stroke="#000000" stroke-width="2.56" />
+        <line x1="224.33" y1="91.53" x2="251.88" y2="122.91" stroke="#000000" stroke-width="2.56" />
+        <line x1="224.33" y1="91.53" x2="198.71" y2="122.91" stroke="#000000" stroke-width="2.56" />
+        <line x1="198.71" y1="59.52" x2="251.88" y2="60.16" stroke="#c00000" stroke-width="2.56" />
+        <ellipse cx="251.88" cy="60.16" rx="10.89" ry="10.25" fill="#c07992" />
+        <ellipse cx="224.33" cy="91.53" rx="10.25" ry="10.89" fill="#595959" />
+        <ellipse cx="251.88" cy="122.91" rx="10.89" ry="10.25" fill="#778abd" />
+        <ellipse cx="198.71" cy="122.91" rx="10.25" ry="10.25" fill="#ec7c30" />
+        <ellipse cx="198.71" cy="59.52" rx="10.25" ry="10.89" fill="#ffc000" />
+        <g id="full-adjacency">
+          <line x1="94.0" y1="139.87" x2="94.0" y2="253.41" stroke="#000000" stroke-width="1.71" />
+          <line x1="93.15" y1="140.72" x2="192.84" y2="140.72" stroke="#000000" stroke-width="1.71" />
+          <line x1="113.598" y1="139.87" x2="113.598" y2="253.41" stroke="#000000" stroke-width="1.71" />
+          <line x1="93.15" y1="163.258" x2="192.84" y2="163.258" stroke="#000000" stroke-width="1.71" />
+          <line x1="133.196" y1="139.87" x2="133.196" y2="253.41" stroke="#000000" stroke-width="1.71" />
+          <line x1="93.15" y1="185.796" x2="192.84" y2="185.796" stroke="#000000" stroke-width="1.71" />
+          <line x1="152.79399999999998" y1="139.87" x2="152.79399999999998" y2="253.41" stroke="#000000" stroke-width="1.71" />
+          <line x1="93.15" y1="208.334" x2="192.84" y2="208.334" stroke="#000000" stroke-width="1.71" />
+          <line x1="172.392" y1="139.87" x2="172.392" y2="253.41" stroke="#000000" stroke-width="1.71" />
+          <line x1="93.15" y1="230.872" x2="192.84" y2="230.872" stroke="#000000" stroke-width="1.71" />
+          <line x1="191.99" y1="139.87" x2="191.99" y2="253.41" stroke="#000000" stroke-width="1.71" />
+          <line x1="93.15" y1="253.41" x2="192.84" y2="253.41" stroke="#000000" stroke-width="1.71" />
+          <line x1="94" y1="253.41" x2="74.78" y2="277.15" stroke="#000000" stroke-width="1.71" />
+        </g>
+      </g>
+      <g id="full-input">
+        <rect x="213.45" y="140.2" width="46.120000000000005" height="20.49" fill="url(#grad-input-pink)" stroke="none" stroke-width="1.71" />
+        <rect x="213.45" y="140.2" width="14.09" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="228.82999999999998" y="140.2" width="15.37" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="245.47" y="140.2" width="14.1" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="213.45" y="161.98" width="46.120000000000005" height="21.78" fill="url(#grad-input-gray)" stroke="none" stroke-width="1.71" />
+        <rect x="213.45" y="161.98" width="14.09" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="228.82999999999998" y="161.98" width="15.37" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="245.47" y="161.98" width="14.1" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="213.45" y="185.04" width="46.120000000000005" height="21.78" fill="url(#grad-input-blue)" stroke="none" stroke-width="1.71" />
+        <rect x="213.45" y="185.04" width="14.09" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="228.82999999999998" y="185.04" width="15.37" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="245.47" y="185.04" width="14.1" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="213.45" y="208.08999999999997" width="46.120000000000005" height="20.49" fill="url(#grad-input-orange)" stroke="none" stroke-width="1.71" />
+        <rect x="213.45" y="208.08999999999997" width="14.09" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="228.82999999999998" y="208.08999999999997" width="15.37" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="245.47" y="208.08999999999997" width="14.1" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="213.45" y="231.14999999999998" width="46.120000000000005" height="20.49" fill="url(#grad-input-yellow)" stroke="none" stroke-width="1.71" />
+        <rect x="213.45" y="231.14999999999998" width="14.09" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="228.82999999999998" y="231.14999999999998" width="15.37" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="245.47" y="231.14999999999998" width="14.1" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="full-layer-1">
+        <rect x="438.95" y="123.56" width="47.410000000000004" height="21.78" fill="url(#grad-first-pink)" stroke="none" stroke-width="1.71" />
+        <rect x="438.95" y="123.56" width="15.38" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="455.61" y="123.56" width="14.09" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="470.98" y="123.56" width="15.38" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="438.95" y="146.61" width="47.410000000000004" height="21.78" fill="url(#grad-first-gray)" stroke="none" stroke-width="1.71" />
+        <rect x="438.95" y="146.61" width="15.38" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="455.61" y="146.61" width="14.09" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="470.98" y="146.61" width="15.38" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="438.95" y="169.67000000000002" width="47.410000000000004" height="21.78" fill="url(#grad-first-blue)" stroke="none" stroke-width="1.71" />
+        <rect x="438.95" y="169.67000000000002" width="15.38" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="455.61" y="169.67000000000002" width="14.09" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="470.98" y="169.67000000000002" width="15.38" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="438.95" y="192.71" width="47.410000000000004" height="21.78" fill="url(#grad-first-orange)" stroke="none" stroke-width="1.71" />
+        <rect x="438.95" y="192.71" width="15.38" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="455.61" y="192.71" width="14.09" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="470.98" y="192.71" width="15.38" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="438.95" y="214.5" width="47.410000000000004" height="20.49" fill="url(#grad-first-yellow)" stroke="none" stroke-width="1.71" />
+        <rect x="438.95" y="214.5" width="15.38" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="455.61" y="214.5" width="14.09" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="470.98" y="214.5" width="15.38" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="full-layer-2">
+        <rect x="656.75" y="123.56" width="46.120000000000005" height="21.78" fill="url(#grad-second-pink)" stroke="none" stroke-width="1.71" />
+        <rect x="656.75" y="123.56" width="14.09" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="672.13" y="123.56" width="15.37" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="688.77" y="123.56" width="14.1" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="656.75" y="146.61" width="46.120000000000005" height="20.49" fill="url(#grad-second-gray)" stroke="none" stroke-width="1.71" />
+        <rect x="656.75" y="146.61" width="14.09" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="672.13" y="146.61" width="15.37" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="688.77" y="146.61" width="14.1" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="656.75" y="169.67000000000002" width="46.120000000000005" height="20.49" fill="url(#grad-second-blue)" stroke="none" stroke-width="1.71" />
+        <rect x="656.75" y="169.67000000000002" width="14.09" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="672.13" y="169.67000000000002" width="15.37" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="688.77" y="169.67000000000002" width="14.1" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="656.75" y="191.43" width="46.120000000000005" height="21.78" fill="url(#grad-second-orange)" stroke="none" stroke-width="1.71" />
+        <rect x="656.75" y="191.43" width="14.09" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="672.13" y="191.43" width="15.37" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="688.77" y="191.43" width="14.1" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="656.75" y="214.5" width="46.120000000000005" height="21.77" fill="url(#grad-second-yellow)" stroke="none" stroke-width="1.71" />
+        <rect x="656.75" y="214.5" width="14.09" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="672.13" y="214.5" width="15.37" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="688.77" y="214.5" width="14.1" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="full-layer-3">
+        <rect x="866.87" y="123.56" width="46.120000000000005" height="21.78" fill="#c07992" stroke="none" stroke-width="1.71" />
+        <rect x="866.87" y="123.56" width="14.09" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="882.25" y="123.56" width="15.37" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="898.89" y="123.56" width="14.1" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="866.87" y="146.61" width="46.120000000000005" height="20.49" fill="#7e7f7e" stroke="none" stroke-width="1.71" />
+        <rect x="866.87" y="146.61" width="14.09" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="882.25" y="146.61" width="15.37" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="898.89" y="146.61" width="14.1" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="866.87" y="168.39" width="46.120000000000005" height="21.77" fill="#778abd" stroke="none" stroke-width="1.71" />
+        <rect x="866.87" y="168.39" width="14.09" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="882.25" y="168.39" width="15.37" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="898.89" y="168.39" width="14.1" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="866.87" y="191.43" width="46.120000000000005" height="21.78" fill="#ec7c30" stroke="none" stroke-width="1.71" />
+        <rect x="866.87" y="191.43" width="14.09" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="882.25" y="191.43" width="15.37" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="898.89" y="191.43" width="14.1" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="866.87" y="214.5" width="46.120000000000005" height="20.49" fill="#ffc000" stroke="none" stroke-width="1.71" />
+        <rect x="866.87" y="214.5" width="14.09" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="882.25" y="214.5" width="15.37" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="898.89" y="214.5" width="14.1" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="weight-coral-36">
+        <rect x="290.33" y="36.45" width="17.94" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="290.33" y="52.45" width="17.94" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="290.33" y="68.45" width="17.94" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="309.55" y="20.450000000000003" width="17.94" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="309.55" y="36.45" width="17.94" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="309.55" y="52.45" width="17.94" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="328.09000000000003" y="4.450000000000003" width="19.22" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="328.09000000000003" y="20.450000000000003" width="19.22" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="328.09000000000003" y="36.45" width="19.22" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="weight-cyan-36">
+        <rect x="503.01" y="36.45" width="17.94" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="503.01" y="52.45" width="17.94" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="503.01" y="68.45" width="17.94" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="522.23" y="20.450000000000003" width="19.22" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="522.23" y="36.45" width="19.22" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="522.23" y="52.45" width="19.22" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="542.0500000000001" y="4.450000000000003" width="17.94" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="542.0500000000001" y="20.450000000000003" width="17.94" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="542.0500000000001" y="36.45" width="17.94" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="weight-gold-35">
+        <rect x="727.22" y="35.17" width="17.94" height="15.3" fill="#fdd06f" stroke="#000000" stroke-width="1.71" />
+        <rect x="727.22" y="51.17" width="17.94" height="15.3" fill="#fdd06f" stroke="#000000" stroke-width="1.71" />
+        <rect x="727.22" y="67.17" width="17.94" height="15.3" fill="#fdd06f" stroke="#000000" stroke-width="1.71" />
+        <rect x="746.44" y="19.17" width="17.94" height="15.3" fill="#fdd06f" stroke="#000000" stroke-width="1.71" />
+        <rect x="746.44" y="35.17" width="17.94" height="15.3" fill="#fdd06f" stroke="#000000" stroke-width="1.71" />
+        <rect x="746.44" y="51.17" width="17.94" height="15.3" fill="#fdd06f" stroke="#000000" stroke-width="1.71" />
+        <rect x="764.98" y="3.1700000000000017" width="19.22" height="15.3" fill="#fdd06f" stroke="#000000" stroke-width="1.71" />
+        <rect x="764.98" y="19.17" width="19.22" height="15.3" fill="#fdd06f" stroke="#000000" stroke-width="1.71" />
+        <rect x="764.98" y="35.17" width="19.22" height="15.3" fill="#fdd06f" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="recomputing-gnn-1">
+        <rect x="341.58" y="82.57" width="39.71" height="198.53" fill="#7e7f7e" stroke="#172c51" stroke-width="1.71" />
+      </g>
+      <g id="recomputing-gnn-2">
+        <rect x="554.26" y="86.41" width="38.44" height="197.25" fill="#7e7f7e" stroke="#172c51" stroke-width="1.71" />
+      </g>
+      <g id="recomputing-gnn-3">
+        <rect x="773.36" y="86.41" width="38.43" height="197.25" fill="#7e7f7e" stroke="#172c51" stroke-width="1.71" />
+      </g>
+      <polygon points="282.64,167.1 304.41999999999996,167.1 304.41999999999996,156.85 324.91999999999996,177.35 304.41999999999996,197.85 304.41999999999996,187.6 282.64,187.6" fill="#000000" stroke="#172c51" stroke-width="1.71" />
+      <polygon points="387.68,167.42 408.82000000000005,167.42 408.82000000000005,156.85 429.96000000000004,177.99 408.82000000000005,199.13 408.82000000000005,188.56 387.68,188.56" fill="#000000" stroke="#172c51" stroke-width="1.71" />
+      <polygon points="500.45,169.66 522.23,169.66 522.23,159.41 542.73,179.91 522.23,200.41 522.23,190.16 500.45,190.16" fill="#000000" stroke="#172c51" stroke-width="1.71" />
+      <polygon points="605.51,168.7 626.65,168.7 626.65,158.13 647.79,179.26999999999998 626.65,200.41 626.65,189.84 605.51,189.84" fill="#000000" stroke="#172c51" stroke-width="1.71" />
+      <polygon points="718.26,167.1 740.04,167.1 740.04,156.85 760.54,177.35 740.04,197.85 740.04,187.6 718.26,187.6" fill="#000000" stroke="#172c51" stroke-width="1.71" />
+      <polygon points="819.48,170.94 841.26,170.94 841.26,160.69 861.76,181.19 841.26,201.69 841.26,191.44 819.48,191.44" fill="#000000" stroke="#172c51" stroke-width="1.71" />
+      <polygon points="930.95,163.27 952.73,163.27 952.73,153.02 973.23,173.52 952.73,194.02 952.73,183.77 930.95,183.77" fill="#000000" stroke="#172c51" stroke-width="1.71" />
+      <polygon points="166.995,-5.17 175.325,-5.17 175.325,33.89 179.49,33.89 171.16,42.22 162.82999999999998,33.89 166.995,33.89" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="355.66499999999996,-5.17 364.635,-5.17 364.635,71.67 369.12,71.67 360.15,80.64 351.17999999999995,71.67 355.66499999999996,71.67" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="443.105,121.64 452.71500000000003,121.64 452.71500000000003,5.719999999999999 457.52000000000004,5.719999999999999 447.91,-3.89 438.3,5.719999999999999 443.105,5.719999999999999" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="463.605,-2.61 473.21500000000003,-2.61 473.21500000000003,113.31 478.02000000000004,113.31 468.41,122.92 458.8,113.31 463.605,113.31" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="568.345,-5.17 577.315,-5.17 577.315,71.67 581.8000000000001,71.67 572.83,80.64 563.86,71.67 568.345,71.67" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="667.005,120.36 675.975,120.36 675.975,3.8000000000000007 680.46,3.8000000000000007 671.49,-5.17 662.52,3.8000000000000007 667.005,3.8000000000000007" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="687.505,-3.89 696.475,-3.89 696.475,112.67 700.96,112.67 691.99,121.64 683.02,112.67 687.505,112.67" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="791.285,-5.17 800.255,-5.17 800.255,71.67 804.74,71.67 795.77,80.64 786.8,71.67 791.285,71.67" fill="#4d6499" stroke-width="1.71" />
+      <path d="M982.83 322.73 h37.16 v-283.07 h-37.16 Z" fill="#528fab" stroke="#000000" stroke-width="2.13" stroke-dasharray="6.405 2.135" />
+      <g id="recomputing-labels">
+        <text transform="translate(213.83 266.68) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="5.464" lengthAdjust="spacingAndGlyphs">I</tspan>
+          <tspan x="5.464" y="0" textLength="10.989" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="16.452" y="0" textLength="10.989" lengthAdjust="spacingAndGlyphs">p</tspan>
+          <tspan x="27.441" y="0" textLength="10.989" lengthAdjust="spacingAndGlyphs">u</tspan>
+          <tspan x="38.429" y="0" textLength="7.101" lengthAdjust="spacingAndGlyphs">t</tspan>
+        </text>
+        <text transform="translate(200.37 291.02) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="9.217" lengthAdjust="spacingAndGlyphs">F</tspan>
+          <tspan x="9.217" y="0" textLength="10.101" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="19.318" y="0" textLength="9.92" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="29.237" y="0" textLength="6.968" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="36.205" y="0" textLength="10.783" lengthAdjust="spacingAndGlyphs">u</tspan>
+          <tspan x="46.989" y="0" textLength="7.129" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="54.117" y="0" textLength="10.101" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="64.218" y="0" textLength="8.012" lengthAdjust="spacingAndGlyphs">s</tspan>
+        </text>
+        <text transform="translate(209.85 317.98) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.41" lengthAdjust="spacingAndGlyphs">(</text>
+        <text transform="translate(216.25 317.98) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="14.22" lengthAdjust="spacingAndGlyphs">X</text>
+        <text transform="translate(230.36 322.93) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="9.22" lengthAdjust="spacingAndGlyphs">0</text>
+        <text transform="translate(230.36 309.69) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000">
+          <tspan x="0" y="0" textLength="6.325" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="6.325" y="0" textLength="10.989" lengthAdjust="spacingAndGlyphs">+</tspan>
+          <tspan x="17.313" y="0" textLength="9.027" lengthAdjust="spacingAndGlyphs">1</tspan>
+        </text>
+        <text transform="translate(257.3 317.98) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.41" lengthAdjust="spacingAndGlyphs">)</text>
+        <text transform="translate(96.93 291.59) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="12.361" lengthAdjust="spacingAndGlyphs">A</tspan>
+          <tspan x="12.361" y="0" textLength="10.954" lengthAdjust="spacingAndGlyphs">d</tspan>
+          <tspan x="23.315" y="0" textLength="5.202" lengthAdjust="spacingAndGlyphs">j</tspan>
+          <tspan x="28.517" y="0" textLength="10.077" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="38.594" y="0" textLength="8.527" lengthAdjust="spacingAndGlyphs">c</tspan>
+          <tspan x="47.12" y="0" textLength="10.26" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="57.381" y="0" textLength="10.954" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="68.335" y="0" textLength="8.527" lengthAdjust="spacingAndGlyphs">c</tspan>
+          <tspan x="76.861" y="0" textLength="9.669" lengthAdjust="spacingAndGlyphs">y</tspan>
+        </text>
+        <text transform="translate(83.05 317.26) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="17.863" lengthAdjust="spacingAndGlyphs">M</tspan>
+          <tspan x="17.863" y="0" textLength="10.096" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="27.959" y="0" textLength="7.092" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="35.051" y="0" textLength="7.255" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="42.306" y="0" textLength="5.028" lengthAdjust="spacingAndGlyphs">i</tspan>
+          <tspan x="47.334" y="0" textLength="9.381" lengthAdjust="spacingAndGlyphs">x</tspan>
+          <tspan x="56.715" y="0" textLength="4.688" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="61.403" y="0" textLength="6.377" lengthAdjust="spacingAndGlyphs">(</tspan>
+        </text>
+        <text transform="translate(150.83 317.26) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="13.6" lengthAdjust="spacingAndGlyphs">A</text>
+        <text transform="translate(164.5 309.73) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000">
+          <tspan x="0" y="0" textLength="6.327" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="6.327" y="0" textLength="10.993" lengthAdjust="spacingAndGlyphs">+</tspan>
+          <tspan x="17.32" y="0" textLength="9.03" lengthAdjust="spacingAndGlyphs">1</tspan>
+        </text>
+        <text transform="translate(191.45 317.26) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.41" lengthAdjust="spacingAndGlyphs">)</text>
+        <text transform="translate(858.04 257.5) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="13.808" lengthAdjust="spacingAndGlyphs">O</tspan>
+          <tspan x="13.808" y="0" textLength="10.969" lengthAdjust="spacingAndGlyphs">u</tspan>
+          <tspan x="24.777" y="0" textLength="7.088" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="31.865" y="0" textLength="10.969" lengthAdjust="spacingAndGlyphs">p</tspan>
+          <tspan x="42.833" y="0" textLength="10.969" lengthAdjust="spacingAndGlyphs">u</tspan>
+          <tspan x="53.802" y="0" textLength="7.088" lengthAdjust="spacingAndGlyphs">t</tspan>
+        </text>
+        <text transform="translate(852.32 281.85) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="9.217" lengthAdjust="spacingAndGlyphs">F</tspan>
+          <tspan x="9.217" y="0" textLength="10.101" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="19.318" y="0" textLength="9.92" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="29.237" y="0" textLength="6.968" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="36.205" y="0" textLength="10.783" lengthAdjust="spacingAndGlyphs">u</tspan>
+          <tspan x="46.989" y="0" textLength="7.129" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="54.117" y="0" textLength="10.101" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="64.218" y="0" textLength="8.012" lengthAdjust="spacingAndGlyphs">s</tspan>
+        </text>
+        <text transform="translate(861.8 308.79) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.41" lengthAdjust="spacingAndGlyphs">(</text>
+        <text transform="translate(868.2 308.79) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="14.22" lengthAdjust="spacingAndGlyphs">X</text>
+        <text transform="translate(882.3 313.74) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="9.22" lengthAdjust="spacingAndGlyphs">3</text>
+        <text transform="translate(882.3 300.55) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000">
+          <tspan x="0" y="0" textLength="6.31" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="6.31" y="0" textLength="10.964" lengthAdjust="spacingAndGlyphs">+</tspan>
+          <tspan x="17.274" y="0" textLength="9.006" lengthAdjust="spacingAndGlyphs">1</tspan>
+        </text>
+        <text transform="translate(909.24 308.79) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.41" lengthAdjust="spacingAndGlyphs">)</text>
+        <text transform="translate(78.83 158.93) rotate(0)" font-family="Lato" font-size="16.8192" font-weight="normal" fill="#000000" textLength="11.13" lengthAdjust="spacingAndGlyphs">A</text>
+        <text transform="translate(138.66 158.93) rotate(0)" font-family="Lato" font-size="16.8192" font-weight="normal" fill="#778abd" textLength="9.21" lengthAdjust="spacingAndGlyphs">a</text>
+        <text transform="translate(177.48 158.93) rotate(0)" font-family="Lato" font-size="16.8192" font-weight="normal" fill="#ffc000" textLength="10.09" lengthAdjust="spacingAndGlyphs">d</text>
+        <text transform="translate(79.17 181.48) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#000000" textLength="10.48" lengthAdjust="spacingAndGlyphs">B</text>
+        <text transform="translate(138.23 181.48) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#778abd" textLength="10.11" lengthAdjust="spacingAndGlyphs">b</text>
+        <text transform="translate(158.82 181.48) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#ec7c30" textLength="8.15" lengthAdjust="spacingAndGlyphs">c</text>
+        <text transform="translate(79.25 204.03) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#000000" textLength="10.27" lengthAdjust="spacingAndGlyphs">C</text>
+        <text transform="translate(99.41 204.03) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#c07992" textLength="9.23" lengthAdjust="spacingAndGlyphs">a</text>
+        <text transform="translate(118.63 204.03) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#7e7f7e" textLength="10.11" lengthAdjust="spacingAndGlyphs">b</text>
+        <text transform="translate(78.53 226.62) rotate(0)" font-family="Lato" font-size="16.8192" font-weight="normal" fill="#000000" textLength="11.82" lengthAdjust="spacingAndGlyphs">D</text>
+        <text transform="translate(119.57 226.62) rotate(0)" font-family="Lato" font-size="16.8192" font-weight="normal" fill="#7e7f7e" textLength="8.13" lengthAdjust="spacingAndGlyphs">c</text>
+        <text transform="translate(79.68 249.17) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#000000" textLength="9.4" lengthAdjust="spacingAndGlyphs">E</text>
+        <text transform="translate(98.98 249.17) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#c07992" textLength="10.11" lengthAdjust="spacingAndGlyphs">d</text>
+        <text transform="translate(98.47 271.77) rotate(0)" font-family="Lato" font-size="16.8192" font-weight="normal" fill="#000000" textLength="11.13" lengthAdjust="spacingAndGlyphs">A</text>
+        <text transform="translate(118.42 271.77) rotate(0)" font-family="Lato" font-size="16.8192" font-weight="normal" fill="#000000" textLength="10.46" lengthAdjust="spacingAndGlyphs">B</text>
+        <text transform="translate(138.15 271.77) rotate(0)" font-family="Lato" font-size="16.8192" font-weight="normal" fill="#000000" textLength="10.24" lengthAdjust="spacingAndGlyphs">C</text>
+        <text transform="translate(157.03 271.77) rotate(0)" font-family="Lato" font-size="16.8192" font-weight="normal" fill="#000000" textLength="11.82" lengthAdjust="spacingAndGlyphs">D</text>
+        <text transform="translate(177.78 271.77) rotate(0)" font-family="Lato" font-size="16.8192" font-weight="normal" fill="#000000" textLength="9.38" lengthAdjust="spacingAndGlyphs">E</text>
+        <text transform="translate(49.91 309.35) rotate(-90)" font-family="Lato" font-size="23.5644" font-weight="900" fill="#c00000">
+          <tspan x="0" y="0" textLength="8.488" lengthAdjust="spacingAndGlyphs">(</tspan>
+          <tspan x="8.488" y="0" textLength="13.439" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="21.928" y="0" textLength="8.488" lengthAdjust="spacingAndGlyphs">)</tspan>
+          <tspan x="30.416" y="0" textLength="6.241" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="36.657" y="0" textLength="15.317" lengthAdjust="spacingAndGlyphs">R</tspan>
+          <tspan x="51.973" y="0" textLength="13.684" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="65.658" y="0" textLength="11.372" lengthAdjust="spacingAndGlyphs">c</tspan>
+          <tspan x="77.029" y="0" textLength="14.637" lengthAdjust="spacingAndGlyphs">o</tspan>
+          <tspan x="91.666" y="0" textLength="22.118" lengthAdjust="spacingAndGlyphs">m</tspan>
+          <tspan x="113.784" y="0" textLength="14.609" lengthAdjust="spacingAndGlyphs">p</tspan>
+          <tspan x="128.393" y="0" textLength="14.609" lengthAdjust="spacingAndGlyphs">u</tspan>
+          <tspan x="143.003" y="0" textLength="9.44" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="152.443" y="0" textLength="6.693" lengthAdjust="spacingAndGlyphs">i</tspan>
+          <tspan x="159.135" y="0" textLength="14.609" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="173.745" y="0" textLength="12.895" lengthAdjust="spacingAndGlyphs">g</tspan>
+          <tspan x="186.64" y="0" textLength="6.241" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="192.881" y="0" textLength="16.486" lengthAdjust="spacingAndGlyphs">A</tspan>
+          <tspan x="209.368" y="0" textLength="6.693" lengthAdjust="spacingAndGlyphs">l</tspan>
+          <tspan x="216.06" y="0" textLength="12.895" lengthAdjust="spacingAndGlyphs">g</tspan>
+          <tspan x="228.955" y="0" textLength="14.637" lengthAdjust="spacingAndGlyphs">o</tspan>
+          <tspan x="243.592" y="0" textLength="9.658" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="253.25" y="0" textLength="6.693" lengthAdjust="spacingAndGlyphs">i</tspan>
+          <tspan x="259.942" y="0" textLength="9.44" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="269.383" y="0" textLength="14.609" lengthAdjust="spacingAndGlyphs">h</tspan>
+          <tspan x="283.992" y="0" textLength="22.118" lengthAdjust="spacingAndGlyphs">m</tspan>
+        </text>
+        <text transform="translate(99.45 71.38) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="6.332" lengthAdjust="spacingAndGlyphs">(</tspan>
+          <tspan x="6.332" y="0" textLength="7.042" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="13.374" y="0" textLength="10.106" lengthAdjust="spacingAndGlyphs">+</tspan>
+          <tspan x="23.48" y="0" textLength="10.289" lengthAdjust="spacingAndGlyphs">1</tspan>
+          <tspan x="33.769" y="0" textLength="6.332" lengthAdjust="spacingAndGlyphs">)</tspan>
+          <tspan x="40.1" y="0" textLength="6.21" lengthAdjust="spacingAndGlyphs">-</tspan>
+          <tspan x="46.31" y="0" textLength="7.042" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="53.352" y="0" textLength="10.898" lengthAdjust="spacingAndGlyphs">h</tspan>
+        </text>
+        <text transform="translate(93.09 95.78) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="8.166" lengthAdjust="spacingAndGlyphs">s</tspan>
+          <tspan x="8.166" y="0" textLength="10.991" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="19.157" y="0" textLength="10.111" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="29.268" y="0" textLength="10.991" lengthAdjust="spacingAndGlyphs">p</tspan>
+          <tspan x="40.259" y="0" textLength="8.166" lengthAdjust="spacingAndGlyphs">s</tspan>
+          <tspan x="48.426" y="0" textLength="10.991" lengthAdjust="spacingAndGlyphs">h</tspan>
+          <tspan x="59.416" y="0" textLength="11.011" lengthAdjust="spacingAndGlyphs">o</tspan>
+          <tspan x="70.428" y="0" textLength="7.102" lengthAdjust="spacingAndGlyphs">t</tspan>
+        </text>
+        <text transform="translate(246.2 67.54) rotate(0)" font-family="Lato" font-size="17.958" font-weight="normal" fill="#ffffff" textLength="11.89" lengthAdjust="spacingAndGlyphs">A</text>
+        <text transform="translate(218.73 98.46) rotate(0)" font-family="Lato" font-size="17.958" font-weight="normal" fill="#ffffff" textLength="11.18" lengthAdjust="spacingAndGlyphs">B</text>
+        <text transform="translate(192.34 129.94) rotate(0)" font-family="Lato" font-size="17.958" font-weight="normal" fill="#ffffff" textLength="12.63" lengthAdjust="spacingAndGlyphs">D</text>
+        <text transform="translate(246.71 129.94) rotate(0)" font-family="Lato" font-size="17.958" font-weight="normal" fill="#ffffff" textLength="10.95" lengthAdjust="spacingAndGlyphs">C</text>
+        <text transform="translate(193.58 66.68) rotate(0)" font-family="Lato" font-size="17.958" font-weight="normal" fill="#ffffff" textLength="10.02" lengthAdjust="spacingAndGlyphs">E</text>
+        <text transform="translate(560.02 320.75) rotate(0)" font-family="Lato" font-size="23.5644" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="17.385" lengthAdjust="spacingAndGlyphs">G</tspan>
+          <tspan x="17.385" y="0" textLength="17.986" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="35.371" y="0" textLength="17.986" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="53.356" y="0" textLength="6.261" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="59.617" y="0" textLength="14.929" lengthAdjust="spacingAndGlyphs">K</tspan>
+          <tspan x="74.546" y="0" textLength="13.728" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="88.274" y="0" textLength="9.689" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="97.962" y="0" textLength="14.656" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="112.618" y="0" textLength="13.728" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="126.346" y="0" textLength="6.714" lengthAdjust="spacingAndGlyphs">l</tspan>
+        </text>
+        <text transform="translate(369.15 246.83) rotate(-90)" font-family="Lato" font-size="23.5644" font-weight="900" fill="#ffffff">
+          <tspan x="0" y="0" textLength="17.281" lengthAdjust="spacingAndGlyphs">G</tspan>
+          <tspan x="17.281" y="0" textLength="17.878" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="35.159" y="0" textLength="17.878" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="53.037" y="0" textLength="6.223" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="59.26" y="0" textLength="11.475" lengthAdjust="spacingAndGlyphs">L</tspan>
+          <tspan x="70.735" y="0" textLength="13.402" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="84.137" y="0" textLength="12.859" lengthAdjust="spacingAndGlyphs">y</tspan>
+          <tspan x="96.996" y="0" textLength="13.646" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="110.642" y="0" textLength="9.631" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="120.272" y="0" textLength="6.223" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="126.496" y="0" textLength="13.754" lengthAdjust="spacingAndGlyphs">1</tspan>
+        </text>
+        <text transform="translate(278.45 103.79) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="18.309" lengthAdjust="spacingAndGlyphs">W</tspan>
+          <tspan x="18.309" y="0" textLength="10.165" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="28.475" y="0" textLength="4.971" lengthAdjust="spacingAndGlyphs">i</tspan>
+          <tspan x="33.446" y="0" textLength="9.579" lengthAdjust="spacingAndGlyphs">g</tspan>
+          <tspan x="43.025" y="0" textLength="10.852" lengthAdjust="spacingAndGlyphs">h</tspan>
+          <tspan x="53.877" y="0" textLength="7.013" lengthAdjust="spacingAndGlyphs">t</tspan>
+        </text>
+        <text transform="translate(280.62 128.18) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="17.877" lengthAdjust="spacingAndGlyphs">M</tspan>
+          <tspan x="17.877" y="0" textLength="10.104" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="27.981" y="0" textLength="7.098" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="35.079" y="0" textLength="7.261" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="42.34" y="0" textLength="5.032" lengthAdjust="spacingAndGlyphs">i</tspan>
+          <tspan x="47.372" y="0" textLength="9.388" lengthAdjust="spacingAndGlyphs">x</tspan>
+        </text>
+        <text transform="translate(287.58 152.53) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.41" lengthAdjust="spacingAndGlyphs">(</text>
+        <text transform="translate(294.0 152.53) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="20.19" lengthAdjust="spacingAndGlyphs">W</text>
+        <text transform="translate(314.11 156.75) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="9.19" lengthAdjust="spacingAndGlyphs">1</text>
+        <text transform="translate(323.93 152.53) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.41" lengthAdjust="spacingAndGlyphs">)</text>
+        <text transform="translate(404.48 264.63) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="5.395" lengthAdjust="spacingAndGlyphs">I</tspan>
+          <tspan x="5.395" y="0" textLength="10.851" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="16.247" y="0" textLength="7.012" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="23.259" y="0" textLength="10.164" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="33.423" y="0" textLength="7.174" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="40.596" y="0" textLength="16.429" lengthAdjust="spacingAndGlyphs">m</tspan>
+          <tspan x="57.025" y="0" textLength="10.164" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="67.189" y="0" textLength="10.851" lengthAdjust="spacingAndGlyphs">d</tspan>
+          <tspan x="78.04" y="0" textLength="4.971" lengthAdjust="spacingAndGlyphs">i</tspan>
+          <tspan x="83.011" y="0" textLength="9.982" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="92.994" y="0" textLength="7.012" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="100.006" y="0" textLength="10.164" lengthAdjust="spacingAndGlyphs">e</tspan>
+        </text>
+        <text transform="translate(394.23 291.53) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="9.308" lengthAdjust="spacingAndGlyphs">F</tspan>
+          <tspan x="9.308" y="0" textLength="10.2" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="19.508" y="0" textLength="10.018" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="29.525" y="0" textLength="7.037" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="36.562" y="0" textLength="10.889" lengthAdjust="spacingAndGlyphs">u</tspan>
+          <tspan x="47.451" y="0" textLength="7.199" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="54.65" y="0" textLength="10.2" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="64.85" y="0" textLength="8.091" lengthAdjust="spacingAndGlyphs">s</tspan>
+          <tspan x="72.941" y="0" textLength="4.652" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="77.593" y="0" textLength="6.327" lengthAdjust="spacingAndGlyphs">(</tspan>
+        </text>
+        <text transform="translate(478.16 291.53) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="14.22" lengthAdjust="spacingAndGlyphs">X</text>
+        <text transform="translate(492.25 296.51) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="9.22" lengthAdjust="spacingAndGlyphs">1</text>
+        <text transform="translate(492.25 283.3) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000">
+          <tspan x="0" y="0" textLength="6.317" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="6.317" y="0" textLength="10.976" lengthAdjust="spacingAndGlyphs">+</tspan>
+          <tspan x="17.294" y="0" textLength="9.016" lengthAdjust="spacingAndGlyphs">1</tspan>
+        </text>
+        <text transform="translate(519.19 291.53) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.41" lengthAdjust="spacingAndGlyphs">)</text>
+        <text transform="translate(581.32 249.53) rotate(-90)" font-family="Lato" font-size="23.5644" font-weight="900" fill="#ffffff">
+          <tspan x="0" y="0" textLength="17.277" lengthAdjust="spacingAndGlyphs">G</tspan>
+          <tspan x="17.277" y="0" textLength="17.874" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="35.151" y="0" textLength="17.874" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="53.025" y="0" textLength="6.222" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="59.247" y="0" textLength="11.473" lengthAdjust="spacingAndGlyphs">L</tspan>
+          <tspan x="70.72" y="0" textLength="13.399" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="84.119" y="0" textLength="12.856" lengthAdjust="spacingAndGlyphs">y</tspan>
+          <tspan x="96.975" y="0" textLength="13.643" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="110.618" y="0" textLength="9.629" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="120.247" y="0" textLength="6.222" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="126.469" y="0" textLength="13.751" lengthAdjust="spacingAndGlyphs">2</tspan>
+        </text>
+        <text transform="translate(491.91 103.84) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="18.37" lengthAdjust="spacingAndGlyphs">W</tspan>
+          <tspan x="18.37" y="0" textLength="10.199" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="28.568" y="0" textLength="4.988" lengthAdjust="spacingAndGlyphs">i</tspan>
+          <tspan x="33.556" y="0" textLength="9.611" lengthAdjust="spacingAndGlyphs">g</tspan>
+          <tspan x="43.166" y="0" textLength="10.888" lengthAdjust="spacingAndGlyphs">h</tspan>
+          <tspan x="54.054" y="0" textLength="7.036" lengthAdjust="spacingAndGlyphs">t</tspan>
+        </text>
+        <text transform="translate(494.13 128.23) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="17.877" lengthAdjust="spacingAndGlyphs">M</tspan>
+          <tspan x="17.877" y="0" textLength="10.104" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="27.981" y="0" textLength="7.098" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="35.079" y="0" textLength="7.261" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="42.34" y="0" textLength="5.032" lengthAdjust="spacingAndGlyphs">i</tspan>
+          <tspan x="47.372" y="0" textLength="9.388" lengthAdjust="spacingAndGlyphs">x</tspan>
+        </text>
+        <text transform="translate(501.08 152.61) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.4" lengthAdjust="spacingAndGlyphs">(</text>
+        <text transform="translate(507.49 152.61) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="20.15" lengthAdjust="spacingAndGlyphs">W</text>
+        <text transform="translate(527.56 156.8) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="9.19" lengthAdjust="spacingAndGlyphs">2</text>
+        <text transform="translate(537.44 152.61) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.4" lengthAdjust="spacingAndGlyphs">)</text>
+        <text transform="translate(623.6 262.12) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="5.407" lengthAdjust="spacingAndGlyphs">I</tspan>
+          <tspan x="5.407" y="0" textLength="10.875" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="16.282" y="0" textLength="7.027" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="23.309" y="0" textLength="10.186" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="33.496" y="0" textLength="7.189" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="40.685" y="0" textLength="16.464" lengthAdjust="spacingAndGlyphs">m</tspan>
+          <tspan x="57.149" y="0" textLength="10.186" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="67.336" y="0" textLength="10.875" lengthAdjust="spacingAndGlyphs">d</tspan>
+          <tspan x="78.21" y="0" textLength="4.982" lengthAdjust="spacingAndGlyphs">i</tspan>
+          <tspan x="83.192" y="0" textLength="10.004" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="93.196" y="0" textLength="7.027" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="100.224" y="0" textLength="10.186" lengthAdjust="spacingAndGlyphs">e</tspan>
+        </text>
+        <text transform="translate(613.41 289.02) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="9.309" lengthAdjust="spacingAndGlyphs">F</tspan>
+          <tspan x="9.309" y="0" textLength="10.201" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="19.51" y="0" textLength="10.019" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="29.529" y="0" textLength="7.037" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="36.566" y="0" textLength="10.891" lengthAdjust="spacingAndGlyphs">u</tspan>
+          <tspan x="47.457" y="0" textLength="7.2" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="54.657" y="0" textLength="10.201" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="64.858" y="0" textLength="8.092" lengthAdjust="spacingAndGlyphs">s</tspan>
+          <tspan x="72.95" y="0" textLength="4.652" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="77.602" y="0" textLength="6.328" lengthAdjust="spacingAndGlyphs">(</tspan>
+        </text>
+        <text transform="translate(697.34 289.02) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="14.22" lengthAdjust="spacingAndGlyphs">X</text>
+        <text transform="translate(711.43 293.98) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="9.22" lengthAdjust="spacingAndGlyphs">2</text>
+        <text transform="translate(711.43 280.77) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000">
+          <tspan x="0" y="0" textLength="6.317" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="6.317" y="0" textLength="10.976" lengthAdjust="spacingAndGlyphs">+</tspan>
+          <tspan x="17.294" y="0" textLength="9.016" lengthAdjust="spacingAndGlyphs">1</tspan>
+        </text>
+        <text transform="translate(738.37 289.02) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.41" lengthAdjust="spacingAndGlyphs">)</text>
+        <text transform="translate(800.86 249.53) rotate(-90)" font-family="Lato" font-size="23.5644" font-weight="900" fill="#ffffff">
+          <tspan x="0" y="0" textLength="17.277" lengthAdjust="spacingAndGlyphs">G</tspan>
+          <tspan x="17.277" y="0" textLength="17.874" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="35.151" y="0" textLength="17.874" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="53.025" y="0" textLength="6.222" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="59.247" y="0" textLength="11.473" lengthAdjust="spacingAndGlyphs">L</tspan>
+          <tspan x="70.72" y="0" textLength="13.399" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="84.119" y="0" textLength="12.856" lengthAdjust="spacingAndGlyphs">y</tspan>
+          <tspan x="96.975" y="0" textLength="13.643" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="110.618" y="0" textLength="9.629" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="120.247" y="0" textLength="6.222" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="126.469" y="0" textLength="13.751" lengthAdjust="spacingAndGlyphs">3</tspan>
+        </text>
+        <text transform="translate(1012.78 253.06) rotate(-90)" font-family="Lato" font-size="26.980800000000002" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="17.247" lengthAdjust="spacingAndGlyphs">R</tspan>
+          <tspan x="17.247" y="0" textLength="20.188" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="37.436" y="0" textLength="20.188" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="57.624" y="0" textLength="7.028" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="64.652" y="0" textLength="16.757" lengthAdjust="spacingAndGlyphs">K</tspan>
+          <tspan x="81.409" y="0" textLength="15.409" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="96.818" y="0" textLength="10.875" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="107.694" y="0" textLength="16.451" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="124.145" y="0" textLength="15.409" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="139.554" y="0" textLength="7.536" lengthAdjust="spacingAndGlyphs">l</tspan>
+        </text>
+        <text transform="translate(80.11 128.78) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="12.333" lengthAdjust="spacingAndGlyphs">A</tspan>
+          <tspan x="12.333" y="0" textLength="10.929" lengthAdjust="spacingAndGlyphs">d</tspan>
+          <tspan x="23.262" y="0" textLength="10.929" lengthAdjust="spacingAndGlyphs">d</tspan>
+          <tspan x="34.191" y="0" textLength="4.669" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="38.86" y="0" textLength="9.627" lengthAdjust="spacingAndGlyphs">v</tspan>
+          <tspan x="48.487" y="0" textLength="10.237" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="58.724" y="0" textLength="7.225" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="65.949" y="0" textLength="7.062" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="73.011" y="0" textLength="10.237" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="83.248" y="0" textLength="9.342" lengthAdjust="spacingAndGlyphs">x</tspan>
+          <tspan x="92.589" y="0" textLength="4.669" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="97.258" y="0" textLength="9.932" lengthAdjust="spacingAndGlyphs">E</tspan>
+        </text>
+        <text transform="translate(712.15 98.29) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="18.309" lengthAdjust="spacingAndGlyphs">W</tspan>
+          <tspan x="18.309" y="0" textLength="10.165" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="28.475" y="0" textLength="4.971" lengthAdjust="spacingAndGlyphs">i</tspan>
+          <tspan x="33.446" y="0" textLength="9.579" lengthAdjust="spacingAndGlyphs">g</tspan>
+          <tspan x="43.025" y="0" textLength="10.852" lengthAdjust="spacingAndGlyphs">h</tspan>
+          <tspan x="53.877" y="0" textLength="7.013" lengthAdjust="spacingAndGlyphs">t</tspan>
+        </text>
+        <text transform="translate(714.33 122.68) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="17.915" lengthAdjust="spacingAndGlyphs">M</tspan>
+          <tspan x="17.915" y="0" textLength="10.126" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="28.04" y="0" textLength="7.113" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="35.153" y="0" textLength="7.277" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="42.429" y="0" textLength="5.042" lengthAdjust="spacingAndGlyphs">i</tspan>
+          <tspan x="47.472" y="0" textLength="9.408" lengthAdjust="spacingAndGlyphs">x</tspan>
+        </text>
+        <text transform="translate(721.29 147.06) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.4" lengthAdjust="spacingAndGlyphs">(</text>
+        <text transform="translate(727.69 147.06) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="20.15" lengthAdjust="spacingAndGlyphs">W</text>
+        <text transform="translate(747.8 151.25) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="9.19" lengthAdjust="spacingAndGlyphs">3</text>
+        <text transform="translate(757.62 147.06) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.4" lengthAdjust="spacingAndGlyphs">)</text>
+      </g>
+    </g>
+    <g id="incremental">
+      <path d="M334.52 723.62 h595.78 v-283.07 h-595.78 Z" fill="#f1f2f1" stroke="#000000" stroke-width="2.13" stroke-dasharray="6.405 2.135" />
+      <path d="M21.9 739.0 h1005.78 v-393.23 h-1005.78 Z" fill="none" stroke="#172c51" stroke-width="2.99" stroke-dasharray="8.97 2.99" />
+      <line x1="62.9" y1="347.05" x2="62.9" y2="734.26" stroke="#000000" stroke-width="2.99" stroke-dasharray="8.97 2.99" />
+      <rect x="77.63" y="361.79" width="862.28" height="33.3" fill="#386792" stroke="#172c51" stroke-width="1.71" />
+      <g id="inc-snapshot">
+        <path d="M69.3 721.0699999999999 h216.53 v-279.23 h-216.53 Z" fill="none" stroke="#172c51" stroke-width="2.13" stroke-dasharray="6.405 2.135" />
+        <line x1="70.58" y1="532.79" x2="284.43" y2="532.79" stroke="#000000" stroke-width="2.13" stroke-dasharray="6.405 2.135" />
+        <line x1="260.21" y1="458.49" x2="260.21" y2="520.61" stroke="#000000" stroke-width="2.56" />
+        <line x1="232.02" y1="489.23" x2="260.21" y2="520.61" stroke="#000000" stroke-width="2.56" />
+        <line x1="232.02" y1="489.23" x2="206.4" y2="520.61" stroke="#000000" stroke-width="2.56" />
+        <line x1="206.4" y1="457.21" x2="260.21" y2="458.49" stroke="#c00000" stroke-width="2.56" />
+        <ellipse cx="260.21" cy="458.49" rx="10.25" ry="10.25" fill="#c07992" />
+        <ellipse cx="232.02" cy="489.23" rx="10.25" ry="10.25" fill="#595959" />
+        <ellipse cx="260.21" cy="520.61" rx="10.25" ry="10.89" fill="#778abd" />
+        <ellipse cx="206.4" cy="520.61" rx="10.25" ry="10.89" fill="#ec7c30" />
+        <ellipse cx="206.4" cy="457.21" rx="10.25" ry="10.25" fill="#ffc000" />
+        <g id="inc-adjacency">
+          <line x1="89.75" y1="539.4" x2="89.75" y2="652.94" stroke="#000000" stroke-width="1.71" />
+          <line x1="88.9" y1="540.25" x2="188.59" y2="540.25" stroke="#000000" stroke-width="1.71" />
+          <line x1="109.348" y1="539.4" x2="109.348" y2="652.94" stroke="#000000" stroke-width="1.71" />
+          <line x1="88.9" y1="562.788" x2="188.59" y2="562.788" stroke="#000000" stroke-width="1.71" />
+          <line x1="128.946" y1="539.4" x2="128.946" y2="652.94" stroke="#000000" stroke-width="1.71" />
+          <line x1="88.9" y1="585.326" x2="188.59" y2="585.326" stroke="#000000" stroke-width="1.71" />
+          <line x1="148.54399999999998" y1="539.4" x2="148.54399999999998" y2="652.94" stroke="#000000" stroke-width="1.71" />
+          <line x1="88.9" y1="607.864" x2="188.59" y2="607.864" stroke="#000000" stroke-width="1.71" />
+          <line x1="168.142" y1="539.4" x2="168.142" y2="652.94" stroke="#000000" stroke-width="1.71" />
+          <line x1="88.9" y1="630.402" x2="188.59" y2="630.402" stroke="#000000" stroke-width="1.71" />
+          <line x1="187.74" y1="539.4" x2="187.74" y2="652.94" stroke="#000000" stroke-width="1.71" />
+          <line x1="88.9" y1="652.94" x2="188.59" y2="652.94" stroke="#000000" stroke-width="1.71" />
+          <line x1="89.75" y1="652.94" x2="70.53" y2="676.6800000000001" stroke="#000000" stroke-width="1.71" />
+        </g>
+      </g>
+      <g id="incremental-input">
+        <rect x="214.73" y="539.83" width="46.120000000000005" height="20.49" fill="url(#grad-input-pink)" stroke="none" stroke-width="1.71" />
+        <rect x="214.73" y="539.83" width="14.09" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="230.10999999999999" y="539.83" width="15.37" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="246.75" y="539.83" width="14.1" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="214.73" y="584.6600000000001" width="46.120000000000005" height="20.49" fill="url(#grad-input-blue)" stroke="none" stroke-width="1.71" />
+        <rect x="214.73" y="584.6600000000001" width="14.09" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="230.10999999999999" y="584.6600000000001" width="15.37" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="246.75" y="584.6600000000001" width="14.1" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="214.73" y="629.49" width="46.120000000000005" height="21.77" fill="url(#grad-input-yellow)" stroke="none" stroke-width="1.71" />
+        <rect x="214.73" y="629.49" width="14.09" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="230.10999999999999" y="629.49" width="15.37" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="246.75" y="629.49" width="14.1" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="weight-coral-439">
+        <rect x="294.17" y="439.92" width="19.22" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="294.17" y="455.92" width="19.22" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="294.17" y="471.92" width="19.22" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="314.67" y="423.92" width="17.94" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="314.67" y="439.92" width="17.94" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="314.67" y="455.92" width="17.94" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="333.21000000000004" y="407.92" width="17.94" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="333.21000000000004" y="423.92" width="17.94" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+        <rect x="333.21000000000004" y="439.92" width="17.94" height="15.3" fill="#e66154" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="weight-cyan-437">
+        <rect x="511.97" y="437.36" width="17.94" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="511.97" y="453.36" width="17.94" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="511.97" y="469.36" width="17.94" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="531.19" y="421.36" width="19.22" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="531.19" y="437.36" width="19.22" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="531.19" y="453.36" width="19.22" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="551.0100000000001" y="405.36" width="17.94" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="551.0100000000001" y="421.36" width="17.94" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+        <rect x="551.0100000000001" y="437.36" width="17.94" height="15.3" fill="#74bbd4" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="weight-apricot-437">
+        <rect x="724.65" y="437.36" width="17.94" height="15.3" fill="#ee8a46" stroke="#000000" stroke-width="1.71" />
+        <rect x="724.65" y="453.36" width="17.94" height="15.3" fill="#ee8a46" stroke="#000000" stroke-width="1.71" />
+        <rect x="724.65" y="469.36" width="17.94" height="15.3" fill="#ee8a46" stroke="#000000" stroke-width="1.71" />
+        <rect x="743.87" y="421.36" width="19.22" height="15.3" fill="#ee8a46" stroke="#000000" stroke-width="1.71" />
+        <rect x="743.87" y="437.36" width="19.22" height="15.3" fill="#ee8a46" stroke="#000000" stroke-width="1.71" />
+        <rect x="743.87" y="453.36" width="19.22" height="15.3" fill="#ee8a46" stroke="#000000" stroke-width="1.71" />
+        <rect x="763.69" y="405.36" width="17.94" height="15.3" fill="#ee8a46" stroke="#000000" stroke-width="1.71" />
+        <rect x="763.69" y="421.36" width="17.94" height="15.3" fill="#ee8a46" stroke="#000000" stroke-width="1.71" />
+        <rect x="763.69" y="437.36" width="17.94" height="15.3" fill="#ee8a46" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="updated-layer-1">
+        <rect x="449.2" y="520.61" width="47.410000000000004" height="21.78" fill="url(#grad-first-pink)" stroke="none" stroke-width="1.71" />
+        <rect x="449.2" y="520.61" width="15.38" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="465.86" y="520.61" width="14.09" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="481.23" y="520.61" width="15.38" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="449.2" y="611.55" width="47.410000000000004" height="20.5" fill="url(#grad-first-yellow)" stroke="none" stroke-width="1.71" />
+        <rect x="449.2" y="611.55" width="15.38" height="20.5" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="465.86" y="611.55" width="14.09" height="20.5" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="481.23" y="611.55" width="15.38" height="20.5" fill="none" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="updated-layer-2">
+        <rect x="665.73" y="528.3" width="47.410000000000004" height="20.49" fill="url(#grad-second-pink)" stroke="none" stroke-width="1.71" />
+        <rect x="665.73" y="528.3" width="14.1" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="681.11" y="528.3" width="15.37" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="697.76" y="528.3" width="15.38" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="665.73" y="573.13" width="47.410000000000004" height="20.49" fill="url(#grad-second-blue)" stroke="none" stroke-width="1.71" />
+        <rect x="665.73" y="573.13" width="14.1" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="681.11" y="573.13" width="15.37" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="697.76" y="573.13" width="15.38" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="665.73" y="617.9599999999999" width="47.410000000000004" height="21.77" fill="url(#grad-second-yellow)" stroke="none" stroke-width="1.71" />
+        <rect x="665.73" y="617.9599999999999" width="14.1" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="681.11" y="617.9599999999999" width="15.37" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="697.76" y="617.9599999999999" width="15.38" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="updated-layer-3">
+        <rect x="868.17" y="524.46" width="47.410000000000004" height="21.77" fill="#c07992" stroke="none" stroke-width="1.71" />
+        <rect x="868.17" y="524.46" width="15.38" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="884.8299999999999" y="524.46" width="14.09" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="900.1999999999999" y="524.46" width="15.38" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="868.17" y="547.52" width="47.410000000000004" height="21.77" fill="#7e7f7e" stroke="none" stroke-width="1.71" />
+        <rect x="868.17" y="547.52" width="15.38" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="884.8299999999999" y="547.52" width="14.09" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="900.1999999999999" y="547.52" width="15.38" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="868.17" y="570.57" width="47.410000000000004" height="20.49" fill="#778abd" stroke="none" stroke-width="1.71" />
+        <rect x="868.17" y="570.57" width="15.38" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="884.8299999999999" y="570.57" width="14.09" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="900.1999999999999" y="570.57" width="15.38" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="868.17" y="615.4000000000001" width="47.410000000000004" height="21.77" fill="#ffc000" stroke="none" stroke-width="1.71" />
+        <rect x="868.17" y="615.4000000000001" width="15.38" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="884.8299999999999" y="615.4000000000001" width="14.09" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="900.1999999999999" y="615.4000000000001" width="15.38" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="cached-layer-1">
+        <rect x="409.48" y="421.99" width="47.39" height="21.77" fill="url(#grad-first-gray)" stroke="none" stroke-width="1.71" />
+        <rect x="409.48" y="421.99" width="15.38" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="426.14000000000004" y="421.99" width="15.37" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="442.78000000000003" y="421.99" width="14.09" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="409.48" y="445.05" width="47.39" height="21.77" fill="url(#grad-first-blue)" stroke="none" stroke-width="1.71" />
+        <rect x="409.48" y="445.05" width="15.38" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="426.14000000000004" y="445.05" width="15.37" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="442.78000000000003" y="445.05" width="14.09" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="409.48" y="468.1" width="47.39" height="21.77" fill="url(#grad-first-orange)" stroke="none" stroke-width="1.71" />
+        <rect x="409.48" y="468.1" width="15.38" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="426.14000000000004" y="468.1" width="15.37" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="442.78000000000003" y="468.1" width="14.09" height="21.77" fill="none" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="cached-layer-2-gray">
+        <rect x="620.89" y="421.99" width="47.410000000000004" height="20.49" fill="url(#grad-second-gray)" stroke="none" stroke-width="1.71" />
+        <rect x="620.89" y="421.99" width="15.38" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="637.55" y="421.99" width="14.09" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="652.92" y="421.99" width="15.38" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="cached-layer-2-orange">
+        <rect x="622.17" y="470.66" width="47.410000000000004" height="20.49" fill="url(#grad-second-orange)" stroke="none" stroke-width="1.71" />
+        <rect x="622.17" y="470.66" width="14.1" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="637.55" y="470.66" width="15.37" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="654.1999999999999" y="470.66" width="15.38" height="20.49" fill="none" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <g id="cached-layer-3">
+        <rect x="829.73" y="436.08" width="46.120000000000005" height="21.78" fill="#ec7c30" stroke="none" stroke-width="1.71" />
+        <rect x="829.73" y="436.08" width="14.09" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="845.11" y="436.08" width="15.37" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+        <rect x="861.75" y="436.08" width="14.1" height="21.78" fill="none" stroke="#000000" stroke-width="1.71" />
+      </g>
+      <path d="M402.43 499.47 h62.78 v-83.25 h-62.78 Z" fill="none" stroke="#172c51" stroke-width="2.56" stroke-dasharray="2.56 2.56" />
+      <path d="M448.55 605.7900000000001 h46.13 v-60.2 h-46.13 Z" fill="none" stroke="#172c51" stroke-width="2.56" stroke-dasharray="2.56 2.56" />
+      <path d="M618.96 499.47 h52.53 v-83.25 h-52.53 Z" fill="none" stroke="#172c51" stroke-width="2.56" stroke-dasharray="2.56 2.56" />
+      <path d="M663.8 571.21 h46.13 v-20.5 h-46.13 Z" fill="none" stroke="#172c51" stroke-width="2.56" stroke-dasharray="2.56 2.56" />
+      <path d="M662.52 616.04 h47.41 v-21.78 h-47.41 Z" fill="none" stroke="#172c51" stroke-width="2.56" stroke-dasharray="2.56 2.56" />
+      <path d="M866.24 614.76 h46.12 v-21.78 h-46.12 Z" fill="none" stroke="#172c51" stroke-width="2.56" stroke-dasharray="2.56 2.56" />
+      <path d="M822.68 464.9 h58.93 v-35.87 h-58.93 Z" fill="none" stroke="#172c51" stroke-width="2.56" stroke-dasharray="2.56 2.56" />
+      <path d="M430.61 502.04 V576.8 H441.1" fill="none" stroke="#000000" stroke-width="2.56" stroke-dasharray="2.56 2.56" />
+      <polygon points="439.1,571.8 449.1,576.8 439.1,581.8" fill="#000000" stroke-width="1.71" />
+      <path d="M644.58 499.47 V561.56 H655.49" fill="none" stroke="#000000" stroke-width="2.56" stroke-dasharray="2.56 2.56" />
+      <polygon points="653.49,556.56 663.49,561.56 653.49,566.56" fill="#000000" stroke-width="1.71" />
+      <path d="M644.58 499.47 V605.55 H654.59" fill="none" stroke="#000000" stroke-width="2.56" stroke-dasharray="2.56 2.56" />
+      <polygon points="652.59,600.55 662.59,605.55 652.59,610.55" fill="#000000" stroke-width="1.71" />
+      <path d="M852.14 461.05 V603.1 H858.87" fill="none" stroke="#000000" stroke-width="2.56" stroke-dasharray="2.56 2.56" />
+      <polygon points="856.87,598.1 866.87,603.1 856.87,608.1" fill="#000000" stroke-width="1.71" />
+      <g id="incremental-gnn-1">
+        <rect x="346.7" y="487.32" width="38.44" height="198.52" fill="#7e7f7e" stroke="#172c51" stroke-width="1.71" />
+      </g>
+      <g id="incremental-gnn-2">
+        <rect x="558.11" y="486.04" width="39.72" height="198.52" fill="#7e7f7e" stroke="#172c51" stroke-width="1.71" />
+      </g>
+      <g id="incremental-gnn-3">
+        <rect x="773.36" y="487.32" width="39.72" height="198.52" fill="#7e7f7e" stroke="#172c51" stroke-width="1.71" />
+      </g>
+      <polygon points="290.33,570.57 312.11,570.57 312.11,560.32 332.61,580.82 312.11,601.32 312.11,591.07 290.33,591.07" fill="#000000" stroke="#172c51" stroke-width="1.71" />
+      <polygon points="392.83,571.85 414.61,571.85 414.61,561.6 435.11,582.1 414.61,602.6 414.61,592.35 392.83,592.35" fill="#000000" stroke="#172c51" stroke-width="1.71" />
+      <polygon points="509.4,563.205 530.55,563.205 530.55,552.64 551.68,573.77 530.55,594.9 530.55,584.335 509.4,584.335" fill="#000000" stroke="#172c51" stroke-width="1.71" />
+      <polygon points="602.93,562.89 624.7099999999999,562.89 624.7099999999999,552.64 645.2099999999999,573.14 624.7099999999999,593.64 624.7099999999999,583.39 602.93,583.39" fill="#000000" stroke="#172c51" stroke-width="1.71" />
+      <polygon points="724.65,565.45 746.43,565.45 746.43,555.2 766.93,575.7 746.43,596.2 746.43,585.95 724.65,585.95" fill="#000000" stroke="#172c51" stroke-width="1.71" />
+      <polygon points="813.08,571.85 834.86,571.85 834.86,561.6 855.36,582.1 834.86,602.6 834.86,592.35 813.08,592.35" fill="#000000" stroke="#172c51" stroke-width="1.71" />
+      <polygon points="933.5,556.48 955.28,556.48 955.28,546.23 975.78,566.73 955.28,587.23 955.28,576.98 933.5,576.98" fill="#000000" stroke="#172c51" stroke-width="1.71" />
+      <polygon points="168.595,394.44 177.56500000000003,394.44 177.56500000000003,432.88 182.05,432.88 173.08,441.85 164.11,432.88 168.595,432.88" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="360.78499999999997,399.57 369.755,399.57 369.755,476.42999999999995 374.24,476.42999999999995 365.27,485.4 356.29999999999995,476.42999999999995 360.78499999999997,476.42999999999995" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="416.525,394.44 426.775,394.44 426.775,405.98 431.9,405.98 421.65,416.23 411.4,405.98 416.525,405.98" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="438.305,414.94 448.555,414.94 448.555,403.41 453.68,403.41 443.43,393.16 433.18,403.41 438.305,403.41" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="472.895,518.67 483.145,518.67 483.145,405.98 488.27,405.98 478.02,395.73 467.77,405.98 472.895,405.98" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="491.795,395.73 501.40500000000003,395.73 501.40500000000003,510.36 506.21000000000004,510.36 496.6,519.97 486.99,510.36 491.795,510.36" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="576.355,395.73 585.9649999999999,395.73 585.9649999999999,471.94 590.77,471.94 581.16,481.55 571.55,471.94 576.355,471.94" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="629.205,393.16 639.455,393.16 639.455,404.69 644.58,404.69 634.33,414.94 624.08,404.69 629.205,404.69" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="652.275,414.94 662.525,414.94 662.525,402.15 667.65,402.15 657.4,391.9 647.15,402.15 652.275,402.15" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="684.305,525.1 694.555,525.1 694.555,405.98 699.68,405.98 689.43,395.73 679.18,405.98 684.305,405.98" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="703.195,397.01 712.805,397.01 712.805,516.77 717.61,516.77 708,526.38 698.39,516.77 703.195,516.77" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="784.885,395.73 793.855,395.73 793.855,472.58 798.34,472.58 789.37,481.55 780.4,472.58 784.885,472.58" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="889.9449999999999,522.54 898.915,522.54 898.915,405.98 903.4,405.98 894.43,397.01 885.4599999999999,405.98 889.9449999999999,405.98" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="835.485,398.29 845.735,398.29 845.735,417.51 850.86,417.51 840.61,427.76 830.36,417.51 835.485,417.51" fill="#4d6499" stroke-width="1.71" />
+      <polygon points="858.555,427.76 868.805,427.76 868.805,408.54 873.93,408.54 863.68,398.29 853.43,408.54 858.555,408.54" fill="#4d6499" stroke-width="1.71" />
+      <path d="M985.4 715.94 h35.87 v-283.07 h-35.87 Z" fill="#528fab" stroke="#000000" stroke-width="2.13" stroke-dasharray="6.405 2.135" />
+      <g id="incremental-labels">
+        <text transform="translate(50.98 695.35) rotate(-90)" font-family="Lato" font-size="23.5644" font-weight="900" fill="#c00000">
+          <tspan x="0" y="0" textLength="8.475" lengthAdjust="spacingAndGlyphs">(</tspan>
+          <tspan x="8.475" y="0" textLength="14.588" lengthAdjust="spacingAndGlyphs">b</tspan>
+          <tspan x="23.063" y="0" textLength="8.475" lengthAdjust="spacingAndGlyphs">)</tspan>
+          <tspan x="31.538" y="0" textLength="6.232" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="37.77" y="0" textLength="7.253" lengthAdjust="spacingAndGlyphs">I</tspan>
+          <tspan x="45.023" y="0" textLength="14.588" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="59.611" y="0" textLength="11.355" lengthAdjust="spacingAndGlyphs">c</tspan>
+          <tspan x="70.966" y="0" textLength="9.644" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="80.609" y="0" textLength="13.664" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="94.273" y="0" textLength="22.085" lengthAdjust="spacingAndGlyphs">m</tspan>
+          <tspan x="116.358" y="0" textLength="13.664" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="130.022" y="0" textLength="14.588" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="144.61" y="0" textLength="9.426" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="154.036" y="0" textLength="13.419" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="167.455" y="0" textLength="6.683" lengthAdjust="spacingAndGlyphs">l</tspan>
+          <tspan x="174.138" y="0" textLength="6.232" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="180.37" y="0" textLength="16.462" lengthAdjust="spacingAndGlyphs">A</tspan>
+          <tspan x="196.832" y="0" textLength="6.683" lengthAdjust="spacingAndGlyphs">l</tspan>
+          <tspan x="203.514" y="0" textLength="12.876" lengthAdjust="spacingAndGlyphs">g</tspan>
+          <tspan x="216.39" y="0" textLength="14.615" lengthAdjust="spacingAndGlyphs">o</tspan>
+          <tspan x="231.005" y="0" textLength="9.644" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="240.649" y="0" textLength="6.683" lengthAdjust="spacingAndGlyphs">i</tspan>
+          <tspan x="247.331" y="0" textLength="9.426" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="256.757" y="0" textLength="14.588" lengthAdjust="spacingAndGlyphs">h</tspan>
+          <tspan x="271.345" y="0" textLength="22.085" lengthAdjust="spacingAndGlyphs">m</tspan>
+        </text>
+        <text transform="translate(201.13 668.27) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="12.333" lengthAdjust="spacingAndGlyphs">A</tspan>
+          <tspan x="12.333" y="0" textLength="6.431" lengthAdjust="spacingAndGlyphs">f</tspan>
+          <tspan x="18.764" y="0" textLength="6.431" lengthAdjust="spacingAndGlyphs">f</tspan>
+          <tspan x="25.195" y="0" textLength="10.237" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="35.431" y="0" textLength="8.507" lengthAdjust="spacingAndGlyphs">c</tspan>
+          <tspan x="43.938" y="0" textLength="7.062" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="51.0" y="0" textLength="4.669" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="55.669" y="0" textLength="5.434" lengthAdjust="spacingAndGlyphs">I</tspan>
+          <tspan x="61.102" y="0" textLength="10.929" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="72.031" y="0" textLength="10.929" lengthAdjust="spacingAndGlyphs">p</tspan>
+          <tspan x="82.96" y="0" textLength="10.929" lengthAdjust="spacingAndGlyphs">u</tspan>
+          <tspan x="93.888" y="0" textLength="7.062" lengthAdjust="spacingAndGlyphs">t</tspan>
+        </text>
+        <text transform="translate(215.45 692.66) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="9.216" lengthAdjust="spacingAndGlyphs">F</tspan>
+          <tspan x="9.216" y="0" textLength="10.099" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="19.315" y="0" textLength="9.918" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="29.233" y="0" textLength="6.967" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="36.2" y="0" textLength="10.782" lengthAdjust="spacingAndGlyphs">u</tspan>
+          <tspan x="46.982" y="0" textLength="7.128" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="54.11" y="0" textLength="10.099" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="64.209" y="0" textLength="8.011" lengthAdjust="spacingAndGlyphs">s</tspan>
+        </text>
+        <text transform="translate(218.7 719.61) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="6.4" lengthAdjust="spacingAndGlyphs">(</tspan>
+          <tspan x="6.4" y="0" textLength="12.43" lengthAdjust="spacingAndGlyphs">A</tspan>
+        </text>
+        <text transform="translate(237.54 719.61) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="14.19" lengthAdjust="spacingAndGlyphs">X</text>
+        <text transform="translate(251.63 724.56) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="9.19" lengthAdjust="spacingAndGlyphs">0</text>
+        <text transform="translate(251.63 711.32) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000">
+          <tspan x="0" y="0" textLength="6.31" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="6.31" y="0" textLength="10.964" lengthAdjust="spacingAndGlyphs">+</tspan>
+          <tspan x="17.274" y="0" textLength="9.006" lengthAdjust="spacingAndGlyphs">1</tspan>
+        </text>
+        <text transform="translate(278.57 719.61) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.4" lengthAdjust="spacingAndGlyphs">)</text>
+        <text transform="translate(88.35 691.63) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="12.361" lengthAdjust="spacingAndGlyphs">A</tspan>
+          <tspan x="12.361" y="0" textLength="10.954" lengthAdjust="spacingAndGlyphs">d</tspan>
+          <tspan x="23.315" y="0" textLength="5.202" lengthAdjust="spacingAndGlyphs">j</tspan>
+          <tspan x="28.517" y="0" textLength="10.077" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="38.594" y="0" textLength="8.527" lengthAdjust="spacingAndGlyphs">c</tspan>
+          <tspan x="47.12" y="0" textLength="10.26" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="57.381" y="0" textLength="10.954" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="68.335" y="0" textLength="8.527" lengthAdjust="spacingAndGlyphs">c</tspan>
+          <tspan x="76.861" y="0" textLength="9.669" lengthAdjust="spacingAndGlyphs">y</tspan>
+        </text>
+        <text transform="translate(74.43 717.3) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="17.86" lengthAdjust="spacingAndGlyphs">M</tspan>
+          <tspan x="17.86" y="0" textLength="10.095" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="27.955" y="0" textLength="7.091" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="35.046" y="0" textLength="7.254" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="42.3" y="0" textLength="5.027" lengthAdjust="spacingAndGlyphs">i</tspan>
+          <tspan x="47.327" y="0" textLength="9.38" lengthAdjust="spacingAndGlyphs">x</tspan>
+          <tspan x="56.707" y="0" textLength="4.688" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="61.394" y="0" textLength="6.376" lengthAdjust="spacingAndGlyphs">(</tspan>
+        </text>
+        <text transform="translate(142.21 717.3) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="13.57" lengthAdjust="spacingAndGlyphs">A</text>
+        <text transform="translate(155.91 709.79) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000">
+          <tspan x="0" y="0" textLength="6.31" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="6.31" y="0" textLength="10.964" lengthAdjust="spacingAndGlyphs">+</tspan>
+          <tspan x="17.274" y="0" textLength="9.006" lengthAdjust="spacingAndGlyphs">1</tspan>
+        </text>
+        <text transform="translate(182.82 717.3) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.4" lengthAdjust="spacingAndGlyphs">)</text>
+        <text transform="translate(74.6 558.94) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#000000" textLength="11.15" lengthAdjust="spacingAndGlyphs">A</text>
+        <text transform="translate(134.43 558.94) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#778abd" textLength="9.23" lengthAdjust="spacingAndGlyphs">a</text>
+        <text transform="translate(173.21 558.94) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#ffc000" textLength="10.11" lengthAdjust="spacingAndGlyphs">d</text>
+        <text transform="translate(74.9 581.53) rotate(0)" font-family="Lato" font-size="16.8192" font-weight="normal" fill="#000000" textLength="10.46" lengthAdjust="spacingAndGlyphs">B</text>
+        <text transform="translate(134.01 581.53) rotate(0)" font-family="Lato" font-size="16.8192" font-weight="normal" fill="#778abd" textLength="10.09" lengthAdjust="spacingAndGlyphs">b</text>
+        <text transform="translate(154.55 581.53) rotate(0)" font-family="Lato" font-size="16.8192" font-weight="normal" fill="#ec7c30" textLength="8.13" lengthAdjust="spacingAndGlyphs">c</text>
+        <text transform="translate(75.02 604.08) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#000000" textLength="10.27" lengthAdjust="spacingAndGlyphs">C</text>
+        <text transform="translate(95.18 604.08) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#c07992" textLength="9.23" lengthAdjust="spacingAndGlyphs">a</text>
+        <text transform="translate(114.36 604.08) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#7e7f7e" textLength="10.11" lengthAdjust="spacingAndGlyphs">b</text>
+        <text transform="translate(74.26 626.63) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#000000" textLength="11.85" lengthAdjust="spacingAndGlyphs">D</text>
+        <text transform="translate(115.34 626.63) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#7e7f7e" textLength="8.15" lengthAdjust="spacingAndGlyphs">c</text>
+        <text transform="translate(75.45 649.23) rotate(0)" font-family="Lato" font-size="16.8192" font-weight="normal" fill="#000000" textLength="9.38" lengthAdjust="spacingAndGlyphs">E</text>
+        <text transform="translate(94.76 649.23) rotate(0)" font-family="Lato" font-size="16.8192" font-weight="normal" fill="#c07992" textLength="10.09" lengthAdjust="spacingAndGlyphs">d</text>
+        <text transform="translate(94.2 671.78) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#000000" textLength="11.15" lengthAdjust="spacingAndGlyphs">A</text>
+        <text transform="translate(114.15 671.78) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#000000" textLength="10.48" lengthAdjust="spacingAndGlyphs">B</text>
+        <text transform="translate(133.88 671.78) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#000000" textLength="10.27" lengthAdjust="spacingAndGlyphs">C</text>
+        <text transform="translate(152.75 671.78) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#000000" textLength="11.85" lengthAdjust="spacingAndGlyphs">D</text>
+        <text transform="translate(173.55 671.78) rotate(0)" font-family="Lato" font-size="16.9068" font-weight="normal" fill="#000000" textLength="9.4" lengthAdjust="spacingAndGlyphs">E</text>
+        <text transform="translate(94.76 465.96) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="6.332" lengthAdjust="spacingAndGlyphs">(</tspan>
+          <tspan x="6.332" y="0" textLength="7.042" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="13.374" y="0" textLength="10.106" lengthAdjust="spacingAndGlyphs">+</tspan>
+          <tspan x="23.48" y="0" textLength="10.289" lengthAdjust="spacingAndGlyphs">1</tspan>
+          <tspan x="33.769" y="0" textLength="6.332" lengthAdjust="spacingAndGlyphs">)</tspan>
+          <tspan x="40.1" y="0" textLength="6.21" lengthAdjust="spacingAndGlyphs">-</tspan>
+          <tspan x="46.31" y="0" textLength="7.042" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="53.352" y="0" textLength="10.898" lengthAdjust="spacingAndGlyphs">h</tspan>
+        </text>
+        <text transform="translate(88.39 490.35) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="8.164" lengthAdjust="spacingAndGlyphs">s</tspan>
+          <tspan x="8.164" y="0" textLength="10.988" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="19.152" y="0" textLength="10.108" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="29.261" y="0" textLength="10.988" lengthAdjust="spacingAndGlyphs">p</tspan>
+          <tspan x="40.249" y="0" textLength="8.164" lengthAdjust="spacingAndGlyphs">s</tspan>
+          <tspan x="48.413" y="0" textLength="10.988" lengthAdjust="spacingAndGlyphs">h</tspan>
+          <tspan x="59.401" y="0" textLength="11.009" lengthAdjust="spacingAndGlyphs">o</tspan>
+          <tspan x="70.41" y="0" textLength="7.1" lengthAdjust="spacingAndGlyphs">t</tspan>
+        </text>
+        <text transform="translate(254.62 465.8) rotate(0)" font-family="Lato" font-size="17.958" font-weight="normal" fill="#ffffff" textLength="11.87" lengthAdjust="spacingAndGlyphs">A</text>
+        <text transform="translate(227.15 496.71) rotate(0)" font-family="Lato" font-size="17.958" font-weight="normal" fill="#ffffff" textLength="11.15" lengthAdjust="spacingAndGlyphs">B</text>
+        <text transform="translate(200.76 528.14) rotate(0)" font-family="Lato" font-size="17.958" font-weight="normal" fill="#ffffff" textLength="12.63" lengthAdjust="spacingAndGlyphs">D</text>
+        <text transform="translate(255.12 528.14) rotate(0)" font-family="Lato" font-size="17.958" font-weight="normal" fill="#ffffff" textLength="10.95" lengthAdjust="spacingAndGlyphs">C</text>
+        <text transform="translate(201.99 464.9) rotate(0)" font-family="Lato" font-size="17.958" font-weight="normal" fill="#ffffff" textLength="10.02" lengthAdjust="spacingAndGlyphs">E</text>
+        <text transform="translate(373.73 651.23) rotate(-90)" font-family="Lato" font-size="23.5644" font-weight="900" fill="#ffffff">
+          <tspan x="0" y="0" textLength="17.276" lengthAdjust="spacingAndGlyphs">G</tspan>
+          <tspan x="17.276" y="0" textLength="17.873" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="35.149" y="0" textLength="17.873" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="53.021" y="0" textLength="6.222" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="59.243" y="0" textLength="11.472" lengthAdjust="spacingAndGlyphs">L</tspan>
+          <tspan x="70.715" y="0" textLength="13.398" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="84.113" y="0" textLength="12.855" lengthAdjust="spacingAndGlyphs">y</tspan>
+          <tspan x="96.968" y="0" textLength="13.642" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="110.61" y="0" textLength="9.628" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="120.238" y="0" textLength="6.222" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="126.46" y="0" textLength="13.75" lengthAdjust="spacingAndGlyphs">1</tspan>
+        </text>
+        <text transform="translate(80.96 523.83) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="12.333" lengthAdjust="spacingAndGlyphs">A</tspan>
+          <tspan x="12.333" y="0" textLength="10.929" lengthAdjust="spacingAndGlyphs">d</tspan>
+          <tspan x="23.262" y="0" textLength="10.929" lengthAdjust="spacingAndGlyphs">d</tspan>
+          <tspan x="34.191" y="0" textLength="4.669" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="38.86" y="0" textLength="9.627" lengthAdjust="spacingAndGlyphs">v</tspan>
+          <tspan x="48.487" y="0" textLength="10.237" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="58.724" y="0" textLength="7.225" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="65.949" y="0" textLength="7.062" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="73.011" y="0" textLength="10.237" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="83.248" y="0" textLength="9.342" lengthAdjust="spacingAndGlyphs">x</tspan>
+          <tspan x="92.589" y="0" textLength="4.669" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="97.258" y="0" textLength="9.932" lengthAdjust="spacingAndGlyphs">E</tspan>
+        </text>
+        <text transform="translate(419.73 665.16) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="5.397" lengthAdjust="spacingAndGlyphs">I</tspan>
+          <tspan x="5.397" y="0" textLength="10.855" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="16.253" y="0" textLength="7.014" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="23.267" y="0" textLength="10.168" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="33.435" y="0" textLength="7.176" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="40.611" y="0" textLength="16.434" lengthAdjust="spacingAndGlyphs">m</tspan>
+          <tspan x="57.046" y="0" textLength="10.168" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="67.214" y="0" textLength="10.855" lengthAdjust="spacingAndGlyphs">d</tspan>
+          <tspan x="78.069" y="0" textLength="4.973" lengthAdjust="spacingAndGlyphs">i</tspan>
+          <tspan x="83.042" y="0" textLength="9.986" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="93.028" y="0" textLength="7.014" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="100.042" y="0" textLength="10.168" lengthAdjust="spacingAndGlyphs">e</tspan>
+        </text>
+        <text transform="translate(409.48 692.1) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="9.31" lengthAdjust="spacingAndGlyphs">F</tspan>
+          <tspan x="9.31" y="0" textLength="10.202" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="19.512" y="0" textLength="10.02" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="29.532" y="0" textLength="7.038" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="36.571" y="0" textLength="10.892" lengthAdjust="spacingAndGlyphs">u</tspan>
+          <tspan x="47.463" y="0" textLength="7.201" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="54.663" y="0" textLength="10.202" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="64.866" y="0" textLength="8.093" lengthAdjust="spacingAndGlyphs">s</tspan>
+          <tspan x="72.959" y="0" textLength="4.653" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="77.612" y="0" textLength="6.328" lengthAdjust="spacingAndGlyphs">(</tspan>
+        </text>
+        <text transform="translate(493.43 692.1) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="14.19" lengthAdjust="spacingAndGlyphs">X</text>
+        <text transform="translate(507.52 697.06) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="9.19" lengthAdjust="spacingAndGlyphs">1</text>
+        <text transform="translate(507.52 683.82) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000">
+          <tspan x="0" y="0" textLength="6.31" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="6.31" y="0" textLength="10.964" lengthAdjust="spacingAndGlyphs">+</tspan>
+          <tspan x="17.274" y="0" textLength="9.006" lengthAdjust="spacingAndGlyphs">1</tspan>
+        </text>
+        <text transform="translate(534.48 692.1) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.4" lengthAdjust="spacingAndGlyphs">)</text>
+        <text transform="translate(399.23 522.21) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="14.22" lengthAdjust="spacingAndGlyphs">X</text>
+        <text transform="translate(413.33 527.16) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="9.19" lengthAdjust="spacingAndGlyphs">1</text>
+        <text transform="translate(413.33 513.93) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="6.46" lengthAdjust="spacingAndGlyphs">t</text>
+        <text transform="translate(587.82 653.11) rotate(-90)" font-family="Lato" font-size="23.5644" font-weight="900" fill="#ffffff">
+          <tspan x="0" y="0" textLength="17.276" lengthAdjust="spacingAndGlyphs">G</tspan>
+          <tspan x="17.276" y="0" textLength="17.873" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="35.149" y="0" textLength="17.873" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="53.021" y="0" textLength="6.222" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="59.243" y="0" textLength="11.472" lengthAdjust="spacingAndGlyphs">L</tspan>
+          <tspan x="70.715" y="0" textLength="13.398" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="84.113" y="0" textLength="12.855" lengthAdjust="spacingAndGlyphs">y</tspan>
+          <tspan x="96.968" y="0" textLength="13.642" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="110.61" y="0" textLength="9.628" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="120.238" y="0" textLength="6.222" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="126.46" y="0" textLength="13.75" lengthAdjust="spacingAndGlyphs">2</tspan>
+        </text>
+        <text transform="translate(851.43 659.52) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="13.803" lengthAdjust="spacingAndGlyphs">O</tspan>
+          <tspan x="13.803" y="0" textLength="10.965" lengthAdjust="spacingAndGlyphs">u</tspan>
+          <tspan x="24.769" y="0" textLength="7.086" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="31.854" y="0" textLength="10.965" lengthAdjust="spacingAndGlyphs">p</tspan>
+          <tspan x="42.819" y="0" textLength="10.965" lengthAdjust="spacingAndGlyphs">u</tspan>
+          <tspan x="53.784" y="0" textLength="7.086" lengthAdjust="spacingAndGlyphs">t</tspan>
+        </text>
+        <text transform="translate(845.65 683.9) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="9.259" lengthAdjust="spacingAndGlyphs">F</tspan>
+          <tspan x="9.259" y="0" textLength="10.147" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="19.406" y="0" textLength="9.965" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="29.371" y="0" textLength="7.0" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="36.371" y="0" textLength="10.833" lengthAdjust="spacingAndGlyphs">u</tspan>
+          <tspan x="47.203" y="0" textLength="7.161" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="54.365" y="0" textLength="10.147" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="64.511" y="0" textLength="8.049" lengthAdjust="spacingAndGlyphs">s</tspan>
+        </text>
+        <text transform="translate(855.14 710.85) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.41" lengthAdjust="spacingAndGlyphs">(</text>
+        <text transform="translate(861.54 710.85) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="14.22" lengthAdjust="spacingAndGlyphs">X</text>
+        <text transform="translate(875.69 715.81) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="9.19" lengthAdjust="spacingAndGlyphs">3</text>
+        <text transform="translate(875.69 702.57) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000">
+          <tspan x="0" y="0" textLength="6.315" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="6.315" y="0" textLength="10.972" lengthAdjust="spacingAndGlyphs">+</tspan>
+          <tspan x="17.287" y="0" textLength="9.013" lengthAdjust="spacingAndGlyphs">1</tspan>
+        </text>
+        <text transform="translate(902.59 710.85) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.41" lengthAdjust="spacingAndGlyphs">)</text>
+        <text transform="translate(801.32 651.57) rotate(-90)" font-family="Lato" font-size="23.5644" font-weight="900" fill="#ffffff">
+          <tspan x="0" y="0" textLength="17.276" lengthAdjust="spacingAndGlyphs">G</tspan>
+          <tspan x="17.276" y="0" textLength="17.873" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="35.149" y="0" textLength="17.873" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="53.021" y="0" textLength="6.222" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="59.243" y="0" textLength="11.472" lengthAdjust="spacingAndGlyphs">L</tspan>
+          <tspan x="70.715" y="0" textLength="13.398" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="84.113" y="0" textLength="12.855" lengthAdjust="spacingAndGlyphs">y</tspan>
+          <tspan x="96.968" y="0" textLength="13.642" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="110.61" y="0" textLength="9.628" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="120.238" y="0" textLength="6.222" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="126.46" y="0" textLength="13.75" lengthAdjust="spacingAndGlyphs">3</tspan>
+        </text>
+        <text transform="translate(632.2 669.51) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="5.395" lengthAdjust="spacingAndGlyphs">I</tspan>
+          <tspan x="5.395" y="0" textLength="10.851" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="16.247" y="0" textLength="7.012" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="23.259" y="0" textLength="10.164" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="33.423" y="0" textLength="7.174" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="40.596" y="0" textLength="16.429" lengthAdjust="spacingAndGlyphs">m</tspan>
+          <tspan x="57.025" y="0" textLength="10.164" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="67.189" y="0" textLength="10.851" lengthAdjust="spacingAndGlyphs">d</tspan>
+          <tspan x="78.04" y="0" textLength="4.971" lengthAdjust="spacingAndGlyphs">i</tspan>
+          <tspan x="83.011" y="0" textLength="9.982" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="92.994" y="0" textLength="7.012" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="100.006" y="0" textLength="10.164" lengthAdjust="spacingAndGlyphs">e</tspan>
+        </text>
+        <text transform="translate(621.95 696.46) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="9.308" lengthAdjust="spacingAndGlyphs">F</tspan>
+          <tspan x="9.308" y="0" textLength="10.2" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="19.508" y="0" textLength="10.018" lengthAdjust="spacingAndGlyphs">a</tspan>
+          <tspan x="29.525" y="0" textLength="7.037" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="36.562" y="0" textLength="10.889" lengthAdjust="spacingAndGlyphs">u</tspan>
+          <tspan x="47.451" y="0" textLength="7.199" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="54.65" y="0" textLength="10.2" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="64.85" y="0" textLength="8.091" lengthAdjust="spacingAndGlyphs">s</tspan>
+          <tspan x="72.941" y="0" textLength="4.652" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="77.593" y="0" textLength="6.327" lengthAdjust="spacingAndGlyphs">(</tspan>
+        </text>
+        <text transform="translate(705.88 696.46) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="14.19" lengthAdjust="spacingAndGlyphs">X</text>
+        <text transform="translate(720.01 701.41) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="9.19" lengthAdjust="spacingAndGlyphs">2</text>
+        <text transform="translate(720.01 688.18) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000">
+          <tspan x="0" y="0" textLength="6.31" lengthAdjust="spacingAndGlyphs">t</tspan>
+          <tspan x="6.31" y="0" textLength="10.964" lengthAdjust="spacingAndGlyphs">+</tspan>
+          <tspan x="17.274" y="0" textLength="9.006" lengthAdjust="spacingAndGlyphs">1</tspan>
+        </text>
+        <text transform="translate(746.91 696.46) rotate(0)" font-family="Lato" font-size="17.958" font-weight="900" fill="#000000" textLength="6.4" lengthAdjust="spacingAndGlyphs">)</text>
+        <text transform="translate(614.72 522.07) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="14.22" lengthAdjust="spacingAndGlyphs">X</text>
+        <text transform="translate(628.82 527.05) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="9.19" lengthAdjust="spacingAndGlyphs">2</text>
+        <text transform="translate(628.82 513.81) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="6.46" lengthAdjust="spacingAndGlyphs">t</text>
+        <text transform="translate(821.74 484.03) rotate(0)" font-family="Liberation Serif" font-size="20.09" font-weight="bold" font-style="italic" fill="#000000" textLength="14.19" lengthAdjust="spacingAndGlyphs">X</text>
+        <text transform="translate(835.83 488.95) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="9.22" lengthAdjust="spacingAndGlyphs">3</text>
+        <text transform="translate(835.83 475.74) rotate(0)" font-family="Liberation Serif" font-size="15.092" font-weight="bold" font-style="italic" fill="#000000" textLength="6.44" lengthAdjust="spacingAndGlyphs">t</text>
+        <text transform="translate(533.97 719.86) rotate(0)" font-family="Lato" font-size="23.5644" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="17.356" lengthAdjust="spacingAndGlyphs">G</tspan>
+          <tspan x="17.356" y="0" textLength="17.956" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="35.312" y="0" textLength="17.956" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="53.268" y="0" textLength="6.25" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="59.518" y="0" textLength="14.904" lengthAdjust="spacingAndGlyphs">K</tspan>
+          <tspan x="74.422" y="0" textLength="13.705" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="88.128" y="0" textLength="9.673" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="97.8" y="0" textLength="14.632" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="112.432" y="0" textLength="13.705" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="126.137" y="0" textLength="6.703" lengthAdjust="spacingAndGlyphs">l</tspan>
+        </text>
+        <text transform="translate(1014.69 647.05) rotate(-90)" font-family="Lato" font-size="26.980800000000002" font-weight="900" fill="#000000">
+          <tspan x="0" y="0" textLength="17.219" lengthAdjust="spacingAndGlyphs">R</tspan>
+          <tspan x="17.219" y="0" textLength="20.155" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="37.375" y="0" textLength="20.155" lengthAdjust="spacingAndGlyphs">N</tspan>
+          <tspan x="57.53" y="0" textLength="7.016" lengthAdjust="spacingAndGlyphs"> </tspan>
+          <tspan x="64.546" y="0" textLength="16.73" lengthAdjust="spacingAndGlyphs">K</tspan>
+          <tspan x="81.276" y="0" textLength="15.384" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="96.66" y="0" textLength="10.858" lengthAdjust="spacingAndGlyphs">r</tspan>
+          <tspan x="107.518" y="0" textLength="16.424" lengthAdjust="spacingAndGlyphs">n</tspan>
+          <tspan x="123.942" y="0" textLength="15.384" lengthAdjust="spacingAndGlyphs">e</tspan>
+          <tspan x="139.326" y="0" textLength="7.524" lengthAdjust="spacingAndGlyphs">l</tspan>
+        </text>
+        <text transform="translate(463.07 390.07) rotate(0)" font-family="Lato" font-size="23.5644" font-weight="900" fill="#ffffff">
+          <tspan x="0" y="0" textLength="17.017" lengthAdjust="spacingAndGlyphs">D</tspan>
+          <tspan x="17.017" y="0" textLength="15.207" lengthAdjust="spacingAndGlyphs">R</tspan>
+          <tspan x="32.224" y="0" textLength="16.369" lengthAdjust="spacingAndGlyphs">A</tspan>
+          <tspan x="48.593" y="0" textLength="23.607" lengthAdjust="spacingAndGlyphs">M</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

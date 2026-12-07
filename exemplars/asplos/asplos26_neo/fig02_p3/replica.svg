@@ -1,0 +1,512 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2137" height="443" viewBox="0 0 2137 443">
+  <rect x="0" y="0" width="2137" height="443" fill="#ffffff" />
+  <g id="figure" stroke="#000000" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+    <g id="gaussian-parameters">
+      <defs>
+        <radialGradient id="glow-redBig-604.34" gradientUnits="userSpaceOnUse" cx="604.34" cy="179.41" r="121.73">
+          <stop offset="0.0" stop-color="#fd2708" />
+          <stop offset="0.1" stop-color="#fd372b" />
+          <stop offset="0.2" stop-color="#fd4943" />
+          <stop offset="0.3" stop-color="#fd615c" />
+          <stop offset="0.4" stop-color="#fd7774" />
+          <stop offset="0.5" stop-color="#fd8c8b" />
+          <stop offset="0.6" stop-color="#fda1a0" />
+          <stop offset="0.7" stop-color="#feb5b4" />
+          <stop offset="0.8" stop-color="#fec8c7" />
+          <stop offset="0.9" stop-color="#fedada" />
+          <stop offset="1.0" stop-color="#ffeded" />
+        </radialGradient>
+      </defs>
+      <ellipse cx="604.34" cy="179.41" rx="55.99" ry="121.73" transform="rotate(-28.97 604.34 179.41)" fill="url(#glow-redBig-604.34)" opacity="1" stroke-width="5.6" stroke-dasharray="22.4 22.4" stroke-dashoffset="43.8" />
+      <ellipse cx="606.24" cy="182.19" rx="11.2" ry="11.2" transform="rotate(0 606.24 182.19)" fill="#ffffff" />
+      <rect x="22.05" y="159.08" width="425.62" height="179.21" fill="#ffffff" />
+      <line x1="156.45" y1="159.08" x2="156.45" y2="338.29" />
+      <line x1="22.05" y1="203.88" x2="447.67" y2="203.88" />
+      <line x1="22.05" y1="248.68" x2="447.67" y2="248.68" />
+      <line x1="22.05" y1="293.48" x2="447.67" y2="293.48" />
+      <text x="33.64 53.60 71.28 86.68 93.52 103.22 110.05 127.73" y="192.25" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">Position</text>
+      <text x="168.06 185.18 206.87 215.43 242.26 258.80 275.34 292.46 301.02" y="190.93" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">3D Mean (</text>
+      <text x="311.35" y="191.33" stroke="none" fill="#000000" font-family="Liberation Serif" font-size="31" font-style="italic">μ</text>
+      <text x="328.61" y="190.93" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">)</text>
+      <text x="45.04 65.00 82.12 98.66 116.93" y="237.05" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">Shape</text>
+      <text x="168.06 185.18 206.87 215.43 237.67 255.35 270.75 287.29 297.54 304.38 320.92 338.05 354.58 371.12 379.69" y="236.08" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">3D Covariance (</text>
+      <text x="386.78" y="236.48000000000002" stroke="none" fill="#000000" font-family="Liberation Serif" font-size="31" font-style="normal">Σ</text>
+      <text x="407.27" y="236.08" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">)</text>
+      <text x="35.90 59.31 77.57 94.11 110.65 117.49 127.19" y="281.85" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">Opacity</text>
+      <text x="168.06 191.47 209.73 226.27 242.81 249.65 259.35 274.75 283.31" y="280.88" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">Opacity (</text>
+      <text x="293.17" y="281.28" stroke="none" fill="#000000" font-family="Liberation Serif" font-size="31" font-style="italic">o</text>
+      <text x="308.10" y="280.88" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">)</text>
+      <text x="51.90 74.14 91.82 98.65 116.33" y="326.65" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">Color</text>
+      <text x="168.06 188.02 210.26 218.82 241.06 258.74 275.27 299.88 316.42 323.26 339.80 356.93 366.63 382.03 390.59" y="325.68" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">SH Coeﬃcients (</text>
+      <text x="397.99" y="326.08" stroke="none" fill="#000000" font-family="Liberation Serif" font-size="31" font-style="italic">sh</text>
+      <text x="429.38" y="325.68" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">)</text>
+      <ellipse cx="447.86" cy="180.5" rx="7.7" ry="7.7" transform="rotate(0 447.86 180.5)" fill="#000000" stroke="none" />
+      <polyline points="447.86,180.5 578.0009238993971,181.57663994571223" fill="none" stroke-width="4.2" />
+      <polygon points="605,181.8 577.9181979533646,191.57629776075035 578.0836498454296,171.5769821306741" fill="#000000" stroke="none" />
+      <ellipse cx="447.86" cy="226.3" rx="7.7" ry="7.7" transform="rotate(0 447.86 226.3)" fill="#000000" stroke="none" />
+      <polyline points="447.86,226.3 535.0017510658821,227.29250285952028" fill="none" stroke-width="4.2" />
+      <polygon points="562,227.6 534.8878632360748,237.29185431660096 535.1156388956894,217.2931514024396" fill="#000000" stroke="none" />
+      <ellipse cx="447.86" cy="271.13" rx="7.7" ry="7.7" transform="rotate(0 447.86 271.13)" fill="#000000" stroke="none" />
+      <polyline points="447.86,271.13 558.1,271.13 608.3574771522789,246.4869712701645" fill="none" stroke-width="4.2" />
+      <polygon points="632.6,234.6 612.7600591041917,255.46568343598716 603.9548952003661,237.50825910434185" fill="#000000" stroke="none" />
+      <ellipse cx="447.86" cy="317.9" rx="7.7" ry="7.7" transform="rotate(0 447.86 317.9)" fill="#000000" stroke="none" />
+      <polyline points="447.86,317.9 473.6069863030819,318.48582448926237" fill="none" stroke-width="4.2" />
+      <polygon points="500.6,319.1 473.37951389169757,328.48323696960244 473.8344587144662,308.4884120089223" fill="#000000" stroke="none" />
+      <text x="505.45 526.55 549.93 571.02 579.59 588.15 596.13 613.25 630.37 647.50 656.06 664.62 681.75 690.31 698.87 716.00" y="327.36" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">RGB: (255, 0, 0)</text>
+    </g>
+    <g id="frustum-culling">
+      <line x1="1037.82" y1="62.3" x2="744.02" y2="134.94" />
+      <line x1="1037.82" y1="62.3" x2="878.3" y2="319.73" />
+      <line x1="1037.82" y1="62.3" x2="977.51" y2="114.1" />
+      <line x1="1037.82" y1="62.3" x2="975.18" y2="99.28" />
+      <line x1="744.02" y1="316.53" x2="943.59" y2="139.63" />
+      <polygon points="935.69,89.19 975.18,99.28 983.08,149.72 943.59,139.63" fill="none" />
+      <line x1="945.5625" y1="91.7125" x2="953.4625000000001" y2="142.1525" />
+      <line x1="937.6650000000001" y1="101.8" x2="977.155" y2="111.89" />
+      <line x1="955.435" y1="94.235" x2="963.335" y2="144.675" />
+      <line x1="939.6400000000001" y1="114.41" x2="979.13" y2="124.5" />
+      <line x1="965.3075" y1="96.7575" x2="973.2075" y2="147.1975" />
+      <line x1="941.615" y1="127.02" x2="981.105" y2="137.11" />
+      <defs>
+        <radialGradient id="glow-yellow-867.71" gradientUnits="userSpaceOnUse" cx="867.71" cy="226.63" r="48.47">
+          <stop offset="0.0" stop-color="#edf009" />
+          <stop offset="0.1" stop-color="#eef11f" />
+          <stop offset="0.2" stop-color="#eff23a" />
+          <stop offset="0.3" stop-color="#f1f34f" />
+          <stop offset="0.4" stop-color="#f1f463" />
+          <stop offset="0.5" stop-color="#f3f475" />
+          <stop offset="0.6" stop-color="#f4f586" />
+          <stop offset="0.7" stop-color="#f6f799" />
+          <stop offset="0.8" stop-color="#f8f8b0" />
+          <stop offset="0.9" stop-color="#fafac6" />
+          <stop offset="1.0" stop-color="#fcfcde" />
+        </radialGradient>
+      </defs>
+      <ellipse cx="867.71" cy="226.63" rx="48.47" ry="26.57" transform="rotate(-5.11 867.71 226.63)" fill="url(#glow-yellow-867.71)" opacity="1" />
+      <defs>
+        <radialGradient id="glow-green-838.16" gradientUnits="userSpaceOnUse" cx="838.16" cy="185.84" r="39.77">
+          <stop offset="0.0" stop-color="#11bc08" />
+          <stop offset="0.1" stop-color="#28c01b" />
+          <stop offset="0.2" stop-color="#40c534" />
+          <stop offset="0.3" stop-color="#53c948" />
+          <stop offset="0.4" stop-color="#60cd56" />
+          <stop offset="0.5" stop-color="#71d167" />
+          <stop offset="0.6" stop-color="#81d678" />
+          <stop offset="0.7" stop-color="#90da88" />
+          <stop offset="0.8" stop-color="#a0df9a" />
+          <stop offset="0.9" stop-color="#b5e5af" />
+          <stop offset="1.0" stop-color="#c4ebbf" />
+        </radialGradient>
+      </defs>
+      <ellipse cx="838.16" cy="185.84" rx="31.88" ry="39.77" transform="rotate(0 838.16 185.84)" fill="url(#glow-green-838.16)" opacity="1" />
+      <defs>
+        <radialGradient id="glow-red-800.86" gradientUnits="userSpaceOnUse" cx="800.86" cy="219.66" r="76.84">
+          <stop offset="0.0" stop-color="#fd2708" />
+          <stop offset="0.1" stop-color="#fd301f" />
+          <stop offset="0.2" stop-color="#fd4038" />
+          <stop offset="0.3" stop-color="#fd524d" />
+          <stop offset="0.4" stop-color="#fd6562" />
+          <stop offset="0.5" stop-color="#fd7674" />
+          <stop offset="0.6" stop-color="#fd8786" />
+          <stop offset="0.7" stop-color="#fd9999" />
+          <stop offset="0.8" stop-color="#feb2b1" />
+          <stop offset="0.9" stop-color="#fecaca" />
+          <stop offset="1.0" stop-color="#fee1e1" />
+        </radialGradient>
+      </defs>
+      <ellipse cx="800.86" cy="219.66" rx="18.74" ry="76.84" transform="rotate(-28.97 800.86 219.66)" fill="url(#glow-red-800.86)" opacity="1" />
+      <defs>
+        <radialGradient id="glow-blue-911.67" gradientUnits="userSpaceOnUse" cx="911.67" cy="149.29" r="23.86">
+          <stop offset="0.0" stop-color="#0733ff" />
+          <stop offset="0.1" stop-color="#1637ff" />
+          <stop offset="0.2" stop-color="#2e45ff" />
+          <stop offset="0.3" stop-color="#4051ff" />
+          <stop offset="0.4" stop-color="#5561ff" />
+          <stop offset="0.5" stop-color="#6670ff" />
+          <stop offset="0.6" stop-color="#757dff" />
+          <stop offset="0.7" stop-color="#878dff" />
+          <stop offset="0.8" stop-color="#979bff" />
+          <stop offset="0.9" stop-color="#aaadff" />
+          <stop offset="1.0" stop-color="#bbbfff" />
+        </radialGradient>
+      </defs>
+      <ellipse cx="911.67" cy="149.29" rx="19.13" ry="23.86" transform="rotate(0 911.67 149.29)" fill="url(#glow-blue-911.67)" opacity="1" />
+      <ellipse cx="1024.44" cy="248.89" rx="23.6" ry="56.36" transform="rotate(-19.57 1024.44 248.89)" fill="#ffffff" stroke-dasharray="5.6 5.6" />
+      <ellipse cx="986.9" cy="273.91" rx="37.36" ry="35.99" transform="rotate(0 986.9 273.91)" fill="#ffffff" stroke-dasharray="5.6 5.6" />
+      <ellipse cx="951.94" cy="281.45" rx="34.64" ry="19.57" transform="rotate(-31.93 951.94 281.45)" fill="#ffffff" stroke-dasharray="5.6 5.6" />
+      <ellipse cx="841.2" cy="62.92" rx="22.64" ry="25.58" transform="rotate(0 841.2 62.92)" fill="#ffffff" stroke-dasharray="5.6 5.6" />
+      <ellipse cx="813.27" cy="55.38" rx="24.9" ry="29.39" transform="rotate(0 813.27 55.38)" fill="#ffffff" stroke-dasharray="5.6 5.6" />
+      <ellipse cx="792.41" cy="89" rx="25.31" ry="19.97" transform="rotate(-31.94 792.41 89)" fill="#ffffff" stroke-dasharray="5.6 5.6" />
+      <line x1="798.76" y1="42.1" x2="839.56" y2="82.9" stroke="#ff0000" stroke-width="5.5" />
+      <line x1="798.76" y1="82.9" x2="839.56" y2="42.1" stroke="#ff0000" stroke-width="5.5" />
+      <line x1="970.63" y1="228.52" x2="1022.63" y2="280.52" stroke="#ff0000" stroke-width="7" />
+      <line x1="970.63" y1="280.52" x2="1022.63" y2="228.52" stroke="#ff0000" stroke-width="7" />
+      <g id="culling-camera" transform="translate(1019.92 57.27) rotate(-36.86) scale(1.16 1.263)" stroke="none" fill="#000000">
+        <path d="M0 0 H33.6 V26.7 H0 V21 L-10 24 V0 L0 4 Z" />
+        <circle cx="8.43" cy="-6.74" r="11.5" />
+        <circle cx="8.43" cy="-6.74" r="6.82" fill="#ffffff" />
+        <circle cx="25.75" cy="-4.02" r="8.87" />
+        <circle cx="25.75" cy="-4.02" r="4.1899999999999995" fill="#ffffff" />
+      </g>
+    </g>
+    <g id="feature-extraction">
+      <polygon points="1262.67,48.16 1316.89,73.64 1314.31,147.81 1260.09,122.33" fill="none" />
+      <line x1="1276.2250000000001" y1="54.53" x2="1273.645" y2="128.7" />
+      <line x1="1262.025" y1="66.7025" x2="1316.2450000000001" y2="92.1825" />
+      <line x1="1289.7800000000002" y1="60.9" x2="1287.1999999999998" y2="135.07" />
+      <line x1="1261.38" y1="85.245" x2="1315.6" y2="110.725" />
+      <line x1="1303.335" y1="67.27" x2="1300.7549999999999" y2="141.44" />
+      <line x1="1260.735" y1="103.7875" x2="1314.955" y2="129.26749999999998" />
+      <defs>
+        <radialGradient id="glow-red-1284.88" gradientUnits="userSpaceOnUse" cx="1284.88" cy="99.69" r="28.99">
+          <stop offset="0.0" stop-color="#fd2708" />
+          <stop offset="0.1" stop-color="#fd301f" />
+          <stop offset="0.2" stop-color="#fd4038" />
+          <stop offset="0.3" stop-color="#fd524d" />
+          <stop offset="0.4" stop-color="#fd6562" />
+          <stop offset="0.5" stop-color="#fd7674" />
+          <stop offset="0.6" stop-color="#fd8786" />
+          <stop offset="0.7" stop-color="#fd9999" />
+          <stop offset="0.8" stop-color="#feb2b1" />
+          <stop offset="0.9" stop-color="#fecaca" />
+          <stop offset="1.0" stop-color="#fee1e1" />
+        </radialGradient>
+      </defs>
+      <ellipse cx="1284.88" cy="99.69" rx="14.18" ry="28.99" transform="rotate(-29.33 1284.88 99.69)" fill="url(#glow-red-1284.88)" opacity="1" />
+      <defs>
+        <radialGradient id="glow-red-1134.76" gradientUnits="userSpaceOnUse" cx="1134.76" cy="96.4" r="61.07">
+          <stop offset="0.0" stop-color="#fd2708" />
+          <stop offset="0.1" stop-color="#fd301f" />
+          <stop offset="0.2" stop-color="#fd4038" />
+          <stop offset="0.3" stop-color="#fd524d" />
+          <stop offset="0.4" stop-color="#fd6562" />
+          <stop offset="0.5" stop-color="#fd7674" />
+          <stop offset="0.6" stop-color="#fd8786" />
+          <stop offset="0.7" stop-color="#fd9999" />
+          <stop offset="0.8" stop-color="#feb2b1" />
+          <stop offset="0.9" stop-color="#fecaca" />
+          <stop offset="1.0" stop-color="#fee1e1" />
+        </radialGradient>
+      </defs>
+      <ellipse cx="1134.76" cy="96.4" rx="32.65" ry="61.07" transform="rotate(-29.32 1134.76 96.4)" fill="url(#glow-red-1134.76)" opacity="1" />
+      <line x1="1373.96" y1="106.96" x2="1099.93" y2="167.99" stroke-dasharray="5.6 5.6" />
+      <line x1="1369.26" y1="97.56" x2="1097.14" y2="34.25" stroke-dasharray="5.6 5.6" />
+      <g id="projection-camera" transform="translate(1379.6 90.9) rotate(0) scale(1)" stroke="none" fill="#000000">
+        <path d="M0 0 H33.6 V26.7 H0 V21 L-10 24 V0 L0 4 Z" />
+        <circle cx="8.43" cy="-6.74" r="11.5" />
+        <circle cx="8.43" cy="-6.74" r="6.82" fill="#ffffff" />
+        <circle cx="25.75" cy="-4.02" r="8.87" />
+        <circle cx="25.75" cy="-4.02" r="4.1899999999999995" fill="#ffffff" />
+      </g>
+      <text x="1097.57" y="199.07" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">(</text>
+      <text x="1174.05" y="199.07" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">)</text>
+      <text x="1236.28" y="199.83" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">(</text>
+      <text x="1338.45" y="199.83" stroke="none" fill="#000000" font-family="Inter" font-size="30.8" transform="translate(-0.4 0.4)">)</text>
+      <text x="1108.53" y="202.82" stroke="none" fill="#000000" font-family="Liberation Serif" font-size="37" font-style="italic">μ</text>
+      <text x="1129.3" y="202.82" stroke="none" fill="#000000" font-family="Liberation Serif" font-size="37" font-style="normal">,</text>
+      <text x="1147.1" y="202.82" stroke="none" fill="#000000" font-family="Liberation Serif" font-size="39" font-style="normal">Σ</text>
+      <text x="1251.49" y="201.68" stroke="none" fill="#000000" font-family="Liberation Serif" font-size="37" font-style="italic">μ</text>
+      <text x="1272.5" y="200.6" stroke="none" fill="#000000" font-family="Liberation Serif" font-size="37" font-style="normal">′</text>
+      <text x="1285.5" y="201.68" stroke="none" fill="#000000" font-family="Liberation Serif" font-size="37" font-style="normal">,</text>
+      <text x="1300.4" y="201.68" stroke="none" fill="#000000" font-family="Liberation Serif" font-size="39" font-style="normal">Σ</text>
+      <text x="1324.4" y="200.6" stroke="none" fill="#000000" font-family="Liberation Serif" font-size="37" font-style="normal">′</text>
+      <g id="feature-red">
+        <rect x="1078.54" y="230.77" width="81.07" height="81.84" fill="#ffffff" stroke="none" />
+        <defs>
+          <radialGradient id="glow-red-1114.44" gradientUnits="userSpaceOnUse" cx="1114.44" cy="272.01" r="46.4">
+            <stop offset="0.0" stop-color="#fd2708" />
+            <stop offset="0.1" stop-color="#fd301f" />
+            <stop offset="0.2" stop-color="#fd4038" />
+            <stop offset="0.3" stop-color="#fd524d" />
+            <stop offset="0.4" stop-color="#fd6562" />
+            <stop offset="0.5" stop-color="#fd7674" />
+            <stop offset="0.6" stop-color="#fd8786" />
+            <stop offset="0.7" stop-color="#fd9999" />
+            <stop offset="0.8" stop-color="#feb2b1" />
+            <stop offset="0.9" stop-color="#fecaca" />
+            <stop offset="1.0" stop-color="#fee1e1" />
+          </radialGradient>
+        </defs>
+        <ellipse cx="1114.44" cy="272.01" rx="19.86" ry="46.4" transform="rotate(-36.65 1114.44 272.01)" fill="url(#glow-red-1114.44)" opacity="1" />
+        <polygon points="1078.54,230.77 1159.61,230.77 1159.61,312.61 1078.54,312.61" fill="none" />
+        <line x1="1098.8075" y1="230.77" x2="1098.8075" y2="312.61" />
+        <line x1="1078.54" y1="251.23000000000002" x2="1159.61" y2="251.23000000000002" />
+        <line x1="1119.0749999999998" y1="230.77" x2="1119.0749999999998" y2="312.61" />
+        <line x1="1078.54" y1="271.69" x2="1159.61" y2="271.69" />
+        <line x1="1139.3425" y1="230.77" x2="1139.3425" y2="312.61" />
+        <line x1="1078.54" y1="292.15000000000003" x2="1159.61" y2="292.15000000000003" />
+      </g>
+      <g id="feature-blue">
+        <rect x="1171.4" y="231.09" width="81.07" height="81.84" fill="#ffffff" stroke="none" />
+        <defs>
+          <radialGradient id="glow-blue-1227.7" gradientUnits="userSpaceOnUse" cx="1227.7" cy="258.42" r="15.56">
+            <stop offset="0.0" stop-color="#0733ff" />
+            <stop offset="0.1" stop-color="#1637ff" />
+            <stop offset="0.2" stop-color="#2e45ff" />
+            <stop offset="0.3" stop-color="#4051ff" />
+            <stop offset="0.4" stop-color="#5561ff" />
+            <stop offset="0.5" stop-color="#6670ff" />
+            <stop offset="0.6" stop-color="#757dff" />
+            <stop offset="0.7" stop-color="#878dff" />
+            <stop offset="0.8" stop-color="#979bff" />
+            <stop offset="0.9" stop-color="#aaadff" />
+            <stop offset="1.0" stop-color="#bbbfff" />
+          </radialGradient>
+        </defs>
+        <ellipse cx="1227.7" cy="258.42" rx="15.56" ry="15.34" transform="rotate(0 1227.7 258.42)" fill="url(#glow-blue-1227.7)" opacity="1" />
+        <polygon points="1171.4,231.09 1252.47,231.09 1252.47,312.93 1171.4,312.93" fill="none" />
+        <line x1="1191.6675" y1="231.09" x2="1191.6675" y2="312.93" />
+        <line x1="1171.4" y1="251.55" x2="1252.47" y2="251.55" />
+        <line x1="1211.935" y1="231.09" x2="1211.935" y2="312.93" />
+        <line x1="1171.4" y1="272.01" x2="1252.47" y2="272.01" />
+        <line x1="1232.2025" y1="231.09" x2="1232.2025" y2="312.93" />
+        <line x1="1171.4" y1="292.47" x2="1252.47" y2="292.47" />
+      </g>
+      <g id="feature-green">
+        <rect x="1264.26" y="231.09" width="81.07" height="81.84" fill="#ffffff" stroke="none" />
+        <defs>
+          <radialGradient id="glow-green-1304.86" gradientUnits="userSpaceOnUse" cx="1304.86" cy="272.89" r="31.13">
+            <stop offset="0.0" stop-color="#11bc08" />
+            <stop offset="0.1" stop-color="#28c01b" />
+            <stop offset="0.2" stop-color="#40c534" />
+            <stop offset="0.3" stop-color="#53c948" />
+            <stop offset="0.4" stop-color="#60cd56" />
+            <stop offset="0.5" stop-color="#71d167" />
+            <stop offset="0.6" stop-color="#81d678" />
+            <stop offset="0.7" stop-color="#90da88" />
+            <stop offset="0.8" stop-color="#a0df9a" />
+            <stop offset="0.9" stop-color="#b5e5af" />
+            <stop offset="1.0" stop-color="#c4ebbf" />
+          </radialGradient>
+        </defs>
+        <ellipse cx="1304.86" cy="272.89" rx="31.13" ry="30.69" transform="rotate(0 1304.86 272.89)" fill="url(#glow-green-1304.86)" opacity="1" />
+        <polygon points="1264.26,231.09 1345.33,231.09 1345.33,312.93 1264.26,312.93" fill="none" />
+        <line x1="1284.5275" y1="231.09" x2="1284.5275" y2="312.93" />
+        <line x1="1264.26" y1="251.55" x2="1345.33" y2="251.55" />
+        <line x1="1304.795" y1="231.09" x2="1304.795" y2="312.93" />
+        <line x1="1264.26" y1="272.01" x2="1345.33" y2="272.01" />
+        <line x1="1325.0625" y1="231.09" x2="1325.0625" y2="312.93" />
+        <line x1="1264.26" y1="292.47" x2="1345.33" y2="292.47" />
+      </g>
+      <g id="feature-yellow">
+        <rect x="1357.8" y="231.09" width="81.07" height="81.84" fill="#ffffff" stroke="none" />
+        <defs>
+          <radialGradient id="glow-yellow-1398.34" gradientUnits="userSpaceOnUse" cx="1398.34" cy="286.69" r="40.11">
+            <stop offset="0.0" stop-color="#edf009" />
+            <stop offset="0.1" stop-color="#eef11f" />
+            <stop offset="0.2" stop-color="#eff23a" />
+            <stop offset="0.3" stop-color="#f1f34f" />
+            <stop offset="0.4" stop-color="#f1f463" />
+            <stop offset="0.5" stop-color="#f3f475" />
+            <stop offset="0.6" stop-color="#f4f586" />
+            <stop offset="0.7" stop-color="#f6f799" />
+            <stop offset="0.8" stop-color="#f8f8b0" />
+            <stop offset="0.9" stop-color="#fafac6" />
+            <stop offset="1.0" stop-color="#fcfcde" />
+          </radialGradient>
+        </defs>
+        <ellipse cx="1398.34" cy="286.69" rx="40.11" ry="17.02" transform="rotate(-4.04 1398.34 286.69)" fill="url(#glow-yellow-1398.34)" opacity="1" />
+        <polygon points="1357.8,231.09 1438.87,231.09 1438.87,312.93 1357.8,312.93" fill="none" />
+        <line x1="1378.0674999999999" y1="231.09" x2="1378.0674999999999" y2="312.93" />
+        <line x1="1357.8" y1="251.55" x2="1438.87" y2="251.55" />
+        <line x1="1398.335" y1="231.09" x2="1398.335" y2="312.93" />
+        <line x1="1357.8" y1="272.01" x2="1438.87" y2="272.01" />
+        <line x1="1418.6025" y1="231.09" x2="1418.6025" y2="312.93" />
+        <line x1="1357.8" y1="292.47" x2="1438.87" y2="292.47" />
+      </g>
+    </g>
+    <g id="depth-sorting">
+      <g id="depth-red">
+        <rect x="1635.55" y="106.21" width="153.88" height="153.88" fill="#ffffff" stroke="none" />
+        <defs>
+          <radialGradient id="glow-red-1703.69" gradientUnits="userSpaceOnUse" cx="1703.69" cy="183.75" r="86.56">
+            <stop offset="0.0" stop-color="#fd2708" />
+            <stop offset="0.1" stop-color="#fd301f" />
+            <stop offset="0.2" stop-color="#fd4038" />
+            <stop offset="0.3" stop-color="#fd524d" />
+            <stop offset="0.4" stop-color="#fd6562" />
+            <stop offset="0.5" stop-color="#fd7674" />
+            <stop offset="0.6" stop-color="#fd8786" />
+            <stop offset="0.7" stop-color="#fd9999" />
+            <stop offset="0.8" stop-color="#feb2b1" />
+            <stop offset="0.9" stop-color="#fecaca" />
+            <stop offset="1.0" stop-color="#fee1e1" />
+          </radialGradient>
+        </defs>
+        <ellipse cx="1703.69" cy="183.75" rx="38.47" ry="86.56" transform="rotate(-37.01 1703.69 183.75)" fill="url(#glow-red-1703.69)" opacity="1" />
+        <polygon points="1635.55,106.21 1789.4299999999998,106.21 1789.4299999999998,260.09 1635.55,260.09" fill="none" />
+        <line x1="1674.02" y1="106.21" x2="1674.02" y2="260.09" />
+        <line x1="1635.55" y1="144.68" x2="1789.4299999999998" y2="144.68" />
+        <line x1="1712.4899999999998" y1="106.21" x2="1712.4899999999998" y2="260.09" />
+        <line x1="1635.55" y1="183.14999999999998" x2="1789.4299999999998" y2="183.14999999999998" />
+        <line x1="1750.9599999999998" y1="106.21" x2="1750.9599999999998" y2="260.09" />
+        <line x1="1635.55" y1="221.62" x2="1789.4299999999998" y2="221.62" />
+      </g>
+      <g id="depth-green">
+        <rect x="1576.74" y="126.91" width="153.88" height="153.88" fill="#ffffff" stroke="none" />
+        <defs>
+          <radialGradient id="glow-green-1653.8" gradientUnits="userSpaceOnUse" cx="1653.8" cy="205.5" r="59.1">
+            <stop offset="0.0" stop-color="#11bc08" />
+            <stop offset="0.1" stop-color="#28c01b" />
+            <stop offset="0.2" stop-color="#40c534" />
+            <stop offset="0.3" stop-color="#53c948" />
+            <stop offset="0.4" stop-color="#60cd56" />
+            <stop offset="0.5" stop-color="#71d167" />
+            <stop offset="0.6" stop-color="#81d678" />
+            <stop offset="0.7" stop-color="#90da88" />
+            <stop offset="0.8" stop-color="#a0df9a" />
+            <stop offset="0.9" stop-color="#b5e5af" />
+            <stop offset="1.0" stop-color="#c4ebbf" />
+          </radialGradient>
+        </defs>
+        <ellipse cx="1653.8" cy="205.5" rx="59.1" ry="57.71" transform="rotate(0 1653.8 205.5)" fill="url(#glow-green-1653.8)" opacity="1" />
+        <polygon points="1576.74,126.91 1730.62,126.91 1730.62,280.78999999999996 1576.74,280.78999999999996" fill="none" />
+        <line x1="1615.21" y1="126.91" x2="1615.21" y2="280.78999999999996" />
+        <line x1="1576.74" y1="165.38" x2="1730.62" y2="165.38" />
+        <line x1="1653.6799999999998" y1="126.91" x2="1653.6799999999998" y2="280.78999999999996" />
+        <line x1="1576.74" y1="203.84999999999997" x2="1730.62" y2="203.84999999999997" />
+        <line x1="1692.1499999999999" y1="126.91" x2="1692.1499999999999" y2="280.78999999999996" />
+        <line x1="1576.74" y1="242.31999999999996" x2="1730.62" y2="242.31999999999996" />
+      </g>
+      <g id="depth-yellow">
+        <rect x="1518.58" y="145.72" width="153.88" height="153.88" fill="#ffffff" stroke="none" />
+        <defs>
+          <radialGradient id="glow-yellow-1595.54" gradientUnits="userSpaceOnUse" cx="1595.54" cy="250.25" r="76.19">
+            <stop offset="0.0" stop-color="#edf009" />
+            <stop offset="0.1" stop-color="#eef11f" />
+            <stop offset="0.2" stop-color="#eff23a" />
+            <stop offset="0.3" stop-color="#f1f34f" />
+            <stop offset="0.4" stop-color="#f1f463" />
+            <stop offset="0.5" stop-color="#f3f475" />
+            <stop offset="0.6" stop-color="#f4f586" />
+            <stop offset="0.7" stop-color="#f6f799" />
+            <stop offset="0.8" stop-color="#f8f8b0" />
+            <stop offset="0.9" stop-color="#fafac6" />
+            <stop offset="1.0" stop-color="#fcfcde" />
+          </radialGradient>
+        </defs>
+        <ellipse cx="1595.54" cy="250.25" rx="76.19" ry="31.99" transform="rotate(-4 1595.54 250.25)" fill="url(#glow-yellow-1595.54)" opacity="1" />
+        <polygon points="1518.58,145.72 1672.46,145.72 1672.46,299.6 1518.58,299.6" fill="none" />
+        <line x1="1557.05" y1="145.72" x2="1557.05" y2="299.6" />
+        <line x1="1518.58" y1="184.19" x2="1672.46" y2="184.19" />
+        <line x1="1595.52" y1="145.72" x2="1595.52" y2="299.6" />
+        <line x1="1518.58" y1="222.66000000000003" x2="1672.46" y2="222.66000000000003" />
+        <line x1="1633.99" y1="145.72" x2="1633.99" y2="299.6" />
+        <line x1="1518.58" y1="261.13" x2="1672.46" y2="261.13" />
+      </g>
+      <g id="depth-blue">
+        <rect x="1460.49" y="165.85" width="153.88" height="153.88" fill="#ffffff" stroke="none" />
+        <defs>
+          <radialGradient id="glow-blue-1567.36" gradientUnits="userSpaceOnUse" cx="1567.36" cy="217.23" r="29.55">
+            <stop offset="0.0" stop-color="#0733ff" />
+            <stop offset="0.1" stop-color="#1637ff" />
+            <stop offset="0.2" stop-color="#2e45ff" />
+            <stop offset="0.3" stop-color="#4051ff" />
+            <stop offset="0.4" stop-color="#5561ff" />
+            <stop offset="0.5" stop-color="#6670ff" />
+            <stop offset="0.6" stop-color="#757dff" />
+            <stop offset="0.7" stop-color="#878dff" />
+            <stop offset="0.8" stop-color="#979bff" />
+            <stop offset="0.9" stop-color="#aaadff" />
+            <stop offset="1.0" stop-color="#bbbfff" />
+          </radialGradient>
+        </defs>
+        <ellipse cx="1567.36" cy="217.23" rx="29.55" ry="28.85" transform="rotate(0 1567.36 217.23)" fill="url(#glow-blue-1567.36)" opacity="1" />
+        <polygon points="1460.49,165.85 1614.37,165.85 1614.37,319.73 1460.49,319.73" fill="none" />
+        <line x1="1498.96" y1="165.85" x2="1498.96" y2="319.73" />
+        <line x1="1460.49" y1="204.32" x2="1614.37" y2="204.32" />
+        <line x1="1537.4299999999998" y1="165.85" x2="1537.4299999999998" y2="319.73" />
+        <line x1="1460.49" y1="242.79000000000002" x2="1614.37" y2="242.79000000000002" />
+        <line x1="1575.8999999999999" y1="165.85" x2="1575.8999999999999" y2="319.73" />
+        <line x1="1460.49" y1="281.26" x2="1614.37" y2="281.26" />
+      </g>
+      <polyline points="1460.49,82.79 1771.8,82.79" fill="none" stroke-width="2.8" />
+      <polygon points="1788.3,82.79 1771.8,89.09 1771.8,76.49000000000001" fill="#000000" stroke="none" />
+      <text x="1509.59 1533.24 1551.29 1571.21 1581.80 1600.48 1613.55 1632.83 1643.42 1663.34 1681.39 1691.97 1710.01" y="60.92" stroke="none" fill="#000000" font-family="Inter" font-size="32.928" transform="translate(-0.4 0)">Depth-ordered</text>
+    </g>
+    <g id="rasterization">
+      <rect x="1810.5" y="21.8" width="304.42" height="297.93" fill="#ffffff" />
+      <defs>
+        <radialGradient id="glow-outRed-1897" gradientUnits="userSpaceOnUse" cx="1897.0" cy="176.9" r="101.6">
+          <stop offset="0.0" stop-color="#ee3c1f" />
+          <stop offset="0.1" stop-color="#ee3e30" />
+          <stop offset="0.2" stop-color="#ed4b43" />
+          <stop offset="0.3" stop-color="#ee5853" />
+          <stop offset="0.4" stop-color="#ef6563" />
+          <stop offset="0.5" stop-color="#ef7473" />
+          <stop offset="0.6" stop-color="#f08584" />
+          <stop offset="0.7" stop-color="#f29996" />
+          <stop offset="0.8" stop-color="#f3b0b0" />
+          <stop offset="0.9" stop-color="#f5c9c9" />
+          <stop offset="1.0" stop-color="#f9e1e1" />
+        </radialGradient>
+      </defs>
+      <ellipse cx="1897.0" cy="176.9" rx="49.5" ry="101.6" transform="rotate(-37.81 1897.0 176.9)" fill="url(#glow-outRed-1897)" opacity="0.82" stroke="none" />
+      <defs>
+        <radialGradient id="glow-outGreen-1988.15" gradientUnits="userSpaceOnUse" cx="1988.15" cy="148.15" r="84">
+          <stop offset="0.0" stop-color="#6ecb41" />
+          <stop offset="0.1" stop-color="#6acd49" />
+          <stop offset="0.2" stop-color="#67cd54" />
+          <stop offset="0.3" stop-color="#68cf5e" />
+          <stop offset="0.4" stop-color="#72d267" />
+          <stop offset="0.5" stop-color="#7ad372" />
+          <stop offset="0.6" stop-color="#85d67b" />
+          <stop offset="0.7" stop-color="#8cd885" />
+          <stop offset="0.8" stop-color="#96dc8f" />
+          <stop offset="0.9" stop-color="#a4de9d" />
+          <stop offset="1.0" stop-color="#b3e4ad" />
+        </radialGradient>
+      </defs>
+      <ellipse cx="1988.15" cy="148.15" rx="84" ry="80.5" transform="rotate(0 1988.15 148.15)" fill="url(#glow-outGreen-1988.15)" opacity="0.82" stroke="none" />
+      <defs>
+        <radialGradient id="glow-outYellow-1999.6" gradientUnits="userSpaceOnUse" cx="1999.6" cy="250.9" r="92.6">
+          <stop offset="0.0" stop-color="#ebef0b" />
+          <stop offset="0.1" stop-color="#eef120" />
+          <stop offset="0.2" stop-color="#eff038" />
+          <stop offset="0.3" stop-color="#eff14b" />
+          <stop offset="0.4" stop-color="#f0f25c" />
+          <stop offset="0.5" stop-color="#f2f26e" />
+          <stop offset="0.6" stop-color="#f1f47e" />
+          <stop offset="0.7" stop-color="#f4f595" />
+          <stop offset="0.8" stop-color="#f6f6ae" />
+          <stop offset="0.9" stop-color="#f8f9c9" />
+          <stop offset="1.0" stop-color="#fbfbe4" />
+        </radialGradient>
+      </defs>
+      <ellipse cx="1999.6" cy="250.9" rx="92.6" ry="38.1" transform="rotate(-3.91 1999.6 250.9)" fill="url(#glow-outYellow-1999.6)" opacity="0.8" stroke="none" />
+      <defs>
+        <radialGradient id="glow-outBlue-2055.75" gradientUnits="userSpaceOnUse" cx="2055.75" cy="79.15" r="35.9">
+          <stop offset="0.0" stop-color="#685ffd" />
+          <stop offset="0.1" stop-color="#655dfd" />
+          <stop offset="0.2" stop-color="#6061fe" />
+          <stop offset="0.3" stop-color="#5c65fd" />
+          <stop offset="0.4" stop-color="#606cfd" />
+          <stop offset="0.5" stop-color="#6b73fd" />
+          <stop offset="0.6" stop-color="#737dfd" />
+          <stop offset="0.7" stop-color="#8086fd" />
+          <stop offset="0.8" stop-color="#8b90fd" />
+          <stop offset="0.9" stop-color="#9a9dfd" />
+          <stop offset="1.0" stop-color="#abaefd" />
+        </radialGradient>
+      </defs>
+      <ellipse cx="2055.75" cy="79.15" rx="35.9" ry="34.5" transform="rotate(0 2055.75 79.15)" fill="url(#glow-outBlue-2055.75)" opacity="0.81" stroke="none" />
+    </g>
+    <g id="captions">
+      <ellipse cx="778.35" cy="356.1" rx="14.9" ry="14.9" transform="rotate(0 778.35 356.1)" fill="#000000" stroke="none" />
+      <text x="778.35" y="366.1" fill="#ffffff" stroke="none" font-family="Liberation Sans" font-size="28" font-weight="bold" text-anchor="middle">1</text>
+      <text x="803.50 822.79 833.98 852.66 869.46 880.04 898.72 927.38 936.72 960.98 979.66 987.12 994.58 1002.04 1020.72" y="366.31" stroke="none" fill="#000000" font-family="Inter" font-size="32.928" transform="translate(-0.4 0)">Frustum Culling</text>
+      <ellipse cx="1117.95" cy="356.1" rx="14.9" ry="14.9" transform="rotate(0 1117.95 356.1)" fill="#000000" stroke="none" />
+      <text x="1117.95" y="366.1" fill="#ffffff" stroke="none" font-family="Liberation Sans" font-size="28" font-weight="bold" text-anchor="middle">2</text>
+      <text x="1143.10 1162.39 1180.43 1198.47 1209.06 1227.74 1238.32 1256.37 1265.71 1286.24 1303.64 1314.22 1325.41 1343.46 1361.50 1372.08 1379.54 1398.83" y="366.31" stroke="none" fill="#000000" font-family="Inter" font-size="32.928" transform="translate(-0.4 0)">Feature Extraction</text>
+      <ellipse cx="1566.7" cy="354.7" rx="14.9" ry="14.9" transform="rotate(0 1566.7 354.7)" fill="#000000" stroke="none" />
+      <text x="1566.7" y="364.7" fill="#ffffff" stroke="none" font-family="Liberation Sans" font-size="28" font-weight="bold" text-anchor="middle">3</text>
+      <text x="1591.83 1613.60 1632.89 1644.08 1654.66 1662.12 1680.80" y="364.90999999999997" stroke="none" fill="#000000" font-family="Inter" font-size="32.928" transform="translate(-0.4 0)">Sorting</text>
+      <ellipse cx="1861.92" cy="354.7" rx="14.9" ry="14.9" transform="rotate(0 1861.92 354.7)" fill="#000000" stroke="none" />
+      <text x="1861.92" y="364.7" fill="#ffffff" stroke="none" font-family="Liberation Sans" font-size="28" font-weight="bold" text-anchor="middle">4</text>
+      <text x="1887.05 1910.07 1928.11 1944.91 1955.49 1973.54 1984.73 1992.18 2008.31 2026.36 2036.94 2044.40 2063.69" y="364.90999999999997" stroke="none" fill="#000000" font-family="Inter" font-size="32.928" transform="translate(-0.4 0)">Rasterization</text>
+      <text x="127.13 137.08 156.36 166.31 175.65 198.06 217.35 230.42 249.70 280.14 299.43 311.26 330.54 343.61 361.66 371.00 382.19 402.72 415.79 425.13 443.81 468.71 478.05 503.55 522.84 542.76 560.81 578.85 587.52 606.80" y="415.65" stroke="none" fill="#000000" font-family="Inter" font-size="32.928" font-weight="bold" transform="translate(0 0.4)">(a) Parameters for 3D Gaussian</text>
+      <text x="1043.89 1053.84 1074.37 1084.31 1093.65 1119.79 1137.26 1156.55 1169.62 1187.09 1195.76 1215.05 1242.40 1251.74 1272.27 1283.46 1292.80 1311.48 1336.38 1345.72 1371.22 1390.51 1410.43 1428.48 1446.52 1455.19 1474.47 1494.40 1503.74 1525.55 1546.08 1554.74 1574.03 1585.86 1597.69 1606.35 1626.28 1646.81 1656.15 1678.56 1687.23 1707.76 1727.05 1735.71 1744.38 1764.31" y="415.65" stroke="none" fill="#000000" font-family="Inter" font-size="32.928" font-weight="bold" transform="translate(0 0.4)">(b) Overview of 3D Gaussian Splatting Pipeline</text>
+    </g>
+  </g>
+</svg>

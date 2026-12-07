@@ -1,0 +1,467 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="531" viewBox="0 0 1024 531">
+  <title>KV cache partitioning strategies for multi-PNM deployment</title>
+  <rect width="1024" height="531" fill="#FFFFFF" />
+  <g id="kv-cache">
+    <g id="full-cache" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="257.6,179.4 281.6,155.4 281.6,271 257.6,295" fill="#CDCDCD" />
+      <g id="full-cache-c0">
+        <polygon points="57.6,179.4 81.6,155.4 107.4,155.4 83.4,179.4" fill="#FFFFFF" />
+        <polygon points="57.6,179.4 83.4,179.4 83.4,295 57.6,295" fill="#FFFFFF" />
+      </g>
+      <g id="full-cache-c1">
+        <polygon points="83.4,179.4 107.4,155.4 131.1,155.4 107.1,179.4" fill="#FFFFFF" />
+        <polygon points="83.4,179.4 107.1,179.4 107.1,295 83.4,295" fill="#FFFFFF" />
+      </g>
+      <g id="full-cache-c2">
+        <polygon points="107.1,179.4 131.1,155.4 156.9,155.4 132.9,179.4" fill="#FFFFFF" />
+        <polygon points="107.1,179.4 132.9,179.4 132.9,295 107.1,295" fill="#FFFFFF" />
+      </g>
+      <g id="full-cache-c3">
+        <polygon points="132.9,179.4 156.9,155.4 180.4,155.4 156.4,179.4" fill="#FFFFFF" />
+        <polygon points="132.9,179.4 156.4,179.4 156.4,295 132.9,295" fill="#FFFFFF" />
+      </g>
+      <g id="full-cache-c4">
+        <polygon points="156.4,179.4 180.4,155.4 206.3,155.4 182.3,179.4" fill="#FFFFFF" />
+        <polygon points="156.4,179.4 182.3,179.4 182.3,295 156.4,295" fill="#FFFFFF" />
+      </g>
+      <g id="full-cache-c5">
+        <polygon points="182.3,179.4 206.3,155.4 232.3,155.4 208.3,179.4" fill="#FFFFFF" />
+        <polygon points="182.3,179.4 208.3,179.4 208.3,295 182.3,295" fill="#FFFFFF" />
+      </g>
+      <g id="full-cache-c6">
+        <polygon points="208.3,179.4 232.3,155.4 256.1,155.4 232.1,179.4" fill="#FFFFFF" />
+        <polygon points="208.3,179.4 232.1,179.4 232.1,295 208.3,295" fill="#FFFFFF" />
+      </g>
+      <g id="full-cache-c7">
+        <polygon points="232.1,179.4 256.1,155.4 281.6,155.4 257.6,179.4" fill="#FFFFFF" />
+        <polygon points="232.1,179.4 257.6,179.4 257.6,295 232.1,295" fill="#FFFFFF" />
+      </g>
+    </g>
+    <text x="60.6" y="289.1" font-size="14.6" font-family="Liberation Sans" font-weight="bold">C0</text>
+    <text x="85.8" y="289.1" font-size="14.6" font-family="Liberation Sans" font-weight="bold">C1</text>
+    <text x="110.5" y="289.1" font-size="14.6" font-family="Liberation Sans" font-weight="bold">C2</text>
+    <text x="134.9" y="289.1" font-size="14.6" font-family="Liberation Sans" font-weight="bold">C3</text>
+    <text x="160.5" y="289.1" font-size="14.6" font-family="Liberation Sans" font-weight="bold">C4</text>
+    <text x="185.5" y="289.1" font-size="14.6" font-family="Liberation Sans" font-weight="bold">C5</text>
+    <text x="211.1" y="289.1" font-size="14.6" font-family="Liberation Sans" font-weight="bold">···</text>
+    <path d="M54 184.3 Q46.5 184.3 46.5 186 V234.6 Q46.5 236.7 39.3 236.7 Q46.5 236.7 46.5 238.7 V287.6 Q46.5 289.2 54 289.2" fill="none" stroke="#000000" stroke-width="2.9" />
+    <path d="M53 177.1 L48.9 172.6 Q48 171.6 49 170.4 L60.8 156.7 L56.8 152.7 L61.7 156 L74.3 141.5 Q75.1 140.6 76.2 141.5 L80.8 145" fill="none" stroke="#000000" stroke-width="2.9" />
+    <text x="34.9" y="296.8" font-size="20" font-family="Liberation Sans" transform="rotate(-90 34.9 296.8)">n_kv_heads</text>
+    <text x="29.3" y="175.4" font-size="20" font-family="Liberation Sans" transform="rotate(-49 29.3 175.4)">d_head</text>
+  </g>
+  <g id="head-wise-partitioning">
+    <text y="39" font-size="26.1" font-family="Liberation Sans" font-weight="bold">
+      <tspan x="297">(i) </tspan>
+      <tspan x="330">Head </tspan>
+      <tspan x="399">-wise </tspan>
+      <tspan x="471">Partitioning </tspan>
+    </text>
+    <g id="head-panel-0-module-3" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="642.6,175.21 659.51,158.3 659.51,176.29 642.6,193.2" fill="#CDCDCD" />
+      <g id="head-panel-0-module-3-c0">
+        <polygon points="389,175.21 405.91,158.3 437.91,158.3 421,175.21" fill="#FFFFFF" />
+        <polygon points="389,175.21 421,175.21 421,193.2 389,193.2" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-3-c1">
+        <polygon points="421,175.21 437.91,158.3 469.91,158.3 453,175.21" fill="#FFFFFF" />
+        <polygon points="421,175.21 453,175.21 453,193.2 421,193.2" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-3-c2">
+        <polygon points="453,175.21 469.91,158.3 501.91,158.3 485,175.21" fill="#FFFFFF" />
+        <polygon points="453,175.21 485,175.21 485,193.2 453,193.2" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-3-c3">
+        <polygon points="485,175.21 501.91,158.3 530.91,158.3 514,175.21" fill="#FFFFFF" />
+        <polygon points="485,175.21 514,175.21 514,193.2 485,193.2" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-3-c4">
+        <polygon points="514,175.21 530.91,158.3 562.91,158.3 546,175.21" fill="#FFFFFF" />
+        <polygon points="514,175.21 546,175.21 546,193.2 514,193.2" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-3-c5">
+        <polygon points="546,175.21 562.91,158.3 594.91,158.3 578,175.21" fill="#FFFFFF" />
+        <polygon points="546,175.21 578,175.21 578,193.2 546,193.2" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-3-c6">
+        <polygon points="578,175.21 594.91,158.3 626.91,158.3 610,175.21" fill="#FFFFFF" />
+        <polygon points="578,175.21 610,175.21 610,193.2 578,193.2" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-3-c7">
+        <polygon points="610,175.21 626.91,158.3 659.51,158.3 642.6,175.21" fill="#FFFFFF" />
+        <polygon points="610,175.21 642.6,175.21 642.6,193.2 610,193.2" fill="#FFFFFF" />
+      </g>
+    </g>
+    <g id="head-panel-0-module-2" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="642.6,143.25 659.51,126.34 659.51,144.33 642.6,161.24" fill="#CDCDCD" />
+      <g id="head-panel-0-module-2-c0">
+        <polygon points="389,143.25 405.91,126.34 437.91,126.34 421,143.25" fill="#FFFFFF" />
+        <polygon points="389,143.25 421,143.25 421,161.24 389,161.24" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-2-c1">
+        <polygon points="421,143.25 437.91,126.34 469.91,126.34 453,143.25" fill="#FFFFFF" />
+        <polygon points="421,143.25 453,143.25 453,161.24 421,161.24" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-2-c2">
+        <polygon points="453,143.25 469.91,126.34 501.91,126.34 485,143.25" fill="#FFFFFF" />
+        <polygon points="453,143.25 485,143.25 485,161.24 453,161.24" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-2-c3">
+        <polygon points="485,143.25 501.91,126.34 530.91,126.34 514,143.25" fill="#FFFFFF" />
+        <polygon points="485,143.25 514,143.25 514,161.24 485,161.24" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-2-c4">
+        <polygon points="514,143.25 530.91,126.34 562.91,126.34 546,143.25" fill="#FFFFFF" />
+        <polygon points="514,143.25 546,143.25 546,161.24 514,161.24" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-2-c5">
+        <polygon points="546,143.25 562.91,126.34 594.91,126.34 578,143.25" fill="#FFFFFF" />
+        <polygon points="546,143.25 578,143.25 578,161.24 546,161.24" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-2-c6">
+        <polygon points="578,143.25 594.91,126.34 626.91,126.34 610,143.25" fill="#FFFFFF" />
+        <polygon points="578,143.25 610,143.25 610,161.24 578,161.24" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-2-c7">
+        <polygon points="610,143.25 626.91,126.34 659.51,126.34 642.6,143.25" fill="#FFFFFF" />
+        <polygon points="610,143.25 642.6,143.25 642.6,161.24 610,161.24" fill="#FFFFFF" />
+      </g>
+    </g>
+    <g id="head-panel-0-module-1" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="642.6,108.34 659.51,91.43 659.51,109.42 642.6,126.33" fill="#CDCDCD" />
+      <g id="head-panel-0-module-1-c0">
+        <polygon points="389,108.34 405.91,91.43 437.91,91.43 421,108.34" fill="#FFFFFF" />
+        <polygon points="389,108.34 421,108.34 421,126.33 389,126.33" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-1-c1">
+        <polygon points="421,108.34 437.91,91.43 469.91,91.43 453,108.34" fill="#FFFFFF" />
+        <polygon points="421,108.34 453,108.34 453,126.33 421,126.33" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-1-c2">
+        <polygon points="453,108.34 469.91,91.43 501.91,91.43 485,108.34" fill="#FFFFFF" />
+        <polygon points="453,108.34 485,108.34 485,126.33 453,126.33" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-1-c3">
+        <polygon points="485,108.34 501.91,91.43 530.91,91.43 514,108.34" fill="#FFFFFF" />
+        <polygon points="485,108.34 514,108.34 514,126.33 485,126.33" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-1-c4">
+        <polygon points="514,108.34 530.91,91.43 562.91,91.43 546,108.34" fill="#FFFFFF" />
+        <polygon points="514,108.34 546,108.34 546,126.33 514,126.33" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-1-c5">
+        <polygon points="546,108.34 562.91,91.43 594.91,91.43 578,108.34" fill="#FFFFFF" />
+        <polygon points="546,108.34 578,108.34 578,126.33 546,126.33" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-1-c6">
+        <polygon points="578,108.34 594.91,91.43 626.91,91.43 610,108.34" fill="#FFFFFF" />
+        <polygon points="578,108.34 610,108.34 610,126.33 578,126.33" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-1-c7">
+        <polygon points="610,108.34 626.91,91.43 659.51,91.43 642.6,108.34" fill="#FFFFFF" />
+        <polygon points="610,108.34 642.6,108.34 642.6,126.33 610,126.33" fill="#FFFFFF" />
+      </g>
+    </g>
+    <g id="head-panel-0-module-0" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="642.6,76.39 659.51,59.48 659.51,77.47 642.6,94.38" fill="#CDCDCD" />
+      <g id="head-panel-0-module-0-c0">
+        <polygon points="389,76.39 405.91,59.48 437.91,59.48 421,76.39" fill="#FFFFFF" />
+        <polygon points="389,76.39 421,76.39 421,94.38 389,94.38" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-0-c1">
+        <polygon points="421,76.39 437.91,59.48 469.91,59.48 453,76.39" fill="#FFFFFF" />
+        <polygon points="421,76.39 453,76.39 453,94.38 421,94.38" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-0-c2">
+        <polygon points="453,76.39 469.91,59.48 501.91,59.48 485,76.39" fill="#FFFFFF" />
+        <polygon points="453,76.39 485,76.39 485,94.38 453,94.38" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-0-c3">
+        <polygon points="485,76.39 501.91,59.48 530.91,59.48 514,76.39" fill="#FFFFFF" />
+        <polygon points="485,76.39 514,76.39 514,94.38 485,94.38" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-0-c4">
+        <polygon points="514,76.39 530.91,59.48 562.91,59.48 546,76.39" fill="#FFFFFF" />
+        <polygon points="514,76.39 546,76.39 546,94.38 514,94.38" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-0-c5">
+        <polygon points="546,76.39 562.91,59.48 594.91,59.48 578,76.39" fill="#FFFFFF" />
+        <polygon points="546,76.39 578,76.39 578,94.38 546,94.38" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-0-c6">
+        <polygon points="578,76.39 594.91,59.48 626.91,59.48 610,76.39" fill="#FFFFFF" />
+        <polygon points="578,76.39 610,76.39 610,94.38 578,94.38" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-0-module-0-c7">
+        <polygon points="610,76.39 626.91,59.48 659.51,59.48 642.6,76.39" fill="#FFFFFF" />
+        <polygon points="610,76.39 642.6,76.39 642.6,94.38 610,94.38" fill="#FFFFFF" />
+      </g>
+    </g>
+    <g id="head-panel-1-module-3" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="962.2,175.21 979.11,158.3 979.11,176.29 962.2,193.2" fill="#CDCDCD" />
+      <g id="head-panel-1-module-3-c0">
+        <polygon points="708.6,175.21 725.51,158.3 757.51,158.3 740.6,175.21" fill="#FFFFFF" />
+        <polygon points="708.6,175.21 740.6,175.21 740.6,193.2 708.6,193.2" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-3-c1">
+        <polygon points="740.6,175.21 757.51,158.3 789.51,158.3 772.6,175.21" fill="#F5C7A7" />
+        <polygon points="740.6,175.21 772.6,175.21 772.6,193.2 740.6,193.2" fill="#F3BA91" />
+      </g>
+      <g id="head-panel-1-module-3-c2">
+        <polygon points="772.6,175.21 789.51,158.3 821.51,158.3 804.6,175.21" fill="#FFFFFF" />
+        <polygon points="772.6,175.21 804.6,175.21 804.6,193.2 772.6,193.2" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-3-c3">
+        <polygon points="804.6,175.21 821.51,158.3 853.51,158.3 836.6,175.21" fill="#FFFFFF" />
+        <polygon points="804.6,175.21 836.6,175.21 836.6,193.2 804.6,193.2" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-3-c4">
+        <polygon points="836.6,175.21 853.51,158.3 882.51,158.3 865.6,175.21" fill="#F5C7A7" />
+        <polygon points="836.6,175.21 865.6,175.21 865.6,193.2 836.6,193.2" fill="#F3BA91" />
+      </g>
+      <g id="head-panel-1-module-3-c5">
+        <polygon points="865.6,175.21 882.51,158.3 914.51,158.3 897.6,175.21" fill="#F5C7A7" />
+        <polygon points="865.6,175.21 897.6,175.21 897.6,193.2 865.6,193.2" fill="#F3BA91" />
+      </g>
+      <g id="head-panel-1-module-3-c6">
+        <polygon points="897.6,175.21 914.51,158.3 946.51,158.3 929.6,175.21" fill="#FFFFFF" />
+        <polygon points="897.6,175.21 929.6,175.21 929.6,193.2 897.6,193.2" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-3-c7">
+        <polygon points="929.6,175.21 946.51,158.3 979.11,158.3 962.2,175.21" fill="#FFFFFF" />
+        <polygon points="929.6,175.21 962.2,175.21 962.2,193.2 929.6,193.2" fill="#FFFFFF" />
+      </g>
+    </g>
+    <g id="head-panel-1-module-2" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="962.2,143.25 979.11,126.34 979.11,144.33 962.2,161.24" fill="#CDCDCD" />
+      <g id="head-panel-1-module-2-c0">
+        <polygon points="708.6,143.25 725.51,126.34 757.51,126.34 740.6,143.25" fill="#FFFFFF" />
+        <polygon points="708.6,143.25 740.6,143.25 740.6,161.24 708.6,161.24" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-2-c1">
+        <polygon points="740.6,143.25 757.51,126.34 789.51,126.34 772.6,143.25" fill="#F5C7A7" />
+        <polygon points="740.6,143.25 772.6,143.25 772.6,161.24 740.6,161.24" fill="#F3BA91" />
+      </g>
+      <g id="head-panel-1-module-2-c2">
+        <polygon points="772.6,143.25 789.51,126.34 821.51,126.34 804.6,143.25" fill="#FFFFFF" />
+        <polygon points="772.6,143.25 804.6,143.25 804.6,161.24 772.6,161.24" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-2-c3">
+        <polygon points="804.6,143.25 821.51,126.34 853.51,126.34 836.6,143.25" fill="#FFFFFF" />
+        <polygon points="804.6,143.25 836.6,143.25 836.6,161.24 804.6,161.24" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-2-c4">
+        <polygon points="836.6,143.25 853.51,126.34 882.51,126.34 865.6,143.25" fill="#F5C7A7" />
+        <polygon points="836.6,143.25 865.6,143.25 865.6,161.24 836.6,161.24" fill="#F3BA91" />
+      </g>
+      <g id="head-panel-1-module-2-c5">
+        <polygon points="865.6,143.25 882.51,126.34 914.51,126.34 897.6,143.25" fill="#F5C7A7" />
+        <polygon points="865.6,143.25 897.6,143.25 897.6,161.24 865.6,161.24" fill="#F3BA91" />
+      </g>
+      <g id="head-panel-1-module-2-c6">
+        <polygon points="897.6,143.25 914.51,126.34 946.51,126.34 929.6,143.25" fill="#FFFFFF" />
+        <polygon points="897.6,143.25 929.6,143.25 929.6,161.24 897.6,161.24" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-2-c7">
+        <polygon points="929.6,143.25 946.51,126.34 979.11,126.34 962.2,143.25" fill="#FFFFFF" />
+        <polygon points="929.6,143.25 962.2,143.25 962.2,161.24 929.6,161.24" fill="#FFFFFF" />
+      </g>
+    </g>
+    <g id="head-panel-1-module-1" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="962.2,108.34 979.11,91.43 979.11,109.42 962.2,126.33" fill="#CDCDCD" />
+      <g id="head-panel-1-module-1-c0">
+        <polygon points="708.6,108.34 725.51,91.43 757.51,91.43 740.6,108.34" fill="#FFFFFF" />
+        <polygon points="708.6,108.34 740.6,108.34 740.6,126.33 708.6,126.33" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-1-c1">
+        <polygon points="740.6,108.34 757.51,91.43 789.51,91.43 772.6,108.34" fill="#F5C7A7" />
+        <polygon points="740.6,108.34 772.6,108.34 772.6,126.33 740.6,126.33" fill="#F3BA91" />
+      </g>
+      <g id="head-panel-1-module-1-c2">
+        <polygon points="772.6,108.34 789.51,91.43 821.51,91.43 804.6,108.34" fill="#FFFFFF" />
+        <polygon points="772.6,108.34 804.6,108.34 804.6,126.33 772.6,126.33" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-1-c3">
+        <polygon points="804.6,108.34 821.51,91.43 853.51,91.43 836.6,108.34" fill="#FFFFFF" />
+        <polygon points="804.6,108.34 836.6,108.34 836.6,126.33 804.6,126.33" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-1-c4">
+        <polygon points="836.6,108.34 853.51,91.43 882.51,91.43 865.6,108.34" fill="#F5C7A7" />
+        <polygon points="836.6,108.34 865.6,108.34 865.6,126.33 836.6,126.33" fill="#F3BA91" />
+      </g>
+      <g id="head-panel-1-module-1-c5">
+        <polygon points="865.6,108.34 882.51,91.43 914.51,91.43 897.6,108.34" fill="#F5C7A7" />
+        <polygon points="865.6,108.34 897.6,108.34 897.6,126.33 865.6,126.33" fill="#F3BA91" />
+      </g>
+      <g id="head-panel-1-module-1-c6">
+        <polygon points="897.6,108.34 914.51,91.43 946.51,91.43 929.6,108.34" fill="#FFFFFF" />
+        <polygon points="897.6,108.34 929.6,108.34 929.6,126.33 897.6,126.33" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-1-c7">
+        <polygon points="929.6,108.34 946.51,91.43 979.11,91.43 962.2,108.34" fill="#FFFFFF" />
+        <polygon points="929.6,108.34 962.2,108.34 962.2,126.33 929.6,126.33" fill="#FFFFFF" />
+      </g>
+    </g>
+    <g id="head-panel-1-module-0" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="962.2,76.39 979.11,59.48 979.11,77.47 962.2,94.38" fill="#CDCDCD" />
+      <g id="head-panel-1-module-0-c0">
+        <polygon points="708.6,76.39 725.51,59.48 757.51,59.48 740.6,76.39" fill="#FFFFFF" />
+        <polygon points="708.6,76.39 740.6,76.39 740.6,94.38 708.6,94.38" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-0-c1">
+        <polygon points="740.6,76.39 757.51,59.48 789.51,59.48 772.6,76.39" fill="#F5C7A7" />
+        <polygon points="740.6,76.39 772.6,76.39 772.6,94.38 740.6,94.38" fill="#F3BA91" />
+      </g>
+      <g id="head-panel-1-module-0-c2">
+        <polygon points="772.6,76.39 789.51,59.48 821.51,59.48 804.6,76.39" fill="#FFFFFF" />
+        <polygon points="772.6,76.39 804.6,76.39 804.6,94.38 772.6,94.38" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-0-c3">
+        <polygon points="804.6,76.39 821.51,59.48 853.51,59.48 836.6,76.39" fill="#FFFFFF" />
+        <polygon points="804.6,76.39 836.6,76.39 836.6,94.38 804.6,94.38" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-0-c4">
+        <polygon points="836.6,76.39 853.51,59.48 882.51,59.48 865.6,76.39" fill="#F5C7A7" />
+        <polygon points="836.6,76.39 865.6,76.39 865.6,94.38 836.6,94.38" fill="#F3BA91" />
+      </g>
+      <g id="head-panel-1-module-0-c5">
+        <polygon points="865.6,76.39 882.51,59.48 914.51,59.48 897.6,76.39" fill="#F5C7A7" />
+        <polygon points="865.6,76.39 897.6,76.39 897.6,94.38 865.6,94.38" fill="#F3BA91" />
+      </g>
+      <g id="head-panel-1-module-0-c6">
+        <polygon points="897.6,76.39 914.51,59.48 946.51,59.48 929.6,76.39" fill="#FFFFFF" />
+        <polygon points="897.6,76.39 929.6,76.39 929.6,94.38 897.6,94.38" fill="#FFFFFF" />
+      </g>
+      <g id="head-panel-1-module-0-c7">
+        <polygon points="929.6,76.39 946.51,59.48 979.11,59.48 962.2,76.39" fill="#FFFFFF" />
+        <polygon points="929.6,76.39 962.2,76.39 962.2,94.38 929.6,94.38" fill="#FFFFFF" />
+      </g>
+    </g>
+    <text x="321.5" y="85" font-size="20.2" font-family="Liberation Sans" font-weight="bold">PNM 0</text>
+    <text x="321.5" y="120" font-size="20.2" font-family="Liberation Sans" font-weight="bold">PNM 1</text>
+    <text x="321.5" y="155" font-size="20.2" font-family="Liberation Sans" font-weight="bold">PNM 2</text>
+    <text x="321.5" y="190" font-size="20.2" font-family="Liberation Sans" font-weight="bold">PNM N</text>
+  </g>
+  <g id="cluster-wise-partitioning">
+    <text y="239" font-size="26.1" font-family="Liberation Sans" font-weight="bold">
+      <tspan x="297">(ii) </tspan>
+      <tspan x="336">Cluster </tspan>
+      <tspan x="433">-wise </tspan>
+      <tspan x="506">Partitioning </tspan>
+    </text>
+    <g id="cluster-panel-0-module-0" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="374.1,281.14 398.1,257.14 398.1,375.55 374.1,399.55" fill="#CDCDCD" />
+      <g id="cluster-panel-0-module-0-c0">
+        <polygon points="322.2,281.14 346.2,257.14 372,257.14 348,281.14" fill="#FFFFFF" />
+        <polygon points="322.2,281.14 348,281.14 348,399.55 322.2,399.55" fill="#FFFFFF" />
+      </g>
+      <g id="cluster-panel-0-module-0-c1">
+        <polygon points="348,281.14 372,257.14 398.1,257.14 374.1,281.14" fill="#FFFFFF" />
+        <polygon points="348,281.14 374.1,281.14 374.1,399.55 348,399.55" fill="#FFFFFF" />
+      </g>
+    </g>
+    <g id="cluster-panel-0-module-1" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="449.3,281.14 473.3,257.14 473.3,375.55 449.3,399.55" fill="#CDCDCD" />
+      <g id="cluster-panel-0-module-1-c0">
+        <polygon points="400.4,281.14 424.4,257.14 447.6,257.14 423.6,281.14" fill="#FFFFFF" />
+        <polygon points="400.4,281.14 423.6,281.14 423.6,399.55 400.4,399.55" fill="#FFFFFF" />
+      </g>
+      <g id="cluster-panel-0-module-1-c1">
+        <polygon points="423.6,281.14 447.6,257.14 473.3,257.14 449.3,281.14" fill="#FFFFFF" />
+        <polygon points="423.6,281.14 449.3,281.14 449.3,399.55 423.6,399.55" fill="#FFFFFF" />
+      </g>
+    </g>
+    <g id="cluster-panel-0-module-2" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="527.4,281.14 551.4,257.14 551.4,375.55 527.4,399.55" fill="#CDCDCD" />
+      <g id="cluster-panel-0-module-2-c0">
+        <polygon points="475.6,281.14 499.6,257.14 525.5,257.14 501.5,281.14" fill="#FFFFFF" />
+        <polygon points="475.6,281.14 501.5,281.14 501.5,399.55 475.6,399.55" fill="#FFFFFF" />
+      </g>
+      <g id="cluster-panel-0-module-2-c1">
+        <polygon points="501.5,281.14 525.5,257.14 551.4,257.14 527.4,281.14" fill="#FFFFFF" />
+        <polygon points="501.5,281.14 527.4,281.14 527.4,399.55 501.5,399.55" fill="#FFFFFF" />
+      </g>
+    </g>
+    <g id="cluster-panel-0-module-3" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="602.8,281.14 626.8,257.14 626.8,375.55 602.8,399.55" fill="#CDCDCD" />
+      <g id="cluster-panel-0-module-3-c0">
+        <polygon points="554,281.14 578,257.14 601.1,257.14 577.1,281.14" fill="#FFFFFF" />
+        <polygon points="554,281.14 577.1,281.14 577.1,399.55 554,399.55" fill="#FFFFFF" />
+      </g>
+      <g id="cluster-panel-0-module-3-c1">
+        <polygon points="577.1,281.14 601.1,257.14 626.8,257.14 602.8,281.14" fill="#FFFFFF" />
+        <polygon points="577.1,281.14 602.8,281.14 602.8,399.55 577.1,399.55" fill="#FFFFFF" />
+      </g>
+    </g>
+    <g id="cluster-panel-1-module-0" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="735.3,281.14 759.3,257.14 759.3,375.55 735.3,399.55" fill="#C39575" />
+      <g id="cluster-panel-1-module-0-c0">
+        <polygon points="683.4,281.14 707.4,257.14 733.3,257.14 709.3,281.14" fill="#FFFFFF" />
+        <polygon points="683.4,281.14 709.3,281.14 709.3,399.55 683.4,399.55" fill="#FFFFFF" />
+      </g>
+      <g id="cluster-panel-1-module-0-c1">
+        <polygon points="709.3,281.14 733.3,257.14 759.3,257.14 735.3,281.14" fill="#F5C7A7" />
+        <polygon points="709.3,281.14 735.3,281.14 735.3,399.55 709.3,399.55" fill="#F3BA91" />
+      </g>
+    </g>
+    <g id="cluster-panel-1-module-1" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="813.6,281.14 837.6,257.14 837.6,375.55 813.6,399.55" fill="#CDCDCD" />
+      <g id="cluster-panel-1-module-1-c0">
+        <polygon points="762,281.14 786,257.14 811.7,257.14 787.7,281.14" fill="#FFFFFF" />
+        <polygon points="762,281.14 787.7,281.14 787.7,399.55 762,399.55" fill="#FFFFFF" />
+      </g>
+      <g id="cluster-panel-1-module-1-c1">
+        <polygon points="787.7,281.14 811.7,257.14 837.6,257.14 813.6,281.14" fill="#FFFFFF" />
+        <polygon points="787.7,281.14 813.6,281.14 813.6,399.55 787.7,399.55" fill="#FFFFFF" />
+      </g>
+    </g>
+    <g id="cluster-panel-1-module-2" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="891.9,281.14 915.9,257.14 915.9,375.55 891.9,399.55" fill="#C39575" />
+      <g id="cluster-panel-1-module-2-c0">
+        <polygon points="840.1,281.14 864.1,257.14 890,257.14 866,281.14" fill="#F5C7A7" />
+        <polygon points="840.1,281.14 866,281.14 866,399.55 840.1,399.55" fill="#F3BA91" />
+      </g>
+      <g id="cluster-panel-1-module-2-c1">
+        <polygon points="866,281.14 890,257.14 915.9,257.14 891.9,281.14" fill="#F5C7A7" />
+        <polygon points="866,281.14 891.9,281.14 891.9,399.55 866,399.55" fill="#F3BA91" />
+      </g>
+    </g>
+    <g id="cluster-panel-1-module-3" stroke="#000000" stroke-width="2.94" stroke-linejoin="round">
+      <polygon points="970.3,281.14 994.3,257.14 994.3,375.55 970.3,399.55" fill="#CDCDCD" />
+      <g id="cluster-panel-1-module-3-c0">
+        <polygon points="918.6,281.14 942.6,257.14 968.5,257.14 944.5,281.14" fill="#FFFFFF" />
+        <polygon points="918.6,281.14 944.5,281.14 944.5,399.55 918.6,399.55" fill="#FFFFFF" />
+      </g>
+      <g id="cluster-panel-1-module-3-c1">
+        <polygon points="944.5,281.14 968.5,257.14 994.3,257.14 970.3,281.14" fill="#FFFFFF" />
+        <polygon points="944.5,281.14 970.3,281.14 970.3,399.55 944.5,399.55" fill="#FFFFFF" />
+      </g>
+    </g>
+    <text x="317.8" y="421.9" font-size="20.2" font-family="Liberation Sans" font-weight="bold">PNM 0</text>
+    <text x="396.4" y="421.9" font-size="20.2" font-family="Liberation Sans" font-weight="bold">PNM 1</text>
+    <text x="473.9" y="421.9" font-size="20.2" font-family="Liberation Sans" font-weight="bold">PNM 2</text>
+    <text x="551.4" y="421.9" font-size="20.2" font-family="Liberation Sans" font-weight="bold">PNM N</text>
+  </g>
+  <g id="panel-captions">
+    <text y="469" font-size="29.0" font-family="Liberation Sans" font-weight="normal">
+      <tspan x="104">(a) </tspan>
+      <tspan x="148">KV </tspan>
+      <tspan x="195">Partitioning </tspan>
+      <tspan x="348">for </tspan>
+      <tspan x="391">Multi </tspan>
+      <tspan x="458">-PNM </tspan>
+    </text>
+    <text y="469" font-size="29.0" font-family="Liberation Sans" font-weight="normal">
+      <tspan x="659">(b) </tspan>
+      <tspan x="700">Active </tspan>
+      <tspan x="787">Target </tspan>
+      <tspan x="876">Clusters </tspan>
+    </text>
+    <text y="504" font-size="29.0" font-family="Liberation Sans" font-weight="normal">
+      <tspan x="635">across </tspan>
+      <tspan x="729">PNMs </tspan>
+      <tspan x="816">during </tspan>
+      <tspan x="905">Decode </tspan>
+    </text>
+  </g>
+</svg>

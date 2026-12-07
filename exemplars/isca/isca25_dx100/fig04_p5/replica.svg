@@ -1,0 +1,315 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="926" height="835" viewBox="0 0 926 835">
+  <title>DX100 Indirect Access unit — Row Table and Word Table</title>
+  <rect x="0" y="0" width="926" height="835" fill="#ffffff" stroke="none" stroke-width="2.4" />
+  <g id="row-table">
+    <rect x="21.5" y="21.04" width="386.25" height="375.83" fill="#f2f2f2" stroke="#000000" stroke-width="1.57" />
+    <text x="214.7" y="64" text-anchor="middle" font-family="Liberation Serif" font-size="38.05">(a) Row Table</text>
+    <text x="57.7" y="108.2" text-anchor="middle" font-family="Nimbus Roman" font-size="28.85">#CH</text>
+    <text x="144.2" y="108.2" text-anchor="middle" font-family="Nimbus Roman" font-size="28.85">#RA</text>
+    <text x="70" y="142.15" text-anchor="middle" font-family="Nimbus Roman" font-size="28.85">#BG</text>
+    <text x="157.4" y="142.15" text-anchor="middle" font-family="Nimbus Roman" font-size="28.85">#BA</text>
+    <polyline points="93.850,108.150 108.550,93.450" fill="none" stroke="#000000" stroke-width="1.65" />
+    <polyline points="93.850,93.450 108.550,108.150" fill="none" stroke="#000000" stroke-width="1.65" />
+    <polyline points="178.350,107.650 195.450,90.550" fill="none" stroke="#000000" stroke-width="1.65" />
+    <polyline points="178.350,90.550 195.450,107.650" fill="none" stroke="#000000" stroke-width="1.65" />
+    <polyline points="106.550,141.550 121.250,126.850" fill="none" stroke="#000000" stroke-width="1.65" />
+    <polyline points="106.550,126.850 121.250,141.550" fill="none" stroke="#000000" stroke-width="1.65" />
+    <rect x="233.12" y="119.71" width="159.95" height="159.95" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <rect x="199.3" y="153.87" width="159.95" height="159.95" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <rect x="181.3" y="171.1" width="159.95" height="159.94999999999996" fill="#ffffff" stroke="#000000" stroke-width="2.4" />
+    <circle cx="291.0" cy="146.0" r="3.05" />
+    <circle cx="299.8" cy="137.0" r="3.05" />
+    <circle cx="308.6" cy="128.0" r="3.05" />
+    <text x="261.4" y="244.2" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">Row Table</text>
+    <text x="261.4" y="282" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">Slice 0</text>
+    <text x="114.5" y="245.2" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">64</text>
+    <text x="114.5" y="282" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">Rows</text>
+    <text x="255.4" y="381.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">8 Columns</text>
+    <polygon points="223.000,113.400 219.450,123.529 212.767,116.637" fill="#000000" />
+    <polygon points="173.400,161.500 176.950,151.371 183.633,158.263" fill="#000000" />
+    <polyline points="179.574,155.513 216.826,119.387" fill="none" stroke="#000000" stroke-width="2.4" />
+    <polygon points="166.400,172.500 171.200,182.100 161.600,182.100" fill="#000000" />
+    <polygon points="166.400,332.500 161.600,322.900 171.200,322.900" fill="#000000" />
+    <polyline points="166.400,323.900 166.400,181.100" fill="none" stroke="#000000" stroke-width="2.4" />
+    <polygon points="338.500,345.700 328.900,350.500 328.900,340.900" fill="#000000" />
+    <polygon points="178.500,345.700 188.100,340.900 188.100,350.500" fill="#000000" />
+    <polyline points="187.100,345.700 329.900,345.700" fill="none" stroke="#000000" stroke-width="2.4" />
+  </g>
+  <g id="word-table">
+    <rect x="422.62" y="21.04" width="481.70000000000005" height="420.71" fill="#f2f2f2" stroke="#000000" stroke-width="1.57" />
+    <text x="663.4" y="64" text-anchor="middle" font-family="Liberation Serif" font-size="38.05">(c) Word Table</text>
+    <text x="475.7" y="237" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">TILE</text>
+    <text x="475.7" y="273.5" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">Words</text>
+    <polygon points="527.500,79.850 532.300,89.450 522.700,89.450" fill="#000000" />
+    <polygon points="527.500,437.500 522.700,427.900 532.300,427.900" fill="#000000" />
+    <polyline points="527.500,428.900 527.500,88.450" fill="none" stroke="#000000" stroke-width="2.4" />
+    <g id="word-entries">
+      <rect x="549.7" y="81.3" width="294.4" height="331.43" fill="#ffffff" stroke="none" stroke-width="2.4" />
+      <rect x="549.7" y="81.3" width="294.4" height="36.980000000000004" fill="#d9d9d9" stroke="none" stroke-width="2.4" />
+      <rect x="549.7" y="81.3" width="46.799999999999955" height="36.980000000000004" fill="#d9d9d9" stroke="none" stroke-width="2.4" />
+      <text x="573.1" y="111" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">
+        <tspan font-family="Liberation Mono">i</tspan>
+      </text>
+      <text x="614.19" y="111" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">V</text>
+      <text x="674.765" y="111" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">WO</text>
+      <text x="780.875" y="111" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">Prev. <tspan font-family="Liberation Mono">i</tspan>
+      </text>
+      <rect x="549.7" y="118.28" width="46.799999999999955" height="36.53" fill="#d9d9d9" stroke="none" stroke-width="2.4" />
+      <text x="573.1" y="148" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+      <text x="614.19" y="148" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+      <text x="674.765" y="148" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">4</text>
+      <polyline points="770.875,137.500 790.875,137.500" fill="none" stroke="#000000" stroke-width="1" />
+      <rect x="549.7" y="154.81" width="46.799999999999955" height="37.099999999999994" fill="#d9d9d9" stroke="none" stroke-width="2.4" />
+      <text x="573.1" y="185" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+      <text x="614.19" y="185" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+      <text x="674.765" y="185" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">15</text>
+      <polyline points="770.875,174.500 790.875,174.500" fill="none" stroke="#000000" stroke-width="1" />
+      <rect x="549.7" y="191.91" width="46.799999999999955" height="37.0" fill="#d9d9d9" stroke="none" stroke-width="2.4" />
+      <text x="573.1" y="221.7" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">2</text>
+      <text x="614.19" y="221.7" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+      <text x="674.765" y="221.7" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">13</text>
+      <polyline points="770.875,211.500 790.875,211.500" fill="none" stroke="#000000" stroke-width="1" />
+      <rect x="549.7" y="228.91" width="294.4" height="36.650000000000006" fill="#b3cde3" stroke="none" stroke-width="2.4" />
+      <rect x="549.7" y="228.91" width="46.799999999999955" height="36.650000000000006" fill="#d9d9d9" stroke="none" stroke-width="2.4" />
+      <text x="573.1" y="258.8" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">3</text>
+      <text x="614.19" y="258.8" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+      <text x="674.765" y="258.8" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">7</text>
+      <polyline points="770.875,248.500 790.875,248.500" fill="none" stroke="#000000" stroke-width="1" />
+      <rect x="549.7" y="265.56" width="46.799999999999955" height="37.01999999999998" fill="#d9d9d9" stroke="none" stroke-width="2.4" />
+      <text x="573.1" y="295.9" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">4</text>
+      <text x="614.19" y="295.9" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+      <text x="674.765" y="295.9" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">10</text>
+      <text x="780.875" y="295.9" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">2</text>
+      <rect x="549.7" y="302.58" width="294.4" height="36.5" fill="#cceac4" stroke="none" stroke-width="2.4" />
+      <rect x="549.7" y="302.58" width="46.799999999999955" height="36.5" fill="#d9d9d9" stroke="none" stroke-width="2.4" />
+      <text x="573.1" y="332.9" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">5</text>
+      <text x="614.19" y="332.9" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+      <text x="674.765" y="332.9" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">6</text>
+      <text x="780.875" y="332.9" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+      <rect x="549.7" y="339.08" width="294.4" height="36.64000000000004" fill="#fdd9a6" stroke="none" stroke-width="2.4" />
+      <rect x="549.7" y="339.08" width="46.799999999999955" height="36.64000000000004" fill="#d9d9d9" stroke="none" stroke-width="2.4" />
+      <text x="573.1" y="369.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">6</text>
+      <text x="614.19" y="369.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+      <text x="674.765" y="369.1" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+      <text x="780.875" y="369.1" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+      <rect x="549.7" y="375.72" width="294.4" height="37.00999999999999" fill="#fbb4ae" stroke="none" stroke-width="2.4" />
+      <rect x="549.7" y="375.72" width="46.799999999999955" height="37.00999999999999" fill="#d9d9d9" stroke="none" stroke-width="2.4" />
+      <text x="573.1" y="406.0" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">7</text>
+      <text x="614.19" y="406.0" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+      <text x="674.765" y="406.0" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">12</text>
+      <text x="780.875" y="406.0" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">4</text>
+      <polyline points="596.500,81.300 596.500,412.730" fill="none" stroke="#000000" stroke-width="2.55" />
+      <polyline points="631.880,81.300 631.880,412.730" fill="none" stroke="#000000" stroke-width="2.55" />
+      <polyline points="717.650,81.300 717.650,412.730" fill="none" stroke="#000000" stroke-width="2.55" />
+      <polyline points="549.700,118.280 844.100,118.280" fill="none" stroke="#000000" stroke-width="2.52" />
+      <polyline points="549.700,154.810 844.100,154.810" fill="none" stroke="#000000" stroke-width="2.52" />
+      <polyline points="549.700,191.910 844.100,191.910" fill="none" stroke="#000000" stroke-width="2.52" />
+      <polyline points="549.700,228.910 844.100,228.910" fill="none" stroke="#000000" stroke-width="2.52" />
+      <polyline points="549.700,265.560 844.100,265.560" fill="none" stroke="#000000" stroke-width="2.52" />
+      <polyline points="549.700,302.580 844.100,302.580" fill="none" stroke="#000000" stroke-width="2.52" />
+      <polyline points="549.700,339.080 844.100,339.080" fill="none" stroke="#000000" stroke-width="2.52" />
+      <polyline points="549.700,375.720 844.100,375.720" fill="none" stroke="#000000" stroke-width="2.52" />
+      <rect x="549.7" y="81.3" width="294.4" height="331.43" stroke="#000000" stroke-width="2.4" fill="none" />
+    </g>
+    <g id="previous-iteration-links">
+      <polygon points="845.650,205.410 855.250,200.610 855.250,210.210" fill="#9e716e" />
+      <polyline points="844.100,279.070 863.800,279.070 863.800,205.410 854.250,205.410" fill="none" stroke="#9e716e" stroke-width="2.4" />
+      <polygon points="845.650,173.360 855.250,168.560 855.250,178.160" fill="#8a9e87" />
+      <polyline points="844.100,320.830 872.700,320.830 872.700,173.360 854.250,173.360" fill="none" stroke="#8a9e87" stroke-width="2.4" />
+      <polygon points="845.650,136.545 855.250,131.745 855.250,141.345" fill="#a68e71" />
+      <polyline points="844.100,357.400 883.400,357.400 883.400,136.545 854.250,136.545" fill="none" stroke="#a68e71" stroke-width="2.4" />
+      <polygon points="845.650,292.070 855.250,287.270 855.250,296.870" fill="#9e716e" />
+      <polyline points="844.100,402.225 863.000,402.225 863.000,292.070 854.250,292.070" fill="none" stroke="#9e716e" stroke-width="2.4" />
+    </g>
+    <circle cx="683.8" cy="429.36" r="3.05" />
+    <circle cx="696.5" cy="429.36" r="3.05" />
+    <circle cx="709.2" cy="429.36" r="3.05" />
+  </g>
+  <g id="row-table-slice">
+    <polyline points="21.500,413.100 181.300,331.000" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="7.8 6" />
+    <polyline points="363.000,414.000 341.250,331.000" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="7.8 6" />
+    <polygon points="21.500,413.500 362.830,415.020 362.830,455.230 901.540,455.230 901.540,814.150 21.500,814.150" fill="#f2f2f2" stroke="#000000" stroke-width="1.57" />
+    <text x="192.8" y="455.95" text-anchor="middle" font-family="Liberation Serif" font-size="38.05">(b) Row Table Slice</text>
+    <g id="bcam">
+      <rect x="31.9" y="471.6" width="233.1" height="331.79999999999995" fill="#d9d9d9" stroke="#042433" stroke-width="2.4" />
+      <text x="148.65" y="507.12" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">Row Info</text>
+      <g id="row-info">
+        <rect x="40.7" y="523.5" width="216.48000000000002" height="221.46000000000004" fill="#ffffff" stroke="none" stroke-width="2.4" />
+        <rect x="40.7" y="523.5" width="216.48000000000002" height="36.75" fill="#d9d9d9" stroke="none" stroke-width="2.4" />
+        <text x="58.525" y="553.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">V</text>
+        <text x="94.265" y="553.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">S</text>
+        <text x="184.68" y="553.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">RO</text>
+        <text x="58.525" y="590.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="94.265" y="590.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="140.43908000000002" y="590.1" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <polyline points="149.869,589.900 164.869,574.900" fill="none" stroke="#000000" stroke-width="1.65" />
+        <polyline points="149.869,574.900 164.869,589.900" fill="none" stroke="#000000" stroke-width="1.65" />
+        <text x="201.61" y="590.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">010A</text>
+        <text x="58.525" y="627" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <polyline points="84.265,615.500 104.265,615.500" fill="none" stroke="#000000" stroke-width="1" />
+        <polyline points="174.680,615.500 194.680,615.500" fill="none" stroke="#000000" stroke-width="1" />
+        <text x="58.525" y="664" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="94.265" y="664" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="142.19954" y="664" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <polyline points="151.630,663.800 166.630,648.800" fill="none" stroke="#000000" stroke-width="1.65" />
+        <polyline points="151.630,648.800 166.630,663.800" fill="none" stroke="#000000" stroke-width="1.65" />
+        <text x="201.61" y="664" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">40E1</text>
+        <text x="58.525" y="701.15" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="94.265" y="701.15" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <text x="143.96" y="701.15" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <polyline points="153.390,700.950 168.390,685.950" fill="none" stroke="#000000" stroke-width="1.65" />
+        <polyline points="153.390,685.950 168.390,700.950" fill="none" stroke="#000000" stroke-width="1.65" />
+        <text x="201.61" y="701.15" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">7101</text>
+        <text x="58.525" y="738.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="94.265" y="738.1" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <text x="140.42322000000001" y="738.1" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <polyline points="149.853,737.900 164.853,722.900" fill="none" stroke="#000000" stroke-width="1.65" />
+        <polyline points="149.853,722.900 164.853,737.900" fill="none" stroke="#000000" stroke-width="1.65" />
+        <text x="201.61" y="738.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">F0B1</text>
+        <polyline points="76.350,523.500 76.350,744.960" fill="none" stroke="#000000" stroke-width="2.55" />
+        <polyline points="112.180,523.500 112.180,744.960" fill="none" stroke="#000000" stroke-width="2.55" />
+        <polyline points="40.700,560.250 257.180,560.250" fill="none" stroke="#000000" stroke-width="2.52" />
+        <polyline points="40.700,597.250 257.180,597.250" fill="none" stroke="#000000" stroke-width="2.52" />
+        <polyline points="40.700,634.250 257.180,634.250" fill="none" stroke="#000000" stroke-width="2.52" />
+        <polyline points="40.700,670.900 257.180,670.900" fill="none" stroke="#000000" stroke-width="2.52" />
+        <polyline points="40.700,707.810 257.180,707.810" fill="none" stroke="#000000" stroke-width="2.52" />
+        <rect x="40.7" y="523.5" width="216.48000000000002" height="221.46000000000004" stroke="#000000" stroke-width="2.4" fill="none" />
+      </g>
+      <circle cx="135.9" cy="755.35" r="3.05" />
+      <circle cx="148.6" cy="755.35" r="3.05" />
+      <circle cx="161.29999999999998" cy="755.35" r="3.05" />
+      <text x="148.6" y="790.15" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">BCAM Cell</text>
+    </g>
+    <g id="sram">
+      <rect x="284.17" y="471.6" width="606.6600000000001" height="331.79999999999995" fill="#d9d9d9" stroke="#042433" stroke-width="2.4" />
+      <text x="432.7" y="507.12" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">Column 0 Info</text>
+      <g id="first_column">
+        <rect x="294.68" y="523.5" width="276.37999999999994" height="221.46000000000004" fill="#ffffff" stroke="none" stroke-width="2.4" />
+        <rect x="294.68" y="523.5" width="276.37999999999994" height="36.75" fill="#d9d9d9" stroke="none" stroke-width="2.4" />
+        <text x="311.94" y="553.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">V</text>
+        <text x="346.5" y="553.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">S</text>
+        <text x="381.225" y="553.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">H</text>
+        <text x="442.44" y="553.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">CO</text>
+        <text x="528.645" y="553.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">Tail <tspan font-family="Liberation Mono">i</tspan>
+        </text>
+        <rect x="294.68" y="560.25" width="276.37999999999994" height="37.0" fill="#fbb4ae" stroke="none" stroke-width="2.4" />
+        <text x="311.94" y="590.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="346.5" y="590.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="381.225" y="590.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="417.58" y="590.1" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <polyline points="427.010,589.900 442.010,574.900" fill="none" stroke="#000000" stroke-width="1.65" />
+        <polyline points="427.010,574.900 442.010,589.900" fill="none" stroke="#000000" stroke-width="1.65" />
+        <text x="459.37" y="590.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">42</text>
+        <text x="528.645" y="590.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">7</text>
+        <polyline points="301.940,615.500 321.940,615.500" fill="none" stroke="#000000" stroke-width="1" />
+        <polyline points="336.500,615.500 356.500,615.500" fill="none" stroke="#000000" stroke-width="1" />
+        <polyline points="371.225,615.500 391.225,615.500" fill="none" stroke="#000000" stroke-width="1" />
+        <polyline points="432.440,615.500 452.440,615.500" fill="none" stroke="#000000" stroke-width="1" />
+        <polyline points="518.645,615.500 538.645,615.500" fill="none" stroke="#000000" stroke-width="1" />
+        <rect x="294.68" y="634.25" width="276.37999999999994" height="36.64999999999998" fill="#cceac4" stroke="none" stroke-width="2.4" />
+        <text x="311.94" y="664.0" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="346.5" y="664.0" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="381.225" y="664.0" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <text x="415.81954" y="664.0" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <polyline points="425.250,663.800 440.250,648.800" fill="none" stroke="#000000" stroke-width="1.65" />
+        <polyline points="425.250,648.800 440.250,663.800" fill="none" stroke="#000000" stroke-width="1.65" />
+        <text x="459.37" y="664.0" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">7E</text>
+        <text x="528.645" y="664.0" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">5</text>
+        <rect x="294.68" y="670.9" width="276.37999999999994" height="36.90999999999997" fill="#fdd9a6" stroke="none" stroke-width="2.4" />
+        <text x="311.94" y="701.15" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="346.5" y="701.15" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <text x="381.225" y="701.15" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <text x="414.05908" y="701.15" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <polyline points="423.489,700.950 438.489,685.950" fill="none" stroke="#000000" stroke-width="1.65" />
+        <polyline points="423.489,685.950 438.489,700.950" fill="none" stroke="#000000" stroke-width="1.65" />
+        <text x="459.37" y="701.15" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">0A</text>
+        <text x="528.645" y="701.15" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">6</text>
+        <rect x="294.68" y="707.81" width="276.37999999999994" height="37.15000000000009" fill="#b4cde4" stroke="none" stroke-width="2.4" />
+        <text x="311.94" y="738.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="346.5" y="738.1" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <text x="381.225" y="738.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="417.58" y="738.1" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <polyline points="427.010,737.900 442.010,722.900" fill="none" stroke="#000000" stroke-width="1.65" />
+        <polyline points="427.010,722.900 442.010,737.900" fill="none" stroke="#000000" stroke-width="1.65" />
+        <text x="459.37" y="738.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">21</text>
+        <text x="528.645" y="738.1" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">3</text>
+        <polyline points="329.200,523.500 329.200,744.960" fill="none" stroke="#000000" stroke-width="2.55" />
+        <polyline points="363.800,523.500 363.800,744.960" fill="none" stroke="#000000" stroke-width="2.55" />
+        <polyline points="398.650,523.500 398.650,744.960" fill="none" stroke="#000000" stroke-width="2.55" />
+        <polyline points="486.230,523.500 486.230,744.960" fill="none" stroke="#000000" stroke-width="2.55" />
+        <polyline points="294.680,560.250 571.060,560.250" fill="none" stroke="#000000" stroke-width="2.52" />
+        <polyline points="294.680,597.250 571.060,597.250" fill="none" stroke="#000000" stroke-width="2.52" />
+        <polyline points="294.680,634.250 571.060,634.250" fill="none" stroke="#000000" stroke-width="2.52" />
+        <polyline points="294.680,670.900 571.060,670.900" fill="none" stroke="#000000" stroke-width="2.52" />
+        <polyline points="294.680,707.810 571.060,707.810" fill="none" stroke="#000000" stroke-width="2.52" />
+        <rect x="294.68" y="523.5" width="276.37999999999994" height="221.46000000000004" stroke="#000000" stroke-width="2.4" fill="none" />
+      </g>
+      <text x="744.45" y="506.12" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">Column 7 Info</text>
+      <g id="last_column">
+        <rect x="607.3" y="522.47" width="273.83000000000004" height="221.82999999999993" fill="#ffffff" stroke="none" stroke-width="2.4" />
+        <rect x="607.3" y="522.47" width="273.83000000000004" height="36.93999999999994" fill="#d9d9d9" stroke="none" stroke-width="2.4" />
+        <text x="624.6099999999999" y="552.5500000000001" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">V</text>
+        <text x="659.46" y="552.5500000000001" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">S</text>
+        <text x="694.25" y="552.5500000000001" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">H</text>
+        <text x="753.875" y="552.5500000000001" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">CO</text>
+        <text x="838.69" y="552.5500000000001" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">Tail <tspan font-family="Liberation Mono">i</tspan>
+        </text>
+        <text x="624.6099999999999" y="589.5500000000001" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="659.46" y="589.5500000000001" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="694.25" y="589.5500000000001" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <text x="729.015" y="589.5500000000001" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <polyline points="738.445,589.350 753.445,574.350" fill="none" stroke="#000000" stroke-width="1.65" />
+        <polyline points="738.445,574.350 753.445,589.350" fill="none" stroke="#000000" stroke-width="1.65" />
+        <text x="770.805" y="589.5500000000001" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">83</text>
+        <text x="838.69" y="589.5500000000001" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">21</text>
+        <polyline points="614.610,614.500 634.610,614.500" fill="none" stroke="#000000" stroke-width="1" />
+        <polyline points="649.460,614.500 669.460,614.500" fill="none" stroke="#000000" stroke-width="1" />
+        <polyline points="684.250,614.500 704.250,614.500" fill="none" stroke="#000000" stroke-width="1" />
+        <polyline points="743.875,614.500 763.875,614.500" fill="none" stroke="#000000" stroke-width="1" />
+        <polyline points="828.690,614.500 848.690,614.500" fill="none" stroke="#000000" stroke-width="1" />
+        <text x="624.6099999999999" y="663.45" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="659.46" y="663.45" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <text x="694.25" y="663.45" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="729.015" y="663.45" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <polyline points="738.445,663.250 753.445,648.250" fill="none" stroke="#000000" stroke-width="1.65" />
+        <polyline points="738.445,648.250 753.445,663.250" fill="none" stroke="#000000" stroke-width="1.65" />
+        <text x="770.805" y="663.45" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">36</text>
+        <text x="838.69" y="663.45" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">123</text>
+        <text x="624.6099999999999" y="700.6" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">1</text>
+        <text x="659.46" y="700.6" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <text x="694.25" y="700.6" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <text x="725.4940799999999" y="700.6" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <polyline points="734.924,700.400 749.924,685.400" fill="none" stroke="#000000" stroke-width="1.65" />
+        <polyline points="734.924,685.400 749.924,700.400" fill="none" stroke="#000000" stroke-width="1.65" />
+        <text x="770.805" y="700.6" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">2A</text>
+        <text x="838.69" y="700.6" text-anchor="middle" font-family="Nimbus Roman" font-size="31.72">52</text>
+        <text x="624.6099999999999" y="737.5500000000001" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">0</text>
+        <polyline points="649.460,726.500 669.460,726.500" fill="none" stroke="#000000" stroke-width="1" />
+        <polyline points="684.250,726.500 704.250,726.500" fill="none" stroke="#000000" stroke-width="1" />
+        <polyline points="743.875,726.500 763.875,726.500" fill="none" stroke="#000000" stroke-width="1" />
+        <polyline points="828.690,726.500 848.690,726.500" fill="none" stroke="#000000" stroke-width="1" />
+        <polyline points="641.920,522.470 641.920,744.300" fill="none" stroke="#000000" stroke-width="2.55" />
+        <polyline points="677.000,522.470 677.000,744.300" fill="none" stroke="#000000" stroke-width="2.55" />
+        <polyline points="711.500,522.470 711.500,744.300" fill="none" stroke="#000000" stroke-width="2.55" />
+        <polyline points="796.250,522.470 796.250,744.300" fill="none" stroke="#000000" stroke-width="2.55" />
+        <polyline points="607.300,559.410 881.130,559.410" fill="none" stroke="#000000" stroke-width="2.52" />
+        <polyline points="607.300,596.440 881.130,596.440" fill="none" stroke="#000000" stroke-width="2.52" />
+        <polyline points="607.300,633.440 881.130,633.440" fill="none" stroke="#000000" stroke-width="2.52" />
+        <polyline points="607.300,670.250 881.130,670.250" fill="none" stroke="#000000" stroke-width="2.52" />
+        <polyline points="607.300,707.600 881.130,707.600" fill="none" stroke="#000000" stroke-width="2.52" />
+        <rect x="607.3" y="522.47" width="273.83000000000004" height="221.82999999999993" stroke="#000000" stroke-width="2.4" fill="none" />
+      </g>
+      <circle cx="577.0" cy="634.3" r="3.05" />
+      <circle cx="589.7" cy="634.3" r="3.05" />
+      <circle cx="602.4000000000001" cy="634.3" r="3.05" />
+      <circle cx="406.90000000000003" cy="759.4" r="3.05" />
+      <circle cx="419.6" cy="759.4" r="3.05" />
+      <circle cx="432.3" cy="759.4" r="3.05" />
+      <circle cx="736.4" cy="759.4" r="3.05" />
+      <circle cx="749.1" cy="759.4" r="3.05" />
+      <circle cx="761.8000000000001" cy="759.4" r="3.05" />
+      <text x="587.4" y="790.15" text-anchor="middle" font-family="Liberation Serif" font-size="31.72">SRAM Cell</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,197 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1627" height="921" viewBox="0 0 1627 921">
+  <title>The Mechanism of GR Inference with Bipartite Attention</title>
+  <defs>
+    <linearGradient id="user-stripes" gradientUnits="userSpaceOnUse" spreadMethod="repeat" x1="-3.8" y1="0" x2="0.7450000000000001" y2="4.545">
+      <stop offset="0" stop-color="#9fc5e8" />
+      <stop offset="0.06" stop-color="#9fc5e8" />
+      <stop offset="0.31" stop-color="#ffffff" />
+      <stop offset="0.69" stop-color="#ffffff" />
+      <stop offset="0.94" stop-color="#9fc5e8" />
+      <stop offset="1" stop-color="#9fc5e8" />
+    </linearGradient>
+    <linearGradient id="item-stripes" gradientUnits="userSpaceOnUse" spreadMethod="repeat" x1="-2.5" y1="0" x2="2.045" y2="-4.545">
+      <stop offset="0" stop-color="#b6d7a8" />
+      <stop offset="0.06" stop-color="#b6d7a8" />
+      <stop offset="0.31" stop-color="#ffffff" />
+      <stop offset="0.69" stop-color="#ffffff" />
+      <stop offset="0.94" stop-color="#b6d7a8" />
+      <stop offset="1" stop-color="#b6d7a8" />
+    </linearGradient>
+    <linearGradient id="cache-stripes" gradientUnits="userSpaceOnUse" spreadMethod="repeat" x1="-2.45" y1="0" x2="2.0949999999999998" y2="-4.545">
+      <stop offset="0" stop-color="#a5a5a5" />
+      <stop offset="0.06" stop-color="#a5a5a5" />
+      <stop offset="0.31" stop-color="#ffffff" />
+      <stop offset="0.69" stop-color="#ffffff" />
+      <stop offset="0.94" stop-color="#a5a5a5" />
+      <stop offset="1" stop-color="#a5a5a5" />
+    </linearGradient>
+    <marker id="solid" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="17" refX="18" refY="8.5" orient="auto">
+      <path d="M0 0 L18 8.5 L0 17 L6.12 8.5 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </marker>
+    <marker id="alternate" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="24" refY="12.0" orient="auto">
+      <path d="M0 0 L24 12.0 L0 24 L8.16 12.0 Z" fill="#000000" stroke="none" stroke-width="1" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1627" height="921" fill="#ffffff" stroke="none" stroke-width="2.25" />
+  <g id="user-as-prefix">
+    <text x="337" y="47.5" font-family="Liberation Sans" font-size="36.4" font-weight="bold" fill="#000000">User-as-prefix Attention</text>
+    <g id="user-attention-mask">
+      <path d="M332.3 505 L770.9 72.25 V505 Z" fill="#e7e6e6" stroke="#c1c0c0" stroke-width="0.8" />
+      <path d="M574.6 264.5 H625.7 V215 L668.4 178.5 H719.5 V315.5 H666.9 V505 H625.6 V314.6 H574.6 Z" fill="#ffffff" stroke="#c1c0c0" stroke-width="0.7" />
+      <path d="M332.3 505 L523 316.9 V505 Z" fill="url(#cache-stripes)" stroke="#a5a5a5" stroke-width="1.4" />
+      <path d="M625.7 215 L668.4 178.5 L667.7 316 L625.7 315.4 V264 H719 M625.7 215 H719" fill="none" stroke="#000000" stroke-width="1.6" stroke-dasharray="6 4.7" />
+      <rect x="332.3" y="72.25" width="438.59999999999997" height="432.75" fill="none" stroke="#000000" stroke-width="2.25" />
+    </g>
+    <text x="782.9" y="110.3" font-family="Liberation Sans" font-size="42" font-weight="normal" fill="#000000">x L</text>
+    <g id="user-sequence">
+      <rect x="332.3" y="529.45" width="191.2" height="46.7" fill="url(#user-stripes)" stroke="#000000" stroke-width="2.25" />
+      <rect x="523.5" y="529.45" width="50.799999999999955" height="46.7" fill="#b6d7a8" stroke="#000000" stroke-width="2.25" />
+      <rect x="574.3" y="529.45" width="50.90000000000009" height="46.7" fill="#b6d7a8" stroke="#000000" stroke-width="2.25" />
+      <rect x="667.7" y="529.45" width="51.39999999999998" height="46.7" fill="#b6d7a8" stroke="#000000" stroke-width="2.25" />
+      <rect x="719.1" y="529.45" width="51.799999999999955" height="46.7" fill="#f8c5c0" stroke="#000000" stroke-width="2.25" />
+      <rect x="634.0" y="551.8" width="3" height="3" fill="#000000" stroke="none" stroke-width="2.25" />
+      <rect x="644.2" y="551.8" width="3" height="3" fill="#000000" stroke="none" stroke-width="2.25" />
+      <rect x="654.4" y="551.8" width="3" height="3" fill="#000000" stroke="none" stroke-width="2.25" />
+    </g>
+    <g id="user-vertical-tokens">
+      <rect x="256" y="72" width="47.1" height="51.599999999999994" fill="#f8c5c0" stroke="#000000" stroke-width="2.25" />
+      <rect x="256" y="123.6" width="47.1" height="50.599999999999994" fill="#b6d7a8" stroke="#000000" stroke-width="2.25" />
+      <rect x="256.4" y="215" width="47.1" height="50.89999999999998" fill="#b6d7a8" stroke="#000000" stroke-width="2.25" />
+      <rect x="256" y="265.9" width="47.1" height="50.400000000000034" fill="#b6d7a8" stroke="#000000" stroke-width="2.25" />
+      <rect x="256" y="316.3" width="47.1" height="188.7" fill="url(#user-stripes)" stroke="#000000" stroke-width="2.25" />
+      <rect x="277.6" y="182.5" width="2.9" height="3" fill="#000000" stroke="none" stroke-width="2.25" />
+      <rect x="277.6" y="192.7" width="2.9" height="3" fill="#000000" stroke="none" stroke-width="2.25" />
+      <rect x="277.6" y="202.9" width="2.9" height="3" fill="#000000" stroke="none" stroke-width="2.25" />
+    </g>
+    <path d="M244.5 114.2 Q230.5 114.7 230.5 116.60000000000001 V195.10000000000002 Q230.5 197.60000000000002 217.1 197.60000000000002 Q230.5 197.60000000000002 230.5 200.10000000000002 V278.6 Q230.5 280.5 244.5 281.0" fill="none" stroke="#000000" stroke-width="3.4" />
+    <text x="111" y="206" font-family="Liberation Sans" font-size="36.4" font-weight="normal" fill="#000000" text-anchor="middle">Recompute</text>
+    <path d="M246.3 327.4 Q232.3 327.9 232.3 329.79999999999995 V408.29999999999995 Q232.3 410.79999999999995 218.9 410.79999999999995 Q232.3 410.79999999999995 232.3 413.29999999999995 V491.8 Q232.3 493.7 246.3 494.2" fill="none" stroke="#000000" stroke-width="3.4" />
+    <text x="141.4" y="406.8" font-family="Liberation Sans" font-size="36.4" font-weight="normal" fill="#000000" text-anchor="middle">User</text>
+    <text x="141.4" y="450.6" font-family="Liberation Sans" font-size="36.4" font-weight="normal" fill="#000000" text-anchor="middle">KV Cache</text>
+  </g>
+  <g id="item-as-prefix">
+    <text x="1110.4" y="48" font-family="Liberation Sans" font-size="36.4" font-weight="bold" fill="#000000">Item-as-prefix Attention</text>
+    <g id="item-attention-mask">
+      <path d="M1099.7 505 L1538.3 72.25 V505 Z" fill="#e7e6e6" stroke="#c1c0c0" stroke-width="0.8" />
+      <path d="M1099.7 505 L1293.3 312.6 V505 Z" fill="#ffffff" stroke="#c1c0c0" stroke-width="1" />
+      <path d="M1099.7 505 L1150.5 453 V505 Z" fill="url(#cache-stripes)" stroke="#a5a5a5" stroke-width="1.4" />
+      <path d="M1150.5 453 L1201.3 402.4 V453 Z" fill="url(#cache-stripes)" stroke="#a5a5a5" stroke-width="1.4" />
+      <path d="M1243.4 363 L1293.3 312.6 V363 Z" fill="url(#cache-stripes)" stroke="#a5a5a5" stroke-width="1.4" />
+      <path d="M1201.3 505 V402.4 L1243.4 363 V505 M1150.5 453 H1293.3 M1201.3 402.4 H1293.3" fill="none" stroke="#000000" stroke-width="1.6" stroke-dasharray="6 4.7" />
+      <rect x="1099.7" y="72.25" width="438.5999999999999" height="432.75" fill="none" stroke="#172c51" stroke-width="2.25" />
+    </g>
+    <text x="1550.3" y="110.3" font-family="Liberation Sans" font-size="42" font-weight="normal" fill="#000000">x L</text>
+    <g id="item-sequence">
+      <rect x="1099.7" y="529.45" width="50.799999999999955" height="46.7" fill="url(#item-stripes)" stroke="#000000" stroke-width="2.25" />
+      <rect x="1150.5" y="529.45" width="50.700000000000045" height="46.7" fill="url(#item-stripes)" stroke="#000000" stroke-width="2.25" />
+      <rect x="1243.8" y="529.45" width="51.200000000000045" height="46.7" fill="url(#item-stripes)" stroke="#000000" stroke-width="2.25" />
+      <rect x="1295" y="529.45" width="191.5" height="46.7" fill="#9fc5e8" stroke="#000000" stroke-width="2.25" />
+      <rect x="1486.5" y="529.45" width="51.799999999999955" height="46.7" fill="#f8c5c0" stroke="#000000" stroke-width="2.25" />
+      <rect x="1214.0" y="554.9" width="3" height="3" fill="#000000" stroke="none" stroke-width="2.25" />
+      <rect x="1224.2" y="554.9" width="3" height="3" fill="#000000" stroke="none" stroke-width="2.25" />
+      <rect x="1234.4" y="554.9" width="3" height="3" fill="#000000" stroke="none" stroke-width="2.25" />
+    </g>
+    <g id="item-vertical-tokens">
+      <rect x="1023.5" y="72" width="47.1" height="51.599999999999994" fill="#f8c5c0" stroke="#172c51" stroke-width="2.25" />
+      <rect x="1023.5" y="123.6" width="47.1" height="187.4" fill="#9fc5e8" stroke="#172c51" stroke-width="2.25" />
+      <rect x="1023.5" y="311" width="47.1" height="50.5" fill="url(#item-stripes)" stroke="#172c51" stroke-width="2.25" />
+      <rect x="1023.9" y="402.2" width="47.1" height="50.80000000000001" fill="url(#item-stripes)" stroke="#172c51" stroke-width="2.25" />
+      <rect x="1023.9" y="453" width="47.1" height="50" fill="url(#item-stripes)" stroke="#172c51" stroke-width="2.25" />
+      <rect x="1046.7" y="370.0" width="2.9" height="3" fill="#000000" stroke="none" stroke-width="2.25" />
+      <rect x="1046.7" y="380.2" width="2.9" height="3" fill="#000000" stroke="none" stroke-width="2.25" />
+      <rect x="1046.7" y="390.4" width="2.9" height="3" fill="#000000" stroke="none" stroke-width="2.25" />
+    </g>
+    <path d="M1010.2 111.3 Q996.2 111.8 996.2 113.7 V192.2 Q996.2 194.7 982.8000000000001 194.7 Q996.2 194.7 996.2 197.2 V275.70000000000005 Q996.2 277.6 1010.2 278.1" fill="none" stroke="#000000" stroke-width="3.4" />
+    <text x="877.5" y="205" font-family="Liberation Sans" font-size="36.4" font-weight="normal" fill="#000000" text-anchor="middle">Recompute</text>
+    <path d="M1010 324.5 Q996 325.0 996 326.9 V405.4 Q996 407.9 982.6 407.9 Q996 407.9 996 410.4 V488.90000000000003 Q996 490.8 1010 491.3" fill="none" stroke="#000000" stroke-width="3.4" />
+    <text x="905.6" y="407.5" font-family="Liberation Sans" font-size="36.4" font-weight="normal" fill="#000000" text-anchor="middle">Item</text>
+    <text x="905.6" y="451.1" font-family="Liberation Sans" font-size="36.4" font-weight="normal" fill="#000000" text-anchor="middle">KV Cache</text>
+  </g>
+  <g id="input-prompt">
+    <text x="96" y="768" font-family="Liberation Sans" font-size="36.4" font-weight="normal" fill="#000000" text-anchor="middle">Input</text>
+    <text x="96" y="811.5" font-family="Liberation Sans" font-size="36.4" font-weight="normal" fill="#000000" text-anchor="middle">Prompt</text>
+    <g id="profile-prompt">
+      <rect x="170" y="655.2" width="629" height="242.5" fill="none" stroke="#000000" stroke-width="3.4" stroke-dasharray="13.64 10.23" />
+      <text x="180.9" y="687.25" font-family="Liberation Sans" font-size="27.25" font-weight="bold" fill="#0070c0">User Profile:</text>
+      <text x="235" y="720.1" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#0070c0" letter-spacing="0.025">
+        <tspan x="235">Female, </tspan>
+        <tspan x="346">29, </tspan>
+        <tspan x="396">office </tspan>
+        <tspan x="473">worker. </tspan>
+        <tspan x="574">Frequently </tspan>
+        <tspan x="715">shops </tspan>
+      </text>
+      <text x="235" y="752.88" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#0070c0" letter-spacing="0.72">
+        <tspan x="235">for </tspan>
+        <tspan x="283">fashion, </tspan>
+        <tspan x="398.5">beauty </tspan>
+        <tspan x="498.6">products, </tspan>
+        <tspan x="630">and </tspan>
+        <tspan x="692">lifestyle </tspan>
+      </text>
+      <text x="235" y="785.6600000000001" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#0070c0" letter-spacing="0.025">
+        <tspan x="235">accessories. </tspan>
+        <tspan x="395">Interested </tspan>
+        <tspan x="525">in </tspan>
+        <tspan x="553.5">seasonal </tspan>
+        <tspan x="670">sales </tspan>
+        <tspan x="741.8">and </tspan>
+      </text>
+      <text x="235" y="818.44" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#0070c0" letter-spacing="0.46">
+        <tspan x="235">online-exclusive </tspan>
+        <tspan x="450.4">deals. </tspan>
+        <tspan x="539.2">The </tspan>
+        <tspan x="602.1">current </tspan>
+        <tspan x="703.6">search </tspan>
+      </text>
+      <text x="235" y="851.22" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#0070c0" letter-spacing="0.025">
+        <tspan x="235">query </tspan>
+        <tspan x="313.8">is </tspan>
+        <tspan x="342.8">"lightweight </tspan>
+        <tspan x="491.2">summer </tspan>
+        <tspan x="600">dress", </tspan>
+        <tspan x="693.8">initiated </tspan>
+      </text>
+      <text x="235" y="884.0" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#0070c0" letter-spacing="0.025">
+        <tspan x="235">via </tspan>
+        <tspan x="277.8">mobile </tspan>
+        <tspan x="365.2">app </tspan>
+        <tspan x="418.5">through </tspan>
+        <tspan x="518.5">the </tspan>
+        <tspan x="564">search </tspan>
+        <tspan x="653.4">bar. </tspan>
+      </text>
+    </g>
+    <g id="items-prompt">
+      <rect x="820.9" y="656.5" width="406" height="242.6" fill="none" stroke="#000000" stroke-width="3.4" stroke-dasharray="13.64 10.23" />
+      <text x="831.8" y="688.55" font-family="Liberation Sans" font-size="27.25" font-weight="bold" fill="#00b050">Candidate Items:</text>
+      <text x="872.8" y="720.95" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#00b050">Sleeveless Floral Print</text>
+      <text x="831.8" y="720.95" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#00b050">1.</text>
+      <text x="872.8" y="753.73" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#00b050">Dress</text>
+      <text x="872.8" y="786.51" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#00b050">Casual Summer Wear</text>
+      <text x="831.8" y="786.51" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#00b050">2.</text>
+      <text x="872.8" y="819.2900000000001" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#00b050">Short-Sleeve Linen Shirt</text>
+      <text x="831.8" y="819.2900000000001" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#00b050">3.</text>
+      <text x="872.8" y="852.07" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#00b050">Dress</text>
+      <text x="872.8" y="884.85" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#00b050">Off-Shoulder Ruffle Dress</text>
+      <text x="831.8" y="884.85" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#00b050">4.</text>
+    </g>
+    <g id="task-prompt">
+      <rect x="1246.2" y="655.2" width="294.5" height="242.5" fill="none" stroke="#000000" stroke-width="3.4" stroke-dasharray="13.64 10.23" />
+      <text x="1257.1000000000001" y="687.25" font-family="Liberation Sans" font-size="27.25" font-weight="bold" fill="#c00000">Instruction:</text>
+      <text x="1311.2" y="720.1" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#c00000">Please determine</text>
+      <text x="1311.2" y="752.88" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#c00000">which products</text>
+      <text x="1311.2" y="785.6600000000001" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#c00000">the user is most</text>
+      <text x="1311.2" y="818.44" font-family="Liberation Sans" font-size="27.25" font-weight="normal" fill="#c00000">likely to click on.</text>
+    </g>
+  </g>
+  <g id="prompt-to-token-arrows">
+    <path d="M484.5 655.3 L427.4 575.5" fill="none" stroke="#000000" stroke-width="3.2" marker-end="url(#solid)" />
+    <path d="M1023.4 656.6 L579.4 573.3" fill="none" stroke="#000000" stroke-width="3.2" marker-end="url(#solid)" />
+    <path d="M1393.5 655.2 L744.8 576.1" fill="none" stroke="#000000" stroke-width="3.2" marker-end="url(#solid)" />
+    <path d="M484.5 655.3 L1390.8 576.2" fill="none" stroke="#000000" stroke-width="4.55" marker-end="url(#alternate)" stroke-dasharray="18.2 13.7 4.5 13.7" />
+    <path d="M1023.4 656.6 L1176.2 575.7" fill="none" stroke="#000000" stroke-width="4.55" marker-end="url(#alternate)" stroke-dasharray="18.2 13.7 4.5 13.7" />
+    <path d="M1393.5 655.2 L1512.5 575.6" fill="none" stroke="#000000" stroke-width="4.55" marker-end="url(#alternate)" stroke-dasharray="18.2 13.7 4.5 13.7" />
+  </g>
+</svg>

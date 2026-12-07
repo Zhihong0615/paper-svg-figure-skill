@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="997" height="323" viewBox="0 0 997 323" font-family="Liberation Sans">
+  <title>Area breakdown of TensorPrism Accelerator</title>
+  <rect width="997" height="323" fill="#ffffff" />
+  <g id="accelerator">
+    <g id="accelerator-legend">
+      <rect x="20.4" y="20.3" width="301.5" height="39.4" fill="none" stroke="#e2e2e2" stroke-width="0.75" />
+      <rect x="26.1" y="25.6" width="12.9" height="9.4" fill="#ffa2a4" />
+      <text x="49.3" y="34.0" text-anchor="start" font-size="12.05" fill="#000000" font-weight="normal">Global Buffer (50.0%)</text>
+      <rect x="26.1" y="43.6" width="12.9" height="9.4" fill="#e6b6ac" />
+      <text x="49.3" y="52.9" text-anchor="start" font-size="12.05" fill="#000000" font-weight="normal">PE Array (46.6%)</text>
+      <rect x="173" y="25.6" width="12.9" height="9.4" fill="#f1dfeb" />
+      <text x="196.2" y="34.0" text-anchor="start" font-size="12.05" fill="#000000" font-weight="normal">CoG Scheduler (1.9%)</text>
+      <rect x="173" y="43.6" width="12.9" height="9.4" fill="#ffe6d6" />
+      <text x="196.2" y="52.9" text-anchor="start" font-size="12.05" fill="#000000" font-weight="normal">Task Controller (1.5%)</text>
+    </g>
+    <g id="accelerator-slices" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M 171.35 182.0 L 171.3500 104.7500 A 77.25 77.25 0 0 1 171.3500 259.2500 Z" fill="#ffa2a4">
+        <title>Global Buffer (50.0%)</title>
+      </path>
+      <path d="M 171.35 182.0 L 171.3500 259.2500 A 77.25 77.25 0 0 1 154.9725 106.5060 Z" fill="#e6b6ac">
+        <title>PE Array (46.6%)</title>
+      </path>
+      <path d="M 171.35 182.0 L 154.9725 106.5060 A 77.25 77.25 0 0 1 164.0801 105.0928 Z" fill="#f1dfeb">
+        <title>CoG Scheduler (1.9%)</title>
+      </path>
+      <path d="M 171.35 182.0 L 164.0801 105.0928 A 77.25 77.25 0 0 1 171.3500 104.7500 Z" fill="#ffe6d6">
+        <title>Task Controller (1.5%)</title>
+      </path>
+    </g>
+    <g id="accelerator-labels">
+      <text x="225.4" y="185.85" text-anchor="middle" font-size="13.45" fill="#2c3d50" font-weight="bold">50.0%</text>
+      <text x="117.5" y="191.2" text-anchor="middle" font-size="13.45" fill="#2c3d50" font-weight="bold">46.6%</text>
+      <line x1="143" y1="78.0" x2="154" y2="108" stroke="#989898" stroke-width="0.85" stroke-dasharray="4 2" />
+      <rect x="126.7" y="69" width="32.6" height="18" rx="4" fill="#ffffff" stroke="#a8a8a8" stroke-width="0.65" />
+      <text x="143" y="81" text-anchor="middle" font-size="10.3" fill="#000000" font-weight="normal">1.9%</text>
+      <line x1="182.8" y1="78.0" x2="175.7" y2="105" stroke="#989898" stroke-width="0.85" stroke-dasharray="4 2" />
+      <rect x="166.5" y="69" width="32.6" height="18" rx="4" fill="#ffffff" stroke="#a8a8a8" stroke-width="0.65" />
+      <text x="182.8" y="81" text-anchor="middle" font-size="10.3" fill="#000000" font-weight="normal">1.5%</text>
+    </g>
+    <text x="171.35" y="297.05" text-anchor="middle" font-size="19.55" fill="#000000" font-weight="bold">(a) Overall Accelerator</text>
+  </g>
+  <g id="pe-array">
+    <g id="pe-array-legend">
+      <rect x="333.5" y="20.3" width="328.0" height="39.4" fill="none" stroke="#e2e2e2" stroke-width="0.75" />
+      <rect x="338.7" y="25.6" width="12.9" height="9.4" fill="#ffa2a4" />
+      <text x="361.9" y="34.0" text-anchor="start" font-size="12.05" fill="#000000" font-weight="normal">Contr. Eng. &amp; MAG (86.7%)</text>
+      <rect x="338.7" y="43.6" width="12.9" height="9.4" fill="#e6b6ac" />
+      <text x="361.9" y="52.9" text-anchor="start" font-size="12.05" fill="#000000" font-weight="normal">Fetch Unit (6.7%)</text>
+      <rect x="517.8" y="25.6" width="12.9" height="9.4" fill="#f1dfeb" />
+      <text x="541.0" y="34.0" text-anchor="start" font-size="12.05" fill="#000000" font-weight="normal">NOC Interface (3.4%)</text>
+      <rect x="517.8" y="43.6" width="12.9" height="9.4" fill="#ffe6d6" />
+      <text x="541.0" y="52.9" text-anchor="start" font-size="12.05" fill="#000000" font-weight="normal">Commit Unit (3.3%)</text>
+    </g>
+    <g id="pe-array-slices" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M 497.45 182.0 L 497.4500 104.7500 A 77.25 77.25 0 1 1 439.8693 130.5021 Z" fill="#ffa2a4">
+        <title>Contr. Eng. &amp; MAG (86.7%)</title>
+      </path>
+      <path d="M 497.45 182.0 L 439.8693 130.5021 A 77.25 77.25 0 0 1 465.9115 111.4813 Z" fill="#e6b6ac">
+        <title>Fetch Unit (6.7%)</title>
+      </path>
+      <path d="M 497.45 182.0 L 465.9115 111.4813 A 77.25 77.25 0 0 1 481.5628 106.4013 Z" fill="#f1dfeb">
+        <title>NOC Interface (3.4%)</title>
+      </path>
+      <path d="M 497.45 182.0 L 481.5628 106.4013 A 77.25 77.25 0 0 1 497.4500 104.7500 Z" fill="#ffe6d6">
+        <title>Commit Unit (3.3%)</title>
+      </path>
+    </g>
+    <g id="pe-array-labels">
+      <text x="519.1" y="235.1" text-anchor="middle" font-size="13.45" fill="#2c3d50" font-weight="bold">86.7%</text>
+      <text x="465.2" y="142.2" text-anchor="middle" font-size="13.45" fill="#2c3d50" font-weight="bold">6.7%</text>
+      <line x1="455.5" y1="78.0" x2="470.4" y2="111" stroke="#989898" stroke-width="0.85" stroke-dasharray="4 2" />
+      <rect x="439.2" y="69" width="32.6" height="18" rx="4" fill="#ffffff" stroke="#a8a8a8" stroke-width="0.65" />
+      <text x="455.5" y="81" text-anchor="middle" font-size="10.3" fill="#000000" font-weight="normal">3.4%</text>
+      <line x1="503.8" y1="78.0" x2="499.1" y2="105" stroke="#989898" stroke-width="0.85" stroke-dasharray="4 2" />
+      <rect x="487.5" y="69" width="32.6" height="18" rx="4" fill="#ffffff" stroke="#a8a8a8" stroke-width="0.65" />
+      <text x="503.8" y="81" text-anchor="middle" font-size="10.3" fill="#000000" font-weight="normal">3.3%</text>
+    </g>
+    <text x="497.45" y="297.05" text-anchor="middle" font-size="19.55" fill="#000000" font-weight="bold">(b) PE Array</text>
+  </g>
+  <g id="contraction-engine">
+    <g id="contraction-engine-legend">
+      <rect x="670.6" y="20.3" width="305.79999999999995" height="39.4" fill="none" stroke="#e2e2e2" stroke-width="0.75" />
+      <rect x="676.3" y="25.6" width="12.9" height="9.4" fill="#ffa2a4" />
+      <text x="699.5" y="34.0" text-anchor="start" font-size="12.05" fill="#000000" font-weight="normal">Local Buffer &amp; Reg. (77.4%)</text>
+      <rect x="676.3" y="43.6" width="12.9" height="9.4" fill="#e6b6ac" />
+      <text x="699.5" y="52.9" text-anchor="start" font-size="12.05" fill="#000000" font-weight="normal">MAC (15.1%)</text>
+      <rect x="857.2" y="25.6" width="12.9" height="9.4" fill="#f1dfeb" />
+      <text x="880.4000000000001" y="34.0" text-anchor="start" font-size="12.05" fill="#000000" font-weight="normal">Controller (7.4%)</text>
+      <rect x="857.2" y="43.6" width="12.9" height="9.4" fill="#ffe6d6" />
+      <text x="880.4000000000001" y="52.9" text-anchor="start" font-size="12.05" fill="#000000" font-weight="normal">Feed Unit (0.1%)</text>
+    </g>
+    <g id="contraction-engine-slices" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M 823.55 178.8 L 823.5500 98.0000 A 80.8 80.8 0 1 1 743.6669 166.6618 Z" fill="#ffa2a4">
+        <title>Local Buffer &amp; Reg. (77.4%)</title>
+      </path>
+      <path d="M 823.55 178.8 L 743.6669 166.6618 A 80.8 80.8 0 0 1 786.8676 106.8067 Z" fill="#e6b6ac">
+        <title>MAC (15.1%)</title>
+      </path>
+      <path d="M 823.55 178.8 L 786.8676 106.8067 A 80.8 80.8 0 0 1 823.0423 98.0016 Z" fill="#f1dfeb">
+        <title>Controller (7.4%)</title>
+      </path>
+      <path d="M 823.55 178.8 L 823.0423 98.0016 A 80.8 80.8 0 0 1 823.5500 98.0000 Z" fill="#ffe6d6">
+        <title>Feed Unit (0.1%)</title>
+      </path>
+    </g>
+    <g id="contraction-engine-labels">
+      <text x="860.1" y="225.2" text-anchor="middle" font-size="13.45" fill="#2c3d50" font-weight="bold">77.4%</text>
+      <text x="777.5" y="149.4" text-anchor="middle" font-size="13.45" fill="#2c3d50" font-weight="bold">15.1%</text>
+      <text x="809.7" y="128.4" text-anchor="middle" font-size="13.45" fill="#2c3d50" font-weight="bold">7.4%</text>
+      <line x1="822.9" y1="78.0" x2="823.5" y2="98.2" stroke="#989898" stroke-width="0.85" stroke-dasharray="4 2" />
+      <rect x="806.6" y="69" width="32.6" height="18" rx="4" fill="#ffffff" stroke="#a8a8a8" stroke-width="0.65" />
+      <text x="822.9" y="81" text-anchor="middle" font-size="10.3" fill="#000000" font-weight="normal">0.1%</text>
+    </g>
+    <text x="823.55" y="298.05" text-anchor="middle" font-size="19.55" fill="#000000" font-weight="bold">(c) Contraction Engine</text>
+  </g>
+</svg>

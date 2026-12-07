@@ -1,0 +1,426 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1947" height="639" viewBox="0 0 1947 639">
+  <rect x="0" y="0" width="1947" height="639" fill="#ffffff" stroke-width="1.73" />
+  <g id="pe-frames">
+    <rect x="463.65" y="41.64" width="620.07" height="555.34" fill="#f7f7f7" stroke="#000000" stroke-width="2.59" />
+    <rect x="444.82" y="61.34" width="620.07" height="555.34" fill="#f2f2f2" stroke="#032433" stroke-width="2.59" />
+  </g>
+  <g id="host-and-task-controller">
+    <rect x="23.15" y="358.98" width="40.7" height="253.6" fill="#ffebdf" stroke="#032433" stroke-width="1.73" />
+    <text x="51.25" y="560.82" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-90.0 51.45 560.82)">Host</text>
+    <text x="51.25" y="504.42" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-90.0 51.45 504.42)">Interface</text>
+    <rect x="89.74" y="358.98" width="40.7" height="253.6" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+    <text x="117.84" y="566.62" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-90.0 118.04 566.62)">Off-chip DRAM</text>
+    <rect x="156.33" y="358.98" width="40.7" height="253.6" fill="#ffebdf" stroke="#032433" stroke-width="1.73" />
+    <text x="184.43" y="576.99" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-90.0 184.63 576.99)">DRAM Controller</text>
+    <rect x="23.15" y="35.43" width="173.87" height="292.0" fill="#f7f7f7" stroke="#032433" stroke-width="2.59" />
+    <rect x="60.48" y="51.21" width="31.1" height="261.25" fill="#ffebdf" stroke="#000000" stroke-width="1.73" />
+    <text x="83.77" y="287.95" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-90.0 83.97 287.95)">Request Dispatcher</text>
+    <rect x="108.32" y="51.21" width="31.1" height="261.25" fill="#ffebdf" stroke="#000000" stroke-width="1.73" />
+    <text x="131.62" y="298.32" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-90.0 131.82 298.32)">Instruction Dispatcher</text>
+    <rect x="156.36" y="50.68" width="31.1" height="261.25" fill="#fff2cc" stroke="#000000" stroke-width="1.73" />
+    <text x="179.66000000000003" y="272.19" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-90.0 179.86 272.19)">Instruction Buffer</text>
+    <text x="48.26" y="259.75" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold" transform="rotate(-90.0 48.46 259.75)">Task Controller</text>
+    <polyline points="91.58,181.84 98.95,181.84" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polygon points="108.32,181.84 97.95,187.02 97.95,176.66" fill="#000000" />
+    <polyline points="139.42,181.84 146.995,181.603" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polygon points="156.36,181.31 146.157,186.812 145.833,176.457" fill="#000000" />
+    <polyline points="63.85,485.78 80.37,485.78" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="89.74,485.78 79.37,490.96 79.37,480.6" fill="#000000" />
+  </g>
+  <g id="global-buffer">
+    <rect x="223.33" y="35.43" width="123.38" height="577.15" fill="#f7f7f7" stroke="#032433" stroke-width="2.59" />
+    <text x="251.86" y="402.4" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold" transform="rotate(-90.0 252.06 402.4)">Global Buffer</text>
+    <rect x="265.31" y="398.14" width="62.77" height="207.78" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+    <text x="289.93" y="599.8" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-90.0 290.13 599.8)">Metadata (Tensor)</text>
+    <text x="319.3" y="533.86" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-90.0 319.5 533.86)">Buffer</text>
+    <rect x="265.31" y="280.12" width="62.77" height="111.38" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+    <text x="289.93" y="369.23" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-90.0 290.13 369.23)">Graph</text>
+    <text x="319.3" y="367.99" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-90.0 319.5 367.99)">Buffer</text>
+    <rect x="265.31" y="160.57" width="62.77" height="111.38" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+    <text x="289.93" y="251.04" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-90.0 290.13 251.04)">Dense</text>
+    <text x="319.3" y="248.14" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-90.0 319.5 248.14)">Buffer</text>
+    <rect x="265.27" y="41.58" width="62.77" height="111.38" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+    <text x="289.89" y="133.27" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-90.0 290.09 133.27)">Output</text>
+    <text x="319.26" y="129.12" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-90.0 319.46 129.12)">Buffer</text>
+  </g>
+  <g id="crossbar">
+    <rect x="373.94" y="37.03" width="43.25" height="577.15" fill="#ebc4bd" stroke="#032433" stroke-width="2.59" />
+    <polyline points="384.99,580.25 405.79,73.89" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="405.79,580.25 384.99,73.89" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="405.54,580.25 411.41,580.25" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="379.37,580 385.25,580" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="405.54,73.89 411.41,73.89" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="379.12,74.13 384.99,74.13" stroke="#000000" fill="none" stroke-width="1.73" />
+  </g>
+  <g id="processing-element">
+    <g id="pe-fetch-1">
+      <rect x="478.62" y="91.72" width="112.74" height="39.46" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+      <text x="479.82" y="119.59" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Fetch Unit</text>
+    </g>
+    <g id="pe-fetch-2">
+      <rect x="623.17" y="92.37" width="112.74" height="39.46" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+      <text x="624.37" y="120.24" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Fetch Unit</text>
+    </g>
+    <g id="pe-fetch-3">
+      <rect x="913.44" y="93.82" width="112.74" height="39.46" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+      <text x="914.64" y="121.69" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Fetch Unit</text>
+    </g>
+    <g id="pe-contraction-1">
+      <rect x="472.39" y="223.89" width="131.24" height="55.57" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+      <text x="476.15000000000003" y="245.24" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Contraction</text>
+      <text x="500.23" y="274.68" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Engine</text>
+    </g>
+    <g id="pe-contraction-2">
+      <rect x="621.91" y="223.12" width="131.24" height="55.57" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+      <text x="625.67" y="244.47" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Contraction</text>
+      <text x="649.75" y="273.91" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Engine</text>
+    </g>
+    <g id="pe-contraction-3">
+      <rect x="902.85" y="224.52" width="131.24" height="55.57" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+      <text x="906.6099999999999" y="245.87" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Contraction</text>
+      <text x="930.6899999999999" y="275.31" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Engine</text>
+    </g>
+    <g id="pe-ir-1">
+      <rect x="472.39" y="312.51" width="131.24" height="25.67" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+      <text x="490.40000000000003" y="333.15" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">IR Buffer</text>
+    </g>
+    <g id="pe-ir-2">
+      <rect x="622.73" y="312.13" width="131.24" height="25.67" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+      <text x="640.74" y="332.77" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">IR Buffer</text>
+    </g>
+    <g id="pe-ir-3">
+      <rect x="905.2" y="310.34" width="131.24" height="25.67" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+      <text x="923.2099999999999" y="330.98" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">IR Buffer</text>
+    </g>
+    <g id="pe-multi-1">
+      <rect x="472.39" y="387.37" width="131.24" height="95.2" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+      <text x="508.98" y="414.02" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Multi.</text>
+      <text x="493.53000000000003" y="443.46" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Address</text>
+      <text x="483.6" y="472.49" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Generator</text>
+    </g>
+    <g id="pe-multi-2">
+      <rect x="623.17" y="386.93" width="131.24" height="95.2" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+      <text x="659.76" y="413.58" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Multi.</text>
+      <text x="644.31" y="443.02" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Address</text>
+      <text x="634.38" y="472.05" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Generator</text>
+    </g>
+    <g id="pe-multi-3">
+      <rect x="904.39" y="386.89" width="131.24" height="95.2" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+      <text x="940.9799999999999" y="413.54" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Multi.</text>
+      <text x="925.53" y="442.98" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Address</text>
+      <text x="915.5999999999999" y="472.01" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Generator</text>
+    </g>
+    <g id="pe-commit-1">
+      <rect x="471.29" y="518.77" width="132.69" height="62.77" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+      <text x="495.86" y="543.4" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Commit</text>
+      <text x="515.9399999999999" y="572.84" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Unit</text>
+    </g>
+    <g id="pe-commit-2">
+      <rect x="623.17" y="519.75" width="132.69" height="62.77" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+      <text x="647.74" y="544.38" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Commit</text>
+      <text x="667.8199999999999" y="573.82" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Unit</text>
+    </g>
+    <g id="pe-commit-3">
+      <rect x="904.03" y="517.45" width="132.69" height="62.77" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+      <text x="928.5999999999999" y="542.08" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Commit</text>
+      <text x="948.68" y="571.52" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Unit</text>
+    </g>
+    <text x="810.3599999999999" y="117.1" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold">……</text>
+    <text x="431.34000000000003" y="67.33" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" transform="rotate(-50.215 431.54 67.33)">X16</text>
+    <polyline points="591.36,111.45 613.091,111.101" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="622.46,110.95 612.175,116.296 612.008,105.937" fill="#000000" />
+    <polyline points="534.99,131.18 534.99,144.7" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polygon points="534.99,154.07 529.81,143.7 540.17,143.7" fill="#000000" />
+    <polyline points="675.47,133.28 675.47,146.83" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="675.47,156.2 670.29,145.83 680.65,145.83" fill="#000000" />
+    <polyline points="976.56,131.88 976.56,145.43" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polygon points="976.56,154.8 971.38,144.43 981.74,144.43" fill="#000000" />
+    <polyline points="535.18,189.63 535.18,214.52" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="535.18,223.89 530,213.52 540.36,213.52" fill="#000000" />
+    <polyline points="679.54,184.53 679.54,212.4" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="679.54,221.77 674.36,211.4 684.72,211.4" fill="#000000" />
+    <polyline points="971.25,187.53 971.25,215.4" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="971.25,224.77 966.07,214.4 976.43,214.4" fill="#000000" />
+    <polyline points="1026.2,113.55 1045.7,113.55 1045.7,141.63 456.2,141.63 456.2,111.45 469.25,111.45" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="478.62,111.45 468.25,116.63 468.25,106.27" fill="#000000" />
+    <polyline points="538.01,281.78 538.01,303.25" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polygon points="538.01,312.62 532.83,302.25 543.19,302.25" fill="#000000" />
+    <polyline points="680.49,277.66 680.497,301.88" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="680.5,311.25 675.317,300.882 685.677,300.878" fill="#000000" />
+    <polyline points="970.83,281.78 970.83,300.97" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="970.83,310.34 965.65,299.97 976.01,299.97" fill="#000000" />
+    <polyline points="538.01,482.57 537.736,509.4" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polygon points="537.64,518.77 532.566,508.348 542.926,508.453" fill="#000000" />
+    <polyline points="688.79,482.13 689.338,510.382" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="689.52,519.75 684.14,509.482 694.498,509.281" fill="#000000" />
+    <polyline points="538.01,338.17 538.01,378" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="538.01,387.37 532.83,377 543.19,377" fill="#000000" />
+    <text x="448.15000000000003" y="65.25" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold" transform="rotate(-49.471 448.35 65.25)">…</text>
+    <text x="1067.31" y="65.25" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold" transform="rotate(-49.471 1067.51 65.25)">…</text>
+    <polyline points="970.01,340.24 970.01,377.52" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polygon points="970.01,386.89 964.83,376.52 975.19,376.52" fill="#000000" />
+    <polyline points="537.64,581.55 537.64,604.52" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="537.64,613.89 532.46,603.52 542.82,603.52" fill="#000000" />
+    <polyline points="686.62,582.85 686.62,608.13" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="686.62,617.5 681.44,607.13 691.8,607.13" fill="#000000" />
+    <polyline points="534.99,63.7 534.99,82.35" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="534.99,91.72 529.81,81.35 540.17,81.35" fill="#000000" />
+    <polyline points="672.58,62.97 672.58,85.08" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="672.58,94.45 667.4,84.08 677.76,84.08" fill="#000000" />
+    <polyline points="976.46,61.77 976.46,83.88" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="976.46,93.25 971.28,82.88 981.64,82.88" fill="#000000" />
+    <polyline points="679.54,339.65 679.54,378" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="679.54,387.37 674.36,377 684.72,377" fill="#000000" />
+    <rect x="472.97" y="153.71" width="577.15" height="37.32" fill="#ebc4bd" stroke="#032433" stroke-width="2.59" />
+    <polyline points="506.89,163.25 1013.26,181.2" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polyline points="506.89,181.2 1013.26,163.25" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polyline points="506.89,180.97 506.89,186.05" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="507.14,158.4 507.14,163.47" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="1013.26,180.97 1013.26,186.05" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="1013.02,158.18 1013.02,163.25" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="966.93,482.13 966.93,510.08" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="966.93,519.45 961.75,509.08 972.11,509.08" fill="#000000" />
+    <polyline points="970.01,582.03 970.01,607.31" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="970.01,616.68 964.83,606.31 975.19,606.31" fill="#000000" />
+    <polyline points="737.36,111.85 762.431,111.559" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="771.8,111.45 761.491,116.75 761.371,106.391" fill="#000000" />
+    <polyline points="880.29,112.69 905.361,112.399" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="914.73,112.29 904.421,117.59 904.301,107.231" fill="#000000" />
+    <text x="798.04" y="253.53" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold">……</text>
+    <text x="798.04" y="325.27" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold">……</text>
+    <text x="798.04" y="440.97" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold">……</text>
+    <text x="798.04" y="552.11" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold">……</text>
+    <text x="810.17" y="89.31" font-size="31.1" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold">PE</text>
+    <text x="1070.68" y="620.11" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold" transform="rotate(-49.471 1070.88 620.11)">…</text>
+    <text x="807.1999999999999" y="236.53" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">X8</text>
+    <text x="807.1999999999999" y="309.51" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">X8</text>
+    <text x="807.1999999999999" y="427.29" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">X8</text>
+    <text x="807.1999999999999" y="537.59" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">X8</text>
+  </g>
+  <g id="system-links">
+    <polyline points="395.56,28 395.56,21.59 1357.03,21.59 1357.03,32" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polyline points="395.56,21.59 395.56,27.66" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="395.56,37.03 390.38,26.66 400.74,26.66" fill="#000000" />
+    <polyline points="1357.03,21.59 1357.03,31.75" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1357.03,41.12 1351.85,30.75 1362.21,30.75" fill="#000000" />
+    <polygon points="242.71,182.48 223.36,201.83 223.36,192.155 206.08,192.155 206.08,201.83 186.73,182.48 206.08,163.13 206.08,172.805 223.36,172.805 223.36,163.13" fill="#ebc4bd" stroke="#032433" stroke-width="2.59" />
+    <polygon points="243.87,502.76 224.52,522.11 224.52,512.435 207.24,512.435 207.24,522.11 187.89,502.76 207.24,483.41 207.24,493.085 224.52,493.085 224.52,483.41" fill="#ebc4bd" stroke="#032433" stroke-width="2.59" />
+    <polygon points="463.11,352.86 443.76,372.21 443.76,362.535 426.48,362.535 426.48,372.21 407.13,352.86 426.48,333.51 426.48,343.185 443.76,343.185 443.76,333.51" fill="#ebc4bd" stroke="#032433" stroke-width="2.59" />
+    <polygon points="383.56,354.42 364.21,373.77 364.21,364.095 346.93,364.095 346.93,373.77 327.58,354.42 346.93,335.07 346.93,344.745 364.21,344.745 364.21,335.07" fill="#ebc4bd" stroke="#032433" stroke-width="2.59" />
+    <polyline points="130.44,478.76 146.96,478.76" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="156.33,478.76 145.96,483.94 145.96,473.58" fill="#000000" />
+    <polyline points="157.56,500.67 139.56,500.67" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="130.19,500.67 140.56,495.49 140.56,505.85" fill="#000000" />
+    <polygon points="43.2,372.94 23.85,353.59 33.525,353.59 33.525,336.31 23.85,336.31 43.2,316.96 62.55,336.31 52.875,336.31 52.875,353.59 62.55,353.59" fill="#ebc4bd" stroke="#032433" stroke-width="2.59" />
+  </g>
+  <g id="graph-scheduler">
+    <rect x="1102.56" y="42.67" width="508.94" height="291.42" fill="#f2f2f2" stroke="#032433" stroke-width="2.59" />
+    <rect x="1102.56" y="41.12" width="508.94" height="41.89" fill="#ebc4bd" stroke="#000000" stroke-width="1.3" />
+    <text x="1171.19" y="69.82" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold">Co-occurrence Graph Scheduler</text>
+    <rect x="1351.83" y="89.44" width="224.79" height="37.32" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+    <text x="1362.94" y="115.85" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Weight Comp. Unit</text>
+    <rect x="1110.07" y="90.06" width="194.35" height="37.32" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+    <text x="1116.01" y="116.68" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Graph Generator</text>
+    <polyline points="1160.92,181.32 1160.92,196.84" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1160.92,206.21 1155.74,195.84 1166.1,195.84" fill="#000000" />
+    <polyline points="1270.24,181.32 1270.24,196.84" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1270.24,206.21 1265.06,195.84 1275.42,195.84" fill="#000000" />
+    <polyline points="1370.72,181.32 1370.72,196.84" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1370.72,206.21 1365.54,195.84 1375.9,195.84" fill="#000000" />
+    <polyline points="1271.03,252.78 1271.03,268.29" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1271.03,277.66 1265.85,267.29 1276.21,267.29" fill="#000000" />
+    <polyline points="1163.29,252.78 1163.29,268.29" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1163.29,277.66 1158.11,267.29 1168.47,267.29" fill="#000000" />
+    <polyline points="1367.93,252.78 1368.19,268.291" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1368.35,277.66 1363,267.379 1373.35,267.204" fill="#000000" />
+    <rect x="1407.55" y="272.73" width="177.2" height="50.72" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+    <text x="1418.84" y="291.68" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Partition Index</text>
+    <text x="1463.97" y="320.71" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Buffer</text>
+    <polyline points="1584.7,298.1 1606.8,298.1 1606.8,171.8 1483.47,171.8" stroke="#145f81" fill="none" stroke-width="2.59" />
+    <polygon points="1474.1,171.8 1484.47,166.62 1484.47,176.98" fill="#145f81" />
+    <polyline points="1351.83,108.1 1313.79,108.597" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1304.42,108.72 1314.72,103.405 1314.86,113.764" fill="#000000" />
+    <polyline points="1485.41,185.69 1485.41,199.23" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1485.41,208.6 1480.23,198.23 1490.59,198.23" fill="#000000" />
+    <rect x="1440.41" y="207.78" width="90.4" height="50.25" fill="#fff2cc" stroke="#000000" stroke-width="1.3" />
+    <text x="1452.6599999999999" y="243.58" font-size="31.1" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">GLB</text>
+    <polyline points="1207.2,127.4 1207.2,143.4 1304.9,143.4 1304.9,149.93" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1304.9,159.3 1299.72,148.93 1310.08,148.93" fill="#000000" />
+    <polyline points="1377.89,298.37 1398.18,298.178" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1407.55,298.09 1397.23,303.368 1397.13,293.008" fill="#000000" />
+    <rect x="1115.61" y="277.43" width="262.28" height="41.89" fill="#f2e0eb" stroke="#000000" stroke-width="1.73" />
+    <text x="1130.8799999999999" y="305.78" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">2-way Adder Tree</text>
+    <circle cx="1353.38" cy="298.38" r="14.7" fill="#f2e0eb" stroke="#000000" stroke-width="1.73" />
+    <polyline points="1338.68,298.38 1368.08,298.38" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="1353.38,283.68 1353.38,313.08" stroke="#000000" fill="none" stroke-width="1.73" />
+    <rect x="1115.61" y="206.15" width="100.52" height="48.8" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+    <text x="1133.1699999999998" y="224.5" font-size="22.46" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Reuse</text>
+    <text x="1121.94" y="251.87" font-size="22.46" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Analyzer</text>
+    <rect x="1233.24" y="206.15" width="85.46" height="48.8" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+    <text x="1239.49" y="224.5" font-size="22.46" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Comm.</text>
+    <text x="1252.6599999999999" y="251.87" font-size="22.46" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Cost</text>
+    <rect x="1335.8" y="206.15" width="71.74" height="50.72" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+    <text x="1340.81" y="225.33" font-size="22.46" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Imbal.</text>
+    <text x="1348.37" y="253.12" font-size="22.46" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Cost</text>
+    <polygon points="1112.14,184.23 1159.36,159.35 1450.46,159.35 1497.68,184.23" fill="#ffebdf" stroke="#000000" stroke-width="1.73" />
+    <text x="1269.07" y="180.96" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">DMUX</text>
+  </g>
+  <g id="weight-calculator">
+    <rect x="1622.36" y="42.67" width="303.33" height="344.23" fill="#f2f2f2" stroke="#032433" stroke-width="2.59" />
+    <rect x="1646.51" y="92.06" width="273.37" height="30.15" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+    <text x="1685.1499999999999" y="115.02" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Coordinate Parser</text>
+    <rect x="1646.98" y="142.63" width="273.37" height="37.32" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+    <text x="1653.99" y="169.35" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Dimension Pair Selector</text>
+    <rect x="1669.72" y="202.1" width="226.94" height="37.32" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+    <text x="1693.35" y="228.65" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Index Pair Buffer</text>
+    <rect x="1689.05" y="262.03" width="188.76" height="55.98" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+    <text x="1718.22" y="283.39" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Hash-based</text>
+    <text x="1745.6499999999999" y="312.83" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Engine</text>
+    <polyline points="1783.19,122.21 1783.45,133.263" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polygon points="1783.67,142.63 1778.25,132.385 1788.6,132.141" fill="#000000" />
+    <polyline points="1783.67,179.95 1783.39,192.732" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polygon points="1783.19,202.1 1778.24,191.62 1788.59,191.845" fill="#000000" />
+    <polyline points="1783.19,239.42 1783.33,252.661" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1783.43,262.03 1778.14,251.716 1788.5,251.606" fill="#000000" />
+    <polyline points="1877.8,290 1915.6,290 1915.6,220.8 1906.07,220.8" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1896.7,220.8 1907.07,215.62 1907.07,225.98" fill="#000000" />
+    <polyline points="1647,161.2 1630.6,161.2 1630.6,290 1679.63,290" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1689,290 1678.63,295.18 1678.63,284.82" fill="#000000" />
+    <rect x="1688.81" y="340.48" width="188.76" height="37.32" fill="#ffebdf" stroke="#032433" stroke-width="1.73" />
+    <text x="1695.84" y="367.16" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Index Scheduler</text>
+    <polyline points="1622.36,42.67 1576.62,93.25" stroke="#000000" fill="none" stroke-width="2.59" stroke-dasharray="10.37 7.78" />
+    <rect x="1624.03" y="44.02" width="298.91" height="41.89" fill="#ebc4bd" stroke="#000000" stroke-width="1.3" />
+    <text x="1664.32" y="72.73" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold">Weights</text>
+    <text x="1764.33" y="72.73" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold">Calculator</text>
+    <polyline points="1783.19,340.48 1783.33,327.379" stroke="#145f81" fill="none" stroke-width="2.59" />
+    <polygon points="1783.43,318.01 1788.5,328.435 1778.14,328.324" fill="#145f81" />
+  </g>
+  <g id="contraction-engine">
+    <rect x="1101.98" y="341.13" width="508.94" height="271.29" fill="#f2f2f2" stroke="#032433" stroke-width="2.59" />
+    <rect x="1101.13" y="340.98" width="508.94" height="41.89" fill="#ebc4bd" stroke="#000000" stroke-width="1.3" />
+    <text x="1244.28" y="369.64" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold">Contraction Engine</text>
+    <polyline points="1576.62,134.3 1623.63,386.89" stroke="#000000" fill="none" stroke-width="2.59" stroke-dasharray="10.37 7.78" />
+    <rect x="1611.5" y="393.32" width="313.69" height="219.27" fill="#f2f2f2" stroke="#032433" stroke-width="2.59" />
+    <rect x="1472.73" y="396.97" width="313.69" height="213.98" fill="#f2f2f2" stroke-width="1.73" />
+    <rect x="1133.61" y="389.69" width="409.57" height="201.93" fill="#d6dcda" stroke="#032433" stroke-width="1.73" />
+  </g>
+  <g id="rear-mac-array">
+    <circle cx="1243.38" cy="411.07" r="17.37" fill="#f2e0eb" stroke="#000000" stroke-width="1.73" />
+    <polyline points="1231.1,398.788 1255.66,423.352" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="1255.66,398.788 1231.1,423.352" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="1573.81,498.59 1511.22,498.59" stroke="#145f81" fill="none" stroke-width="2.59" />
+    <polygon points="1501.85,498.59 1512.22,493.41 1512.22,503.77" fill="#145f81" />
+    <rect x="1138.58" y="561.03" width="400.59" height="23.97" fill="#fff2cc" stroke-width="1.73" />
+    <rect x="1436.0" y="531.77" width="102.86" height="30.17" fill="#fff2cc" stroke-width="1.73" />
+    <text x="1446.3" y="554.6" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Bank#8</text>
+    <circle cx="1333.88" cy="411.07" r="17.37" fill="#f2e0eb" stroke="#000000" stroke-width="1.73" />
+    <polyline points="1321.6,398.788 1346.16,423.352" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="1346.16,398.788 1321.6,423.352" stroke="#000000" fill="none" stroke-width="1.73" />
+    <circle cx="1509.89" cy="416.39" r="17.37" fill="#f2e0eb" stroke="#000000" stroke-width="1.73" />
+    <polyline points="1497.61,404.108 1522.17,428.672" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="1522.17,404.108 1497.61,428.672" stroke="#000000" fill="none" stroke-width="1.73" />
+    <text x="1386.1" y="421.07" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">X8</text>
+  </g>
+  <g id="front-mac-array">
+    <rect x="1109.32" y="408.6" width="409.57" height="201.93" fill="#d6dcda" stroke="#032433" stroke-width="1.73" />
+    <circle cx="1174.78" cy="470.23" r="17.37" fill="#f2e0eb" stroke="#000000" stroke-width="1.73" />
+    <polyline points="1157.41,470.23 1192.15,470.23" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="1174.78,452.86 1174.78,487.6" stroke="#000000" fill="none" stroke-width="1.73" />
+    <circle cx="1219.09" cy="429.99" r="17.37" fill="#f2e0eb" stroke="#000000" stroke-width="1.73" />
+    <polyline points="1206.81,417.708 1231.37,442.272" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="1231.37,417.708 1206.81,442.272" stroke="#000000" fill="none" stroke-width="1.73" />
+    <text x="1348.49" y="452.58" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold">……</text>
+    <polyline points="1206.81,442.27 1194.4,452.116" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1187.06,457.94 1191.96,447.437 1198.4,455.552" fill="#000000" />
+    <polyline points="1174.78,487.59 1174.78,496.61" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1174.78,505.98 1169.6,495.61 1179.96,495.61" fill="#000000" />
+    <polyline points="1557.25,517.5 1486.93,517.5" stroke="#145f81" fill="none" stroke-width="2.59" />
+    <polygon points="1477.56,517.5 1487.93,512.32 1487.93,522.68" fill="#145f81" />
+    <rect x="1114.29" y="579.94" width="400.59" height="23.97" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+    <text x="1250.24" y="599.8" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Local Buffer</text>
+    <rect x="1113.48" y="550.68" width="102.86" height="29.26" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+    <text x="1123.78" y="573.26" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Bank#0</text>
+    <rect x="1217.06" y="550.68" width="102.86" height="30.17" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+    <text x="1227.36" y="573.67" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Bank#2</text>
+    <rect x="1319.91" y="550.68" width="91.79" height="30.17" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+    <text x="1351.57" y="574.92" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold">…</text>
+    <rect x="1411.71" y="550.68" width="102.86" height="30.17" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+    <text x="1422.01" y="573.67" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Bank#8</text>
+    <polyline points="1172.43,521.15 1172.43,542.16" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1172.43,551.53 1167.25,541.16 1177.61,541.16" fill="#000000" />
+    <polyline points="1266.94,523.08 1266.94,544.09" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1266.94,553.46 1261.76,543.09 1272.12,543.09" fill="#000000" />
+    <polyline points="1454.86,522.12 1454.86,543.12" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1454.86,552.49 1449.68,542.12 1460.04,542.12" fill="#000000" />
+    <polygon points="1127.06,528.86 1149.2,506.13 1466.49,506.13 1488.63,528.86" fill="#ffebdf" stroke="#000000" stroke-width="1.73" />
+    <text x="1272.01" y="525.98" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">DMUX</text>
+    <circle cx="1269.11" cy="471.6" r="17.37" fill="#f2e0eb" stroke="#000000" stroke-width="1.73" />
+    <polyline points="1251.74,471.6 1286.48,471.6" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="1269.11,454.23 1269.11,488.97" stroke="#000000" fill="none" stroke-width="1.73" />
+    <circle cx="1309.58" cy="429.99" r="17.37" fill="#f2e0eb" stroke="#000000" stroke-width="1.73" />
+    <polyline points="1297.3,417.708 1321.86,442.272" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="1321.86,417.708 1297.3,442.272" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="1297.3,442.27 1287.78,452.461" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1281.39,459.31 1284.68,448.195 1292.25,455.265" fill="#000000" />
+    <polyline points="1269.11,488.96 1269.11,497.98" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1269.11,507.35 1263.93,496.98 1274.29,496.98" fill="#000000" />
+    <circle cx="1452.58" cy="471.6" r="17.37" fill="#f2e0eb" stroke="#000000" stroke-width="1.73" />
+    <polyline points="1435.21,471.6 1469.95,471.6" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="1452.58,454.23 1452.58,488.97" stroke="#000000" fill="none" stroke-width="1.73" />
+    <circle cx="1485.59" cy="435.31" r="17.37" fill="#f2e0eb" stroke="#000000" stroke-width="1.73" />
+    <polyline points="1473.31,423.028 1497.87,447.592" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="1497.87,423.028 1473.31,447.592" stroke="#000000" fill="none" stroke-width="1.73" />
+    <polyline points="1473.31,447.59 1470.34,451.709" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1464.86,459.31 1466.72,447.869 1475.13,453.928" fill="#000000" />
+    <polyline points="1452.58,488.96 1452.58,497.98" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1452.58,507.35 1447.4,496.98 1457.76,496.98" fill="#000000" />
+    <text x="1361.81" y="439.73" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">X8</text>
+    <text x="1523.61" y="613.88" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold" transform="rotate(-49.471 1523.81 613.88)">…</text>
+    <text x="1116.4199999999998" y="411.93" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold" transform="rotate(-49.471 1116.62 411.93)">…</text>
+    <text x="1519.34" y="414.83" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold" transform="rotate(-49.471 1519.54 414.83)">…</text>
+    <text x="1544.9099999999999" y="610.16" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">X8</text>
+    <text x="1542.32" y="515.19" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold" transform="rotate(-49.471 1542.52 515.19)">…</text>
+  </g>
+  <g id="engine-io">
+    <rect x="1734.23" y="399.99" width="179.56" height="37.32" fill="#f2e0eb" stroke="#032433" stroke-width="1.73" />
+    <text x="1763.11" y="427.7" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Feed Unit</text>
+    <polyline points="1636.71,559.36 1594.72,559.36 1594.72,516.96 1552.73,516.96" stroke="#145f81" fill="none" stroke-width="2.59" />
+    <rect x="1636.71" y="518.77" width="281.55" height="81.18" fill="#ffebdf" stroke="#032433" stroke-width="1.73" />
+    <text x="1647.37" y="568.28" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Operation</text>
+    <text x="1785.82" y="568.28" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Controller</text>
+    <polyline points="1734.23,418.65 1556.81,418.479" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1547.44,418.47 1557.81,413.3 1557.81,423.66" fill="#000000" />
+    <polyline points="1618.33,410.41 1646.59,426.16" stroke="#145f81" fill="none" stroke-width="2.59" />
+    <text x="1639.45" y="415.26" font-size="24.19" fill="#145f81" stroke="#145f81" stroke-width="0.1" font-family="Liberation Sans">32 bit</text>
+    <polyline points="1591.52,518.77 1610.19,500.67" stroke="#145f81" fill="none" stroke-width="2.59" />
+    <polyline points="1550.82,499.33 1611.53,499.33" stroke="#145f81" fill="none" stroke-width="2.59" />
+    <polyline points="1577.47,435.17 1596.15,417.07" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polyline points="1581.47,434.97 1528.64,434.97" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1519.27,434.97 1529.64,429.79 1529.64,440.15" fill="#000000" />
+    <polyline points="1651,469.81 1552.58,469.81" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1543.21,469.81 1553.58,464.63 1553.58,474.99" fill="#000000" />
+    <rect x="1651.0" y="447.03" width="158.84" height="45.57" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+    <text x="1656.24" y="478.71" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Register file</text>
+    <text x="1800.1399999999999" y="465.01" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold" transform="rotate(-49.471 1800.34 465.01)">…</text>
+    <text x="1636.27" y="458.38" font-size="24.19" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans" font-weight="bold" transform="rotate(-49.471 1636.47 458.38)">…</text>
+    <rect x="1636.11" y="458.78" width="158.84" height="45.57" fill="#fff2cc" stroke="#032433" stroke-width="1.73" />
+    <text x="1641.36" y="490.73" font-size="27.65" fill="#000000" stroke="#000000" stroke-width="0.1" font-family="Liberation Sans">Register file</text>
+    <polyline points="1636.11,481.57 1527.19,481.57" stroke="#000000" fill="none" stroke-width="2.59" />
+    <polygon points="1517.82,481.57 1528.19,476.39 1528.19,486.75" fill="#000000" />
+    <polyline points="1830.8,518.8 1830.8,481.6 1804.27,481.6" stroke="#145f81" fill="none" stroke-width="2.59" />
+    <polygon points="1794.9,481.6 1805.27,476.42 1805.27,486.78" fill="#145f81" />
+    <polyline points="1830.3,481.99 1848.97,463.89" stroke="#145f81" fill="none" stroke-width="2.59" />
+    <polyline points="1848.24,464.66 1816.92,464.66" stroke="#145f81" fill="none" stroke-width="2.59" />
+    <polygon points="1807.55,464.66 1817.92,459.48 1817.92,469.84" fill="#145f81" />
+    <text x="1847.72" y="460.05" font-size="20.73" fill="#145f81" stroke="#145f81" stroke-width="0.1" font-family="Liberation Sans">Control</text>
+    <text x="1852.36" y="484.51" font-size="20.73" fill="#145f81" stroke="#145f81" stroke-width="0.1" font-family="Liberation Sans">Signal</text>
+    <polyline points="1582.42,461.54 1610.67,477.3" stroke="#145f81" fill="none" stroke-width="2.59" />
+    <polyline points="1573.84,475.53 1602.1,491.28" stroke="#145f81" fill="none" stroke-width="2.59" />
+    <text x="1574.56" y="453.0" font-size="24.19" fill="#145f81" stroke="#145f81" stroke-width="0.1" font-family="Liberation Sans">32 bit</text>
+  </g>
+  <g id="detail-leaders">
+    <polyline points="1100.82,340.24 1032.5,223.89" stroke="#000000" fill="none" stroke-width="2.59" stroke-dasharray="10.37 7.78" />
+    <polyline points="1035.63,282.71 1096.13,612.58" stroke="#000000" fill="none" stroke-width="2.59" stroke-dasharray="10.37 7.78" />
+  </g>
+</svg>

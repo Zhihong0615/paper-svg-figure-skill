@@ -1,0 +1,487 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1012" height="828" viewBox="0 0 1012 828">
+  <rect x="0" y="0" width="1012" height="828" fill="#FFFFFF" stroke="#000000" stroke-width="0" />
+  <title>Weight offline compression and online decompression</title>
+  <defs>
+    <clipPath id="printed-page-crop">
+      <rect x="20" y="20" width="972" height="776" />
+    </clipPath>
+    <clipPath id="listing-crop">
+      <rect x="0" y="0" width="992" height="828" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#printed-page-crop)">
+    <g id="offline-compression">
+      <line x1="267.5" y1="20.5" x2="267.5" y2="736" stroke="#000000" stroke-width="0.7" stroke-dasharray="2.5 2.01" />
+      <text x="0" y="38.196" font-family="Liberation Sans" font-size="21.429" text-anchor="middle" transform="translate(146.18099999999998 0) scale(0.962 1)">Dense BF16 Weight Tile</text>
+      <line x1="35.2" y1="41.0" x2="257.2" y2="41.0" stroke="#000000" stroke-width="1.6" />
+      <g id="dense-bf16">
+        <rect x="49.75" y="78.25" width="63.15" height="22.12" fill="#B4C6E7" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="98.434" font-family="Liberation Sans" font-size="23.72" text-anchor="start" transform="translate(75.337 0) scale(0.963 1)">a</text>
+        <rect x="112.9" y="78.25" width="63.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="98.197" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(137.319 0) scale(0.946 1)">0</text>
+        <rect x="176.05" y="78.25" width="63.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="98.197" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(200.469 0) scale(0.946 1)">0</text>
+        <rect x="49.75" y="100.37" width="63.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="120.31700000000001" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(74.169 0) scale(0.946 1)">0</text>
+        <rect x="112.9" y="100.37" width="63.15" height="22.12" fill="#B4C6E7" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="120.078" font-family="DejaVu Sans" font-size="22.306" text-anchor="start" transform="translate(136.943 0) scale(1.0 1)">b</text>
+        <rect x="176.05" y="100.37" width="63.15" height="22.12" fill="#B4C6E7" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="120.071" font-family="Liberation Sans" font-size="22.816" text-anchor="start" transform="translate(201.406 0) scale(1.062 1)">c</text>
+        <rect x="49.75" y="122.49000000000001" width="63.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="142.437" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(74.169 0) scale(0.946 1)">0</text>
+        <rect x="112.9" y="122.49000000000001" width="63.15" height="22.12" fill="#B4C6E7" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="142.078" font-family="DejaVu Sans" font-size="22.306" text-anchor="start" transform="translate(137.186 0) scale(1.0 1)">d</text>
+        <rect x="176.05" y="122.49000000000001" width="63.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="142.437" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(200.469 0) scale(0.946 1)">0</text>
+      </g>
+      <line x1="54.75" y1="70.8" x2="102.9" y2="70.8" stroke="#000000" stroke-width="1.5" />
+      <polygon points="49.75,70.8 57.55,66.8 57.55,74.8" />
+      <polygon points="107.9,70.8 100.10000000000001,66.8 100.10000000000001,74.8" />
+      <text x="78.825" y="65.8" font-family="Liberation Sans" font-size="18.3" text-anchor="middle">16</text>
+      <line x1="143.5" y1="158.6" x2="143.5" y2="182.2" stroke="#000000" stroke-width="2.85" />
+      <text x="0" y="207.205" font-family="Liberation Sans" font-size="20.924" text-anchor="middle" transform="translate(143.148 0) scale(0.985 1)">Quantization</text>
+      <line x1="143.5" y1="216.5" x2="143.5" y2="236.9" stroke="#000000" stroke-width="2.85" />
+      <polygon points="136.25,236.9 150.75,236.9 143.5,251.3" />
+      <text x="0" y="278.25100000000003" font-family="Liberation Sans" font-size="21.332" text-anchor="middle" transform="translate(146.387 0) scale(0.965 1)">Dense Quantized Tile</text>
+      <line x1="48" y1="281.05" x2="245" y2="281.05" stroke="#000000" stroke-width="1.6" />
+      <g id="dense-quantized">
+        <rect x="102.0" y="315.85" width="27.15" height="22.12" fill="#FFE699" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="336.03400000000005" font-family="Liberation Sans" font-size="23.72" text-anchor="start" transform="translate(109.587 0) scale(0.963 1)">a</text>
+        <rect x="129.15" y="315.85" width="27.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="335.797" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(135.569 0) scale(0.946 1)">0</text>
+        <rect x="156.3" y="315.85" width="27.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="335.797" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(162.719 0) scale(0.946 1)">0</text>
+        <rect x="102.0" y="337.97" width="27.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="357.91700000000003" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(108.419 0) scale(0.946 1)">0</text>
+        <rect x="129.15" y="337.97" width="27.15" height="22.12" fill="#FFE699" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="357.678" font-family="DejaVu Sans" font-size="22.306" text-anchor="start" transform="translate(135.193 0) scale(1.0 1)">b</text>
+        <rect x="156.3" y="337.97" width="27.15" height="22.12" fill="#FFE699" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="357.67100000000005" font-family="Liberation Sans" font-size="22.816" text-anchor="start" transform="translate(163.656 0) scale(1.062 1)">c</text>
+        <rect x="102.0" y="360.09000000000003" width="27.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="380.03700000000003" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(108.419 0) scale(0.946 1)">0</text>
+        <rect x="129.15" y="360.09000000000003" width="27.15" height="22.12" fill="#FFE699" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="379.67800000000005" font-family="DejaVu Sans" font-size="22.306" text-anchor="start" transform="translate(135.436 0) scale(1.0 1)">d</text>
+        <rect x="156.3" y="360.09000000000003" width="27.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="380.03700000000003" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(162.719 0) scale(0.946 1)">0</text>
+      </g>
+      <line x1="106.8" y1="309.1" x2="123.9" y2="309.1" stroke="#000000" stroke-width="1.5" />
+      <polygon points="101.8,309.1 109.6,305.1 109.6,313.1" />
+      <polygon points="128.9,309.1 121.10000000000001,305.1 121.10000000000001,313.1" />
+      <text x="115.35" y="304.1" font-family="Liberation Sans" font-size="18.3" text-anchor="middle">Q</text>
+      <line x1="141.8" y1="394.7" x2="141.8" y2="418" stroke="#000000" stroke-width="2.85" />
+      <text x="0" y="443.12899999999996" font-family="Liberation Sans" font-size="21.077" text-anchor="middle" transform="translate(142.147 0) scale(0.979 1)">Sparse Format Gen</text>
+      <line x1="141.8" y1="452.5" x2="141.8" y2="473.0" stroke="#000000" stroke-width="2.85" />
+      <polygon points="134.55,473.0 149.05,473.0 141.8,487.4" />
+      <text x="0" y="513.211" font-family="Liberation Sans" font-size="21.277" text-anchor="middle" transform="translate(143.33100000000002 0) scale(0.97 1)">Sparse Quantized Tile</text>
+      <line x1="41.8" y1="516.1500000000001" x2="245" y2="516.1500000000001" stroke="#000000" stroke-width="1.6" />
+      <g id="offline-storage-format">
+        <g id="offline-values">
+          <rect x="21.8" y="569.15" width="27.3" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="589.334" font-family="Liberation Sans" font-size="23.72" text-anchor="start" transform="translate(29.462 0) scale(0.963 1)">a</text>
+          <rect x="49.1" y="569.15" width="27.3" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="588.858" font-family="DejaVu Sans" font-size="22.306" text-anchor="start" transform="translate(55.218 0) scale(1.0 1)">b</text>
+          <rect x="76.4" y="569.15" width="27.3" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="588.851" font-family="Liberation Sans" font-size="22.816" text-anchor="start" transform="translate(83.831 0) scale(1.062 1)">c</text>
+          <rect x="103.7" y="569.15" width="27.3" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="588.7379999999999" font-family="DejaVu Sans" font-size="22.306" text-anchor="start" transform="translate(110.061 0) scale(1.0 1)">d</text>
+        </g>
+        <g id="offline-bitmap">
+          <rect x="154.15" y="551.9" width="27.15" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="573.875" font-family="Liberation Sans" font-size="25.421" text-anchor="start" transform="translate(162.246 0) scale(0.874 1)">1</text>
+          <rect x="181.3" y="551.9" width="27.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="571.847" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(187.719 0) scale(0.946 1)">0</text>
+          <rect x="208.45" y="551.9" width="27.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="571.847" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(214.869 0) scale(0.946 1)">0</text>
+          <rect x="154.15" y="574.02" width="27.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="593.967" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(160.569 0) scale(0.946 1)">0</text>
+          <rect x="181.3" y="574.02" width="27.15" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="595.995" font-family="Liberation Sans" font-size="25.421" text-anchor="start" transform="translate(189.396 0) scale(0.874 1)">1</text>
+          <rect x="208.45" y="574.02" width="27.15" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="595.995" font-family="Liberation Sans" font-size="25.421" text-anchor="start" transform="translate(216.546 0) scale(0.874 1)">1</text>
+          <rect x="154.15" y="596.14" width="27.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="616.087" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(160.569 0) scale(0.946 1)">0</text>
+          <rect x="181.3" y="596.14" width="27.15" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="618.115" font-family="Liberation Sans" font-size="25.421" text-anchor="start" transform="translate(189.396 0) scale(0.874 1)">1</text>
+          <rect x="208.45" y="596.14" width="27.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="616.087" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(214.869 0) scale(0.946 1)">0</text>
+        </g>
+        <line x1="26.8" y1="562.35" x2="43.8" y2="562.35" stroke="#000000" stroke-width="1.5" />
+        <polygon points="21.8,562.35 29.6,558.35 29.6,566.35" />
+        <polygon points="48.8,562.35 41.0,558.35 41.0,566.35" />
+        <text x="35.3" y="557.35" font-family="Liberation Sans" font-size="18.3" text-anchor="middle">Q</text>
+        <line x1="185.65" y1="542.1999999999999" x2="202.55" y2="542.1999999999999" stroke="#000000" stroke-width="1.5" />
+        <polygon points="180.65,542.1999999999999 188.45000000000002,538.1999999999999 188.45000000000002,546.1999999999999" />
+        <polygon points="207.55,542.1999999999999 199.75,538.1999999999999 199.75,546.1999999999999" />
+        <text x="194.10000000000002" y="537.1999999999999" font-family="Liberation Sans" font-size="18.3" text-anchor="middle">1</text>
+        <text x="0" y="611.9789999999999" font-family="Liberation Sans" font-size="20.331" text-anchor="middle" transform="translate(75.964 0) scale(1.013 1)">nonzero</text>
+        <text x="0" y="637.3" font-family="Liberation Sans" font-size="20.926" text-anchor="middle" transform="translate(78.824 0) scale(0.976 1)">array</text>
+        <text x="0" y="640.1" font-family="Liberation Sans" font-size="20.608" text-anchor="middle" transform="translate(194.673 0) scale(1.001 1)">bitmask</text>
+        <text x="142.47500000000002" y="590.15" font-family="Liberation Sans" font-size="18" text-anchor="middle">+</text>
+      </g>
+      <line x1="141" y1="622.6" x2="141" y2="660.1" stroke="#000000" stroke-width="2.85" />
+      <text x="0" y="690.011" font-family="Liberation Sans" font-size="27.336" text-anchor="middle" transform="translate(141.473 0) scale(0.943 1)">OFFLINE</text>
+      <line x1="141" y1="700.8" x2="141" y2="719.4" stroke="#000000" stroke-width="2.85" />
+      <polygon points="133.75,719.4 148.25,719.4 141,733.8" />
+    </g>
+    <g id="online-decompression">
+      <line x1="398.7" y1="698" x2="398.7" y2="732.4" stroke="#000000" stroke-width="2.85" />
+      <text x="0" y="687.0110000000001" font-family="Liberation Sans" font-size="27.336" text-anchor="middle" transform="translate(398.95599999999996 0) scale(0.949 1)">ONLINE</text>
+      <line x1="398.7" y1="657.4" x2="398.7" y2="614.8" stroke="#000000" stroke-width="2.85" />
+      <polygon points="391.45,614.8 405.95,614.8 398.7,600.4" />
+      <g id="online-storage-format">
+        <g id="online-values">
+          <rect x="273.85" y="549.15" width="27.3" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="569.334" font-family="Liberation Sans" font-size="23.72" text-anchor="start" transform="translate(281.512 0) scale(0.963 1)">a</text>
+          <rect x="301.15000000000003" y="549.15" width="27.3" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="568.858" font-family="DejaVu Sans" font-size="22.306" text-anchor="start" transform="translate(307.268 0) scale(1.0 1)">b</text>
+          <rect x="328.45000000000005" y="549.15" width="27.3" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="568.851" font-family="Liberation Sans" font-size="22.816" text-anchor="start" transform="translate(335.881 0) scale(1.062 1)">c</text>
+          <rect x="355.75" y="549.15" width="27.3" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="568.7379999999999" font-family="DejaVu Sans" font-size="22.306" text-anchor="start" transform="translate(362.111 0) scale(1.0 1)">d</text>
+        </g>
+        <g id="online-bitmap">
+          <rect x="424.9" y="531.8" width="27.15" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="553.775" font-family="Liberation Sans" font-size="25.421" text-anchor="start" transform="translate(432.996 0) scale(0.874 1)">1</text>
+          <rect x="452.04999999999995" y="531.8" width="27.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="551.747" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(458.469 0) scale(0.946 1)">0</text>
+          <rect x="479.2" y="531.8" width="27.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="551.747" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(485.619 0) scale(0.946 1)">0</text>
+          <rect x="424.9" y="553.92" width="27.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="573.867" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(431.319 0) scale(0.946 1)">0</text>
+          <rect x="452.04999999999995" y="553.92" width="27.15" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="575.895" font-family="Liberation Sans" font-size="25.421" text-anchor="start" transform="translate(460.146 0) scale(0.874 1)">1</text>
+          <rect x="479.2" y="553.92" width="27.15" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="575.895" font-family="Liberation Sans" font-size="25.421" text-anchor="start" transform="translate(487.296 0) scale(0.874 1)">1</text>
+          <rect x="424.9" y="576.04" width="27.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="595.987" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(431.319 0) scale(0.946 1)">0</text>
+          <rect x="452.04999999999995" y="576.04" width="27.15" height="22.12" fill="#F8CAAC" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="598.015" font-family="Liberation Sans" font-size="25.421" text-anchor="start" transform="translate(460.146 0) scale(0.874 1)">1</text>
+          <rect x="479.2" y="576.04" width="27.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+          <text x="0" y="595.987" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(485.619 0) scale(0.946 1)">0</text>
+        </g>
+        <line x1="278.85" y1="542.35" x2="295.85" y2="542.35" stroke="#000000" stroke-width="1.5" />
+        <polygon points="273.85,542.35 281.65000000000003,538.35 281.65000000000003,546.35" />
+        <polygon points="300.85,542.35 293.05,538.35 293.05,546.35" />
+        <text x="287.35" y="537.35" font-family="Liberation Sans" font-size="18.3" text-anchor="middle">Q</text>
+        <line x1="456.4" y1="522.0999999999999" x2="473.29999999999995" y2="522.0999999999999" stroke="#000000" stroke-width="1.5" />
+        <polygon points="451.4,522.0999999999999 459.2,518.0999999999999 459.2,526.0999999999999" />
+        <polygon points="478.29999999999995,522.0999999999999 470.49999999999994,518.0999999999999 470.49999999999994,526.0999999999999" />
+        <text x="464.84999999999997" y="517.0999999999999" font-family="Liberation Sans" font-size="18.3" text-anchor="middle">1</text>
+        <text x="0" y="591.9789999999999" font-family="Liberation Sans" font-size="20.331" text-anchor="middle" transform="translate(333.514 0) scale(1.013 1)">nonzero</text>
+        <text x="0" y="617.3" font-family="Liberation Sans" font-size="20.926" text-anchor="middle" transform="translate(336.374 0) scale(0.976 1)">array</text>
+        <text x="0" y="620.0" font-family="Liberation Sans" font-size="20.608" text-anchor="middle" transform="translate(465.423 0) scale(1.001 1)">bitmask</text>
+        <text x="399.2" y="570.15" font-family="Liberation Sans" font-size="18" text-anchor="middle">+</text>
+      </g>
+      <line x1="398.7" y1="484.2" x2="398.9" y2="546.3" stroke="#000000" stroke-width="2.85" />
+      <line x1="273.5" y1="391.9" x2="513" y2="391.9" stroke="#000000" stroke-width="2.25" stroke-dasharray="9 6.8" stroke-dashoffset="6.3" />
+      <line x1="273.5" y1="484.35" x2="513" y2="484.35" stroke="#000000" stroke-width="2.25" stroke-dasharray="9 6.8" stroke-dashoffset="6.3" />
+      <line x1="273.5" y1="391.9" x2="273.5" y2="484.35" stroke="#000000" stroke-width="2.25" stroke-dasharray="9 6.8" stroke-dashoffset="2.6" />
+      <line x1="513" y1="391.9" x2="513" y2="484.35" stroke="#000000" stroke-width="2.25" stroke-dasharray="9 6.8" stroke-dashoffset="2.6" />
+      <text x="0" y="419.189" font-family="Inter" font-size="23.315" text-anchor="middle" transform="translate(393.24699999999996 0) scale(0.887 1)">Tile</text>
+      <text x="0" y="447.064" font-family="Liberation Sans" font-size="23.138" text-anchor="middle" transform="translate(393.351 0) scale(1.001 1)">Decompression</text>
+      <text x="0" y="475.132" font-family="Liberation Sans" font-size="23.403" text-anchor="middle" transform="translate(393.394 0) scale(0.988 1)">Sequence</text>
+      <line x1="397.9" y1="391.9" x2="397.9" y2="335.54999999999995" stroke="#000000" stroke-width="2.85" />
+      <polygon points="390.65,335.54999999999995 405.15,335.54999999999995 397.9,321.15" />
+      <g id="restored-bf16">
+        <rect x="303.5" y="254.85" width="63.15" height="22.12" fill="#B4C6E7" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="275.034" font-family="Liberation Sans" font-size="23.72" text-anchor="start" transform="translate(329.087 0) scale(0.963 1)">a</text>
+        <rect x="366.65" y="254.85" width="63.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="274.79699999999997" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(391.069 0) scale(0.946 1)">0</text>
+        <rect x="429.8" y="254.85" width="63.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="274.79699999999997" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(454.219 0) scale(0.946 1)">0</text>
+        <rect x="303.5" y="276.96999999999997" width="63.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="296.917" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(327.919 0) scale(0.946 1)">0</text>
+        <rect x="366.65" y="276.96999999999997" width="63.15" height="22.12" fill="#B4C6E7" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="296.678" font-family="DejaVu Sans" font-size="22.306" text-anchor="start" transform="translate(390.693 0) scale(1.0 1)">b</text>
+        <rect x="429.8" y="276.96999999999997" width="63.15" height="22.12" fill="#B4C6E7" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="296.671" font-family="Liberation Sans" font-size="22.816" text-anchor="start" transform="translate(455.156 0) scale(1.062 1)">c</text>
+        <rect x="303.5" y="299.09" width="63.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="319.037" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(327.919 0) scale(0.946 1)">0</text>
+        <rect x="366.65" y="299.09" width="63.15" height="22.12" fill="#B4C6E7" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="318.678" font-family="DejaVu Sans" font-size="22.306" text-anchor="start" transform="translate(390.936 0) scale(1.0 1)">d</text>
+        <rect x="429.8" y="299.09" width="63.15" height="22.12" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+        <text x="0" y="319.037" font-family="DejaVu Sans" font-size="22.697" text-anchor="start" transform="translate(454.219 0) scale(0.946 1)">0</text>
+      </g>
+      <line x1="308.5" y1="247.35" x2="356.2" y2="247.35" stroke="#000000" stroke-width="1.5" />
+      <polygon points="303.5,247.35 311.3,243.35 311.3,251.35" />
+      <polygon points="361.2,247.35 353.4,243.35 353.4,251.35" />
+      <text x="332.35" y="242.35" font-family="Liberation Sans" font-size="18.3" text-anchor="middle">16</text>
+      <line x1="397.85" y1="254.8" x2="397.85" y2="205.85" stroke="#000000" stroke-width="2.85" />
+      <polygon points="390.6,205.85 405.1,205.85 397.85,191.45" />
+      <rect x="310.05" y="118.1" width="175.45" height="73.3" fill="#F4B083" stroke="#000000" stroke-width="2.25" />
+      <text x="0" y="163.115" font-family="Liberation Sans" font-size="24.241" text-anchor="middle" transform="translate(398.082 0) scale(0.951 1)">TMUL Engine</text>
+      <line x1="333.7" y1="72.35" x2="333.7" y2="103.6" stroke="#000000" stroke-width="2.85" />
+      <polygon points="326.45,103.6 340.95,103.6 333.7,118" />
+      <line x1="454.95" y1="117.1" x2="454.95" y2="85.25" stroke="#000000" stroke-width="2.85" />
+      <polygon points="447.7,85.25 462.2,85.25 454.95,70.85" />
+      <text x="0" y="38.225" font-family="Inter" font-size="20.592" text-anchor="middle" transform="translate(334.164 0) scale(0.957 1)">Dense</text>
+      <text x="0" y="63.221000000000004" font-family="Liberation Sans" font-size="20.946" text-anchor="middle" transform="translate(333.682 0) scale(0.986 1)">Activations</text>
+      <text x="0" y="36.262" font-family="Liberation Sans" font-size="21.624" text-anchor="middle" transform="translate(455.156 0) scale(0.951 1)">Output</text>
+      <text x="0" y="61.224000000000004" font-family="DejaVu Sans" font-size="20.69" text-anchor="middle" transform="translate(455.397 0) scale(0.871 1)">Tile</text>
+    </g>
+    <g id="shared-memory">
+      <rect x="59.85" y="736.55" width="430.15" height="59.3" fill="#FFFFFF" stroke="#000000" stroke-width="2.25" />
+      <text x="0" y="775.048" font-family="Liberation Sans" font-size="24.533" text-anchor="middle" transform="translate(275.061 0) scale(0.949 1)">MEMORY</text>
+    </g>
+  </g>
+  <g clip-path="url(#listing-crop)">
+    <g id="adjacent-kernel-listing">
+      <line x1="669.4" y1="45.3" x2="992" y2="45.3" stroke="#000000" stroke-width="1.6" />
+      <line x1="669.4" y1="669.6" x2="992" y2="669.6" stroke="#000000" stroke-width="1.6" />
+      <g id="code-line-1">
+        <title>............</title>
+        <text x="627.9" y="81.95" font-family="Liberation Serif" font-size="26.15" text-anchor="end">1</text>
+        <text x="0" y="82.25" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(672.280 0) scale(1.067 1)">.</text>
+        <text x="0" y="82.25" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(686.790 0) scale(1.067 1)">.</text>
+        <text x="0" y="82.25" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(701.300 0) scale(1.067 1)">.</text>
+        <text x="0" y="82.25" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(715.810 0) scale(1.067 1)">.</text>
+        <text x="0" y="82.25" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(730.320 0) scale(1.067 1)">.</text>
+        <text x="0" y="82.25" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(744.830 0) scale(1.067 1)">.</text>
+        <text x="0" y="82.25" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(759.340 0) scale(1.067 1)">.</text>
+        <text x="0" y="82.25" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(773.850 0) scale(1.067 1)">.</text>
+        <text x="0" y="82.25" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(788.360 0) scale(1.067 1)">.</text>
+        <text x="0" y="82.25" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(802.870 0) scale(1.067 1)">.</text>
+        <text x="0" y="82.25" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(817.380 0) scale(1.067 1)">.</text>
+        <text x="0" y="82.25" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(831.890 0) scale(1.067 1)">.</text>
+      </g>
+      <g id="code-line-2">
+        <title>//Decompress Ti+1</title>
+        <text x="627.9" y="115.13000000000001" font-family="Liberation Serif" font-size="26.15" text-anchor="end">2</text>
+        <text x="0" y="113.42" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(670.180 0) scale(0.972 1)">/</text>
+        <text x="0" y="113.42" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(684.690 0) scale(0.972 1)">/</text>
+        <text x="0" y="115.0" font-family="Liberation Sans" font-size="26.32" text-anchor="start" font-weight="normal" transform="translate(698.420 0) scale(0.752 1)">D</text>
+        <text x="0" y="114.92" font-family="DejaVu Sans Mono" font-size="24.42" text-anchor="start" font-weight="normal" transform="translate(713.100 0) scale(0.957 1)">e</text>
+        <text x="0" y="114.81" font-family="DejaVu Sans Mono" font-size="23.55" text-anchor="start" font-weight="normal" transform="translate(726.800 0) scale(1.058 1)">c</text>
+        <text x="0" y="114.92" font-family="Liberation Mono" font-size="24.62" text-anchor="start" font-weight="normal" transform="translate(741.730 0) scale(1.026 1)">o</text>
+        <text x="0" y="115.0" font-family="Liberation Mono" font-size="25.23" text-anchor="start" font-weight="normal" transform="translate(756.330 0) scale(0.997 1)">m</text>
+        <text x="0" y="114.94000000000001" font-family="Liberation Sans" font-size="24.89" text-anchor="start" font-weight="normal" transform="translate(770.950 0) scale(1.041 1)">p</text>
+        <text x="0" y="115.0" font-family="DejaVu Sans Mono" font-size="24.33" text-anchor="start" font-weight="normal" transform="translate(783.790 0) scale(1.058 1)">r</text>
+        <text x="0" y="114.92" font-family="DejaVu Sans Mono" font-size="24.42" text-anchor="start" font-weight="normal" transform="translate(800.160 0) scale(0.957 1)">e</text>
+        <text x="0" y="114.92" font-family="Liberation Mono" font-size="25.08" text-anchor="start" font-weight="normal" transform="translate(814.540 0) scale(0.974 1)">s</text>
+        <text x="0" y="114.92" font-family="Liberation Mono" font-size="25.08" text-anchor="start" font-weight="normal" transform="translate(829.050 0) scale(0.974 1)">s</text>
+        <text x="0" y="114.75" font-family="Liberation Sans" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(858.670 0) scale(0.867 1)">T</text>
+        <text x="0" y="115.0" font-family="DejaVu Sans Mono" font-size="24.34" text-anchor="start" font-weight="normal" transform="translate(873.980 0) scale(0.839 1)">i</text>
+        <text x="0" y="113.88000000000001" font-family="Liberation Sans" font-size="24.58" text-anchor="start" font-weight="normal" transform="translate(887.590 0) scale(1.01 1)">+</text>
+        <text x="0" y="114.5" font-family="DejaVu Sans Mono" font-size="23.86" text-anchor="start" font-weight="normal" transform="translate(904.680 0) scale(0.636 1)">1</text>
+      </g>
+      <g id="code-line-3">
+        <title>for(r=0 to 16):</title>
+        <text x="627.9" y="148.31" font-family="Liberation Serif" font-size="26.15" text-anchor="end">3</text>
+        <text x="0" y="149.5" font-family="Liberation Mono" font-size="27.87" text-anchor="start" font-weight="bold" transform="translate(670.300 0) scale(0.807 1)">f</text>
+        <text x="0" y="148.03" font-family="Liberation Sans" font-size="25.53" text-anchor="start" font-weight="bold" transform="translate(684.090 0) scale(0.925 1)">o</text>
+        <text x="0" y="148.0" font-family="DejaVu Sans Mono" font-size="24.78" text-anchor="start" font-weight="bold" transform="translate(697.600 0) scale(0.981 1)">r</text>
+        <text x="0" y="146.82000000000002" font-family="Liberation Sans" font-size="23.84" text-anchor="start" font-weight="normal" transform="translate(714.890 0) scale(1.298 1)">(</text>
+        <text x="0" y="148.18" font-family="DejaVu Sans Mono" font-size="24.33" text-anchor="start" font-weight="normal" transform="translate(725.750 0) scale(1.058 1)">r</text>
+        <text x="0" y="146.95000000000002" font-family="Liberation Mono" font-size="23.72" text-anchor="start" font-weight="normal" transform="translate(741.940 0) scale(1.036 1)">=</text>
+        <text x="0" y="147.89000000000001" font-family="Liberation Mono" font-size="26.76" text-anchor="start" font-weight="normal" transform="translate(756.860 0) scale(0.866 1)">0</text>
+        <text x="0" y="147.79000000000002" font-family="Liberation Mono" font-size="24.82" text-anchor="start" font-weight="normal" transform="translate(786.260 0) scale(0.966 1)">t</text>
+        <text x="0" y="148.10000000000002" font-family="Liberation Mono" font-size="24.62" text-anchor="start" font-weight="normal" transform="translate(799.770 0) scale(1.026 1)">o</text>
+        <text x="0" y="147.68" font-family="DejaVu Sans Mono" font-size="23.86" text-anchor="start" font-weight="normal" transform="translate(832.130 0) scale(0.636 1)">1</text>
+        <text x="0" y="147.92000000000002" font-family="DejaVu Sans Mono" font-size="24.34" text-anchor="start" font-weight="normal" transform="translate(844.520 0) scale(0.931 1)">6</text>
+        <text x="0" y="146.91000000000003" font-family="Liberation Sans" font-size="23.44" text-anchor="start" font-weight="normal" transform="translate(860.790 0) scale(1.32 1)">)</text>
+        <text x="0" y="148.25" font-family="Liberation Mono" font-size="23.67" text-anchor="start" font-weight="normal" transform="translate(872.500 0) scale(1.056 1)">:</text>
+      </g>
+      <g id="code-line-4">
+        <title>{</title>
+        <text x="627.9" y="181.48999999999998" font-family="Liberation Serif" font-size="26.15" text-anchor="end">4</text>
+        <text x="0" y="180.28" font-family="Liberation Mono" font-size="24.47" text-anchor="start" font-weight="normal" transform="translate(668.070 0) scale(1.026 1)">{</text>
+      </g>
+      <g id="code-line-5">
+        <title>//Decompress</title>
+        <text x="627.9" y="214.67" font-family="Liberation Serif" font-size="26.15" text-anchor="end">5</text>
+        <text x="0" y="212.96" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(670.180 0) scale(0.972 1)">/</text>
+        <text x="0" y="212.96" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(684.690 0) scale(0.972 1)">/</text>
+        <text x="0" y="214.54" font-family="Liberation Sans" font-size="26.32" text-anchor="start" font-weight="normal" transform="translate(698.420 0) scale(0.752 1)">D</text>
+        <text x="0" y="214.46" font-family="DejaVu Sans Mono" font-size="24.42" text-anchor="start" font-weight="normal" transform="translate(713.100 0) scale(0.957 1)">e</text>
+        <text x="0" y="214.35" font-family="DejaVu Sans Mono" font-size="23.55" text-anchor="start" font-weight="normal" transform="translate(726.800 0) scale(1.058 1)">c</text>
+        <text x="0" y="214.46" font-family="Liberation Mono" font-size="24.62" text-anchor="start" font-weight="normal" transform="translate(741.730 0) scale(1.026 1)">o</text>
+        <text x="0" y="214.54" font-family="Liberation Mono" font-size="25.23" text-anchor="start" font-weight="normal" transform="translate(756.330 0) scale(0.997 1)">m</text>
+        <text x="0" y="214.48" font-family="Liberation Sans" font-size="24.89" text-anchor="start" font-weight="normal" transform="translate(770.950 0) scale(1.041 1)">p</text>
+        <text x="0" y="214.54" font-family="DejaVu Sans Mono" font-size="24.33" text-anchor="start" font-weight="normal" transform="translate(783.790 0) scale(1.058 1)">r</text>
+        <text x="0" y="214.46" font-family="DejaVu Sans Mono" font-size="24.42" text-anchor="start" font-weight="normal" transform="translate(800.160 0) scale(0.957 1)">e</text>
+        <text x="0" y="214.46" font-family="Liberation Mono" font-size="25.08" text-anchor="start" font-weight="normal" transform="translate(814.540 0) scale(0.974 1)">s</text>
+        <text x="0" y="214.46" font-family="Liberation Mono" font-size="25.08" text-anchor="start" font-weight="normal" transform="translate(829.050 0) scale(0.974 1)">s</text>
+      </g>
+      <g id="code-line-6">
+        <title>//row r of Ti+1</title>
+        <text x="627.9" y="247.85" font-family="Liberation Serif" font-size="26.15" text-anchor="end">6</text>
+        <text x="0" y="246.14000000000001" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(670.180 0) scale(0.972 1)">/</text>
+        <text x="0" y="246.14000000000001" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(684.690 0) scale(0.972 1)">/</text>
+        <text x="0" y="247.72" font-family="DejaVu Sans Mono" font-size="24.33" text-anchor="start" font-weight="normal" transform="translate(696.730 0) scale(1.058 1)">r</text>
+        <text x="0" y="247.64000000000001" font-family="Liberation Mono" font-size="24.62" text-anchor="start" font-weight="normal" transform="translate(712.710 0) scale(1.026 1)">o</text>
+        <text x="0" y="248.0" font-family="Liberation Sans" font-size="23.91" text-anchor="start" font-weight="normal" transform="translate(728.130 0) scale(0.784 1)">w</text>
+        <text x="0" y="247.72" font-family="DejaVu Sans Mono" font-size="24.33" text-anchor="start" font-weight="normal" transform="translate(754.770 0) scale(1.058 1)">r</text>
+        <text x="0" y="247.64000000000001" font-family="Liberation Mono" font-size="24.62" text-anchor="start" font-weight="normal" transform="translate(785.260 0) scale(1.026 1)">o</text>
+        <text x="0" y="250.5" font-family="Liberation Mono" font-size="29.76" text-anchor="start" font-weight="normal" transform="translate(800.910 0) scale(0.674 1)">f</text>
+        <text x="0" y="247.47" font-family="Liberation Sans" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(829.650 0) scale(0.867 1)">T</text>
+        <text x="0" y="247.72" font-family="DejaVu Sans Mono" font-size="24.34" text-anchor="start" font-weight="normal" transform="translate(844.960 0) scale(0.839 1)">i</text>
+        <text x="0" y="246.6" font-family="Liberation Sans" font-size="24.58" text-anchor="start" font-weight="normal" transform="translate(858.570 0) scale(1.01 1)">+</text>
+        <text x="0" y="247.22" font-family="DejaVu Sans Mono" font-size="23.86" text-anchor="start" font-weight="normal" transform="translate(875.660 0) scale(0.636 1)">1</text>
+      </g>
+      <g id="code-line-7">
+        <title>//using AVX VectorOps</title>
+        <text x="627.9" y="281.03" font-family="Liberation Serif" font-size="26.15" text-anchor="end">7</text>
+        <text x="0" y="279.32" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(670.180 0) scale(0.972 1)">/</text>
+        <text x="0" y="279.32" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(684.690 0) scale(0.972 1)">/</text>
+        <text x="0" y="280.91999999999996" font-family="Liberation Mono" font-size="24.92" text-anchor="start" font-weight="normal" transform="translate(698.030 0) scale(1.03 1)">u</text>
+        <text x="0" y="280.82" font-family="Liberation Mono" font-size="25.08" text-anchor="start" font-weight="normal" transform="translate(712.970 0) scale(0.974 1)">s</text>
+        <text x="0" y="280.9" font-family="DejaVu Sans Mono" font-size="24.34" text-anchor="start" font-weight="normal" transform="translate(728.880 0) scale(0.839 1)">i</text>
+        <text x="0" y="281.0" font-family="Liberation Mono" font-size="25.0" text-anchor="start" font-weight="normal" transform="translate(741.690 0) scale(1.008 1)">n</text>
+        <text x="0" y="280.99" font-family="Liberation Sans" font-size="25.45" text-anchor="start" font-weight="normal" transform="translate(757.470 0) scale(0.889 1)">g</text>
+        <text x="0" y="280.75" font-family="Liberation Sans" font-size="23.62" text-anchor="start" font-weight="normal" transform="translate(786.000 0) scale(0.834 1)">A</text>
+        <text x="0" y="279.75" font-family="Liberation Mono" font-size="25.0" text-anchor="start" font-weight="normal" transform="translate(800.880 0) scale(0.867 1)">V</text>
+        <text x="0" y="281.25" font-family="Liberation Mono" font-size="27.84" text-anchor="start" font-weight="normal" transform="translate(815.080 0) scale(0.807 1)">X</text>
+        <text x="0" y="279.75" font-family="Liberation Mono" font-size="25.0" text-anchor="start" font-weight="normal" transform="translate(844.410 0) scale(0.867 1)">V</text>
+        <text x="0" y="280.82" font-family="DejaVu Sans Mono" font-size="24.42" text-anchor="start" font-weight="normal" transform="translate(858.200 0) scale(0.957 1)">e</text>
+        <text x="0" y="280.71" font-family="DejaVu Sans Mono" font-size="23.55" text-anchor="start" font-weight="normal" transform="translate(871.900 0) scale(1.058 1)">c</text>
+        <text x="0" y="280.51" font-family="Liberation Mono" font-size="24.82" text-anchor="start" font-weight="normal" transform="translate(887.830 0) scale(0.966 1)">t</text>
+        <text x="0" y="280.82" font-family="Liberation Mono" font-size="24.62" text-anchor="start" font-weight="normal" transform="translate(901.340 0) scale(1.026 1)">o</text>
+        <text x="0" y="280.9" font-family="DejaVu Sans Mono" font-size="24.33" text-anchor="start" font-weight="normal" transform="translate(914.380 0) scale(1.058 1)">r</text>
+        <text x="0" y="280.9" font-family="Liberation Sans" font-size="25.94" text-anchor="start" font-weight="normal" transform="translate(931.140 0) scale(0.709 1)">O</text>
+        <text x="0" y="280.84" font-family="Liberation Sans" font-size="24.89" text-anchor="start" font-weight="normal" transform="translate(945.070 0) scale(1.041 1)">p</text>
+        <text x="0" y="280.82" font-family="Liberation Mono" font-size="25.08" text-anchor="start" font-weight="normal" transform="translate(959.640 0) scale(0.974 1)">s</text>
+      </g>
+      <g id="code-line-8">
+        <title>...</title>
+        <text x="627.9" y="314.21" font-family="Liberation Serif" font-size="26.15" text-anchor="end">8</text>
+        <text x="0" y="314.51" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(672.280 0) scale(1.067 1)">.</text>
+        <text x="0" y="314.51" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(686.790 0) scale(1.067 1)">.</text>
+        <text x="0" y="314.51" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(701.300 0) scale(1.067 1)">.</text>
+      </g>
+      <g id="code-line-9">
+        <title>}</title>
+        <text x="627.9" y="347.39" font-family="Liberation Serif" font-size="26.15" text-anchor="end">9</text>
+        <text x="0" y="347.28" font-family="Liberation Mono" font-size="24.47" text-anchor="start" font-weight="normal" transform="translate(670.520 0) scale(1.013 1)">}</text>
+      </g>
+      <g id="code-line-10">
+        <title>Blank line</title>
+        <text x="627.9" y="380.57" font-family="Liberation Serif" font-size="26.15" text-anchor="end">10</text>
+      </g>
+      <g id="code-line-11">
+        <title>//GeMM Ti</title>
+        <text x="627.9" y="413.75" font-family="Liberation Serif" font-size="26.15" text-anchor="end">11</text>
+        <text x="0" y="412.04" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(670.180 0) scale(0.972 1)">/</text>
+        <text x="0" y="412.04" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(684.690 0) scale(0.972 1)">/</text>
+        <text x="0" y="414.15000000000003" font-family="Liberation Sans" font-size="26.46" text-anchor="start" font-weight="normal" transform="translate(698.880 0) scale(0.701 1)">G</text>
+        <text x="0" y="413.54" font-family="DejaVu Sans Mono" font-size="24.42" text-anchor="start" font-weight="normal" transform="translate(713.100 0) scale(0.957 1)">e</text>
+        <text x="0" y="413.75" font-family="Liberation Mono" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(726.940 0) scale(0.996 1)">M</text>
+        <text x="0" y="413.75" font-family="Liberation Mono" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(741.450 0) scale(0.996 1)">M</text>
+        <text x="0" y="413.37" font-family="Liberation Sans" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(771.610 0) scale(0.867 1)">T</text>
+        <text x="0" y="413.62" font-family="DejaVu Sans Mono" font-size="24.34" text-anchor="start" font-weight="normal" transform="translate(786.920 0) scale(0.839 1)">i</text>
+      </g>
+      <g id="code-line-12">
+        <title>//using AMX MatrixOps</title>
+        <text x="627.9" y="446.93" font-family="Liberation Serif" font-size="26.15" text-anchor="end">12</text>
+        <text x="0" y="445.22" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(670.180 0) scale(0.972 1)">/</text>
+        <text x="0" y="445.22" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(684.690 0) scale(0.972 1)">/</text>
+        <text x="0" y="446.82" font-family="Liberation Mono" font-size="24.92" text-anchor="start" font-weight="normal" transform="translate(698.030 0) scale(1.03 1)">u</text>
+        <text x="0" y="446.72" font-family="Liberation Mono" font-size="25.08" text-anchor="start" font-weight="normal" transform="translate(712.970 0) scale(0.974 1)">s</text>
+        <text x="0" y="446.8" font-family="DejaVu Sans Mono" font-size="24.34" text-anchor="start" font-weight="normal" transform="translate(728.880 0) scale(0.839 1)">i</text>
+        <text x="0" y="446.90000000000003" font-family="Liberation Mono" font-size="25.0" text-anchor="start" font-weight="normal" transform="translate(741.690 0) scale(1.008 1)">n</text>
+        <text x="0" y="446.89000000000004" font-family="Liberation Sans" font-size="25.45" text-anchor="start" font-weight="normal" transform="translate(757.470 0) scale(0.889 1)">g</text>
+        <text x="0" y="446.65000000000003" font-family="Liberation Sans" font-size="23.62" text-anchor="start" font-weight="normal" transform="translate(786.000 0) scale(0.834 1)">A</text>
+        <text x="0" y="446.93" font-family="Liberation Mono" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(799.490 0) scale(0.996 1)">M</text>
+        <text x="0" y="447.15000000000003" font-family="Liberation Mono" font-size="27.84" text-anchor="start" font-weight="normal" transform="translate(815.080 0) scale(0.807 1)">X</text>
+        <text x="0" y="446.93" font-family="Liberation Mono" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(843.020 0) scale(0.996 1)">M</text>
+        <text x="0" y="447.18" font-family="DejaVu Sans Mono" font-size="24.2" text-anchor="start" font-weight="normal" transform="translate(858.670 0) scale(0.999 1)">a</text>
+        <text x="0" y="446.41" font-family="Liberation Mono" font-size="24.82" text-anchor="start" font-weight="normal" transform="translate(873.320 0) scale(0.966 1)">t</text>
+        <text x="0" y="446.8" font-family="DejaVu Sans Mono" font-size="24.33" text-anchor="start" font-weight="normal" transform="translate(885.360 0) scale(1.058 1)">r</text>
+        <text x="0" y="446.8" font-family="DejaVu Sans Mono" font-size="24.34" text-anchor="start" font-weight="normal" transform="translate(903.000 0) scale(0.839 1)">i</text>
+        <text x="0" y="447.0" font-family="DejaVu Sans Mono" font-size="24.01" text-anchor="start" font-weight="normal" transform="translate(916.870 0) scale(0.947 1)">x</text>
+        <text x="0" y="446.8" font-family="Liberation Sans" font-size="25.94" text-anchor="start" font-weight="normal" transform="translate(931.140 0) scale(0.709 1)">O</text>
+        <text x="0" y="446.74" font-family="Liberation Sans" font-size="24.89" text-anchor="start" font-weight="normal" transform="translate(945.070 0) scale(1.041 1)">p</text>
+        <text x="0" y="446.72" font-family="Liberation Mono" font-size="25.08" text-anchor="start" font-weight="normal" transform="translate(959.640 0) scale(0.974 1)">s</text>
+      </g>
+      <g id="code-line-13">
+        <title>TLoad Ti</title>
+        <text x="627.9" y="480.10999999999996" font-family="Liberation Serif" font-size="26.15" text-anchor="end">13</text>
+        <text x="0" y="479.72999999999996" font-family="Liberation Sans" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(670.040 0) scale(0.867 1)">T</text>
+        <text x="0" y="479.99999999999994" font-family="Liberation Sans" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(683.780 0) scale(0.942 1)">L</text>
+        <text x="0" y="479.9" font-family="Liberation Mono" font-size="24.62" text-anchor="start" font-weight="normal" transform="translate(698.200 0) scale(1.026 1)">o</text>
+        <text x="0" y="480.35999999999996" font-family="DejaVu Sans Mono" font-size="24.2" text-anchor="start" font-weight="normal" transform="translate(713.570 0) scale(0.999 1)">a</text>
+        <text x="0" y="479.79999999999995" font-family="DejaVu Sans Mono" font-size="24.08" text-anchor="start" font-weight="normal" transform="translate(727.200 0) scale(1.076 1)">d</text>
+        <text x="0" y="479.72999999999996" font-family="Liberation Sans" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(757.100 0) scale(0.867 1)">T</text>
+        <text x="0" y="479.97999999999996" font-family="DejaVu Sans Mono" font-size="24.34" text-anchor="start" font-weight="normal" transform="translate(772.410 0) scale(0.839 1)">i</text>
+      </g>
+      <g id="code-line-14">
+        <title>TComp Tout, Ti</title>
+        <text x="627.9" y="513.29" font-family="Liberation Serif" font-size="26.15" text-anchor="end">14</text>
+        <text x="0" y="512.91" font-family="Liberation Sans" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(670.040 0) scale(0.867 1)">T</text>
+        <text x="0" y="514.1499999999999" font-family="Liberation Sans" font-size="26.46" text-anchor="start" font-weight="normal" transform="translate(684.330 0) scale(0.746 1)">C</text>
+        <text x="0" y="513.0799999999999" font-family="Liberation Mono" font-size="24.62" text-anchor="start" font-weight="normal" transform="translate(698.200 0) scale(1.026 1)">o</text>
+        <text x="0" y="513.16" font-family="Liberation Mono" font-size="25.23" text-anchor="start" font-weight="normal" transform="translate(712.800 0) scale(0.997 1)">m</text>
+        <text x="0" y="513.0999999999999" font-family="Liberation Sans" font-size="24.89" text-anchor="start" font-weight="normal" transform="translate(727.420 0) scale(1.041 1)">p</text>
+        <text x="0" y="512.91" font-family="Liberation Sans" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(757.100 0) scale(0.867 1)">T</text>
+        <text x="0" y="513.0799999999999" font-family="Liberation Mono" font-size="24.62" text-anchor="start" font-weight="normal" transform="translate(770.750 0) scale(1.026 1)">o</text>
+        <text x="0" y="513.18" font-family="Liberation Mono" font-size="24.92" text-anchor="start" font-weight="normal" transform="translate(785.090 0) scale(1.03 1)">u</text>
+        <text x="0" y="512.7699999999999" font-family="Liberation Mono" font-size="24.82" text-anchor="start" font-weight="normal" transform="translate(800.770 0) scale(0.966 1)">t</text>
+        <text x="0" y="514.2099999999999" font-family="Liberation Sans" font-size="26.56" text-anchor="start" font-weight="normal" transform="translate(816.350 0) scale(1.368 1)">,</text>
+        <text x="0" y="512.91" font-family="Liberation Sans" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(844.160 0) scale(0.867 1)">T</text>
+        <text x="0" y="513.16" font-family="DejaVu Sans Mono" font-size="24.34" text-anchor="start" font-weight="normal" transform="translate(859.470 0) scale(0.839 1)">i</text>
+      </g>
+      <g id="code-line-15">
+        <title>Blank line</title>
+        <text x="627.9" y="546.47" font-family="Liberation Serif" font-size="26.15" text-anchor="end">15</text>
+      </g>
+      <g id="code-line-16">
+        <title>//Decompress Ti+2</title>
+        <text x="627.9" y="579.6500000000001" font-family="Liberation Serif" font-size="26.15" text-anchor="end">16</text>
+        <text x="0" y="577.94" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(670.180 0) scale(0.972 1)">/</text>
+        <text x="0" y="577.94" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(684.690 0) scale(0.972 1)">/</text>
+        <text x="0" y="579.5200000000001" font-family="Liberation Sans" font-size="26.32" text-anchor="start" font-weight="normal" transform="translate(698.420 0) scale(0.752 1)">D</text>
+        <text x="0" y="579.44" font-family="DejaVu Sans Mono" font-size="24.42" text-anchor="start" font-weight="normal" transform="translate(713.100 0) scale(0.957 1)">e</text>
+        <text x="0" y="579.33" font-family="DejaVu Sans Mono" font-size="23.55" text-anchor="start" font-weight="normal" transform="translate(726.800 0) scale(1.058 1)">c</text>
+        <text x="0" y="579.44" font-family="Liberation Mono" font-size="24.62" text-anchor="start" font-weight="normal" transform="translate(741.730 0) scale(1.026 1)">o</text>
+        <text x="0" y="579.5200000000001" font-family="Liberation Mono" font-size="25.23" text-anchor="start" font-weight="normal" transform="translate(756.330 0) scale(0.997 1)">m</text>
+        <text x="0" y="579.46" font-family="Liberation Sans" font-size="24.89" text-anchor="start" font-weight="normal" transform="translate(770.950 0) scale(1.041 1)">p</text>
+        <text x="0" y="579.5200000000001" font-family="DejaVu Sans Mono" font-size="24.33" text-anchor="start" font-weight="normal" transform="translate(783.790 0) scale(1.058 1)">r</text>
+        <text x="0" y="579.44" font-family="DejaVu Sans Mono" font-size="24.42" text-anchor="start" font-weight="normal" transform="translate(800.160 0) scale(0.957 1)">e</text>
+        <text x="0" y="579.44" font-family="Liberation Mono" font-size="25.08" text-anchor="start" font-weight="normal" transform="translate(814.540 0) scale(0.974 1)">s</text>
+        <text x="0" y="579.44" font-family="Liberation Mono" font-size="25.08" text-anchor="start" font-weight="normal" transform="translate(829.050 0) scale(0.974 1)">s</text>
+        <text x="0" y="579.2700000000001" font-family="Liberation Sans" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(858.670 0) scale(0.867 1)">T</text>
+        <text x="0" y="579.5200000000001" font-family="DejaVu Sans Mono" font-size="24.34" text-anchor="start" font-weight="normal" transform="translate(873.980 0) scale(0.839 1)">i</text>
+        <text x="0" y="578.4000000000001" font-family="Liberation Sans" font-size="24.58" text-anchor="start" font-weight="normal" transform="translate(887.590 0) scale(1.01 1)">+</text>
+        <text x="0" y="580.25" font-family="Liberation Sans" font-size="26.43" text-anchor="start" font-weight="normal" transform="translate(903.050 0) scale(0.874 1)">2</text>
+      </g>
+      <g id="code-line-17">
+        <title>//GeMM Ti+1</title>
+        <text x="627.9" y="612.83" font-family="Liberation Serif" font-size="26.15" text-anchor="end">17</text>
+        <text x="0" y="611.12" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(670.180 0) scale(0.972 1)">/</text>
+        <text x="0" y="611.12" font-family="DejaVu Sans Mono" font-size="23.59" text-anchor="start" font-weight="normal" transform="translate(684.690 0) scale(0.972 1)">/</text>
+        <text x="0" y="613.23" font-family="Liberation Sans" font-size="26.46" text-anchor="start" font-weight="normal" transform="translate(698.880 0) scale(0.701 1)">G</text>
+        <text x="0" y="612.62" font-family="DejaVu Sans Mono" font-size="24.42" text-anchor="start" font-weight="normal" transform="translate(713.100 0) scale(0.957 1)">e</text>
+        <text x="0" y="612.83" font-family="Liberation Mono" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(726.940 0) scale(0.996 1)">M</text>
+        <text x="0" y="612.83" font-family="Liberation Mono" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(741.450 0) scale(0.996 1)">M</text>
+        <text x="0" y="612.45" font-family="Liberation Sans" font-size="26.14" text-anchor="start" font-weight="normal" transform="translate(771.610 0) scale(0.867 1)">T</text>
+        <text x="0" y="612.7" font-family="DejaVu Sans Mono" font-size="24.34" text-anchor="start" font-weight="normal" transform="translate(786.920 0) scale(0.839 1)">i</text>
+        <text x="0" y="611.58" font-family="Liberation Sans" font-size="24.58" text-anchor="start" font-weight="normal" transform="translate(800.530 0) scale(1.01 1)">+</text>
+        <text x="0" y="612.2" font-family="DejaVu Sans Mono" font-size="23.86" text-anchor="start" font-weight="normal" transform="translate(817.620 0) scale(0.636 1)">1</text>
+      </g>
+      <g id="code-line-18">
+        <title>............</title>
+        <text x="627.9" y="646.01" font-family="Liberation Serif" font-size="26.15" text-anchor="end">18</text>
+        <text x="0" y="646.31" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(672.280 0) scale(1.067 1)">.</text>
+        <text x="0" y="646.31" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(686.790 0) scale(1.067 1)">.</text>
+        <text x="0" y="646.31" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(701.300 0) scale(1.067 1)">.</text>
+        <text x="0" y="646.31" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(715.810 0) scale(1.067 1)">.</text>
+        <text x="0" y="646.31" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(730.320 0) scale(1.067 1)">.</text>
+        <text x="0" y="646.31" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(744.830 0) scale(1.067 1)">.</text>
+        <text x="0" y="646.31" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(759.340 0) scale(1.067 1)">.</text>
+        <text x="0" y="646.31" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(773.850 0) scale(1.067 1)">.</text>
+        <text x="0" y="646.31" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(788.360 0) scale(1.067 1)">.</text>
+        <text x="0" y="646.31" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(802.870 0) scale(1.067 1)">.</text>
+        <text x="0" y="646.31" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(817.380 0) scale(1.067 1)">.</text>
+        <text x="0" y="646.31" font-family="Liberation Sans" font-size="28.12" text-anchor="start" font-weight="normal" transform="translate(831.890 0) scale(1.067 1)">.</text>
+      </g>
+    </g>
+    <g id="adjacent-caption">
+      <text x="0" y="752.86" font-family="Nimbus Roman" font-size="35.14" text-anchor="start" font-weight="bold" letter-spacing="0.7" transform="translate(599.62 0) scale(1.081 1)">Figure</text>
+      <text x="0" y="753.04" font-family="Liberation Serif" font-size="34.38" text-anchor="start" font-weight="bold" letter-spacing="0.0" transform="translate(722.21 0) scale(1.029 1)">2:</text>
+      <text x="0" y="753.08" font-family="DejaVu Serif" font-size="31.2" text-anchor="start" font-weight="bold" letter-spacing="0.0" transform="translate(759.13 0) scale(1.025 1)">Libxsmm</text>
+      <text x="0" y="752.67" font-family="Nimbus Roman" font-size="34.16" text-anchor="start" font-weight="bold" letter-spacing="0.68" transform="translate(931.46 0) scale(1.15 1)">compressed</text>
+      <text x="0" y="798.88" font-family="Liberation Serif" font-size="35.16" text-anchor="start" font-weight="bold" letter-spacing="2.11" transform="translate(601.52 0) scale(1.017 1)">pressed</text>
+      <text x="0" y="798.79" font-family="Nimbus Roman" font-size="35.4" text-anchor="start" font-weight="bold" letter-spacing="1.42" transform="translate(757.07 0) scale(1.002 1)">GeMM</text>
+      <text x="0" y="798.91" font-family="Liberation Serif" font-size="35.2" text-anchor="start" font-weight="bold" letter-spacing="0.7" transform="translate(899.48 0) scale(1.099 1)">kernel</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+# Paper Context — Figure 2
+- **Paper**: PyTorchSim: A Comprehensive, Fast, and Accurate NPU Simulation Framework
+- **Venue**: micro 2025
+- **PDF**: `pdf/micro/micro25_pytorchsim.pdf`
+
+## Caption
+> Figure 2: NPU core microarchitecture model.
+
+## Citing Paragraphs in Paper
+- **[p.5]** 3.3.1 Core Model. We model a generic NPU core that comprises scalar, vector, and dataflow-based matrix units for computation as well as a transpose-capable DMA engine (Fig. 2). However, users can implement diverse core models, including sparse cores (§3.3.2), and still take advantage of our fast TLS approach. For double- buffering [63], on each NPU core, two contexts with different tile operations can be executed concurrently. The tiling method we im- plement (§3.6) ensures that the scratchpad memory can hold two tile
+- **[p.7]** across the scratchpad memories of the vector units. Other param- eters (i.e., main memory and scratchpad memory addresses), are provided in the mm addr and sram addr registers of the mvin/mvout instructions, which initiate the DMAs. Dataflow unit operations. For the dataflow unit, we define ivpush and wvpush instructions to push input activation and weight tensors from vector registers to the dataflow unit, respec- tively, using the instruction formats defined by VCIX [14]. Execu- tion of an ivpush (wvpush) instruction pushes a vector register’s data from a vector unit 𝑖(where 0 ≤𝑖< 𝑁) to its input (weight) serializer FIFO for the dataflow unit (Fig. 2) from all vector units. Similarly, executing a vpop instruction pops 𝑣output elements from the deserializer FIFO connected to the dataflow unit and transfers them to a destination vector register across all vector units, where 𝑣denotes the number of elements in a vector register. Given the nature of dataflow units, their compute operations can be implic- itly triggered by pushing input and weight tensors through the serializers rather than having an explicit compute instructions. Syn- chronization with the vector unit for the output can also be done implicitly by making the vpop instruction stall until the deserializer is ready. Vector special operations. To support operations used in loss functions and activation functions, such as exponentials (exp) and hyperbolic tangents (tanh), which are not included in the RVV ISAs, we introduce the SFU instruction (Fig. 3(e)).

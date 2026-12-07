@@ -1,0 +1,829 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="Liberation Sans" xmlns="http://www.w3.org/2000/svg" width="1907" height="447" viewBox="0 0 1907 447">
+  <title>System cache hit rate by model, dataset, and method</title>
+  <defs>
+    <clipPath id="legend-RE-clip">
+      <rect x="587.4500" y="21.1500" width="64.2500" height="22.3500" />
+    </clipPath>
+    <clipPath id="legend-UP-clip">
+      <rect x="786.0500" y="21.1500" width="64.2500" height="22.3500" />
+    </clipPath>
+    <clipPath id="legend-IP-clip">
+      <rect x="984.6500" y="21.1500" width="64.2500" height="22.3500" />
+    </clipPath>
+    <clipPath id="legend-BAT-clip">
+      <rect x="1168.8500" y="21.1500" width="64.2500" height="22.3500" />
+    </clipPath>
+    <clipPath id="Qwen2-1.5B-Games-UP-clip">
+      <rect x="153.2400" y="170.6197" width="25.0600" height="186.7803" />
+    </clipPath>
+    <clipPath id="Qwen2-1.5B-Games-IP-clip">
+      <rect x="178.3000" y="245.3318" width="25.0600" height="112.0682" />
+    </clipPath>
+    <clipPath id="Qwen2-1.5B-Games-BAT-clip">
+      <rect x="203.3600" y="148.2061" width="25.0600" height="209.1939" />
+    </clipPath>
+    <clipPath id="Qwen2-1.5B-Beauty-UP-clip">
+      <rect x="292.4700" y="260.2742" width="25.0600" height="97.1258" />
+    </clipPath>
+    <clipPath id="Qwen2-1.5B-Beauty-IP-clip">
+      <rect x="317.5300" y="170.6197" width="25.0600" height="186.7803" />
+    </clipPath>
+    <clipPath id="Qwen2-1.5B-Beauty-BAT-clip">
+      <rect x="342.5900" y="159.4129" width="25.0600" height="197.9871" />
+    </clipPath>
+    <clipPath id="Qwen2-1.5B-Books-UP-clip">
+      <rect x="431.7000" y="241.5962" width="25.0600" height="115.8038" />
+    </clipPath>
+    <clipPath id="Qwen2-1.5B-Books-IP-clip">
+      <rect x="456.7600" y="193.0333" width="25.0600" height="164.3667" />
+    </clipPath>
+    <clipPath id="Qwen2-1.5B-Books-BAT-clip">
+      <rect x="481.8200" y="159.4129" width="25.0600" height="197.9871" />
+    </clipPath>
+    <clipPath id="Qwen2-1.5B-Industry-UP-clip">
+      <rect x="570.9300" y="290.1591" width="25.0600" height="67.2409" />
+    </clipPath>
+    <clipPath id="Qwen2-1.5B-Industry-IP-clip">
+      <rect x="595.9900" y="207.9758" width="25.0600" height="149.4242" />
+    </clipPath>
+    <clipPath id="Qwen2-1.5B-Industry-BAT-clip">
+      <rect x="621.0500" y="196.7689" width="25.0600" height="160.6311" />
+    </clipPath>
+    <clipPath id="Qwen2-7B-Games-UP-clip">
+      <rect x="759.8400" y="189.2977" width="25.0600" height="168.1023" />
+    </clipPath>
+    <clipPath id="Qwen2-7B-Games-IP-clip">
+      <rect x="784.9000" y="245.3318" width="25.0600" height="112.0682" />
+    </clipPath>
+    <clipPath id="Qwen2-7B-Games-BAT-clip">
+      <rect x="809.9600" y="148.2061" width="25.0600" height="209.1939" />
+    </clipPath>
+    <clipPath id="Qwen2-7B-Beauty-UP-clip">
+      <rect x="899.0700" y="249.0674" width="25.0600" height="108.3326" />
+    </clipPath>
+    <clipPath id="Qwen2-7B-Beauty-IP-clip">
+      <rect x="924.1300" y="170.6197" width="25.0600" height="186.7803" />
+    </clipPath>
+    <clipPath id="Qwen2-7B-Beauty-BAT-clip">
+      <rect x="949.1900" y="151.9417" width="25.0600" height="205.4583" />
+    </clipPath>
+    <clipPath id="Qwen2-7B-Books-UP-clip">
+      <rect x="1038.3000" y="237.8606" width="25.0600" height="119.5394" />
+    </clipPath>
+    <clipPath id="Qwen2-7B-Books-IP-clip">
+      <rect x="1063.3600" y="193.0333" width="25.0600" height="164.3667" />
+    </clipPath>
+    <clipPath id="Qwen2-7B-Books-BAT-clip">
+      <rect x="1088.4200" y="163.1485" width="25.0600" height="194.2515" />
+    </clipPath>
+    <clipPath id="Qwen2-7B-Industry-UP-clip">
+      <rect x="1177.5300" y="290.1591" width="25.0600" height="67.2409" />
+    </clipPath>
+    <clipPath id="Qwen2-7B-Industry-IP-clip">
+      <rect x="1202.5900" y="234.1250" width="25.0600" height="123.2750" />
+    </clipPath>
+    <clipPath id="Qwen2-7B-Industry-BAT-clip">
+      <rect x="1227.6500" y="234.1250" width="25.0600" height="123.2750" />
+    </clipPath>
+    <clipPath id="Llama3-1B-Games-UP-clip">
+      <rect x="1366.4400" y="170.6197" width="25.0600" height="186.7803" />
+    </clipPath>
+    <clipPath id="Llama3-1B-Games-IP-clip">
+      <rect x="1391.5000" y="245.3318" width="25.0600" height="112.0682" />
+    </clipPath>
+    <clipPath id="Llama3-1B-Games-BAT-clip">
+      <rect x="1416.5600" y="140.7348" width="25.0600" height="216.6652" />
+    </clipPath>
+    <clipPath id="Llama3-1B-Beauty-UP-clip">
+      <rect x="1505.6700" y="249.0674" width="25.0600" height="108.3326" />
+    </clipPath>
+    <clipPath id="Llama3-1B-Beauty-IP-clip">
+      <rect x="1530.7300" y="166.8841" width="25.0600" height="190.5159" />
+    </clipPath>
+    <clipPath id="Llama3-1B-Beauty-BAT-clip">
+      <rect x="1555.7900" y="155.6773" width="25.0600" height="201.7227" />
+    </clipPath>
+    <clipPath id="Llama3-1B-Books-UP-clip">
+      <rect x="1644.9000" y="234.1250" width="25.0600" height="123.2750" />
+    </clipPath>
+    <clipPath id="Llama3-1B-Books-IP-clip">
+      <rect x="1669.9600" y="193.0333" width="25.0600" height="164.3667" />
+    </clipPath>
+    <clipPath id="Llama3-1B-Books-BAT-clip">
+      <rect x="1695.0200" y="166.8841" width="25.0600" height="190.5159" />
+    </clipPath>
+    <clipPath id="Llama3-1B-Industry-UP-clip">
+      <rect x="1784.1300" y="290.1591" width="25.0600" height="67.2409" />
+    </clipPath>
+    <clipPath id="Llama3-1B-Industry-IP-clip">
+      <rect x="1809.1900" y="215.4470" width="25.0600" height="141.9530" />
+    </clipPath>
+    <clipPath id="Llama3-1B-Industry-BAT-clip">
+      <rect x="1834.2500" y="207.9758" width="25.0600" height="149.4242" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="1907" height="447" fill="#ffffff" />
+  <g id="legend">
+    <g id="legend-RE">
+      <rect x="587.4500" y="21.1500" width="64.2500" height="22.3500" fill="#ebde9c" />
+      <g clip-path="url(#legend-RE-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+        <circle cx="596.4475" cy="16.1750" r="4.1500" stroke-width="2.1500" />
+        <circle cx="617.8525" cy="16.1750" r="4.1500" stroke-width="2.1500" />
+        <circle cx="639.2575" cy="16.1750" r="4.1500" stroke-width="2.1500" />
+        <circle cx="585.7450" cy="37.6500" r="4.1500" stroke-width="2.1500" />
+        <circle cx="607.1500" cy="37.6500" r="4.1500" stroke-width="2.1500" />
+        <circle cx="628.5550" cy="37.6500" r="4.1500" stroke-width="2.1500" />
+        <circle cx="649.9600" cy="37.6500" r="4.1500" stroke-width="2.1500" />
+      </g>
+      <rect x="587.4500" y="21.1500" width="64.2500" height="22.3500" fill="none" stroke="#000000" stroke-width="1.8000" />
+    </g>
+    <text x="677.5500" y="43.5500" font-size="32.0500" text-anchor="start">RE</text>
+    <g id="legend-UP">
+      <rect x="786.0500" y="21.1500" width="64.2500" height="22.3500" fill="#97d897" />
+      <g clip-path="url(#legend-UP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+        <line x1="789.1000" y1="21.1500" x2="789.1000" y2="43.5000" stroke="#000000" />
+        <line x1="810.5050" y1="21.1500" x2="810.5050" y2="43.5000" stroke="#000000" />
+        <line x1="831.9100" y1="21.1500" x2="831.9100" y2="43.5000" stroke="#000000" />
+        <line x1="786.0500" y1="26.9000" x2="850.3000" y2="26.9000" stroke="#000000" />
+      </g>
+      <rect x="786.0500" y="21.1500" width="64.2500" height="22.3500" fill="none" stroke="#000000" stroke-width="1.8000" />
+    </g>
+    <text x="876.1500" y="43.5500" font-size="32.0500" text-anchor="start">UP</text>
+    <g id="legend-IP">
+      <rect x="984.6500" y="21.1500" width="64.2500" height="22.3500" fill="#e07b7b" />
+      <g clip-path="url(#legend-IP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+        <circle cx="981.4975" cy="16.1750" r="2.1300" stroke-width="1.7500" />
+        <circle cx="1002.9025" cy="16.1750" r="2.1300" stroke-width="1.7500" />
+        <circle cx="1024.3075" cy="16.1750" r="2.1300" stroke-width="1.7500" />
+        <circle cx="1045.7125" cy="16.1750" r="2.1300" stroke-width="1.7500" />
+        <circle cx="992.2000" cy="37.6500" r="2.1300" stroke-width="1.7500" />
+        <circle cx="1013.6050" cy="37.6500" r="2.1300" stroke-width="1.7500" />
+        <circle cx="1035.0100" cy="37.6500" r="2.1300" stroke-width="1.7500" />
+      </g>
+      <rect x="984.6500" y="21.1500" width="64.2500" height="22.3500" fill="none" stroke="#000000" stroke-width="1.8000" />
+    </g>
+    <text x="1074.7500" y="43.5500" font-size="32.0500" text-anchor="start">IP</text>
+    <g id="legend-BAT">
+      <rect x="1168.8500" y="21.1500" width="64.2500" height="22.3500" fill="#76b6c4" />
+      <g clip-path="url(#legend-BAT-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+        <line x1="1158.3422" y1="43.5000" x2="1180.6193" y2="21.1500" stroke="#000000" />
+        <line x1="1201.1522" y1="43.5000" x2="1223.4293" y2="21.1500" stroke="#000000" />
+      </g>
+      <rect x="1168.8500" y="21.1500" width="64.2500" height="22.3500" fill="none" stroke="#000000" stroke-width="1.8000" />
+    </g>
+    <text x="1258.9500" y="43.5500" font-size="32.0500" text-anchor="start">BAT</text>
+  </g>
+  <g id="panel-1">
+    <text x="387.1250" y="92.7000" font-size="35.7500" text-anchor="middle">Qwen2-1.5B</text>
+    <g id="grid-1">
+      <line x1="96.0000" y1="357.4000" x2="102.2500" y2="357.4000" stroke="#000000" stroke-width="1.4500" />
+      <text x="89.4500" y="367.9000" font-size="28.5000" text-anchor="end">0</text>
+      <line x1="96.0000" y1="282.6879" x2="102.2500" y2="282.6879" stroke="#000000" stroke-width="1.4500" />
+      <text x="89.4500" y="293.1879" font-size="28.5000" text-anchor="end">20</text>
+      <line x1="96.0000" y1="207.9758" x2="102.2500" y2="207.9758" stroke="#000000" stroke-width="1.4500" />
+      <text x="89.4500" y="218.4758" font-size="28.5000" text-anchor="end">40</text>
+      <line x1="96.0000" y1="133.2636" x2="102.2500" y2="133.2636" stroke="#000000" stroke-width="1.4500" />
+      <text x="89.4500" y="143.7636" font-size="28.5000" text-anchor="end">60</text>
+    </g>
+    <g id="Qwen2-1.5B-Games">
+      <g id="Qwen2-1.5B-Games-RE">
+        <title>RE 0%</title>
+      </g>
+      <g id="Qwen2-1.5B-Games-UP">
+        <rect x="153.2400" y="170.6197" width="25.0600" height="186.7803" fill="#97d897" />
+        <g clip-path="url(#Qwen2-1.5B-Games-UP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="168.1000" y1="170.6197" x2="168.1000" y2="357.4000" stroke="#000000" />
+          <line x1="153.2400" y1="176.1000" x2="178.3000" y2="176.1000" stroke="#000000" />
+          <line x1="153.2400" y1="197.5750" x2="178.3000" y2="197.5750" stroke="#000000" />
+          <line x1="153.2400" y1="219.0500" x2="178.3000" y2="219.0500" stroke="#000000" />
+          <line x1="153.2400" y1="240.5250" x2="178.3000" y2="240.5250" stroke="#000000" />
+          <line x1="153.2400" y1="262.0000" x2="178.3000" y2="262.0000" stroke="#000000" />
+          <line x1="153.2400" y1="283.4750" x2="178.3000" y2="283.4750" stroke="#000000" />
+          <line x1="153.2400" y1="304.9500" x2="178.3000" y2="304.9500" stroke="#000000" />
+          <line x1="153.2400" y1="326.4250" x2="178.3000" y2="326.4250" stroke="#000000" />
+          <line x1="153.2400" y1="347.9000" x2="178.3000" y2="347.9000" stroke="#000000" />
+        </g>
+        <rect x="153.2400" y="170.6197" width="25.0600" height="186.7803" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-1.5B-Games-IP">
+        <rect x="178.3000" y="245.3318" width="25.0600" height="112.0682" fill="#e07b7b" />
+        <g clip-path="url(#Qwen2-1.5B-Games-IP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <circle cx="179.1975" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="200.6025" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="189.9000" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="179.1975" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="200.6025" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="189.9000" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="179.1975" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="200.6025" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="189.9000" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+        </g>
+        <rect x="178.3000" y="245.3318" width="25.0600" height="112.0682" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-1.5B-Games-BAT">
+        <rect x="203.3600" y="148.2061" width="25.0600" height="209.1939" fill="#76b6c4" />
+        <g clip-path="url(#Qwen2-1.5B-Games-BAT-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="30.4053" y1="357.4000" x2="238.9174" y2="148.2061" stroke="#000000" />
+          <line x1="73.2153" y1="357.4000" x2="281.7274" y2="148.2061" stroke="#000000" />
+          <line x1="116.0253" y1="357.4000" x2="324.5374" y2="148.2061" stroke="#000000" />
+          <line x1="158.8353" y1="357.4000" x2="367.3474" y2="148.2061" stroke="#000000" />
+          <line x1="201.6453" y1="357.4000" x2="410.1574" y2="148.2061" stroke="#000000" />
+        </g>
+        <rect x="203.3600" y="148.2061" width="25.0600" height="209.1939" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+    </g>
+    <line x1="178.3000" y1="357.4000" x2="178.3000" y2="363.7000" stroke="#000000" stroke-width="1.4500" />
+    <text x="178.3000" y="390.0500" font-size="28.5000" text-anchor="middle">Games</text>
+    <g id="Qwen2-1.5B-Beauty">
+      <g id="Qwen2-1.5B-Beauty-RE">
+        <title>RE 0%</title>
+      </g>
+      <g id="Qwen2-1.5B-Beauty-UP">
+        <rect x="292.4700" y="260.2742" width="25.0600" height="97.1258" fill="#97d897" />
+        <g clip-path="url(#Qwen2-1.5B-Beauty-UP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="296.5300" y1="260.2742" x2="296.5300" y2="357.4000" stroke="#000000" />
+          <line x1="317.9350" y1="260.2742" x2="317.9350" y2="357.4000" stroke="#000000" />
+          <line x1="292.4700" y1="262.0000" x2="317.5300" y2="262.0000" stroke="#000000" />
+          <line x1="292.4700" y1="283.4750" x2="317.5300" y2="283.4750" stroke="#000000" />
+          <line x1="292.4700" y1="304.9500" x2="317.5300" y2="304.9500" stroke="#000000" />
+          <line x1="292.4700" y1="326.4250" x2="317.5300" y2="326.4250" stroke="#000000" />
+          <line x1="292.4700" y1="347.9000" x2="317.5300" y2="347.9000" stroke="#000000" />
+        </g>
+        <rect x="292.4700" y="260.2742" width="25.0600" height="97.1258" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-1.5B-Beauty-IP">
+        <rect x="317.5300" y="170.6197" width="25.0600" height="186.7803" fill="#e07b7b" />
+        <g clip-path="url(#Qwen2-1.5B-Beauty-IP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <circle cx="329.0325" cy="165.4750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="318.3300" cy="186.9500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="339.7350" cy="186.9500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="329.0325" cy="208.4250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="318.3300" cy="229.9000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="339.7350" cy="229.9000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="329.0325" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="318.3300" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="339.7350" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="329.0325" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="318.3300" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="339.7350" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="329.0325" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="318.3300" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="339.7350" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+        </g>
+        <rect x="317.5300" y="170.6197" width="25.0600" height="186.7803" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-1.5B-Beauty-BAT">
+        <rect x="342.5900" y="159.4129" width="25.0600" height="197.9871" fill="#76b6c4" />
+        <g clip-path="url(#Qwen2-1.5B-Beauty-BAT-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="158.8353" y1="357.4000" x2="356.1771" y2="159.4129" stroke="#000000" />
+          <line x1="201.6453" y1="357.4000" x2="398.9871" y2="159.4129" stroke="#000000" />
+          <line x1="244.4553" y1="357.4000" x2="441.7971" y2="159.4129" stroke="#000000" />
+          <line x1="287.2653" y1="357.4000" x2="484.6071" y2="159.4129" stroke="#000000" />
+          <line x1="330.0753" y1="357.4000" x2="527.4171" y2="159.4129" stroke="#000000" />
+        </g>
+        <rect x="342.5900" y="159.4129" width="25.0600" height="197.9871" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+    </g>
+    <line x1="317.5300" y1="357.4000" x2="317.5300" y2="363.7000" stroke="#000000" stroke-width="1.4500" />
+    <text x="317.5300" y="390.0500" font-size="28.5000" text-anchor="middle">Beauty</text>
+    <g id="Qwen2-1.5B-Books">
+      <g id="Qwen2-1.5B-Books-RE">
+        <title>RE 0%</title>
+      </g>
+      <g id="Qwen2-1.5B-Books-UP">
+        <rect x="431.7000" y="241.5962" width="25.0600" height="115.8038" fill="#97d897" />
+        <g clip-path="url(#Qwen2-1.5B-Books-UP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="446.3650" y1="241.5962" x2="446.3650" y2="357.4000" stroke="#000000" />
+          <line x1="431.7000" y1="262.0000" x2="456.7600" y2="262.0000" stroke="#000000" />
+          <line x1="431.7000" y1="283.4750" x2="456.7600" y2="283.4750" stroke="#000000" />
+          <line x1="431.7000" y1="304.9500" x2="456.7600" y2="304.9500" stroke="#000000" />
+          <line x1="431.7000" y1="326.4250" x2="456.7600" y2="326.4250" stroke="#000000" />
+          <line x1="431.7000" y1="347.9000" x2="456.7600" y2="347.9000" stroke="#000000" />
+        </g>
+        <rect x="431.7000" y="241.5962" width="25.0600" height="115.8038" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-1.5B-Books-IP">
+        <rect x="456.7600" y="193.0333" width="25.0600" height="164.3667" fill="#e07b7b" />
+        <g clip-path="url(#Qwen2-1.5B-Books-IP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <circle cx="457.4625" cy="208.4250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="478.8675" cy="208.4250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="468.1650" cy="229.9000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="457.4625" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="478.8675" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="468.1650" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="457.4625" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="478.8675" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="468.1650" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="457.4625" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="478.8675" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="468.1650" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+        </g>
+        <rect x="456.7600" y="193.0333" width="25.0600" height="164.3667" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-1.5B-Books-BAT">
+        <rect x="481.8200" y="159.4129" width="25.0600" height="197.9871" fill="#76b6c4" />
+        <g clip-path="url(#Qwen2-1.5B-Books-BAT-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="287.2653" y1="357.4000" x2="484.6071" y2="159.4129" stroke="#000000" />
+          <line x1="330.0753" y1="357.4000" x2="527.4171" y2="159.4129" stroke="#000000" />
+          <line x1="372.8853" y1="357.4000" x2="570.2271" y2="159.4129" stroke="#000000" />
+          <line x1="415.6953" y1="357.4000" x2="613.0371" y2="159.4129" stroke="#000000" />
+          <line x1="458.5053" y1="357.4000" x2="655.8471" y2="159.4129" stroke="#000000" />
+          <line x1="501.3153" y1="357.4000" x2="698.6571" y2="159.4129" stroke="#000000" />
+        </g>
+        <rect x="481.8200" y="159.4129" width="25.0600" height="197.9871" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+    </g>
+    <line x1="456.7600" y1="357.4000" x2="456.7600" y2="363.7000" stroke="#000000" stroke-width="1.4500" />
+    <text x="456.7600" y="390.0500" font-size="28.5000" text-anchor="middle">Books</text>
+    <g id="Qwen2-1.5B-Industry">
+      <g id="Qwen2-1.5B-Industry-RE">
+        <title>RE 0%</title>
+      </g>
+      <g id="Qwen2-1.5B-Industry-UP">
+        <rect x="570.9300" y="290.1591" width="25.0600" height="67.2409" fill="#97d897" />
+        <g clip-path="url(#Qwen2-1.5B-Industry-UP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="574.7950" y1="290.1591" x2="574.7950" y2="357.4000" stroke="#000000" />
+          <line x1="596.2000" y1="290.1591" x2="596.2000" y2="357.4000" stroke="#000000" />
+          <line x1="570.9300" y1="304.9500" x2="595.9900" y2="304.9500" stroke="#000000" />
+          <line x1="570.9300" y1="326.4250" x2="595.9900" y2="326.4250" stroke="#000000" />
+          <line x1="570.9300" y1="347.9000" x2="595.9900" y2="347.9000" stroke="#000000" />
+        </g>
+        <rect x="570.9300" y="290.1591" width="25.0600" height="67.2409" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-1.5B-Industry-IP">
+        <rect x="595.9900" y="207.9758" width="25.0600" height="149.4242" fill="#e07b7b" />
+        <g clip-path="url(#Qwen2-1.5B-Industry-IP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <circle cx="607.2975" cy="208.4250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="596.5950" cy="229.9000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="618.0000" cy="229.9000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="607.2975" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="596.5950" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="618.0000" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="607.2975" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="596.5950" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="618.0000" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="607.2975" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="596.5950" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="618.0000" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+        </g>
+        <rect x="595.9900" y="207.9758" width="25.0600" height="149.4242" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-1.5B-Industry-BAT">
+        <rect x="621.0500" y="196.7689" width="25.0600" height="160.6311" fill="#76b6c4" />
+        <g clip-path="url(#Qwen2-1.5B-Industry-BAT-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="501.3153" y1="357.4000" x2="661.4228" y2="196.7689" stroke="#000000" />
+          <line x1="544.1253" y1="357.4000" x2="704.2328" y2="196.7689" stroke="#000000" />
+          <line x1="586.9353" y1="357.4000" x2="747.0428" y2="196.7689" stroke="#000000" />
+          <line x1="629.7453" y1="357.4000" x2="789.8528" y2="196.7689" stroke="#000000" />
+        </g>
+        <rect x="621.0500" y="196.7689" width="25.0600" height="160.6311" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+    </g>
+    <line x1="595.9900" y1="357.4000" x2="595.9900" y2="363.7000" stroke="#000000" stroke-width="1.4500" />
+    <text x="595.9900" y="390.0500" font-size="28.5000" text-anchor="middle">Industry</text>
+    <g id="horizontal-guides-1">
+      <line x1="102.2500" y1="282.6879" x2="672.0000" y2="282.6879" stroke="#dddddd" stroke-opacity="0.7700" stroke-width="1.4500" stroke-dasharray="5.58 1.98" />
+      <line x1="102.2500" y1="207.9758" x2="672.0000" y2="207.9758" stroke="#dddddd" stroke-opacity="0.7700" stroke-width="1.4500" stroke-dasharray="5.58 1.98" />
+      <line x1="102.2500" y1="133.2636" x2="672.0000" y2="133.2636" stroke="#dddddd" stroke-opacity="0.7700" stroke-width="1.4500" stroke-dasharray="5.58 1.98" />
+    </g>
+    <rect x="102.2500" y="110.8500" width="569.7500" height="246.5500" fill="none" stroke="#000000" stroke-width="2.1500" />
+    <text x="387.1250" y="426.0500" font-size="32.0500" text-anchor="middle">Dataset</text>
+    <text x="0" y="0" font-size="32.0500" text-anchor="middle" transform="translate(44.1 234.125) rotate(-90)">Cache Hit Rate(%)</text>
+  </g>
+  <g id="panel-2">
+    <text x="993.7250" y="92.7000" font-size="35.7500" text-anchor="middle">Qwen2-7B</text>
+    <g id="grid-2">
+      <line x1="702.6000" y1="357.4000" x2="708.8500" y2="357.4000" stroke="#000000" stroke-width="1.4500" />
+      <line x1="702.6000" y1="282.6879" x2="708.8500" y2="282.6879" stroke="#000000" stroke-width="1.4500" />
+      <line x1="702.6000" y1="207.9758" x2="708.8500" y2="207.9758" stroke="#000000" stroke-width="1.4500" />
+      <line x1="702.6000" y1="133.2636" x2="708.8500" y2="133.2636" stroke="#000000" stroke-width="1.4500" />
+    </g>
+    <g id="Qwen2-7B-Games">
+      <g id="Qwen2-7B-Games-RE">
+        <title>RE 0%</title>
+      </g>
+      <g id="Qwen2-7B-Games-UP">
+        <rect x="759.8400" y="189.2977" width="25.0600" height="168.1023" fill="#97d897" />
+        <g clip-path="url(#Qwen2-7B-Games-UP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="767.4400" y1="189.2977" x2="767.4400" y2="357.4000" stroke="#000000" />
+          <line x1="759.8400" y1="197.5750" x2="784.9000" y2="197.5750" stroke="#000000" />
+          <line x1="759.8400" y1="219.0500" x2="784.9000" y2="219.0500" stroke="#000000" />
+          <line x1="759.8400" y1="240.5250" x2="784.9000" y2="240.5250" stroke="#000000" />
+          <line x1="759.8400" y1="262.0000" x2="784.9000" y2="262.0000" stroke="#000000" />
+          <line x1="759.8400" y1="283.4750" x2="784.9000" y2="283.4750" stroke="#000000" />
+          <line x1="759.8400" y1="304.9500" x2="784.9000" y2="304.9500" stroke="#000000" />
+          <line x1="759.8400" y1="326.4250" x2="784.9000" y2="326.4250" stroke="#000000" />
+          <line x1="759.8400" y1="347.9000" x2="784.9000" y2="347.9000" stroke="#000000" />
+        </g>
+        <rect x="759.8400" y="189.2977" width="25.0600" height="168.1023" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-7B-Games-IP">
+        <rect x="784.9000" y="245.3318" width="25.0600" height="112.0682" fill="#e07b7b" />
+        <g clip-path="url(#Qwen2-7B-Games-IP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <circle cx="799.9425" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="789.2400" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="810.6450" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="799.9425" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="789.2400" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="810.6450" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="799.9425" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="789.2400" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="810.6450" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+        </g>
+        <rect x="784.9000" y="245.3318" width="25.0600" height="112.0682" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-7B-Games-BAT">
+        <rect x="809.9600" y="148.2061" width="25.0600" height="209.1939" fill="#76b6c4" />
+        <g clip-path="url(#Qwen2-7B-Games-BAT-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="629.7453" y1="357.4000" x2="838.2574" y2="148.2061" stroke="#000000" />
+          <line x1="672.5553" y1="357.4000" x2="881.0674" y2="148.2061" stroke="#000000" />
+          <line x1="715.3653" y1="357.4000" x2="923.8774" y2="148.2061" stroke="#000000" />
+          <line x1="758.1753" y1="357.4000" x2="966.6874" y2="148.2061" stroke="#000000" />
+          <line x1="800.9853" y1="357.4000" x2="1009.4974" y2="148.2061" stroke="#000000" />
+        </g>
+        <rect x="809.9600" y="148.2061" width="25.0600" height="209.1939" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+    </g>
+    <line x1="784.9000" y1="357.4000" x2="784.9000" y2="363.7000" stroke="#000000" stroke-width="1.4500" />
+    <text x="784.9000" y="390.0500" font-size="28.5000" text-anchor="middle">Games</text>
+    <g id="Qwen2-7B-Beauty">
+      <g id="Qwen2-7B-Beauty-RE">
+        <title>RE 0%</title>
+      </g>
+      <g id="Qwen2-7B-Beauty-UP">
+        <rect x="899.0700" y="249.0674" width="25.0600" height="108.3326" fill="#97d897" />
+        <g clip-path="url(#Qwen2-7B-Beauty-UP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="917.2750" y1="249.0674" x2="917.2750" y2="357.4000" stroke="#000000" />
+          <line x1="899.0700" y1="262.0000" x2="924.1300" y2="262.0000" stroke="#000000" />
+          <line x1="899.0700" y1="283.4750" x2="924.1300" y2="283.4750" stroke="#000000" />
+          <line x1="899.0700" y1="304.9500" x2="924.1300" y2="304.9500" stroke="#000000" />
+          <line x1="899.0700" y1="326.4250" x2="924.1300" y2="326.4250" stroke="#000000" />
+          <line x1="899.0700" y1="347.9000" x2="924.1300" y2="347.9000" stroke="#000000" />
+        </g>
+        <rect x="899.0700" y="249.0674" width="25.0600" height="108.3326" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-7B-Beauty-IP">
+        <rect x="924.1300" y="170.6197" width="25.0600" height="186.7803" fill="#e07b7b" />
+        <g clip-path="url(#Qwen2-7B-Beauty-IP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <circle cx="928.3725" cy="165.4750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="949.7775" cy="165.4750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="939.0750" cy="186.9500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="928.3725" cy="208.4250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="949.7775" cy="208.4250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="939.0750" cy="229.9000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="928.3725" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="949.7775" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="939.0750" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="928.3725" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="949.7775" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="939.0750" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="928.3725" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="949.7775" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="939.0750" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+        </g>
+        <rect x="924.1300" y="170.6197" width="25.0600" height="186.7803" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-7B-Beauty-BAT">
+        <rect x="949.1900" y="151.9417" width="25.0600" height="205.4583" fill="#76b6c4" />
+        <g clip-path="url(#Qwen2-7B-Beauty-BAT-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="758.1753" y1="357.4000" x2="962.9639" y2="151.9417" stroke="#000000" />
+          <line x1="800.9853" y1="357.4000" x2="1005.7739" y2="151.9417" stroke="#000000" />
+          <line x1="843.7953" y1="357.4000" x2="1048.5839" y2="151.9417" stroke="#000000" />
+          <line x1="886.6053" y1="357.4000" x2="1091.3939" y2="151.9417" stroke="#000000" />
+          <line x1="929.4153" y1="357.4000" x2="1134.2039" y2="151.9417" stroke="#000000" />
+          <line x1="972.2253" y1="357.4000" x2="1177.0139" y2="151.9417" stroke="#000000" />
+        </g>
+        <rect x="949.1900" y="151.9417" width="25.0600" height="205.4583" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+    </g>
+    <line x1="924.1300" y1="357.4000" x2="924.1300" y2="363.7000" stroke="#000000" stroke-width="1.4500" />
+    <text x="924.1300" y="390.0500" font-size="28.5000" text-anchor="middle">Beauty</text>
+    <g id="Qwen2-7B-Books">
+      <g id="Qwen2-7B-Books-RE">
+        <title>RE 0%</title>
+      </g>
+      <g id="Qwen2-7B-Books-UP">
+        <rect x="1038.3000" y="237.8606" width="25.0600" height="119.5394" fill="#97d897" />
+        <g clip-path="url(#Qwen2-7B-Books-UP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="1045.7050" y1="237.8606" x2="1045.7050" y2="357.4000" stroke="#000000" />
+          <line x1="1038.3000" y1="240.5250" x2="1063.3600" y2="240.5250" stroke="#000000" />
+          <line x1="1038.3000" y1="262.0000" x2="1063.3600" y2="262.0000" stroke="#000000" />
+          <line x1="1038.3000" y1="283.4750" x2="1063.3600" y2="283.4750" stroke="#000000" />
+          <line x1="1038.3000" y1="304.9500" x2="1063.3600" y2="304.9500" stroke="#000000" />
+          <line x1="1038.3000" y1="326.4250" x2="1063.3600" y2="326.4250" stroke="#000000" />
+          <line x1="1038.3000" y1="347.9000" x2="1063.3600" y2="347.9000" stroke="#000000" />
+        </g>
+        <rect x="1038.3000" y="237.8606" width="25.0600" height="119.5394" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-7B-Books-IP">
+        <rect x="1063.3600" y="193.0333" width="25.0600" height="164.3667" fill="#e07b7b" />
+        <g clip-path="url(#Qwen2-7B-Books-IP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <circle cx="1078.2075" cy="208.4250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1067.5050" cy="229.9000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1088.9100" cy="229.9000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1078.2075" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1067.5050" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1088.9100" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1078.2075" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1067.5050" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1088.9100" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1078.2075" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1067.5050" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1088.9100" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+        </g>
+        <rect x="1063.3600" y="193.0333" width="25.0600" height="164.3667" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-7B-Books-BAT">
+        <rect x="1088.4200" y="163.1485" width="25.0600" height="194.2515" fill="#76b6c4" />
+        <g clip-path="url(#Qwen2-7B-Books-BAT-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="929.4153" y1="357.4000" x2="1123.0336" y2="163.1485" stroke="#000000" />
+          <line x1="972.2253" y1="357.4000" x2="1165.8436" y2="163.1485" stroke="#000000" />
+          <line x1="1015.0353" y1="357.4000" x2="1208.6536" y2="163.1485" stroke="#000000" />
+          <line x1="1057.8453" y1="357.4000" x2="1251.4636" y2="163.1485" stroke="#000000" />
+          <line x1="1100.6553" y1="357.4000" x2="1294.2736" y2="163.1485" stroke="#000000" />
+        </g>
+        <rect x="1088.4200" y="163.1485" width="25.0600" height="194.2515" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+    </g>
+    <line x1="1063.3600" y1="357.4000" x2="1063.3600" y2="363.7000" stroke="#000000" stroke-width="1.4500" />
+    <text x="1063.3600" y="390.0500" font-size="28.5000" text-anchor="middle">Books</text>
+    <g id="Qwen2-7B-Industry">
+      <g id="Qwen2-7B-Industry-RE">
+        <title>RE 0%</title>
+      </g>
+      <g id="Qwen2-7B-Industry-UP">
+        <rect x="1177.5300" y="290.1591" width="25.0600" height="67.2409" fill="#97d897" />
+        <g clip-path="url(#Qwen2-7B-Industry-UP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="1195.5400" y1="290.1591" x2="1195.5400" y2="357.4000" stroke="#000000" />
+          <line x1="1177.5300" y1="304.9500" x2="1202.5900" y2="304.9500" stroke="#000000" />
+          <line x1="1177.5300" y1="326.4250" x2="1202.5900" y2="326.4250" stroke="#000000" />
+          <line x1="1177.5300" y1="347.9000" x2="1202.5900" y2="347.9000" stroke="#000000" />
+        </g>
+        <rect x="1177.5300" y="290.1591" width="25.0600" height="67.2409" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-7B-Industry-IP">
+        <rect x="1202.5900" y="234.1250" width="25.0600" height="123.2750" fill="#e07b7b" />
+        <g clip-path="url(#Qwen2-7B-Industry-IP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <circle cx="1217.3400" cy="229.9000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1206.6375" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1228.0425" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1217.3400" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1206.6375" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1228.0425" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1217.3400" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1206.6375" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1228.0425" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1217.3400" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+        </g>
+        <rect x="1202.5900" y="234.1250" width="25.0600" height="123.2750" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Qwen2-7B-Industry-BAT">
+        <rect x="1227.6500" y="234.1250" width="25.0600" height="123.2750" fill="#76b6c4" />
+        <g clip-path="url(#Qwen2-7B-Industry-BAT-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="1143.4653" y1="357.4000" x2="1266.3385" y2="234.1250" stroke="#000000" />
+          <line x1="1186.2753" y1="357.4000" x2="1309.1485" y2="234.1250" stroke="#000000" />
+          <line x1="1229.0853" y1="357.4000" x2="1351.9585" y2="234.1250" stroke="#000000" />
+        </g>
+        <rect x="1227.6500" y="234.1250" width="25.0600" height="123.2750" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+    </g>
+    <line x1="1202.5900" y1="357.4000" x2="1202.5900" y2="363.7000" stroke="#000000" stroke-width="1.4500" />
+    <text x="1202.5900" y="390.0500" font-size="28.5000" text-anchor="middle">Industry</text>
+    <g id="horizontal-guides-2">
+      <line x1="708.8500" y1="282.6879" x2="1278.6000" y2="282.6879" stroke="#dddddd" stroke-opacity="0.7700" stroke-width="1.4500" stroke-dasharray="5.58 1.98" />
+      <line x1="708.8500" y1="207.9758" x2="1278.6000" y2="207.9758" stroke="#dddddd" stroke-opacity="0.7700" stroke-width="1.4500" stroke-dasharray="5.58 1.98" />
+      <line x1="708.8500" y1="133.2636" x2="1278.6000" y2="133.2636" stroke="#dddddd" stroke-opacity="0.7700" stroke-width="1.4500" stroke-dasharray="5.58 1.98" />
+    </g>
+    <rect x="708.8500" y="110.8500" width="569.7500" height="246.5500" fill="none" stroke="#000000" stroke-width="2.1500" />
+    <text x="993.7250" y="426.0500" font-size="32.0500" text-anchor="middle">Dataset</text>
+  </g>
+  <g id="panel-3">
+    <text x="1600.3250" y="92.7000" font-size="35.7500" text-anchor="middle">Llama3-1B</text>
+    <g id="grid-3">
+      <line x1="1309.2000" y1="357.4000" x2="1315.4500" y2="357.4000" stroke="#000000" stroke-width="1.4500" />
+      <line x1="1309.2000" y1="282.6879" x2="1315.4500" y2="282.6879" stroke="#000000" stroke-width="1.4500" />
+      <line x1="1309.2000" y1="207.9758" x2="1315.4500" y2="207.9758" stroke="#000000" stroke-width="1.4500" />
+      <line x1="1309.2000" y1="133.2636" x2="1315.4500" y2="133.2636" stroke="#000000" stroke-width="1.4500" />
+    </g>
+    <g id="Llama3-1B-Games">
+      <g id="Llama3-1B-Games-RE">
+        <title>RE 0%</title>
+      </g>
+      <g id="Llama3-1B-Games-UP">
+        <rect x="1366.4400" y="170.6197" width="25.0600" height="186.7803" fill="#97d897" />
+        <g clip-path="url(#Llama3-1B-Games-UP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="1366.7800" y1="170.6197" x2="1366.7800" y2="357.4000" stroke="#000000" />
+          <line x1="1388.1850" y1="170.6197" x2="1388.1850" y2="357.4000" stroke="#000000" />
+          <line x1="1366.4400" y1="176.1000" x2="1391.5000" y2="176.1000" stroke="#000000" />
+          <line x1="1366.4400" y1="197.5750" x2="1391.5000" y2="197.5750" stroke="#000000" />
+          <line x1="1366.4400" y1="219.0500" x2="1391.5000" y2="219.0500" stroke="#000000" />
+          <line x1="1366.4400" y1="240.5250" x2="1391.5000" y2="240.5250" stroke="#000000" />
+          <line x1="1366.4400" y1="262.0000" x2="1391.5000" y2="262.0000" stroke="#000000" />
+          <line x1="1366.4400" y1="283.4750" x2="1391.5000" y2="283.4750" stroke="#000000" />
+          <line x1="1366.4400" y1="304.9500" x2="1391.5000" y2="304.9500" stroke="#000000" />
+          <line x1="1366.4400" y1="326.4250" x2="1391.5000" y2="326.4250" stroke="#000000" />
+          <line x1="1366.4400" y1="347.9000" x2="1391.5000" y2="347.9000" stroke="#000000" />
+        </g>
+        <rect x="1366.4400" y="170.6197" width="25.0600" height="186.7803" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Llama3-1B-Games-IP">
+        <rect x="1391.5000" y="245.3318" width="25.0600" height="112.0682" fill="#e07b7b" />
+        <g clip-path="url(#Llama3-1B-Games-IP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <circle cx="1399.2825" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1420.6875" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1388.5800" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1409.9850" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1399.2825" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1420.6875" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1388.5800" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1409.9850" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1399.2825" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1420.6875" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1388.5800" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1409.9850" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+        </g>
+        <rect x="1391.5000" y="245.3318" width="25.0600" height="112.0682" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Llama3-1B-Games-BAT">
+        <rect x="1416.5600" y="140.7348" width="25.0600" height="216.6652" fill="#76b6c4" />
+        <g clip-path="url(#Llama3-1B-Games-BAT-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="1229.0853" y1="357.4000" x2="1445.0442" y2="140.7348" stroke="#000000" />
+          <line x1="1271.8953" y1="357.4000" x2="1487.8542" y2="140.7348" stroke="#000000" />
+          <line x1="1314.7053" y1="357.4000" x2="1530.6642" y2="140.7348" stroke="#000000" />
+          <line x1="1357.5153" y1="357.4000" x2="1573.4742" y2="140.7348" stroke="#000000" />
+          <line x1="1400.3253" y1="357.4000" x2="1616.2842" y2="140.7348" stroke="#000000" />
+          <line x1="1443.1353" y1="357.4000" x2="1659.0942" y2="140.7348" stroke="#000000" />
+        </g>
+        <rect x="1416.5600" y="140.7348" width="25.0600" height="216.6652" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+    </g>
+    <line x1="1391.5000" y1="357.4000" x2="1391.5000" y2="363.7000" stroke="#000000" stroke-width="1.4500" />
+    <text x="1391.5000" y="390.0500" font-size="28.5000" text-anchor="middle">Games</text>
+    <g id="Llama3-1B-Beauty">
+      <g id="Llama3-1B-Beauty-RE">
+        <title>RE 0%</title>
+      </g>
+      <g id="Llama3-1B-Beauty-UP">
+        <rect x="1505.6700" y="249.0674" width="25.0600" height="108.3326" fill="#97d897" />
+        <g clip-path="url(#Llama3-1B-Beauty-UP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="1516.6150" y1="249.0674" x2="1516.6150" y2="357.4000" stroke="#000000" />
+          <line x1="1505.6700" y1="262.0000" x2="1530.7300" y2="262.0000" stroke="#000000" />
+          <line x1="1505.6700" y1="283.4750" x2="1530.7300" y2="283.4750" stroke="#000000" />
+          <line x1="1505.6700" y1="304.9500" x2="1530.7300" y2="304.9500" stroke="#000000" />
+          <line x1="1505.6700" y1="326.4250" x2="1530.7300" y2="326.4250" stroke="#000000" />
+          <line x1="1505.6700" y1="347.9000" x2="1530.7300" y2="347.9000" stroke="#000000" />
+        </g>
+        <rect x="1505.6700" y="249.0674" width="25.0600" height="108.3326" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Llama3-1B-Beauty-IP">
+        <rect x="1530.7300" y="166.8841" width="25.0600" height="190.5159" fill="#e07b7b" />
+        <g clip-path="url(#Llama3-1B-Beauty-IP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <circle cx="1527.7125" cy="165.4750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1549.1175" cy="165.4750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1538.4150" cy="186.9500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1559.8200" cy="186.9500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1527.7125" cy="208.4250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1549.1175" cy="208.4250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1538.4150" cy="229.9000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1559.8200" cy="229.9000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1527.7125" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1549.1175" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1538.4150" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1559.8200" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1527.7125" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1549.1175" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1538.4150" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1559.8200" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1527.7125" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1549.1175" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1538.4150" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1559.8200" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+        </g>
+        <rect x="1530.7300" y="166.8841" width="25.0600" height="190.5159" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Llama3-1B-Beauty-BAT">
+        <rect x="1555.7900" y="155.6773" width="25.0600" height="201.7227" fill="#76b6c4" />
+        <g clip-path="url(#Llama3-1B-Beauty-BAT-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="1357.5153" y1="357.4000" x2="1558.5805" y2="155.6773" stroke="#000000" />
+          <line x1="1400.3253" y1="357.4000" x2="1601.3905" y2="155.6773" stroke="#000000" />
+          <line x1="1443.1353" y1="357.4000" x2="1644.2005" y2="155.6773" stroke="#000000" />
+          <line x1="1485.9453" y1="357.4000" x2="1687.0105" y2="155.6773" stroke="#000000" />
+          <line x1="1528.7553" y1="357.4000" x2="1729.8205" y2="155.6773" stroke="#000000" />
+          <line x1="1571.5653" y1="357.4000" x2="1772.6305" y2="155.6773" stroke="#000000" />
+        </g>
+        <rect x="1555.7900" y="155.6773" width="25.0600" height="201.7227" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+    </g>
+    <line x1="1530.7300" y1="357.4000" x2="1530.7300" y2="363.7000" stroke="#000000" stroke-width="1.4500" />
+    <text x="1530.7300" y="390.0500" font-size="28.5000" text-anchor="middle">Beauty</text>
+    <g id="Llama3-1B-Books">
+      <g id="Llama3-1B-Books-RE">
+        <title>RE 0%</title>
+      </g>
+      <g id="Llama3-1B-Books-UP">
+        <rect x="1644.9000" y="234.1250" width="25.0600" height="123.2750" fill="#97d897" />
+        <g clip-path="url(#Llama3-1B-Books-UP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="1645.0450" y1="234.1250" x2="1645.0450" y2="357.4000" stroke="#000000" />
+          <line x1="1666.4500" y1="234.1250" x2="1666.4500" y2="357.4000" stroke="#000000" />
+          <line x1="1644.9000" y1="240.5250" x2="1669.9600" y2="240.5250" stroke="#000000" />
+          <line x1="1644.9000" y1="262.0000" x2="1669.9600" y2="262.0000" stroke="#000000" />
+          <line x1="1644.9000" y1="283.4750" x2="1669.9600" y2="283.4750" stroke="#000000" />
+          <line x1="1644.9000" y1="304.9500" x2="1669.9600" y2="304.9500" stroke="#000000" />
+          <line x1="1644.9000" y1="326.4250" x2="1669.9600" y2="326.4250" stroke="#000000" />
+          <line x1="1644.9000" y1="347.9000" x2="1669.9600" y2="347.9000" stroke="#000000" />
+        </g>
+        <rect x="1644.9000" y="234.1250" width="25.0600" height="123.2750" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Llama3-1B-Books-IP">
+        <rect x="1669.9600" y="193.0333" width="25.0600" height="164.3667" fill="#e07b7b" />
+        <g clip-path="url(#Llama3-1B-Books-IP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <circle cx="1677.5475" cy="208.4250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1698.9525" cy="208.4250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1666.8450" cy="229.9000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1688.2500" cy="229.9000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1677.5475" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1698.9525" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1666.8450" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1688.2500" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1677.5475" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1698.9525" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1666.8450" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1688.2500" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1677.5475" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1698.9525" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1666.8450" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1688.2500" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+        </g>
+        <rect x="1669.9600" y="193.0333" width="25.0600" height="164.3667" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Llama3-1B-Books-BAT">
+        <rect x="1695.0200" y="166.8841" width="25.0600" height="190.5159" fill="#76b6c4" />
+        <g clip-path="url(#Llama3-1B-Books-BAT-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="1528.7553" y1="357.4000" x2="1718.6502" y2="166.8841" stroke="#000000" />
+          <line x1="1571.5653" y1="357.4000" x2="1761.4602" y2="166.8841" stroke="#000000" />
+          <line x1="1614.3753" y1="357.4000" x2="1804.2702" y2="166.8841" stroke="#000000" />
+          <line x1="1657.1853" y1="357.4000" x2="1847.0802" y2="166.8841" stroke="#000000" />
+          <line x1="1699.9953" y1="357.4000" x2="1889.8902" y2="166.8841" stroke="#000000" />
+        </g>
+        <rect x="1695.0200" y="166.8841" width="25.0600" height="190.5159" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+    </g>
+    <line x1="1669.9600" y1="357.4000" x2="1669.9600" y2="363.7000" stroke="#000000" stroke-width="1.4500" />
+    <text x="1669.9600" y="390.0500" font-size="28.5000" text-anchor="middle">Books</text>
+    <g id="Llama3-1B-Industry">
+      <g id="Llama3-1B-Industry-RE">
+        <title>RE 0%</title>
+      </g>
+      <g id="Llama3-1B-Industry-UP">
+        <rect x="1784.1300" y="290.1591" width="25.0600" height="67.2409" fill="#97d897" />
+        <g clip-path="url(#Llama3-1B-Industry-UP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="1794.8800" y1="290.1591" x2="1794.8800" y2="357.4000" stroke="#000000" />
+          <line x1="1784.1300" y1="304.9500" x2="1809.1900" y2="304.9500" stroke="#000000" />
+          <line x1="1784.1300" y1="326.4250" x2="1809.1900" y2="326.4250" stroke="#000000" />
+          <line x1="1784.1300" y1="347.9000" x2="1809.1900" y2="347.9000" stroke="#000000" />
+        </g>
+        <rect x="1784.1300" y="290.1591" width="25.0600" height="67.2409" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Llama3-1B-Industry-IP">
+        <rect x="1809.1900" y="215.4470" width="25.0600" height="141.9530" fill="#e07b7b" />
+        <g clip-path="url(#Llama3-1B-Industry-IP-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <circle cx="1816.6800" cy="229.9000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1838.0850" cy="229.9000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1805.9775" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1827.3825" cy="251.3750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1816.6800" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1838.0850" cy="272.8500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1805.9775" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1827.3825" cy="294.3250" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1816.6800" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1838.0850" cy="315.8000" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1805.9775" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1827.3825" cy="337.2750" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1816.6800" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+          <circle cx="1838.0850" cy="358.7500" r="2.1300" stroke-width="1.7500" />
+        </g>
+        <rect x="1809.1900" y="215.4470" width="25.0600" height="141.9530" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+      <g id="Llama3-1B-Industry-BAT">
+        <rect x="1834.2500" y="207.9758" width="25.0600" height="149.4242" fill="#76b6c4" />
+        <g clip-path="url(#Llama3-1B-Industry-BAT-clip)" fill="none" stroke="#000000" stroke-width="1.8000">
+          <line x1="1699.9953" y1="357.4000" x2="1848.9325" y2="207.9758" stroke="#000000" />
+          <line x1="1742.8053" y1="357.4000" x2="1891.7425" y2="207.9758" stroke="#000000" />
+          <line x1="1785.6153" y1="357.4000" x2="1934.5525" y2="207.9758" stroke="#000000" />
+          <line x1="1828.4253" y1="357.4000" x2="1977.3625" y2="207.9758" stroke="#000000" />
+        </g>
+        <rect x="1834.2500" y="207.9758" width="25.0600" height="149.4242" fill="none" stroke="#000000" stroke-width="1.8000" />
+      </g>
+    </g>
+    <line x1="1809.1900" y1="357.4000" x2="1809.1900" y2="363.7000" stroke="#000000" stroke-width="1.4500" />
+    <text x="1809.1900" y="390.0500" font-size="28.5000" text-anchor="middle">Industry</text>
+    <g id="horizontal-guides-3">
+      <line x1="1315.4500" y1="282.6879" x2="1885.2000" y2="282.6879" stroke="#dddddd" stroke-opacity="0.7700" stroke-width="1.4500" stroke-dasharray="5.58 1.98" />
+      <line x1="1315.4500" y1="207.9758" x2="1885.2000" y2="207.9758" stroke="#dddddd" stroke-opacity="0.7700" stroke-width="1.4500" stroke-dasharray="5.58 1.98" />
+      <line x1="1315.4500" y1="133.2636" x2="1885.2000" y2="133.2636" stroke="#dddddd" stroke-opacity="0.7700" stroke-width="1.4500" stroke-dasharray="5.58 1.98" />
+    </g>
+    <rect x="1315.4500" y="110.8500" width="569.7500" height="246.5500" fill="none" stroke="#000000" stroke-width="2.1500" />
+    <text x="1600.3250" y="426.0500" font-size="32.0500" text-anchor="middle">Dataset</text>
+  </g>
+</svg>

@@ -1,0 +1,1117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg stroke-width="1.065" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" width="1786" height="726" viewBox="0 0 1786 726" stroke="#000000">
+  <title>Queue-centric SIMD and vector execution on Morpha Core</title>
+  <rect x="0" y="0" width="1786" height="726" fill="#ffffff" stroke-width="0" />
+  <defs>
+    <clipPath id="figure-crop">
+      <rect x="0" y="20" width="1786" height="686" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#figure-crop)">
+    <g id="instruction-memory" transform="translate(0 0)">
+      <rect x="37.01" y="374.27" width="90.71" height="66.04" fill="#ffffff" stroke-width="1.065" />
+    </g>
+    <g id="register-boundaries" transform="translate(0 0)">
+      <rect x="775.13" y="199.2" width="11.3" height="218.74" fill="#ffffff" stroke-width="1.065" />
+      <polygon points="777.08,417.94 780.78,384.93 784.47,417.94 777.08,417.94" fill="#ffffff" stroke-width="1.065" />
+      <polyline points="780.95,14.02 780.59,739.96" fill="none" stroke-dasharray="4.26 4.26" />
+      <rect x="1055.75" y="190.94" width="11.3" height="218.74" fill="#ffffff" stroke-width="1.065" />
+      <polygon points="1057.7,409.68 1061.4,376.68 1065.1,409.68 1057.7,409.68" fill="#ffffff" stroke-width="1.065" />
+      <polyline points="1059.8,16.24 1064.42,748.84" fill="none" stroke-dasharray="4.26 4.26" />
+      <rect x="1335.57" y="190.69" width="11.3" height="218.74" fill="#ffffff" stroke-width="1.065" />
+      <polygon points="1337.52,409.43 1341.22,376.42 1344.92,409.43 1337.52,409.43" fill="#ffffff" stroke-width="1.065" />
+      <polyline points="1340.68,14.58 1339.51,725.17" fill="none" stroke-dasharray="4.26 4.26" />
+    </g>
+    <g id="control-logic" transform="translate(0 0)">
+      <rect x="180.01" y="272.72" width="106.13" height="44.13" fill="#ffffff" stroke-width="1.065" />
+    </g>
+    <g id="static-addressing" transform="translate(0 0)">
+      <rect x="390.96" y="455.37" width="261.41" height="86.03" fill="#80c680" stroke-width="1.065" />
+      <rect x="445.28" y="486.06" width="121.59" height="39.5" fill="#ffffff" stroke-width="1.065" />
+      <rect x="434.61" y="491.66" width="121.59" height="39.5" fill="#ffffff" stroke-width="1.065" />
+      <rect x="424.52" y="496.45" width="121.59" height="39.5" fill="#ffffff" stroke-width="1.065" />
+      <rect x="584.71" y="486.06" width="34.09" height="47.29" fill="#ffffff" stroke-width="1.065" />
+      <ellipse cx="601.75" cy="494.95" rx="13.62" ry="6.69" fill="#ffffff" stroke-width="1.065" />
+      <rect x="595.57" y="487.04" width="12.36" height="14.83" fill="#ffffff" stroke-width="0" />
+      <ellipse cx="601.75" cy="509.79" rx="13.62" ry="6.69" fill="#ffffff" stroke-width="1.065" />
+      <rect x="595.57" y="501.88" width="12.36" height="14.83" fill="#ffffff" stroke-width="0" />
+      <ellipse cx="601.75" cy="524.62" rx="13.62" ry="6.69" fill="#ffffff" stroke-width="1.065" />
+      <rect x="595.57" y="516.71" width="12.36" height="14.83" fill="#ffffff" stroke-width="0" />
+    </g>
+    <g id="front-end" transform="translate(0 0)">
+      <rect x="301.46" y="199.2" width="11.3" height="218.74" fill="#ffffff" stroke-width="1.065" />
+      <polygon points="303.41,417.94 307.11,384.93 310.81,417.94 303.41,417.94" fill="#ffffff" stroke-width="1.065" />
+      <polyline points="307.63,183.82 307.28,607.3" fill="none" stroke-dasharray="4.26 4.26" />
+      <rect x="151.16" y="199.2" width="11.3" height="218.74" fill="#ffffff" stroke-width="1.065" />
+      <polygon points="153.11,417.94 156.81,384.93 160.51,417.94 153.11,417.94" fill="#ffffff" stroke-width="1.065" />
+      <polyline points="157.44,186.04 156.27,605.27" fill="none" stroke-dasharray="4.26 4.26" />
+      <polygon points="88.09,499.63 120.14,485.66 120.14,471.7 88.09,457.73 88.09,471.7 102.34,478.68 88.09,485.66 88.09,499.63" fill="#ffffff" stroke-width="1.065" />
+      <polyline points="88.09,495.64 63.64,495.69" fill="none" />
+      <polyline points="52.12,462.62 27.83,463.21 28.18,346.6 74.42,346.89" fill="none" />
+      <polygon points="89.07,363.55 89.07,330.32 74.95,336.97 74.95,356.9 89.07,363.55" fill="#ffffff" stroke-width="1.065" />
+      <rect x="79.35" y="335.57" width="7.79" height="22.73" fill="#ffffff" stroke-width="0" />
+      <polyline points="120.14,478.68 138.13,478.33 138.01,352.4 87.97,352.4" fill="none" />
+      <polygon points="214.21,349.4 251.95,349.4 280.25,376.67 280.25,413.04 251.95,440.31 214.21,440.31 185.9,413.04 185.9,376.67 214.21,349.4" fill="#ffffff" stroke-width="1.065" />
+      <polyline points="88.09,462.42 67.3,462.43" fill="none" />
+      <rect x="52.66" y="443.72" width="14.12" height="37.43" fill="#ffffff" stroke-width="1.065" />
+      <rect x="25.89" y="269.55" width="112.24" height="49.89" fill="#ffffff" stroke-width="1.065" />
+      <polyline points="82.01,319.97 82.01,333.06" fill="none" />
+      <polyline points="138.66,294.79 179.48,294.79" fill="none" />
+      <polyline points="233.08,317.38 233.08,348.87" fill="none" />
+      <polyline points="185.37,394.85 127.72,394.85" fill="none" />
+      <polyline points="286.68,294.79 346.45,294.79" fill="none" />
+      <polyline points="390.42,498.39 325.83,498.39 325.83,296.38" fill="none" />
+      <ellipse cx="325.55" cy="294.92" rx="1.7" ry="1.7" fill="#000000" stroke-width="1.065" />
+    </g>
+    <g id="dynamic-addressing" transform="translate(0 0)">
+      <rect x="346.45" y="270.29" width="352.79" height="170.02" fill="#9ee1ff" stroke-width="1.065" />
+      <rect x="355.44" y="347.05" width="172.36" height="32.28" fill="#ffffff" stroke-width="1.065" />
+      <rect x="355.44" y="388.14" width="172.36" height="44.23" fill="#ffffff" stroke-width="1.065" />
+      <rect x="367.14" y="409.34" width="14.79" height="18.92" fill="#ffffff" stroke-width="1.065" />
+      <rect x="381.93" y="409.34" width="14.79" height="18.92" fill="#ffffff" stroke-width="1.065" />
+      <rect x="396.71999999999997" y="409.34" width="14.79" height="18.92" fill="#ffffff" stroke-width="1.065" />
+      <rect x="411.51" y="409.34" width="14.79" height="18.92" fill="#ffffff" stroke-width="1.065" />
+      <rect x="426.29999999999995" y="409.34" width="14.79" height="18.92" fill="#ffffff" stroke-width="1.065" />
+      <rect x="441.09" y="409.34" width="14.79" height="18.92" fill="#ffffff" stroke-width="1.065" />
+      <rect x="455.88" y="409.34" width="14.79" height="18.92" fill="#ffffff" stroke-width="1.065" />
+      <rect x="470.66999999999996" y="409.34" width="14.79" height="18.92" fill="#ffffff" stroke-width="1.065" />
+      <rect x="485.46" y="409.34" width="14.79" height="18.92" fill="#ffffff" stroke-width="1.065" />
+      <rect x="500.25" y="409.34" width="14.79" height="18.92" fill="#ffffff" stroke-width="1.065" />
+      <rect x="531.9" y="341.56" width="162.32" height="92.03" fill="#ffffff" stroke-width="1.065" />
+      <rect x="576.69" y="366.36" width="93.7" height="40.27" fill="#ffffff" stroke-width="1.065" />
+      <rect x="571.9" y="372.09" width="93.7" height="40.27" fill="#ffffff" stroke-width="1.065" />
+      <rect x="566.82" y="377.54" width="93.7" height="40.27" fill="#ffffff" stroke-width="1.065" />
+      <rect x="561.35" y="382.65" width="93.7" height="40.27" fill="#ffffff" stroke-width="1.065" />
+      <rect x="555.72" y="387.58" width="93.7" height="40.27" fill="#ffffff" stroke-width="1.065" />
+      <g id="buddy-allocation-tree" transform="translate(0 0)">
+        <polyline points="602.79,394.46 580.92,400.62" fill="none" />
+        <polyline points="602.79,394.46 624.04,400.62" fill="none" />
+        <polyline points="580.92,400.62 570.53,409.52" fill="none" />
+        <polyline points="580.92,400.62 592.04,409.52" fill="none" />
+        <polyline points="624.04,400.62 613.54,409.52" fill="none" />
+        <polyline points="624.04,400.62 635.05,409.52" fill="none" />
+        <polyline points="570.53,409.52 564.42,419.25" fill="none" />
+        <polyline points="570.53,409.52 576.64,419.25" fill="none" />
+        <polyline points="592.04,409.52 585.92,419.25" fill="none" />
+        <polyline points="592.04,409.52 598.15,419.25" fill="none" />
+        <polyline points="613.54,409.52 607.43,419.25" fill="none" />
+        <polyline points="613.54,409.52 619.65,419.25" fill="none" />
+        <polyline points="635.05,409.52 628.94,419.25" fill="none" />
+        <polyline points="635.05,409.52 641.16,419.25" fill="none" />
+        <ellipse cx="602.79" cy="394.46" rx="3.54" ry="3.24" fill="#ffffff" stroke-width="1.065" />
+        <ellipse cx="580.92" cy="400.62" rx="3.54" ry="3.24" fill="#ffffff" stroke-width="1.065" />
+        <ellipse cx="624.04" cy="400.62" rx="3.54" ry="3.24" fill="#ffffff" stroke-width="1.065" />
+        <ellipse cx="570.53" cy="409.52" rx="3.54" ry="3.24" fill="#ffffff" stroke-width="1.065" />
+        <ellipse cx="592.04" cy="409.52" rx="3.54" ry="3.24" fill="#ffffff" stroke-width="1.065" />
+        <ellipse cx="613.54" cy="409.52" rx="3.54" ry="3.24" fill="#ffffff" stroke-width="1.065" />
+        <ellipse cx="635.05" cy="409.52" rx="3.54" ry="3.24" fill="#ffffff" stroke-width="1.065" />
+        <ellipse cx="564.42" cy="419.25" rx="3.54" ry="3.24" fill="#ffffff" stroke-width="1.065" />
+        <ellipse cx="576.64" cy="419.25" rx="3.54" ry="3.24" fill="#ffffff" stroke-width="1.065" />
+        <ellipse cx="585.92" cy="419.25" rx="3.54" ry="3.24" fill="#ffffff" stroke-width="1.065" />
+        <ellipse cx="598.15" cy="419.25" rx="3.54" ry="3.24" fill="#ffffff" stroke-width="1.065" />
+        <ellipse cx="607.43" cy="419.25" rx="3.54" ry="3.24" fill="#ffffff" stroke-width="1.065" />
+        <ellipse cx="619.65" cy="419.25" rx="3.54" ry="3.24" fill="#ffffff" stroke-width="1.065" />
+        <ellipse cx="628.94" cy="419.25" rx="3.54" ry="3.24" fill="#ffffff" stroke-width="1.065" />
+        <ellipse cx="641.16" cy="419.25" rx="3.54" ry="3.24" fill="#ffffff" stroke-width="1.065" />
+      </g>
+      <rect x="357.63" y="311.21" width="333.09" height="23.24" fill="#ffffff" stroke-width="1.065" />
+    </g>
+    <g id="control-routes" transform="translate(0 0)">
+      <polyline points="87.75,341.93 169.88,341.56 169.88,309.21 180.01,309.06" fill="none" />
+      <polyline points="280.79,394.85 295.8,394.85 295.8,280.4 286.14,280.4" fill="none" />
+      <polyline points="521.66,454.84 521.66,448.9 338.13,448.9 338.13,322.83 357.1,322.83" fill="none" />
+      <polyline points="531.29,410.71 528.33,410.69" fill="none" />
+      <polyline points="441.62,387.61 441.62,379.86" fill="none" />
+      <polyline points="694.75,387.57 708.26,387.57 708.26,229.15 1642.58,229.15" fill="none" />
+      <rect x="950" y="172.66" width="471.1" height="38.21" fill="#ffffff" stroke-width="1.065" />
+      <polyline points="1421.63,190.64 1450.34,190.51" fill="none" />
+      <ellipse cx="1451.83" cy="190.5" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+    </g>
+    <g id="input-multiplexers" transform="translate(0 0)">
+      <polygon points="751.46,356.95 751.46,420.57 765.58,407.84 765.58,369.68 751.46,356.95" fill="#ffffff" stroke-width="1.065" />
+      <polyline points="766.11,388.48 775.13,388.16" fill="none" />
+      <polyline points="758.57,316.38 758.54,362.61" fill="none" />
+      <polygon points="1031.24,362.27 1031.24,420.57 1045.36,408.91 1045.36,373.93 1031.24,362.27" fill="#ffffff" stroke-width="1.065" />
+      <polyline points="1045.89,391.71 1055.75,392.1" fill="none" />
+      <polyline points="1039.53,316.38 1038.69,367.73" fill="none" />
+    </g>
+    <g id="operand-buses" transform="translate(0 0)">
+      <polyline points="1088.73,469.66 1665.7,469.83" fill="none" />
+      <polyline points="1088.73,476.09 1681.63,476.66" fill="none" />
+      <polyline points="1088.73,482.53 1698.14,483.21" fill="none" />
+      <polyline points="1088.73,488.97 1714.65,489.77" fill="none" />
+      <polyline points="1088.73,469.66 727.23,469.66 727.23,365.21 751.46,365.21" fill="none" />
+      <polyline points="1088.73,476.09 731.91,476.09 731.91,377.85 751.46,377.85" fill="none" />
+      <polyline points="1088.73,482.53 737.3,482.53 737.3,388.69 751.46,388.69" fill="none" />
+      <polyline points="1088.73,488.97 746.77,488.97 746.77,412.16 751.46,412.16" fill="none" />
+      <polyline points="1030.37,370.63 1001.48,370.63 1001.48,468.61" fill="none" />
+      <ellipse cx="1001.41" cy="470.1" rx="1.66" ry="1.66" fill="#000000" stroke-width="1.065" />
+      <polyline points="1030.53,382.67 1006.15,382.67 1006.15,454.06 1006.23,474.89" fill="none" />
+      <ellipse cx="1006.24" cy="476.38" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <polyline points="1011.45,481.61 1011.54,443.82 1011.54,392.9 1031.02,392.9" fill="none" />
+      <ellipse cx="1011.45" cy="483.1" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <polyline points="1017.22,487.67 1017.29,461.89 1017.29,401.93 1031.24,401.93" fill="none" />
+      <ellipse cx="1017.22" cy="489.16" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <polyline points="874.4,462.86 874.72,487.48" fill="none" />
+      <ellipse cx="874.74" cy="488.97" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+    </g>
+    <g id="allocation-route" transform="translate(0 0)">
+      <polyline points="441.53,346.51 441.51,341.56 523.92,341.56 524.01,334.98" fill="none" />
+    </g>
+    <g id="remaining-input-ports" transform="translate(0 0)">
+      <polygon points="1309.17,361.91 1309.17,418.71 1323.28,407.35 1323.28,373.27 1309.17,361.91" fill="#ffffff" stroke-width="1.065" />
+      <polyline points="1323.81,390.24 1335.57,390.13" fill="none" />
+      <polyline points="1316.38,316.38 1316.27,366.95" fill="none" />
+      <polyline points="1306.81,366.38 1279.4,366.38 1279.4,466.75" fill="none" />
+      <ellipse cx="1279.33" cy="468.24" rx="1.66" ry="1.66" fill="#000000" stroke-width="1.065" />
+      <polyline points="1307.24,378.22 1284.07,378.22 1284.07,452.21 1284.15,473.03" fill="none" />
+      <ellipse cx="1284.16" cy="474.52" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <polyline points="1289.37,479.75 1289.46,441.96 1289.46,388.54 1308.5,388.54" fill="none" />
+      <ellipse cx="1289.37" cy="481.24" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <polyline points="1295.14,485.81 1295.21,460.03 1295.21,399.64 1308.47,399.64" fill="none" />
+      <ellipse cx="1295.14" cy="487.3" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <rect x="1540.34" y="190.69" width="11.3" height="218.74" fill="#ffffff" stroke-width="1.065" />
+      <polygon points="1542.29,409.43 1545.99,376.42 1549.69,409.43 1542.29,409.43" fill="#ffffff" stroke-width="1.065" />
+      <polyline points="1546.16,13.47 1546.51,726.65" fill="none" stroke-dasharray="4.26 4.26" />
+      <polygon points="1513.94,364.4 1513.94,418.71 1528.05,407.85 1528.05,375.26 1513.94,364.4" fill="#ffffff" stroke-width="1.065" />
+      <polyline points="1528.59,391 1540.34,390.13" fill="none" />
+      <polyline points="1521.13,316.38 1521.04,369.19" fill="none" />
+      <polyline points="1512.01,372.02 1484.17,372.02 1484.17,466.75" fill="none" />
+      <ellipse cx="1484.1" cy="468.24" rx="1.66" ry="1.66" fill="#000000" stroke-width="1.065" />
+      <polyline points="1512.01,381.04 1488.85,381.04 1488.85,452.21 1488.93,473.03" fill="none" />
+      <ellipse cx="1488.93" cy="474.52" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <polyline points="1494.15,479.75 1494.23,441.96 1494.23,391.18 1513.24,391.18" fill="none" />
+      <ellipse cx="1494.14" cy="481.24" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <polyline points="1499.92,485.81 1499.98,460.03 1499.98,400.77 1513.55,400.77" fill="none" />
+      <ellipse cx="1499.91" cy="487.3" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+    </g>
+    <g id="execution-stage-1" transform="translate(0 0)">
+      <g id="scratchpad-0" transform="translate(0 0)">
+        <polyline points="947.09,410.52 979.82,410.52 979.82,521.3" fill="none" />
+        <polyline points="936.95,420.15 940.68,420.15 974.93,420.16 974.93,513.22 946.81,513.22 946.81,520.73" fill="none" />
+        <polyline points="882.24,363.32 882.24,384.4" fill="none" />
+        <rect x="834.15" y="373.63" width="112.41" height="73.78" fill="#ffffff" stroke-width="1.065" />
+        <rect x="829.24" y="378.4" width="112.41" height="73.78" fill="#ffffff" stroke-width="1.065" />
+        <rect x="824.01" y="383.26" width="112.41" height="73.78" fill="#ffffff" stroke-width="1.065" />
+        <rect x="817.92" y="388.54" width="112.01" height="73.78" fill="#ffffff" stroke-width="1.065" />
+        <polygon points="919.73,349.19 844.75,349.19 859.74,362.79 904.73,362.79 919.73,349.19" fill="#ffffff" stroke-width="1.065" />
+      </g>
+      <g id="queue-manager-0" transform="translate(0 0)">
+        <rect x="820.53" y="240.81" width="133.32" height="80.73" fill="#9ee1ff" stroke-width="1.065" />
+        <rect x="826.06" y="270.29" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="839.1899999999999" y="270.29" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="852.3199999999999" y="270.29" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="865.4499999999999" y="270.29" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="878.5799999999999" y="270.29" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="826.06" y="285.09000000000003" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="839.1899999999999" y="285.09000000000003" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="852.3199999999999" y="285.09000000000003" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="865.4499999999999" y="285.09000000000003" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="878.5799999999999" y="285.09000000000003" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="826.06" y="299.89000000000004" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="839.1899999999999" y="299.89000000000004" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="852.3199999999999" y="299.89000000000004" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="865.4499999999999" y="299.89000000000004" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="878.5799999999999" y="299.89000000000004" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="909.23" y="270.29" width="39.72" height="38.27" fill="#ffffff" stroke-width="0.77" />
+        <rect x="906.45" y="272.97" width="39.72" height="38.27" fill="#ffffff" stroke-width="0.77" />
+        <rect x="903.89" y="275.71" width="39.72" height="38.27" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L917.48,279.92 C921.59,278.32 926.19,278.36 930.27,280.03 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L929.29,280.67 C933.05,282.14 936.07,285.05 937.69,288.74 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L939.24,288.82 C940.89,292.78 940.85,297.21 939.12,301.14 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L937.58,301.19 C935.9,304.86 932.82,307.71 929.04,309.12 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L930,309.78 C925.89,311.38 921.29,311.34 917.21,309.67 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L916.63,310.36 C912.51,308.48 909.31,305.03 907.74,300.79 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L908.25,300.88 C906.59,296.92 906.63,292.49 908.36,288.56 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L909.91,288.5 C911.59,284.83 914.66,281.98 918.45,280.58 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <ellipse cx="923.74" cy="294.85" rx="10.17" ry="9.8" fill="#ffffff" stroke-width="0.77" />
+      </g>
+      <g id="operand-selection-and-alu-0" transform="translate(0 0)">
+        <polyline points="847.33,357.74 854.09,357.74" fill="none" />
+        <polyline points="882.51,348.86 882.51,321.55" fill="none" />
+        <polyline points="882.57,348.92 882.57,321.61" fill="none" />
+        <polyline points="909.29,348.85 909.29,344.79 972.91,344.79 972.91,387.17" fill="none" />
+        <polygon points="956.23,521.3 927.18,521.3 932.99,529.62 950.42,529.62 956.23,521.3" fill="#ffffff" stroke-width="1.065" />
+        <polygon points="991.12,521.4 962.07,521.4 967.88,529.72 985.31,529.72 991.12,521.4" fill="#ffffff" stroke-width="1.065" />
+        <polyline points="941.7,530.16 941.7,537.34" fill="none" />
+        <polyline points="976.59,530.25 976.59,537.34" fill="none" />
+        <polygon points="934.47,537.86 952,548.95 969.52,548.95 987.05,537.86 969.52,537.86 960.76,542.79 952,537.86 934.47,537.86" fill="#ffffff" stroke-width="1.15" />
+        <polyline points="875.71,498.46 863.66,498.46" fill="none" />
+        <polyline points="874.73,507.98 851.93,508.09" fill="none" />
+        <polygon points="866.56,495.78 791.58,495.78 806.57,509.42 851.56,509.42 866.56,495.78" fill="#ffffff" stroke-width="1.065" />
+        <polyline points="853.89,495.78 853.89,490.97" fill="none" />
+        <ellipse cx="853.89" cy="489.48" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="837.38,495.78 837.38,484.31" fill="none" />
+        <ellipse cx="837.38" cy="482.82" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="820.87,478.15 820.87,495.78" fill="none" />
+        <ellipse cx="820.87" cy="476.66" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="804.94,471.23 804.94,495.78" fill="none" />
+        <ellipse cx="804.94" cy="469.74" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polygon points="971.64,495.78 896.66,495.78 911.66,509.42 956.65,509.42 971.64,495.78" fill="#ffffff" stroke-width="1.065" />
+        <polyline points="958.97,495.78 958.97,490.97" fill="none" />
+        <ellipse cx="958.97" cy="489.48" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="942.46,495.78 942.46,484.31" fill="none" />
+        <ellipse cx="942.46" cy="482.82" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="925.95,478.15 925.95,495.78" fill="none" />
+        <ellipse cx="925.95" cy="476.66" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="910.02,471.23 910.02,495.78" fill="none" />
+        <ellipse cx="910.02" cy="469.74" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="934.28,509.95 934.47,520.5" fill="none" />
+        <polyline points="968.71,520.73 968.71,516.95 935.33,516.95" fill="none" />
+        <ellipse cx="933.94" cy="517.49" rx="1.7" ry="1.7" fill="#000000" stroke-width="1.065" />
+      </g>
+    </g>
+    <g id="local-labels-0" transform="translate(0 0)">
+      <g transform="translate(842.83 409.1) rotate(0)">
+        <text x="0.000 12.486 22.404 28.056 37.827 47.745 52.289" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">On-Chip</text>
+      </g>
+      <g transform="translate(831.77 431.83) rotate(0)">
+        <text x="0.000 8.736 16.457 22.810 31.935 38.159 45.879 55.798 65.716 74.840" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Scratchpad</text>
+      </g>
+      <g transform="translate(837.7 454.56) rotate(0)">
+        <text x="0.000 8.736 18.655 28.573 34.225 44.587 53.711 63.629" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Sub-Bank</text>
+      </g>
+      <g transform="translate(825.21 263.19) rotate(0)">
+        <text x="0.000 12.670 22.589 31.879 41.798 51.088 55.262 71.405 80.529 90.448 99.572 108.142 117.432" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Queue Manager</text>
+      </g>
+      <g transform="translate(856.81 280.71) rotate(0)">
+        <text x="0.000" y="0" font-family="DejaVu Sans" font-size="7.1994" font-weight="400" fill="#000000" stroke="none">T</text>
+      </g>
+      <g transform="translate(843.1 280.71) rotate(0)">
+        <text x="0.000" y="0" font-family="DejaVu Sans" font-size="7.1994" font-weight="400" fill="#000000" stroke="none">H</text>
+      </g>
+      <g transform="translate(868.37 280.71) rotate(0)">
+        <text x="0.000" y="0" font-family="DejaVu Sans" font-size="7.1994" font-weight="400" fill="#000000" stroke="none">M</text>
+      </g>
+      <g transform="translate(883.19 280.71) rotate(0)">
+        <text x="0.000" y="0" font-family="DejaVu Sans" font-size="7.1994" font-weight="400" fill="#000000" stroke="none">S</text>
+      </g>
+      <g transform="translate(828.93 280.71) rotate(0)">
+        <text x="0.000 2.147" y="0" font-family="DejaVu Sans" font-size="7.1994" font-weight="400" fill="#000000" stroke="none">ID</text>
+      </g>
+      <g transform="translate(799.61 361.03) rotate(0)">
+        <text x="0.000 7.400 14.109 20.819 25.189 31.554 36.551 42.915" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">Addr_sel</text>
+      </g>
+      <g transform="translate(877.48 502.72) rotate(0)">
+        <text x="0.000 4.997 11.361" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">sel</text>
+      </g>
+      <g transform="translate(876.5 511.66) rotate(0)">
+        <text x="0.000 6.364" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">en</text>
+      </g>
+      <g transform="translate(827.78 585.28) rotate(0)">
+        <text x="0.000 12.478 23.627 36.488 47.177 60.908 69.525 75.815 89.572 103.303 109.082 121.176 129.793 142.425 154.289 167.151 172.930" y="0" font-family="Lato" font-size="23.013" font-weight="700" fill="#011892" stroke="none">Execution Stage 1</text>
+      </g>
+    </g>
+    <g id="execution-stage-2" transform="translate(279.495 0)">
+      <g id="scratchpad-1" transform="translate(0 0)">
+        <polyline points="947.09,410.52 981.40,410.52 981.40,520.73" fill="none" />
+        <polyline points="945.31,419.09 974.54,419.09 974.54,512.64 948.39,512.64 948.39,520.15" fill="none" />
+        <polyline points="882.24,363.32 882.24,384.4" fill="none" />
+        <rect x="834.15" y="373.63" width="112.41" height="73.78" fill="#ffffff" stroke-width="1.065" />
+        <rect x="829.24" y="378.4" width="112.41" height="73.78" fill="#ffffff" stroke-width="1.065" />
+        <rect x="824.01" y="383.26" width="112.41" height="73.78" fill="#ffffff" stroke-width="1.065" />
+        <rect x="817.92" y="388.54" width="112.01" height="73.78" fill="#ffffff" stroke-width="1.065" />
+        <polygon points="919.73,349.19 844.75,349.19 859.74,362.79 904.73,362.79 919.73,349.19" fill="#ffffff" stroke-width="1.065" />
+      </g>
+      <g id="queue-manager-1" transform="translate(0 0)">
+        <rect x="820.53" y="240.81" width="133.32" height="80.73" fill="#9ee1ff" stroke-width="1.065" />
+        <rect x="826.06" y="270.29" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="839.1899999999999" y="270.29" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="852.3199999999999" y="270.29" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="865.4499999999999" y="270.29" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="878.5799999999999" y="270.29" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="826.06" y="285.09000000000003" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="839.1899999999999" y="285.09000000000003" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="852.3199999999999" y="285.09000000000003" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="865.4499999999999" y="285.09000000000003" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="878.5799999999999" y="285.09000000000003" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="826.06" y="299.89000000000004" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="839.1899999999999" y="299.89000000000004" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="852.3199999999999" y="299.89000000000004" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="865.4499999999999" y="299.89000000000004" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="878.5799999999999" y="299.89000000000004" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="909.23" y="270.29" width="39.72" height="38.27" fill="#ffffff" stroke-width="0.77" />
+        <rect x="906.45" y="272.97" width="39.72" height="38.27" fill="#ffffff" stroke-width="0.77" />
+        <rect x="903.89" y="275.71" width="39.72" height="38.27" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L917.48,279.92 C921.59,278.32 926.19,278.36 930.27,280.03 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L929.29,280.67 C933.05,282.14 936.07,285.05 937.69,288.74 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L939.24,288.82 C940.89,292.78 940.85,297.21 939.12,301.14 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L937.58,301.19 C935.9,304.86 932.82,307.71 929.04,309.12 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L930,309.78 C925.89,311.38 921.29,311.34 917.21,309.67 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L916.63,310.36 C912.51,308.48 909.31,305.03 907.74,300.79 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L908.25,300.88 C906.59,296.92 906.63,292.49 908.36,288.56 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L909.91,288.5 C911.59,284.83 914.66,281.98 918.45,280.58 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <ellipse cx="923.74" cy="294.85" rx="10.17" ry="9.8" fill="#ffffff" stroke-width="0.77" />
+      </g>
+      <g id="operand-selection-and-alu-1" transform="translate(0 0)">
+        <polyline points="847.33,357.74 854.09,357.74" fill="none" />
+        <polyline points="882.51,348.86 882.51,321.55" fill="none" />
+        <polyline points="882.57,348.92 882.57,321.61" fill="none" />
+        <polyline points="909.29,348.85 909.29,344.79 972.91,344.79 972.91,387.17" fill="none" />
+        <polygon points="956.23,521.3 927.18,521.3 932.99,529.62 950.42,529.62 956.23,521.3" fill="#ffffff" stroke-width="1.065" />
+        <polygon points="991.12,521.4 962.07,521.4 967.88,529.72 985.31,529.72 991.12,521.4" fill="#ffffff" stroke-width="1.065" />
+        <polyline points="941.7,530.16 941.7,537.34" fill="none" />
+        <polyline points="976.59,530.25 976.59,537.34" fill="none" />
+        <polygon points="934.47,537.86 952,548.95 969.52,548.95 987.05,537.86 969.52,537.86 960.76,542.79 952,537.86 934.47,537.86" fill="#ffffff" stroke-width="1.15" />
+        <polyline points="875.71,498.46 863.66,498.46" fill="none" />
+        <polyline points="874.73,507.98 851.93,508.09" fill="none" />
+        <polygon points="866.56,495.78 791.58,495.78 806.57,509.42 851.56,509.42 866.56,495.78" fill="#ffffff" stroke-width="1.065" />
+        <polyline points="853.89,495.78 853.89,490.97" fill="none" />
+        <ellipse cx="853.89" cy="489.48" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="837.38,495.78 837.38,484.31" fill="none" />
+        <ellipse cx="837.38" cy="482.82" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="820.87,478.15 820.87,495.78" fill="none" />
+        <ellipse cx="820.87" cy="476.66" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="804.94,471.23 804.94,495.78" fill="none" />
+        <ellipse cx="804.94" cy="469.74" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polygon points="971.64,495.78 896.66,495.78 911.66,509.42 956.65,509.42 971.64,495.78" fill="#ffffff" stroke-width="1.065" />
+        <polyline points="958.97,495.78 958.97,490.97" fill="none" />
+        <ellipse cx="958.97" cy="489.48" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="942.46,495.78 942.46,484.31" fill="none" />
+        <ellipse cx="942.46" cy="482.82" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="925.95,478.15 925.95,495.78" fill="none" />
+        <ellipse cx="925.95" cy="476.66" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="910.02,471.23 910.02,495.78" fill="none" />
+        <ellipse cx="910.02" cy="469.74" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="934.28,509.95 934.47,520.5" fill="none" />
+        <polyline points="968.71,520.73 968.71,516.95 935.33,516.95" fill="none" />
+        <ellipse cx="933.94" cy="517.49" rx="1.7" ry="1.7" fill="#000000" stroke-width="1.065" />
+      </g>
+    </g>
+    <g id="local-labels-1" transform="translate(279.495 0)">
+      <g transform="translate(842.83 409.1) rotate(0)">
+        <text x="0.000 12.486 22.404 28.056 37.827 47.745 52.289" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">On-Chip</text>
+      </g>
+      <g transform="translate(831.77 431.83) rotate(0)">
+        <text x="0.000 8.736 16.457 22.810 31.935 38.159 45.879 55.798 65.716 74.840" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Scratchpad</text>
+      </g>
+      <g transform="translate(837.7 454.56) rotate(0)">
+        <text x="0.000 8.736 18.655 28.573 34.225 44.587 53.711 63.629" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Sub-Bank</text>
+      </g>
+      <g transform="translate(825.21 263.19) rotate(0)">
+        <text x="0.000 12.670 22.589 31.879 41.798 51.088 55.262 71.405 80.529 90.448 99.572 108.142 117.432" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Queue Manager</text>
+      </g>
+      <g transform="translate(856.81 280.71) rotate(0)">
+        <text x="0.000" y="0" font-family="DejaVu Sans" font-size="7.1994" font-weight="400" fill="#000000" stroke="none">T</text>
+      </g>
+      <g transform="translate(843.1 280.71) rotate(0)">
+        <text x="0.000" y="0" font-family="DejaVu Sans" font-size="7.1994" font-weight="400" fill="#000000" stroke="none">H</text>
+      </g>
+      <g transform="translate(868.37 280.71) rotate(0)">
+        <text x="0.000" y="0" font-family="DejaVu Sans" font-size="7.1994" font-weight="400" fill="#000000" stroke="none">M</text>
+      </g>
+      <g transform="translate(883.19 280.71) rotate(0)">
+        <text x="0.000" y="0" font-family="DejaVu Sans" font-size="7.1994" font-weight="400" fill="#000000" stroke="none">S</text>
+      </g>
+      <g transform="translate(828.93 280.71) rotate(0)">
+        <text x="0.000 2.147" y="0" font-family="DejaVu Sans" font-size="7.1994" font-weight="400" fill="#000000" stroke="none">ID</text>
+      </g>
+      <g transform="translate(799.61 361.03) rotate(0)">
+        <text x="0.000 7.400 14.109 20.819 25.189 31.554 36.551 42.915" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">Addr_sel</text>
+      </g>
+      <g transform="translate(877.48 502.72) rotate(0)">
+        <text x="0.000 4.997 11.361" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">sel</text>
+      </g>
+      <g transform="translate(876.5 511.66) rotate(0)">
+        <text x="0.000 6.364" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">en</text>
+      </g>
+      <g transform="translate(829.485 585.28) rotate(0)">
+        <text x="0.000 12.478 23.627 36.488 47.177 60.908 69.525 75.815 89.572 103.303 109.082 121.176 129.793 142.425 154.289 167.151 172.930" y="0" font-family="Lato" font-size="23.013" font-weight="700" fill="#011892" stroke="none">Execution Stage 2</text>
+      </g>
+    </g>
+    <g id="execution-stage-N" transform="translate(755.681 0)">
+      <g id="scratchpad-2" transform="translate(0 0)">
+        <polyline points="947.09,410.52 979.82,410.52 979.82,521.3" fill="none" />
+        <polyline points="936.95,420.15 940.68,420.15 974.93,420.16 974.93,513.22 946.81,513.22 946.81,520.73" fill="none" />
+        <polyline points="882.24,363.32 882.24,384.4" fill="none" />
+        <rect x="834.15" y="373.63" width="112.41" height="73.78" fill="#ffffff" stroke-width="1.065" />
+        <rect x="829.24" y="378.4" width="112.41" height="73.78" fill="#ffffff" stroke-width="1.065" />
+        <rect x="824.01" y="383.26" width="112.41" height="73.78" fill="#ffffff" stroke-width="1.065" />
+        <rect x="817.92" y="388.54" width="112.01" height="73.78" fill="#ffffff" stroke-width="1.065" />
+        <polygon points="919.73,349.19 844.75,349.19 859.74,362.79 904.73,362.79 919.73,349.19" fill="#ffffff" stroke-width="1.065" />
+      </g>
+      <g id="queue-manager-2" transform="translate(0 0)">
+        <rect x="820.53" y="240.81" width="133.32" height="80.73" fill="#9ee1ff" stroke-width="1.065" />
+        <rect x="826.06" y="270.29" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="839.1899999999999" y="270.29" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="852.3199999999999" y="270.29" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="865.4499999999999" y="270.29" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="878.5799999999999" y="270.29" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="826.06" y="285.09000000000003" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="839.1899999999999" y="285.09000000000003" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="852.3199999999999" y="285.09000000000003" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="865.4499999999999" y="285.09000000000003" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="878.5799999999999" y="285.09000000000003" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="826.06" y="299.89000000000004" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="839.1899999999999" y="299.89000000000004" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="852.3199999999999" y="299.89000000000004" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="865.4499999999999" y="299.89000000000004" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="878.5799999999999" y="299.89000000000004" width="13.13" height="14.8" fill="#ffffff" stroke-width="1.065" />
+        <rect x="909.23" y="270.29" width="39.72" height="38.27" fill="#ffffff" stroke-width="0.77" />
+        <rect x="906.45" y="272.97" width="39.72" height="38.27" fill="#ffffff" stroke-width="0.77" />
+        <rect x="903.89" y="275.71" width="39.72" height="38.27" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L917.48,279.92 C921.59,278.32 926.19,278.36 930.27,280.03 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L929.29,280.67 C933.05,282.14 936.07,285.05 937.69,288.74 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L939.24,288.82 C940.89,292.78 940.85,297.21 939.12,301.14 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L937.58,301.19 C935.9,304.86 932.82,307.71 929.04,309.12 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L930,309.78 C925.89,311.38 921.29,311.34 917.21,309.67 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L916.63,310.36 C912.51,308.48 909.31,305.03 907.74,300.79 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L908.25,300.88 C906.59,296.92 906.63,292.49 908.36,288.56 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <path d="M923.74,294.85 L909.91,288.5 C911.59,284.83 914.66,281.98 918.45,280.58 L923.74,294.85 Z" fill="#ffffff" stroke-width="0.77" />
+        <ellipse cx="923.74" cy="294.85" rx="10.17" ry="9.8" fill="#ffffff" stroke-width="0.77" />
+      </g>
+      <g id="operand-selection-and-alu-2" transform="translate(0 0)">
+        <polyline points="847.33,357.74 854.09,357.74" fill="none" />
+        <polyline points="882.51,348.86 882.51,321.55" fill="none" />
+        <polyline points="882.57,348.92 882.57,321.61" fill="none" />
+        <polyline points="909.29,348.85 909.29,344.79 972.91,344.79 972.91,387.17" fill="none" />
+        <polygon points="956.23,521.3 927.18,521.3 932.99,529.62 950.42,529.62 956.23,521.3" fill="#ffffff" stroke-width="1.065" />
+        <polygon points="991.12,521.4 962.07,521.4 967.88,529.72 985.31,529.72 991.12,521.4" fill="#ffffff" stroke-width="1.065" />
+        <polyline points="941.7,530.16 941.7,537.34" fill="none" />
+        <polyline points="976.59,530.25 976.59,537.34" fill="none" />
+        <polygon points="934.47,537.86 952,548.95 969.52,548.95 987.05,537.86 969.52,537.86 960.76,542.79 952,537.86 934.47,537.86" fill="#ffffff" stroke-width="1.15" />
+        <polyline points="875.71,498.46 863.66,498.46" fill="none" />
+        <polyline points="874.73,507.98 851.93,508.09" fill="none" />
+        <polygon points="866.56,495.78 791.58,495.78 806.57,509.42 851.56,509.42 866.56,495.78" fill="#ffffff" stroke-width="1.065" />
+        <polyline points="853.89,495.78 853.89,490.97" fill="none" />
+        <ellipse cx="853.89" cy="489.48" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="837.38,495.78 837.38,484.31" fill="none" />
+        <ellipse cx="837.38" cy="482.82" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="820.87,478.15 820.87,495.78" fill="none" />
+        <ellipse cx="820.87" cy="476.66" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="804.94,471.23 804.94,495.78" fill="none" />
+        <ellipse cx="804.94" cy="469.74" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polygon points="971.64,495.78 896.66,495.78 911.66,509.42 956.65,509.42 971.64,495.78" fill="#ffffff" stroke-width="1.065" />
+        <polyline points="958.97,495.78 958.97,490.97" fill="none" />
+        <ellipse cx="958.97" cy="489.48" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="942.46,495.78 942.46,484.31" fill="none" />
+        <ellipse cx="942.46" cy="482.82" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="925.95,478.15 925.95,495.78" fill="none" />
+        <ellipse cx="925.95" cy="476.66" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="910.02,471.23 910.02,495.78" fill="none" />
+        <ellipse cx="910.02" cy="469.74" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+        <polyline points="934.28,509.95 934.47,520.5" fill="none" />
+        <polyline points="968.71,520.73 968.71,516.95 935.33,516.95" fill="none" />
+        <ellipse cx="933.94" cy="517.49" rx="1.7" ry="1.7" fill="#000000" stroke-width="1.065" />
+      </g>
+    </g>
+    <g id="local-labels-2" transform="translate(755.681 0)">
+      <g transform="translate(842.83 409.1) rotate(0)">
+        <text x="0.000 12.486 22.404 28.056 37.827 47.745 52.289" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">On-Chip</text>
+      </g>
+      <g transform="translate(831.77 431.83) rotate(0)">
+        <text x="0.000 8.736 16.457 22.810 31.935 38.159 45.879 55.798 65.716 74.840" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Scratchpad</text>
+      </g>
+      <g transform="translate(837.7 454.56) rotate(0)">
+        <text x="0.000 8.736 18.655 28.573 34.225 44.587 53.711 63.629" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Sub-Bank</text>
+      </g>
+      <g transform="translate(825.21 263.19) rotate(0)">
+        <text x="0.000 12.670 22.589 31.879 41.798 51.088 55.262 71.405 80.529 90.448 99.572 108.142 117.432" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Queue Manager</text>
+      </g>
+      <g transform="translate(856.81 280.71) rotate(0)">
+        <text x="0.000" y="0" font-family="DejaVu Sans" font-size="7.1994" font-weight="400" fill="#000000" stroke="none">T</text>
+      </g>
+      <g transform="translate(843.1 280.71) rotate(0)">
+        <text x="0.000" y="0" font-family="DejaVu Sans" font-size="7.1994" font-weight="400" fill="#000000" stroke="none">H</text>
+      </g>
+      <g transform="translate(868.37 280.71) rotate(0)">
+        <text x="0.000" y="0" font-family="DejaVu Sans" font-size="7.1994" font-weight="400" fill="#000000" stroke="none">M</text>
+      </g>
+      <g transform="translate(883.19 280.71) rotate(0)">
+        <text x="0.000" y="0" font-family="DejaVu Sans" font-size="7.1994" font-weight="400" fill="#000000" stroke="none">S</text>
+      </g>
+      <g transform="translate(828.93 280.71) rotate(0)">
+        <text x="0.000 2.147" y="0" font-family="DejaVu Sans" font-size="7.1994" font-weight="400" fill="#000000" stroke="none">ID</text>
+      </g>
+      <g transform="translate(799.61 361.03) rotate(0)">
+        <text x="0.000 7.400 14.109 20.819 25.189 31.554 36.551 42.915" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">Addr_sel</text>
+      </g>
+      <g transform="translate(877.48 502.72) rotate(0)">
+        <text x="0.000 4.997 11.361" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">sel</text>
+      </g>
+      <g transform="translate(876.5 511.66) rotate(0)">
+        <text x="0.000 6.364" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">en</text>
+      </g>
+      <g transform="translate(821.569 585.28) rotate(0)">
+        <text x="0.000 12.478 23.627 36.488 47.177 60.908 69.525 75.815 89.572 103.303 109.082 121.176 129.793 142.425 154.289 167.151 172.930" y="0" font-family="Lato" font-size="23.013" font-weight="700" fill="#011892" stroke="none">Execution Stage N</text>
+      </g>
+    </g>
+    <g id="first-stage-feedback" transform="translate(0 0)">
+      <polyline points="960.76,549.53 960.76,554.19 741.7,554.19 741.7,398.32 751.46,398.32" fill="none" />
+      <polyline points="829.1,509.95 829.27,552.7" fill="none" />
+      <ellipse cx="829.28" cy="554.19" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+    </g>
+    <g id="second-stage-feedback" transform="translate(0 0)">
+      <polyline points="1240.25,549.53 1240.25,554.19 1023.09,554.19 1023.09,410.36 1029.77,410.36" fill="none" />
+      <polyline points="1108.65,509.95 1109.15,552.7" fill="none" />
+      <ellipse cx="1109.17" cy="554.19" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+    </g>
+    <g id="last-stage-feedback" transform="translate(0 0)">
+      <polyline points="1716.44,549.53 1716.44,554.19 1504.29,554.19 1504.29,409.78 1513.24,409.78" fill="none" />
+      <polyline points="1584.92,509.95 1585.91,552.7" fill="none" />
+      <ellipse cx="1585.95" cy="554.19" rx="1.65" ry="1.65" fill="#000000" stroke-width="1.065" />
+    </g>
+    <g id="global-control-buses" transform="translate(0 0)">
+      <polyline points="1642.59,230.65 1642.64,240.28" fill="none" />
+      <ellipse cx="1642.58" cy="229.15" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <polyline points="1166.57,230.65 1166.59,240.28" fill="none" />
+      <ellipse cx="1166.56" cy="229.15" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <polyline points="886.79,230.65 886.87,240.28" fill="none" />
+      <ellipse cx="886.78" cy="229.15" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <path d="M691.25,322.83 L705.6,322.83 C705.6,320.17 710.92,320.17 710.92,322.83 L724.15,322.83 L724.15,231.82 C721.49,231.82 721.49,226.49 724.15,226.49 L724.15,195.07 L724.41,195.07 L724.41,191.76 L778.2,191.76 C778.2,189.1 783.52,189.1 783.52,191.76 L949.47,191.76" fill="none" stroke-width="1.065" />
+      <path d="M1609.89,346.91 L1609.5,328.68 L1548.98,328.8 C1548.98,326.14 1543.65,326.15 1543.65,328.81 L1523.77,328.85 C1523.77,326.18 1518.44,326.19 1518.45,328.86 L1342.82,329.2 C1342.82,326.53 1337.49,326.54 1337.5,329.21 L1319.02,329.24 C1319.01,326.58 1313.69,326.59 1313.69,329.25 L1164.73,329.54 C1164.72,326.88 1159.33,326.89 1159.34,329.55 L1064.44,329.73 C1064.43,327.07 1059.11,327.08 1059.11,329.74 L1041.98,329.78 C1041.97,327.11 1036.64,327.12 1036.65,329.79 L885.23,330.08 C885.23,327.41 879.84,327.42 879.84,330.09 L800.88,330.24 L801.83,230.65" fill="none" stroke-width="1.065" />
+      <ellipse cx="801.84" cy="229.15" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <ellipse cx="1609.92" cy="348.4" rx="1.65" ry="1.65" fill="#000000" stroke-width="1.065" />
+      <polyline points="1378.4,548.95 1378.4,554.65 1302.51,554.65 1302.51,409.83 1309.18,409.83" fill="none" />
+      <path d="M654.39,498.39 L716.42,498.39 L716.42,336.49 L755.89,336.49 C755.89,333.83 761.22,333.83 761.22,336.49 L778.12,336.49 C778.12,333.83 783.45,333.83 783.45,336.49 L879.84,336.49 C879.84,333.83 885.23,333.83 885.23,336.49 L1036.54,336.49 C1036.54,333.83 1041.87,333.83 1041.87,336.49 L1059.15,336.49 C1059.15,333.83 1064.48,333.83 1064.48,336.49 L1159.34,336.49 C1159.34,333.83 1164.73,333.83 1164.73,336.49 L1313.67,336.49 C1313.67,333.83 1319,333.83 1319,336.49 L1337.49,336.49 C1337.49,333.83 1342.81,333.83 1342.81,336.49 L1518.43,336.49 C1518.43,333.83 1523.76,333.83 1523.76,336.49 L1543.66,336.49 C1543.66,333.83 1548.98,333.83 1548.98,336.49 L1607.01,336.49 C1607.01,333.83 1612.33,333.83 1612.33,336.49 L1623.82,336.49 L1623.82,347.37" fill="none" stroke-width="1.065" />
+      <ellipse cx="1623.82" cy="348.86" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <ellipse cx="652.9" cy="498.39" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <polyline points="870.97,337.98 871.14,349.17" fill="none" />
+      <ellipse cx="870.95" cy="336.49" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <polyline points="861.34,331.61 861.23,349.17" fill="none" />
+      <ellipse cx="861.35" cy="330.12" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <polyline points="1149.43,337.67 1149.41,348.86" fill="none" />
+      <ellipse cx="1149.43" cy="336.18" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <polyline points="1139.4,331.73 1139.5,348.86" fill="none" />
+      <ellipse cx="1139.4" cy="330.24" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <polyline points="1153.7,462.86 1153.83,481.11" fill="none" />
+      <ellipse cx="1153.84" cy="482.61" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+      <polyline points="1630.11,462.86 1630.19,468.33" fill="none" />
+      <ellipse cx="1630.21" cy="469.82" rx="1.64" ry="1.64" fill="#000000" stroke-width="1.065" />
+    </g>
+  </g>
+  <g id="input-queue" transform="translate(0 0)">
+    <rect x="208.48" y="56.32" width="28.03" height="29.58" fill="#ff8cff" stroke-width="1.065" />
+    <g transform="translate(218.2 76.97) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">0</text>
+    </g>
+    <rect x="237.075" y="56.32" width="28.03" height="29.58" fill="#fffb78" stroke-width="1.065" />
+    <g transform="translate(246.795 76.97) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">1</text>
+    </g>
+    <rect x="265.66999999999996" y="56.32" width="28.03" height="29.58" fill="#9ee1ff" stroke-width="1.065" />
+    <g transform="translate(275.38999999999993 76.97) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">2</text>
+    </g>
+    <rect x="294.265" y="56.32" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(303.98499999999996 76.97) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">3</text>
+    </g>
+    <rect x="322.86" y="56.32" width="28.03" height="29.58" fill="#ff8cff" stroke-width="1.065" />
+    <g transform="translate(332.58 76.97) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">4</text>
+    </g>
+    <rect x="350.46999999999997" y="56.32" width="28.03" height="29.58" fill="#fffb78" stroke-width="1.065" />
+    <g transform="translate(360.18999999999994 76.97) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">5</text>
+    </g>
+    <rect x="379.06499999999994" y="56.32" width="28.03" height="29.58" fill="#9ee1ff" stroke-width="1.065" />
+    <g transform="translate(388.7849999999999 76.97) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">6</text>
+    </g>
+    <rect x="407.65999999999997" y="56.32" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(417.37999999999994 76.97) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">7</text>
+    </g>
+    <rect x="436.255" y="56.32" width="28.03" height="29.58" fill="#ff8cff" stroke-width="1.065" />
+    <g transform="translate(445.97499999999997 76.97) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">8</text>
+    </g>
+    <rect x="463.865" y="56.32" width="28.03" height="29.58" fill="#fffb78" stroke-width="1.065" />
+    <g transform="translate(473.585 76.97) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">9</text>
+    </g>
+    <rect x="492.4599999999999" y="56.32" width="28.03" height="29.58" fill="#9ee1ff" stroke-width="1.065" />
+    <g transform="translate(497.8799999999999 76.97) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">10</text>
+    </g>
+    <polyline points="194.48,71.12 200.98,71.12" fill="none" />
+    <polygon points="205.98,71.12 200.98,69.22 200.98,73.02000000000001" fill="#000000" stroke-width="1.065" />
+    <polyline points="534.4899999999999,71.12 527.9899999999999,71.12" fill="none" />
+    <polygon points="522.9899999999999,71.12 527.9899999999999,69.22 527.9899999999999,73.02000000000001" fill="#000000" stroke-width="1.065" />
+    <g transform="translate(154.41 77.62) rotate(0)">
+      <text x="0.000 10.579 19.035 27.168" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Head</text>
+    </g>
+    <g transform="translate(539.4899999999999 77.62) rotate(0)">
+      <text x="0.000 6.945 15.078 18.967" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Tail</text>
+    </g>
+  </g>
+  <g id="sub-queue-0" transform="translate(0 0)">
+    <rect x="878.33" y="21.92" width="28.03" height="29.58" fill="#ff8cff" stroke-width="1.065" />
+    <g transform="translate(888.0500000000001 42.57) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">0</text>
+    </g>
+    <rect x="906.7800000000001" y="21.92" width="28.03" height="29.58" fill="#ff8cff" stroke-width="1.065" />
+    <g transform="translate(916.5000000000001 42.57) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">4</text>
+    </g>
+    <rect x="935.23" y="21.92" width="28.03" height="29.58" fill="#ff8cff" stroke-width="1.065" />
+    <g transform="translate(944.95 42.57) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">8</text>
+    </g>
+    <polyline points="864.33,36.72 870.83,36.72" fill="none" />
+    <polygon points="875.83,36.72 870.83,34.82 870.83,38.62" fill="#000000" stroke-width="1.065" />
+    <polyline points="977.26,36.72 970.76,36.72" fill="none" />
+    <polygon points="965.76,36.72 970.76,34.82 970.76,38.62" fill="#000000" stroke-width="1.065" />
+    <g transform="translate(826.4300000000001 43.22) rotate(0)">
+      <text x="0.000 10.579 19.035 27.168" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Head</text>
+    </g>
+    <g transform="translate(983.06 43.22) rotate(0)">
+      <text x="0.000 6.945 15.078 18.967" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Tail</text>
+    </g>
+    <rect x="878.33" y="75.67" width="28.03" height="29.58" fill="#ff8cff" stroke-width="1.065" />
+    <g transform="translate(888.0500000000001 96.32) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">1</text>
+    </g>
+    <rect x="906.7800000000001" y="75.67" width="28.03" height="29.58" fill="#ff8cff" stroke-width="1.065" />
+    <g transform="translate(916.5000000000001 96.32) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">5</text>
+    </g>
+    <rect x="935.23" y="75.67" width="28.03" height="29.58" fill="#ff8cff" stroke-width="1.065" />
+    <g transform="translate(944.95 96.32) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">9</text>
+    </g>
+    <polyline points="864.33,90.47 870.83,90.47" fill="none" />
+    <polygon points="875.83,90.47 870.83,88.57 870.83,92.37" fill="#000000" stroke-width="1.065" />
+    <polyline points="977.26,90.47 970.76,90.47" fill="none" />
+    <polygon points="965.76,90.47 970.76,88.57 970.76,92.37" fill="#000000" stroke-width="1.065" />
+    <g transform="translate(826.4300000000001 96.97) rotate(0)">
+      <text x="0.000 10.579 19.035 27.168" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Head</text>
+    </g>
+    <g transform="translate(983.06 96.97) rotate(0)">
+      <text x="0.000 6.945 15.078 18.967" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Tail</text>
+    </g>
+  </g>
+  <g id="sub-queue-1" transform="translate(0 0)">
+    <rect x="1161.14" y="21.92" width="28.03" height="29.58" fill="#fffb78" stroke-width="1.065" />
+    <g transform="translate(1170.8600000000001 42.57) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">1</text>
+    </g>
+    <rect x="1189.5900000000001" y="21.92" width="28.03" height="29.58" fill="#fffb78" stroke-width="1.065" />
+    <g transform="translate(1199.3100000000002 42.57) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">5</text>
+    </g>
+    <rect x="1218.0400000000002" y="21.92" width="28.03" height="29.58" fill="#fffb78" stroke-width="1.065" />
+    <g transform="translate(1227.7600000000002 42.57) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">9</text>
+    </g>
+    <polyline points="1147.14,36.72 1153.64,36.72" fill="none" />
+    <polygon points="1158.64,36.72 1153.64,34.82 1153.64,38.62" fill="#000000" stroke-width="1.065" />
+    <polyline points="1260.0700000000002,36.72 1253.5700000000002,36.72" fill="none" />
+    <polygon points="1248.5700000000002,36.72 1253.5700000000002,34.82 1253.5700000000002,38.62" fill="#000000" stroke-width="1.065" />
+    <g transform="translate(1109.24 43.22) rotate(0)">
+      <text x="0.000 10.579 19.035 27.168" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Head</text>
+    </g>
+    <g transform="translate(1263.3700000000001 43.22) rotate(0)">
+      <text x="0.000 6.945 15.078 18.967" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Tail</text>
+    </g>
+    <rect x="1161.14" y="74.63" width="28.03" height="29.58" fill="#fffb78" stroke-width="1.065" />
+    <g transform="translate(1170.8600000000001 95.28) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">2</text>
+    </g>
+    <rect x="1189.5900000000001" y="74.63" width="28.03" height="29.58" fill="#fffb78" stroke-width="1.065" />
+    <g transform="translate(1199.3100000000002 95.28) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">6</text>
+    </g>
+    <rect x="1218.0400000000002" y="74.63" width="28.03" height="29.58" fill="#fffb78" stroke-width="1.065" />
+    <g transform="translate(1223.4600000000003 95.28) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">10</text>
+    </g>
+    <polyline points="1147.14,89.42999999999999 1153.64,89.42999999999999" fill="none" />
+    <polygon points="1158.64,89.42999999999999 1153.64,87.52999999999999 1153.64,91.33" fill="#000000" stroke-width="1.065" />
+    <polyline points="1260.0700000000002,89.42999999999999 1253.5700000000002,89.42999999999999" fill="none" />
+    <polygon points="1248.5700000000002,89.42999999999999 1253.5700000000002,87.52999999999999 1253.5700000000002,91.33" fill="#000000" stroke-width="1.065" />
+    <g transform="translate(1109.24 95.92999999999999) rotate(0)">
+      <text x="0.000 10.579 19.035 27.168" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Head</text>
+    </g>
+    <g transform="translate(1263.3700000000001 95.92999999999999) rotate(0)">
+      <text x="0.000 6.945 15.078 18.967" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Tail</text>
+    </g>
+  </g>
+  <g id="sub-queue-2" transform="translate(0 0)">
+    <rect x="1407.82" y="21.92" width="28.03" height="29.58" fill="#9ee1ff" stroke-width="1.065" />
+    <g transform="translate(1417.54 42.57) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">2</text>
+    </g>
+    <rect x="1436.27" y="21.92" width="28.03" height="29.58" fill="#9ee1ff" stroke-width="1.065" />
+    <g transform="translate(1445.99 42.57) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">6</text>
+    </g>
+    <rect x="1464.72" y="21.92" width="28.03" height="29.58" fill="#9ee1ff" stroke-width="1.065" />
+    <g transform="translate(1470.14 42.57) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">10</text>
+    </g>
+    <polyline points="1393.82,36.72 1400.32,36.72" fill="none" />
+    <polygon points="1405.32,36.72 1400.32,34.82 1400.32,38.62" fill="#000000" stroke-width="1.065" />
+    <polyline points="1506.75,36.72 1500.25,36.72" fill="none" />
+    <polygon points="1495.25,36.72 1500.25,34.82 1500.25,38.62" fill="#000000" stroke-width="1.065" />
+    <g transform="translate(1355.9199999999998 43.22) rotate(0)">
+      <text x="0.000 10.579 19.035 27.168" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Head</text>
+    </g>
+    <g transform="translate(1510.05 43.22) rotate(0)">
+      <text x="0.000 6.945 15.078 18.967" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Tail</text>
+    </g>
+    <rect x="1407.82" y="78.82" width="28.03" height="29.58" fill="#9ee1ff" stroke-width="1.065" />
+    <g transform="translate(1417.54 99.47) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">3</text>
+    </g>
+    <rect x="1436.27" y="78.82" width="28.03" height="29.58" fill="#9ee1ff" stroke-width="1.065" />
+    <g transform="translate(1445.99 99.47) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">7</text>
+    </g>
+    <rect x="1464.72" y="78.82" width="28.03" height="29.58" fill="#9ee1ff" stroke-width="1.065" />
+    <g transform="translate(1470.14 99.47) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">11</text>
+    </g>
+    <polyline points="1393.82,93.61999999999999 1400.32,93.61999999999999" fill="none" />
+    <polygon points="1405.32,93.61999999999999 1400.32,91.71999999999998 1400.32,95.52" fill="#000000" stroke-width="1.065" />
+    <polyline points="1506.75,93.61999999999999 1500.25,93.61999999999999" fill="none" />
+    <polygon points="1495.25,93.61999999999999 1500.25,91.71999999999998 1500.25,95.52" fill="#000000" stroke-width="1.065" />
+    <g transform="translate(1355.9199999999998 100.11999999999999) rotate(0)">
+      <text x="0.000 10.579 19.035 27.168" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Head</text>
+    </g>
+    <g transform="translate(1510.05 100.11999999999999) rotate(0)">
+      <text x="0.000 6.945 15.078 18.967" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Tail</text>
+    </g>
+  </g>
+  <g id="sub-queue-3" transform="translate(0 0)">
+    <rect x="1617.57" y="21.92" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1627.29 42.57) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">3</text>
+    </g>
+    <rect x="1646.02" y="21.92" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1655.74 42.57) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">7</text>
+    </g>
+    <polyline points="1603.57,36.72 1610.07,36.72" fill="none" />
+    <polygon points="1615.07,36.72 1610.07,34.82 1610.07,38.62" fill="#000000" stroke-width="1.065" />
+    <polyline points="1688.05,36.72 1681.55,36.72" fill="none" />
+    <polygon points="1676.55,36.72 1681.55,34.82 1681.55,38.62" fill="#000000" stroke-width="1.065" />
+    <g transform="translate(1565.6699999999998 43.22) rotate(0)">
+      <text x="0.000 10.579 19.035 27.168" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Head</text>
+    </g>
+    <g transform="translate(1691.35 43.22) rotate(0)">
+      <text x="0.000 6.945 15.078 18.967" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Tail</text>
+    </g>
+    <rect x="1617.57" y="79.62" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1627.29 100.27000000000001) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">4</text>
+    </g>
+    <rect x="1646.02" y="79.62" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1655.74 100.27000000000001) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">8</text>
+    </g>
+    <polyline points="1603.57,94.42 1610.07,94.42" fill="none" />
+    <polygon points="1615.07,94.42 1610.07,92.52 1610.07,96.32000000000001" fill="#000000" stroke-width="1.065" />
+    <polyline points="1688.05,94.42 1681.55,94.42" fill="none" />
+    <polygon points="1676.55,94.42 1681.55,92.52 1681.55,96.32000000000001" fill="#000000" stroke-width="1.065" />
+    <g transform="translate(1565.6699999999998 100.92) rotate(0)">
+      <text x="0.000 10.579 19.035 27.168" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Head</text>
+    </g>
+    <g transform="translate(1691.35 100.92) rotate(0)">
+      <text x="0.000 6.945 15.078 18.967" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">Tail</text>
+    </g>
+  </g>
+  <g id="vector-execution" transform="translate(0 0)">
+    <rect x="140.26" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(149.98 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">0</text>
+    </g>
+    <rect x="168.28799999999998" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(178.00799999999998 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">1</text>
+    </g>
+    <rect x="196.31599999999997" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(206.03599999999997 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">2</text>
+    </g>
+    <rect x="224.344" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(234.064 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">3</text>
+    </g>
+    <rect x="252.37199999999999" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(262.092 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">4</text>
+    </g>
+    <rect x="280.4" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(290.11999999999995 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">5</text>
+    </g>
+    <rect x="308.428" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(318.14799999999997 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">6</text>
+    </g>
+    <rect x="336.456" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(346.176 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">7</text>
+    </g>
+    <rect x="364.484" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(374.20399999999995 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">8</text>
+    </g>
+    <rect x="392.51199999999994" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(402.2319999999999 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">9</text>
+    </g>
+    <rect x="420.53999999999996" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(425.9599999999999 659.75) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">10</text>
+    </g>
+    <rect x="448.568" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(453.98799999999994 659.75) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">11</text>
+    </g>
+    <rect x="476.596" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(482.01599999999996 659.75) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">12</text>
+    </g>
+    <rect x="504.62399999999997" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(510.044 659.75) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">13</text>
+    </g>
+    <rect x="532.652" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(538.072 659.75) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">14</text>
+    </g>
+    <rect x="560.68" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(566.0999999999999 659.75) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">15</text>
+    </g>
+    <rect x="860.4" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(870.12 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">0</text>
+    </g>
+    <rect x="888.4" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(898.12 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">4</text>
+    </g>
+    <rect x="916.4" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(926.12 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">8</text>
+    </g>
+    <rect x="944.4" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(949.8199999999999 659.75) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">12</text>
+    </g>
+    <rect x="1141.73" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1151.45 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">1</text>
+    </g>
+    <rect x="1169.73" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1179.45 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">5</text>
+    </g>
+    <rect x="1197.73" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1207.45 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">9</text>
+    </g>
+    <rect x="1225.73" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1231.15 659.75) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">13</text>
+    </g>
+    <rect x="1387.51" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1397.23 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">2</text>
+    </g>
+    <rect x="1415.51" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1425.23 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">6</text>
+    </g>
+    <rect x="1443.51" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1448.93 659.75) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">10</text>
+    </g>
+    <rect x="1471.51" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1476.93 659.75) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">14</text>
+    </g>
+    <rect x="1584.2" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1593.92 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">3</text>
+    </g>
+    <rect x="1612.2" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1621.92 659.75) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">7</text>
+    </g>
+    <rect x="1640.2" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1645.6200000000001 659.75) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">11</text>
+    </g>
+    <rect x="1668.2" y="639.1" width="28.03" height="29.58" fill="#80c680" stroke-width="1.065" />
+    <g transform="translate(1673.6200000000001 659.75) rotate(0)">
+      <text x="0.000 8.609" y="0" font-family="DejaVu Sans" font-size="14.3481" font-weight="400" fill="#000000" stroke="none">15</text>
+    </g>
+  </g>
+  <g id="panel-headings-and-labels" transform="translate(0 0)">
+    <rect x="18.27" y="144.27" width="741.66" height="35.51" fill="#ffffff" stroke-width="0" />
+    <rect x="18.27" y="591.74" width="451" height="35.51" fill="#ffffff" stroke-width="0" />
+    <g transform="translate(296.44 122.68) rotate(0)">
+      <text x="0.000 15.297 27.231 38.550 50.483 61.803 66.940 82.237 93.557 99.285 113.264 124.583" y="0" font-family="DejaVu Sans" font-size="19.20685" font-weight="400" fill="#000000" stroke="none">Queue Q_ID=0</text>
+    </g>
+    <g transform="translate(860.27 133.71) rotate(0)">
+      <text x="0.000 9.781 20.969 32.157 38.678 53.019 64.207 74.819 86.007 96.620 101.436" y="0" font-family="DejaVu Sans" font-size="18.00695" font-weight="400" fill="#000000" stroke="none">Sub-Queue 0</text>
+    </g>
+    <g transform="translate(1141.61 133.71) rotate(0)">
+      <text x="0.000 9.781 20.969 32.157 38.678 53.019 64.207 74.819 86.007 96.620 101.436" y="0" font-family="DejaVu Sans" font-size="18.00695" font-weight="400" fill="#000000" stroke="none">Sub-Queue 1</text>
+    </g>
+    <g transform="translate(1584.07 136.85) rotate(0)">
+      <text x="0.000 9.781 20.969 32.157 38.678 53.019 64.207 74.819 86.007 96.620 101.436" y="0" font-family="DejaVu Sans" font-size="18.00695" font-weight="400" fill="#000000" stroke="none">Sub-Queue 3</text>
+    </g>
+    <g transform="translate(1387.38 136.86) rotate(0)">
+      <text x="0.000 9.781 20.969 32.157 38.678 53.019 64.207 74.819 86.007 96.620 101.436" y="0" font-family="DejaVu Sans" font-size="18.00695" font-weight="400" fill="#000000" stroke="none">Sub-Queue 2</text>
+    </g>
+    <g transform="translate(879.16 159.64) rotate(0)">
+      <text x="0.000 14.342 24.954 30.324 43.430 48.246 58.858 63.674" y="0" font-family="DejaVu Sans" font-size="18.00695" font-weight="400" fill="#000000" stroke="none">Q_ID = 0</text>
+    </g>
+    <g transform="translate(1160.5 159.64) rotate(0)">
+      <text x="0.000 14.342 24.954 30.324 43.430 48.246 58.858 63.674" y="0" font-family="DejaVu Sans" font-size="18.00695" font-weight="400" fill="#000000" stroke="none">Q_ID = 0</text>
+    </g>
+    <g transform="translate(1406.28 162.78) rotate(0)">
+      <text x="0.000 14.342 24.954 30.324 43.430 48.246 58.858 63.674" y="0" font-family="DejaVu Sans" font-size="18.00695" font-weight="400" fill="#000000" stroke="none">Q_ID = 0</text>
+    </g>
+    <g transform="translate(1602.96 162.78) rotate(0)">
+      <text x="0.000 14.342 24.954 30.324 43.430 48.246 58.858 63.674" y="0" font-family="DejaVu Sans" font-size="18.00695" font-weight="400" fill="#000000" stroke="none">Q_ID = 0</text>
+    </g>
+    <g transform="translate(18.27 171.97) rotate(0)">
+      <text x="0.000 9.085 23.471 32.556 39.137 52.911 68.548 84.186 93.097 113.073 128.710 143.358 158.995 173.643 180.224 195.162 209.548 219.565 233.950 241.114 248.277 262.924 270.088 277.252 288.870 312.545 319.126 333.511 349.149 364.786 371.367 391.344 406.981 421.628 437.266 451.913 460.824 477.160 491.546 503.164 517.812 533.449 540.030 553.804 561.579 587.030 605.376 611.957 626.167 638.864 653.511 665.683 681.321 691.134 698.298 713.964" y="0" font-family="Inter" font-size="25.625600000000002" font-weight="700" fill="#000000" stroke="none">(a) Sub-Queue Parallelism and Queue-Based SIMD Execution</text>
+    </g>
+    <g transform="translate(1033.01 200.99) rotate(0)">
+      <text x="0.000 17.416 24.141 38.850 53.532 67.038 73.763 79.942 87.242 101.924 111.137 124.889 134.294 145.722 160.431 175.113 189.794 203.546 214.974 224.188 230.367 243.299 263.667 270.393 279.606 291.034" y="0" font-family="Lato" font-size="24.606" font-weight="700" fill="#000000" stroke="none">Global Interconnect Switch</text>
+    </g>
+    <g transform="translate(63.22 289.53) rotate(0)">
+      <text x="0.000 7.813 17.750 27.687" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Loop</text>
+    </g>
+    <g transform="translate(752.11 300.31) rotate(90)">
+      <text x="0.000 4.997 11.361" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">sel</text>
+    </g>
+    <g transform="translate(1033.22 300.31) rotate(90)">
+      <text x="0.000 4.997 11.361" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">sel</text>
+    </g>
+    <g transform="translate(1309.94 300.31) rotate(90)">
+      <text x="0.000 4.997 11.361" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">sel</text>
+    </g>
+    <g transform="translate(1514.69 300.31) rotate(90)">
+      <text x="0.000 4.997 11.361" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">sel</text>
+    </g>
+    <g transform="translate(380.29 300.83) rotate(0)">
+      <text x="0.000 17.224 30.183 44.865 58.371 80.598 87.324 98.752 104.931 121.499 136.181 150.862 160.267 174.019 184.928 195.836 202.562 217.244 229.929 236.108 253.961 268.643 275.368" y="0" font-family="Lato" font-size="24.606" font-weight="700" fill="#000000" stroke="none">Dynamic Addressing Unit</text>
+    </g>
+    <g transform="translate(183.29 301.18) rotate(0)">
+      <text x="0.000 9.771 19.707 29.626 35.850 42.204 52.141 56.684 60.859 68.671 78.608 87.178 91.722" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Control Logic</text>
+    </g>
+    <g transform="translate(30.71 312.25) rotate(0)">
+      <text x="0.000 16.143 25.267 35.185 44.310 52.880 62.170 77.186 86.477 96.395" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Management</text>
+    </g>
+    <g transform="translate(451.24 329.58) rotate(0)">
+      <text x="0.000 9.846 19.373 27.786 36.836 46.742 53.206 57.701 65.836 72.638 82.166 92.608 100.385 108.798 119.280 129.723 139.628" y="0" font-family="DejaVu Sans" font-size="16.80705" font-weight="400" fill="#000000" stroke="none">Packet Transcoder</text>
+    </g>
+    <g transform="translate(81.27 344.8) rotate(0)">
+      <text x="0.000" y="0" font-family="Lato" font-size="7.029" font-weight="700" fill="#000000" stroke="none">0</text>
+    </g>
+    <g transform="translate(81.27 354.39) rotate(0)">
+      <text x="0.000" y="0" font-family="Lato" font-size="7.029" font-weight="700" fill="#000000" stroke="none">1</text>
+    </g>
+    <g transform="translate(534.46 360.73) rotate(0)">
+      <text x="0.000 10.817 19.396 24.396 33.105 41.683 45.425 54.004 57.697 65.197 68.938 72.680 79.592 87.729 91.422 100.883 104.625 108.367 116.978 123.890 131.717 137.027 145.638 151.227" y="0" font-family="DejaVu Sans" font-size="13.8073" font-weight="400" fill="#000000" stroke="none">On-Chip Slice Allocators</text>
+    </g>
+    <g transform="translate(357.65 368.34) rotate(0)">
+      <text x="0.000 10.041 17.874 25.304 33.137 40.567 43.939 53.115 61.217 69.855 82.612 85.984 94.100 101.247 107.558 114.347 117.764 125.597 132.624 135.996 142.844 147.693 155.556 160.659" y="0" font-family="DejaVu Sans" font-size="12.6074" font-weight="400" fill="#000000" stroke="none">Queue DRAM Backing Store</text>
+    </g>
+    <g transform="translate(191.46 389.88) rotate(0)">
+      <text x="0.000 4.931 14.850 22.219 28.444 34.797 44.716 52.436 58.661 63.204 73.141" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Instruction</text>
+    </g>
+    <g transform="translate(40.74 402.32) rotate(0)">
+      <text x="0.000 4.931 14.850 22.219 28.444 34.797 44.716 52.436 58.661 63.204 73.141" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Instruction</text>
+    </g>
+    <g transform="translate(372.3 404.83) rotate(0)">
+      <text x="0.000 9.612 18.100 27.149 40.513 44.045 52.548 56.127 64.364 70.976 78.087 81.620 90.670 94.249 97.828 106.065 112.677 120.163 125.243 133.480" y="0" font-family="DejaVu Sans" font-size="13.20735" font-weight="400" fill="#000000" stroke="none">DRAM Block Allocator</text>
+    </g>
+    <g transform="translate(204.22 412.61) rotate(0)">
+      <text x="0.000 11.636 20.927 28.647 38.584 48.502" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Decode</text>
+    </g>
+    <g transform="translate(371.3 423.06) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">0</text>
+    </g>
+    <g transform="translate(386.09000000000003 423.06) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">1</text>
+    </g>
+    <g transform="translate(400.88 423.06) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">1</text>
+    </g>
+    <g transform="translate(415.67 423.06) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">0</text>
+    </g>
+    <g transform="translate(430.46000000000004 423.06) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">0</text>
+    </g>
+    <g transform="translate(445.25 423.06) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">1</text>
+    </g>
+    <g transform="translate(460.04 423.06) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">1</text>
+    </g>
+    <g transform="translate(474.83000000000004 423.06) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">1</text>
+    </g>
+    <g transform="translate(489.62 423.06) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">0</text>
+    </g>
+    <g transform="translate(504.40999999999997 423.06) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="10.7991" font-weight="400" fill="#000000" stroke="none">1</text>
+    </g>
+    <g transform="translate(49.47 425.05) rotate(0)">
+      <text x="0.000 16.143 25.433 40.449 50.386 56.740" y="0" font-family="Lato" font-size="16.623" font-weight="700" fill="#000000" stroke="none">Memory</text>
+    </g>
+    <g transform="translate(1378.21 426.97) rotate(0)">
+      <text x="0.000" y="0" font-family="Lato" font-size="28.764000000000003" font-weight="700" fill="#000000" stroke="none">…</text>
+    </g>
+    <g transform="translate(54.78 460.8) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="15.607149999999999" font-weight="400" fill="#000000" stroke="none">P</text>
+    </g>
+    <g transform="translate(54.64 476.28) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="15.607149999999999" font-weight="400" fill="#000000" stroke="none">C</text>
+    </g>
+    <g transform="translate(414.87 479.52) rotate(0)">
+      <text x="0.000 11.087 18.986 30.566 38.465 44.231 54.029 59.327 73.531 86.119 98.706 106.769 118.560 127.912 137.265 143.031 155.618 166.494 171.792 187.098 199.685 205.452" y="0" font-family="Lato" font-size="21.096" font-weight="700" fill="#000000" stroke="none">Static Addressing Unit</text>
+    </g>
+    <g transform="translate(104.89 484.38) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="18.00695" font-weight="400" fill="#000000" stroke="none">+</text>
+    </g>
+    <g transform="translate(598.72 498.76) rotate(0)">
+      <text x="0.000" y="0" font-family="Lato" font-size="10.971" font-weight="700" fill="#000000" stroke="none">+</text>
+    </g>
+    <g transform="translate(55.93 500.85) rotate(0)">
+      <text x="0.000" y="0" font-family="DejaVu Sans" font-size="12.6074" font-weight="400" fill="#000000" stroke="none">4</text>
+    </g>
+    <g transform="translate(598.72 513.59) rotate(0)">
+      <text x="0.000" y="0" font-family="Lato" font-size="10.971" font-weight="700" fill="#000000" stroke="none">+</text>
+    </g>
+    <g transform="translate(431.23 522.95) rotate(0)">
+      <text x="0.000 5.012 11.477 21.382 28.184 37.711 44.176 54.658 61.460 65.955 74.090 83.618 94.060 98.615" y="0" font-family="DejaVu Sans" font-size="16.80705" font-weight="400" fill="#000000" stroke="none">Iterator Table</text>
+    </g>
+    <g transform="translate(598.72 528.43) rotate(0)">
+      <text x="0.000" y="0" font-family="Lato" font-size="10.971" font-weight="700" fill="#000000" stroke="none">+</text>
+    </g>
+    <g transform="translate(28.01 548.78) rotate(0)">
+      <text x="0.000 6.827 20.558 30.761 39.378 48.174 61.905 72.593 81.210 87.501 101.257" y="0" font-family="Lato" font-size="23.013" font-weight="700" fill="#011892" stroke="none">Instruction</text>
+    </g>
+    <g transform="translate(175.44 548.78) rotate(0)">
+      <text x="0.000 6.827 20.558 30.761 39.378 48.174 61.905 72.593 81.210 87.501 101.257" y="0" font-family="Lato" font-size="23.013" font-weight="700" fill="#011892" stroke="none">Instruction</text>
+    </g>
+    <g transform="translate(57.14 580.03) rotate(0)">
+      <text x="0.000 11.353 24.215 32.832 43.520" y="0" font-family="Lato" font-size="23.013" font-weight="700" fill="#011892" stroke="none">Fetch</text>
+    </g>
+    <g transform="translate(193.11 580.03) rotate(0)">
+      <text x="0.000 16.109 28.971 39.659 53.416 67.147" y="0" font-family="Lato" font-size="23.013" font-weight="700" fill="#011892" stroke="none">Decode</text>
+    </g>
+    <g transform="translate(388.92 580.97) rotate(0)">
+      <text x="0.000 22.348 35.210 55.998 69.755 78.551 90.671 96.450 111.945 118.236 124.526 138.283 148.971 161.602 170.219 176.510 190.266 203.997 209.776 221.871 230.488 243.120 254.984" y="0" font-family="Lato" font-size="23.013" font-weight="700" fill="#011892" stroke="none">Memory Allocation Stage</text>
+    </g>
+    <g transform="translate(18.27 619.44) rotate(0)">
+      <text x="0.000 9.085 24.723 33.808 40.389 65.840 81.507 91.524 107.162 122.799 137.184 143.765 159.170 174.836 184.854 199.501 206.082 231.533 238.697 250.869 260.886 276.553 290.938 300.955 313.127 328.765 335.928 345.742 360.389 372.561 382.375 398.012 408.029" y="0" font-family="Inter" font-size="25.625600000000002" font-weight="700" fill="#000000" stroke="none">(b) Morpha Core Microarchitecture</text>
+    </g>
+    <g transform="translate(18.27 703.25) rotate(0)">
+      <text x="0.000 9.085 21.258 30.343 36.924 52.649 67.296 79.468 89.282 104.948 114.966 121.547 135.757 148.454 163.101 175.273 190.911 200.724 207.888 223.554 239.192 245.773 261.439 277.077 283.658 309.109 324.775 334.793 350.430 366.068 380.453 387.034 402.438 418.105 428.122" y="0" font-family="Inter" font-size="25.625600000000002" font-weight="700" fill="#000000" stroke="none">(c) Vector Execution on Morpha Core</text>
+    </g>
+  </g>
+</svg>

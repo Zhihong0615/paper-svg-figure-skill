@@ -1,0 +1,11 @@
+# Paper Context — Figure 2
+- **Paper**: TensorPrism: Rethinking Sparse High-Order Tensor Acceleration via Co-Occurrence Graph
+- **Venue**: isca 2026
+- **PDF**: `pdf/isca/isca26_tensorprism.pdf`
+
+## Caption
+> Fig. 2. The impacts of matrix tiling on different unfolding modes: (a) Two matrices across different unfolding modes, and (b) Traditional matrix partition in two different unfolding ways.
+
+## Citing Paragraphs in Paper
+- **[p.4]** Metadata Overhead for Sparse Tensor Unfolding. Meta- data for sparse tensor unfolding can increase significantly when an unfolded mode becomes a product of multiple di- mensions. For example, as shown in Figure 2, a third-order tensor Ai,j,k can be matricized by grouping (i, j) into the row index, which leads to a matrix of size (IJ) × K (equivalently (JI)×K). In tensor-native sparse formats, metadata typically scales with the sum of mode sizes, i.e., O(I + J + K). After unfolding into a sparse matrix format that uses per-row/per- column pointers (e.g., CSR/CSC), the metadata scales with the number of rows or columns. As a result, the size becomes O(IJ + K). Consequently, when a mode size explodes into a product such as IJ, the metadata can dominate the storage cost even if the number of nonzeros remains unchanged.
+- **[p.4]** Reuse Distance Issues for Tensor Unfolding. Beyond metadata overhead, tensor unfolding can also compromise locality by (1) increasing reuse distance and (2) reducing immediate reuse opportunities. Inspired by reuse distance analysis in cache performance modeling [60], we define reuse distance as the number of distinct sparse rows (or columns) accessed between two consecutive accesses to the same row (or column) of the dense tensor. As illustrated in Figure 2, for a third-order sparse tensor Ai,j,k, the maximum reuse distance is bounded by I +J (the sum of the free-mode extents), since the coordinate information in the two free modes is sufficient to identify a unique sparse data element. After unfolding (i, j) into a single matrix dimension, the corresponding bound inflates to I × J (the product of the free-mode extents). This expansion can substantially degrade temporal locality and exceed the capacity of the limited on-chip storage.

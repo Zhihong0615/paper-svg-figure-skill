@@ -1,0 +1,283 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1039" height="509" viewBox="0 0 1039 509">
+  <title>I-DGNN accelerator architecture</title>
+  <rect x="0" y="0" width="1039" height="509" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+  <defs>
+    <clipPath id="figure-crop">
+      <rect x="0" y="20" width="1039" height="489" />
+    </clipPath>
+  </defs>
+  <g id="architecture" clip-path="url(#figure-crop)">
+    <g id="accelerator-boundary">
+      <polyline points="66.100,17.800 66.100,489.000" fill="none" stroke="#172c51" stroke-width="3.5" stroke-dasharray="3.5 3.5" />
+      <polyline points="65.800,487.500 1019.000,487.500" fill="none" stroke="#172c51" stroke-width="3.5" stroke-dasharray="3.5 3.5" />
+    </g>
+    <g id="host-interface">
+      <rect x="21.5" y="126.6" width="36.8" height="357" fill="#386792" stroke="#000000" stroke-width="1.7" rx="5.8" />
+      <text transform="translate(49.1 306.5) rotate(-90) scale(1 1)" font-family="Lato" font-size="29.2" font-weight="700" fill="#ffffff" text-anchor="middle">Host Interface</text>
+    </g>
+    <g id="memory">
+      <polygon points="21.500,-60.000 58.700,-60.000 58.700,82.300 21.500,116.000" fill="#528fab" stroke="black" stroke-width="1.7" />
+      <text transform="translate(45.2 42) rotate(-90) scale(1 1)" font-family="Lato" font-size="27" font-weight="700" fill="#ffffff" text-anchor="middle">Memory</text>
+    </g>
+    <g id="control-routes">
+      <polyline points="55.900,443.500 65.200,443.500" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="80.200,443.500 64.200,451.500 64.200,435.500" fill="#e66151" />
+      <polyline points="159.000,402.000 159.000,388.900 101.000,388.900 101.000,377.200" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="101.000,362.200 109.000,378.200 93.000,378.200" fill="#e66151" />
+      <polyline points="159.000,388.800 209.400,388.800 209.400,377.200" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="209.400,362.200 217.400,378.200 201.400,378.200" fill="#e66151" />
+      <polyline points="209.400,388.600 273.900,388.600" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="288.900,388.600 272.900,396.600 272.900,380.600" fill="#e66151" />
+      <polyline points="100.900,213.000 100.900,188.500 210.000,188.500 210.000,180.000" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="210.000,165.000 218.000,181.000 202.000,181.000" fill="#e66151" />
+      <polyline points="311.900,213.000 311.900,188.500 210.000,188.500 210.000,180.000" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="210.000,165.000 218.000,181.000 202.000,181.000" fill="#e66151" />
+      <polyline points="210.000,212.700 210.000,180.000" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="210.000,165.000 218.000,181.000 202.000,181.000" fill="#e66151" />
+      <polyline points="210.000,93.000 132.600,93.000 132.600,75.000" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="132.600,60.000 140.600,76.000 124.600,76.000" fill="#e66151" />
+      <polyline points="210.000,93.000 289.800,93.000 289.800,79.000" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="289.800,64.000 297.800,80.000 281.800,80.000" fill="#e66151" />
+      <polyline points="210.000,93.000 210.000,110.800" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="210.000,125.800 202.000,109.800 218.000,109.800" fill="#e66151" />
+      <polyline points="361.000,145.700 350.000,145.700" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="335.000,145.700 351.000,137.700 351.000,153.700" fill="#e66151" />
+      <polyline points="361.000,148.200 361.000,102.000 372.500,102.000" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="387.500,102.000 371.500,110.000 371.500,94.000" fill="#e66151" />
+      <polyline points="210.000,35.700 201.000,35.700" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="186.000,35.700 202.000,27.700 202.000,43.700" fill="#e66151" />
+      <polyline points="210.000,35.700 220.900,35.700" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="235.900,35.700 219.900,43.700 219.900,27.700" fill="#e66151" />
+      <polyline points="365.000,31.400 358.700,31.400" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="343.700,31.400 359.700,23.400 359.700,39.400" fill="#e66151" />
+      <polyline points="365.000,31.400 371.300,31.400" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="386.300,31.400 370.300,39.400 370.300,23.400" fill="#e66151" />
+    </g>
+    <g id="scheduler">
+      <rect x="79.3" y="-28" width="107.7" height="89.2" fill="#528fab" stroke="#000000" stroke-width="1.7" />
+      <text transform="translate(132.3 43.2) rotate(0) scale(1.005 1)" font-family="Lato" font-size="22.7" font-weight="700" fill="#ffffff" text-anchor="middle">Scheduler</text>
+    </g>
+    <g id="buffer-controller">
+      <rect x="235.5" y="-25" width="108.9" height="89.9" fill="#385622" stroke="#000000" stroke-width="1.7" />
+      <text transform="translate(290 29) rotate(0) scale(1.01 1)" font-family="Lato" font-size="23" font-weight="700" fill="#ffffff" text-anchor="middle">Buffer</text>
+      <text transform="translate(289.1 59.18) rotate(0) scale(0.9834 1)" font-family="Lato" font-size="22.82" font-weight="900" fill="#ffffff" text-anchor="middle">Controller</text>
+    </g>
+    <g id="instruction-buffer">
+      <rect x="84.5" y="126.5" width="251" height="39.6" fill="#1f466c" stroke="#172c51" stroke-width="1.7" />
+      <text transform="translate(210.23 154.3) rotate(0) scale(0.9807 1)" font-family="Lato" font-size="23.15" font-weight="700" fill="#ffffff" text-anchor="middle">Instruction Buffer</text>
+    </g>
+    <g id="resource-partition">
+      <rect x="72.6" y="213.2" width="56.6" height="149.8" fill="#385622" stroke="#000000" stroke-width="1.7" />
+      <text transform="translate(93.5 288.77) rotate(-90) scale(1.0172 1)" font-family="Lato" font-size="22.34" font-weight="700" fill="#ffffff" text-anchor="middle">Resource</text>
+      <text transform="translate(123.5 288.76) rotate(-90) scale(1.0194 1)" font-family="Lato" font-size="22.33" font-weight="700" fill="#ffffff" text-anchor="middle">Partition</text>
+    </g>
+    <g id="pe-configuration">
+      <rect x="178.9" y="213.2" width="63" height="149.8" fill="#528fab" stroke="#000000" stroke-width="1.7" />
+      <text transform="translate(216.8 288.9) rotate(90) scale(0.98 1)" font-family="Lato" font-size="22.6" font-weight="700" fill="#ffffff" text-anchor="middle">PE</text>
+      <text transform="translate(186.48 287.63) rotate(90) scale(0.9916 1)" font-family="Lato" font-size="22.94" font-weight="700" fill="#ffffff" text-anchor="middle">Configuration</text>
+    </g>
+    <g id="dataflow-generator">
+      <rect x="289.3" y="213.2" width="46.1" height="250.9" fill="#e66154" stroke="#000000" stroke-width="1.7" />
+      <text transform="translate(320.12 338.77) rotate(-90) scale(0.9958 1)" font-family="Lato" font-size="22.66" font-weight="900" fill="#ffffff" text-anchor="middle">Dataflow Generator</text>
+    </g>
+    <polyline points="124.600,287.300 163.100,287.300" fill="none" stroke="#e66151" stroke-width="5.2" />
+    <polygon points="178.100,287.300 162.100,295.300 162.100,279.300" fill="#e66151" />
+    <g id="request-dispatcher">
+      <ellipse cx="159.2" cy="443.4" rx="79" ry="41.6" fill="#7e7f7e" stroke="black" stroke-width="1.7" />
+      <text transform="translate(159 437.1) rotate(0) scale(1.01 1)" font-family="Lato" font-size="22.5" font-weight="700" fill="#ffffff" text-anchor="middle">Request</text>
+      <text transform="translate(159 467.1) rotate(0) scale(1.01 1)" font-family="Lato" font-size="22.5" font-weight="700" fill="#ffffff" text-anchor="middle">Dispatcher</text>
+    </g>
+    <g id="global-buffer">
+      <rect x="386.5" y="-8" width="611.6" height="57.2" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+      <text transform="translate(692.5 41) rotate(0) scale(1.035 1)" font-family="Lato" font-size="25.4" font-weight="700" fill="#ffffff" text-anchor="middle">Global Buffer (GLB)</text>
+    </g>
+    <g id="crossbar">
+      <rect x="387.7" y="84.65" width="504.1" height="36.85" fill="#d0cece" stroke="#000000" stroke-width="1.7" />
+      <polyline points="416.000,96.500 881.000,114.800" fill="none" stroke="#7e7f7e" stroke-width="3" />
+      <polyline points="416.000,96.500 881.000,114.800" fill="none" stroke="#000000" stroke-width="0.9" />
+      <polyline points="416.000,93.500 416.000,98.500" fill="none" stroke="#7e7f7e" stroke-width="3" />
+      <polyline points="881.000,111.800 881.000,116.800" fill="none" stroke="#7e7f7e" stroke-width="3" />
+      <polyline points="416.000,112.000 881.000,96.700" fill="none" stroke="#7e7f7e" stroke-width="3" />
+      <polyline points="416.000,112.000 881.000,96.700" fill="none" stroke="#000000" stroke-width="0.9" />
+      <polyline points="416.000,109.000 416.000,114.000" fill="none" stroke="#7e7f7e" stroke-width="3" />
+      <polyline points="881.000,93.700 881.000,98.700" fill="none" stroke="#7e7f7e" stroke-width="3" />
+      <text transform="translate(645.24 101.81) rotate(0) scale(1.0126 1)" font-family="Lato" font-size="22.16" font-weight="900" fill="#000000" text-anchor="middle">Crossbar</text>
+    </g>
+    <g id="dissimilarity-identification">
+      <rect x="960" y="79.1" width="38" height="392.7" fill="#e66154" stroke="#000000" stroke-width="1.7" />
+      <text transform="translate(986 276.39) rotate(-90) scale(1.0098 1)" font-family="Lato" font-size="22.39" font-weight="900" fill="#ffffff" text-anchor="middle">Dissimilarity Identification Unit (DIU)</text>
+    </g>
+    <g id="memory-routes">
+      <g transform="translate(649.6 51.8) rotate(90.0)">
+        <polygon points="0.000,0.000 10.000,-10.000 10.000,-4.500 17.700,-4.500 17.700,-10.000 27.700,0.000 17.700,10.000 17.700,4.500 10.000,4.500 10.000,10.000" fill="#1f466c" stroke="#172c51" stroke-width="1.6" />
+      </g>
+      <g transform="translate(681.6 125.4) rotate(90.0)">
+        <polygon points="0.000,0.000 9.000,-9.500 9.000,-4.000 18.500,-4.000 18.500,-9.500 27.500,0.000 18.500,9.500 18.500,4.000 9.000,4.000 9.000,9.500" fill="#1f466c" stroke="#172c51" stroke-width="1.6" />
+      </g>
+      <g transform="translate(977.6 51.8) rotate(90.0)">
+        <polygon points="0.000,-5.500 15.000,-5.500 15.000,-11.500 26.500,0.000 15.000,11.500 15.000,5.500 0.000,5.500" fill="#1f466c" stroke="#172c51" stroke-width="1.6" />
+      </g>
+      <g transform="translate(957.2 103) rotate(180.0)">
+        <polygon points="0.000,-5.900 50.900,-5.900 50.900,-12.000 62.900,0.000 50.900,12.000 50.900,5.900 0.000,5.900" fill="#1f466c" stroke="#172c51" stroke-width="1.6" />
+      </g>
+      <polyline points="602.400,139.500 602.400,134.300" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="602.400,119.300 610.400,135.300 594.400,135.300" fill="#e66151" />
+      <polyline points="602.400,135.000 602.400,139.400" fill="none" stroke="#e66151" stroke-width="5.2" />
+      <polygon points="602.400,154.400 594.400,138.400 610.400,138.400" fill="#e66151" />
+    </g>
+    <g id="pe-array">
+      <rect x="387.7" y="156.8" width="547.4" height="317.6" fill="#ececec" stroke="#000000" stroke-width="1.7" />
+      <g id="processing-elements">
+        <g id="pe-1-1">
+          <rect x="400.8" y="173.9" width="80.2" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(415.7 193.9) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+        <g id="pe-1-2">
+          <rect x="543.9" y="173.9" width="78.8" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(558.8 193.9) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+        <g id="pe-1-3">
+          <rect x="685.7" y="173.9" width="79" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(700.6 193.9) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+        <g id="pe-1-4">
+          <rect x="828.7" y="173.9" width="78.8" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(843.6 193.9) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+        <g id="pe-2-1">
+          <rect x="400.8" y="252.65" width="80.2" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(415.7 272.65) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+        <g id="pe-2-2">
+          <rect x="543.9" y="252.65" width="78.8" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(558.8 272.65) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+        <g id="pe-2-3">
+          <rect x="685.7" y="252.65" width="79" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(700.6 272.65) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+        <g id="pe-2-4">
+          <rect x="828.7" y="252.65" width="78.8" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(843.6 272.65) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+        <g id="pe-3-1">
+          <rect x="400.8" y="329.94" width="80.2" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(415.7 349.94) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+        <g id="pe-3-2">
+          <rect x="543.9" y="329.94" width="78.8" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(558.8 349.94) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+        <g id="pe-3-3">
+          <rect x="685.7" y="329.94" width="79" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(700.6 349.94) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+        <g id="pe-3-4">
+          <rect x="828.7" y="329.94" width="78.8" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(843.6 349.94) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+        <g id="pe-4-1">
+          <rect x="400.8" y="408.7" width="80.2" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(415.7 428.7) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+        <g id="pe-4-2">
+          <rect x="543.9" y="408.7" width="78.8" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(558.8 428.7) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+        <g id="pe-4-3">
+          <rect x="685.7" y="408.7" width="79" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(700.6 428.7) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+        <g id="pe-4-4">
+          <rect x="828.7" y="408.7" width="78.8" height="44.4" fill="#1f466c" stroke="#000000" stroke-width="1.7" />
+          <text transform="translate(843.6 428.7) rotate(0) scale(0.925 1)" font-family="Lato" font-size="18.39" font-weight="900" fill="#ffffff" text-anchor="middle">PE</text>
+        </g>
+      </g>
+      <g id="torus-links">
+        <polyline points="460.500,198.800 460.500,163.650 495.000,163.650 495.000,470.150 461.900,470.150 461.900,198.800" fill="none" stroke="#000000" stroke-width="2.6" />
+        <polyline points="602.000,198.800 602.000,163.650 636.700,163.650 636.700,470.150 603.650,470.150 603.650,198.800" fill="none" stroke="#000000" stroke-width="2.6" />
+        <polyline points="744.000,198.800 744.000,162.200 778.500,162.200 778.500,468.950 745.400,468.950 745.400,198.800" fill="none" stroke="#000000" stroke-width="2.6" />
+        <polyline points="889.800,198.800 889.800,162.200 924.150,162.200 924.150,468.950 889.800,468.950 889.800,198.800" fill="none" stroke="#000000" stroke-width="2.6" />
+        <polyline points="462.400,199.600 439.500,199.600 439.500,224.450 916.400,224.450 916.400,198.100 462.400,198.100" fill="none" stroke="#000000" stroke-width="2.6" />
+        <polyline points="462.400,278.360 438.200,278.360 438.200,303.120 915.200,303.120 915.200,276.860 462.400,276.860" fill="none" stroke="#000000" stroke-width="2.6" />
+        <polyline points="462.400,355.780 438.200,355.780 438.200,380.600 915.200,380.600 915.200,354.280 462.400,354.280" fill="none" stroke="#000000" stroke-width="2.6" />
+        <polyline points="462.400,434.540 439.500,434.540 439.500,459.330 916.400,459.330 916.400,433.040 462.400,433.040" fill="none" stroke="#000000" stroke-width="2.6" />
+      </g>
+      <g id="switches">
+        <g id="switch-1-1">
+          <ellipse cx="462.4" cy="198.8" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(462.15 205.22) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+        <g id="switch-1-2">
+          <ellipse cx="604" cy="198.8" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(603.75 205.22) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+        <g id="switch-1-3">
+          <ellipse cx="745.8" cy="198.8" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(745.55 205.22) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+        <g id="switch-1-4">
+          <ellipse cx="889.1" cy="198.8" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(888.85 205.22) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+        <g id="switch-2-1">
+          <ellipse cx="462.4" cy="276.4" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(462.15 282.82) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+        <g id="switch-2-2">
+          <ellipse cx="604" cy="276.4" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(603.75 282.82) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+        <g id="switch-2-3">
+          <ellipse cx="745.8" cy="276.4" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(745.55 282.82) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+        <g id="switch-2-4">
+          <ellipse cx="889.1" cy="276.4" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(888.85 282.82) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+        <g id="switch-3-1">
+          <ellipse cx="462.4" cy="355.25" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(462.15 361.67) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+        <g id="switch-3-2">
+          <ellipse cx="604" cy="355.25" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(603.75 361.67) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+        <g id="switch-3-3">
+          <ellipse cx="745.8" cy="355.25" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(745.55 361.67) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+        <g id="switch-3-4">
+          <ellipse cx="889.1" cy="355.25" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(888.85 361.67) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+        <g id="switch-4-1">
+          <ellipse cx="462.4" cy="432.6" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(462.15 439.02000000000004) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+        <g id="switch-4-2">
+          <ellipse cx="604" cy="432.6" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(603.75 439.02000000000004) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+        <g id="switch-4-3">
+          <ellipse cx="745.8" cy="432.6" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(745.55 439.02000000000004) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+        <g id="switch-4-4">
+          <ellipse cx="889.1" cy="432.6" rx="14.5" ry="15.8" fill="#e66154" stroke="black" stroke-width="1.8" />
+          <text transform="translate(888.85 439.02000000000004) rotate(0) scale(0.8826 1)" font-family="Lato" font-size="18.83" font-weight="900" fill="#ffffff" text-anchor="middle">S</text>
+        </g>
+      </g>
+      <g id="topology-annotations">
+        <text transform="translate(679.26 245.87) rotate(0) scale(1.0087 1)" font-family="Lato" font-size="22.33" font-weight="400" fill="#000000" text-anchor="middle">Switch</text>
+        <text transform="translate(566.12 405.87) rotate(0) scale(0.9914 1)" font-family="Lato" font-size="22.33" font-weight="400" fill="#000000" text-anchor="middle">Torus Link</text>
+        <polyline points="735.800,209.000 721.526,232.913" fill="none" stroke="#000000" stroke-width="1.8" />
+        <polygon points="716.400,241.500 717.745,229.492 726.331,234.618" fill="#000000" />
+        <polyline points="495.000,398.500 507.891,395.945" fill="none" stroke="#000000" stroke-width="1.8" />
+        <polygon points="517.700,394.000 507.882,401.044 505.938,391.234" fill="#000000" />
+      </g>
+    </g>
+  </g>
+</svg>

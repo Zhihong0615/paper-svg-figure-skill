@@ -1,0 +1,279 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1031" height="480" viewBox="0 0 1031 480">
+  <title>Pimba KV cache data layout and attention mode dataflow</title>
+  <rect x="0" y="0" width="1031" height="480" rx="0" fill="#ffffff" stroke="none" stroke-width="0" />
+  <g id="figure-10" transform="translate(1 0)" stroke-linejoin="round" stroke-linecap="round">
+    <g id="kv-layout">
+      <g id="key-cache">
+        <g transform="translate(101.41 65.49) scale(0.9955617977528091 0.9973451327433628)">
+          <path d="M0 0 Q0 -5.65 20 -5.65 H56 Q78 -5.65 87 -8.3 L89 -11.3 L91 -8.3 Q100 -5.65 122 -5.65 H158 Q178 -5.65 178 0" fill="none" stroke="#000000" stroke-width="2.36" />
+        </g>
+        <text transform="translate(154.48 42.59) scale(0.93 1)" x="-0.925 17.093 24.263" y="0.200 0.600 0.400" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">dim</text>
+        <text transform="translate(203.47 50.14) scale(0.93 1)" x="-0.309 10.884 21.563 32.087" y="-0.000 -0.125 -0.000 0.125" font-family="DejaVu Sans" font-size="18.88" font-weight="normal" fill="#000000">head</text>
+        <path d="M64.52 66.14 V256.04 H99.54" fill="none" stroke="#000000" stroke-width="1.89" />
+        <g id="key-row-0">
+          <rect x="100.42" y="66.0" width="89.355" height="32.05" rx="0" fill="#4c8794" stroke="none" stroke-width="0" />
+          <rect x="188.375" y="66.0" width="2.8" height="32.05" rx="0" fill="#a5a5a5" stroke="none" stroke-width="0" />
+          <rect x="100.42" y="66.0" width="178.71" height="32.22" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <rect x="20.66" y="65.6" width="32.05" height="32.05" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <text transform="translate(26.4 88.13) scale(0.93 1)" x="-0.495" y="-0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">s</text>
+          <text transform="translate(39.879999999999995 95.67999999999999) scale(0.93 1)" x="-0.463" y="-0.000" font-family="DejaVu Sans" font-size="15.11" font-weight="normal" fill="#000000">0</text>
+          <text transform="translate(124.96 94.3) scale(0.93 1)" x="-0.280 18.197 28.558 43.533 60.587 75.778 93.688 110.581 120.727" y="0.200 -0.000 0.200 -0.000 0.200 -0.000 -0.200 -0.000 -0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">K cache 0</text>
+          <circle cx="79.79" cy="81.46" r="9.78" fill="#000000" />
+          <path d="M100.42,81.46 L97.19000000000001,81.46" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="89.69000000000001,81.46 97.19000000000001,78.46 97.19000000000001,84.46" fill="#000000" />
+          <circle cx="79.79" cy="81.46" r="2.86" fill="#ffffff" />
+          <path d="M70.29,81.46 L61.41,81.46" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="53.91,81.46 61.41,78.46 61.41,84.46" fill="#000000" />
+          <path d="M64.52,100.96 L79.49000000000001,100.96 L79.49000000000001,98.96" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="79.49000000000001,91.46 82.49000000000001,98.96 76.49000000000001,98.96" fill="#000000" />
+        </g>
+        <g id="key-row-1">
+          <rect x="100.42" y="98.22" width="89.355" height="32.05" rx="0" fill="#80b5bf" stroke="none" stroke-width="0" />
+          <rect x="188.375" y="98.22" width="2.8" height="32.05" rx="0" fill="#a5a5a5" stroke="none" stroke-width="0" />
+          <rect x="100.42" y="98.22" width="178.71" height="32.26" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <rect x="20.66" y="97.65" width="32.05" height="32.05" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <text transform="translate(26.4 119.18) scale(0.93 1)" x="-0.495" y="-0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">s</text>
+          <text transform="translate(39.879999999999995 126.73) scale(0.93 1)" x="-0.264" y="0.200" font-family="DejaVu Sans" font-size="15.11" font-weight="normal" fill="#000000">1</text>
+          <text transform="translate(124.96 126.6) scale(0.93 1)" x="-0.280 18.197 28.558 43.533 60.587 75.778 93.688 110.581 121.125" y="0.200 -0.000 0.200 -0.000 0.200 -0.000 -0.200 -0.000 0.400" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">K cache 1</text>
+          <circle cx="79.79" cy="113.52" r="9.78" fill="#000000" />
+          <path d="M100.42,113.52 L97.19000000000001,113.52" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="89.69000000000001,113.52 97.19000000000001,110.52 97.19000000000001,116.52" fill="#000000" />
+          <circle cx="79.79" cy="113.52" r="2.86" fill="#ffffff" />
+          <path d="M70.29,113.52 L61.41,113.52" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="53.91,113.52 61.41,110.52 61.41,116.52" fill="#000000" />
+          <path d="M64.52,133.01999999999998 L79.49000000000001,133.01999999999998 L79.49000000000001,131.01999999999998" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="79.49000000000001,123.52 82.49000000000001,131.01999999999998 76.49000000000001,131.01999999999998" fill="#000000" />
+        </g>
+        <g id="key-row-m">
+          <rect x="100.42" y="161.31" width="89.355" height="32.05" rx="0" fill="#d4f0f5" stroke="none" stroke-width="0" />
+          <rect x="188.375" y="161.31" width="2.8" height="32.05" rx="0" fill="#a5a5a5" stroke="none" stroke-width="0" />
+          <rect x="100.42" y="161.31" width="178.71" height="32.32" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <rect x="20.66" y="161.76" width="32.05" height="32.05" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <text transform="translate(24.18 183.41) scale(0.93 1)" x="-0.495" y="-0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">s</text>
+          <text transform="translate(37.66 190.96) scale(0.93 1)" x="-0.570" y="0.200" font-family="DejaVu Sans" font-size="15.11" font-weight="normal" fill="#000000">m</text>
+          <text transform="translate(120.52 189.57) scale(0.93 1)" x="-0.280 18.197 28.558 43.533 60.587 75.778 93.688 110.581 120.512" y="0.200 -0.000 0.200 -0.000 0.200 -0.000 -0.200 -0.000 0.400" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">K cache m</text>
+          <circle cx="79.79" cy="177.62" r="9.78" fill="#000000" />
+          <path d="M100.42,177.62 L97.19000000000001,177.62" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="89.69000000000001,177.62 97.19000000000001,174.62 97.19000000000001,180.62" fill="#000000" />
+          <circle cx="79.79" cy="177.62" r="2.86" fill="#ffffff" />
+          <path d="M70.29,177.62 L61.41,177.62" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="53.91,177.62 61.41,174.62 61.41,180.62" fill="#000000" />
+          <path d="M64.52,197.12 L79.49000000000001,197.12 L79.49000000000001,195.12" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="79.49000000000001,187.62 82.49000000000001,195.12 76.49000000000001,195.12" fill="#000000" />
+        </g>
+        <g id="key-row-n">
+          <rect x="100.42" y="193.63" width="89.355" height="32.05" rx="0" fill="#f2fcff" stroke="none" stroke-width="0" />
+          <rect x="188.375" y="193.63" width="2.8" height="32.05" rx="0" fill="#a5a5a5" stroke="none" stroke-width="0" />
+          <rect x="100.42" y="193.63" width="178.71" height="32.25" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <rect x="20.66" y="193.86" width="32.05" height="32.05" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <text transform="translate(26.31 215.53) scale(0.93 1)" x="-0.495" y="-0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">s</text>
+          <text transform="translate(39.79 223.08) scale(0.93 1)" x="-0.355" y="-0.000" font-family="DejaVu Sans" font-size="15.11" font-weight="normal" fill="#000000">n</text>
+          <text transform="translate(124.78 222.17) scale(0.93 1)" x="-0.280 18.197 28.558 43.533 60.587 75.778 93.688 110.581 120.942" y="0.200 -0.000 0.200 -0.000 0.200 -0.000 -0.200 -0.000 -0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">K cache n</text>
+          <circle cx="79.79" cy="209.68" r="9.78" fill="#000000" />
+          <path d="M100.42,209.68 L97.19000000000001,209.68" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="89.69000000000001,209.68 97.19000000000001,206.68 97.19000000000001,212.68" fill="#000000" />
+          <circle cx="79.79" cy="209.68" r="2.86" fill="#ffffff" />
+          <path d="M70.29,209.68 L61.41,209.68" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="53.91,209.68 61.41,206.68 61.41,212.68" fill="#000000" />
+          <path d="M64.52,229.18 L79.49000000000001,229.18 L79.49000000000001,227.18" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="79.49000000000001,219.68 82.49000000000001,227.18 76.49000000000001,227.18" fill="#000000" />
+        </g>
+        <rect x="25.46" y="144.39999999999998" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <rect x="43.760000000000005" y="144.39999999999998" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <rect x="166.15" y="144.39999999999998" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <rect x="184.45000000000002" y="144.39999999999998" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <rect x="202.75" y="144.39999999999998" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <rect x="99.52" y="240.11" width="178.71" height="32.05" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+        <rect x="187.975" y="241" width="2.8" height="30.249999999999996" rx="0" fill="#a5a5a5" stroke="none" stroke-width="0" />
+        <text transform="translate(148.85 268.41) scale(0.93 1)" x="-0.280 22.257 40.415 57.071 68.948" y="-0.400 -0.200 -0.200 0.400 -0.400" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">Query</text>
+      </g>
+      <g id="key-row-buffer" transform="translate(95.01 287.75)">
+        <rect x="0.0" y="0" width="96.19" height="30.32" rx="0" fill="#4c8794" stroke="none" stroke-width="0" />
+        <rect x="96.19" y="0" width="96.19" height="30.32" rx="0" fill="#80b5bf" stroke="none" stroke-width="0" />
+        <rect x="-1.63" y="57.44" width="96.19" height="30.32" rx="0" fill="#ddeef2" stroke="none" stroke-width="0" />
+        <rect x="94.56" y="57.44" width="96.19" height="30.32" rx="0" fill="#eefcff" stroke="none" stroke-width="0" />
+        <rect x="0" y="0" width="192.38" height="87.76" rx="0" fill="none" stroke="#000000" stroke-width="2.83" />
+        <rect x="0" y="87.76" width="192.38" height="32" rx="0" fill="none" stroke="#000000" stroke-width="2.83" />
+        <rect x="73.3" y="43.36" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <rect x="91.6" y="43.36" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <rect x="109.9" y="43.36" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <path d="M40.19,14.98 L143.54,14.98 L41.72,72.91 L119.8,72.91" fill="none" stroke="#b1001c" stroke-width="3.78" />
+        <polygon points="145.1,72.91 119.8,82.50999999999999 119.8,63.309999999999995" fill="#b1001c" />
+        <text transform="translate(22.79 116.04) scale(0.93 1)" x="-0.473 19.248 37.284 61.011 71.157 90.473 108.201 118.531 129.291 145.947" y="0.200 -0.000 0.200 -0.000 -0.000 -0.200 -0.000 -0.000 -0.200 0.400" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">Row Buffer</text>
+      </g>
+      <g id="value-cache">
+        <g transform="translate(382.59 65.49) scale(1.0074157303370785 0.9973451327433628)">
+          <path d="M0 0 Q0 -5.65 20 -5.65 H56 Q78 -5.65 87 -8.3 L89 -11.3 L91 -8.3 Q100 -5.65 122 -5.65 H158 Q178 -5.65 178 0" fill="none" stroke="#000000" stroke-width="2.36" />
+        </g>
+        <text transform="translate(431.62 42.59) scale(0.93 1)" x="-0.925 17.093 24.263" y="0.200 0.600 0.400" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">dim</text>
+        <text transform="translate(480.61 50.14) scale(0.93 1)" x="-0.309 10.884 21.563 32.087" y="-0.000 -0.125 -0.000 0.125" font-family="DejaVu Sans" font-size="18.88" font-weight="normal" fill="#000000">head</text>
+        <path d="M340.84 66.14 V256.04 H344" fill="none" stroke="#000000" stroke-width="1.89" />
+        <g id="value-row-0">
+          <rect x="380.32" y="66.4" width="90.41" height="32.05" rx="0" fill="#4c944c" stroke="none" stroke-width="0" />
+          <rect x="469.33000000000004" y="66.4" width="2.8" height="32.05" rx="0" fill="#a5a5a5" stroke="none" stroke-width="0" />
+          <rect x="380.32" y="66.4" width="180.82" height="32.15" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <rect x="302.83" y="65.6" width="32.05" height="32.05" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <text transform="translate(307.99 88.13) scale(0.93 1)" x="-0.495" y="-0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">s</text>
+          <text transform="translate(321.47 95.67999999999999) scale(0.93 1)" x="-0.463" y="-0.000" font-family="DejaVu Sans" font-size="15.11" font-weight="normal" fill="#000000">0</text>
+          <text transform="translate(405.78 94.8) scale(0.93 1)" x="-0.495 18.490 28.851 43.826 60.880 76.070 93.981 110.874 121.020" y="-0.200 -0.000 0.200 -0.000 0.200 -0.000 -0.200 -0.000 -0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">V cache 0</text>
+          <circle cx="360.95" cy="81.46" r="9.78" fill="#000000" />
+          <path d="M380.32,81.46 L378.34999999999997,81.46" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="370.84999999999997,81.46 378.34999999999997,78.46 378.34999999999997,84.46" fill="#000000" />
+          <path d="M356.65 77.16 l8.6 8.6" fill="none" stroke="#ffffff" stroke-width="2.8" />
+          <path d="M356.65 85.75999999999999 l8.6 -8.6" fill="none" stroke="#ffffff" stroke-width="2.8" />
+          <path d="M334.88,81.46 L343.45,81.46" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="350.95,81.46 343.45,84.46 343.45,78.46" fill="#000000" />
+          <path d="M360.95,91.46 L360.95,97.53999999999999 L348.44,97.53999999999999" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="340.94,97.53999999999999 348.44,94.53999999999999 348.44,100.53999999999999" fill="#000000" />
+        </g>
+        <g id="value-row-1">
+          <rect x="380.32" y="98.55" width="90.41" height="32.05" rx="0" fill="#80bf80" stroke="none" stroke-width="0" />
+          <rect x="469.33000000000004" y="98.55" width="2.8" height="32.05" rx="0" fill="#a5a5a5" stroke="none" stroke-width="0" />
+          <rect x="380.32" y="98.55" width="180.82" height="32.06" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <rect x="302.83" y="97.65" width="32.05" height="32.05" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <text transform="translate(307.99 119.18) scale(0.93 1)" x="-0.495" y="-0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">s</text>
+          <text transform="translate(321.47 126.73) scale(0.93 1)" x="-0.264" y="0.200" font-family="DejaVu Sans" font-size="15.11" font-weight="normal" fill="#000000">1</text>
+          <text transform="translate(405.94 126.85) scale(0.93 1)" x="-0.495 18.490 28.851 43.826 60.880 76.070 93.981 110.874 121.418" y="-0.200 -0.000 0.200 -0.000 0.200 -0.000 -0.200 -0.000 0.400" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">V cache 1</text>
+          <circle cx="360.95" cy="113.52" r="9.78" fill="#000000" />
+          <path d="M380.32,113.52 L378.34999999999997,113.52" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="370.84999999999997,113.52 378.34999999999997,110.52 378.34999999999997,116.52" fill="#000000" />
+          <path d="M356.65 109.22 l8.6 8.6" fill="none" stroke="#ffffff" stroke-width="2.8" />
+          <path d="M356.65 117.82 l8.6 -8.6" fill="none" stroke="#ffffff" stroke-width="2.8" />
+          <path d="M334.88,113.52 L343.45,113.52" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="350.95,113.52 343.45,116.52 343.45,110.52" fill="#000000" />
+          <path d="M360.95,123.52 L360.95,129.6 L348.44,129.6" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="340.94,129.6 348.44,126.6 348.44,132.6" fill="#000000" />
+        </g>
+        <g id="value-row-m">
+          <rect x="380.32" y="162.03" width="90.41" height="32.05" rx="0" fill="#b3e0b3" stroke="none" stroke-width="0" />
+          <rect x="469.33000000000004" y="162.03" width="2.8" height="32.05" rx="0" fill="#a5a5a5" stroke="none" stroke-width="0" />
+          <rect x="380.32" y="162.03" width="180.82" height="32.16" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <rect x="302.83" y="161.76" width="32.05" height="32.05" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <text transform="translate(305.77 183.41) scale(0.93 1)" x="-0.495" y="-0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">s</text>
+          <text transform="translate(319.25 190.96) scale(0.93 1)" x="-0.570" y="0.200" font-family="DejaVu Sans" font-size="15.11" font-weight="normal" fill="#000000">m</text>
+          <text transform="translate(401.33 190.39) scale(0.93 1)" x="-0.495 18.490 28.851 43.826 60.880 76.070 93.981 110.874 120.805" y="-0.200 -0.000 0.200 -0.000 0.200 -0.000 -0.200 -0.000 0.400" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">V cache m</text>
+          <circle cx="360.95" cy="177.62" r="9.78" fill="#000000" />
+          <path d="M380.32,177.62 L378.34999999999997,177.62" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="370.84999999999997,177.62 378.34999999999997,174.62 378.34999999999997,180.62" fill="#000000" />
+          <path d="M356.65 173.32 l8.6 8.6" fill="none" stroke="#ffffff" stroke-width="2.8" />
+          <path d="M356.65 181.92000000000002 l8.6 -8.6" fill="none" stroke="#ffffff" stroke-width="2.8" />
+          <path d="M334.88,177.62 L343.45,177.62" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="350.95,177.62 343.45,180.62 343.45,174.62" fill="#000000" />
+          <path d="M360.95,187.62 L360.95,193.7 L348.44,193.7" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="340.94,193.7 348.44,190.7 348.44,196.7" fill="#000000" />
+        </g>
+        <g id="value-row-n">
+          <rect x="380.32" y="194.19" width="90.41" height="32.05" rx="0" fill="#eeffee" stroke="none" stroke-width="0" />
+          <rect x="469.33000000000004" y="194.19" width="2.8" height="32.05" rx="0" fill="#a5a5a5" stroke="none" stroke-width="0" />
+          <rect x="380.32" y="194.19" width="180.82" height="32.13" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <rect x="302.83" y="193.86" width="32.05" height="32.05" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+          <text transform="translate(307.91 215.53) scale(0.93 1)" x="-0.495" y="-0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">s</text>
+          <text transform="translate(321.39000000000004 223.08) scale(0.93 1)" x="-0.355" y="-0.000" font-family="DejaVu Sans" font-size="15.11" font-weight="normal" fill="#000000">n</text>
+          <text transform="translate(405.76 222.66) scale(0.93 1)" x="-0.495 18.490 28.851 43.826 60.880 76.070 93.981 110.874 121.235" y="-0.200 -0.000 0.200 -0.000 0.200 -0.000 -0.200 -0.000 -0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">V cache n</text>
+          <circle cx="360.95" cy="209.68" r="9.78" fill="#000000" />
+          <path d="M380.32,209.68 L378.34999999999997,209.68" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="370.84999999999997,209.68 378.34999999999997,206.68 378.34999999999997,212.68" fill="#000000" />
+          <path d="M356.65 205.38 l8.6 8.6" fill="none" stroke="#ffffff" stroke-width="2.8" />
+          <path d="M356.65 213.98000000000002 l8.6 -8.6" fill="none" stroke="#ffffff" stroke-width="2.8" />
+          <path d="M334.88,209.68 L343.45,209.68" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="350.95,209.68 343.45,212.68 343.45,206.68" fill="#000000" />
+          <path d="M360.95,219.68 L360.95,225.76 L348.44,225.76" fill="none" stroke="#000000" stroke-width="1.89" />
+          <polygon points="340.94,225.76 348.44,222.76 348.44,228.76" fill="#000000" />
+        </g>
+        <rect x="307.63" y="144.39999999999998" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <rect x="325.93" y="144.39999999999998" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <rect x="447.3" y="144.39999999999998" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <rect x="465.6" y="144.39999999999998" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <rect x="483.90000000000003" y="144.39999999999998" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <rect x="379.42" y="240.11" width="180.82" height="32.05" rx="0" fill="none" stroke="#000000" stroke-width="1.89" />
+        <rect x="468.93000000000006" y="241" width="2.8" height="30.249999999999996" rx="0" fill="#a5a5a5" stroke="none" stroke-width="0" />
+        <text transform="translate(423.8 268.41) scale(0.93 1)" x="-0.280 22.257 40.630 51.265 69.196 87.569" y="-0.400 -0.200 -0.000 -0.400 -0.200 -0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">Output</text>
+        <path d="M340.84,256.04 L343.5,256.04" fill="none" stroke="#000000" stroke-width="1.89" />
+        <polygon points="351,256.04 343.5,259.04 343.5,253.04000000000002" fill="#000000" />
+        <path d="M370,256.04 L371.0,256.04" fill="none" stroke="#000000" stroke-width="1.89" />
+        <polygon points="378.5,256.04 371.0,259.04 371.0,253.04000000000002" fill="#000000" />
+        <circle cx="361.09" cy="256.14" r="9.85" />
+        <path d="M355 256.14 h12 M361.09 250.14 v12" fill="none" stroke="#ffffff" stroke-width="2.8" />
+        <g transform="translate(561.04 66.14) rotate(90) scale(0.8931460674157303 1.3380530973451326)">
+          <path d="M0 0 Q0 -5.65 20 -5.65 H56 Q78 -5.65 87 -8.3 L89 -11.3 L91 -8.3 Q100 -5.65 122 -5.65 H158 Q178 -5.65 178 0" fill="none" stroke="#000000" stroke-width="2.36" />
+        </g>
+        <text transform="translate(575.46 137.22) scale(0.93 1)" x="-0.495 13.778 31.080" y="-0.000 -0.200 -0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">seq</text>
+        <text transform="translate(578.67 173.1) scale(0.93 1)" x="-0.495 6.729 23.816" y="-0.000 -0.200 -0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">len</text>
+      </g>
+      <g id="value-row-buffer" transform="translate(378.56 287.38)">
+        <rect x="0.0" y="0" width="96.19" height="30.32" rx="0" fill="#4c944c" stroke="none" stroke-width="0" />
+        <rect x="96.19" y="0" width="96.19" height="30.32" rx="0" fill="#80bf80" stroke="none" stroke-width="0" />
+        <rect x="-1.63" y="57.44" width="96.19" height="30.32" rx="0" fill="#b3e0b3" stroke="none" stroke-width="0" />
+        <rect x="94.56" y="57.44" width="96.19" height="30.32" rx="0" fill="#eeffee" stroke="none" stroke-width="0" />
+        <rect x="0" y="0" width="192.38" height="87.76" rx="0" fill="none" stroke="#000000" stroke-width="2.83" />
+        <rect x="0" y="87.76" width="192.38" height="32" rx="0" fill="none" stroke="#000000" stroke-width="2.83" />
+        <rect x="73.3" y="43.36" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <rect x="91.6" y="43.36" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <rect x="109.9" y="43.36" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+        <path d="M40.19,14.98 L143.54,14.98 L41.72,72.91 L119.8,72.91" fill="none" stroke="#b1001c" stroke-width="3.78" />
+        <polygon points="145.1,72.91 119.8,82.50999999999999 119.8,63.309999999999995" fill="#b1001c" />
+        <text transform="translate(22.79 116.04) scale(0.93 1)" x="-0.473 19.248 37.284 61.011 71.157 90.473 108.201 118.531 129.291 145.947" y="0.200 -0.000 0.200 -0.000 -0.000 -0.200 -0.000 -0.000 -0.200 0.400" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">Row Buffer</text>
+      </g>
+      <rect x="301.7" y="339.38" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+      <rect x="320.0" y="339.38" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+      <rect x="338.3" y="339.38" width="5" height="5.8" rx="0" fill="#000000" stroke="none" stroke-width="0" />
+      <text transform="translate(149.4 452.9) scale(0.93 1)" x="-0.742 11.732 30.667 41.033 51.825 70.710 89.694 100.055 115.030 132.084 147.275 165.185 182.078 192.224 210.403 227.672 238.307 255.167 265.743 272.967 289.774 305.983 323.804 342.178" y="1.200 -0.000 1.000 -0.000 0.200 -0.200 -0.000 0.200 -0.000 0.200 -0.000 -0.200 -0.000 0.200 -0.000 -0.000 -0.000 -0.000 -0.000 -0.000 -0.400 -0.000 -0.200 -0.000" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">(a) KV cache data layout</text>
+    </g>
+    <g id="attention-mode">
+      <g id="score-dataflow" transform="translate(0.0 0)">
+        <rect x="635.4" y="59.71" width="166.77" height="32" rx="0" fill="none" stroke="#000000" stroke-width="2.83" />
+        <text transform="translate(645.38 87.99) scale(0.93 1)" x="-0.473 19.248 37.284 61.011 71.157 90.473 108.201 118.531 129.291 145.947" y="0.200 -0.000 0.200 -0.000 -0.000 -0.200 -0.000 -0.000 -0.200 0.400" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">Row Buffer</text>
+        <rect x="640.21" y="112.92" width="40.44" height="40.44" rx="0.7" fill="#c4dfb4" stroke="#000000" stroke-width="2.83" />
+        <text transform="translate(649.66 145.41) scale(0.93 1)" x="-0.688" y="-0.600" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">M</text>
+        <rect x="757.11" y="112.92" width="40.44" height="40.44" rx="0.7" fill="#c4dfb4" stroke="#000000" stroke-width="2.83" />
+        <text transform="translate(766.55 145.41) scale(0.93 1)" x="-0.688" y="-0.600" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">M</text>
+        <rect x="698.57" y="164.63" width="40.44" height="40.44" rx="0.7" fill="#c4dfb4" stroke="#000000" stroke-width="2.83" />
+        <text transform="translate(709.73 197.13) scale(0.93 1)" x="-0.710" y="-0.200" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">A</text>
+        <rect x="698.57" y="233.72" width="40.44" height="40.44" rx="0.7" fill="#c4dfb4" stroke="#000000" stroke-width="2.83" />
+        <text transform="translate(708.54 266.22) scale(0.93 1)" x="-0.495" y="-0.200" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">D</text>
+        <rect x="677.28" y="295.16" width="83.02" height="32.05" rx="9.2" fill="#000000" stroke="#000000" stroke-width="1.89" />
+        <text transform="translate(687.79 323.46) scale(0.93 1)" x="-0.495 21.972 39.091 55.780" y="-0.400 -0.400 -0.400 -0.400" font-family="DejaVu Sans" font-size="30.21" font-weight="bold" fill="#ffffff">Acc.</text>
+        <text transform="translate(656.78 260.55) scale(0.93 1)" x="-0.402" y="-0.000" font-family="DejaVu Sans" font-size="24.55" font-weight="normal" fill="#000000">q</text>
+        <text transform="translate(669.78 268.11) scale(0.93 1)" x="-0.278" y="-0.000" font-family="DejaVu Sans" font-size="17" font-weight="normal" fill="#000000">t</text>
+        <path d="M676.03,255.1 L682.6999999999999,255.1" fill="none" stroke="#000000" stroke-width="2.83" />
+        <polygon points="695.9,255.1 682.6999999999999,260.15 682.6999999999999,250.04999999999998" fill="#000000" />
+        <path d="M717.84,276.63 L717.84,280.90000000000003" fill="none" stroke="#000000" stroke-width="2.83" />
+        <polygon points="717.84,294.1 712.7900000000001,280.90000000000003 722.89,280.90000000000003" fill="#000000" />
+        <path d="M805.09,74.77 L814.81,74.77 L814.81,255.1 L753.2,255.1" fill="none" stroke="#000000" stroke-width="2.83" />
+        <polygon points="740,255.1 753.2,250.04999999999998 753.2,260.15" fill="#000000" />
+        <text transform="translate(680.85 365.26) scale(0.93 1)" x="-0.495 13.778 28.538 45.962 58.086" y="-0.000 0.200 -0.000 0.400 -0.200" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">score</text>
+        <text transform="translate(659.15 401.14) scale(0.93 1)" x="-0.925 17.254 34.523 45.158 61.781 72.757 79.765 97.802" y="0.200 -0.000 -0.000 -0.000 -0.000 -0.000 -0.000 0.200" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">dataflow</text>
+      </g>
+      <g id="attend-dataflow" transform="translate(205.79 0)">
+        <rect x="635.4" y="59.71" width="166.77" height="32" rx="0" fill="none" stroke="#000000" stroke-width="2.83" />
+        <text transform="translate(645.38 87.99) scale(0.93 1)" x="-0.473 19.248 37.284 61.011 71.157 90.473 108.201 118.531 129.291 145.947" y="0.200 -0.000 0.200 -0.000 -0.000 -0.200 -0.000 -0.000 -0.200 0.400" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">Row Buffer</text>
+        <rect x="640.21" y="112.92" width="40.44" height="40.44" rx="0.7" fill="#c4dfb4" stroke="#000000" stroke-width="2.83" />
+        <text transform="translate(649.66 145.41) scale(0.93 1)" x="-0.688" y="-0.600" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">M</text>
+        <rect x="757.11" y="112.92" width="40.44" height="40.44" rx="0.7" fill="#c4dfb4" stroke="#000000" stroke-width="2.83" />
+        <text transform="translate(766.55 145.41) scale(0.93 1)" x="-0.688" y="-0.600" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">M</text>
+        <rect x="698.57" y="164.63" width="40.44" height="40.44" rx="0.7" fill="#c4dfb4" stroke="#000000" stroke-width="2.83" />
+        <text transform="translate(709.73 197.13) scale(0.93 1)" x="-0.710" y="-0.200" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">A</text>
+        <rect x="698.57" y="233.72" width="40.44" height="40.44" rx="0.7" fill="#c4dfb4" stroke="#000000" stroke-width="2.83" />
+        <text transform="translate(708.54 266.22) scale(0.93 1)" x="-0.495" y="-0.200" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">D</text>
+        <rect x="677.28" y="295.16" width="83.02" height="32.05" rx="9.2" fill="#000000" stroke="#000000" stroke-width="1.89" />
+        <text transform="translate(687.79 323.46) scale(0.93 1)" x="-0.495 21.972 39.091 55.780" y="-0.400 -0.400 -0.400 -0.400" font-family="DejaVu Sans" font-size="30.21" font-weight="bold" fill="#ffffff">Acc.</text>
+        <text transform="translate(714.44 139.75) scale(0.93 1)" x="-0.402" y="-0.000" font-family="DejaVu Sans" font-size="24.55" font-weight="normal" fill="#000000">s</text>
+        <text transform="translate(724.83 147.3) scale(0.93 1)" x="-0.278" y="-0.000" font-family="DejaVu Sans" font-size="17" font-weight="normal" fill="#000000">t</text>
+        <path d="M736.04,134.44 L742.5,134.44" fill="none" stroke="#000000" stroke-width="2.83" />
+        <polygon points="755.7,134.44 742.5,139.49 742.5,129.39" fill="#000000" />
+        <path d="M777.8,91.71 L777.8,99.0" fill="none" stroke="#000000" stroke-width="2.83" />
+        <polygon points="777.8,112.2 772.75,99.0 782.8499999999999,99.0" fill="#000000" />
+        <path d="M777.8,153.36 L777.8,184.55 L754.4000000000001,184.55" fill="none" stroke="#000000" stroke-width="2.83" />
+        <polygon points="741.2,184.55 754.4000000000001,179.5 754.4000000000001,189.60000000000002" fill="#000000" />
+        <path d="M717.85,205.6 L717.85,217.63 L777.8,217.63 L777.8,310.24 L774.6,310.24" fill="none" stroke="#000000" stroke-width="2.83" />
+        <polygon points="761.4,310.24 774.6,305.19 774.6,315.29" fill="#000000" />
+        <path d="M677.28,310.24 L659.88,310.24 L659.88,184.55 L684.6999999999999,184.55" fill="none" stroke="#000000" stroke-width="2.83" />
+        <polygon points="697.9,184.55 684.6999999999999,189.60000000000002 684.6999999999999,179.5" fill="#000000" />
+        <text transform="translate(676.15 365.26) scale(0.93 1)" x="-0.710 16.559 27.409 38.044 55.130 73.041" y="-0.000 -0.000 -0.000 -0.200 -0.000 0.200" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">attend</text>
+        <text transform="translate(661.85 401.14) scale(0.93 1)" x="-0.925 17.254 34.523 45.158 61.781 72.757 79.765 97.802" y="0.200 -0.000 -0.000 -0.000 -0.000 -0.000 -0.000 0.200" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">dataflow</text>
+      </g>
+      <text transform="translate(633.21 452.67) scale(0.93 1)" x="-0.742 12.162 31.577 41.943 52.304 72.009 82.859 93.494 110.580 128.921 139.394 146.779 164.633 182.566 192.497 219.998 237.637 255.815 272.708 282.854 301.033 318.302 328.937 345.561 356.536 363.544 381.581" y="1.200 0.400 1.000 -0.000 -0.200 -0.000 -0.000 -0.200 -0.000 -0.000 0.600 -0.000 -0.000 -0.000 0.400 -0.000 0.200 -0.200 -0.000 0.200 -0.000 -0.000 -0.000 -0.000 -0.000 -0.000 0.200" font-family="DejaVu Sans" font-size="30.21" font-weight="normal" fill="#000000">(b) Attention mode dataflow</text>
+    </g>
+  </g>
+</svg>

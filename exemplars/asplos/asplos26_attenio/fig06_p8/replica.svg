@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="689" height="337" viewBox="0 0 689 337">
+  <title>Overview of AttenIO</title>
+  <rect width="689" height="337" fill="#FFFFFF" />
+  <g id="components">
+    <g id="off-chip-memory">
+      <rect x="21.98" y="22.5" width="644.56" height="68.23" rx="11.4" fill="#DDEAF7" stroke="#1E4E79" stroke-width="4" />
+      <text x="344.40999999999997" y="68.1" fill="#343441" text-anchor="middle" font-family="Liberation Sans" font-size="31.65">Off-Chip Memory</text>
+    </g>
+    <g id="on-chip-cache">
+      <rect x="21.98" y="128.06" width="422.62" height="68.28999999999999" rx="11.4" fill="#FFF2CC" stroke="#FFC000" stroke-width="4" />
+      <text x="232.99" y="174.1" fill="#343441" text-anchor="middle" font-family="Liberation Sans" font-size="31.65">On-Chip Cache</text>
+    </g>
+    <g id="controller">
+      <rect x="499.41" y="128.06" width="167.34999999999997" height="68.28999999999999" rx="11.4" fill="#FBE5D6" stroke="#ED7D31" stroke-width="4" />
+      <text x="583.0350000000001" y="174.1" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="31.599999999999998">Controller</text>
+    </g>
+    <g id="kv-buffer">
+      <rect x="21.98" y="234.93" width="123.89999999999999" height="79.67000000000002" rx="13.3" fill="#FFFFFF" stroke="#000000" stroke-width="4" />
+      <text x="83.92999999999999" y="266.45" fill="#343441" text-anchor="middle" font-family="Liberation Sans" font-size="31.75">KV</text>
+      <text x="83.77999999999999" y="305" fill="#343441" text-anchor="middle" font-family="Liberation Sans" font-size="31.849999999999998">Buffer</text>
+    </g>
+    <g id="pe-array">
+      <rect x="201.96" y="234.88" width="239.04" height="79.72000000000003" rx="0" fill="#D9D9D9" stroke="#7E7E7E" stroke-width="3.2" />
+      <text x="321.73" y="285.9" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="32.4">PE Array</text>
+    </g>
+    <g id="exp-unit">
+      <rect x="499.18" y="234.88" width="167.26000000000005" height="79.72000000000003" rx="0" fill="#D9D9D9" stroke="#7E7E7E" stroke-width="3.2" />
+      <text x="582.9100000000001" y="285.6" fill="#000000" text-anchor="middle" font-family="Liberation Sans" font-size="32.0">EXP Unit</text>
+    </g>
+  </g>
+  <g id="connections" fill="#000000">
+    <g id="memory-cache">
+      <polygon points="335.1,128.3 341.1,116.30000000000001 329.1,116.30000000000001" />
+      <polygon points="335.1,88.15 329.1,100.15 341.1,100.15" />
+      <polyline points="335.1,99.15 335.1,117.30000000000001" fill="none" stroke="#000000" stroke-width="4" />
+    </g>
+    <g id="cache-array">
+      <polygon points="335.2,234.95 341.2,222.95 329.2,222.95" />
+      <polygon points="335.2,194.9 329.2,206.9 341.2,206.9" />
+      <polyline points="335.2,205.9 335.2,223.95" fill="none" stroke="#000000" stroke-width="4" />
+    </g>
+    <g id="cache-buffer">
+      <polygon points="81.4,235.0 87.4,223.0 75.4,223.0" />
+      <polyline points="81.4,195.0 81.4,224.0" fill="none" stroke="#000000" stroke-width="4" />
+    </g>
+    <g id="buffer-array">
+      <polygon points="203.1,274.8 191.1,268.8 191.1,280.8" />
+      <polyline points="146,274.8 192.1,274.8" fill="none" stroke="#000000" stroke-width="4" />
+    </g>
+    <g id="controller-cache">
+      <polygon points="442.3,153.2 454.3716566745054,159.05449443870862 454.2265895556701,147.05537132362088" />
+      <polyline points="500.2,152.5 453.2991961888304,153.06702180773436" fill="none" stroke="#000000" stroke-width="4" />
+    </g>
+    <g id="controller-array">
+      <polygon points="442.6,262.0 454.6,268.0 454.6,256.0" />
+      <polyline points="500.2,170.86 470.9,170.86 470.9,262.0 453.6,262.0" fill="none" stroke="#000000" stroke-width="4" />
+    </g>
+    <g id="array-exp">
+      <polygon points="499.8,288.65 487.8,282.65 487.8,294.65" />
+      <polygon points="442.5,288.65 454.5,294.65 454.5,282.65" />
+      <polyline points="453.5,288.65 488.8,288.65" fill="none" stroke="#000000" stroke-width="4" />
+    </g>
+  </g>
+</svg>

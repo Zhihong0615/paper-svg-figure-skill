@@ -1,0 +1,240 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1039" height="510" viewBox="0 0 1039 510">
+  <rect x="0" y="0" width="1039" height="510" rx="0" fill="#ffffff" stroke="none" stroke-width="2.015" />
+  <g id="graph">
+    <rect x="21.7" y="22.42" width="297.6" height="273.97" rx="6.15" fill="none" stroke="#404040" stroke-width="2.015" />
+    <g id="graph-highlights">
+      <rect x="71.43" y="158.48" width="70.63" height="57.04" rx="12.5" fill="none" stroke="#000000" stroke-width="2.015" stroke-dasharray="2.015 2.015" />
+      <rect x="190.6" y="54.12" width="67.92" height="164.68" rx="11" fill="none" stroke="#000000" stroke-width="2.015" stroke-dasharray="5.4 5.4" />
+      <rect x="194.6" y="58.12" width="59.92" height="156.68" rx="7" fill="none" stroke="#000000" stroke-width="2.015" stroke-dasharray="5.4 5.4" />
+    </g>
+    <g id="graph-rank-1">
+      <circle cx="103.67" cy="83.25" r="21.01" fill="#c4daed" stroke="#042433" stroke-width="2.015" />
+      <text x="103.72" y="92.8" font-family="Liberation Sans" font-size="24.85" text-anchor="middle">0</text>
+      <circle cx="225.9" cy="82.55" r="21.01" fill="#c4daed" stroke="#042433" stroke-width="2.015" />
+      <text x="225.65" y="92.1" font-family="Liberation Sans" font-size="24.35" text-anchor="middle">2</text>
+    </g>
+    <g id="graph-rank-2">
+      <circle cx="103.67" cy="191.36" r="21.01" fill="#c4daed" stroke="#042433" stroke-width="2.015" />
+      <text x="103.87" y="200.91" font-family="Liberation Sans" font-size="24.75" text-anchor="middle">1</text>
+      <circle cx="225.19" cy="191.46" r="21.01" fill="#c4daed" stroke="#042433" stroke-width="2.015" />
+      <text x="224.51" y="201.01" font-family="Liberation Sans" font-size="24.6" text-anchor="middle">3</text>
+    </g>
+    <g id="graph-arcs">
+      <line x1="204.89" y1="82.54" x2="133.752" y2="83.17" stroke="#156082" stroke-width="3.36" />
+      <polygon points="124.680,83.250 134.715,78.121 134.804,88.201" fill="#156082" />
+      <line x1="103.67" y1="113.332" x2="103.67" y2="161.288" stroke="#156082" stroke-width="3.36" />
+      <polygon points="103.670,170.360 98.630,160.280 108.710,160.280" fill="#156082" />
+      <polygon points="103.670,104.260 108.710,114.340 98.630,114.340" fill="#156082" />
+      <line x1="125.415" y1="170.615" x2="204.155" y2="103.295" stroke="#156082" stroke-width="3.36" />
+      <polygon points="211.050,97.400 206.664,107.781 200.113,100.120" fill="#156082" />
+      <polygon points="118.520,176.510 122.906,166.129 129.457,173.790" fill="#156082" />
+      <line x1="133.752" y1="191.371" x2="195.108" y2="191.449" stroke="#156082" stroke-width="3.36" />
+      <polygon points="204.180,191.460 194.094,196.487 194.106,186.407" fill="#156082" />
+      <polygon points="124.680,191.360 134.766,186.333 134.754,196.413" fill="#156082" />
+      <line x1="225.9" y1="103.55" x2="225.286" y2="161.379" stroke="#156082" stroke-width="3.36" />
+      <polygon points="225.190,170.450 220.257,160.317 230.337,160.424" fill="#156082" />
+    </g>
+    <text x="63.6" y="173.25" font-family="Liberation Sans" font-size="42" text-anchor="start">*</text>
+    <g id="graph-labels">
+      <text x="25.88" y="284.18" font-family="Liberation Sans" font-size="25.62" text-anchor="start" textLength="290.38" lengthAdjust="spacingAndGlyphs">(a) Graph Representation</text>
+    </g>
+  </g>
+  <g id="matrix">
+    <rect x="323.79" y="22" width="201.9" height="273.97" rx="4.4" fill="none" stroke="#404040" stroke-width="2.015" />
+    <g id="matrix-cells">
+      <rect x="347.27" y="64.48" width="40.84" height="40.84" rx="0" fill="#ffffff" stroke="#042433" stroke-width="2.015" />
+      <rect x="388.11" y="64.48" width="40.84" height="40.84" rx="0" fill="#c4daed" stroke="#042433" stroke-width="2.015" />
+      <rect x="428.95" y="64.48" width="40.84" height="40.84" rx="0" fill="#c4daed" stroke="#042433" stroke-width="2.015" />
+      <rect x="469.79" y="64.48" width="40.84" height="40.84" rx="0" fill="#ffffff" stroke="#042433" stroke-width="2.015" />
+      <rect x="347.27" y="105.32" width="40.84" height="40.84" rx="0" fill="#c4daed" stroke="#042433" stroke-width="2.015" />
+      <rect x="388.11" y="105.32" width="40.84" height="40.84" rx="0" fill="#ffffff" stroke="#042433" stroke-width="2.015" />
+      <rect x="428.95" y="105.32" width="40.84" height="40.84" rx="0" fill="#c4daed" stroke="#042433" stroke-width="2.015" />
+      <rect x="469.79" y="105.32" width="40.84" height="40.84" rx="0" fill="#c4daed" stroke="#042433" stroke-width="2.015" />
+      <rect x="347.27" y="146.16" width="40.84" height="40.84" rx="0" fill="#ffffff" stroke="#042433" stroke-width="2.015" />
+      <rect x="388.11" y="146.16" width="40.84" height="40.84" rx="0" fill="#c4daed" stroke="#042433" stroke-width="2.015" />
+      <rect x="428.95" y="146.16" width="40.84" height="40.84" rx="0" fill="#ffffff" stroke="#042433" stroke-width="2.015" />
+      <rect x="469.79" y="146.16" width="40.84" height="40.84" rx="0" fill="#ffffff" stroke="#042433" stroke-width="2.015" />
+      <rect x="347.87" y="187.0" width="40.84" height="40.84" rx="0" fill="#ffffff" stroke="#042433" stroke-width="2.015" />
+      <rect x="388.11" y="187.0" width="40.84" height="40.84" rx="0" fill="#c4daed" stroke="#042433" stroke-width="2.015" />
+      <rect x="428.95" y="187.0" width="40.84" height="40.84" rx="0" fill="#c4daed" stroke="#042433" stroke-width="2.015" />
+      <rect x="469.79" y="187.0" width="40.84" height="40.84" rx="0" fill="#ffffff" stroke="#042433" stroke-width="2.015" />
+    </g>
+    <text x="367.5" y="58.99" font-family="Liberation Sans" font-size="27.25" text-anchor="middle">0</text>
+    <text x="410.6" y="58.99" font-family="Liberation Sans" font-size="27.15" text-anchor="middle">1</text>
+    <text x="452.36" y="58.34" font-family="Liberation Sans" font-size="26.75" text-anchor="middle">2</text>
+    <text x="492.33" y="58.99" font-family="Liberation Sans" font-size="27.0" text-anchor="middle">3</text>
+    <text x="336.0" y="96.06" font-family="Liberation Sans" font-size="27.25" text-anchor="middle">0</text>
+    <text x="336.15" y="135.39" font-family="Liberation Sans" font-size="27.15" text-anchor="middle">1</text>
+    <text x="335.7" y="176.98" font-family="Liberation Sans" font-size="26.75" text-anchor="middle">2</text>
+    <text x="335.27" y="218.24" font-family="Liberation Sans" font-size="27.0" text-anchor="middle">3</text>
+    <rect x="383.5" y="56.55" width="49.43" height="180.55" rx="8" fill="none" stroke="#000000" stroke-width="2.015" stroke-dasharray="2.015 2.015" />
+    <rect x="418.27" y="94.55" width="103.35" height="60.78" rx="9" fill="none" stroke="#000000" stroke-width="2.015" stroke-dasharray="5.4 5.4" />
+    <rect x="422.27" y="98.55" width="95.35" height="52.78" rx="5" fill="none" stroke="#000000" stroke-width="2.015" stroke-dasharray="5.4 5.4" />
+    <line x1="407.36" y1="85.79" x2="407.36" y2="203.393" stroke="#000000" stroke-width="2.35" />
+    <polygon points="407.360,215.480 400.645,202.050 414.075,202.050" fill="#000000" />
+    <circle cx="407.36" cy="85.79" r="4.03" fill="#000000" />
+    <line x1="415.14" y1="85.59" x2="446.263" y2="85.59" stroke="#099b4b" stroke-width="2.35" />
+    <polygon points="458.350,85.590 444.920,92.305 444.920,78.875" fill="#099b4b" />
+    <circle cx="415.14" cy="85.59" r="4.03" fill="#099b4b" />
+    <line x1="415.14" y1="170.07" x2="477.593" y2="170.07" stroke="#099b4b" stroke-width="2.35" />
+    <polygon points="489.680,170.070 476.250,176.785 476.250,163.355" fill="#099b4b" />
+    <circle cx="415.14" cy="170.07" r="4.03" fill="#099b4b" />
+    <text x="371.9" y="264.15" font-family="Liberation Sans" font-size="42" text-anchor="start">*</text>
+    <g id="matrix-labels">
+      <text x="336.28" y="287.08" font-family="Liberation Sans" font-size="25.42" text-anchor="start" textLength="169.38" lengthAdjust="spacingAndGlyphs">(b) Tiled Matrix</text>
+    </g>
+  </g>
+  <g id="traditional">
+    <rect x="21.31" y="302.57" width="504.07" height="185.81" rx="3.6" fill="none" stroke="#404040" stroke-width="2.015" />
+    <rect x="26.45" y="330.06" width="493.47" height="55.9" rx="9.32" fill="#f7dfaa" stroke="none" stroke-width="2.015" />
+    <rect x="26.45" y="393.24" width="493.47" height="55.9" rx="9.32" fill="#f7dfaa" stroke="none" stroke-width="2.015" />
+    <g id="traditional-rank-1">
+      <circle cx="175.64" cy="355.82" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="175.69" y="364.47" font-family="Liberation Sans" font-size="23.55" text-anchor="middle">0</text>
+      <circle cx="294.12" cy="356.44" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="294.32" y="365.09" font-family="Liberation Sans" font-size="23.45" text-anchor="middle">1</text>
+      <circle cx="390.54" cy="357.2" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="390.29" y="365.85" font-family="Liberation Sans" font-size="23.05" text-anchor="middle">2</text>
+      <circle cx="473.35" cy="357.21" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="472.67" y="365.86" font-family="Liberation Sans" font-size="23.3" text-anchor="middle">3</text>
+    </g>
+    <g id="traditional-rank-2">
+      <circle cx="150.04" cy="417.8" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="150.24" y="426.45" font-family="Liberation Sans" font-size="23.45" text-anchor="middle">1</text>
+      <circle cx="198.01" cy="419.26" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="197.76" y="427.91" font-family="Liberation Sans" font-size="23.05" text-anchor="middle">2</text>
+      <circle cx="249.6" cy="419.66" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="249.65" y="428.31" font-family="Liberation Sans" font-size="23.55" text-anchor="middle">0</text>
+      <circle cx="293.72" cy="419.17" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="293.47" y="427.82" font-family="Liberation Sans" font-size="23.05" text-anchor="middle">2</text>
+      <circle cx="338.64" cy="419.66" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="337.96" y="428.31" font-family="Liberation Sans" font-size="23.3" text-anchor="middle">3</text>
+      <circle cx="389.56" cy="419.17" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="389.76" y="427.82" font-family="Liberation Sans" font-size="23.45" text-anchor="middle">1</text>
+      <circle cx="448.45" cy="420" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="448.65" y="428.65" font-family="Liberation Sans" font-size="23.45" text-anchor="middle">1</text>
+      <circle cx="492.93" cy="419.66" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="492.68" y="428.31" font-family="Liberation Sans" font-size="23.05" text-anchor="middle">2</text>
+    </g>
+    <line x1="161.963" y1="369.501" x2="154.642" y2="387.279" stroke="#000000" stroke-width="2.35" />
+    <polygon points="150.040,398.455 148.945,383.480 161.363,388.594" fill="#000000" />
+    <line x1="189.317" y1="369.501" x2="194.688" y2="388.293" stroke="#000000" stroke-width="2.35" />
+    <polygon points="198.010,399.915 187.863,388.848 200.776,385.157" fill="#000000" />
+    <line x1="280.443" y1="370.121" x2="258.237" y2="391.86" stroke="#000000" stroke-width="2.35" />
+    <polygon points="249.600,400.315 254.499,386.122 263.894,395.719" fill="#000000" />
+    <line x1="294.12" y1="375.785" x2="293.921" y2="387.74" stroke="#000000" stroke-width="2.35" />
+    <polygon points="293.720,399.825 287.229,386.285 300.658,386.509" fill="#000000" />
+    <line x1="307.797" y1="370.121" x2="330.003" y2="391.86" stroke="#000000" stroke-width="2.35" />
+    <polygon points="338.640,400.315 324.346,395.719 333.741,386.122" fill="#000000" />
+    <line x1="390.54" y1="376.545" x2="390.068" y2="387.749" stroke="#000000" stroke-width="2.35" />
+    <polygon points="389.560,399.825 383.416,386.124 396.834,386.689" fill="#000000" />
+    <line x1="459.673" y1="370.891" x2="452.715" y2="389.345" stroke="#000000" stroke-width="2.35" />
+    <polygon points="448.450,400.655 446.905,385.719 459.472,390.458" fill="#000000" />
+    <line x1="487.027" y1="370.891" x2="490.552" y2="388.464" stroke="#000000" stroke-width="2.35" />
+    <polygon points="492.930,400.315 483.704,388.468 496.872,385.827" fill="#000000" />
+    <rect x="128.88" y="393.31" width="43.43" height="47.56" rx="8" fill="none" stroke="#000000" stroke-width="2.015" stroke-dasharray="2.015 2.015" />
+    <rect x="367.97" y="395.05" width="43.43" height="47.56" rx="8" fill="none" stroke="#000000" stroke-width="2.015" stroke-dasharray="2.015 2.015" />
+    <rect x="426.02" y="395.05" width="43.43" height="47.56" rx="8" fill="none" stroke="#000000" stroke-width="2.015" stroke-dasharray="2.015 2.015" />
+    <line x1="144.6" y1="392.04" x2="138.014" y2="344.363" stroke="#000000" stroke-width="1.34" stroke-dasharray="5.37 4.03" />
+    <polygon points="136.360,332.390 144.850,344.775 131.546,346.613" fill="#000000" />
+    <line x1="365.7" y1="392.05" x2="343.272" y2="341.122" stroke="#000000" stroke-width="1.34" stroke-dasharray="5.37 4.03" />
+    <polygon points="338.400,330.060 349.958,339.644 337.667,345.057" fill="#000000" />
+    <line x1="432.06" y1="391.78" x2="418.125" y2="338.809" stroke="#000000" stroke-width="1.34" stroke-dasharray="5.37 4.03" />
+    <polygon points="415.050,327.120 424.961,338.400 411.973,341.816" fill="#000000" />
+    <text x="120.35" y="468.55" font-family="Liberation Sans" font-size="42" text-anchor="start">*</text>
+    <text x="357.2" y="468.55" font-family="Liberation Sans" font-size="42" text-anchor="start">*</text>
+    <text x="413.66" y="468.55" font-family="Liberation Sans" font-size="42" text-anchor="start">*</text>
+    <g id="traditional-labels">
+      <text x="47.6" y="323.18" font-family="Liberation Sans" font-size="24.28" text-anchor="start" textLength="451.34" lengthAdjust="spacingAndGlyphs">scattered none-zeros on the same column</text>
+      <text x="41.43" y="350.09" font-family="Liberation Sans" font-size="24.18" text-anchor="start" textLength="67.17" lengthAdjust="spacingAndGlyphs">rank 1</text>
+      <text x="25.31" y="378.14" font-family="Liberation Sans" font-size="24.38" text-anchor="start" textLength="98.89" lengthAdjust="spacingAndGlyphs">(row_idx)</text>
+      <text x="41.43" y="414.07" font-family="Liberation Sans" font-size="24.23" text-anchor="start" textLength="67.17" lengthAdjust="spacingAndGlyphs">rank 2</text>
+      <text x="29.24" y="442.29" font-family="Liberation Sans" font-size="24.68" text-anchor="start" textLength="91.23" lengthAdjust="spacingAndGlyphs">(col_idx)</text>
+      <text x="83.47" y="480.23" font-family="Liberation Sans" font-size="25.72" text-anchor="start" textLength="367.2" lengthAdjust="spacingAndGlyphs">(c) Traditional Sparse Fiber Tree</text>
+    </g>
+  </g>
+  <g id="bidirectional">
+    <rect x="530.73" y="22.07" width="486.77" height="466.31" rx="4.5" fill="none" stroke="#404040" stroke-width="2.015" />
+    <rect x="534.92" y="86.96" width="338.93" height="67.7" rx="11.28" fill="#f7dfaa" stroke="none" stroke-width="2.015" />
+    <rect x="534.9" y="176.87" width="339.25" height="67.7" rx="11.28" fill="#f7dfaa" stroke="none" stroke-width="2.015" />
+    <rect x="534.09" y="270.36" width="339.25" height="67.7" rx="11.28" fill="#f7dfaa" stroke="none" stroke-width="2.015" />
+    <g id="bidirectional-rank-1">
+      <circle cx="711.72" cy="118.4" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="711.77" y="127.05" font-family="Liberation Sans" font-size="23.55" text-anchor="middle">0</text>
+      <circle cx="805.29" cy="118.4" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="805.49" y="127.05" font-family="Liberation Sans" font-size="23.45" text-anchor="middle">1</text>
+    </g>
+    <g id="bidirectional-rank-2">
+      <circle cx="681.36" cy="211.65" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="681.56" y="220.3" font-family="Liberation Sans" font-size="23.45" text-anchor="middle">1</text>
+      <circle cx="760.77" cy="211.65" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="760.82" y="220.3" font-family="Liberation Sans" font-size="23.55" text-anchor="middle">0</text>
+      <circle cx="804.9" cy="211.15" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="804.65" y="219.8" font-family="Liberation Sans" font-size="23.05" text-anchor="middle">2</text>
+      <circle cx="849.81" cy="211.65" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="849.13" y="220.3" font-family="Liberation Sans" font-size="23.3" text-anchor="middle">3</text>
+    </g>
+    <g id="bidirectional-rank-3">
+      <circle cx="652.46" cy="305.49" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="652.21" y="314.14" font-family="Liberation Sans" font-size="23.05" text-anchor="middle">2</text>
+      <circle cx="711.72" cy="303.6" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="711.04" y="312.25" font-family="Liberation Sans" font-size="23.3" text-anchor="middle">3</text>
+      <circle cx="761.06" cy="302.44" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="760.81" y="311.09" font-family="Liberation Sans" font-size="23.05" text-anchor="middle">2</text>
+      <circle cx="850.65" cy="301.55" r="19.345" fill="#f2f2f2" stroke="#042433" stroke-width="2.015" />
+      <text x="850.4" y="310.2" font-family="Liberation Sans" font-size="23.05" text-anchor="middle">2</text>
+    </g>
+    <line x1="698.043" y1="132.081" x2="684.587" y2="180.657" stroke="#000000" stroke-width="2.35" />
+    <polygon points="681.360,192.305 678.474,177.570 691.417,181.155" fill="#000000" />
+    <line x1="791.613" y1="132.081" x2="766.28" y2="181.547" stroke="#000000" stroke-width="2.35" />
+    <polygon points="760.770,192.305 760.915,177.291 772.869,183.412" fill="#000000" />
+    <line x1="805.29" y1="137.745" x2="804.987" y2="179.718" stroke="#000000" stroke-width="2.35" />
+    <polygon points="804.900,191.805 798.282,178.327 811.712,178.424" fill="#000000" />
+    <line x1="818.967" y1="132.081" x2="844.3" y2="181.547" stroke="#000000" stroke-width="2.35" />
+    <polygon points="849.810,192.305 837.711,183.412 849.665,177.291" fill="#000000" />
+    <line x1="681.36" y1="230.995" x2="658.07" y2="275.439" stroke="#099b4b" stroke-width="2.35" />
+    <polygon points="652.460,286.145 652.746,271.133 664.641,277.366" fill="#099b4b" />
+    <line x1="681.36" y1="230.995" x2="705.734" y2="273.754" stroke="#099b4b" stroke-width="2.35" />
+    <polygon points="711.720,284.255 699.235,275.913 710.903,269.262" fill="#099b4b" />
+    <line x1="760.77" y1="230.995" x2="760.993" y2="271.008" stroke="#099b4b" stroke-width="2.35" />
+    <polygon points="761.060,283.095 754.270,269.703 767.700,269.628" fill="#099b4b" />
+    <line x1="849.81" y1="230.995" x2="850.452" y2="270.12" stroke="#099b4b" stroke-width="2.35" />
+    <polygon points="850.650,282.205 843.716,268.887 857.144,268.667" fill="#099b4b" />
+    <rect x="737.94" y="187.43" width="135.42" height="47.03" rx="8" fill="none" stroke="#000000" stroke-width="2.015" stroke-dasharray="2.015 2.015" />
+    <rect x="626.91" y="278.44" width="109.75" height="50.41" rx="10" fill="none" stroke="#000000" stroke-width="2.015" stroke-dasharray="5.4 5.4" />
+    <rect x="630.91" y="282.44" width="101.75" height="42.41" rx="6" fill="none" stroke="#000000" stroke-width="2.015" stroke-dasharray="5.4 5.4" />
+    <line x1="581.95" y1="156.44" x2="581.98" y2="165.363" stroke="#000000" stroke-width="2.35" />
+    <polygon points="582.020,177.450 575.260,164.042 588.690,163.998" fill="#000000" />
+    <circle cx="581.95" cy="156.44" r="4.03" fill="#000000" />
+    <line x1="582.02" y1="242.55" x2="582.003" y2="258.363" stroke="#099b4b" stroke-width="2.35" />
+    <polygon points="581.990,270.450 575.289,257.013 588.719,257.027" fill="#099b4b" />
+    <circle cx="582.02" cy="242.55" r="4.03" fill="#099b4b" />
+    <line x1="757.24" y1="188.34" x2="748.839" y2="82.769" stroke="#000000" stroke-width="1.34" stroke-dasharray="5.37 4.03" />
+    <polygon points="747.880,70.720 755.639,83.575 742.252,84.640" fill="#000000" />
+    <line x1="681.8" y1="327.15" x2="703.875" y2="353.025" stroke="#000000" stroke-width="1.34" stroke-dasharray="5.37 4.03" />
+    <polygon points="711.720,362.220 697.895,356.361 708.112,347.645" fill="#000000" />
+    <line x1="556.36" y1="333.88" x2="612.313" y2="398.861" stroke="#000000" stroke-width="1.34" stroke-dasharray="5.37 4.03" />
+    <polygon points="620.200,408.020 606.348,402.225 616.525,393.461" fill="#000000" />
+    <circle cx="556.36" cy="333.88" r="4.03" fill="#000000" />
+    <path d="M872.2 164 Q880 170 878.7 223 Q878 242 875.1 248" stroke="#156082" stroke-width="2" fill="none" />
+    <line x1="875.2" y1="248.1" x2="875.101" y2="248.266" stroke="#156082" stroke-width="2" />
+    <polygon points="871.430,254.460 872.068,245.539 878.950,249.618" fill="#156082" />
+    <text x="720.03" y="221.95" font-family="Liberation Sans" font-size="42" text-anchor="start">*</text>
+    <g id="bidirectional-labels">
+      <text x="534.46" y="57.08" font-family="Liberation Sans" font-size="24.18" text-anchor="start" textLength="474.18" lengthAdjust="spacingAndGlyphs">rank-2 fibers exhibit concentrated reuse of B</text>
+      <text x="548.37" y="115.73" font-family="Liberation Sans" font-size="24.18" text-anchor="start" textLength="67.17" lengthAdjust="spacingAndGlyphs">rank 1</text>
+      <text x="536.18" y="144.1" font-family="Liberation Sans" font-size="24.68" text-anchor="start" textLength="91.23" lengthAdjust="spacingAndGlyphs">(col_idx)</text>
+      <text x="548.44" y="205.17" font-family="Liberation Sans" font-size="24.23" text-anchor="start" textLength="67.17" lengthAdjust="spacingAndGlyphs">rank 2</text>
+      <text x="537.87" y="229.89" font-family="Liberation Sans" font-size="21.09" text-anchor="start" textLength="88.15" lengthAdjust="spacingAndGlyphs">(row_idx)</text>
+      <text x="548.4" y="298.04" font-family="Liberation Sans" font-size="24.18" text-anchor="start" textLength="67.07" lengthAdjust="spacingAndGlyphs">rank 3</text>
+      <text x="541.44" y="324.06" font-family="Liberation Sans" font-size="21.34" text-anchor="start" textLength="81.03" lengthAdjust="spacingAndGlyphs">(col_idx)</text>
+      <text x="881.31" y="205.0" font-family="Liberation Sans" font-size="24.28" text-anchor="start" textLength="131.54" lengthAdjust="spacingAndGlyphs">Push-to-Pull</text>
+      <text x="898.1" y="233.15" font-family="Liberation Sans" font-size="24.18" text-anchor="start" textLength="98.07" lengthAdjust="spacingAndGlyphs">transition</text>
+      <text x="733.97" y="363.01" font-family="Liberation Sans" font-size="23.93" text-anchor="start" textLength="210.89" lengthAdjust="spacingAndGlyphs">rank-3 fibers exhibit</text>
+      <text x="713.87" y="391.08" font-family="Liberation Sans" font-size="24.08" text-anchor="start" textLength="257.9" lengthAdjust="spacingAndGlyphs">concentrated reuse of C</text>
+      <text x="540.12" y="433.12" font-family="Liberation Sans" font-size="24.08" text-anchor="start" letter-spacing="-0.77">rank transition changes row/col-wise traversal</text>
+      <text x="586.71" y="479.88" font-family="Liberation Sans" font-size="25.37" text-anchor="start" textLength="374.13" lengthAdjust="spacingAndGlyphs">(d) Bidirectional Fiber Tree (BFT)</text>
+    </g>
+  </g>
+</svg>

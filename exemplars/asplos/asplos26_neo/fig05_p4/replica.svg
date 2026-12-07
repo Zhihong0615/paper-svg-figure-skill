@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="Liberation Sans" xmlns="http://www.w3.org/2000/svg" width="1038" height="459" viewBox="0 0 1038 459">
+  <title>DRAM traffic for rendering 60 frames</title>
+  <rect x="0" y="0" width="1038" height="459" fill="#ffffff" stroke="none" stroke-width="0" />
+  <g id="legend">
+    <rect x="180.8" y="21.4" width="779" height="48.1" fill="#ffffff" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" />
+    <g id="legend-feature">
+      <rect x="196.5" y="34.7" width="21" height="21.2" fill="#d7f3dc" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" />
+      <text x="227" y="57" font-size="33.33" text-anchor="start" font-weight="normal">Feature Extraction</text>
+    </g>
+    <g id="legend-sorting">
+      <rect x="535.1" y="34.7" width="21" height="21.2" fill="#74c69d" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" />
+      <text x="0" y="0" font-size="33.33" text-anchor="start" font-weight="normal" transform="translate(570 57) scale(1.023 0.982)">Sorting</text>
+    </g>
+    <g id="legend-raster">
+      <rect x="716.9" y="34.7" width="21" height="21.2" fill="#40916a" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" />
+      <text x="753.6" y="57" font-size="33.33" text-anchor="start" font-weight="normal">Rasterization</text>
+    </g>
+  </g>
+  <g id="gpu">
+    <g id="gpu-axes">
+      <line x1="131.18" y1="345.35" x2="141.38" y2="345.35" stroke="#000000" stroke-width="2.4" />
+      <text x="124.58" y="355.05" font-size="33.33" text-anchor="end" font-weight="normal">0</text>
+      <line x1="141.38" y1="262.06666666666666" x2="499.63" y2="262.06666666666666" stroke="#d2d3d2" stroke-width="3.1" />
+      <line x1="131.18" y1="262.06666666666666" x2="141.38" y2="262.06666666666666" stroke="#000000" stroke-width="2.4" />
+      <text x="124.58" y="272.0333333333333" font-size="33.33" text-anchor="end" font-weight="normal">100</text>
+      <line x1="141.38" y1="178.78333333333333" x2="499.63" y2="178.78333333333333" stroke="#d2d3d2" stroke-width="3.1" />
+      <line x1="131.18" y1="178.78333333333333" x2="141.38" y2="178.78333333333333" stroke="#000000" stroke-width="2.4" />
+      <text x="124.58" y="189.01666666666665" font-size="33.33" text-anchor="end" font-weight="normal">200</text>
+      <line x1="131.18" y1="95.50000000000003" x2="141.38" y2="95.50000000000003" stroke="#000000" stroke-width="2.4" />
+      <text x="124.58" y="106.00000000000003" font-size="33.33" text-anchor="end" font-weight="normal">300</text>
+      <rect x="141.38" y="95.5" width="358.25" height="249.85000000000002" fill="none" stroke="#000000" stroke-width="2.4" />
+      <text x="0" y="0" font-size="33.33" text-anchor="middle" font-weight="normal" transform="translate(45 218) rotate(-90) translate(.75 0) scale(.978 1.025)">DRAM Traffic (GB)</text>
+      <line x1="201.08833333333334" y1="345.35" x2="201.08833333333334" y2="355.55" stroke="#000000" stroke-width="2.4" />
+      <text x="0" y="0" font-size="33.33" text-anchor="middle" font-weight="normal" transform="translate(200.5 390) scale(0.995 1.025)">HD</text>
+      <line x1="320.505" y1="345.35" x2="320.505" y2="355.55" stroke="#000000" stroke-width="2.4" />
+      <text x="0" y="0" font-size="33.33" text-anchor="middle" font-weight="normal" transform="translate(323.4 390) scale(0.975 1.025)">FHD</text>
+      <line x1="439.9216666666667" y1="345.35" x2="439.9216666666667" y2="355.55" stroke="#000000" stroke-width="2.4" />
+      <text x="0" y="0" font-size="33.33" text-anchor="middle" font-weight="normal" transform="translate(441.5 390) scale(0.986 1.025)">QHD</text>
+    </g>
+    <defs>
+      <clipPath id="gpu-plot-clip">
+        <rect x="141.38" y="95.5" width="358.25" height="249.85000000000002" fill="#ffffff" stroke="none" stroke-width="0" />
+      </clipPath>
+    </defs>
+    <g id="gpu-bars" clip-path="url(#gpu-plot-clip)">
+      <g id="gpu-hd">
+        <rect x="162.26333333333332" y="338.8539" width="77.65" height="6.496100000000013" fill="#40916a" stroke="#000000" stroke-width="3.1" id="gpu-hd-raster" />
+        <rect x="162.26333333333332" y="266.14755" width="77.65" height="72.70634999999999" fill="#74c69d" stroke="#000000" stroke-width="3.1" id="gpu-hd-sorting" />
+        <rect x="162.26333333333332" y="255.90370000000001" width="77.65" height="10.243850000000009" fill="#d7f3dc" stroke="#000000" stroke-width="3.1" id="gpu-hd-feature" />
+      </g>
+      <g id="gpu-fhd">
+        <rect x="281.68" y="336.10555" width="77.65" height="9.244450000000029" fill="#40916a" stroke="#000000" stroke-width="3.1" id="gpu-fhd-raster" />
+        <rect x="281.68" y="201.01998333333336" width="77.65" height="135.08556666666664" fill="#74c69d" stroke="#000000" stroke-width="3.1" id="gpu-fhd-sorting" />
+        <rect x="281.68" y="191.02598333333336" width="77.65" height="9.994" fill="#d7f3dc" stroke="#000000" stroke-width="3.1" id="gpu-fhd-feature" />
+      </g>
+      <g id="gpu-qhd">
+        <rect x="401.0966666666667" y="332.94078333333334" width="77.65" height="12.40921666666668" fill="#40916a" stroke="#000000" stroke-width="3.1" id="gpu-qhd-raster" />
+        <rect x="401.0966666666667" y="114.40531666666669" width="77.65" height="218.53546666666665" fill="#74c69d" stroke="#000000" stroke-width="3.1" id="gpu-qhd-sorting" />
+        <rect x="401.0966666666667" y="104.74445" width="77.65" height="9.660866666666692" fill="#d7f3dc" stroke="#000000" stroke-width="3.1" id="gpu-qhd-feature" />
+      </g>
+    </g>
+    <g id="gpu-reference">
+      <line x1="141.38" y1="302.70893333333333" x2="499.63" y2="302.70893333333333" stroke="#a42a2a" stroke-width="6.05" stroke-dasharray="22.3 9.7" />
+      <text x="125.08" y="314.00893333333335" font-size="33.33" text-anchor="end" font-weight="bold" fill="#a32e2c">51.2</text>
+    </g>
+    <g id="gpu-sorting-shares">
+      <text x="200.03833333333333" y="315.15000000000003" font-size="31.35" text-anchor="middle" font-weight="bold">81%</text>
+      <text x="320.505" y="279.05" font-size="31.35" text-anchor="middle" font-weight="bold">88%</text>
+      <text x="440.9716666666667" y="236.04999999999998" font-size="31.35" text-anchor="middle" font-weight="bold">91%</text>
+    </g>
+    <text x="0" y="0" font-size="33.33" text-anchor="middle" font-weight="bold" transform="translate(317.1 433) scale(0.98 0.982)">(a) GPU Traffic</text>
+  </g>
+  <g id="gscore">
+    <g id="gscore-axes">
+      <line x1="647.5999999999999" y1="345.35" x2="657.8" y2="345.35" stroke="#000000" stroke-width="2.4" />
+      <text x="640.5" y="355.05" font-size="33.33" text-anchor="end" font-weight="normal">0</text>
+      <line x1="657.8" y1="262.06666666666666" x2="1016.05" y2="262.06666666666666" stroke="#d2d3d2" stroke-width="3.1" />
+      <line x1="647.5999999999999" y1="262.06666666666666" x2="657.8" y2="262.06666666666666" stroke="#000000" stroke-width="2.4" />
+      <text x="640.5" y="272.0333333333333" font-size="33.33" text-anchor="end" font-weight="normal">30</text>
+      <line x1="657.8" y1="178.78333333333333" x2="1016.05" y2="178.78333333333333" stroke="#d2d3d2" stroke-width="3.1" />
+      <line x1="647.5999999999999" y1="178.78333333333333" x2="657.8" y2="178.78333333333333" stroke="#000000" stroke-width="2.4" />
+      <text x="640.5" y="189.01666666666665" font-size="33.33" text-anchor="end" font-weight="normal">60</text>
+      <line x1="647.5999999999999" y1="95.49999999999997" x2="657.8" y2="95.49999999999997" stroke="#000000" stroke-width="2.4" />
+      <text x="640.5" y="105.99999999999997" font-size="33.33" text-anchor="end" font-weight="normal">90</text>
+      <rect x="657.8" y="95.5" width="358.25" height="249.85000000000002" fill="none" stroke="#000000" stroke-width="2.4" />
+      <text x="0" y="0" font-size="33.33" text-anchor="middle" font-weight="normal" transform="translate(565 218) rotate(-90) translate(.75 0) scale(.978 1.025)">DRAM Traffic (GB)</text>
+      <line x1="717.5083333333333" y1="345.35" x2="717.5083333333333" y2="355.55" stroke="#000000" stroke-width="2.4" />
+      <text x="0" y="0" font-size="33.33" text-anchor="middle" font-weight="normal" transform="translate(717 390) scale(0.995 1.025)">HD</text>
+      <line x1="836.925" y1="345.35" x2="836.925" y2="355.55" stroke="#000000" stroke-width="2.4" />
+      <text x="0" y="0" font-size="33.33" text-anchor="middle" font-weight="normal" transform="translate(840 390) scale(0.975 1.025)">FHD</text>
+      <line x1="956.3416666666667" y1="345.35" x2="956.3416666666667" y2="355.55" stroke="#000000" stroke-width="2.4" />
+      <text x="0" y="0" font-size="33.33" text-anchor="middle" font-weight="normal" transform="translate(957.7 390) scale(0.986 1.025)">QHD</text>
+    </g>
+    <defs>
+      <clipPath id="gscore-plot-clip">
+        <rect x="657.8" y="95.5" width="358.25" height="249.85000000000002" fill="#ffffff" stroke="none" stroke-width="0" />
+      </clipPath>
+    </defs>
+    <g id="gscore-bars" clip-path="url(#gscore-plot-clip)">
+      <g id="gscore-hd">
+        <rect x="678.6833333333333" y="323.69633333333337" width="77.65" height="21.653666666666652" fill="#40916a" stroke="#000000" stroke-width="3.1" id="gscore-hd-raster" />
+        <rect x="678.6833333333333" y="246.24283333333335" width="77.65" height="77.45350000000002" fill="#74c69d" stroke="#000000" stroke-width="3.1" id="gscore-hd-sorting" />
+        <rect x="678.6833333333333" y="222.3682777777778" width="77.65" height="23.87455555555556" fill="#d7f3dc" stroke="#000000" stroke-width="3.1" id="gscore-hd-feature" />
+      </g>
+      <g id="gscore-fhd">
+        <rect x="798.0999999999999" y="313.14711111111114" width="77.65" height="32.20288888888888" fill="#40916a" stroke="#000000" stroke-width="3.1" id="gscore-fhd-raster" />
+        <rect x="798.0999999999999" y="200.437" width="77.65" height="112.71011111111113" fill="#74c69d" stroke="#000000" stroke-width="3.1" id="gscore-fhd-sorting" />
+        <rect x="798.0999999999999" y="176.84005555555555" width="77.65" height="23.59694444444446" fill="#d7f3dc" stroke="#000000" stroke-width="3.1" id="gscore-fhd-feature" />
+      </g>
+      <g id="gscore-qhd">
+        <rect x="917.5166666666667" y="300.65461111111114" width="77.65" height="44.695388888888886" fill="#40916a" stroke="#000000" stroke-width="3.1" id="gscore-qhd-raster" />
+        <rect x="917.5166666666667" y="147.13566666666665" width="77.65" height="153.5189444444445" fill="#74c69d" stroke="#000000" stroke-width="3.1" id="gscore-qhd-sorting" />
+        <rect x="917.5166666666667" y="123.26111111111112" width="77.65" height="23.87455555555553" fill="#d7f3dc" stroke="#000000" stroke-width="3.1" id="gscore-qhd-feature" />
+      </g>
+    </g>
+    <g id="gscore-reference">
+      <line x1="657.8" y1="203.21311111111112" x2="1016.05" y2="203.21311111111112" stroke="#a42a2a" stroke-width="6.05" stroke-dasharray="22.3 9.7" />
+      <text x="641.5" y="218.01311111111113" font-size="33.33" text-anchor="end" font-weight="bold" fill="#a32e2c">51.2</text>
+    </g>
+    <g id="gscore-sorting-shares">
+      <text x="716.4583333333334" y="288.35" font-size="31.35" text-anchor="middle" font-weight="bold">63%</text>
+      <text x="836.925" y="258.15000000000003" font-size="31.35" text-anchor="middle" font-weight="bold">67%</text>
+      <text x="957.3916666666667" y="234.25" font-size="31.35" text-anchor="middle" font-weight="bold">69%</text>
+    </g>
+    <text x="0" y="0" font-size="33.33" text-anchor="middle" font-weight="bold" transform="translate(836.1 433) scale(0.98 0.982)">(b) GSCore Traffic</text>
+  </g>
+</svg>

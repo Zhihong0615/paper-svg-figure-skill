@@ -1,0 +1,200 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="988" height="836" viewBox="0 0 988 836">
+  <title>HBM and LPDDR accelerator throughput and specifications</title>
+  <rect width="988" height="836" fill="#FFFFFF" />
+  <g id="shared-legend">
+    <rect x="288.9" y="21" width="431.5" height="38.7" fill="none" stroke="#000000" stroke-width="1.38" />
+    <line x1="320.9" y1="40.3" x2="354.5" y2="40.3" stroke="#1A5B6D" stroke-width="3.2" stroke-linecap="round" />
+    <rect x="-5.478" y="-5.478" width="10.956" height="10.956" rx="2.8" transform="translate(337.7 40.3) rotate(45)" fill="#1A5B6D" />
+    <text x="0.0 19.969072164948454 36.29896907216495 61.690721649484544 72.58762886597938 92.55670103092784 107.06185567010309" transform="translate(358.2 48) rotate(0) translate(0.3 -0.2) scale(0.97 1)" font-size="26.26" font-family="Lato" fill="#000000" font-weight="normal">HBM-NPU</text>
+    <line x1="513.2" y1="40.3" x2="546.8" y2="40.3" stroke="#4AC7C7" stroke-width="3.2" stroke-linecap="round" />
+    <circle cx="530" cy="40.3" r="4.8" fill="#4AC7C7" />
+    <text x="0.0 12.711340206185568 29.051546391752577 47.1958762886598 67.15463917525773 83.49484536082474 92.56701030927836 112.5257731958763 128.8659793814433" transform="translate(550.5 48) rotate(0) translate(0.3 -0.2) scale(0.97 1)" font-size="26.26" font-family="Lato" fill="#000000" font-weight="normal">LPDDR-NPU</text>
+  </g>
+  <g id="llama">
+    <g id="llama-grid">
+      <rect x="131.8" y="322.32" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="311.69" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="301.06" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="291.05" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="280.42" width="371.5" height="1.36" fill="#D9D9D9" />
+      <rect x="131.8" y="269.94" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="259.32" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="249.06" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="238.57" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="228.12" width="371.5" height="1.36" fill="#D9D9D9" />
+      <rect x="131.8" y="217.57999999999998" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="206.95999999999998" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="196.76" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="186.26" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="175.57" width="371.5" height="1.36" fill="#D9D9D9" />
+      <rect x="131.8" y="165.06" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="155.03" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="144.38" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="133.87" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="123.27" width="371.5" height="1.36" fill="#D9D9D9" />
+      <rect x="131.8" y="113.05999999999999" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="102.58" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="92.05" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="131.8" y="81.58" width="371.5" height="1.36" fill="#F2F2F2" />
+      <line x1="184.87142857142857" y1="71.8" x2="184.87142857142857" y2="333.25" stroke="#D9D9D9" stroke-width="1.33" />
+      <line x1="237.94285714285715" y1="71.8" x2="237.94285714285715" y2="333.25" stroke="#D9D9D9" stroke-width="1.33" />
+      <line x1="291.01428571428573" y1="71.8" x2="291.01428571428573" y2="333.25" stroke="#D9D9D9" stroke-width="1.33" />
+      <line x1="344.0857142857143" y1="71.8" x2="344.0857142857143" y2="333.25" stroke="#D9D9D9" stroke-width="1.33" />
+      <line x1="397.15714285714284" y1="71.8" x2="397.15714285714284" y2="333.25" stroke="#D9D9D9" stroke-width="1.33" />
+      <line x1="450.22857142857146" y1="71.8" x2="450.22857142857146" y2="333.25" stroke="#D9D9D9" stroke-width="1.33" />
+    </g>
+    <rect x="131.8" y="71.8" width="371.5" height="261.45" fill="none" stroke="#000000" stroke-width="1.38" />
+    <g id="llama-hbm">
+      <polyline points="157.986,314.949 211.057,268.933 264.129,222.395 317.200,187.361 370.271,159.909 423.343,120.168 476.414,91.932" fill="none" stroke="#1A5B6D" stroke-width="3.05" />
+      <rect x="-5.5195" y="-5.5195" width="11.039" height="11.039" rx="2.8" transform="translate(157.9857142857143 314.9485) rotate(45)" fill="#1A5B6D" />
+      <rect x="-5.5195" y="-5.5195" width="11.039" height="11.039" rx="2.8" transform="translate(211.05714285714288 268.93330000000003) rotate(45)" fill="#1A5B6D" />
+      <rect x="-5.5195" y="-5.5195" width="11.039" height="11.039" rx="2.8" transform="translate(264.1285714285714 222.39520000000002) rotate(45)" fill="#1A5B6D" />
+      <rect x="-5.5195" y="-5.5195" width="11.039" height="11.039" rx="2.8" transform="translate(317.2 187.3609) rotate(45)" fill="#1A5B6D" />
+      <rect x="-5.5195" y="-5.5195" width="11.039" height="11.039" rx="2.8" transform="translate(370.27142857142854 159.90865) rotate(45)" fill="#1A5B6D" />
+      <rect x="-5.5195" y="-5.5195" width="11.039" height="11.039" rx="2.8" transform="translate(423.3428571428571 120.16825) rotate(45)" fill="#1A5B6D" />
+      <rect x="-5.5195" y="-5.5195" width="11.039" height="11.039" rx="2.8" transform="translate(476.4142857142857 91.93165000000002) rotate(45)" fill="#1A5B6D" />
+    </g>
+    <g id="llama-lpddr">
+      <polyline points="157.986,322.269 211.057,296.386 264.129,269.979 317.200,249.847 370.271,234.422 423.343,211.414 476.414,195.989" fill="none" stroke="#4AC7C7" stroke-width="3.05" />
+      <circle cx="157.9857142857143" cy="322.2691" r="6.65" fill="#4AC7C7" />
+      <circle cx="211.05714285714288" cy="296.38555" r="6.65" fill="#4AC7C7" />
+      <circle cx="264.1285714285714" cy="269.9791" r="6.65" fill="#4AC7C7" />
+      <circle cx="317.2" cy="249.84744999999998" r="6.65" fill="#4AC7C7" />
+      <circle cx="370.27142857142854" cy="234.4219" r="6.65" fill="#4AC7C7" />
+      <circle cx="423.3428571428571" cy="211.4143" r="6.65" fill="#4AC7C7" />
+      <circle cx="476.4142857142857" cy="195.98875" r="6.65" fill="#4AC7C7" />
+    </g>
+    <g id="llama-labels">
+      <text x="0.0" transform="translate(150.1 364) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">1</text>
+      <text x="0.0" transform="translate(203.2 364) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">4</text>
+      <text x="0.0" transform="translate(257.2 364) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">8</text>
+      <text x="0.0 16.065" transform="translate(301.0 364) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">12</text>
+      <text x="0.0 16.065" transform="translate(354.7 364) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">16</text>
+      <text x="0.0 16.065" transform="translate(406.45 364) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">24</text>
+      <text x="0.0 16.065" transform="translate(460.3 364) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">32</text>
+      <text x="0.0" transform="translate(109.97 343) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">0</text>
+      <text x="0.0 16.065 32.13" transform="translate(77.52 293) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">200</text>
+      <text x="0.0 16.065 32.13" transform="translate(77.52 238) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">400</text>
+      <text x="0.0 16.065 32.13" transform="translate(76.79 188) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">600</text>
+      <text x="0.0 16.065 32.13" transform="translate(77.52 136) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">800</text>
+      <text x="0.0 16.065 32.13 48.19500000000001" transform="translate(61.3 86) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">1000</text>
+      <text x="0.0 19.74226804123711 36.87628865979382 48.68041237113402 64.11340206185567 83.16494845360825 91.34020618556701 108.12371134020619 116.5257731958763 130.0" transform="translate(242.42 398.3) rotate(0) translate(0.3 -0.2) scale(0.97 1)" font-size="31.31" font-family="Lato" fill="#000000" font-weight="normal">Batch Size</text>
+      <text x="0.0 11.577319587628867 29.742268041237114 41.30927835051546 49.948453608247426 66.0618556701031 74.9278350515464 93.09278350515464 123.49484536082475 141.659793814433 160.86597938144328 172.43298969072166 191.72164948453607 211.01030927835052" transform="translate(200.38 441) rotate(0) translate(0.3 -0.2) scale(0.97 1)" font-size="33.33" font-family="Lato" fill="#000000" font-weight="normal">(a) Llama2-13B</text>
+      <text x="0.0 15.41 32.14 42.64 59.37 76.11 91.07 107.81 124.54 141.28 151.84 159.1 168.8 179.04 195.77 209.06 224.9 241.64 253.37 265.7 281.55 294.99" transform="translate(43.33 354.8) rotate(-90) translate(0.3 -0.4) scale(1 1)" font-size="28.84" font-family="Lato" fill="#000000" font-weight="normal">Throughput (token/sec)</text>
+    </g>
+  </g>
+  <g id="opt">
+    <g id="opt-grid">
+      <rect x="595" y="324.06" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="315.58" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="306.58" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="298.06" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="289.32" width="371.5" height="1.36" fill="#D9D9D9" />
+      <rect x="595" y="280.58" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="272.07" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="263.06" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="254.62" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="245.78" width="371.5" height="1.36" fill="#D9D9D9" />
+      <rect x="595" y="237.38" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="228.57999999999998" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="219.57999999999998" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="211.06" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="202.29" width="371.5" height="1.36" fill="#D9D9D9" />
+      <rect x="595" y="193.85" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="185.01999999999998" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="176.57999999999998" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="167.57999999999998" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="158.78" width="371.5" height="1.36" fill="#D9D9D9" />
+      <rect x="595" y="150.32" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="141.57999999999998" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="133.04" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="124.05999999999999" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="115.27" width="371.5" height="1.36" fill="#D9D9D9" />
+      <rect x="595" y="106.75999999999999" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="97.92999999999999" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="89.58" width="371.5" height="1.36" fill="#F2F2F2" />
+      <rect x="595" y="80.58" width="371.5" height="1.36" fill="#F2F2F2" />
+      <line x1="648.0714285714286" y1="72.7" x2="648.0714285714286" y2="333.5" stroke="#D9D9D9" stroke-width="1.33" />
+      <line x1="701.1428571428571" y1="72.7" x2="701.1428571428571" y2="333.5" stroke="#D9D9D9" stroke-width="1.33" />
+      <line x1="754.2142857142858" y1="72.7" x2="754.2142857142858" y2="333.5" stroke="#D9D9D9" stroke-width="1.33" />
+      <line x1="807.2857142857142" y1="72.7" x2="807.2857142857142" y2="333.5" stroke="#D9D9D9" stroke-width="1.33" />
+      <line x1="860.3571428571429" y1="72.7" x2="860.3571428571429" y2="333.5" stroke="#D9D9D9" stroke-width="1.33" />
+      <line x1="913.4285714285714" y1="72.7" x2="913.4285714285714" y2="333.5" stroke="#D9D9D9" stroke-width="1.33" />
+    </g>
+    <rect x="595" y="72.7" width="371.5" height="260.8" fill="none" stroke="#000000" stroke-width="1.38" />
+    <g id="opt-hbm">
+      <polyline points="621.186,306.551 674.257,237.004 727.329,162.676" fill="none" stroke="#1A5B6D" stroke-width="3.05" />
+      <rect x="-5.5195" y="-5.5195" width="11.039" height="11.039" rx="2.8" transform="translate(621.1857142857143 306.55066666666664) rotate(45)" fill="#1A5B6D" />
+      <rect x="-5.5195" y="-5.5195" width="11.039" height="11.039" rx="2.8" transform="translate(674.2571428571429 237.004) rotate(45)" fill="#1A5B6D" />
+      <rect x="-5.5195" y="-5.5195" width="11.039" height="11.039" rx="2.8" transform="translate(727.3285714285714 162.676) rotate(45)" fill="#1A5B6D" />
+    </g>
+    <g id="opt-lpddr">
+      <polyline points="621.186,317.852 674.257,278.297 727.329,235.700 780.400,201.796 833.471,173.977 886.543,131.815 939.614,100.519" fill="none" stroke="#4AC7C7" stroke-width="3.05" />
+      <circle cx="621.1857142857143" cy="317.852" r="6.65" fill="#4AC7C7" />
+      <circle cx="674.2571428571429" cy="278.2973333333333" r="6.65" fill="#4AC7C7" />
+      <circle cx="727.3285714285714" cy="235.7" r="6.65" fill="#4AC7C7" />
+      <circle cx="780.4" cy="201.796" r="6.65" fill="#4AC7C7" />
+      <circle cx="833.4714285714285" cy="173.97733333333332" r="6.65" fill="#4AC7C7" />
+      <circle cx="886.5428571428571" cy="131.81466666666665" r="6.65" fill="#4AC7C7" />
+      <circle cx="939.6142857142858" cy="100.51866666666663" r="6.65" fill="#4AC7C7" />
+    </g>
+    <g id="opt-labels">
+      <text x="0.0" transform="translate(612.6 364) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">1</text>
+      <text x="0.0" transform="translate(664.8 364) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">4</text>
+      <text x="0.0" transform="translate(718.35 364) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">8</text>
+      <text x="0.0 16.065" transform="translate(763.95 364) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">12</text>
+      <text x="0.0 16.065" transform="translate(816.3 364) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">16</text>
+      <text x="0.0 16.065" transform="translate(869.35 364) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">24</text>
+      <text x="0.0 16.065" transform="translate(923.2 364) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">32</text>
+      <text x="0.0" transform="translate(570.31 345) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">0</text>
+      <text x="0.0 16.065" transform="translate(554.45 301) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">50</text>
+      <text x="0.0 16.065 32.13" transform="translate(537.87 258) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">100</text>
+      <text x="0.0 16.065 32.13" transform="translate(537.87 214) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">150</text>
+      <text x="0.0 16.065 32.13" transform="translate(537.87 172) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">200</text>
+      <text x="0.0 16.065 32.13" transform="translate(537.87 126) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">250</text>
+      <text x="0.0 16.065 32.13" transform="translate(537.87 86) rotate(0) translate(-0.7 0) scale(1 1)" font-size="27.439999999999998" font-family="DejaVu Sans" fill="#000000" font-weight="normal">300</text>
+      <text x="0.0 19.74226804123711 36.87628865979382 48.68041237113402 64.11340206185567 83.16494845360825 91.34020618556701 108.12371134020619 116.5257731958763 130.0" transform="translate(708.05 398.3) rotate(0) translate(0.3 -0.2) scale(0.97 1)" font-size="31.31" font-family="Lato" fill="#000000" font-weight="normal">Batch Size</text>
+      <text x="0.0 11.577319587628867 31.525773195876287 43.10309278350516 51.74226804123711 76.91752577319588 96.49484536082474 112.1237113402062 123.69072164948454 142.97938144329896 162.2680412371134" transform="translate(690.22 441) rotate(0) translate(0.3 -0.2) scale(0.97 1)" font-size="33.33" font-family="Lato" fill="#000000" font-weight="normal">(b) OPT-30B</text>
+      <text x="0.0 20.876288659793815 41.75257731958763" transform="translate(738.9785714285714 172.676) rotate(0) translate(0.3 -0.2) scale(0.97 1)" font-size="26.26" font-family="Lato" fill="#1A5B6D" font-weight="bold">OOM</text>
+    </g>
+  </g>
+  <g id="accelerator-specifications">
+    <line x1="48.85" y1="485.75" x2="943.8" y2="485.75" stroke="#000000" stroke-width="5" />
+    <line x1="48.85" y1="532.25" x2="943.8" y2="532.25" stroke="#000000" stroke-width="5" />
+    <line x1="48.85" y1="766.95" x2="943.8" y2="766.95" stroke="#000000" stroke-width="5" />
+    <text x="474.36 498.81 520.82 550.15 559.93 581.94 601.50" y="520.2" font-family="Nimbus Roman" font-size="31.78" font-weight="bold">HBM-NPU</text>
+    <text x="721.27 743.27 762.84 784.84 806.85 828.85 838.63 860.63 880.19" y="520.2" font-family="Nimbus Roman" font-size="31.78" font-weight="bold">LPDDR-NPU</text>
+    <g id="spec-row-1">
+      <text x="119.90 137.02 144.35 166.36 183.47 207.92 225.03 242.15 251.93 266.60 273.93 288.60 305.72 315.50 330.17" y="561.8" font-family="Nimbus Roman" font-size="31.78" font-weight="normal"># Compute cores</text>
+      <text x="523.25 540.37 557.48" y="561.8" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">256</text>
+      <text x="787.28 804.39 821.51" y="561.8" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">256</text>
+    </g>
+    <g id="spec-row-2">
+      <text x="83.20 112.54 127.21 136.99 146.77 156.55 173.66 181.00 198.11 215.23 225.01 234.79 242.12 259.24 269.02 293.47 300.81 308.14 317.92 325.25 339.93 357.04 366.82" y="600.9" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">Matrix unit dim. / core</text>
+      <text x="506.15 523.26 540.38 557.50 574.61" y="600.9" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">32×32</text>
+      <text x="770.16 787.27 804.39 821.50 838.62" y="600.9" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">32×32</text>
+    </g>
+    <g id="spec-row-3">
+      <text x="83.20 105.20 119.88 134.55 144.32 161.44 171.22 178.56 195.67 212.78 222.56 232.34 239.68 256.80 266.57 291.02 298.36 305.69 315.48 322.81 337.48 354.59 364.37" y="640.0" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">Vector unit dim. / core</text>
+      <text x="533.03 550.14" y="640.0" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">32</text>
+      <text x="797.05 814.16" y="640.0" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">32</text>
+    </g>
+    <g id="spec-row-4">
+      <text x="102.77 119.88 134.56 149.22 166.34 173.67 190.79 207.90 225.02 242.13 249.47 269.03 286.14 305.70 327.71 344.82" y="679.1" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">Peak FP16 TFLOPS</text>
+      <text x="511.03 528.14 545.26 562.38 569.71" y="679.1" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">270.3</text>
+      <text x="775.05 792.16 809.28 826.39 833.73" y="679.1" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">270.3</text>
+    </g>
+    <g id="spec-row-5">
+      <text x="115.00 144.34 159.01 183.46 200.57 210.35 227.47 234.80 249.47 264.14 281.26 295.93 310.60 320.38 330.16" y="718.2" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">Memory capacity</text>
+      <text x="506.15 523.26 540.38 547.71 569.72" y="718.2" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">80 GB</text>
+      <text x="762.83 779.95 797.06 814.18 821.51 843.52" y="718.2" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">256 GB</text>
+    </g>
+    <g id="spec-row-6">
+      <text x="100.32 129.66 144.33 168.78 185.89 195.67 212.79 220.12 237.24 251.91 269.02 286.14 308.14 317.92 335.04 344.82" y="754.9" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">Memory bandwidth</text>
+      <text x="493.92 511.04 518.37 535.49 542.82 562.38 584.38 594.16" y="754.9" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">2.0 TB/s</text>
+      <text x="757.94 775.06 782.39 799.51 806.84 826.40 848.41 858.19" y="754.9" font-family="Nimbus Roman" font-size="31.78" font-weight="normal">1.1 TB/s</text>
+    </g>
+    <text x="0.0 12.22680412371134 29.288659793814436" transform="translate(476.7 808.6) rotate(0) translate(0.3 -0.2) scale(0.97 1)" font-size="35.35" font-family="Lato" fill="#000000" font-weight="normal">(c)</text>
+  </g>
+</svg>

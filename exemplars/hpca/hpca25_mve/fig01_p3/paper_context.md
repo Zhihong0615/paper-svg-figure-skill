@@ -1,0 +1,13 @@
+# Paper Context — Figure 1
+- **Paper**: Multi-Dimensional Vector ISA Extension for Mobile In-Cache Computing
+- **Venue**: hpca 2025
+- **PDF**: `pdf/hpca/hpca25_mve.pdf`
+
+## Caption
+> Fig. 1. cache. (b) In-SRAM computing activates two word-lines of an SRAM array using an extra row decoder. (c) Bit-Serial (blue), Bit-Hybrid, and Bit-Parallel (blue + orange) modifications to the bitline peripheral.
+
+## Citing Paragraphs in Paper
+- **[p.2]** In-Cache computing [8], [31], [34], [47], [48] repurposes cache SRAM arrays to SIMD units. Figure 1(a) shows a mobile core with half of the L2 cache repurposed for in-cache computing. Neural Cache [31], which we build upon, proposes data elements are vertically aligned to the SRAM bitlines. SRAM peripherals compute bit-serial operations in-parallel for all data elements, as shown in Figure 1(b). Therefore, a SRAM array with 256 bitlines provides 256 SIMD lanes, and a 256KB L2 cache slice with 32 SRAM arrays can embody an 8192- lane bit-serial vector engine. In this section, we describe the architecture of prior In-SRAM computing schemes:
+- **[p.2]** (a) Bit-Serial Computing (BS) [31] vertically aligns the array elements in the bitlines. By activating two word-lines of an SRAM array, Sense Amplifiers (SA) at the peripheral logic calculate the logical AND and NOR of a bit-slice across all elements of two input arrays. Extra logic is employed (blue components of Figure 1(c)) to compute the NAND, OR, and XOR of bit-slices. An n-bit integer addition is performed
+- **[p.3]** Fig. 1. (a) Mobile core with in-cache computing enabled for half of the L2 cache. (b) In-SRAM computing activates two word-lines of an SRAM array using an extra row decoder. (c) Bit-Serial (blue), Bit-Hybrid, and Bit-Parallel (blue + orange) modifications to the bitline peripheral.
+- **[p.3]** (b) Bit-Parallel [9] (BP) and Bit-Hybrid [10] (BH). BS maximizes parallelism to 8K SIMD lanes but has high arithmetic latency. VRAM [9] introduces BP, aligning n-bit data horizontally in a word-line. This reduces parallelism to 8K/n SIMD lanes yet improves latency by a factor of n. EVE [10] introduces BH by merging BS and BP schemes to balance the latency and parallelism. BH splits n-bit data into p-bit segments were segments are computed using BP, and combined using BS. BP and BH computing require communication across bitline peripherals which incurs area and frequency overheads [9]. Figure 1(c) shows the additional logic for the inter-bitline communication in orange. EVE [10] employs Manchester carry chain and routes carry-out to the next bitline for the full addition inside a segment while the C flip-flop is used for the addition between segments.

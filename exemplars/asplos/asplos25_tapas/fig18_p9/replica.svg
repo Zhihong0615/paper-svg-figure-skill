@@ -1,0 +1,257 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1041" height="686" viewBox="0 0 1041 686">
+  <title>TAPAS architecture overview</title>
+  <rect x="0" y="0" width="1041" height="686" fill="#ffffff" stroke="none" stroke-width="1.4" stroke-linejoin="round" />
+  <g id="profiles">
+    <rect x="76.55" y="21.08" width="942.42" height="129.07" fill="#f2da95" stroke="#f2da95" stroke-width="2.05" stroke-dasharray="23.23 30.97" stroke-linejoin="round" />
+    <g transform="translate(471 32.8) scale(0.7 0.6666666666666666)">
+      <path d="M0 4.2 C0 -1.4 30 -1.4 30 4.2 V31.8 C30 37.4 0 37.4 0 31.8 Z" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M0 4.2 c0 5.6 30 5.6 30 0" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M0 13.3 c0 5.6 30 5.6 30 0" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M0 22.4 c0 5.6 30 5.6 30 0" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+      <circle cx="26.8" cy="8.7" r="0.65" />
+      <circle cx="26.8" cy="17.9" r="0.65" />
+      <circle cx="26.8" cy="27.0" r="0.65" />
+    </g>
+    <text transform="translate(500.62 54.16) scale(0.75 0.858)" x="0.000 21.072 34.658 55.968 68.485 78.228 87.972 107.896" y="0" font-family="DejaVu Sans" font-size="29.707" font-weight="bold" font-style="normal">Profiles</text>
+    <rect x="85.26" y="61.54" width="164.92" height="81.95" fill="#ffbf00" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+    <rect x="257.35" y="61.54" width="126" height="82.97" fill="#ffbf00" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+    <text transform="translate(153.7 94.83) scale(0.85 0.9)" x="0.000 13.666 27.333" y="0" font-family="Lato" font-size="27.658" font-weight="normal" font-style="normal">LLM</text>
+    <text transform="translate(96.8 127.61) scale(0.85 0.9)" x="0.000 12.950 29.155 55.153 72.236 84.796 100.968 118.116 141.088 157.293" y="0" font-family="Lato" font-size="27.658" font-weight="normal" font-style="normal">Temp/Power</text>
+    <text transform="translate(267.12 91.76) scale(0.85 0.9)" x="0.000 20.011 37.355 44.708 52.160 67.128 81.510 98.658 115.741" y="0" font-family="Lato" font-size="27.658" font-weight="normal" font-style="normal">DC layout</text>
+    <path d="M116 73.7 V98.4 H140.7" fill="none" stroke="#000000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="121.17" cy="93.63" r="1.6" />
+    <circle cx="122.75" cy="88.5" r="1.6" />
+    <circle cx="128.28" cy="89.29" r="1.6" />
+    <circle cx="128.28" cy="83.76" r="1.6" />
+    <circle cx="133.41" cy="82.18" r="1.6" />
+    <circle cx="138.94" cy="82.18" r="1.6" />
+    <circle cx="138.94" cy="76.26" r="1.6" />
+    <rect x="267.08" y="100.98" width="5.12" height="33.8" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round" />
+    <rect x="275.28" y="100.98" width="5.12" height="33.8" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round" />
+    <rect x="290.64" y="100.98" width="5.12" height="33.8" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round" />
+    <rect x="298.84" y="100.98" width="5.12" height="33.8" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round" />
+    <rect x="315.23" y="100.98" width="4.1" height="33.8" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round" />
+    <rect x="323.43" y="100.98" width="5.12" height="33.8" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round" />
+    <rect x="338.79" y="100.98" width="5.12" height="33.8" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round" />
+    <rect x="346.99" y="100.98" width="5.12" height="33.8" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round" />
+    <rect x="363.37" y="100.98" width="5.12" height="33.8" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round" />
+    <rect x="371.57" y="100.98" width="5.12" height="33.8" fill="none" stroke="#000000" stroke-width="1.7" stroke-linejoin="round" />
+    <rect x="390.52" y="61.54" width="92.19" height="37.9" fill="#ffbf00" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+    <text transform="translate(414.03 89.71) scale(0.85 0.9)" x="0.000" y="0" font-family="Lato" font-size="27.658" font-weight="normal" font-style="normal">T</text>
+    <text transform="translate(426.56 95.86) scale(0.85 0.9)" x="0.000 13.688 24.903" y="0" font-family="Lato" font-size="18.439" font-weight="normal" font-style="normal">GPU</text>
+    <rect x="390.52" y="105.59" width="92.19" height="38.93" fill="#ffbf00" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+    <text transform="translate(413.43 133.76) scale(0.85 0.9)" x="0.000" y="0" font-family="Lato" font-size="27.658" font-weight="normal" font-style="normal">T</text>
+    <text transform="translate(426.75 139.91) scale(0.85 0.9)" x="0.000 4.968 16.356 21.324 32.019" y="0" font-family="Lato" font-size="18.439" font-weight="normal" font-style="normal">inlet</text>
+    <rect x="489.88" y="61.54" width="98.34" height="37.9" fill="#ffbf00" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+    <text transform="translate(505.82 89.71) scale(0.85 0.9)" x="0.000" y="0" font-family="Lato" font-size="27.658" font-weight="normal" font-style="normal">T</text>
+    <text transform="translate(516.71 95.86) scale(0.85 0.9)" x="0.000 11.432 22.821 30.088 38.570 43.538 54.927" y="0" font-family="Lato" font-size="18.439" font-weight="normal" font-style="normal">outside</text>
+    <rect x="489.88" y="106.62" width="98.34" height="36.88" fill="#ffbf00" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+    <text transform="translate(501.28999999999996 133.76) scale(0.85 0.9)" x="0.000 13.666 30.814 46.400" y="0" font-family="Lato" font-size="27.658" font-weight="normal" font-style="normal">Load</text>
+    <text transform="translate(554.5600000000001 139.91) scale(0.85 0.9)" x="0.000 13.341" y="0" font-family="Lato" font-size="18.439" font-weight="normal" font-style="normal">DC</text>
+    <rect x="595.39" y="61.54" width="122.92" height="38.93" fill="#ffbf00" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+    <text transform="translate(604.88 89.71) scale(0.85 0.9)" x="0.000 16.172 33.320 56.292 72.496" y="0" font-family="Lato" font-size="27.658" font-weight="normal" font-style="normal">Power</text>
+    <text transform="translate(675.1800000000001 95.86) scale(0.85 0.9)" x="0.000 13.688 24.903" y="0" font-family="Lato" font-size="18.439" font-weight="normal" font-style="normal">GPU</text>
+    <rect x="595.39" y="106.62" width="121.9" height="36.88" fill="#ffbf00" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+    <text transform="translate(613.36 133.76) scale(0.85 0.9)" x="0.000 13.666 30.814 46.400" y="0" font-family="Lato" font-size="27.658" font-weight="normal" font-style="normal">Load</text>
+    <text transform="translate(666.62 139.91) scale(0.85 0.9)" x="0.000 13.688 24.903" y="0" font-family="Lato" font-size="18.439" font-weight="normal" font-style="normal">GPU</text>
+    <rect x="725.49" y="61.54" width="140.34" height="38.93" fill="#ffbf00" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+    <text transform="translate(736.7700000000001 89.71) scale(0.85 0.9)" x="0.000 16.172 33.320 56.292 72.496" y="0" font-family="Lato" font-size="27.658" font-weight="normal" font-style="normal">Power</text>
+    <text transform="translate(807.07 95.86) scale(0.85 0.9)" x="0.000 9.957 20.760 28.526 38.234 49.037" y="0" font-family="Lato" font-size="18.439" font-weight="normal" font-style="normal">Server</text>
+    <rect x="725.49" y="106.62" width="140.34" height="36.88" fill="#ffbf00" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+    <text transform="translate(744.26 133.76) scale(0.85 0.9)" x="0.000 16.172 33.320 56.292 72.496" y="0" font-family="Lato" font-size="27.658" font-weight="normal" font-style="normal">Power</text>
+    <text transform="translate(814.5600000000001 139.91) scale(0.85 0.9)" x="0.000 11.324 22.756" y="0" font-family="Lato" font-size="18.439" font-weight="normal" font-style="normal">Row</text>
+    <rect x="875.05" y="61.54" width="135.22" height="38.93" fill="#ffbf00" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+    <text transform="translate(884.46 89.71) scale(0.85 0.9)" x="0.000 18.840 26.291 37.647 46.823 54.275 71.423" y="0" font-family="Lato" font-size="27.658" font-weight="normal" font-style="normal">Airflow</text>
+    <text transform="translate(964.59 95.86) scale(0.85 0.9)" x="0.000 12.560 17.528 26.010 30.978" y="0" font-family="Lato" font-size="18.439" font-weight="normal" font-style="normal">Aisle</text>
+    <rect x="875.05" y="106.62" width="135.22" height="37.9" fill="#ffbf00" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+    <text transform="translate(886.1 133.76) scale(0.85 0.9)" x="0.000 18.840 26.291 37.647 46.823 54.275 71.423" y="0" font-family="Lato" font-size="27.658" font-weight="normal" font-style="normal">Airflow</text>
+    <text transform="translate(966.23 139.91) scale(0.85 0.9)" x="0.000 9.957 20.760 28.526" y="0" font-family="Lato" font-size="18.439" font-weight="normal" font-style="normal">Serv</text>
+  </g>
+  <g id="datacenter">
+    <rect x="535.98" y="187.54" width="483.5" height="416.92" fill="#e8f2d4" stroke="#000000" stroke-width="1.4" stroke-dasharray="15.49 20.65" stroke-linejoin="round" />
+    <rect x="524.71" y="200.86" width="483.5" height="417.95" fill="#e8f2d4" stroke="#000000" stroke-width="1.4" stroke-dasharray="15.49 20.65" stroke-linejoin="round" />
+    <rect x="513.44" y="213.15" width="483.5" height="417.95" fill="#e8f2d4" stroke="#000000" stroke-width="1.4" stroke-dasharray="15.49 20.65" stroke-linejoin="round" />
+    <text transform="translate(714.98 245.42) scale(0.85 0.9)" x="0.000 20.236 28.239 41.904 49.908 67.313 75.211" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">Aisle 1</text>
+    <g id="row-1">
+      <rect x="521.7" y="261.3" width="225.4" height="361.5" fill="#badb7e" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+      <text transform="translate(531.2 293.56) scale(0.85 0.9)" x="0.000 18.244 36.662 61.651 69.549" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">Row 1</text>
+      <g id="vm-saas-b">
+        <rect x="533.93" y="310.47" width="201.8" height="45.07" fill="#b6dfa8" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+        <rect x="692.65" y="318.66" width="36.88" height="28.68" fill="#549e38" stroke="#1d3f11" stroke-width="3" stroke-linejoin="round" />
+        <text transform="translate(702.98 338.94000000000005) scale(0.75 0.858)" x="0.000 6.929" y="0" font-family="DejaVu Sans" font-size="19.463" font-weight="bold" font-style="normal">IC</text>
+        <text transform="translate(593.83 341.71000000000004) scale(0.85 0.9)" x="0.000 16.042 32.783 49.523 66.159 76.994" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">SaaS-B</text>
+      </g>
+      <g id="vm-iaas-1">
+        <rect x="533.93" y="389.34" width="201.8" height="45.07" fill="#baac8c" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+        <g transform="translate(542.7299999999999 397.44)">
+          <path d="M0 8 13.5 0 27 8 27 23 13.5 31 0 23 Z M0 8 13.5 16 27 8 M13.5 16 V31 M16 18 l4 -2 v2 l-4 2 Z M5 5 18 13" fill="none" stroke="#000000" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+        </g>
+        <text transform="translate(597.53 421.60999999999996) scale(0.85 0.9)" x="0.000 8.807 25.548 42.289 58.925 69.759" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">IaaS-1</text>
+      </g>
+      <text transform="translate(624.2 373) scale(0.85 0.9)" x="0.000" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">…</text>
+      <rect x="533.93" y="435.44" width="201.8" height="47.12" fill="none" stroke="#000000" stroke-width="1.4" stroke-dasharray="16 20" stroke-linejoin="round" />
+      <text transform="translate(612.51 467.71) scale(0.85 0.9)" x="0.000 8.807 26.771 34.775" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="italic">Idle</text>
+      <g id="saas-a-instance-1">
+        <rect x="533.42" y="484.1" width="202.83" height="124.97" fill="#b6dfa8" stroke="#bf0000" stroke-width="4" stroke-linejoin="round" />
+        <g transform="translate(538.9 488.49)">
+          <path d="M0.7 7.2 11.9 0.6 17.5 5.3 23.1 0.6 34.4 7.2 29.5 12 34.4 17 29.8 20 29.8 26 17.5 33.5 5.2 26 5.2 20 0.7 17 5.6 12 Z M5.6 12 17.5 5.3 29.5 12 17.5 19.5 Z M5.2 20 11.9 24 17.5 19.5 23.1 24 29.8 20 M17.5 19.5 V33.5 M20 27 l4 -2 v2 l-4 2 Z" fill="none" stroke="#000000" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+        </g>
+        <text transform="translate(593.42 516.88) scale(0.85 0.9)" x="0.000 16.042 32.783 49.523 66.159 76.994" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">SaaS-A</text>
+        <rect x="543.12" y="526.6" width="184.4" height="73.8" fill="#549e38" stroke="#1d3f11" stroke-width="3.2" stroke-linejoin="round" />
+        <g transform="translate(547.92 531.0) scale(1.0 1.0)">
+          <path d="M0 4.2 C0 -1.4 30 -1.4 30 4.2 V31.8 C30 37.4 0 37.4 0 31.8 Z" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M0 4.2 c0 5.6 30 5.6 30 0" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M0 13.3 c0 5.6 30 5.6 30 0" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M0 22.4 c0 5.6 30 5.6 30 0" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+          <circle cx="26.8" cy="8.7" r="0.65" />
+          <circle cx="26.8" cy="17.9" r="0.65" />
+          <circle cx="26.8" cy="27.0" r="0.65" />
+        </g>
+        <text transform="translate(585.6499999999999 555.0799999999999) scale(0.75 0.858)" x="0.000 10.576 31.846 47.214 60.563 80.130 101.400 117.957" y="0" font-family="DejaVu Sans" font-size="29.707" font-weight="bold" font-style="normal">Instance</text>
+        <text transform="translate(556.0699999999999 591.96) scale(0.75 0.858)" x="0.000 20.953 42.263 63.335 75.852 85.596 104.371 125.641 138.831 158.002 171.350 192.660" y="0" font-family="DejaVu Sans" font-size="29.707" font-weight="bold" font-style="normal">Configurator</text>
+      </g>
+    </g>
+    <g id="row-2">
+      <rect x="762.3" y="260.2" width="225.4" height="361.6" fill="#badb7e" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+      <text transform="translate(771.8 292.46) scale(0.85 0.9)" x="0.000 18.244 36.662 61.651 69.549" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">Row 2</text>
+      <g id="vm-iaas-2">
+        <rect x="771.59" y="310.47" width="202.83" height="45.07" fill="#baac8c" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+        <g transform="translate(780.39 316.07000000000005)">
+          <path d="M0 8 13.5 0 27 8 27 23 13.5 31 0 23 Z M0 8 13.5 16 27 8 M13.5 16 V31 M16 18 l4 -2 v2 l-4 2 Z M5 5 18 13" fill="none" stroke="#000000" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+        </g>
+        <text transform="translate(835.19 341.71000000000004) scale(0.85 0.9)" x="0.000 8.807 25.548 42.289 58.925 69.759" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">IaaS-2</text>
+      </g>
+      <g id="vm-saas-c">
+        <rect x="771.59" y="388.32" width="202.83" height="45.07" fill="#b6dfa8" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+        <rect x="931.34" y="396.51" width="36.88" height="28.68" fill="#549e38" stroke="#1d3f11" stroke-width="3" stroke-linejoin="round" />
+        <text transform="translate(941.6700000000001 416.79) scale(0.75 0.858)" x="0.000 6.929" y="0" font-family="DejaVu Sans" font-size="19.463" font-weight="bold" font-style="normal">IC</text>
+        <text transform="translate(831.4900000000001 419.56) scale(0.85 0.9)" x="0.000 16.042 32.783 49.523 66.159 76.994" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">SaaS-C</text>
+      </g>
+      <g transform="translate(777.58 394.17)">
+        <path d="M0.7 7.2 11.9 0.6 17.5 5.3 23.1 0.6 34.4 7.2 29.5 12 34.4 17 29.8 20 29.8 26 17.5 33.5 5.2 26 5.2 20 0.7 17 5.6 12 Z M5.6 12 17.5 5.3 29.5 12 17.5 19.5 Z M5.2 20 11.9 24 17.5 19.5 23.1 24 29.8 20 M17.5 19.5 V33.5 M20 27 l4 -2 v2 l-4 2 Z" fill="none" stroke="#000000" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+      </g>
+      <g id="vm-iaas-3">
+        <rect x="771.59" y="563.49" width="202.83" height="45.07" fill="#baac8c" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+        <g transform="translate(780.39 569.09)">
+          <path d="M0 8 13.5 0 27 8 27 23 13.5 31 0 23 Z M0 8 13.5 16 27 8 M13.5 16 V31 M16 18 l4 -2 v2 l-4 2 Z M5 5 18 13" fill="none" stroke="#000000" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+        </g>
+        <text transform="translate(835.19 594.73) scale(0.85 0.9)" x="0.000 8.807 25.548 42.289 58.925 69.759" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">IaaS-3</text>
+      </g>
+      <text transform="translate(862.2 373) scale(0.85 0.9)" x="0.000" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">…</text>
+      <g id="saas-a-instance-2">
+        <rect x="771.07" y="435.95" width="202.83" height="124.97" fill="#b6dfa8" stroke="#bf0000" stroke-width="4" stroke-linejoin="round" />
+        <g transform="translate(777.58 441.28999999999996)">
+          <path d="M0.7 7.2 11.9 0.6 17.5 5.3 23.1 0.6 34.4 7.2 29.5 12 34.4 17 29.8 20 29.8 26 17.5 33.5 5.2 26 5.2 20 0.7 17 5.6 12 Z M5.6 12 17.5 5.3 29.5 12 17.5 19.5 Z M5.2 20 11.9 24 17.5 19.5 23.1 24 29.8 20 M17.5 19.5 V33.5 M20 27 l4 -2 v2 l-4 2 Z" fill="none" stroke="#000000" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+        </g>
+        <text transform="translate(831.07 468.73) scale(0.85 0.9)" x="0.000 16.042 32.783 49.523 66.159 76.994" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">SaaS-A</text>
+        <rect x="781.7700000000001" y="478.45" width="183.4" height="73.8" fill="#549e38" stroke="#1d3f11" stroke-width="3.2" stroke-linejoin="round" />
+        <g transform="translate(789.07 482.84999999999997) scale(1.0 1.0)">
+          <path d="M0 4.2 C0 -1.4 30 -1.4 30 4.2 V31.8 C30 37.4 0 37.4 0 31.8 Z" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M0 4.2 c0 5.6 30 5.6 30 0" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M0 13.3 c0 5.6 30 5.6 30 0" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M0 22.4 c0 5.6 30 5.6 30 0" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+          <circle cx="26.8" cy="8.7" r="0.65" />
+          <circle cx="26.8" cy="17.9" r="0.65" />
+          <circle cx="26.8" cy="27.0" r="0.65" />
+        </g>
+        <text transform="translate(823.85 506.93) scale(0.75 0.858)" x="0.000 10.576 31.846 47.214 60.563 80.130 101.400 117.957" y="0" font-family="DejaVu Sans" font-size="29.707" font-weight="bold" font-style="normal">Instance</text>
+        <text transform="translate(794.27 543.81) scale(0.75 0.858)" x="0.000 20.953 42.263 63.335 75.852 85.596 104.371 125.641 138.831 158.002 171.350 192.660" y="0" font-family="DejaVu Sans" font-size="29.707" font-weight="bold" font-style="normal">Configurator</text>
+      </g>
+    </g>
+  </g>
+  <g id="cluster-vm-allocator">
+    <rect x="250.18" y="261.3" width="149.56" height="105.51" fill="#f9e807" stroke="#000000" stroke-width="2.7" stroke-linejoin="round" />
+    <g transform="translate(259.3 277.7) scale(0.9666666666666667 0.963888888888889)">
+      <path d="M0 4.2 C0 -1.4 30 -1.4 30 4.2 V31.8 C30 37.4 0 37.4 0 31.8 Z" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M0 4.2 c0 5.6 30 5.6 30 0" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M0 13.3 c0 5.6 30 5.6 30 0" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M0 22.4 c0 5.6 30 5.6 30 0" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+      <circle cx="26.8" cy="8.7" r="0.65" />
+      <circle cx="26.8" cy="17.9" r="0.65" />
+      <circle cx="26.8" cy="27.0" r="0.65" />
+    </g>
+    <text transform="translate(302.40000000000003 306.16) scale(0.75 0.858)" x="0.000 23.409" y="0" font-family="DejaVu Sans" font-size="29.707" font-weight="bold" font-style="normal">VM</text>
+    <text transform="translate(267.78000000000003 343.03000000000003) scale(0.75 0.858)" x="0.000 24.003 33.747 43.491 64.801 81.120 100.291 113.639 134.949" y="0" font-family="DejaVu Sans" font-size="29.707" font-weight="bold" font-style="normal">Allocator</text>
+  </g>
+  <g id="saas-frontends">
+    <rect x="216.38" y="404.71" width="213.07" height="222.29" fill="#f2f4d8" stroke="#000000" stroke-width="1.4" stroke-dasharray="15.49 20.65" stroke-linejoin="round" />
+    <text transform="translate(229.2 437) scale(0.85 0.9)" x="0.000 16.042 32.783 49.523 65.565 73.464 89.505 101.144 119.562 137.596 148.919 166.324 184.673 203.021" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">SaaS Frontends</text>
+    <rect x="251.2" y="448.76" width="163.9" height="144.44" fill="#dbeff2" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+    <rect x="238.91" y="461.05" width="163.9" height="144.44" fill="#dbeff2" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+    <rect x="227.64" y="473.34" width="162.88" height="144.44" fill="#dbeff2" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" />
+    <text transform="translate(236.67999999999998 505.61) scale(0.85 0.9)" x="0.000 17.055 35.404 53.752 72.101 90.519 98.522 116.556 128.264 136.163" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">Endpoint A</text>
+    <rect x="238.4" y="522" width="140.34" height="82.97" fill="#c1edfb" stroke="#000000" stroke-width="4.2" stroke-linejoin="round" />
+    <g transform="translate(246 528.7) scale(1.0 1.0)">
+      <path d="M0 4.2 C0 -1.4 30 -1.4 30 4.2 V31.8 C30 37.4 0 37.4 0 31.8 Z" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M0 4.2 c0 5.6 30 5.6 30 0" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M0 13.3 c0 5.6 30 5.6 30 0" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M0 22.4 c0 5.6 30 5.6 30 0" fill="none" stroke="#000000" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+      <circle cx="26.8" cy="8.7" r="0.65" />
+      <circle cx="26.8" cy="17.9" r="0.65" />
+      <circle cx="26.8" cy="27.0" r="0.65" />
+    </g>
+    <text transform="translate(278.42 555.0799999999999) scale(0.75 0.858)" x="0.000 16.755 38.065 57.632" y="0" font-family="DejaVu Sans" font-size="29.707" font-weight="bold" font-style="normal">Load</text>
+    <text transform="translate(254.01000000000002 591.9599999999999) scale(0.75 0.858)" x="0.000 22.221 41.788 51.532 71.099 92.369 108.926 128.849" y="0" font-family="DejaVu Sans" font-size="29.707" font-weight="bold" font-style="normal">Balancer</text>
+  </g>
+  <g id="operator">
+    <path d="M57.3 337 V322 Q58 315 71 310 L76 308 Q68 297 71 285 L97 285 Q100 297 94 308 L99 311 Q111 315 112 322 V337 Q100 344 70 341 Q62 340 57.3 337 Z" fill="none" stroke="#000000" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M68 309 Q65 297 69 286 M98 286 Q105 296 99 311" fill="none" stroke="#000000" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M67 284 H100 M70 284 Q71 272 79 270 Q81 264 89 267 Q91 268 91 271 Q98 273 99 284 M79 270 L80 276 M91 270 L89 276" fill="none" stroke="#000000" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M72 292 Q84 290 88 286 Q91 290 97 292 Q95 305 84 305 Q75 304 72 292 Z" fill="none" stroke="#000000" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M77 303 L75 309 Q83 315 93 309 L91 303 M69 312 L65 331.8 H82 M76 310 L82.5 326 V341 M94 310 L86.5 326 V341 M100 313 L104.4 332 H87 M65 332 V340 M104.4 332 V340" fill="none" stroke="#000000" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+    <text transform="translate(26.43 375.51) scale(0.85 0.9)" x="0.000 16.042 32.783 49.523 65.565 79.056 87.863 104.604 121.344" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">SaaS/IaaS</text>
+    <text transform="translate(30.099999999999998 412.39) scale(0.85 0.9)" x="0.000 23.137 41.485 58.890 70.353 86.779 98.138 116.556" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">Operator</text>
+  </g>
+  <g id="saas-user">
+    <circle cx="78.5" cy="539.3" r="15.3" fill="none" stroke="black" stroke-width="2" />
+    <path d="M46.8 592 V577 C46.8 568 66 561 78.5 561 S110.3 568 110.3 577 V592" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+    <text transform="translate(19.169999999999998 627.51) scale(0.85 0.9)" x="0.000 16.042 32.783 49.523 65.565 73.464 95.901 109.566 126.971" y="0" font-family="Lato" font-size="29.707" font-weight="normal" font-style="normal">SaaS User</text>
+  </g>
+  <g id="profiling-and-profile-consumers">
+    <path d="M548.25 150.66 L299.3880135450101 275.739525047506" fill="none" stroke="#d3cab6" stroke-width="3.07" stroke-dasharray="0.01 6.145" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M291.15 279.88 L295.93911466917996 268.8774920729206 L302.83691242084024 282.6015580220914 Z" fill="#d3cab6" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M548.25 150.66 L279.13907023261635 523.1861495450286" fill="none" stroke="#d3cab6" stroke-width="3.07" stroke-dasharray="0.01 6.145" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M273.74 530.66 L272.9135635629655 518.6888762926974 L285.3645769022672 527.6834227973598 Z" fill="#d3cab6" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M548.25 150.66 L563.5401191679338 521.4478292160084" fill="none" stroke="#d3cab6" stroke-width="3.07" stroke-dasharray="0.01 6.145" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M563.92 530.66 L555.8666406840882 521.7642592366449 L571.2135976517793 521.1313991953718 Z" fill="#d3cab6" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M548.25 150.66 L704.9107758739409 311.6914088387237" fill="none" stroke="#d3cab6" stroke-width="3.07" stroke-dasharray="0.01 6.145" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M711.34 318.3 L699.4060057960014 317.04677123439984 L710.4155459518804 306.33604644304756 Z" fill="#d3cab6" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M548.25 150.66 L798.2919690739235 475.1170096607536" fill="none" stroke="#d3cab6" stroke-width="3.07" stroke-dasharray="0.01 6.145" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M803.92 482.42 L792.2087840624905 479.80500071414485 L804.3751540853565 470.4290186073623 Z" fill="#d3cab6" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M548.25 150.66 L941.6760325010482 391.4568497659609" fill="none" stroke="#d3cab6" stroke-width="3.07" stroke-dasharray="0.01 6.145" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M949.54 396.27 L937.6668140848421 398.00731293211595 L945.6852509172543 384.90638659980584 Z" fill="#d3cab6" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M777.8 186.5 L777.8 159.5" fill="none" stroke="#d3cab6" stroke-width="3" stroke-dasharray="6 6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M777.8 150.5 L784.8 159.5 L770.8 159.5 Z" fill="#d3cab6" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <text transform="translate(787.48 176.78) scale(0.85 0.9)" x="0.000 19.147 27.304 35.460 42.084 48.707 63.892 78.296 84.833 100.018 109.649 124.892 133.048 139.672 146.295 152.919 168.104" y="0" font-family="Lato" font-size="24.585" font-weight="normal" font-style="normal">Offline profiling</text>
+    <text transform="translate(259.82 177.81) scale(0.85 0.9)" x="0.000 14.953 24.585 39.828 47.984 54.608 61.231 75.635 82.172 97.357 108.666 123.070 138.254 144.791 152.948 168.190" y="0" font-family="Lato" font-size="24.585" font-weight="normal" font-style="normal">Profile used for</text>
+    <text transform="translate(254.67 207.52) scale(0.85 0.9)" x="0.000 15.185 29.589 41.823 48.447 59.756 66.379 81.622 96.981 105.947 129.057 142.911 156.071 162.695 177.880" y="0" font-family="Lato" font-size="24.585" font-weight="normal" font-style="normal">decision-making</text>
+  </g>
+  <g id="vm-placement">
+    <path d="M113 315.3 L240.92013422289168 314.6097498955451" fill="none" stroke="#000000" stroke-width="3.07" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M250.14 314.56 L240.9615744829553 322.2896380916614 L240.87869396282804 306.92986169942884 Z" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <text transform="translate(104.2 275.2) scale(0.85 0.9)" x="0.000 7.289 21.143 34.997 48.273 59.438 72.714 86.568 100.422 113.698 120.235 136.635" y="0" font-family="Lato" font-size="24.585" font-weight="normal" font-style="normal">IaaS/SaaS VM</text>
+    <text transform="translate(126.8 304.83) scale(0.85 0.9)" x="0.000 12.235 21.953 36.357 49.951 59.640 66.264 81.507 96.691" y="0" font-family="Lato" font-size="24.585" font-weight="normal" font-style="normal">creations</text>
+    <path d="M401 314.5 H466.6 V546.8" fill="none" stroke="#000000" stroke-width="3" stroke-dasharray="6 6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M467 332.9 L524.7 332.9" fill="none" stroke="#000000" stroke-width="3" stroke-dasharray="6 6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M533.7 332.9 L524.7 340.4 L524.7 325.4 Z" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M467 412.41 L524.7 412.41" fill="none" stroke="#000000" stroke-width="3" stroke-dasharray="6 6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M533.7 412.41 L524.7 419.91 L524.7 404.91 Z" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M467 546.81 L524.7 546.81" fill="none" stroke="#000000" stroke-width="3" stroke-dasharray="6 6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M533.7 546.81 L524.7 554.31 L524.7 539.31 Z" fill="#000000" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <text transform="translate(438.2 274.3) scale(0.85 0.9)" x="0.000 16.400" y="0" font-family="Lato" font-size="24.585" font-weight="normal" font-style="normal">VM</text>
+    <text transform="translate(402.86 303.81) scale(0.85 0.9)" x="0.000 14.953 21.577 35.431 47.666 62.070 85.180 99.584 114.508" y="0" font-family="Lato" font-size="24.585" font-weight="normal" font-style="normal">Placement</text>
+  </g>
+  <g id="request-routing">
+    <path d="M113 564.6 L229.0 564.6" fill="none" stroke="#bf0000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M238 564.6 L229.0 572.6 L229.0 556.6 Z" fill="#bf0000" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <text transform="translate(142.2 522) scale(0.85 0.9)" x="0.000 12.148 24.296" y="0" font-family="Lato" font-size="24.585" font-weight="normal" font-style="normal">LLM</text>
+    <text transform="translate(115.7 551.71) scale(0.85 0.9)" x="0.000 7.289 22.300 30.456 44.860 54.579 68.983 84.167 96.402" y="0" font-family="Lato" font-size="24.585" font-weight="normal" font-style="normal">Inference</text>
+    <path d="M308.5 605 V640.8 H872.7" fill="none" stroke="#bf0000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M634.6 640.8 L634.6 618.3" fill="none" stroke="#bf0000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M634.6 609.3 L642.6 618.3 L626.6 618.3 Z" fill="#bf0000" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M872.7 640.8 L872.7 570.8" fill="none" stroke="#bf0000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M872.7 561.8 L880.7 570.8 L864.7 570.8 Z" fill="#bf0000" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <text transform="translate(397.2 661.3) scale(0.85 0.9)" x="0.000 13.276 27.130 40.985 54.752 63.719 80.465 87.002 96.720 111.124 126.309 141.494 155.898 166.889 176.578 183.115 192.746 207.989 223.174 232.863 239.487 254.672 268.295 274.831 288.686 311.796 327.038 342.223 355.846 362.383 369.006 384.191 395.182 404.496 418.350 433.535 445.769 460.173" y="0" font-family="Lato" font-size="24.585" font-weight="normal" font-style="normal">SaaS-A request routing among instances</text>
+  </g>
+</svg>

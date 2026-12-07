@@ -1,0 +1,269 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2094" height="410" viewBox="0 0 2094 410">
+  <title>Overview of PyTorchSim framework</title>
+  <defs>
+    <linearGradient id="wing" x2="100%" y2="60%">
+      <stop offset="0%" stop-color="#19202b" />
+      <stop offset="50%" stop-color="#454b55" />
+      <stop offset="100%" stop-color="#131a23" />
+    </linearGradient>
+    <linearGradient id="silver" x2="100%" y2="60%">
+      <stop offset="0%" stop-color="#899297" />
+      <stop offset="50%" stop-color="#e1e4e5" />
+      <stop offset="100%" stop-color="#858b93" />
+    </linearGradient>
+  </defs>
+  <rect width="2094" height="410" fill="#ffffff" />
+  <g id="pytorch-runtime-and-simulators">
+    <rect x="310.8" y="65.04" width="897.86" height="320.44" rx="0" fill="#d1d1d1" stroke="#000000" stroke-width="2.85" />
+    <rect x="333.28" y="87.68" width="65.56" height="290.04" rx="0" fill="#f1f2f1" stroke="#000000" stroke-width="1.9" />
+    <text transform="translate(374.6 232.7) rotate(-90)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.65" font-weight="400" textLength="172.4" lengthAdjust="spacingAndGlyphs">PyTorch runtime</text>
+    <text transform="translate(452.4 121) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.65" font-weight="400" textLength="51.65" lengthAdjust="spacingAndGlyphs">Loop</text>
+    <text transform="translate(452.4 149.1) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.65" font-weight="400" textLength="74.4" lengthAdjust="spacingAndGlyphs">level IR</text>
+    <text transform="translate(452.4 221) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.65" font-weight="400" textLength="77.35" lengthAdjust="spacingAndGlyphs">Aten IR</text>
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(508 156.77) rotate(0.0)" />
+    <polyline points="399,156.77 501.0,156.77" fill="none" stroke="#000000" stroke-width="2.85" />
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(508 233.13) rotate(0.0)" />
+    <polyline points="399,233.13 501.0,233.13" fill="none" stroke="#000000" stroke-width="2.85" />
+    <g id="custom-compiler-backend">
+      <rect x="508.32" y="88.1" width="258.42" height="161.98" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+      <text transform="translate(636.52 112.02) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="21.15" font-weight="700" textLength="250.7" lengthAdjust="spacingAndGlyphs">Custom compiler backend</text>
+      <g id="mlir-mark">
+        <path d="M565.5 118.6 l30.1 14.9 v30.1 l-30.1 15 -30.1 -15 v-30.1 Z" fill="#1b466c" />
+        <path d="M551 134 l14.5 -7.2 14.5 7.2 -7.3 3.7 -7.2 -3.5 -7 3.5 Z" fill="#3775e0" />
+        <path d="M544 138 l21.5 10.7 21.5 -10.7 v21.3 l-7.6 -3.8 v-7 l-13.9 6.8 -13.9 -6.8 v7 l-7.6 3.8 Z" fill="#ffffff" />
+        <path d="M551 162.5 l7.5 -3.7 7 3.5 7.2 -3.5 7.3 3.7 -14.5 7.3 Z" fill="#5ea8db" />
+      </g>
+      <g id="llvm-dragon" transform="translate(651 124)">
+        <path d="M37 31 Q27 32 22 20 Q19 16 19 11 Q11 4 4 8 Q3 17 9 33 Q10 27 13 23 Q20 29 27 32 Q31 27 37 35Z" fill="url(#wing)" />
+        <path d="M44 32 Q56 23 58 9 Q58 3 66 1 Q76 0 73 13 L71 21 L69 15 Q66 27 60 31 Q58 25 53 29 L46 35Z" fill="url(#wing)" />
+        <path d="M9 32 Q11 16 20 11 Q15 5 10 2" fill="none" stroke="#a4acb0" stroke-width=".9" />
+        <path d="M59 29 Q61 19 59 9 Q66 12 70 21" fill="none" stroke="#a4acb0" stroke-width=".9" />
+        <path d="M27 31 Q26 24 25 23" fill="none" stroke="#a4acb0" stroke-width=".9" />
+        <path d="M31 21 Q29 15 34 11 C40 5 51 11 52 21 Q53 31 44 39 Q37 46 25 43 C9 39 14 51 27 44 Q35 39 39 34 C45 26 48 18 42 14 Q36 10 34 16 L38 21 L35 24 L33 20Z" fill="url(#silver)" />
+        <path d="M40 38 Q34 32 31 34 Q26 38 32 38 M40 39 Q49 39 48 43 M25 44 Q40 50 44 47" fill="none" stroke="#9ea6aa" stroke-width="1.2" />
+      </g>
+      <text transform="translate(564.6 205.88) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="22.55" font-weight="400" textLength="52.35" lengthAdjust="spacingAndGlyphs">MLIR</text>
+      <text transform="translate(690.65 206.1) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.65" font-weight="400" textLength="125.75" lengthAdjust="spacingAndGlyphs">LLVM/Clang</text>
+      <polyline points="508.5,211.6 766.5,211.6" fill="none" stroke="#000000" stroke-width="1.9" stroke-dasharray="1.9 1.9" />
+      <text transform="translate(636.45 239.92) rotate(0)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="23.1" font-weight="400" textLength="134.1" lengthAdjust="spacingAndGlyphs">External ops.</text>
+    </g>
+    <text transform="translate(539.35 41.92) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="700" textLength="169.05" lengthAdjust="spacingAndGlyphs">Mapping choice</text>
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(539 87) rotate(90.0)" />
+    <polyline points="539,51.4 539.0,80.0" fill="none" stroke="#000000" stroke-width="2.85" />
+    <text transform="translate(732.6 43.1) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="700" textLength="124.4" lengthAdjust="spacingAndGlyphs">NPU config.</text>
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(734 87) rotate(90.0)" />
+    <polyline points="734,51.4 734.0,80.0" fill="none" stroke="#000000" stroke-width="2.85" />
+    <rect x="851.8" y="150.6" width="138.2" height="74.5" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+    <text transform="translate(920.5 181.1) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="70.1" lengthAdjust="spacingAndGlyphs">Timing</text>
+    <text transform="translate(921 208.85) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="99.4" lengthAdjust="spacingAndGlyphs">simulator</text>
+    <rect x="851.8" y="241.58" width="138.2" height="74.48" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+    <text transform="translate(920.5 272.08000000000004) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="109" lengthAdjust="spacingAndGlyphs">Functional</text>
+    <text transform="translate(921 299.83000000000004) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="99.4" lengthAdjust="spacingAndGlyphs">simulator</text>
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(852.7 175.5) rotate(0.0)" />
+    <polyline points="767,175.5 845.7,175.5" fill="none" stroke="#000000" stroke-width="2.85" />
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(852 266.6) rotate(0.0)" />
+    <polyline points="829.9,175.5 829.9,266.6 845.0,266.6" fill="none" stroke="#000000" stroke-width="2.85" />
+    <text transform="translate(789.65 226.68) rotate(-90)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="20.2" font-weight="400" textLength="81" lengthAdjust="spacingAndGlyphs">Machine</text>
+    <text transform="translate(817.25 226.78) rotate(-90)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="20.2" font-weight="400" textLength="45.35" lengthAdjust="spacingAndGlyphs">code</text>
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(852.2 304.57) rotate(0.0)" />
+    <polyline points="399,304.57 845.2,304.57" fill="none" stroke="#000000" stroke-width="2.85" />
+    <text transform="translate(514.85 290.92) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="138.4" lengthAdjust="spacingAndGlyphs">Input tensors</text>
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(399.8 329.43) rotate(180.0)" />
+    <polyline points="990.3,278.9 1013,278.9 1013,329.43 406.8,329.43" fill="none" stroke="#000000" stroke-width="2.85" />
+    <text transform="translate(514.13 352.02) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.65" font-weight="400" textLength="159.75" lengthAdjust="spacingAndGlyphs">Output tensors</text>
+    <rect x="1112.16" y="98.84" width="66.68" height="108.38" rx="11" fill="#a6c9eb" stroke="#000000" stroke-width="1.9" />
+    <text transform="translate(1145.75 162.2) rotate(0)" text-anchor="middle" letter-spacing="0.38" font-family="Lato" font-size="23.1" font-weight="400" textLength="44.7" lengthAdjust="spacingAndGlyphs">TOG</text>
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1110.8 134.9) rotate(0.0)" />
+    <polyline points="767,134.9 1103.8,134.9" fill="none" stroke="#000000" stroke-width="2.85" />
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1110.8 176) rotate(0.0)" />
+    <polyline points="990.5,176 1103.8,176.0" fill="none" stroke="#000000" stroke-width="2.85" />
+    <text transform="translate(1047.47 204.1) rotate(0)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="23.65" font-weight="400" textLength="96.3" lengthAdjust="spacingAndGlyphs">Compute</text>
+    <text transform="translate(1048.93 230.82) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="76.4" lengthAdjust="spacingAndGlyphs">latency</text>
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1237.8 135) rotate(0.0)" />
+    <polyline points="1179,135 1230.8,135.0" fill="none" stroke="#000000" stroke-width="2.85" />
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1238.7 258.2) rotate(0.0)" />
+    <polyline points="990.5,258.2 1231.7,258.2" fill="none" stroke="#000000" stroke-width="2.85" stroke-dasharray="3 2.8" />
+    <text transform="translate(1116.92 285.82) rotate(0)" text-anchor="middle" letter-spacing="-0.57" font-family="Lato" font-size="23.1" font-weight="400" textLength="107.85" lengthAdjust="spacingAndGlyphs">(Optional)</text>
+    <text transform="translate(1114.09 312.92) rotate(0)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="23.1" font-weight="400" textLength="170.05" lengthAdjust="spacingAndGlyphs">Data-dependent</text>
+    <text transform="translate(1116.2 340.82) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="102.35" lengthAdjust="spacingAndGlyphs">attributes</text>
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1237.8 369.76) rotate(0.0)" />
+    <polyline points="399,369.76 1230.8,369.76" fill="none" stroke="#000000" stroke-width="2.85" />
+    <text transform="translate(816.9 362) rotate(0)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="23.1" font-weight="400" textLength="121" lengthAdjust="spacingAndGlyphs">TOG lookup</text>
+  </g>
+  <g id="tog-cache">
+    <rect x="1239.02" y="65.04" width="59.26" height="319.94" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.85" />
+    <text transform="translate(1275.95 226.26) rotate(-90)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="22.55" font-weight="400" textLength="111.7" lengthAdjust="spacingAndGlyphs">TOG cache</text>
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1328.2 135.1) rotate(0.0)" />
+    <polyline points="1298.5,135.1 1321.2,135.1" fill="none" stroke="#000000" stroke-width="2.85" />
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1328.2 258.1) rotate(0.0)" />
+    <polyline points="1298.5,258.1 1321.2,258.1" fill="none" stroke="#000000" stroke-width="2.85" stroke-dasharray="3 2.8" />
+  </g>
+  <g id="request-generator-and-scheduler">
+    <text transform="translate(122.6 38.1) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.65" font-weight="700" textLength="163" lengthAdjust="spacingAndGlyphs">Request profile</text>
+    <rect x="21.84" y="61.72" width="202.5" height="45.84" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.85" />
+    <text transform="translate(122.42 93.12) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.65" font-weight="400" textLength="159.35" lengthAdjust="spacingAndGlyphs">Load generator</text>
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(123.2 61.7) rotate(90.0)" />
+    <polyline points="123.2,43.7 123.2,54.7" fill="none" stroke="#000000" stroke-width="2.85" />
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(123.4 125.1) rotate(90.0)" />
+    <polyline points="123.4,108 123.4,118.1" fill="none" stroke="#000000" stroke-width="2.85" />
+    <rect x="22.16" y="127.02" width="202.82" height="260.76" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.85" />
+    <text transform="translate(123.12 152.92) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="166.95" lengthAdjust="spacingAndGlyphs">Request queues</text>
+    <rect x="45.2" y="168.6" width="30.5" height="127.5" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+    <polyline points="45.2,181.97 75.7,181.97" fill="none" stroke="#000000" stroke-width="1.9" />
+    <polyline points="45.2,195.37 75.7,195.37" fill="none" stroke="#000000" stroke-width="1.9" />
+    <polyline points="45.2,268.77 75.7,268.77" fill="none" stroke="#000000" stroke-width="1.9" />
+    <polyline points="45.2,282.46999999999997 75.7,282.46999999999997" fill="none" stroke="#000000" stroke-width="1.9" />
+    <circle cx="58.65" cy="225.5" r="1.8" />
+    <circle cx="58.65" cy="231.9" r="1.8" />
+    <circle cx="58.65" cy="238.3" r="1.8" />
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(61.1 318.5) rotate(90.0)" />
+    <polyline points="61.1,296 61.1,311.5" fill="none" stroke="#000000" stroke-width="2.85" />
+    <rect x="89.7" y="168.6" width="30.5" height="127.5" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+    <polyline points="89.7,181.45 120.2,181.45" fill="none" stroke="#000000" stroke-width="1.9" />
+    <polyline points="89.7,194.85 120.2,194.85" fill="none" stroke="#000000" stroke-width="1.9" />
+    <polyline points="89.7,268.25 120.2,268.25" fill="none" stroke="#000000" stroke-width="1.9" />
+    <polyline points="89.7,281.95 120.2,281.95" fill="none" stroke="#000000" stroke-width="1.9" />
+    <circle cx="107.5" cy="227.3" r="1.8" />
+    <circle cx="107.5" cy="233.70000000000002" r="1.8" />
+    <circle cx="107.5" cy="240.10000000000002" r="1.8" />
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(105.60000000000001 318.5) rotate(90.0)" />
+    <polyline points="105.60000000000001,296 105.60000000000001,311.5" fill="none" stroke="#000000" stroke-width="2.85" />
+    <rect x="172.7" y="168.6" width="30.5" height="127.5" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+    <polyline points="172.7,181.29999999999998 203.2,181.29999999999998" fill="none" stroke="#000000" stroke-width="1.9" />
+    <polyline points="172.7,194.7 203.2,194.7" fill="none" stroke="#000000" stroke-width="1.9" />
+    <polyline points="172.7,268.1 203.2,268.1" fill="none" stroke="#000000" stroke-width="1.9" />
+    <polyline points="172.7,281.8 203.2,281.8" fill="none" stroke="#000000" stroke-width="1.9" />
+    <circle cx="188.6" cy="227.3" r="1.8" />
+    <circle cx="188.6" cy="233.70000000000002" r="1.8" />
+    <circle cx="188.6" cy="240.10000000000002" r="1.8" />
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(188.6 318.5) rotate(90.0)" />
+    <polyline points="188.6,296 188.6,311.5" fill="none" stroke="#000000" stroke-width="2.85" />
+    <circle cx="138.8" cy="222.1" r="1.95" />
+    <circle cx="144.9" cy="222.1" r="1.95" />
+    <circle cx="151.0" cy="222.1" r="1.95" />
+    <rect x="42.9" y="318.68" width="161.32" height="59.04" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+    <text transform="translate(123.25 341.92) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="85" lengthAdjust="spacingAndGlyphs">Request</text>
+    <text transform="translate(122.9 372.1) rotate(0)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="23.65" font-weight="400" textLength="101" lengthAdjust="spacingAndGlyphs">scheduler</text>
+    <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(333.4 347.1) rotate(0.0)" />
+    <polyline points="204.3,347.1 326.4,347.1" fill="none" stroke="#000000" stroke-width="2.85" />
+    <text transform="translate(262.1 231.28) rotate(-90)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.65" font-weight="400" textLength="181" lengthAdjust="spacingAndGlyphs">Model/operation</text>
+    <text transform="translate(289.43 230.9) rotate(-90)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.65" font-weight="400" textLength="69" lengthAdjust="spacingAndGlyphs">launch</text>
+  </g>
+  <g id="togsim">
+    <rect x="1327.74" y="65.48" width="744.3" height="319.96" rx="0" fill="#dceaf7" stroke="#000000" stroke-width="2.85" />
+    <text transform="translate(1381.8 93.1) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="22.55" font-weight="700" textLength="84.35" lengthAdjust="spacingAndGlyphs">TOGSim</text>
+    <g id="parser">
+      <rect x="1342.14" y="107.52" width="110.46" height="259.1" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+      <text transform="translate(1397.22 141.2) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="45.65" lengthAdjust="spacingAndGlyphs">TOG</text>
+      <text transform="translate(1397.65 171.82) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="66.4" lengthAdjust="spacingAndGlyphs">parser</text>
+      <rect x="1352.54" y="187.84" width="90.8" height="40.08" rx="7" fill="#a6c9eb" stroke="#000000" stroke-width="1.9" />
+      <text transform="translate(1398.2 217.1) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="45.7" lengthAdjust="spacingAndGlyphs">TOG</text>
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1396.6 321.9) rotate(90.0)" />
+      <polyline points="1396.6,228.5 1396.6,314.9" fill="none" stroke="#000000" stroke-width="2.85" />
+      <text transform="translate(1418.42 275.58) rotate(-90)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="20.6" font-weight="400" textLength="61.3" lengthAdjust="spacingAndGlyphs">Create</text>
+      <text transform="translate(1443.23 272.6) rotate(-90)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="21.15" font-weight="400" textLength="38.65" lengthAdjust="spacingAndGlyphs">tiles</text>
+      <rect x="1352.9" y="322.0" width="88.3" height="27.5" rx="4.3" fill="#a6c9eb" stroke="#000000" stroke-width="2" />
+      <rect x="1358.2" y="326.7" width="18.1" height="18.2" rx="0" fill="#f1aa84" stroke="#000000" stroke-width="1.9" />
+      <rect x="1394.1000000000001" y="326.7" width="18.1" height="18.2" rx="0" fill="#f1aa84" stroke="#000000" stroke-width="1.9" />
+      <rect x="1417.0" y="326.7" width="18.1" height="18.2" rx="0" fill="#f1aa84" stroke="#000000" stroke-width="1.9" />
+      <circle cx="1379.9" cy="336.9" r="0.75" />
+      <circle cx="1382.4" cy="336.9" r="0.75" />
+      <circle cx="1384.9" cy="336.9" r="0.75" />
+    </g>
+    <g id="tile-scheduler">
+      <rect x="1476.26" y="107.52" width="128.44" height="259.1" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1476.3 237.1) rotate(0.0)" />
+      <polyline points="1453.4,237.1 1469.3,237.1" fill="none" stroke="#000000" stroke-width="2.85" />
+      <text transform="translate(1539.9 141.1) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="37.65" lengthAdjust="spacingAndGlyphs">Tile</text>
+      <text transform="translate(1539.9 172.02) rotate(0)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="23.65" font-weight="400" textLength="101" lengthAdjust="spacingAndGlyphs">scheduler</text>
+      <rect x="1504.4" y="199.1" width="88.3" height="27.5" rx="4.3" fill="#a6c9eb" stroke="#000000" stroke-width="2" />
+      <rect x="1500.4" y="204.29999999999998" width="88.3" height="27.5" rx="4.3" fill="#a6c9eb" stroke="#000000" stroke-width="2" />
+      <rect x="1496.4" y="209.5" width="88.3" height="27.5" rx="4.3" fill="#a6c9eb" stroke="#000000" stroke-width="2" />
+      <rect x="1492.4" y="214.7" width="88.3" height="27.5" rx="4.3" fill="#a6c9eb" stroke="#000000" stroke-width="2" />
+      <rect x="1497.7" y="219.39999999999998" width="18.1" height="18.2" rx="0" fill="#f1aa84" stroke="#000000" stroke-width="1.9" />
+      <rect x="1533.6000000000001" y="219.39999999999998" width="18.1" height="18.2" rx="0" fill="#f1aa84" stroke="#000000" stroke-width="1.9" />
+      <rect x="1556.5" y="219.39999999999998" width="18.1" height="18.2" rx="0" fill="#f1aa84" stroke="#000000" stroke-width="1.9" />
+      <circle cx="1519.4" cy="229.6" r="0.75" />
+      <circle cx="1521.9" cy="229.6" r="0.75" />
+      <circle cx="1524.4" cy="229.6" r="0.75" />
+      <rect x="1501.91" y="304.4" width="88.3" height="27.5" rx="4.3" fill="#a6c9eb" stroke="#000000" stroke-width="2" />
+      <rect x="1497.91" y="309.6" width="88.3" height="27.5" rx="4.3" fill="#a6c9eb" stroke="#000000" stroke-width="2" />
+      <rect x="1493.91" y="314.8" width="88.3" height="27.5" rx="4.3" fill="#a6c9eb" stroke="#000000" stroke-width="2" />
+      <rect x="1489.91" y="320.0" width="88.3" height="27.5" rx="4.3" fill="#a6c9eb" stroke="#000000" stroke-width="2" />
+      <rect x="1495.21" y="324.7" width="18.1" height="18.2" rx="0" fill="#f1aa84" stroke="#000000" stroke-width="1.9" />
+      <rect x="1531.1100000000001" y="324.7" width="18.1" height="18.2" rx="0" fill="#f1aa84" stroke="#000000" stroke-width="1.9" />
+      <rect x="1554.01" y="324.7" width="18.1" height="18.2" rx="0" fill="#f1aa84" stroke="#000000" stroke-width="1.9" />
+      <circle cx="1516.91" cy="334.9" r="0.75" />
+      <circle cx="1519.41" cy="334.9" r="0.75" />
+      <circle cx="1521.91" cy="334.9" r="0.75" />
+      <circle cx="1539.5" cy="267.2" r="1.95" />
+      <circle cx="1539.5" cy="274.8" r="1.95" />
+      <circle cx="1539.5" cy="282.4" r="1.95" />
+    </g>
+    <g id="npu-cores">
+      <path d="M1610.7 129.60000000000002 h21.4 v-16 l22.4 34.2 -22.4 34.2 v-16 h-21.4 Z" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+      <rect x="1621.8" y="138.70000000000002" width="16.6" height="18.2" rx="0" fill="#f1aa84" stroke="#000000" stroke-width="1.9" />
+      <rect x="1659.1" y="109.60000000000001" width="71.1" height="76.4" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+      <text transform="translate(1694.8 141.10000000000002) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="22.55" font-weight="400" textLength="45.65" lengthAdjust="spacingAndGlyphs">NPU</text>
+      <text transform="translate(1694.6 168.70000000000002) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="45.85" lengthAdjust="spacingAndGlyphs">core</text>
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1768.8 147.8) rotate(0.0)" />
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1730.4 147.8) rotate(180.0)" />
+      <polyline points="1737.4,147.8 1761.8,147.8" fill="none" stroke="#000000" stroke-width="2.85" />
+      <path d="M1610.7 314.59999999999997 h21.4 v-16 l22.4 34.2 -22.4 34.2 v-16 h-21.4 Z" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+      <rect x="1621.8" y="323.69999999999993" width="16.6" height="18.2" rx="0" fill="#f1aa84" stroke="#000000" stroke-width="1.9" />
+      <rect x="1659.1" y="293.2" width="71.1" height="76.4" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+      <text transform="translate(1694.8 324.7) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="22.55" font-weight="400" textLength="45.65" lengthAdjust="spacingAndGlyphs">NPU</text>
+      <text transform="translate(1694.6 352.29999999999995) rotate(0)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="45.85" lengthAdjust="spacingAndGlyphs">core</text>
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1768.8 331.4) rotate(0.0)" />
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1730.4 331.4) rotate(180.0)" />
+      <polyline points="1737.4,331.4 1761.8,331.4" fill="none" stroke="#000000" stroke-width="2.85" />
+      <circle cx="1691.3" cy="229.9" r="1.95" />
+      <circle cx="1691.3" cy="237.5" r="1.95" />
+      <circle cx="1691.3" cy="245.1" r="1.95" />
+    </g>
+    <g id="interconnect-and-memory">
+      <rect x="1768.5" y="109.7" width="44.04" height="259.84" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+      <text transform="translate(1797.45 239.4) rotate(-90)" text-anchor="middle" letter-spacing="0" font-family="Lato" font-size="23.1" font-weight="400" textLength="134.65" lengthAdjust="spacingAndGlyphs">Interconnect</text>
+      <rect x="1846.44" y="110.06" width="88.96" height="69.6" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+      <rect x="1970.84" y="110.06" width="87.24" height="69.6" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+      <text transform="translate(1890.4 138.16) rotate(0)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="23.65" font-weight="400" textLength="60.95" lengthAdjust="spacingAndGlyphs">Mem.</text>
+      <text transform="translate(1890.3 165.86) rotate(0)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="23.65" font-weight="400" textLength="39.7" lengthAdjust="spacingAndGlyphs">ctrl.</text>
+      <text transform="translate(2013.55 151.96) rotate(0)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="23.1" font-weight="400" textLength="66.7" lengthAdjust="spacingAndGlyphs">DRAM</text>
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1846.5 144.96) rotate(0.0)" />
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1812.9 144.96) rotate(180.0)" />
+      <polyline points="1819.9,144.96 1839.5,144.96" fill="none" stroke="#000000" stroke-width="2.85" />
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1970.7 144.96) rotate(0.0)" />
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1935.7 144.96) rotate(180.0)" />
+      <polyline points="1942.7,144.96 1963.7,144.96" fill="none" stroke="#000000" stroke-width="2.85" />
+      <rect x="1846.44" y="189.56" width="88.96" height="69.6" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+      <rect x="1970.84" y="189.56" width="87.24" height="69.6" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+      <text transform="translate(1890.4 217.66) rotate(0)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="23.65" font-weight="400" textLength="60.95" lengthAdjust="spacingAndGlyphs">Mem.</text>
+      <text transform="translate(1890.3 245.36) rotate(0)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="23.65" font-weight="400" textLength="39.7" lengthAdjust="spacingAndGlyphs">ctrl.</text>
+      <text transform="translate(2013.55 231.46) rotate(0)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="23.1" font-weight="400" textLength="66.7" lengthAdjust="spacingAndGlyphs">DRAM</text>
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1846.5 224.46) rotate(0.0)" />
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1812.9 224.46) rotate(180.0)" />
+      <polyline points="1819.9,224.46 1839.5,224.46" fill="none" stroke="#000000" stroke-width="2.85" />
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1970.7 224.46) rotate(0.0)" />
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1935.7 224.46) rotate(180.0)" />
+      <polyline points="1942.7,224.46 1963.7,224.46" fill="none" stroke="#000000" stroke-width="2.85" />
+      <rect x="1846.44" y="300.1" width="88.96" height="69.6" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+      <rect x="1970.84" y="300.1" width="87.24" height="69.6" rx="0" fill="#ffffff" stroke="#000000" stroke-width="1.9" />
+      <text transform="translate(1890.4 328.20000000000005) rotate(0)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="23.65" font-weight="400" textLength="60.95" lengthAdjust="spacingAndGlyphs">Mem.</text>
+      <text transform="translate(1890.3 355.90000000000003) rotate(0)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="23.65" font-weight="400" textLength="39.7" lengthAdjust="spacingAndGlyphs">ctrl.</text>
+      <text transform="translate(2013.55 342.0) rotate(0)" text-anchor="middle" letter-spacing="0.19" font-family="Lato" font-size="23.1" font-weight="400" textLength="66.7" lengthAdjust="spacingAndGlyphs">DRAM</text>
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1846.5 335.0) rotate(0.0)" />
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1812.9 335.0) rotate(180.0)" />
+      <polyline points="1819.9,335.0 1839.5,335.0" fill="none" stroke="#000000" stroke-width="2.85" />
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1970.7 335.0) rotate(0.0)" />
+      <path d="M0 0 L-8.8 -4.5 V4.5 Z" fill="#000000" transform="translate(1935.7 335.0) rotate(180.0)" />
+      <polyline points="1942.7,335.0 1963.7,335.0" fill="none" stroke="#000000" stroke-width="2.85" />
+      <circle cx="1890.5" cy="272.1" r="1.95" />
+      <circle cx="1890.5" cy="279.70000000000005" r="1.95" />
+      <circle cx="1890.5" cy="287.3" r="1.95" />
+      <circle cx="2012.7" cy="272.1" r="1.95" />
+      <circle cx="2012.7" cy="279.70000000000005" r="1.95" />
+      <circle cx="2012.7" cy="287.3" r="1.95" />
+    </g>
+  </g>
+</svg>

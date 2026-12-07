@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="917" height="430" viewBox="0 0 917 430">
+  <title>Latency and memory usage by output token count</title>
+  <rect width="917" height="430" fill="#ffffff" />
+  <g id="latency">
+    <g id="latency-grid" stroke="#afb0af" stroke-width="1.97" stroke-dasharray="7.2885 3.1518">
+      <line x1="125.7595" y1="336.45" x2="125.7595" y2="74.46" />
+      <line x1="198.4435" y1="336.45" x2="198.4435" y2="74.46" />
+      <line x1="271.4125" y1="336.45" x2="271.4125" y2="74.46" />
+      <line x1="344.3815" y1="336.45" x2="344.3815" y2="74.46" />
+      <line x1="417.3505" y1="336.45" x2="417.3505" y2="74.46" />
+      <line x1="111.18" y1="270.9525" x2="431.93" y2="270.9525" />
+      <line x1="111.18" y1="205.455" x2="431.93" y2="205.455" />
+      <line x1="111.18" y1="139.9575" x2="431.93" y2="139.9575" />
+    </g>
+    <g id="latency-axes" stroke="#000000" stroke-width="2.955">
+      <rect x="111.18" y="74.46" width="320.75" height="261.99" fill="none" />
+      <line x1="125.7595" y1="336.45" x2="125.7595" y2="343.34" />
+      <line x1="198.4435" y1="336.45" x2="198.4435" y2="343.34" />
+      <line x1="271.4125" y1="336.45" x2="271.4125" y2="343.34" />
+      <line x1="344.3815" y1="336.45" x2="344.3815" y2="343.34" />
+      <line x1="417.3505" y1="336.45" x2="417.3505" y2="343.34" />
+      <line x1="104.28" y1="336.45" x2="111.18" y2="336.45" />
+      <line x1="104.28" y1="270.9525" x2="111.18" y2="270.9525" />
+      <line x1="104.28" y1="205.455" x2="111.18" y2="205.455" />
+      <line x1="104.28" y1="139.9575" x2="111.18" y2="139.9575" />
+      <line x1="104.28" y1="74.46" x2="111.18" y2="74.46" />
+    </g>
+    <g id="latency-pimba">
+      <polyline points="125.760,269.446 198.443,258.754 271.412,246.931 344.381,234.863 417.350,222.795" fill="none" stroke="#e76e51" stroke-width="2.955" />
+      <circle cx="125.7595" cy="269.4461" r="8.87" fill="#e76e51" stroke="#000000" stroke-width="2.955" />
+      <circle cx="198.4435" cy="258.7536" r="8.87" fill="#e76e51" stroke="#000000" stroke-width="2.955" />
+      <circle cx="271.4125" cy="246.9313" r="8.87" fill="#e76e51" stroke="#000000" stroke-width="2.955" />
+      <circle cx="344.3815" cy="234.8634" r="8.87" fill="#e76e51" stroke="#000000" stroke-width="2.955" />
+      <circle cx="417.3505" cy="222.7955" r="8.87" fill="#e76e51" stroke="#000000" stroke-width="2.955" />
+    </g>
+    <g id="latency-neupims">
+      <polyline points="125.760,205.668 198.443,193.993 271.412,180.713 344.381,152.631 417.350,138.811" fill="none" stroke="#3d9d8e" stroke-width="2.955" />
+      <rect x="116.8895" y="196.7979" width="17.74" height="17.74" fill="#3d9d8e" stroke="#000000" stroke-width="2.955" />
+      <rect x="189.5735" y="185.1229" width="17.74" height="17.74" fill="#3d9d8e" stroke="#000000" stroke-width="2.955" />
+      <rect x="262.5425" y="171.8433" width="17.74" height="17.74" fill="#3d9d8e" stroke="#000000" stroke-width="2.955" />
+      <rect x="335.5115" y="143.7613" width="17.74" height="17.74" fill="#3d9d8e" stroke="#000000" stroke-width="2.955" />
+      <rect x="408.4805" y="129.9413" width="17.74" height="17.74" fill="#3d9d8e" stroke="#000000" stroke-width="2.955" />
+    </g>
+    <g id="latency-labels">
+      <text x="0.000" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(123.700 370.020) rotate(0) translate(-7.824 0) scale(0.9 1)">1</text>
+      <text x="0.000 16.720 33.439" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(191.913 370.020) rotate(0) translate(-22.872 0) scale(0.9 1)">256</text>
+      <text x="0.000 16.720 33.439" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(268.272 370.020) rotate(0) translate(-22.872 0) scale(0.9 1)">512</text>
+      <text x="0.000 16.720 33.439" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(339.241 370.020) rotate(0) translate(-22.872 0) scale(0.9 1)">768</text>
+      <text x="0.000 16.720 25.998 42.718 59.438" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(415.980 370.020) rotate(0) translate(-34.571 0) scale(0.9 1)">1,024</text>
+      <text x="0.000 16.720" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(78.670 340.450) rotate(0) translate(-15.348 0) scale(0.9 1)">48</text>
+      <text x="0.000 16.720" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(78.670 277.680) rotate(0) translate(-15.348 0) scale(0.9 1)">52</text>
+      <text x="0.000 16.720" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(78.670 214.910) rotate(0) translate(-15.348 0) scale(0.9 1)">56</text>
+      <text x="0.000 16.720" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(78.670 152.140) rotate(0) translate(-15.348 0) scale(0.9 1)">60</text>
+      <text x="0.000 16.720" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(78.670 89.370) rotate(0) translate(-15.348 0) scale(0.9 1)">64</text>
+      <text x="0.000 21.681 38.768 48.996 65.930 83.017 93.245 102.829 117.586 134.214 149.198 165.305 182.392 191.977 212.402 229.489 255.212 272.146 288.253 299.277" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(127.520 403.930) rotate(0) translate(-0.300 0) scale(0.9 1)">Output Token Numbers</text>
+      <text x="0.000 15.250 31.327 41.554 57.662 74.749 88.866 104.116 113.700 125.429 151.151 164.809" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(40.820 279.250) rotate(-90) translate(-0.300 0) scale(0.9 1)">Latency (ms)</text>
+    </g>
+  </g>
+  <g id="memory">
+    <g id="memory-grid" stroke="#afb0af" stroke-width="1.97" stroke-dasharray="7.2885 3.1518">
+      <line x1="574.7995" y1="336.45" x2="574.7995" y2="74.46" />
+      <line x1="647.4835" y1="336.45" x2="647.4835" y2="74.46" />
+      <line x1="720.4525" y1="336.45" x2="720.4525" y2="74.46" />
+      <line x1="793.4215" y1="336.45" x2="793.4215" y2="74.46" />
+      <line x1="866.3905" y1="336.45" x2="866.3905" y2="74.46" />
+      <line x1="560.22" y1="270.9525" x2="880.97" y2="270.9525" />
+      <line x1="560.22" y1="205.455" x2="880.97" y2="205.455" />
+      <line x1="560.22" y1="139.9575" x2="880.97" y2="139.9575" />
+    </g>
+    <g id="memory-axes" stroke="#000000" stroke-width="2.955">
+      <rect x="560.22" y="74.46" width="320.75" height="261.99" fill="none" />
+      <line x1="574.7995" y1="336.45" x2="574.7995" y2="343.34" />
+      <line x1="647.4835" y1="336.45" x2="647.4835" y2="343.34" />
+      <line x1="720.4525" y1="336.45" x2="720.4525" y2="343.34" />
+      <line x1="793.4215" y1="336.45" x2="793.4215" y2="343.34" />
+      <line x1="866.3905" y1="336.45" x2="866.3905" y2="343.34" />
+      <line x1="553.32" y1="336.45" x2="560.22" y2="336.45" />
+      <line x1="553.32" y1="270.9525" x2="560.22" y2="270.9525" />
+      <line x1="553.32" y1="205.455" x2="560.22" y2="205.455" />
+      <line x1="553.32" y1="139.9575" x2="560.22" y2="139.9575" />
+      <line x1="553.32" y1="74.46" x2="560.22" y2="74.46" />
+    </g>
+    <g id="memory-pimba">
+      <polyline points="574.800,223.401 647.483,213.413 720.452,203.392 793.421,193.371 866.390,183.350" fill="none" stroke="#e76e51" stroke-width="2.955" />
+      <circle cx="574.7995" cy="223.4013" r="8.87" fill="#e76e51" stroke="#000000" stroke-width="2.955" />
+      <circle cx="647.4835" cy="213.4129" r="8.87" fill="#e76e51" stroke="#000000" stroke-width="2.955" />
+      <circle cx="720.4525" cy="203.3918" r="8.87" fill="#e76e51" stroke="#000000" stroke-width="2.955" />
+      <circle cx="793.4215" cy="193.3707" r="8.87" fill="#e76e51" stroke="#000000" stroke-width="2.955" />
+      <circle cx="866.3905" cy="183.3496" r="8.87" fill="#e76e51" stroke="#000000" stroke-width="2.955" />
+    </g>
+    <g id="memory-neupims">
+      <polyline points="574.800,167.663 647.483,147.686 720.452,127.611 793.421,107.569 866.390,87.494" fill="none" stroke="#3d9d8e" stroke-width="2.955" />
+      <rect x="565.9295" y="158.7929" width="17.74" height="17.74" fill="#3d9d8e" stroke="#000000" stroke-width="2.955" />
+      <rect x="638.6135" y="138.8162" width="17.74" height="17.74" fill="#3d9d8e" stroke="#000000" stroke-width="2.955" />
+      <rect x="711.5825" y="118.7412" width="17.74" height="17.74" fill="#3d9d8e" stroke="#000000" stroke-width="2.955" />
+      <rect x="784.5515" y="98.699" width="17.74" height="17.74" fill="#3d9d8e" stroke="#000000" stroke-width="2.955" />
+      <rect x="857.5205" y="78.624" width="17.74" height="17.74" fill="#3d9d8e" stroke="#000000" stroke-width="2.955" />
+    </g>
+    <g id="memory-labels">
+      <text x="0.000" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(570.860 370.020) rotate(0) translate(-7.824 0) scale(0.9 1)">1</text>
+      <text x="0.000 16.720 33.439" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(639.073 370.020) rotate(0) translate(-22.872 0) scale(0.9 1)">256</text>
+      <text x="0.000 16.720 33.439" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(715.432 370.020) rotate(0) translate(-22.872 0) scale(0.9 1)">512</text>
+      <text x="0.000 16.720 33.439" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(786.401 370.020) rotate(0) translate(-22.872 0) scale(0.9 1)">768</text>
+      <text x="0.000 16.720 25.998 42.718 59.438" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(863.140 370.020) rotate(0) translate(-34.571 0) scale(0.9 1)">1,024</text>
+      <text x="0.000" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(525.050 340.450) rotate(0) translate(-7.824 0) scale(0.9 1)">0</text>
+      <text x="0.000 16.720" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(525.050 277.680) rotate(0) translate(-15.348 0) scale(0.9 1)">20</text>
+      <text x="0.000 16.720" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(525.050 214.910) rotate(0) translate(-15.348 0) scale(0.9 1)">40</text>
+      <text x="0.000 16.720" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(525.050 152.140) rotate(0) translate(-15.348 0) scale(0.9 1)">60</text>
+      <text x="0.000 16.720" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(525.050 89.370) rotate(0) translate(-15.348 0) scale(0.9 1)">80</text>
+      <text x="0.000 21.681 38.768 48.996 65.930 83.017 93.245 102.829 117.586 134.214 149.198 165.305 182.392 191.977 212.402 229.489 255.212 272.146 288.253 299.277" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(580.170 403.930) rotate(0) translate(-0.300 0) scale(0.9 1)">Output Token Numbers</text>
+      <text x="0.000 23.610 39.717 65.440 82.068 93.092 108.341 117.926 138.014 151.672 167.749 184.683 200.790 210.375 222.103 242.528 260.564" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(487.190 322.330) rotate(-90) translate(-0.300 0) scale(0.9 1)">Memory Usage (GB)</text>
+    </g>
+  </g>
+  <g id="legend">
+    <rect x="327" y="21.98" width="307.58" height="40.6" fill="#ffffff" stroke="#000000" stroke-width="2.95" stroke-linejoin="round" />
+    <circle cx="349.34" cy="42.27" r="10.8" fill="#d96e4c" stroke="#000000" stroke-width="3.94" stroke-linejoin="round" />
+    <text x="0.000 16.873 23.885 49.608 66.542" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(375.930 53.100) rotate(0) translate(-0.300 0) scale(0.9 1)">Pimba</text>
+    <rect x="474.92" y="31.47" width="21.6" height="21.6" fill="#539d8e" stroke="#000000" stroke-width="3.94" stroke-linejoin="round" />
+    <text x="0.000 20.425 36.532 53.620 70.492 81.914 105.524" y="0" font-family="DejaVu Sans" stroke="#000000" stroke-width="0.12" font-size="27.5" transform="translate(517.520 53.100) rotate(0) translate(-0.300 0) scale(0.9 1)">NeuPIMs</text>
+  </g>
+</svg>

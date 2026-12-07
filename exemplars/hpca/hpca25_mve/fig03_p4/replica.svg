@@ -1,0 +1,226 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="971" height="558" viewBox="0 0 971 558" font-family="Liberation Sans">
+  <title>Strided load from 2D memory into 18 physical SIMD lanes</title>
+  <rect width="971" height="558" fill="#FFFFFF" />
+  <g id="memory-layout">
+    <text transform="translate(24.20 45.96) scale(0.996 0.996)" font-size="33.07" fill="#000000" font-weight="bold" font-style="normal">(a)</text>
+    <text transform="translate(73.31 46.16) scale(0.997 0.99)" font-size="33.07" fill="#000000" font-weight="normal" font-style="normal">2D Memory Layout</text>
+    <g id="memory-layout-value-6">
+      <rect x="89.26" y="187.83" width="53.56" height="53.56" fill="#A9D18E" stroke="#002060" stroke-width="1.65" />
+      <text transform="translate(98.05 223.76) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[6]</text>
+    </g>
+    <g id="memory-layout-value-7">
+      <rect x="142.82" y="188.19" width="53.56" height="53.56" fill="#548234" stroke="#002060" stroke-width="1.65" />
+      <text transform="translate(151.51 225.91) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[7]</text>
+    </g>
+    <g id="memory-layout-value-8">
+      <rect x="197.10000000000002" y="187.83" width="53.56" height="53.92" fill="#375722" stroke="#002060" stroke-width="1.65" />
+      <text transform="translate(205.51 225.55) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[8]</text>
+    </g>
+    <g id="memory-layout-value-3">
+      <rect x="89.26" y="134.27" width="53.56" height="53.92" fill="#F3B183" stroke="#002060" stroke-width="1.65" />
+      <text transform="translate(98.49 171.63) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[3]</text>
+    </g>
+    <g id="memory-layout-value-4">
+      <rect x="143.18" y="134.98000000000002" width="53.2" height="53.56" fill="#C45A11" stroke="#000000" stroke-width="1.24" />
+      <text transform="translate(151.52 172.35) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[4]</text>
+    </g>
+    <g id="memory-layout-value-5">
+      <rect x="197.10000000000002" y="134.62" width="53.56" height="53.56" fill="#843B0B" stroke="#002060" stroke-width="1.65" />
+      <text transform="translate(208.24 171.27) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[5]</text>
+    </g>
+    <g id="memory-layout-value-0">
+      <rect x="88.9" y="81.06" width="53.92" height="53.92" fill="#8EAADC" stroke="#002060" stroke-width="1.65" />
+      <text transform="translate(98.28 118.43) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[0]</text>
+    </g>
+    <g id="memory-layout-value-1">
+      <rect x="142.82" y="81.06" width="53.56" height="53.92" fill="#2E5497" stroke="#002060" stroke-width="1.65" />
+      <text transform="translate(151.65 119.15) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[1]</text>
+    </g>
+    <g id="memory-layout-value-2">
+      <rect x="196.74" y="81.42" width="53.92" height="53.56" fill="#203764" stroke="#002060" stroke-width="1.65" />
+      <text transform="translate(205.24 118.43) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[2]</text>
+    </g>
+  </g>
+  <g id="logical-register">
+    <text transform="translate(381.81 44.88) scale(0.996 0.996)" font-size="33.07" fill="#000000" font-weight="bold" font-style="normal">(b)</text>
+    <text transform="translate(432.59 45.08) scale(0.997 0.99)" font-size="33.07" fill="#000000" font-weight="normal" font-style="normal">3D logical register representation</text>
+    <text transform="translate(414.27 96.13) scale(0.995 0.992)" font-size="29.84" fill="#000000" font-weight="normal" font-style="italic">Dimension</text>
+    <text transform="translate(419.63 131.72) scale(0.995 0.992)" font-size="29.84" fill="#000000" font-weight="normal" font-style="italic">Count = 3</text>
+    <g id="plane-2-row-1">
+      <g id="plane-2-row-1-value-8">
+        <rect x="756.8100000000001" y="125.99000000000001" width="53.92" height="53.56" fill="#375722" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(765.43 163.72) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[8]</text>
+      </g>
+    </g>
+    <g id="plane-2-row-0">
+      <g id="plane-2-row-0-value-6">
+        <rect x="649.33" y="72.43" width="53.56" height="53.56" fill="#A9D18E" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(657.97 108.36) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[6]</text>
+      </g>
+      <g id="plane-2-row-0-value-7">
+        <rect x="702.53" y="72.43" width="53.92" height="53.56" fill="#548234" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(711.43 110.16) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[7]</text>
+      </g>
+      <g id="plane-2-row-0-value-8">
+        <rect x="756.8100000000001" y="72.43" width="53.92" height="53.56" fill="#375722" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(765.43 109.80) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[8]</text>
+      </g>
+    </g>
+    <g id="plane-1-row-1">
+      <g id="plane-1-row-1-value-5">
+        <rect x="709.72" y="173.09" width="53.56" height="53.56" fill="#843B0B" stroke="#602B04" stroke-width="1.65" />
+        <text transform="translate(718.37 208.65) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[5]</text>
+      </g>
+    </g>
+    <g id="plane-1-row-0">
+      <g id="plane-1-row-0-value-3">
+        <rect x="602.24" y="119.17" width="53.56" height="53.92" fill="#F3B183" stroke="#602B04" stroke-width="1.65" />
+        <text transform="translate(612.77 154.02) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[3]</text>
+      </g>
+      <g id="plane-1-row-0-value-4">
+        <rect x="655.8" y="119.17" width="53.56" height="53.92" fill="#C45A11" stroke="#602B04" stroke-width="1.65" />
+        <text transform="translate(666.34 154.02) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[4]</text>
+      </g>
+      <g id="plane-1-row-0-value-5">
+        <rect x="710.08" y="119.17" width="53.56" height="53.92" fill="#843B0B" stroke="#602B04" stroke-width="1.65" />
+        <text transform="translate(719.42 154.73) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[5]</text>
+      </g>
+    </g>
+    <g id="plane-0-row-1">
+      <g id="plane-0-row-1-value-0">
+        <rect x="556.9399999999999" y="216.22000000000003" width="53.92" height="53.56" fill="#8EAADC" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(567.48 253.23) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[0]</text>
+      </g>
+      <g id="plane-0-row-1-value-1">
+        <rect x="610.8599999999999" y="216.22000000000003" width="53.92" height="53.56" fill="#2E5497" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(620.85 254.31) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[1]</text>
+      </g>
+      <g id="plane-0-row-1-value-2">
+        <rect x="664.78" y="216.22000000000003" width="53.92" height="53.56" fill="#203764" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(674.44 253.59) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[2]</text>
+      </g>
+    </g>
+    <g id="plane-0-row-0">
+      <g id="plane-0-row-0-value-0">
+        <rect x="557.3" y="162.3" width="53.92" height="53.92" fill="#8EAADC" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(567.22 200.75) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[0]</text>
+      </g>
+      <g id="plane-0-row-0-value-1">
+        <rect x="611.2199999999999" y="162.3" width="53.92" height="53.92" fill="#2E5497" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(620.59 201.47) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[1]</text>
+      </g>
+      <g id="plane-0-row-0-value-2">
+        <rect x="665.14" y="162.3" width="53.92" height="53.92" fill="#203764" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(674.18 200.75) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[2]</text>
+      </g>
+    </g>
+    <g id="dim1-turn">
+      <path d="M556.6 176.7 C537 176.7 521 191.2 521 209.2 V218.1 C521 232.9 532 245.9 547.7 249.6 V254 L556.6 246.2 547.7 236.2 V240.7 C533.5 237.3 523.1 226.5 521.3 213.6 C523.8 197.6 538.8 185.6 556.6 185.6 Z" fill="#000000" stroke="#000000" stroke-width="1.65" />
+    </g>
+    <g id="dim0-turn">
+      <path d="M627.4 270.1 C627.4 289.6 642.1 305.4 660.2 305.4 H669 C683.9 305.4 696.9 294.5 700.7 279 H705.1 L697.3 270.1 687.5 279 H691.9 C688.6 292.9 678 303.3 664.6 305.1 C648.3 302.7 636.2 287.8 636.2 270.1 Z" fill="#000000" stroke="#000000" stroke-width="1.65" />
+    </g>
+    <g id="dim2-turn">
+      <path d="M808.9 221.6 C800.4 228.6 784.9 227.1 771.8 218 L767.1 224.7 C782 235.2 799.9 235.5 807 225.3 L811.8 218.5 C817.6 210.2 814.4 197 803.9 186.6 L806.3 183.2 795.2 184.6 796.8 196.7 799.2 193.3 C808 202.1 811.7 213 808.9 221.6 Z" fill="#000000" stroke="#000000" stroke-width="1.65" />
+    </g>
+    <text transform="translate(475.28 340.74) scale(0.996 1.028)" font-size="29.84" fill="#000000" font-weight="bold" font-style="normal">DIM0:</text>
+    <text transform="translate(564.70 340.94) scale(0.995 0.992)" font-size="29.84" fill="#000000" font-weight="normal" font-style="italic">Length = 3, Stride = 1</text>
+    <text transform="translate(394.42 187.96) scale(0.996 1.028)" font-size="29.84" fill="#000000" font-weight="bold" font-style="normal">DIM1:</text>
+    <text transform="translate(364.80 223.75) scale(0.995 0.992)" font-size="29.84" fill="#000000" font-weight="normal" font-style="italic">Length = 2</text>
+    <text transform="translate(371.39 259.33) scale(0.995 0.992)" font-size="29.84" fill="#000000" font-weight="normal" font-style="italic">Stride = 0</text>
+    <text transform="translate(832.44 219.23) scale(0.996 1.028)" font-size="29.84" fill="#000000" font-weight="bold" font-style="normal">DIM2:</text>
+    <text transform="translate(802.82 255.02) scale(0.995 0.992)" font-size="29.84" fill="#000000" font-weight="normal" font-style="italic">Length = 3</text>
+    <text transform="translate(809.41 290.60) scale(0.995 0.992)" font-size="29.84" fill="#000000" font-weight="normal" font-style="italic">Stride = 3</text>
+  </g>
+  <g id="physical-register">
+    <text transform="translate(23.74 384.95) scale(0.996 0.996)" font-size="33.07" fill="#000000" font-weight="bold" font-style="normal">(c)</text>
+    <text transform="translate(77.07 386.59) scale(0.997 0.99)" font-size="33.07" fill="#000000" font-weight="normal" font-style="normal">Physical register data layout</text>
+    <g id="lanes-block-0">
+      <g id="lanes-block-0-value-0">
+        <rect x="21.31" y="412.86" width="51.41" height="51.41" fill="#8EAADC" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(29.90 448.07) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[0]</text>
+      </g>
+      <g id="lanes-block-0-value-1">
+        <rect x="72.72" y="412.86" width="51.41" height="51.41" fill="#2E5497" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(80.99 448.79) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[1]</text>
+      </g>
+      <g id="lanes-block-0-value-2">
+        <rect x="124.49" y="412.86" width="51.41" height="51.41" fill="#203764" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(132.29 448.07) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[2]</text>
+      </g>
+    </g>
+    <g id="lanes-block-1">
+      <g id="lanes-block-1-value-0">
+        <rect x="175.89" y="412.86" width="51.41" height="51.41" fill="#8EAADC" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(184.48 448.07) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[0]</text>
+      </g>
+      <g id="lanes-block-1-value-1">
+        <rect x="227.29999999999998" y="412.86" width="51.41" height="51.41" fill="#2E5497" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(235.57 448.79) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[1]</text>
+      </g>
+      <g id="lanes-block-1-value-2">
+        <rect x="279.07" y="412.86" width="51.41" height="51.41" fill="#203764" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(286.87 448.07) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[2]</text>
+      </g>
+    </g>
+    <g id="lanes-block-2">
+      <g id="lanes-block-2-value-3">
+        <rect x="331.55" y="412.86" width="51.41" height="51.41" fill="#F3B183" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(339.52 446.99) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[3]</text>
+      </g>
+      <g id="lanes-block-2-value-4">
+        <rect x="383.32000000000005" y="412.5" width="50.69" height="51.05" fill="#C45A11" stroke="#000000" stroke-width="1.24" />
+        <text transform="translate(390.54 446.63) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[4]</text>
+      </g>
+      <g id="lanes-block-2-value-5">
+        <rect x="434.73" y="412.86" width="51.41" height="51.41" fill="#843B0B" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(444.57 446.99) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[5]</text>
+      </g>
+    </g>
+    <g id="lanes-block-3">
+      <g id="lanes-block-3-value-3">
+        <rect x="485.41" y="412.86" width="51.41" height="51.41" fill="#F3B183" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(493.38 446.99) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[3]</text>
+      </g>
+      <g id="lanes-block-3-value-4">
+        <rect x="537.1800000000001" y="412.14" width="50.69" height="51.05" fill="#C45A11" stroke="#000000" stroke-width="1.24" />
+        <text transform="translate(544.40 445.91) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[4]</text>
+      </g>
+      <g id="lanes-block-3-value-5">
+        <rect x="588.59" y="412.86" width="51.41" height="51.41" fill="#843B0B" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(598.43 446.99) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[5]</text>
+      </g>
+    </g>
+    <g id="lanes-block-4">
+      <g id="lanes-block-4-value-6">
+        <rect x="640.34" y="413.58000000000004" width="51.41" height="51.41" fill="#A9D18E" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(647.89 446.27) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[6]</text>
+      </g>
+      <g id="lanes-block-4-value-7">
+        <rect x="691.39" y="413.58000000000004" width="51.41" height="51.41" fill="#548234" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(698.99 448.43) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[7]</text>
+      </g>
+      <g id="lanes-block-4-value-8">
+        <rect x="743.5200000000001" y="413.58000000000004" width="51.41" height="51.41" fill="#375722" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(750.69 448.07) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[8]</text>
+      </g>
+    </g>
+    <g id="lanes-block-5">
+      <g id="lanes-block-5-value-6">
+        <rect x="794.92" y="413.58000000000004" width="51.41" height="51.41" fill="#A9D18E" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(802.47 446.27) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[6]</text>
+      </g>
+      <g id="lanes-block-5-value-7">
+        <rect x="845.9699999999999" y="413.58000000000004" width="51.41" height="51.41" fill="#548234" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(853.57 448.43) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[7]</text>
+      </g>
+      <g id="lanes-block-5-value-8">
+        <rect x="898.1" y="413.58000000000004" width="51.41" height="51.41" fill="#375722" stroke="#002060" stroke-width="1.65" />
+        <text transform="translate(905.27 448.07) scale(1.0 0.989)" font-size="33.07" fill="#FFFFFF" font-weight="normal" font-style="normal">[8]</text>
+      </g>
+    </g>
+    <path d="M47.9 477.5 q0 12.6 2 12.6 H485.34999999999997 q2 0 2 12.6 q0 -12.6 2 -12.6 H924.8 q2 0 2 -12.6" fill="none" stroke="#000000" stroke-width="2.47" />
+    <text transform="translate(388.64 537.21) scale(0.997 1.026)" font-size="29.84" fill="#000000" font-weight="normal" font-style="normal">18 SIMD lanes</text>
+  </g>
+</svg>

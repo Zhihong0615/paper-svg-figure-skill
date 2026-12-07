@@ -1,0 +1,11 @@
+# Paper Context — Figure 14
+- **Paper**: AUM: Unleashing the Efficiency Potential of Shared Processors with Accelerator Units for LLM Serving
+- **Venue**: hpca 2026
+- **PDF**: `pdf/hpca/hpca26_aum.pdf`
+
+## Caption
+> Fig. 14: Comparison of CPU performance-per-watt efficiency with variable AU application scenarios and sharing selections. All the results are normalized to ALL-AU under chatbot scenario. AUM outperforms SOTA sharing baselines by 4.7%.
+
+## Citing Paragraphs in Paper
+- **[p.10]** We first evaluate AUM in improving CPU efficiency, which is the primary design goal. We compare the performance- per-watt efficiency of the CPU platform when sharing AU- accelerated LLM serving with background co-running applica- tions. As shown in Figure 14, AUM achieves the best efficiency on the CPU platform, resulting from precisely harvesting AU underutilized resources for shared applications. On average, AUM improves 8.8%, 6.7%, and 4.7% efficiency compared with AU-exclusive and AUV-oblivious sharing baselines. More specifically, we have two observations. Firstly, sharing AU needs to select co-running applications carefully. Sharing with memory-intensive applications like OLAP has marginal efficiency improvements under diverse scenarios even with precise allocation. Secondly, CPU achieves better efficiency under the code completion scenario with loose SLO require- ments via AUV-aware management.
+- **[p.11]** Cost-effectiveness has become the top factors that drive next-generation system architecture. We briefly discuss the impact of AUM on the total cost of ownership (TCO), including the capital expenditure (CapEx) for hardware acquisition and the operating expenses (OpEx) for hardware execution. For CapEx, according to 1.3x perf-per-dollar of GPU in Figure 5 and 15% improvements with AUM in Figure 14, CPU with AUM achieves 88% performance-per-CapEx compared with GPU solutions. For OpEx, the maintenance and cooling costs are lower for CPU servers but there are more complex fac- tors affecting the TCO [7], such as machine utilization and amortization. But our conclusion is that if we could unleash the full AU efficiency via AUM, the AU-enabled CPU could cede the limited GPUs to critical scenarios or even become a competitive alternative in the GPU-dominant AI era.

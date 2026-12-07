@@ -1,0 +1,844 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1004" height="1090" viewBox="0 0 1004 1090">
+  <title>Co-occurrence graph-based dataflow for multidimensional tensor reuse</title>
+  <rect x="0" y="0" width="1004" height="1090" fill="#ffffff" stroke="none" stroke-width="0" />
+  <g id="contraction-overview">
+    <rect x="44" y="25.2" width="271.8" height="50.5" fill="#f4f4f4" stroke="none" stroke-width="0" />
+    <text x="103.7" y="57.2" fill="#000000" font-size="21.84" font-family="Liberation Sans">C</text>
+    <text x="119.4" y="61.2" fill="#000000" font-size="14.56" font-family="Liberation Sans">I,J,L</text>
+    <text x="147.2" y="57.2" fill="#000000" font-size="21.84" font-family="Liberation Sans">=A</text>
+    <text x="174.5" y="61.2" fill="#000000" font-size="14.56" font-family="Liberation Sans">I,J,K</text>
+    <text x="203.6" y="57.2" fill="#000000" font-size="21.84" font-family="Liberation Sans">×</text>
+    <text x="219.5" y="57.2" fill="#000000" font-size="21.84" font-family="Liberation Sans">B</text>
+    <text x="234.1" y="61.2" fill="#000000" font-size="14.56" font-family="Liberation Sans">K,L</text>
+    <g id="sequence">
+      <polygon points="134.800,134.700 165.480,134.700 175.710,124.470 145.030,124.470" fill="#f4e6f0" stroke="#032433" stroke-width="2.73" />
+      <polygon points="165.480,134.700 196.040,134.700 206.270,124.470 175.710,124.470" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="196.040,134.700 227.000,134.700 237.230,124.470 206.270,124.470" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="145.030,124.470 175.710,124.470 186.460,113.720 155.780,113.720" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="175.710,124.470 206.270,124.470 217.020,113.720 186.460,113.720" fill="#ffebdf" stroke="#032433" stroke-width="2.73" />
+      <polygon points="206.270,124.470 237.230,124.470 247.980,113.720 217.020,113.720" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="155.780,113.720 186.460,113.720 196.830,103.350 166.150,103.350" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="186.460,113.720 217.020,113.720 227.390,103.350 196.830,103.350" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="217.020,113.720 247.980,113.720 258.350,103.350 227.390,103.350" fill="#f1d0ca" stroke="#032433" stroke-width="2.73" />
+      <polygon points="227.000,134.700 237.230,124.470 237.230,154.890 227.000,165.120" fill="#cccccc" stroke="#032433" stroke-width="2.73" />
+      <polygon points="237.230,124.470 247.980,113.720 247.980,144.140 237.230,154.890" fill="#cccccc" stroke="#032433" stroke-width="2.73" />
+      <polygon points="247.980,113.720 258.350,103.350 258.350,133.770 247.980,144.140" fill="#bf9e98" stroke="#032433" stroke-width="2.73" />
+      <polygon points="227.000,165.120 237.230,154.890 237.230,185.600 227.000,195.830" fill="#c3b4be" stroke="#032433" stroke-width="2.73" />
+      <polygon points="237.230,154.890 247.980,144.140 247.980,174.850 237.230,185.600" fill="#ccb8ac" stroke="#032433" stroke-width="2.73" />
+      <polygon points="247.980,144.140 258.350,133.770 258.350,164.480 247.980,174.850" fill="#bf9e98" stroke="#032433" stroke-width="2.73" />
+      <polygon points="227.000,195.830 237.230,185.600 237.230,216.490 227.000,226.720" fill="#cccccc" stroke="#032433" stroke-width="2.73" />
+      <polygon points="237.230,185.600 247.980,174.850 247.980,205.740 237.230,216.490" fill="#ccb8ac" stroke="#032433" stroke-width="2.73" />
+      <polygon points="247.980,174.850 258.350,164.480 258.350,195.370 247.980,205.740" fill="#cccccc" stroke="#032433" stroke-width="2.73" />
+      <polygon points="134.800,134.700 165.480,134.700 165.480,165.120 134.800,165.120" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="165.480,134.700 196.040,134.700 196.040,165.120 165.480,165.120" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="196.040,134.700 227.000,134.700 227.000,165.120 196.040,165.120" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="134.800,165.120 165.480,165.120 165.480,195.830 134.800,195.830" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="165.480,165.120 196.040,165.120 196.040,195.830 165.480,195.830" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="196.040,165.120 227.000,165.120 227.000,195.830 196.040,195.830" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="134.800,195.830 165.480,195.830 165.480,226.720 134.800,226.720" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="165.480,195.830 196.040,195.830 196.040,226.720 165.480,226.720" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="196.040,195.830 227.000,195.830 227.000,226.720 196.040,226.720" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+    </g>
+    <g id="sparse-tensor-A">
+      <polygon points="381.780,68.000 412.460,68.000 422.690,57.770 392.010,57.770" fill="#f4e6f0" stroke="#032433" stroke-width="2.73" />
+      <polygon points="412.460,68.000 443.020,68.000 453.250,57.770 422.690,57.770" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="443.020,68.000 473.980,68.000 484.210,57.770 453.250,57.770" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="392.010,57.770 422.690,57.770 433.440,47.020 402.760,47.020" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="422.690,57.770 453.250,57.770 464.000,47.020 433.440,47.020" fill="#ffebdf" stroke="#032433" stroke-width="2.73" />
+      <polygon points="453.250,57.770 484.210,57.770 494.960,47.020 464.000,47.020" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="402.760,47.020 433.440,47.020 443.810,36.650 413.130,36.650" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="433.440,47.020 464.000,47.020 474.370,36.650 443.810,36.650" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="464.000,47.020 494.960,47.020 505.330,36.650 474.370,36.650" fill="#f1d0ca" stroke="#032433" stroke-width="2.73" />
+      <polygon points="473.980,68.000 484.210,57.770 484.210,88.190 473.980,98.420" fill="#cccccc" stroke="#032433" stroke-width="2.73" />
+      <polygon points="484.210,57.770 494.960,47.020 494.960,77.440 484.210,88.190" fill="#cccccc" stroke="#032433" stroke-width="2.73" />
+      <polygon points="494.960,47.020 505.330,36.650 505.330,67.070 494.960,77.440" fill="#bf9e98" stroke="#032433" stroke-width="2.73" />
+      <polygon points="473.980,98.420 484.210,88.190 484.210,118.900 473.980,129.130" fill="#c3b4be" stroke="#032433" stroke-width="2.73" />
+      <polygon points="484.210,88.190 494.960,77.440 494.960,108.150 484.210,118.900" fill="#ccb8ac" stroke="#032433" stroke-width="2.73" />
+      <polygon points="494.960,77.440 505.330,67.070 505.330,97.780 494.960,108.150" fill="#bf9e98" stroke="#032433" stroke-width="2.73" />
+      <polygon points="473.980,129.130 484.210,118.900 484.210,149.790 473.980,160.020" fill="#cccccc" stroke="#032433" stroke-width="2.73" />
+      <polygon points="484.210,118.900 494.960,108.150 494.960,139.040 484.210,149.790" fill="#ccb8ac" stroke="#032433" stroke-width="2.73" />
+      <polygon points="494.960,108.150 505.330,97.780 505.330,128.670 494.960,139.040" fill="#cccccc" stroke="#032433" stroke-width="2.73" />
+      <polygon points="381.780,68.000 412.460,68.000 412.460,98.420 381.780,98.420" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="412.460,68.000 443.020,68.000 443.020,98.420 412.460,98.420" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="443.020,68.000 473.980,68.000 473.980,98.420 443.020,98.420" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="381.780,98.420 412.460,98.420 412.460,129.130 381.780,129.130" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="412.460,98.420 443.020,98.420 443.020,129.130 412.460,129.130" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+      <polygon points="443.020,98.420 473.980,98.420 473.980,129.130 443.020,129.130" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="381.780,129.130 412.460,129.130 412.460,160.020 381.780,160.020" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="412.460,129.130 443.020,129.130 443.020,160.020 412.460,160.020" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="443.020,129.130 473.980,129.130 473.980,160.020 443.020,160.020" fill="#ffffff" stroke="#032433" stroke-width="2.73" />
+    </g>
+    <g id="dense-operand-B">
+      <polygon points="620.200,45.900 648.740,45.900 658.570,36.070 630.030,36.070" fill="#ffb4b7" stroke="#032433" stroke-width="2.73" />
+      <polygon points="648.740,45.900 677.860,45.900 687.690,36.070 658.570,36.070" fill="#ffb4b7" stroke="#032433" stroke-width="2.73" />
+      <polygon points="677.860,45.900 707.350,45.900 717.180,36.070 687.690,36.070" fill="#ffb4b7" stroke="#032433" stroke-width="2.73" />
+      <polygon points="707.350,45.900 717.180,36.070 717.180,65.600 707.350,75.430" fill="#cc8385" stroke="#032433" stroke-width="2.73" />
+      <polygon points="707.350,75.430 717.180,65.600 717.180,95.550 707.350,105.380" fill="#cc8385" stroke="#032433" stroke-width="2.73" />
+      <polygon points="707.350,105.380 717.180,95.550 717.180,125.040 707.350,134.870" fill="#cc8385" stroke="#032433" stroke-width="2.73" />
+      <polygon points="620.200,45.900 648.740,45.900 648.740,75.430 620.200,75.430" fill="#ffa3a5" stroke="#032433" stroke-width="2.73" />
+      <polygon points="648.740,45.900 677.860,45.900 677.860,75.430 648.740,75.430" fill="#ffa3a5" stroke="#032433" stroke-width="2.73" />
+      <polygon points="677.860,45.900 707.350,45.900 707.350,75.430 677.860,75.430" fill="#ffa3a5" stroke="#032433" stroke-width="2.73" />
+      <polygon points="620.200,75.430 648.740,75.430 648.740,105.380 620.200,105.380" fill="#ffa3a5" stroke="#032433" stroke-width="2.73" />
+      <polygon points="648.740,75.430 677.860,75.430 677.860,105.380 648.740,105.380" fill="#ffa3a5" stroke="#032433" stroke-width="2.73" />
+      <polygon points="677.860,75.430 707.350,75.430 707.350,105.380 677.860,105.380" fill="#ffa3a5" stroke="#032433" stroke-width="2.73" />
+      <polygon points="620.200,105.380 648.740,105.380 648.740,134.870 620.200,134.870" fill="#ffa3a5" stroke="#032433" stroke-width="2.73" />
+      <polygon points="648.740,105.380 677.860,105.380 677.860,134.870 648.740,134.870" fill="#ffa3a5" stroke="#032433" stroke-width="2.73" />
+      <polygon points="677.860,105.380 707.350,105.380 707.350,134.870 677.860,134.870" fill="#ffa3a5" stroke="#032433" stroke-width="2.73" />
+    </g>
+    <g id="output-tensor-C">
+      <polygon points="821.600,59.500 850.140,59.500 859.970,49.670 831.430,49.670" fill="#f4e6f0" stroke="#032433" stroke-width="2.73" />
+      <polygon points="850.140,59.500 879.260,59.500 889.090,49.670 859.970,49.670" fill="#f4e6f0" stroke="#032433" stroke-width="2.73" />
+      <polygon points="879.260,59.500 908.750,59.500 918.580,49.670 889.090,49.670" fill="#f4e6f0" stroke="#032433" stroke-width="2.73" />
+      <polygon points="831.430,49.670 859.970,49.670 869.450,40.190 840.910,40.190" fill="#fff0e5" stroke="#032433" stroke-width="2.73" />
+      <polygon points="859.970,49.670 889.090,49.670 898.570,40.190 869.450,40.190" fill="#fff0e5" stroke="#032433" stroke-width="2.73" />
+      <polygon points="889.090,49.670 918.580,49.670 928.060,40.190 898.570,40.190" fill="#fff4d7" stroke="#032433" stroke-width="2.73" />
+      <polygon points="840.910,40.190 869.450,40.190 879.010,30.630 850.470,30.630" fill="#f1d0ca" stroke="#032433" stroke-width="2.73" />
+      <polygon points="869.450,40.190 898.570,40.190 908.130,30.630 879.010,30.630" fill="#f1d0ca" stroke="#032433" stroke-width="2.73" />
+      <polygon points="898.570,40.190 928.060,40.190 937.620,30.630 908.130,30.630" fill="#f1d0ca" stroke="#032433" stroke-width="2.73" />
+      <polygon points="908.750,59.500 918.580,49.670 918.580,79.200 908.750,89.030" fill="#c3b4be" stroke="#032433" stroke-width="2.73" />
+      <polygon points="918.580,49.670 928.060,40.190 928.060,69.720 918.580,79.200" fill="#ccc3a5" stroke="#032433" stroke-width="2.73" />
+      <polygon points="928.060,40.190 937.620,30.630 937.620,60.160 928.060,69.720" fill="#bf9e98" stroke="#032433" stroke-width="2.73" />
+      <polygon points="908.750,89.030 918.580,79.200 918.580,109.150 908.750,118.980" fill="#c3b4be" stroke="#032433" stroke-width="2.73" />
+      <polygon points="918.580,79.200 928.060,69.720 928.060,99.670 918.580,109.150" fill="#ccb8ac" stroke="#032433" stroke-width="2.73" />
+      <polygon points="928.060,69.720 937.620,60.160 937.620,90.110 928.060,99.670" fill="#bf9e98" stroke="#032433" stroke-width="2.73" />
+      <polygon points="908.750,118.980 918.580,109.150 918.580,138.640 908.750,148.470" fill="#c3b4be" stroke="#032433" stroke-width="2.73" />
+      <polygon points="918.580,109.150 928.060,99.670 928.060,129.160 918.580,138.640" fill="#ccb8ac" stroke="#032433" stroke-width="2.73" />
+      <polygon points="928.060,99.670 937.620,90.110 937.620,119.600 928.060,129.160" fill="#bf9e98" stroke="#032433" stroke-width="2.73" />
+      <polygon points="821.600,59.500 850.140,59.500 850.140,89.030 821.600,89.030" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="850.140,59.500 879.260,59.500 879.260,89.030 850.140,89.030" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="879.260,59.500 908.750,59.500 908.750,89.030 879.260,89.030" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="821.600,89.030 850.140,89.030 850.140,118.980 821.600,118.980" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="850.140,89.030 879.260,89.030 879.260,118.980 850.140,118.980" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="879.260,89.030 908.750,89.030 908.750,118.980 879.260,118.980" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="821.600,118.980 850.140,118.980 850.140,148.470 821.600,148.470" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="850.140,118.980 879.260,118.980 879.260,148.470 850.140,148.470" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+      <polygon points="879.260,118.980 908.750,118.980 908.750,148.470 879.260,148.470" fill="#f2e0eb" stroke="#032433" stroke-width="2.73" />
+    </g>
+    <g transform="translate(547.69 87)">
+      <polygon points="-10.150,-5.740 -5.110,-10.480 0.000,-5.040 5.110,-10.480 10.150,-5.740 4.740,0.000 10.150,5.740 5.110,10.480 0.000,5.040 -5.110,10.480 -10.150,5.740 -4.740,0.000" fill="#000000" stroke="#000000" stroke-width="2.73" />
+    </g>
+    <g transform="translate(753.08 94.9)">
+      <rect x="-13.465" y="-10.75" width="26.93" height="8.6" fill="#000000" stroke="#000000" stroke-width="2.73" />
+      <rect x="-13.465" y="2.15" width="26.93" height="8.6" fill="#000000" stroke="#000000" stroke-width="2.73" />
+    </g>
+    <g transform="translate(357.47 64.8) rotate(0)">
+      <path d="M 23.2 0 Q 11.6 0 11.6 1.9333333333333333 V 46.36166666666667 Q 11.6 48.295 0 48.295 Q 11.6 48.295 11.6 50.22833333333333 V 94.65666666666667 Q 11.6 96.59 23.2 96.59" fill="none" stroke="#000000" stroke-width="1.82" />
+    </g>
+    <g transform="translate(383.03 173.97) rotate(-90)">
+      <path d="M 10.63 0 Q 5.315 0 5.315 0.8858333333333334 V 40.76916666666667 Q 5.315 41.655 0 41.655 Q 5.315 41.655 5.315 42.54083333333333 V 82.42416666666666 Q 5.315 83.31 10.63 83.31" fill="none" stroke="#000000" stroke-width="1.82" />
+    </g>
+    <g transform="translate(486.55 173.31) rotate(-134.58)">
+      <path d="M 16.02 0 Q 8.01 0 8.01 1.335 V 22.305 Q 8.01 23.64 0 23.64 Q 8.01 23.64 8.01 24.975 V 45.945 Q 8.01 47.28 16.02 47.28" fill="none" stroke="#000000" stroke-width="1.82" />
+    </g>
+    <g transform="translate(592.21 47.54) rotate(0)">
+      <path d="M 28.15 0 Q 14.075 0 14.075 2.345833333333333 V 41.29416666666667 Q 14.075 43.64 0 43.64 Q 14.075 43.64 14.075 45.98583333333333 V 84.93416666666667 Q 14.075 87.28 28.15 87.28" fill="none" stroke="#000000" stroke-width="1.82" />
+    </g>
+    <g transform="translate(619.35 162.2) rotate(-90)">
+      <path d="M 24.05 0 Q 12.025 0 12.025 2.004166666666667 V 43.93083333333333 Q 12.025 45.935 0 45.935 Q 12.025 45.935 12.025 47.93916666666667 V 89.86583333333334 Q 12.025 91.87 24.05 91.87" fill="none" stroke="#000000" stroke-width="1.82" />
+    </g>
+    <g transform="translate(794.61 58.16) rotate(0)">
+      <path d="M 22.38 0 Q 11.19 0 11.19 1.865 V 44.095 Q 11.19 45.96 0 45.96 Q 11.19 45.96 11.19 47.825 V 90.055 Q 11.19 91.92 22.38 91.92" fill="none" stroke="#000000" stroke-width="1.82" />
+    </g>
+    <g transform="translate(819.33 170.4) rotate(-90)">
+      <path d="M 19.03 0 Q 9.515 0 9.515 1.5858333333333334 V 42.97416666666667 Q 9.515 44.56 0 44.56 Q 9.515 44.56 9.515 46.145833333333336 V 87.53416666666666 Q 9.515 89.12 19.03 89.12" fill="none" stroke="#000000" stroke-width="1.82" />
+    </g>
+    <g transform="translate(928.25 165.63) rotate(-134.58)">
+      <path d="M 25.58 0 Q 12.79 0 12.79 2.1316666666666664 V 19.968333333333334 Q 12.79 22.1 0 22.1 Q 12.79 22.1 12.79 24.23166666666667 V 42.068333333333335 Q 12.79 44.2 25.58 44.2" fill="none" stroke="#000000" stroke-width="1.82" />
+    </g>
+    <text x="342.6" y="118.8" fill="#000000" font-size="21.84" font-family="Liberation Sans" font-style="italic">I</text>
+    <text x="416.6" y="198.3" fill="#000000" font-size="21.84" font-family="Liberation Sans" font-style="italic">K</text>
+    <text x="511.3" y="162.9" fill="#000000" font-size="21.84" font-family="Liberation Sans" font-style="italic">J</text>
+    <text x="779.3" y="111" fill="#000000" font-size="25.5" font-family="Liberation Sans" font-style="italic">I</text>
+    <text x="855.9" y="197" fill="#000000" font-size="25.5" font-family="Liberation Sans" font-style="italic">L</text>
+    <text x="940.6" y="162.1" fill="#000000" font-size="25.5" font-family="Liberation Sans" font-style="italic">J</text>
+    <text x="575.5" y="100" fill="#000000" font-size="25.5" font-family="Liberation Sans" font-style="italic">K</text>
+    <text x="658.9" y="192.2" fill="#000000" font-size="25.5" font-family="Liberation Sans" font-style="italic">L</text>
+    <line x1="150.6" y1="134.8" x2="150.6" y2="216.88000000000002" fill="none" stroke="#9f2b92" stroke-width="2.73" />
+    <polygon points="150.600,226.800 145.140,215.880 156.060,215.880" fill="#9f2b92" stroke="none" stroke-width="0" />
+    <line x1="135.16" y1="211.3" x2="217.44000000000003" y2="211.3" fill="none" stroke="#145f81" stroke-width="2.73" />
+    <polygon points="227.360,211.300 216.440,216.760 216.440,205.840" fill="#145f81" stroke="none" stroke-width="0" />
+    <line x1="211.5" y1="134.74" x2="211.5" y2="216.85000000000002" fill="none" stroke="#bf0000" stroke-width="2.73" />
+    <polygon points="211.500,226.770 206.040,215.850 216.960,215.850" fill="#bf0000" stroke="none" stroke-width="0" />
+    <line x1="227" y1="180.6" x2="250.92870597740423" y2="157.05724089319907" fill="none" stroke="#00b050" stroke-width="2.73" />
+    <polygon points="258.000,150.100 254.045,161.651 246.387,153.867" fill="#00b050" stroke="none" stroke-width="0" />
+    <text x="115" y="250.3" fill="#9f2b92" font-size="18.2" font-family="Liberation Sans" font-weight="bold">Stage 1</text>
+    <text x="59.2" y="216.7" fill="#145f81" font-size="18.2" font-family="Liberation Sans" font-weight="bold">Stage 2</text>
+    <text x="186.5" y="249.4" fill="#bf0000" font-size="18.2" font-family="Liberation Sans" font-weight="bold">Stage 3</text>
+    <text x="267.5" y="159" fill="#00b050" font-size="18.2" font-family="Liberation Sans" font-weight="bold">Stage 4</text>
+    <text x="102.2" y="292.7" fill="#000000" font-size="18.2" font-family="Liberation Sans">Dataflow Sequence</text>
+    <line x1="354.94" y1="53.58" x2="314.5" y2="20.1" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+    <line x1="375.32" y1="181.98" x2="334.55" y2="307.33" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+    <line x1="393.28" y1="210.17" x2="982.02" y2="210.17" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+    <g id="sparse-slice-J0">
+      <rect x="507.67" y="226.53" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="481.46" y="226.53" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="455.25" y="226.53" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="507.67" y="252.74" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="481.46" y="252.74" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="455.25" y="252.74" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="507.67" y="278.75" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="481.46" y="278.75" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="455.25" y="278.75" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <text x="417.05" y="245.63" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="423.21000000000004" y="249.23" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="431.35" y="245.63" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="442.27000000000004" y="249.23" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="417.19" y="270.53" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="423.35" y="274.13" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="431.49" y="270.53" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="442.41" y="274.13" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="418.15000000000003" y="298.93" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="424.31000000000006" y="302.53000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="432.45000000000005" y="298.93" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="443.37000000000006" y="302.53000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="456.45" y="327.49" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="471.01" y="331.09000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="488.25" y="327.49" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="502.81" y="331.09000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="516.35" y="327.49" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="530.91" y="331.09000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+    </g>
+    <g id="sparse-slice-J1">
+      <rect x="674.74" y="226.53" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="648.5300000000001" y="226.53" width="26.21" height="26.21" fill="#ffebdf" stroke="#000000" stroke-width="1.82" />
+      <rect x="622.32" y="226.53" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="674.74" y="252.74" width="26.21" height="26.21" fill="#ffebdf" stroke="#000000" stroke-width="1.82" />
+      <rect x="648.5300000000001" y="252.74" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="622.32" y="252.74" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="674.74" y="278.75" width="26.21" height="26.21" fill="#ffebdf" stroke="#000000" stroke-width="1.82" />
+      <rect x="648.5300000000001" y="278.75" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="622.32" y="278.75" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <text x="584.12" y="245.63" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="590.28" y="249.23" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="598.42" y="245.63" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="609.3399999999999" y="249.23" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="584.26" y="270.53" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="590.42" y="274.13" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="598.56" y="270.53" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="609.4799999999999" y="274.13" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="585.22" y="298.93" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="591.38" y="302.53000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="599.52" y="298.93" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="610.4399999999999" y="302.53000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="623.5200000000001" y="327.49" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="638.08" y="331.09000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="655.32" y="327.49" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="669.88" y="331.09000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="683.4200000000001" y="327.49" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="697.98" y="331.09000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+    </g>
+    <g id="sparse-slice-J2">
+      <rect x="822.65" y="226.53" width="26.21" height="26.21" fill="#ecc4bd" stroke="#000000" stroke-width="1.82" />
+      <rect x="796.44" y="226.53" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="770.23" y="226.53" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="822.65" y="252.74" width="26.21" height="26.21" fill="#ecc4bd" stroke="#000000" stroke-width="1.82" />
+      <rect x="796.44" y="252.74" width="26.21" height="26.21" fill="#ecc4bd" stroke="#000000" stroke-width="1.82" />
+      <rect x="770.23" y="252.74" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="822.65" y="278.75" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="796.44" y="278.75" width="26.21" height="26.21" fill="#ecc4bd" stroke="#000000" stroke-width="1.82" />
+      <rect x="770.23" y="278.75" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <text x="732.03" y="245.63" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="738.1899999999999" y="249.23" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="746.3299999999999" y="245.63" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="757.2499999999999" y="249.23" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="732.17" y="270.53" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="738.3299999999999" y="274.13" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="746.4699999999999" y="270.53" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="757.3899999999999" y="274.13" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="733.13" y="298.93" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="739.29" y="302.53000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="747.43" y="298.93" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="758.3499999999999" y="302.53000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="771.4300000000001" y="327.49" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="785.99" y="331.09000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="803.23" y="327.49" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="817.79" y="331.09000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="831.33" y="327.49" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="845.89" y="331.09000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+    </g>
+    <text x="889.6" y="268.6" fill="#000000" font-size="18.2" font-family="Liberation Sans">NNZ of</text>
+    <text x="884.7" y="290.5" fill="#000000" font-size="18.2" font-family="Liberation Sans">tensor A</text>
+    <line x1="20.27" y1="334.92" x2="984.41" y2="334.92" fill="none" stroke="#000000" stroke-width="2.73" stroke-dasharray="10.92 8.19" />
+  </g>
+  <g id="dataflow-legend">
+    <line x1="343.69" y1="355.87" x2="381.79" y2="355.87" fill="none" stroke="#000000" stroke-width="1.82" />
+    <text x="386.69" y="361.22" fill="#000000" font-size="18.2" font-family="Liberation Sans">Weight=1</text>
+    <line x1="470.15" y1="353.98" x2="508.25" y2="353.98" fill="none" stroke="#bf0000" stroke-width="2.73" />
+    <text x="513.15" y="359.33000000000004" fill="#000000" font-size="18.2" font-family="Liberation Sans">Weight=2</text>
+    <line x1="606.24" y1="353.7" x2="644.34" y2="353.7" fill="none" stroke="#00b050" stroke-width="4.1" />
+    <text x="649.24" y="359.05" fill="#000000" font-size="18.2" font-family="Liberation Sans">Weight=3</text>
+    <g transform="translate(47.2 373.35) rotate(0)">
+      <path d="M 29.91 0 Q 14.955 0 14.955 2.4925 V 242.4975 Q 14.955 244.99 0 244.99 Q 14.955 244.99 14.955 247.48250000000002 V 487.4875 Q 14.955 489.98 29.91 489.98" fill="none" stroke="#000000" stroke-width="2.73" />
+    </g>
+    <text x="41.1" y="710.7" fill="#000000" font-size="21.84" font-family="Liberation Sans" transform="rotate(-90 41.1 710.7)">Intra-mode dataflow</text>
+    <g transform="translate(46.98 891.9) rotate(0)">
+      <path d="M 29.91 0 Q 14.955 0 14.955 2.4925 V 81.1925 Q 14.955 83.685 0 83.685 Q 14.955 83.685 14.955 86.17750000000001 V 164.8775 Q 14.955 167.37 29.91 167.37" fill="none" stroke="#000000" stroke-width="2.73" />
+    </g>
+    <text x="37.4" y="1061.9" fill="#000000" font-size="21.84" font-family="Liberation Sans" transform="rotate(-90 37.4 1061.9)">Inter-mode dataflow</text>
+  </g>
+  <g id="stage-1">
+    <g id="traversal-1" transform="translate(0 0)">
+      <line x1="249.3" y1="432.03000000000003" x2="229.64" y2="476.03999999999996" fill="none" stroke="#000000" stroke-width="1.82" />
+      <line x1="154.18171931812753" y1="443.8017193181275" x2="209.98" y2="495.7" fill="none" stroke="#000000" stroke-width="1.82" />
+      <line x1="156.88" y1="496.64" x2="209.98" y2="495.7" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="292.35999999999996" y1="412.37" x2="243.54171931812752" y2="481.7982806818725" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="300.61999999999995" y1="489.85" x2="249.29999999999998" y2="495.7" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="202.82" y1="417.86" x2="213.77371146140214" y2="472.0747593146938" fill="none" stroke="#bf0000" stroke-width="2.73" />
+      <polygon points="215.738,481.798 208.224,472.176 218.928,470.013" fill="#bf0000" stroke="none" stroke-width="0" />
+      <line x1="217.10999999999999" y1="396.63" x2="225.5280181578326" y2="397.47615281383634" fill="none" stroke="#000000" stroke-width="1.82" />
+      <polygon points="235.398,398.468 223.987,402.809 225.079,391.944" fill="#000000" stroke="none" stroke-width="0" />
+      <line x1="137.22" y1="476.97999999999996" x2="140.28" y2="449.56" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="177.79" y1="396.63" x2="161.8510239136932" y2="409.70636785504183" fill="none" stroke="#000000" stroke-width="1.82" />
+      <polygon points="154.182,415.998 159.161,404.851 166.087,413.293" fill="#000000" stroke="none" stroke-width="0" />
+      <line x1="320.28" y1="470.19" x2="312.02" y2="432.03000000000003" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <circle cx="229.64" cy="495.7" r="19.66" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <text x="220.14" y="502.8" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="231.05999999999997" y="506.40000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <circle cx="249.3" cy="412.37" r="19.66" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <text x="242.10000000000002" y="419.47" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="248.26000000000002" y="423.07000000000005" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <circle cx="140.28" cy="429.9" r="19.66" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <text x="133.08" y="437.0" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="139.24" y="440.6" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <circle cx="312.02" cy="412.37" r="19.66" fill="#ffecec" stroke="#c3c3c3" stroke-width="1.82" />
+      <text x="304.82" y="419.47" fill="#c3c3c3" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="310.98" y="423.07000000000005" fill="#c3c3c3" font-size="14.56" font-family="Liberation Sans">1</text>
+      <circle cx="137.22" cy="496.64" r="19.66" fill="#ffecec" stroke="#c3c3c3" stroke-width="1.82" />
+      <text x="125.82" y="503.74" fill="#c3c3c3" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="140.38" y="507.34000000000003" fill="#c3c3c3" font-size="14.56" font-family="Liberation Sans">1</text>
+      <circle cx="197.45" cy="396.63" r="19.66" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <text x="186.04999999999998" y="403.73" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="200.60999999999999" y="407.33000000000004" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <circle cx="320.28" cy="489.85" r="19.66" fill="#ffecec" stroke="#c3c3c3" stroke-width="1.82" />
+      <text x="308.88" y="496.95000000000005" fill="#c3c3c3" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="323.44" y="500.55000000000007" fill="#c3c3c3" font-size="14.56" font-family="Liberation Sans">2</text>
+      <g transform="translate(157.03 407.79) rotate(39.709396444705874)">
+        <path d="M0 0 H114.41647783427 a27.2 25.39 0 0 1 0 50.78 H0 a27.2 25.39 0 0 1 0 -50.78 Z" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+      </g>
+      <g transform="translate(281.25 418.21) rotate(105.1782201464389)">
+        <path d="M0 0 H95.40821138665167 a22.62 28.52 0 0 1 0 57.04 H0 a22.62 28.52 0 0 1 0 -57.04 Z" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+      </g>
+    </g>
+    <text x="212.5" y="366.1" fill="#9f2b92" font-size="18.2" font-family="Liberation Sans" font-weight="bold">1. Push Stage</text>
+    <text x="143.2" y="370" fill="#000000" font-size="18.2" font-family="Liberation Sans">Source</text>
+    <text x="83.5" y="439.9" fill="#000000" font-size="18.2" font-family="Liberation Sans" transform="rotate(42.37 83.5 439.9)">Target</text>
+    <text x="264.6" y="387.5" fill="#000000" font-size="18.2" font-family="Liberation Sans">Target</text>
+    <g id="input-1">
+      <rect x="537.71" y="395.68" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="511.5" y="395.68" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="485.29" y="395.68" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="537.71" y="421.89" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="511.5" y="421.89" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="485.29" y="421.89" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="537.71" y="447.9" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="511.5" y="447.9" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="485.29" y="447.9" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <text x="447.09000000000003" y="414.78000000000003" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="453.25000000000006" y="418.38000000000005" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="461.39000000000004" y="414.78000000000003" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="472.31000000000006" y="418.38000000000005" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="447.23" y="439.68" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="453.39000000000004" y="443.28000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="461.53000000000003" y="439.68" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="472.45000000000005" y="443.28000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="448.19000000000005" y="468.08000000000004" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="454.3500000000001" y="471.68000000000006" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="462.49000000000007" y="468.08000000000004" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="473.4100000000001" y="471.68000000000006" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="486.49" y="496.64" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="501.05" y="500.24" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="518.29" y="496.64" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="532.8499999999999" y="500.24" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="546.39" y="496.64" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="560.9499999999999" y="500.24" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+    </g>
+    <g id="operand-1">
+      <rect x="738.2099999999999" y="393.26" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="712.0" y="393.26" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="685.79" y="393.26" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="738.2099999999999" y="419.46999999999997" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="712.0" y="419.46999999999997" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="685.79" y="419.46999999999997" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="738.2099999999999" y="445.48" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="712.0" y="445.48" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="685.79" y="445.48" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <text x="652.99" y="412.36" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="667.55" y="415.96000000000004" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="653.13" y="437.26" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="667.6899999999999" y="440.86" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="654.09" y="465.66" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="668.65" y="469.26000000000005" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="688.1899999999999" y="494.21999999999997" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="700.3299999999999" y="497.82" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="719.9899999999999" y="494.21999999999997" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="732.1299999999999" y="497.82" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="748.0899999999999" y="494.21999999999997" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="760.2299999999999" y="497.82" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+    </g>
+    <g id="output-1">
+      <rect x="942.5799999999999" y="389.13" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="916.37" y="389.13" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="890.16" y="389.13" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="942.5799999999999" y="415.34" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="916.37" y="415.34" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="890.16" y="415.34" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="942.5799999999999" y="441.35" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="916.37" y="441.35" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="890.16" y="441.35" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <text x="848.4" y="408" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="854.56" y="411.6" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="862.6999999999999" y="408" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="873.6199999999999" y="411.6" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="848.54" y="432.9" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="854.6999999999999" y="436.5" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="862.8399999999999" y="432.9" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="873.7599999999999" y="436.5" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="849.5" y="461.3" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="855.66" y="464.90000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="863.8" y="461.3" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="874.7199999999999" y="464.90000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="892.56" y="490.09" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="904.6999999999999" y="493.69" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="924.3599999999999" y="490.09" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="936.4999999999999" y="493.69" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="952.4599999999999" y="490.09" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="964.5999999999999" y="493.69" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+    </g>
+    <rect x="485.49" y="396.59" width="26.31" height="26.31" fill="none" stroke="#032433" stroke-width="2.73" />
+    <rect x="485.49" y="446.78" width="26.31" height="26.31" fill="none" stroke="#032433" stroke-width="2.73" />
+    <line x1="498.64" y1="412.19" x2="498.64" y2="453.85999999999996" fill="none" stroke="#000000" stroke-width="1.82" />
+    <polygon points="498.640,463.780 493.180,452.860 504.100,452.860" fill="#000000" stroke="none" stroke-width="0" />
+    <rect x="680.36" y="391.18" width="91.68" height="31.2" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+    <rect x="883.06" y="385.99" width="91.68" height="31.2" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+    <rect x="883.06" y="438.85" width="91.68" height="31.2" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+    <g transform="translate(393.28 443.56)">
+      <polygon points="-17.960,0.000 -7.080,-10.880 -7.080,-5.440 7.080,-5.440 7.080,-10.880 17.960,0.000 7.080,10.880 7.080,5.440 -7.080,5.440 -7.080,10.880" fill="#000000" stroke="#000000" stroke-width="2.73" />
+    </g>
+    <g transform="translate(609.1 436.15)">
+      <polygon points="-10.150,-5.740 -5.110,-10.480 0.000,-5.040 5.110,-10.480 10.150,-5.740 4.740,0.000 10.150,5.740 5.110,10.480 0.000,5.040 -5.110,10.480 -10.150,5.740 -4.740,0.000" fill="#000000" stroke="#000000" stroke-width="2.73" />
+    </g>
+    <g transform="translate(814.62 436.15)">
+      <rect x="-13.465" y="-10.75" width="26.93" height="8.6" fill="#000000" stroke="#000000" stroke-width="2.73" />
+      <rect x="-13.465" y="2.15" width="26.93" height="8.6" fill="#000000" stroke="#000000" stroke-width="2.73" />
+    </g>
+  </g>
+  <g id="stage-2">
+    <g id="traversal-2" transform="translate(-8.93 180.34)">
+      <line x1="249.3" y1="432.03000000000003" x2="229.64" y2="476.03999999999996" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="154.18171931812753" y1="443.8017193181275" x2="215.73828068187245" y2="481.7982806818725" fill="none" stroke="#000000" stroke-width="1.82" />
+      <line x1="156.88" y1="496.64" x2="200.0615539830694" y2="495.8755807769475" fill="none" stroke="#000000" stroke-width="1.82" />
+      <polygon points="209.980,495.700 199.158,501.352 198.965,490.434" fill="#000000" stroke="none" stroke-width="0" />
+      <line x1="292.35999999999996" y1="412.37" x2="243.54171931812752" y2="481.7982806818725" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="300.61999999999995" y1="489.85" x2="249.29999999999998" y2="495.7" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="197.45" y1="416.29" x2="229.64" y2="476.03999999999996" fill="none" stroke="#c3c3c3" stroke-width="2.73" />
+      <line x1="217.10999999999999" y1="396.63" x2="235.39828068187248" y2="398.4682806818725" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="137.22" y1="476.97999999999996" x2="139.17978388072896" y2="459.41879934327176" fill="none" stroke="#000000" stroke-width="1.82" />
+      <polygon points="140.280,449.560 144.495,461.018 133.643,459.807" fill="#000000" stroke="none" stroke-width="0" />
+      <line x1="177.79" y1="396.63" x2="154.18171931812753" y2="415.9982806818725" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="320.28" y1="470.19" x2="312.02" y2="432.03000000000003" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <circle cx="229.64" cy="495.7" r="19.66" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <text x="220.14" y="502.8" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="231.05999999999997" y="506.40000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <circle cx="249.3" cy="412.37" r="19.66" fill="#ffecec" stroke="#c3c3c3" stroke-width="1.82" />
+      <text x="242.10000000000002" y="419.47" fill="#c3c3c3" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="248.26000000000002" y="423.07000000000005" fill="#c3c3c3" font-size="14.56" font-family="Liberation Sans">0</text>
+      <circle cx="140.28" cy="429.9" r="19.66" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <text x="133.08" y="437.0" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="139.24" y="440.6" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <circle cx="312.02" cy="412.37" r="19.66" fill="#ffecec" stroke="#c3c3c3" stroke-width="1.82" />
+      <text x="304.82" y="419.47" fill="#c3c3c3" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="310.98" y="423.07000000000005" fill="#c3c3c3" font-size="14.56" font-family="Liberation Sans">1</text>
+      <circle cx="137.22" cy="496.64" r="19.66" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <text x="125.82" y="503.74" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="140.38" y="507.34000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <circle cx="197.45" cy="396.63" r="19.66" fill="#ffecec" stroke="#c3c3c3" stroke-width="1.82" />
+      <text x="186.04999999999998" y="403.73" fill="#c3c3c3" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="200.60999999999999" y="407.33000000000004" fill="#c3c3c3" font-size="14.56" font-family="Liberation Sans">0</text>
+      <circle cx="320.28" cy="489.85" r="19.66" fill="#ffecec" stroke="#c3c3c3" stroke-width="1.82" />
+      <text x="308.88" y="496.95000000000005" fill="#c3c3c3" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="323.44" y="500.55000000000007" fill="#c3c3c3" font-size="14.56" font-family="Liberation Sans">2</text>
+      <g transform="translate(208.86 511.9599999999999) rotate(-143.20736286884252)">
+        <path d="M0 0 H105.30609573999025 a26.26 25.93 0 0 1 0 51.86 H0 a26.26 25.93 0 0 1 0 -51.86 Z" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+      </g>
+    </g>
+    <text x="217" y="552.1" fill="#145f81" font-size="18.2" font-family="Liberation Sans" font-weight="bold">2. Pull Stage</text>
+    <text x="97.2" y="567.9" fill="#000000" font-size="18.2" font-family="Liberation Sans">Target</text>
+    <text x="81.1" y="711.6" fill="#000000" font-size="18.2" font-family="Liberation Sans">Source</text>
+    <g id="input-2">
+      <rect x="537.71" y="574.96" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="511.5" y="574.96" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="485.29" y="574.96" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="537.71" y="601.1700000000001" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="511.5" y="601.1700000000001" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="485.29" y="601.1700000000001" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="537.71" y="627.1800000000001" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="511.5" y="627.1800000000001" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="485.29" y="627.1800000000001" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <text x="447.09000000000003" y="594.0600000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="453.25000000000006" y="597.6600000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="461.39000000000004" y="594.0600000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="472.31000000000006" y="597.6600000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="447.23" y="618.96" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="453.39000000000004" y="622.5600000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="461.53000000000003" y="618.96" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="472.45000000000005" y="622.5600000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="448.19000000000005" y="647.36" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="454.3500000000001" y="650.96" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="462.49000000000007" y="647.36" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="473.4100000000001" y="650.96" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="486.49" y="675.9200000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="501.05" y="679.5200000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="518.29" y="675.9200000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="532.8499999999999" y="679.5200000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="546.39" y="675.9200000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="560.9499999999999" y="679.5200000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+    </g>
+    <g id="operand-2">
+      <rect x="738.2099999999999" y="574.96" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="712.0" y="574.96" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="685.79" y="574.96" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="738.2099999999999" y="601.1700000000001" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="712.0" y="601.1700000000001" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="685.79" y="601.1700000000001" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="738.2099999999999" y="627.1800000000001" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="712.0" y="627.1800000000001" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="685.79" y="627.1800000000001" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <text x="652.99" y="594.0600000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="667.55" y="597.6600000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="653.13" y="618.96" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="667.6899999999999" y="622.5600000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="654.09" y="647.36" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="668.65" y="650.96" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="688.1899999999999" y="675.9200000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="700.3299999999999" y="679.5200000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="719.9899999999999" y="675.9200000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="732.1299999999999" y="679.5200000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="748.0899999999999" y="675.9200000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="760.2299999999999" y="679.5200000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+    </g>
+    <g id="output-2">
+      <rect x="942.5799999999999" y="570.84" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="916.37" y="570.84" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="890.16" y="570.84" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="942.5799999999999" y="597.0500000000001" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="916.37" y="597.0500000000001" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="890.16" y="597.0500000000001" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="942.5799999999999" y="623.0600000000001" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="916.37" y="623.0600000000001" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="890.16" y="623.0600000000001" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <text x="846.7" y="591.9" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="852.86" y="595.5" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="861.0" y="591.9" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="871.92" y="595.5" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="846.84" y="616.8" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="853.0" y="620.4" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="861.14" y="616.8" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="872.06" y="620.4" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="847.8000000000001" y="645.1999999999999" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="853.96" y="648.8" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="862.1" y="645.1999999999999" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="873.02" y="648.8" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="892.56" y="671.8000000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="904.6999999999999" y="675.4000000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="924.3599999999999" y="671.8000000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="936.4999999999999" y="675.4000000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="952.4599999999999" y="671.8000000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="964.5999999999999" y="675.4000000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+    </g>
+    <rect x="512.66" y="626.81" width="26.31" height="26.31" fill="none" stroke="#032433" stroke-width="2.73" />
+    <line x1="498.65" y1="640.28" x2="545.49" y2="640.28" fill="none" stroke="#000000" stroke-width="1.82" />
+    <polygon points="555.410,640.280 544.490,645.740 544.490,634.820" fill="#000000" stroke="none" stroke-width="0" />
+    <rect x="676.51" y="598.78" width="91.68" height="31.2" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+    <rect x="880.53" y="620.54" width="91.68" height="31.2" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+    <g transform="translate(393.28 617.34)">
+      <polygon points="-17.960,0.000 -7.080,-10.880 -7.080,-5.440 7.080,-5.440 7.080,-10.880 17.960,0.000 7.080,10.880 7.080,5.440 -7.080,5.440 -7.080,10.880" fill="#000000" stroke="#000000" stroke-width="2.73" />
+    </g>
+    <g transform="translate(609.1 617.85)">
+      <polygon points="-10.150,-5.740 -5.110,-10.480 0.000,-5.040 5.110,-10.480 10.150,-5.740 4.740,0.000 10.150,5.740 5.110,10.480 0.000,5.040 -5.110,10.480 -10.150,5.740 -4.740,0.000" fill="#000000" stroke="#000000" stroke-width="2.73" />
+    </g>
+    <g transform="translate(814.62 617.85)">
+      <rect x="-13.465" y="-10.75" width="26.93" height="8.6" fill="#000000" stroke="#000000" stroke-width="2.73" />
+      <rect x="-13.465" y="2.15" width="26.93" height="8.6" fill="#000000" stroke="#000000" stroke-width="2.73" />
+    </g>
+  </g>
+  <g id="stage-3">
+    <g id="traversal-3" transform="translate(-31.05 343.48)">
+      <line x1="249.3" y1="432.03000000000003" x2="229.64" y2="476.03999999999996" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="154.18171931812753" y1="443.8017193181275" x2="215.73828068187245" y2="481.7982806818725" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="156.88" y1="496.64" x2="209.98" y2="495.7" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="292.35999999999996" y1="412.37" x2="243.54171931812752" y2="481.7982806818725" fill="none" stroke="#000000" stroke-width="1.82" />
+      <line x1="300.61999999999995" y1="489.85" x2="259.1561717791543" y2="494.57648860272695" fill="none" stroke="#000000" stroke-width="1.82" />
+      <polygon points="249.300,495.700 259.531,489.038 260.768,499.888" fill="#000000" stroke="none" stroke-width="0" />
+      <line x1="197.45" y1="416.29" x2="229.64" y2="476.03999999999996" fill="none" stroke="#c3c3c3" stroke-width="2.73" />
+      <line x1="217.10999999999999" y1="396.63" x2="235.39828068187248" y2="398.4682806818725" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="137.22" y1="476.97999999999996" x2="140.28" y2="449.56" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="177.79" y1="396.63" x2="154.18171931812753" y2="415.9982806818725" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="320.28" y1="470.19" x2="314.118651708115" y2="441.7254660026234" fill="none" stroke="#000000" stroke-width="1.82" />
+      <polygon points="312.020,432.030 319.667,441.548 308.994,443.858" fill="#000000" stroke="none" stroke-width="0" />
+      <circle cx="229.64" cy="495.7" r="19.66" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <text x="220.14" y="502.8" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="231.05999999999997" y="506.40000000000003" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <circle cx="249.3" cy="412.37" r="19.66" fill="#ffecec" stroke="#c3c3c3" stroke-width="1.82" />
+      <text x="242.10000000000002" y="419.47" fill="#c3c3c3" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="248.26000000000002" y="423.07000000000005" fill="#c3c3c3" font-size="14.56" font-family="Liberation Sans">0</text>
+      <circle cx="140.28" cy="429.9" r="19.66" fill="#ffecec" stroke="#c3c3c3" stroke-width="1.82" />
+      <text x="133.08" y="437.0" fill="#c3c3c3" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="139.24" y="440.6" fill="#c3c3c3" font-size="14.56" font-family="Liberation Sans">2</text>
+      <circle cx="312.02" cy="412.37" r="19.66" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <text x="304.82" y="419.47" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="310.98" y="423.07000000000005" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <circle cx="137.22" cy="496.64" r="19.66" fill="#ffecec" stroke="#c3c3c3" stroke-width="1.82" />
+      <text x="125.82" y="503.74" fill="#c3c3c3" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="140.38" y="507.34000000000003" fill="#c3c3c3" font-size="14.56" font-family="Liberation Sans">1</text>
+      <circle cx="197.45" cy="396.63" r="19.66" fill="#ffecec" stroke="#c3c3c3" stroke-width="1.82" />
+      <text x="186.04999999999998" y="403.73" fill="#c3c3c3" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="200.60999999999999" y="407.33000000000004" fill="#c3c3c3" font-size="14.56" font-family="Liberation Sans">0</text>
+      <circle cx="320.28" cy="489.85" r="19.66" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <text x="308.88" y="496.95000000000005" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="323.44" y="500.55000000000007" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <g transform="translate(212.91000000000003 480.4) rotate(-46.707765625968285)">
+        <path d="M0 0 H115.07617346783822 a25.6 24.56 0 0 1 0 49.12 H0 a25.6 24.56 0 0 1 0 -49.12 Z" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+      </g>
+    </g>
+    <text x="216.2" y="719.9" fill="#bf0000" font-size="18.2" font-family="Liberation Sans" font-weight="bold">3. Push Stage</text>
+    <text x="305.9" y="860.5" fill="#000000" font-size="18.2" font-family="Liberation Sans">Source</text>
+    <text x="309.6" y="762.2" fill="#000000" font-size="18.2" font-family="Liberation Sans">Target</text>
+    <g id="input-3">
+      <rect x="537.71" y="761.18" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="511.5" y="761.18" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="485.29" y="761.18" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="537.71" y="787.39" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="511.5" y="787.39" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="485.29" y="787.39" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="537.71" y="813.4" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="511.5" y="813.4" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="485.29" y="813.4" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <text x="447.09000000000003" y="780.28" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="453.25000000000006" y="783.88" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="461.39000000000004" y="780.28" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="472.31000000000006" y="783.88" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="447.23" y="805.18" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="453.39000000000004" y="808.78" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="461.53000000000003" y="805.18" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="472.45000000000005" y="808.78" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="448.19000000000005" y="833.5799999999999" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="454.3500000000001" y="837.18" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="462.49000000000007" y="833.5799999999999" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="473.4100000000001" y="837.18" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="486.49" y="862.14" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="501.05" y="865.74" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="518.29" y="862.14" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="532.8499999999999" y="865.74" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="546.39" y="862.14" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="560.9499999999999" y="865.74" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+    </g>
+    <g id="operand-3">
+      <rect x="738.2099999999999" y="765.56" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="712.0" y="765.56" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="685.79" y="765.56" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="738.2099999999999" y="791.77" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="712.0" y="791.77" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="685.79" y="791.77" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="738.2099999999999" y="817.78" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="712.0" y="817.78" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="685.79" y="817.78" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <text x="652.99" y="784.66" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="667.55" y="788.26" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="653.13" y="809.56" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="667.6899999999999" y="813.16" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="654.09" y="837.9599999999999" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="668.65" y="841.56" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="688.1899999999999" y="866.52" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="700.3299999999999" y="870.12" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="719.9899999999999" y="866.52" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="732.1299999999999" y="870.12" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="748.0899999999999" y="866.52" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="760.2299999999999" y="870.12" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+    </g>
+    <g id="output-3">
+      <rect x="942.5799999999999" y="761.44" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="916.37" y="761.44" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="890.16" y="761.44" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="942.5799999999999" y="787.6500000000001" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="916.37" y="787.6500000000001" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="890.16" y="787.6500000000001" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="942.5799999999999" y="813.6600000000001" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="916.37" y="813.6600000000001" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="890.16" y="813.6600000000001" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <text x="849.4" y="780.6" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="855.56" y="784.2" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="863.6999999999999" y="780.6" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="874.6199999999999" y="784.2" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="849.54" y="805.5" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="855.6999999999999" y="809.1" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="863.8399999999999" y="805.5" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="874.7599999999999" y="809.1" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="850.5" y="833.9" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="856.66" y="837.5" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="864.8" y="833.9" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="875.7199999999999" y="837.5" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="892.56" y="862.4000000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="904.6999999999999" y="866.0000000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="924.3599999999999" y="862.4000000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="936.4999999999999" y="866.0000000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="952.4599999999999" y="862.4000000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="964.5999999999999" y="866.0000000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+    </g>
+    <rect x="538.31" y="787.55" width="26.31" height="26.31" fill="none" stroke="#032433" stroke-width="2.73" />
+    <line x1="551.81" y1="778.58" x2="551.81" y2="820.25" fill="none" stroke="#000000" stroke-width="1.82" />
+    <polygon points="551.810,830.170 546.350,819.250 557.270,819.250" fill="#000000" stroke="none" stroke-width="0" />
+    <rect x="677.44" y="814.38" width="91.68" height="31.2" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+    <rect x="884.61" y="786.19" width="91.68" height="31.2" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+    <g transform="translate(393.28 803.11)">
+      <polygon points="-17.960,0.000 -7.080,-10.880 -7.080,-5.440 7.080,-5.440 7.080,-10.880 17.960,0.000 7.080,10.880 7.080,5.440 -7.080,5.440 -7.080,10.880" fill="#000000" stroke="#000000" stroke-width="2.73" />
+    </g>
+    <g transform="translate(609.1 804.85)">
+      <polygon points="-10.150,-5.740 -5.110,-10.480 0.000,-5.040 5.110,-10.480 10.150,-5.740 4.740,0.000 10.150,5.740 5.110,10.480 0.000,5.040 -5.110,10.480 -10.150,5.740 -4.740,0.000" fill="#000000" stroke="#000000" stroke-width="2.73" />
+    </g>
+    <g transform="translate(814.62 808.46)">
+      <rect x="-13.465" y="-10.75" width="26.93" height="8.6" fill="#000000" stroke="#000000" stroke-width="2.73" />
+      <rect x="-13.465" y="2.15" width="26.93" height="8.6" fill="#000000" stroke="#000000" stroke-width="2.73" />
+    </g>
+  </g>
+  <g id="stage-4">
+    <g id="traversal-4" transform="translate(0 0)">
+      <line x1="149.19" y1="1047.37" x2="203.46" y2="1046.66" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="244.07" y1="992.63" x2="237.02171931812754" y2="1032.7582806818725" fill="none" stroke="#000000" stroke-width="1.82" />
+      <line x1="184.51" y1="913.86" x2="306.36" y2="955.7" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="150.94828068187246" y1="927.7617193181276" x2="137.38943510070055" y2="952.2883053086299" fill="none" stroke="#000000" stroke-width="1.82" />
+      <polygon points="132.590,960.970 133.095,948.772 142.652,954.055" fill="#000000" stroke="none" stroke-width="0" />
+      <line x1="178.75171931812753" y1="927.7617193181276" x2="221.69532814655986" y2="953.9092618474099" fill="none" stroke="#000000" stroke-width="1.82" />
+      <polygon points="230.168,959.068 218.002,958.053 223.681,948.726" fill="#000000" stroke="none" stroke-width="0" />
+      <line x1="132.59" y1="1000.29" x2="129.53" y2="1027.7099999999998" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <line x1="164.85" y1="933.52" x2="205.16940274402523" y2="1023.7021784604743" fill="none" stroke="#00b050" stroke-width="4.1" />
+      <polygon points="209.218,1032.758 199.777,1025.018 209.746,1020.561" fill="#00b050" stroke="none" stroke-width="0" />
+      <line x1="146.49171931812754" y1="994.5317193181276" x2="203.46" y2="1046.66" fill="none" stroke="#000000" stroke-width="1.82" />
+      <line x1="306.36" y1="995.02" x2="237.02171931812754" y2="1032.7582806818725" fill="none" stroke="#c3c3c3" stroke-width="1.82" />
+      <circle cx="306.36" cy="975.36" r="19.66" fill="#fcf8fb" stroke="#c3c3c3" stroke-width="1.82" />
+      <text x="296.86" y="982.46" fill="#c3c3c3" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="307.78000000000003" y="986.0600000000001" fill="#c3c3c3" font-size="14.56" font-family="Liberation Sans">0</text>
+      <circle cx="244.07" cy="972.97" r="19.66" fill="#ffebdf" stroke="#000000" stroke-width="1.82" />
+      <text x="234.57" y="980.07" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="245.48999999999998" y="983.6700000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <circle cx="132.59" cy="980.63" r="19.66" fill="#ecc4bd" stroke="#000000" stroke-width="1.82" />
+      <text x="123.09" y="987.73" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="134.01" y="991.33" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <circle cx="223.12" cy="1046.66" r="19.66" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <text x="215.92000000000002" y="1053.76" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="222.08" y="1057.36" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <circle cx="129.53" cy="1047.37" r="19.66" fill="#ffecec" stroke="#c3c3c3" stroke-width="1.82" />
+      <text x="118.13" y="1054.4699999999998" fill="#c3c3c3" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="132.69" y="1058.0699999999997" fill="#c3c3c3" font-size="14.56" font-family="Liberation Sans">1</text>
+      <circle cx="164.85" cy="913.86" r="19.66" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <text x="153.45" y="920.96" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="168.01" y="924.5600000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <g transform="translate(205.54 1063.22) rotate(-140.96270110923777)">
+        <path d="M0 0 H114.49190801100312 a27.15 24.51 0 0 1 0 49.02 H0 a27.15 24.51 0 0 1 0 -49.02 Z" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+      </g>
+      <g transform="translate(271.72 974.87) rotate(107.48967237427982)">
+        <path d="M0 0 H84.91554922392002 a20.13 26.03 0 0 1 0 52.06 H0 a20.13 26.03 0 0 1 0 -52.06 Z" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+      </g>
+    </g>
+    <text x="228.2" y="894.6" fill="#00b050" font-size="18.2" font-family="Liberation Sans" font-weight="bold">4. Inter mode</text>
+    <text x="235.3" y="916.4" fill="#00b050" font-size="18.2" font-family="Liberation Sans" font-weight="bold">Push Stage</text>
+    <text x="132.4" y="886.3" fill="#000000" font-size="18.2" font-family="Liberation Sans">Source</text>
+    <text x="255.3" y="1057.1" fill="#000000" font-size="18.2" font-family="Liberation Sans">Target</text>
+    <g id="input-4">
+      <rect x="537.71" y="957.49" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="511.5" y="957.49" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="485.29" y="957.49" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="537.71" y="983.7" width="26.21" height="26.21" fill="#ffebdf" stroke="#000000" stroke-width="1.82" />
+      <rect x="511.5" y="983.7" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="485.29" y="983.7" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <rect x="537.71" y="1009.71" width="26.21" height="26.21" fill="#ecc4bd" stroke="#000000" stroke-width="1.82" />
+      <rect x="511.5" y="1009.71" width="26.21" height="26.21" fill="#ecc4bd" stroke="#000000" stroke-width="1.82" />
+      <rect x="485.29" y="1009.71" width="26.21" height="26.21" fill="#ffffff" stroke="#000000" stroke-width="1.82" />
+      <text x="447.09000000000003" y="976.59" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="453.25000000000006" y="980.19" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="461.39000000000004" y="976.59" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="472.31000000000006" y="980.19" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="447.23" y="1001.49" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="453.39000000000004" y="1005.09" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="461.53000000000003" y="1001.49" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="472.45000000000005" y="1005.09" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="448.19000000000005" y="1029.89" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="454.3500000000001" y="1033.49" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="462.49000000000007" y="1029.89" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="473.4100000000001" y="1033.49" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="486.49" y="1058.45" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="501.05" y="1062.05" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="518.29" y="1058.45" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="532.8499999999999" y="1062.05" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="546.39" y="1058.45" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="560.9499999999999" y="1062.05" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+    </g>
+    <g id="operand-4">
+      <rect x="738.2099999999999" y="959.32" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="712.0" y="959.32" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="685.79" y="959.32" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="738.2099999999999" y="985.5300000000001" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="712.0" y="985.5300000000001" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="685.79" y="985.5300000000001" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="738.2099999999999" y="1011.5400000000001" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="712.0" y="1011.5400000000001" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <rect x="685.79" y="1011.5400000000001" width="26.21" height="26.21" fill="#ffa3a4" stroke="#000000" stroke-width="1.82" />
+      <text x="652.99" y="978.4200000000001" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="667.55" y="982.0200000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="653.13" y="1003.32" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="667.6899999999999" y="1006.9200000000001" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="654.09" y="1031.72" fill="#000000" font-size="21.84" font-family="Liberation Sans">K</text>
+      <text x="668.65" y="1035.32" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="688.1899999999999" y="1060.28" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="700.3299999999999" y="1063.8799999999999" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="719.9899999999999" y="1060.28" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="732.1299999999999" y="1063.8799999999999" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="748.0899999999999" y="1060.28" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="760.2299999999999" y="1063.8799999999999" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+    </g>
+    <g id="output-4">
+      <rect x="942.5799999999999" y="955.19" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="916.37" y="955.19" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="890.16" y="955.19" width="26.21" height="26.21" fill="#f2e0eb" stroke="#000000" stroke-width="1.82" />
+      <rect x="942.5799999999999" y="981.4000000000001" width="26.21" height="26.21" fill="#ffebdf" stroke="#000000" stroke-width="1.82" />
+      <rect x="916.37" y="981.4000000000001" width="26.21" height="26.21" fill="#ffebdf" stroke="#000000" stroke-width="1.82" />
+      <rect x="890.16" y="981.4000000000001" width="26.21" height="26.21" fill="#ffebdf" stroke="#000000" stroke-width="1.82" />
+      <rect x="942.5799999999999" y="1007.4100000000001" width="26.21" height="26.21" fill="#ecc4bd" stroke="#000000" stroke-width="1.82" />
+      <rect x="916.37" y="1007.4100000000001" width="26.21" height="26.21" fill="#ecc4bd" stroke="#000000" stroke-width="1.82" />
+      <rect x="890.16" y="1007.4100000000001" width="26.21" height="26.21" fill="#ecc4bd" stroke="#000000" stroke-width="1.82" />
+      <text x="848.4" y="974.5" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="854.56" y="978.1" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="862.6999999999999" y="974.5" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="873.6199999999999" y="978.1" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="848.54" y="999.4" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="854.6999999999999" y="1003.0" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="862.8399999999999" y="999.4" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="873.7599999999999" y="1003.0" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="849.5" y="1027.8" fill="#000000" font-size="21.84" font-family="Liberation Sans">I</text>
+      <text x="855.66" y="1031.3999999999999" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="863.8" y="1027.8" fill="#000000" font-size="21.84" font-family="Liberation Sans">J</text>
+      <text x="874.7199999999999" y="1031.3999999999999" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+      <text x="892.56" y="1056.15" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="904.6999999999999" y="1059.75" fill="#000000" font-size="14.56" font-family="Liberation Sans">0</text>
+      <text x="924.3599999999999" y="1056.15" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="936.4999999999999" y="1059.75" fill="#000000" font-size="14.56" font-family="Liberation Sans">1</text>
+      <text x="952.4599999999999" y="1056.15" fill="#000000" font-size="21.84" font-family="Liberation Sans">L</text>
+      <text x="964.5999999999999" y="1059.75" fill="#000000" font-size="14.56" font-family="Liberation Sans">2</text>
+    </g>
+    <rect x="537.49" y="985.45" width="27.31" height="51.79" fill="none" stroke="#032433" stroke-width="2.73" />
+    <line x1="551.1" y1="968.47" x2="551.1" y2="1026.0" fill="none" stroke="#000000" stroke-width="1.82" />
+    <polygon points="551.100,1035.920 545.640,1025.000 556.560,1025.000" fill="#000000" stroke="none" stroke-width="0" />
+    <rect x="679.12" y="1008.13" width="91.68" height="31.2" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+    <rect x="884.61" y="978.65" width="91.68" height="57.24" fill="none" stroke="#000000" stroke-width="1.82" stroke-dasharray="7.28 5.46" />
+    <g transform="translate(393.28 986.47)">
+      <polygon points="-17.960,0.000 -7.080,-10.880 -7.080,-5.440 7.080,-5.440 7.080,-10.880 17.960,0.000 7.080,10.880 7.080,5.440 -7.080,5.440 -7.080,10.880" fill="#000000" stroke="#000000" stroke-width="2.73" />
+    </g>
+    <g transform="translate(609.1 998.61)">
+      <polygon points="-10.150,-5.740 -5.110,-10.480 0.000,-5.040 5.110,-10.480 10.150,-5.740 4.740,0.000 10.150,5.740 5.110,10.480 0.000,5.040 -5.110,10.480 -10.150,5.740 -4.740,0.000" fill="#000000" stroke="#000000" stroke-width="2.73" />
+    </g>
+    <g transform="translate(814.62 1002.21)">
+      <rect x="-13.465" y="-10.75" width="26.93" height="8.6" fill="#000000" stroke="#000000" stroke-width="2.73" />
+      <rect x="-13.465" y="2.15" width="26.93" height="8.6" fill="#000000" stroke="#000000" stroke-width="2.73" />
+    </g>
+  </g>
+</svg>

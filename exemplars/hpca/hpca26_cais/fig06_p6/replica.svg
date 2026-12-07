@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1067" height="637" viewBox="0 0 1067 637">
+  <defs>
+    <marker id="arrowhead" markerUnits="userSpaceOnUse" orient="auto" markerWidth="12" markerHeight="12" refX="11.5" refY="6">
+      <path d="M 0 .35 L 11.5 6 L 0 11.65 Z" fill="#000000" />
+    </marker>
+  </defs>
+  <rect width="1067" height="637" fill="#FFFFFF" />
+  <g id="load">
+    <rect x="22.25" y="107.15" width="558.2" height="508.0" fill="none" stroke="#5B9BD5" stroke-width="3.15" stroke-dasharray="12 8.85" />
+    <text x="293.42" y="575.92" text-anchor="middle" font-family="Liberation Serif" font-size="23.82" font-weight="bold" fill="#000000">Micro-Function 1:</text>
+    <text x="293.42" y="604.48" text-anchor="middle" font-family="Liberation Serif" font-size="23.82" font-weight="bold" fill="#000000">Load Request Merging</text>
+    <g id="load-arrows">
+      <polyline points="393.5,182 394,216.8" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+      <polyline points="394.3,276.6 394.6,296.5" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+      <polyline points="394.9,360.8 395.1,388.3" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+      <polyline points="299,328.5 284,328.5 284,149.65 263,149.65" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+      <polyline points="166.7,182 166.9,216.8" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+      <polyline points="166.9,276.6 167,296.5" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+      <polyline points="167,361 167.3,388.2" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+      <polyline points="71,149.65 45.85,149.65 45.85,511.4 80.6,511.4" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+      <polyline points="489.6,149.65 559.1,149.65 559.1,508.3 535,508.3" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+    </g>
+    <g id="load-packet-type">
+      <polygon points="297.25,149.9 393.55,117.5 489.85,149.9 393.55,182.3" fill="#FFF2CC" stroke="#000000" stroke-width="3.22" />
+      <text x="392.86" y="158.01" text-anchor="middle" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Packet Type?</text>
+    </g>
+    <g id="load-status">
+      <polygon points="70.35000000000001,149.9 166.65,117.5 262.95,149.9 166.65,182.3" fill="#FFF2CC" stroke="#000000" stroke-width="3.22" />
+      <text x="166.9" y="158.42" text-anchor="middle" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Status?</text>
+    </g>
+    <g id="load-count">
+      <polygon points="70.7,328.85 167.0,296.45000000000005 263.3,328.85 167.0,361.25" fill="#FFF2CC" stroke="#000000" stroke-width="3.22" />
+      <text x="166.88" y="334.26" text-anchor="middle" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Count?</text>
+    </g>
+    <g id="load-result">
+      <polygon points="298.59999999999997,328.85 394.9,296.45000000000005 491.2,328.85 394.9,361.25" fill="#FFF2CC" stroke="#000000" stroke-width="3.22" />
+      <text x="396.21" y="334.11" text-anchor="middle" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Result?</text>
+    </g>
+    <g id="cached-response">
+      <rect x="80.3" y="217.25" width="173.35000000000002" height="59.30000000000001" rx="9.883333333333335" fill="#DEEBF7" stroke="#000000" stroke-width="3.22" />
+      <text x="84.94" y="239.84" text-anchor="start" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">1. Send Response</text>
+      <text x="85.06" y="265.39" text-anchor="start" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">2. Increment Count</text>
+    </g>
+    <g id="load-lookup">
+      <rect x="307.65" y="217.25" width="173.5" height="59.30000000000001" rx="9.883333333333335" fill="#DEEBF7" stroke="#000000" stroke-width="3.22" />
+      <text x="393.84" y="241.01" text-anchor="middle" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">Check CAM</text>
+      <text x="393.84" y="266.27" text-anchor="middle" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">Lookup Table</text>
+    </g>
+    <g id="load-release">
+      <rect x="80.8" y="388.3" width="173.10000000000002" height="59.64999999999998" rx="9.941666666666663" fill="#DEEBF7" stroke="#000000" stroke-width="3.22" />
+      <text x="166.79" y="425.34" text-anchor="middle" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">Release Entry</text>
+    </g>
+    <g id="load-forward">
+      <rect x="310.2" y="388.3" width="170.3" height="59.25" rx="9.875" fill="#DEEBF7" stroke="#000000" stroke-width="3.22" />
+      <text x="314.26" y="410.29" text-anchor="start" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">1. Forward to GPU</text>
+      <text x="314.07" y="435.4" text-anchor="start" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">2. Allocate Entry</text>
+    </g>
+    <g id="load-store">
+      <rect x="80.7" y="481.8" width="173.75" height="59.44999999999999" rx="9.908333333333331" fill="#DEEBF7" stroke="#000000" stroke-width="3.22" />
+      <text x="84.89" y="504.66" text-anchor="start" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">1. Store Request</text>
+      <text x="85.08" y="530.31" text-anchor="start" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">2. Increment Count</text>
+    </g>
+    <g id="load-fill">
+      <rect x="272.75" y="467.15" width="262.4" height="82.5" rx="13.75" fill="#DEEBF7" stroke="#000000" stroke-width="3.22" />
+      <text x="277.36" y="492.15" text-anchor="start" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">1. Status = Load-Ready</text>
+      <text x="276.61" y="517.66" text-anchor="start" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">2. Send Resp. for Stored Req.</text>
+      <text x="276.99" y="542.7" text-anchor="start" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">3. Store Data</text>
+    </g>
+    <g id="load-conditions">
+      <text x="31.8" y="127.4" text-anchor="start" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Load-Wait</text>
+      <text x="113.3" y="203.34" text-anchor="start" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Load-Ready</text>
+      <text x="482.89" y="139.06" text-anchor="start" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Response</text>
+      <text x="401.4" y="203.26" text-anchor="start" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Request</text>
+      <text x="288.43" y="317.19" text-anchor="start" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Hit</text>
+      <text x="175.38" y="380.95" text-anchor="start" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">nGPU-1</text>
+      <text x="403.57" y="380.84" text-anchor="start" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Miss</text>
+    </g>
+    <g id="load-step-numbers">
+      <ellipse cx="324.3" cy="204.1" rx="10.65" ry="10.2" fill="#5B9BD5" />
+      <text x="324.3" y="210.6" text-anchor="middle" font-family="Liberation Serif" font-size="20" font-weight="bold" fill="#FFFFFF">1</text>
+      <ellipse cx="321.45" cy="373.65" rx="10.65" ry="10.2" fill="#5B9BD5" />
+      <text x="321.45" y="380.15" text-anchor="middle" font-family="Liberation Serif" font-size="20" font-weight="bold" fill="#FFFFFF">2</text>
+      <ellipse cx="283.5" cy="453.3" rx="10.65" ry="10.2" fill="#5B9BD5" />
+      <text x="283.5" y="459.8" text-anchor="middle" font-family="Liberation Serif" font-size="20" font-weight="bold" fill="#FFFFFF">3</text>
+      <ellipse cx="92.9" cy="203.5" rx="10.65" ry="10.2" fill="#5B9BD5" />
+      <text x="92.9" y="210.0" text-anchor="middle" font-family="Liberation Serif" font-size="20" font-weight="bold" fill="#FFFFFF">4</text>
+      <ellipse cx="91.7" cy="469.5" rx="10.65" ry="10.2" fill="#5B9BD5" />
+      <text x="91.7" y="476.0" text-anchor="middle" font-family="Liberation Serif" font-size="20" font-weight="bold" fill="#FFFFFF">4</text>
+      <ellipse cx="91.0" cy="375.9" rx="10.65" ry="10.2" fill="#5B9BD5" />
+      <text x="91.0" y="382.4" text-anchor="middle" font-family="Liberation Serif" font-size="20" font-weight="bold" fill="#FFFFFF">5</text>
+    </g>
+  </g>
+  <g id="reduction">
+    <rect x="608.3" y="107.15" width="436.95000000000005" height="508.0" fill="none" stroke="#5B9BD5" stroke-width="3.15" stroke-dasharray="12 8.85" />
+    <text x="827.66" y="575.92" text-anchor="middle" font-family="Liberation Serif" font-size="23.82" font-weight="bold" fill="#000000">Micro-Function 2:</text>
+    <text x="827.66" y="604.48" text-anchor="middle" font-family="Liberation Serif" font-size="23.82" font-weight="bold" fill="#000000">Reduction Request Merging</text>
+    <g id="reduction-arrows">
+      <polyline points="724.55,182 725,217" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+      <polyline points="725.5,276.6 725.7,298" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+      <polyline points="725.6,362 725.95,389.5" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+      <polyline points="821.7,329.9 845.6,329.55" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+      <polyline points="931.3,359.15 931.9,386.2" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+      <polyline points="932,450.8 932.3,475.75" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+    </g>
+    <g id="reduction-packet-type">
+      <polygon points="628.25,149.9 724.55,117.5 820.8499999999999,149.9 724.55,182.3" fill="#FFF2CC" stroke="#000000" stroke-width="3.22" />
+      <text x="723.92" y="158.01" text-anchor="middle" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Packet Type?</text>
+    </g>
+    <g id="reduction-result">
+      <polygon points="629.45,329.95 725.75,297.55 822.05,329.95 725.75,362.34999999999997" fill="#FFFFFF" stroke="#000000" stroke-width="3.22" />
+      <text x="727.38" y="335.55" text-anchor="middle" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Result?</text>
+    </g>
+    <g id="reduction-count">
+      <polygon points="835.7,418.6 932.0,386.20000000000005 1028.3,418.6 932.0,451.0" fill="#FFFFFF" stroke="#000000" stroke-width="3.22" />
+      <text x="931.88" y="424.55" text-anchor="middle" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Count?</text>
+    </g>
+    <g id="reduction-lookup">
+      <rect x="638.8" y="217.25" width="173.45000000000005" height="59.30000000000001" rx="9.883333333333335" fill="#DEEBF7" stroke="#000000" stroke-width="3.22" />
+      <text x="723.34" y="241.01" text-anchor="middle" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">Check CAM</text>
+      <text x="723.4" y="266.27" text-anchor="middle" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">Lookup Table</text>
+    </g>
+    <g id="reduction-allocate">
+      <rect x="641.25" y="389.5" width="170.29999999999995" height="59.75" rx="9.958333333333334" fill="#FFFFFF" stroke="#000000" stroke-width="3.22" />
+      <text x="722.59" y="428.04" text-anchor="middle" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">Allocate Entry</text>
+    </g>
+    <g id="reduction-add">
+      <rect x="845.85" y="299.95" width="170.39999999999998" height="59.19999999999999" rx="9.866666666666665" fill="#FFFFFF" stroke="#000000" stroke-width="3.22" />
+      <text x="847.99" y="323.1" text-anchor="start" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">1. Compute Sum</text>
+      <text x="848.11" y="348.44" text-anchor="start" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">2. Increment Count</text>
+    </g>
+    <g id="reduction-send">
+      <rect x="845.85" y="475.95" width="172.79999999999995" height="59.19999999999999" rx="9.866666666666665" fill="#DEEBF7" stroke="#000000" stroke-width="3.22" />
+      <text x="858.95" y="499.16" text-anchor="start" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">1. Release Entry</text>
+      <text x="858.89" y="524.55" text-anchor="start" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">2. Send out Sum</text>
+    </g>
+    <g id="reduction-conditions">
+      <text x="732.7" y="203.19" text-anchor="start" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Request</text>
+      <text x="734.76" y="382.22" text-anchor="start" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Miss</text>
+      <text x="940.41" y="470.41" text-anchor="start" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">nGPU-1</text>
+    </g>
+  </g>
+  <g id="dispatch">
+    <g id="dispatch-arrows">
+      <polyline points="256.3,54.35 297,54.35" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+      <polyline points="393.35,86.65 393.5,117.5" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+      <polyline points="489.4,54.35 724.4,54.35 724.4,117.5" fill="none" stroke="#000000" stroke-width="3.85" marker-end="url(#arrowhead)" />
+    </g>
+    <g id="arrival">
+      <rect x="82.55" y="24.7" width="173.75" height="59.8" rx="9.966666666666667" fill="#FFFFFF" stroke="#000000" stroke-width="3.22" />
+      <text x="170.8" y="61.25" text-anchor="middle" font-family="Liberation Serif" font-size="21.25" font-weight="normal" fill="#000000">Packet Arrive</text>
+    </g>
+    <g id="access-type">
+      <polygon points="297.15,54.55 393.45,22.15 489.75,54.55 393.45,86.94999999999999" fill="#FFF2CC" stroke="#000000" stroke-width="3.22" />
+      <text x="392.45" y="62.2" text-anchor="middle" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Access Type?</text>
+    </g>
+    <g id="dispatch-conditions">
+      <text x="333.8" y="102.45" text-anchor="start" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Load</text>
+      <text x="622.06" y="101.72" text-anchor="start" font-family="Liberation Serif" font-size="23.85" font-weight="normal" fill="#000000">Reduction</text>
+    </g>
+  </g>
+</svg>

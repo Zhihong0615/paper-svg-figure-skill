@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1003" height="511" viewBox="0 0 1003 511">
+  <title>DECA–CPU core cooperative tile processing</title>
+  <rect x="0" y="0" width="1003" height="511" fill="#FFFFFF" stroke="none" stroke-width="3.1" />
+  <g id="accelerator-region">
+    <rect x="197.2" y="20.25" width="785.5" height="314.3" fill="#E1EFD9" stroke="none" stroke-width="3.1" />
+    <text x="589.7" y="56.8" text-anchor="middle" font-family="Liberation Sans" font-size="27.3">DECA</text>
+  </g>
+  <g id="connections">
+    <g id="cache-bus">
+      <polyline points="50.000,179.500 169.450,179.500 169.450,96.950 197.200,96.950" fill="none" stroke="#000000" stroke-width="3.1" stroke-dasharray="none" />
+    </g>
+    <g id="loader-to-pipeline">
+      <polygon points="427.500,179.500 412.100,187.150 412.100,171.850" />
+      <polyline points="357.400,96.950 392.450,96.950 392.450,179.500 413.100,179.500" fill="none" stroke="#000000" stroke-width="3.1" stroke-dasharray="none" />
+    </g>
+    <g id="pipeline-to-output">
+      <polygon points="824.600,96.950 809.200,104.600 809.200,89.300" />
+      <polyline points="754.800,179.500 789.650,179.500 789.650,96.950 810.200,96.950" fill="none" stroke="#000000" stroke-width="3.1" stroke-dasharray="none" />
+    </g>
+    <g id="output-to-core">
+      <polygon points="754.800,396.050 770.200,388.400 770.200,403.700" />
+      <polyline points="892.650,302.100 892.650,396.050 769.200,396.050" fill="none" stroke="#000000" stroke-width="3.1" stroke-dasharray="none" />
+    </g>
+    <g id="core-to-loader">
+      <polygon points="289.550,302.100 297.200,317.500 281.900,317.500" />
+      <polyline points="427.500,396.050 289.550,396.050 289.550,316.500" fill="none" stroke="#000000" stroke-width="3.1" stroke-dasharray="9 3.2" />
+    </g>
+  </g>
+  <g id="memory-system">
+    <g id="memory">
+      <rect x="22.13" y="55.75" width="29.84" height="247.1" fill="#F1F2F1" stroke="#000000" stroke-width="3.1" />
+      <text x="25.83" y="157.0" font-family="Liberation Sans" font-size="27.5">M</text>
+      <text x="25.83" y="189.5" font-family="Liberation Sans" font-size="27.5">E</text>
+      <text x="25.83" y="222.0" font-family="Liberation Sans" font-size="27.5">M</text>
+    </g>
+    <g id="last-level-cache">
+      <rect x="65.25" y="110.9" width="23.9" height="123.6" fill="#F1F2F1" stroke="#000000" stroke-width="3.1" />
+      <text x="68.25" y="151.1" font-family="Liberation Sans" font-size="26.0">L</text>
+      <text x="68.25" y="182.2" font-family="Liberation Sans" font-size="26.0">L</text>
+      <text x="68.25" y="213.3" font-family="Liberation Sans" font-size="26.0">C</text>
+    </g>
+    <g id="l2-cache">
+      <rect x="101.45" y="110.9" width="23.9" height="123.6" fill="#F1F2F1" stroke="#000000" stroke-width="3.1" />
+      <text x="104.45" y="167.1" font-family="Liberation Sans" font-size="27.5">L</text>
+      <text x="104.45" y="198.9" font-family="Liberation Sans" font-size="27.5">2</text>
+    </g>
+  </g>
+  <g id="hardware">
+    <g id="loader-1">
+      <rect x="221.6" y="55.75" width="135.85" height="82.45" fill="#F1F2F1" stroke="#000000" stroke-width="3.1" />
+      <text x="289.525" y="79.15" text-anchor="middle" font-family="Liberation Sans" font-size="21.7">Loader 1</text>
+      <g id="loader-1-tile">
+        <rect x="244.74999999999997" y="92.25" width="89.55" height="35.35" fill="#F8CAAC" stroke="#000000" stroke-width="3.1" />
+        <text x="289.525" y="117.95" text-anchor="middle" font-family="Liberation Sans" font-size="21.7">Tile i</text>
+      </g>
+    </g>
+    <g id="loader-2">
+      <rect x="221.6" y="219.53" width="135.85" height="82.45" fill="#F1F2F1" stroke="#000000" stroke-width="3.1" />
+      <text x="289.525" y="242.93" text-anchor="middle" font-family="Liberation Sans" font-size="21.7">Loader 2</text>
+      <g id="loader-2-tile">
+        <rect x="244.74999999999997" y="256.03" width="89.55" height="35.35" fill="#C5DFB4" stroke="#000000" stroke-width="3.1" />
+        <text x="289.525" y="281.72999999999996" text-anchor="middle" font-family="Liberation Sans" font-size="21.7">Tile i+1</text>
+      </g>
+    </g>
+    <g id="vector-pipeline">
+      <rect x="427.5" y="138.25" width="327.15" height="82.45" fill="#F1F2F1" stroke="#000000" stroke-width="3.1" />
+      <text x="591.075" y="173.15" text-anchor="middle" font-family="Liberation Sans" font-size="27.3">Vector Pipeline</text>
+      <g id="vector-pipeline-tile">
+        <rect x="546.3000000000001" y="185.35" width="89.55" height="35.35" fill="#F8CAAC" stroke="#000000" stroke-width="3.1" />
+        <text x="591.075" y="211.04999999999998" text-anchor="middle" font-family="Liberation Sans" font-size="21.7">Tile i</text>
+      </g>
+    </g>
+    <g id="output-1">
+      <rect x="824.6" y="55.75" width="135.85" height="82.45" fill="#F1F2F1" stroke="#000000" stroke-width="3.1" />
+      <text x="892.525" y="79.15" text-anchor="middle" font-family="Liberation Sans" font-size="21.7">TOut Reg 1</text>
+      <g id="output-1-tile">
+        <rect x="847.75" y="92.25" width="89.55" height="35.35" fill="#F8CAAC" stroke="#000000" stroke-width="3.1" />
+        <text x="892.525" y="117.95" text-anchor="middle" font-family="Liberation Sans" font-size="21.7">Tile i</text>
+      </g>
+    </g>
+    <g id="output-2">
+      <rect x="824.6" y="219.53" width="135.85" height="82.45" fill="#F1F2F1" stroke="#000000" stroke-width="3.1" />
+      <text x="892.525" y="242.93" text-anchor="middle" font-family="Liberation Sans" font-size="21.7">TOut Reg 2</text>
+      <g id="output-2-tile">
+        <rect x="847.75" y="256.03" width="89.55" height="35.35" fill="#B4C6E7" stroke="#000000" stroke-width="3.1" />
+        <text x="892.525" y="282.22999999999996" text-anchor="middle" font-family="Liberation Sans" font-size="21.7">Tile i-1</text>
+      </g>
+    </g>
+    <g id="cpu-core">
+      <rect x="427.5" y="354.85" width="327.15" height="82.45" fill="#F1F2F1" stroke="#000000" stroke-width="3.1" />
+      <text x="591.075" y="389.75" text-anchor="middle" font-family="Liberation Sans" font-size="27.3">CPU Core (AMX)</text>
+      <g id="cpu-core-tile">
+        <rect x="546.3000000000001" y="401.95000000000005" width="89.55" height="35.35" fill="#B4C6E7" stroke="#000000" stroke-width="3.1" />
+        <text x="591.075" y="428.15000000000003" text-anchor="middle" font-family="Liberation Sans" font-size="21.7">Tile i-1</text>
+      </g>
+    </g>
+  </g>
+  <g id="processing-steps">
+    <g id="step-D1">
+      <ellipse cx="168.65" cy="176.85" rx="22.75" ry="20.65" fill="#FFFFFF" stroke="#000000" stroke-width="2.05" />
+      <text x="168.65" y="186.85" text-anchor="middle" font-family="Liberation Sans" font-size="27.3">D1</text>
+    </g>
+    <g id="step-D2">
+      <ellipse cx="591.25" cy="100.85" rx="22.75" ry="20.65" fill="#FFFFFF" stroke="#000000" stroke-width="2.05" />
+      <text x="591.25" y="111.75" text-anchor="middle" font-family="Liberation Sans" font-size="27.3">D2</text>
+    </g>
+    <g id="step-D3">
+      <ellipse cx="790.65" cy="139.45" rx="22.75" ry="20.65" fill="#FFFFFF" stroke="#000000" stroke-width="2.05" />
+      <text x="790.9499999999999" y="149.75" text-anchor="middle" font-family="Liberation Sans" font-size="27.3">D3</text>
+    </g>
+    <g id="step-C1">
+      <ellipse cx="841.2" cy="395.9" rx="22.75" ry="20.65" fill="#FFFFFF" stroke="#000000" stroke-width="2.05" />
+      <text x="841.8000000000001" y="405.9" text-anchor="middle" font-family="Liberation Sans" font-size="27.3">C1</text>
+    </g>
+    <g id="step-C2">
+      <ellipse cx="588.95" cy="469.2" rx="22.75" ry="20.65" fill="#FFFFFF" stroke="#000000" stroke-width="2.05" />
+      <text x="587.75" y="478.9" text-anchor="middle" font-family="Liberation Sans" font-size="27.3">C2</text>
+    </g>
+    <g id="step-C3">
+      <ellipse cx="357" cy="395.9" rx="22.75" ry="20.65" fill="#FFFFFF" stroke="#000000" stroke-width="2.05" />
+      <text x="355.8" y="405.9" text-anchor="middle" font-family="Liberation Sans" font-size="27.3">C3</text>
+    </g>
+  </g>
+  <g id="legend">
+    <text x="80.2" y="400.2" text-anchor="middle" font-family="Liberation Sans" font-size="21.7">tile data</text>
+    <g id="data">
+      <polygon points="135.900,415.150 120.570,422.939 120.431,407.640" />
+      <polyline points="36.500,416.050 121.501,415.280" fill="none" stroke="#000000" stroke-width="3.1" stroke-dasharray="none" />
+    </g>
+    <text x="85.8" y="450.0" text-anchor="middle" font-family="Liberation Sans" font-size="21.7">tile metadata</text>
+    <g id="metadata">
+      <polygon points="135.900,465.900 120.570,473.689 120.431,458.390" />
+      <polyline points="36.500,466.800 121.501,466.030" fill="none" stroke="#000000" stroke-width="3.1" stroke-dasharray="9 3.2" />
+    </g>
+  </g>
+</svg>

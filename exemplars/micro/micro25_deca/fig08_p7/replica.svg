@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="899" height="489" viewBox="0 0 899 489">
+  <title>CPU pseudocode for memory-mapped and ISA-based DECA invocation</title>
+  <rect width="899" height="489" fill="#FFFFFF" />
+  <g id="memory-mapped">
+    <rect x="89.2" y="26.4" width="384.3" height="1.6000000000000014" />
+    <rect x="89.2" y="468" width="384.3" height="0.9399999999999977" />
+    <g id="memory-mapped-line-1-dots">
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="29.81" transform="translate(32.159 69.875) scale(1.07563 1)">1</text>
+      </g>
+      <circle cx="97.35000000000001" cy="68.3" r="2.02" />
+      <circle cx="113.95000000000002" cy="68.3" r="2.02" />
+      <circle cx="130.55" cy="68.3" r="2.02" />
+      <circle cx="147.15" cy="68.3" r="2.02" />
+      <circle cx="163.75" cy="68.3" r="2.02" />
+      <circle cx="180.35000000000002" cy="68.3" r="2.02" />
+      <circle cx="196.95000000000002" cy="68.3" r="2.02" />
+      <circle cx="213.55" cy="68.3" r="2.02" />
+      <circle cx="230.15000000000003" cy="68.3" r="2.02" />
+      <circle cx="246.75" cy="68.3" r="2.02" />
+      <circle cx="263.35" cy="68.3" r="2.02" />
+      <circle cx="279.95000000000005" cy="68.3" r="2.02" />
+    </g>
+    <g id="memory-mapped-line-2-store1">
+      <g aria-label="2" fill="#000000">
+        <text font-family="DejaVu Math TeX Gyre" font-size="27.285" transform="translate(32.441 110.875) scale(0.92128 1)">2</text>
+      </g>
+      <g aria-label="DECA" fill="#000000">
+        <text font-family="Lato" font-size="28.826" transform="translate(89.342 111.000) scale(0.75151 1)">D</text>
+        <text font-family="Liberation Sans" font-size="30.593" transform="translate(105.723 111.250) scale(0.76111 1)" stroke="#000000" stroke-width="0.125">E</text>
+        <text font-family="DejaVu Sans" font-size="28.095" transform="translate(122.458 110.958) scale(0.77278 1)">C</text>
+        <text font-family="Inter" font-size="25.949" transform="translate(139.612 110.625) scale(0.89582 1)">A</text>
+      </g>
+      <g aria-label="ldr" fill="#000000">
+        <text font-family="Nimbus Roman" font-size="25.286" transform="translate(156.878 116.118) scale(1.10462 1)" stroke="#000000" stroke-width="0.237" font-style="italic">l</text>
+        <text font-family="Nimbus Roman" font-size="25.179" transform="translate(166.515 115.935) scale(1.1506 1)" stroke="#000000" stroke-width="0.062" font-style="italic">d</text>
+        <text font-family="Nimbus Roman" font-size="24.906" transform="translate(182.410 116.062) scale(1.12923 1)" stroke="#000000" stroke-width="0.088" font-style="italic">r</text>
+      </g>
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="22.07" transform="translate(195.456 115.688) scale(1.12503 1)">1</text>
+      </g>
+      <path d="M264.8 102.45h-28.5 m5.0 -6.1 l-6.0 6.1 6 6.1" fill="none" stroke="#000000" stroke-width="1.85" />
+      <g aria-label="ST" fill="#FF0000">
+        <text font-family="Lato" font-size="29.061" transform="translate(283.779 111.244) scale(0.98892 1)">S</text>
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(299.693 111.000) scale(0.8586 1)">T</text>
+      </g>
+      <g aria-label="M" fill="#000000">
+        <text font-family="DejaVu Sans Mono" font-size="25.999" transform="translate(332.565 110.812) scale(1.09089 1)">M</text>
+      </g>
+      <g aria-label="i" fill="#000000">
+        <text font-family="Liberation Serif" font-size="23.379" transform="translate(349.734 116.062) scale(1.29176 1)" font-style="italic">i</text>
+      </g>
+    </g>
+    <g id="memory-mapped-line-3-fence">
+      <g aria-label="3" fill="#000000">
+        <text font-family="Nimbus Roman" font-size="29.584" transform="translate(32.786 152.632) scale(1.02919 1)" stroke="#000000" stroke-width="0.188">3</text>
+      </g>
+      <g aria-label="Fence" fill="#FF0000">
+        <text font-family="DejaVu Sans Mono" font-size="28.464" transform="translate(89.029 153.000) scale(0.91207 1)">F</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(105.803 152.905) scale(0.95967 1)">e</text>
+        <text font-family="Inter" font-size="28.072" transform="translate(122.720 153.062) scale(0.98185 1)">n</text>
+        <text font-family="Lato" font-size="30.0" transform="translate(140.049 153.000) scale(1.06061 1)">c</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(155.603 152.905) scale(0.95967 1)">e</text>
+      </g>
+    </g>
+    <g id="memory-mapped-line-4-load-prev">
+      <g aria-label="4" fill="#000000">
+        <text font-family="DejaVu Math TeX Gyre" font-size="26.961" transform="translate(32.556 193.875) scale(0.95121 1)">4</text>
+      </g>
+      <g aria-label="TReg" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(89.493 194.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Mono" font-size="30.83" transform="translate(105.581 193.612) scale(0.90489 1)">R</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(122.403 193.905) scale(0.95967 1)">e</text>
+        <text font-family="Lato" font-size="30.777" transform="translate(139.526 194.342) scale(0.9351 1)">g</text>
+      </g>
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="22.07" transform="translate(155.556 198.688) scale(1.12503 1)">1</text>
+      </g>
+      <path d="M218.05 185.45h-28.5 m5.0 -6.1 l-6.0 6.1 6 6.1" fill="none" stroke="#000000" stroke-width="1.85" />
+      <g aria-label="TLoad" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(237.343 194.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Sans" font-size="29.434" transform="translate(253.178 193.875) scale(0.94303 1)">L</text>
+        <text font-family="Inter" font-size="27.988" transform="translate(270.050 193.972) scale(0.99272 1)">o</text>
+        <text font-family="Inter" font-size="28.332" transform="translate(287.058 194.081) scale(1.02203 1)">a</text>
+        <text font-family="DejaVu Sans" font-size="27.855" transform="translate(303.004 193.952) scale(0.95836 1)">d</text>
+      </g>
+      <g aria-label="T" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(336.943 194.000) scale(0.8586 1)">T</text>
+      </g>
+      <g aria-label="i" fill="#000000">
+        <text font-family="Liberation Serif" font-size="23.379" transform="translate(353.784 199.062) scale(1.29176 1)" font-style="italic">i</text>
+      </g>
+      <g aria-label="−" fill="#000000">
+        <text font-family="Nimbus Roman" font-size="18.75" transform="translate(365.024 197.266) scale(1.27484 1)" stroke="#000000" stroke-width="0.125">−</text>
+      </g>
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="22.07" transform="translate(380.156 198.688) scale(1.12503 1)">1</text>
+      </g>
+    </g>
+    <g id="memory-mapped-line-5-compute">
+      <g aria-label="5" fill="#000000">
+        <text font-family="DejaVu Serif" font-size="27.184" transform="translate(32.900 235.909) scale(0.84448 1)" stroke="#000000" stroke-width="0.094">5</text>
+      </g>
+      <g aria-label="TReg" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(89.493 236.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Mono" font-size="30.83" transform="translate(105.581 235.612) scale(0.90489 1)">R</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(122.403 235.905) scale(0.95967 1)">e</text>
+        <text font-family="Lato" font-size="30.777" transform="translate(139.526 236.342) scale(0.9351 1)">g</text>
+      </g>
+      <g aria-label="2" fill="#000000">
+        <text font-family="DejaVu Serif" font-size="20.497" transform="translate(155.954 240.875) scale(0.90474 1)">2</text>
+      </g>
+      <path d="M218.05 227.45h-28.5 m5.0 -6.1 l-6.0 6.1 6 6.1" fill="none" stroke="#000000" stroke-width="1.85" />
+      <g aria-label="TComp" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(237.343 236.000) scale(0.8586 1)">T</text>
+        <text font-family="DejaVu Sans" font-size="28.095" transform="translate(253.708 235.958) scale(0.77278 1)">C</text>
+        <text font-family="Inter" font-size="27.988" transform="translate(270.050 235.972) scale(0.99272 1)">o</text>
+        <text font-family="Liberation Sans" font-size="29.089" transform="translate(286.482 236.000) scale(0.68893 1)" stroke="#000000" stroke-width="0.188">m</text>
+        <text font-family="Inter" font-size="28.156" transform="translate(302.942 236.085) scale(0.95618 1)">p</text>
+      </g>
+      <g aria-label="TReg" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(336.393 236.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Mono" font-size="30.83" transform="translate(352.481 235.612) scale(0.90489 1)">R</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(369.303 235.905) scale(0.95967 1)">e</text>
+        <text font-family="Lato" font-size="30.777" transform="translate(386.426 236.342) scale(0.9351 1)">g</text>
+      </g>
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="22.07" transform="translate(402.456 240.688) scale(1.12503 1)">1</text>
+      </g>
+    </g>
+    <g id="memory-mapped-line-6-store2">
+      <g aria-label="6" fill="#000000">
+        <text font-family="Nimbus Roman" font-size="28.696" transform="translate(33.004 276.956) scale(0.98061 1)" stroke="#000000" stroke-width="0.031">6</text>
+      </g>
+      <g aria-label="DECA" fill="#000000">
+        <text font-family="Lato" font-size="28.826" transform="translate(89.342 277.000) scale(0.75151 1)">D</text>
+        <text font-family="Liberation Sans" font-size="30.593" transform="translate(105.723 277.250) scale(0.76111 1)" stroke="#000000" stroke-width="0.125">E</text>
+        <text font-family="DejaVu Sans" font-size="28.095" transform="translate(122.458 276.958) scale(0.77278 1)">C</text>
+        <text font-family="Inter" font-size="25.949" transform="translate(139.612 276.625) scale(0.89582 1)">A</text>
+      </g>
+      <g aria-label="ldr" fill="#000000">
+        <text font-family="Nimbus Roman" font-size="25.286" transform="translate(156.878 282.118) scale(1.10462 1)" stroke="#000000" stroke-width="0.237" font-style="italic">l</text>
+        <text font-family="Nimbus Roman" font-size="25.179" transform="translate(166.515 281.935) scale(1.1506 1)" stroke="#000000" stroke-width="0.062" font-style="italic">d</text>
+        <text font-family="Nimbus Roman" font-size="24.906" transform="translate(182.410 282.062) scale(1.12923 1)" stroke="#000000" stroke-width="0.088" font-style="italic">r</text>
+      </g>
+      <g aria-label="2" fill="#000000">
+        <text font-family="DejaVu Serif" font-size="20.497" transform="translate(195.854 281.875) scale(0.90474 1)">2</text>
+      </g>
+      <path d="M264.8 268.45h-28.5 m5.0 -6.1 l-6.0 6.1 6 6.1" fill="none" stroke="#000000" stroke-width="1.85" />
+      <g aria-label="ST" fill="#FF0000">
+        <text font-family="Lato" font-size="29.061" transform="translate(283.779 277.244) scale(0.98892 1)">S</text>
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(299.693 277.000) scale(0.8586 1)">T</text>
+      </g>
+      <g aria-label="M" fill="#000000">
+        <text font-family="DejaVu Sans Mono" font-size="25.999" transform="translate(332.565 276.812) scale(1.09089 1)">M</text>
+      </g>
+      <g aria-label="i" fill="#000000">
+        <text font-family="Liberation Serif" font-size="23.379" transform="translate(349.734 282.062) scale(1.29176 1)" font-style="italic">i</text>
+      </g>
+      <g aria-label="+" fill="#000000">
+        <text font-family="Nimbus Roman" font-size="25.798" transform="translate(358.543 282.250) scale(0.98704 1)">+</text>
+      </g>
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="22.07" transform="translate(374.106 281.688) scale(1.12503 1)">1</text>
+      </g>
+    </g>
+    <g id="memory-mapped-line-7-fence">
+      <g aria-label="7" fill="#000000">
+        <text font-family="DejaVu Math TeX Gyre" font-size="27.721" transform="translate(32.162 319.250) scale(0.87697 1)">7</text>
+      </g>
+      <g aria-label="Fence" fill="#FF0000">
+        <text font-family="DejaVu Sans Mono" font-size="28.464" transform="translate(89.029 319.000) scale(0.91207 1)">F</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(105.803 318.905) scale(0.95967 1)">e</text>
+        <text font-family="Inter" font-size="28.072" transform="translate(122.720 319.062) scale(0.98185 1)">n</text>
+        <text font-family="Lato" font-size="30.0" transform="translate(140.049 319.000) scale(1.06061 1)">c</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(155.603 318.905) scale(0.95967 1)">e</text>
+      </g>
+    </g>
+    <g id="memory-mapped-line-8-load-current">
+      <g aria-label="8" fill="#000000">
+        <text font-family="Nimbus Roman" font-size="28.978" transform="translate(32.431 359.391) scale(1.0658 1)" stroke="#000000" stroke-width="0.062">8</text>
+      </g>
+      <g aria-label="TReg" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(89.493 360.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Mono" font-size="30.83" transform="translate(105.581 359.612) scale(0.90489 1)">R</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(122.403 359.905) scale(0.95967 1)">e</text>
+        <text font-family="Lato" font-size="30.777" transform="translate(139.526 360.342) scale(0.9351 1)">g</text>
+      </g>
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="22.07" transform="translate(155.556 364.688) scale(1.12503 1)">1</text>
+      </g>
+      <path d="M218.05 351.45h-28.5 m5.0 -6.1 l-6.0 6.1 6 6.1" fill="none" stroke="#000000" stroke-width="1.85" />
+      <g aria-label="TLoad" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(237.343 360.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Sans" font-size="29.434" transform="translate(253.178 359.875) scale(0.94303 1)">L</text>
+        <text font-family="Inter" font-size="27.988" transform="translate(270.050 359.972) scale(0.99272 1)">o</text>
+        <text font-family="Inter" font-size="28.332" transform="translate(287.058 360.081) scale(1.02203 1)">a</text>
+        <text font-family="DejaVu Sans" font-size="27.855" transform="translate(303.004 359.952) scale(0.95836 1)">d</text>
+      </g>
+      <g aria-label="T" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(336.943 360.000) scale(0.8586 1)">T</text>
+      </g>
+      <g aria-label="i" fill="#000000">
+        <text font-family="Liberation Serif" font-size="23.379" transform="translate(353.784 365.062) scale(1.29176 1)" font-style="italic">i</text>
+      </g>
+    </g>
+    <g id="memory-mapped-line-9-compute">
+      <g aria-label="9" fill="#000000">
+        <text font-family="Nimbus Roman" font-size="28.571" transform="translate(33.409 401.161) scale(1.01088 1)" stroke="#000000" stroke-width="0.094">9</text>
+      </g>
+      <g aria-label="TReg" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(89.493 402.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Mono" font-size="30.83" transform="translate(105.581 401.612) scale(0.90489 1)">R</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(122.403 401.905) scale(0.95967 1)">e</text>
+        <text font-family="Lato" font-size="30.777" transform="translate(139.526 402.342) scale(0.9351 1)">g</text>
+      </g>
+      <g aria-label="2" fill="#000000">
+        <text font-family="DejaVu Serif" font-size="20.497" transform="translate(155.954 406.875) scale(0.90474 1)">2</text>
+      </g>
+      <path d="M218.05 393.45h-28.5 m5.0 -6.1 l-6.0 6.1 6 6.1" fill="none" stroke="#000000" stroke-width="1.85" />
+      <g aria-label="TComp" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(237.343 402.000) scale(0.8586 1)">T</text>
+        <text font-family="DejaVu Sans" font-size="28.095" transform="translate(253.708 401.958) scale(0.77278 1)">C</text>
+        <text font-family="Inter" font-size="27.988" transform="translate(270.050 401.972) scale(0.99272 1)">o</text>
+        <text font-family="Liberation Sans" font-size="29.089" transform="translate(286.482 402.000) scale(0.68893 1)" stroke="#000000" stroke-width="0.188">m</text>
+        <text font-family="Inter" font-size="28.156" transform="translate(302.942 402.085) scale(0.95618 1)">p</text>
+      </g>
+      <g aria-label="TReg" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(336.393 402.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Mono" font-size="30.83" transform="translate(352.481 401.612) scale(0.90489 1)">R</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(369.303 401.905) scale(0.95967 1)">e</text>
+        <text font-family="Lato" font-size="30.777" transform="translate(386.426 402.342) scale(0.9351 1)">g</text>
+      </g>
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="22.07" transform="translate(402.456 406.688) scale(1.12503 1)">1</text>
+      </g>
+    </g>
+    <g id="memory-mapped-line-10-dots">
+      <g aria-label="10" fill="#000000">
+        <text font-family="Liberation Serif" font-size="29.81" transform="translate(17.159 443.375) scale(1.07563 1)">1</text>
+        <text font-family="Liberation Serif" font-size="30.206" transform="translate(32.908 442.977) scale(0.96517 1)" stroke="#000000" stroke-width="0.125">0</text>
+      </g>
+      <circle cx="97.35000000000001" cy="441.8" r="2.02" />
+      <circle cx="113.95000000000002" cy="441.8" r="2.02" />
+      <circle cx="130.55" cy="441.8" r="2.02" />
+      <circle cx="147.15" cy="441.8" r="2.02" />
+      <circle cx="163.75" cy="441.8" r="2.02" />
+      <circle cx="180.35000000000002" cy="441.8" r="2.02" />
+      <circle cx="196.95000000000002" cy="441.8" r="2.02" />
+      <circle cx="213.55" cy="441.8" r="2.02" />
+      <circle cx="230.15000000000003" cy="441.8" r="2.02" />
+      <circle cx="246.75" cy="441.8" r="2.02" />
+      <circle cx="263.35" cy="441.8" r="2.02" />
+      <circle cx="279.95000000000005" cy="441.8" r="2.02" />
+    </g>
+  </g>
+  <g id="isa-extension">
+    <rect x="536.8" y="20.4" width="342.20000000000005" height="1.6600000000000001" />
+    <rect x="536.8" y="379.06" width="342.20000000000005" height="1.6800000000000068" />
+    <g id="isa-extension-line-1-dots">
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="29.81" transform="translate(479.759 63.875) scale(1.07563 1)">1</text>
+      </g>
+      <circle cx="544.9499999999999" cy="62.3" r="2.02" />
+      <circle cx="561.55" cy="62.3" r="2.02" />
+      <circle cx="578.15" cy="62.3" r="2.02" />
+      <circle cx="594.7499999999999" cy="62.3" r="2.02" />
+      <circle cx="611.3499999999999" cy="62.3" r="2.02" />
+      <circle cx="627.9499999999999" cy="62.3" r="2.02" />
+      <circle cx="644.55" cy="62.3" r="2.02" />
+      <circle cx="661.15" cy="62.3" r="2.02" />
+      <circle cx="677.75" cy="62.3" r="2.02" />
+      <circle cx="694.3499999999999" cy="62.3" r="2.02" />
+      <circle cx="710.9499999999999" cy="62.3" r="2.02" />
+      <circle cx="727.55" cy="62.3" r="2.02" />
+    </g>
+    <g id="isa-extension-line-2-tepl-prev">
+      <g aria-label="2" fill="#000000">
+        <text font-family="DejaVu Math TeX Gyre" font-size="27.285" transform="translate(480.041 104.875) scale(0.92128 1)">2</text>
+      </g>
+      <g aria-label="TReg" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(537.093 105.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Mono" font-size="30.83" transform="translate(553.181 104.612) scale(0.90489 1)">R</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(570.003 104.905) scale(0.95967 1)">e</text>
+        <text font-family="Lato" font-size="30.777" transform="translate(587.126 105.342) scale(0.9351 1)">g</text>
+      </g>
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="22.07" transform="translate(603.156 109.688) scale(1.12503 1)">1</text>
+      </g>
+      <path d="M665.65 96.45h-28.5 m5.0 -6.1 l-6.0 6.1 6 6.1" fill="none" stroke="#000000" stroke-width="1.85" />
+      <g aria-label="TEPL" fill="#0000FF">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(684.943 105.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Sans" font-size="30.593" transform="translate(701.173 105.250) scale(0.76111 1)" stroke="#0000FF" stroke-width="0.125">E</text>
+        <text font-family="Liberation Mono" font-size="29.241" transform="translate(717.113 103.438) scale(0.98104 1)">P</text>
+        <text font-family="Liberation Sans" font-size="29.434" transform="translate(733.978 104.875) scale(0.94303 1)">L</text>
+      </g>
+      <g aria-label="M" fill="#000000">
+        <text font-family="DejaVu Sans Mono" font-size="25.999" transform="translate(766.765 104.812) scale(1.09089 1)">M</text>
+      </g>
+      <g aria-label="i" fill="#000000">
+        <text font-family="Liberation Serif" font-size="23.379" transform="translate(783.934 110.062) scale(1.29176 1)" font-style="italic">i</text>
+      </g>
+      <g aria-label="−" fill="#000000">
+        <text font-family="Nimbus Roman" font-size="18.75" transform="translate(795.174 108.266) scale(1.27484 1)" stroke="#000000" stroke-width="0.125">−</text>
+      </g>
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="22.07" transform="translate(810.306 109.688) scale(1.12503 1)">1</text>
+      </g>
+    </g>
+    <g id="isa-extension-line-3-compute">
+      <g aria-label="3" fill="#000000">
+        <text font-family="Nimbus Roman" font-size="29.584" transform="translate(480.386 146.632) scale(1.02919 1)" stroke="#000000" stroke-width="0.188">3</text>
+      </g>
+      <g aria-label="TReg" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(537.093 147.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Mono" font-size="30.83" transform="translate(553.181 146.612) scale(0.90489 1)">R</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(570.003 146.905) scale(0.95967 1)">e</text>
+        <text font-family="Lato" font-size="30.777" transform="translate(587.126 147.342) scale(0.9351 1)">g</text>
+      </g>
+      <g aria-label="2" fill="#000000">
+        <text font-family="DejaVu Serif" font-size="20.497" transform="translate(603.554 151.875) scale(0.90474 1)">2</text>
+      </g>
+      <path d="M665.65 138.45h-28.5 m5.0 -6.1 l-6.0 6.1 6 6.1" fill="none" stroke="#000000" stroke-width="1.85" />
+      <g aria-label="TComp" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(684.943 147.000) scale(0.8586 1)">T</text>
+        <text font-family="DejaVu Sans" font-size="28.095" transform="translate(701.308 146.958) scale(0.77278 1)">C</text>
+        <text font-family="Inter" font-size="27.988" transform="translate(717.650 146.972) scale(0.99272 1)">o</text>
+        <text font-family="Liberation Sans" font-size="29.089" transform="translate(734.082 147.000) scale(0.68893 1)" stroke="#000000" stroke-width="0.188">m</text>
+        <text font-family="Inter" font-size="28.156" transform="translate(750.542 147.085) scale(0.95618 1)">p</text>
+      </g>
+      <g aria-label="TReg" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(783.993 147.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Mono" font-size="30.83" transform="translate(800.081 146.612) scale(0.90489 1)">R</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(816.903 146.905) scale(0.95967 1)">e</text>
+        <text font-family="Lato" font-size="30.777" transform="translate(834.026 147.342) scale(0.9351 1)">g</text>
+      </g>
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="22.07" transform="translate(850.056 151.688) scale(1.12503 1)">1</text>
+      </g>
+    </g>
+    <g id="isa-extension-line-4-tepl-current">
+      <g aria-label="4" fill="#000000">
+        <text font-family="DejaVu Math TeX Gyre" font-size="26.961" transform="translate(480.156 187.875) scale(0.95121 1)">4</text>
+      </g>
+      <g aria-label="TReg" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(537.093 188.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Mono" font-size="30.83" transform="translate(553.181 187.612) scale(0.90489 1)">R</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(570.003 187.905) scale(0.95967 1)">e</text>
+        <text font-family="Lato" font-size="30.777" transform="translate(587.126 188.342) scale(0.9351 1)">g</text>
+      </g>
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="22.07" transform="translate(603.156 192.688) scale(1.12503 1)">1</text>
+      </g>
+      <path d="M665.65 179.45h-28.5 m5.0 -6.1 l-6.0 6.1 6 6.1" fill="none" stroke="#000000" stroke-width="1.85" />
+      <g aria-label="TEPL" fill="#0000FF">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(684.943 188.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Sans" font-size="30.593" transform="translate(701.173 188.250) scale(0.76111 1)" stroke="#0000FF" stroke-width="0.125">E</text>
+        <text font-family="Liberation Mono" font-size="29.241" transform="translate(717.113 186.438) scale(0.98104 1)">P</text>
+        <text font-family="Liberation Sans" font-size="29.434" transform="translate(733.978 187.875) scale(0.94303 1)">L</text>
+      </g>
+      <g aria-label="M" fill="#000000">
+        <text font-family="DejaVu Sans Mono" font-size="25.999" transform="translate(766.765 187.812) scale(1.09089 1)">M</text>
+      </g>
+      <g aria-label="i" fill="#000000">
+        <text font-family="Liberation Serif" font-size="23.379" transform="translate(783.934 193.062) scale(1.29176 1)" font-style="italic">i</text>
+      </g>
+    </g>
+    <g id="isa-extension-line-5-compute">
+      <g aria-label="5" fill="#000000">
+        <text font-family="DejaVu Serif" font-size="27.184" transform="translate(480.500 229.909) scale(0.84448 1)" stroke="#000000" stroke-width="0.094">5</text>
+      </g>
+      <g aria-label="TReg" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(537.093 230.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Mono" font-size="30.83" transform="translate(553.181 229.612) scale(0.90489 1)">R</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(570.003 229.905) scale(0.95967 1)">e</text>
+        <text font-family="Lato" font-size="30.777" transform="translate(587.126 230.342) scale(0.9351 1)">g</text>
+      </g>
+      <g aria-label="2" fill="#000000">
+        <text font-family="DejaVu Serif" font-size="20.497" transform="translate(603.554 234.875) scale(0.90474 1)">2</text>
+      </g>
+      <path d="M665.65 221.45h-28.5 m5.0 -6.1 l-6.0 6.1 6 6.1" fill="none" stroke="#000000" stroke-width="1.85" />
+      <g aria-label="TComp" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(684.943 230.000) scale(0.8586 1)">T</text>
+        <text font-family="DejaVu Sans" font-size="28.095" transform="translate(701.308 229.958) scale(0.77278 1)">C</text>
+        <text font-family="Inter" font-size="27.988" transform="translate(717.650 229.972) scale(0.99272 1)">o</text>
+        <text font-family="Liberation Sans" font-size="29.089" transform="translate(734.082 230.000) scale(0.68893 1)" stroke="#000000" stroke-width="0.188">m</text>
+        <text font-family="Inter" font-size="28.156" transform="translate(750.542 230.085) scale(0.95618 1)">p</text>
+      </g>
+      <g aria-label="TReg" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(783.993 230.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Mono" font-size="30.83" transform="translate(800.081 229.612) scale(0.90489 1)">R</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(816.903 229.905) scale(0.95967 1)">e</text>
+        <text font-family="Lato" font-size="30.777" transform="translate(834.026 230.342) scale(0.9351 1)">g</text>
+      </g>
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="22.07" transform="translate(850.056 234.688) scale(1.12503 1)">1</text>
+      </g>
+    </g>
+    <g id="isa-extension-line-6-tepl-next">
+      <g aria-label="6" fill="#000000">
+        <text font-family="Nimbus Roman" font-size="28.696" transform="translate(480.604 270.956) scale(0.98061 1)" stroke="#000000" stroke-width="0.031">6</text>
+      </g>
+      <g aria-label="TReg" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(537.093 271.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Mono" font-size="30.83" transform="translate(553.181 270.612) scale(0.90489 1)">R</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(570.003 270.905) scale(0.95967 1)">e</text>
+        <text font-family="Lato" font-size="30.777" transform="translate(587.126 271.342) scale(0.9351 1)">g</text>
+      </g>
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="22.07" transform="translate(603.156 275.688) scale(1.12503 1)">1</text>
+      </g>
+      <path d="M665.65 262.45h-28.5 m5.0 -6.1 l-6.0 6.1 6 6.1" fill="none" stroke="#000000" stroke-width="1.85" />
+      <g aria-label="TEPL" fill="#0000FF">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(684.943 271.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Sans" font-size="30.593" transform="translate(701.173 271.250) scale(0.76111 1)" stroke="#0000FF" stroke-width="0.125">E</text>
+        <text font-family="Liberation Mono" font-size="29.241" transform="translate(717.113 269.438) scale(0.98104 1)">P</text>
+        <text font-family="Liberation Sans" font-size="29.434" transform="translate(733.978 270.875) scale(0.94303 1)">L</text>
+      </g>
+      <g aria-label="M" fill="#000000">
+        <text font-family="DejaVu Sans Mono" font-size="25.999" transform="translate(766.765 270.812) scale(1.09089 1)">M</text>
+      </g>
+      <g aria-label="i" fill="#000000">
+        <text font-family="Liberation Serif" font-size="23.379" transform="translate(783.934 276.062) scale(1.29176 1)" font-style="italic">i</text>
+      </g>
+      <g aria-label="+" fill="#000000">
+        <text font-family="Nimbus Roman" font-size="25.798" transform="translate(792.743 276.250) scale(0.98704 1)">+</text>
+      </g>
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="22.07" transform="translate(808.306 275.688) scale(1.12503 1)">1</text>
+      </g>
+    </g>
+    <g id="isa-extension-line-7-compute">
+      <g aria-label="7" fill="#000000">
+        <text font-family="DejaVu Math TeX Gyre" font-size="27.721" transform="translate(479.762 313.250) scale(0.87697 1)">7</text>
+      </g>
+      <g aria-label="TReg" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(537.093 313.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Mono" font-size="30.83" transform="translate(553.181 312.612) scale(0.90489 1)">R</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(570.003 312.905) scale(0.95967 1)">e</text>
+        <text font-family="Lato" font-size="30.777" transform="translate(587.126 313.342) scale(0.9351 1)">g</text>
+      </g>
+      <g aria-label="2" fill="#000000">
+        <text font-family="DejaVu Serif" font-size="20.497" transform="translate(603.554 317.875) scale(0.90474 1)">2</text>
+      </g>
+      <path d="M665.65 304.45h-28.5 m5.0 -6.1 l-6.0 6.1 6 6.1" fill="none" stroke="#000000" stroke-width="1.85" />
+      <g aria-label="TComp" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(684.943 313.000) scale(0.8586 1)">T</text>
+        <text font-family="DejaVu Sans" font-size="28.095" transform="translate(701.308 312.958) scale(0.77278 1)">C</text>
+        <text font-family="Inter" font-size="27.988" transform="translate(717.650 312.972) scale(0.99272 1)">o</text>
+        <text font-family="Liberation Sans" font-size="29.089" transform="translate(734.082 313.000) scale(0.68893 1)" stroke="#000000" stroke-width="0.188">m</text>
+        <text font-family="Inter" font-size="28.156" transform="translate(750.542 313.085) scale(0.95618 1)">p</text>
+      </g>
+      <g aria-label="TReg" fill="#000000">
+        <text font-family="Liberation Sans" font-size="30.182" transform="translate(783.993 313.000) scale(0.8586 1)">T</text>
+        <text font-family="Liberation Mono" font-size="30.83" transform="translate(800.081 312.612) scale(0.90489 1)">R</text>
+        <text font-family="DejaVu Sans Mono" font-size="28.074" transform="translate(816.903 312.905) scale(0.95967 1)">e</text>
+        <text font-family="Lato" font-size="30.777" transform="translate(834.026 313.342) scale(0.9351 1)">g</text>
+      </g>
+      <g aria-label="1" fill="#000000">
+        <text font-family="Liberation Serif" font-size="22.07" transform="translate(850.056 317.688) scale(1.12503 1)">1</text>
+      </g>
+    </g>
+    <g id="isa-extension-line-8-dots">
+      <g aria-label="8" fill="#000000">
+        <text font-family="Nimbus Roman" font-size="28.978" transform="translate(480.031 353.391) scale(1.0658 1)" stroke="#000000" stroke-width="0.062">8</text>
+      </g>
+      <circle cx="544.9499999999999" cy="352.8" r="2.02" />
+      <circle cx="561.55" cy="352.8" r="2.02" />
+      <circle cx="578.15" cy="352.8" r="2.02" />
+      <circle cx="594.7499999999999" cy="352.8" r="2.02" />
+      <circle cx="611.3499999999999" cy="352.8" r="2.02" />
+      <circle cx="627.9499999999999" cy="352.8" r="2.02" />
+      <circle cx="644.55" cy="352.8" r="2.02" />
+      <circle cx="661.15" cy="352.8" r="2.02" />
+      <circle cx="677.75" cy="352.8" r="2.02" />
+      <circle cx="694.3499999999999" cy="352.8" r="2.02" />
+      <circle cx="710.9499999999999" cy="352.8" r="2.02" />
+      <circle cx="727.55" cy="352.8" r="2.02" />
+    </g>
+  </g>
+  <g id="visible-figure-9-caption">
+    <g aria-label="Figure" fill="#000000">
+      <text font-family="Liberation Serif" font-size="36.941" transform="translate(478.574 448.925) scale(0.96178 1)" font-weight="bold">F</text>
+      <text font-family="Nimbus Roman" font-size="35.47" transform="translate(500.204 448.875) scale(1.02139 1)" font-weight="bold">i</text>
+      <text font-family="Liberation Serif" font-size="36.639" transform="translate(511.022 449.353) scale(1.0407 1)" font-weight="bold">g</text>
+      <text font-family="Nimbus Roman" font-size="34.585" transform="translate(531.469 448.754) scale(1.16888 1)" font-weight="bold">u</text>
+      <text font-family="DejaVu Serif" font-size="30.434" transform="translate(554.482 449.000) scale(0.9602 1)" font-weight="bold">r</text>
+      <text font-family="Nimbus Roman" font-size="34.103" transform="translate(570.316 448.699) scale(1.15236 1)" stroke="#000000" stroke-width="0.219" font-weight="bold">e</text>
+    </g>
+    <g aria-label="9:" fill="#000000">
+      <text font-family="Nimbus Roman" font-size="33.539" transform="translate(603.431 449.208) scale(1.1123 1)" font-weight="bold">9</text>
+      <text font-family="Liberation Serif" font-size="33.827" transform="translate(622.506 448.586) scale(0.94283 1)" font-weight="bold">:</text>
+    </g>
+    <g aria-label="CPU" fill="#000000">
+      <text font-family="Nimbus Roman" font-size="34.889" transform="translate(645.487 448.713) scale(1.0553 1)" font-weight="bold">C</text>
+      <text font-family="Nimbus Roman" font-size="36.368" transform="translate(673.540 449.362) scale(1.00578 1)" font-weight="bold">P</text>
+      <text font-family="Liberation Serif" font-size="37.333" transform="translate(697.156 449.190) scale(1.0846 1)" font-weight="bold">U</text>
+    </g>
+    <g aria-label="pseudoc" fill="#000000">
+      <text font-family="Liberation Serif" font-size="35.903" transform="translate(741.098 449.491) scale(1.04881 1)" font-weight="bold">p</text>
+      <text font-family="DejaVu Serif" font-size="31.145" transform="translate(764.134 448.986) scale(0.76395 1)" font-weight="bold">s</text>
+      <text font-family="Nimbus Roman" font-size="34.103" transform="translate(779.066 448.699) scale(1.15236 1)" stroke="#000000" stroke-width="0.219" font-weight="bold">e</text>
+      <text font-family="Nimbus Roman" font-size="34.585" transform="translate(797.219 448.754) scale(1.16888 1)" font-weight="bold">u</text>
+      <text font-family="Nimbus Roman" font-size="37.11" transform="translate(820.424 448.909) scale(1.02531 1)" font-weight="bold">d</text>
+      <text font-family="DejaVu Serif" font-size="31.145" transform="translate(841.726 448.986) scale(0.98974 1)" font-weight="bold">o</text>
+      <text font-family="Nimbus Roman" font-size="34.464" transform="translate(863.026 448.817) scale(1.06229 1)" stroke="#000000" stroke-width="0.125" font-weight="bold">c</text>
+    </g>
+  </g>
+</svg>

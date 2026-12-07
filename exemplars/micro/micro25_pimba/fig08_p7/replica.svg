@@ -1,0 +1,249 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="975" height="624" viewBox="0 0 975 624" stroke-linejoin="round" stroke-linecap="round">
+  <title>Pimba accelerator architecture leveraging access interleaving</title>
+  <rect x="0" y="0" width="975" height="624" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2.65" />
+  <g id="shared-spu">
+    <rect x="22.12" y="54.85" width="307.48" height="509.45" rx="0" fill="#E8E8E8" stroke="#000000" stroke-width="4" />
+    <g id="spe-magnification">
+      <polyline points="231,303.4 357.18,110.58" fill="none" stroke="#000000" stroke-width="2.65" stroke-dasharray="10.6 10.6" />
+      <polyline points="231,342 357.18,564.39" fill="none" stroke="#000000" stroke-width="2.65" stroke-dasharray="10.6 10.6" />
+    </g>
+    <g id="bank-routing">
+      <polyline points="100,228 100,249.6 44,249.6 44,310.2 55.7,310.2" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="69.7,310.2 55.7,315.7 55.7,304.7" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="98.2,386 98.2,366 42.2,366 42.2,338 55.7,338.0" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="69.7,338 55.7,343.5 55.7,332.5" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="135,273.1 107,273.1 107,311.2 120.4,311.2" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="134.4,311.2 120.4,316.7 120.4,305.7" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="97.7,333.2 119.5,333.2" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="133.5,333.2 119.5,338.7 119.5,327.7" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="230,322.8 250.0,322.8" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="264,322.8 250.0,328.3 250.0,317.3" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="292.4,311.6 309.6,311.6 309.6,248.7 272.6,248.7 272.6,244.4" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="272.6,230.4 278.1,244.4 267.1,244.4" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="292.4,337.4 309.6,337.4 309.6,365.9 272.6,365.9 272.6,371.8" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="272.6,385.8 267.1,371.8 278.1,371.8" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="166.5,178.4 166.5,185.0" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="166.5,200 160.5,185.0 172.5,185.0" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="189.6,199.5 189.6,193.0" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="189.6,178 195.6,193.0 183.6,193.0" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="158.8,415 158.8,424.7" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="158.8,439.7 152.8,424.7 164.8,424.7" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="182.8,438.7 182.8,429.5" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="182.8,414.5 188.8,429.5 176.8,429.5" fill="#000000" stroke="#000000" stroke-width="0" />
+    </g>
+    <polygon points="69.7,294.4 97.7,305.8 97.7,339.5 69.7,350.8" fill="#CCCCCC" stroke="#000000" stroke-width="2.65" />
+    <polygon points="264.2,305.9 292.4,294.5 292.4,350.8 264.2,339.6" fill="#CCCCCC" stroke="#000000" stroke-width="2.65" />
+    <g id="upper-dram">
+      <rect x="35.14" y="64.9" width="281.1" height="113.37" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2.65" />
+      <line x1="62.85" x2="62.85" y1="64.9" y2="178.27" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="91.26" x2="91.26" y1="64.9" y2="178.27" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="119.48" x2="119.48" y1="64.9" y2="178.27" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="147.71" x2="147.71" y1="64.9" y2="178.27" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="175.23" x2="175.23" y1="64.9" y2="178.27" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="203.45" x2="203.45" y1="64.9" y2="178.27" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="231.66" x2="231.66" y1="64.9" y2="178.27" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="259.99" x2="259.99" y1="64.9" y2="178.27" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="288.39" x2="288.39" y1="64.9" y2="178.27" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="35.14" x2="316.24" y1="93.2425" y2="93.2425" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="35.14" x2="316.24" y1="121.58500000000001" y2="121.58500000000001" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="35.14" x2="316.24" y1="149.9275" y2="149.9275" stroke="#A5A5A5" stroke-width="2.85" />
+      <rect x="112.19999999999999" y="103.5" width="117.0" height="38.5" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2.65" />
+      <rect x="35.14" y="64.9" width="281.1" height="113.37" rx="1" fill="none" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(170.7 131) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">DRAM Cell</text>
+    </g>
+    <g id="bottom-dram">
+      <rect x="34.6" y="439.4" width="282.32" height="113.92" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2.65" />
+      <line x1="62.85" x2="62.85" y1="439.4" y2="553.3199999999999" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="91.26" x2="91.26" y1="439.4" y2="553.3199999999999" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="119.48" x2="119.48" y1="439.4" y2="553.3199999999999" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="147.71" x2="147.71" y1="439.4" y2="553.3199999999999" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="175.23" x2="175.23" y1="439.4" y2="553.3199999999999" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="203.45" x2="203.45" y1="439.4" y2="553.3199999999999" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="231.66" x2="231.66" y1="439.4" y2="553.3199999999999" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="259.99" x2="259.99" y1="439.4" y2="553.3199999999999" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="288.39" x2="288.39" y1="439.4" y2="553.3199999999999" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="34.6" x2="316.92" y1="467.88" y2="467.88" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="34.6" x2="316.92" y1="496.35999999999996" y2="496.35999999999996" stroke="#A5A5A5" stroke-width="2.85" />
+      <line x1="34.6" x2="316.92" y1="524.8399999999999" y2="524.8399999999999" stroke="#A5A5A5" stroke-width="2.85" />
+      <rect x="116.80000000000001" y="477.5" width="117.0" height="38.5" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2.65" />
+      <rect x="34.6" y="439.4" width="282.32" height="113.92" rx="1" fill="none" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(175.3 505) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">DRAM Cell</text>
+    </g>
+    <g id="upper-buffer">
+      <rect x="36.5" y="199.7" width="92.5" height="28.4" rx="0" fill="#006DC6" stroke="none" stroke-width="2.65" />
+      <rect x="129" y="199.7" width="92.4" height="28.4" rx="0" fill="#65A7DC" stroke="none" stroke-width="2.65" />
+      <rect x="221.4" y="199.7" width="92.8" height="28.4" rx="0" fill="#CCE1F3" stroke="none" stroke-width="2.65" />
+      <rect x="36.5" y="199.7" width="277.7" height="28.4" rx="0.8" fill="none" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(175.35 220.89999999999998) scale(0.936 1)" x="0" y="0" text-anchor="middle" font-family="Lato" font-size="23" font-weight="normal" fill="#000000">Upper Bank Row Buffer</text>
+    </g>
+    <g id="bottom-buffer">
+      <rect x="37.8" y="386.5" width="91.2" height="28.4" rx="0" fill="#008E00" stroke="none" stroke-width="2.65" />
+      <rect x="129" y="386.5" width="92.4" height="28.4" rx="0" fill="#65BB65" stroke="none" stroke-width="2.65" />
+      <rect x="221.4" y="386.5" width="94.6" height="28.4" rx="0" fill="#CCE8CC" stroke="none" stroke-width="2.65" />
+      <rect x="37.8" y="386.5" width="278.2" height="28.4" rx="0.8" fill="none" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(176.9 407.7) scale(0.966 1)" x="0" y="0" text-anchor="middle" font-family="Inter" font-size="21" font-weight="normal" fill="#000000">Bottom Bank Row Buffer</text>
+    </g>
+    <rect x="135.1" y="257.1" width="95.2" height="32.2" rx="0.7" fill="#D2D2D2" stroke="#000000" stroke-width="2.65" />
+    <text transform="translate(182.7 282) scale(0.935 1)" x="0" y="0" text-anchor="middle" font-family="Inter" font-size="21" font-weight="normal" fill="#000000">Register</text>
+    <rect x="135.5" y="303.2" width="95.5" height="38.8" rx="0.6" fill="#C4DFB4" stroke="#000000" stroke-width="2.65" />
+    <text transform="translate(183.2 331) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">SPE</text>
+  </g>
+  <g id="spe-datapath">
+    <polygon points="357.18,110.58 634,110.6 634,447.6 527.3,447.6 528,564 357.18,564.39" fill="#EEF2FB" stroke="#000000" stroke-width="4" />
+    <g id="dataflow">
+      <polyline points="378.7,98.7 378.7,108.0" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="378.7,121 373.9,108.0 383.5,108.0" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="378.7,149.3 378.7,244.0" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="378.7,257 373.9,244.0 383.5,244.0" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="416,98.7 416.0,108.0" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="416,121 411.2,108.0 420.8,108.0" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="416,149.3 416.0,163.7" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="416,176.7 411.2,163.7 420.8,163.7" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="468.3,98.7 468.3,108.0" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="468.3,121 463.5,108.0 473.1,108.0" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="468.3,149.3 468.3,163.7" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="468.3,176.7 463.5,163.7 473.1,163.7" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="532.2,98.7 532.2,108.0" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="532.2,121 527.4000000000001,108.0 537.0,108.0" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="532.2,149.3 532.2,163.7" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="532.2,176.7 527.4000000000001,163.7 537.0,163.7" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="582.2,98.7 582.2,108.0" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="582.2,121 577.4000000000001,108.0 587.0,108.0" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="582.2,149.3 582.2,163.7" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="582.2,176.7 577.4000000000001,163.7 587.0,163.7" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="429.3,230.6 429.3,244.7" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="429.3,257.7 424.3,244.7 434.3,244.7" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="560,230.6 560.0,244.7" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="560,257.7 555.0,244.7 565.0,244.7" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="429.2,286 429.2,335 442.2,335.0" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="455.2,335 442.2,340.0 442.2,330.0" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="557.4,286 557.4,335 540.9,335.0" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="527.9,335 540.9,330.0 540.9,340.0" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="378.8,286 378.8,382.0" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="378.8,395 373.8,382.0 383.8,382.0" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="490.7,362 490.7,379.0" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="490.7,392 485.7,379.0 495.7,379.0" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="378.8,421 378.8,434.0" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="378.8,447 373.8,434.0 383.8,434.0" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="441.8,501.5 441.8,512.7" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="441.8,525.7 436.8,512.7 446.8,512.7" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="496,420.7 496,429.8" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polyline points="496,429.8 438,429.8 438.0,434.0" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="438,447 433.0,434.0 443.0,434.0" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="496,429.8 585.3,429.8 585.3,494.8" fill="none" stroke="#000000" stroke-width="2.65" />
+      <polygon points="585.3,507.8 580.3,494.8 590.3,494.8" fill="#000000" stroke="#000000" stroke-width="0" />
+      <polyline points="469.6,50.6 468.3,109" fill="none" stroke="#000000" stroke-width="2.65" />
+    </g>
+    <g id="register-1">
+      <rect x="368.83" y="121.23" width="251.27" height="27.92" rx="1" fill="#D2D2D2" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(494.46500000000003 144) scale(0.935 1)" x="0" y="0" text-anchor="middle" font-family="Inter" font-size="21" font-weight="normal" fill="#000000">Register</text>
+    </g>
+    <g id="register-2">
+      <rect x="370.22" y="257.85" width="251.38" height="27.92" rx="1" fill="#D2D2D2" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(495.91 281) scale(0.935 1)" x="0" y="0" text-anchor="middle" font-family="Inter" font-size="21" font-weight="normal" fill="#000000">Register</text>
+    </g>
+    <g id="register-3">
+      <rect x="370.22" y="392.48" width="251.38" height="27.94" rx="1" fill="#D2D2D2" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(495.91 415) scale(0.935 1)" x="0" y="0" text-anchor="middle" font-family="Inter" font-size="21" font-weight="normal" fill="#000000">Register</text>
+    </g>
+    <g id="mx-left">
+      <rect x="391.23" y="176.48" width="101.33" height="54.04" rx="0.8" fill="#C4DFB4" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(441.895 200.5) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">MX</text>
+      <text transform="translate(441.895 225) scale(0.87 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">Multiplier</text>
+    </g>
+    <g id="mx-right">
+      <rect x="507.41" y="176.48" width="101.29" height="54.04" rx="0.8" fill="#C4DFB4" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(558.0550000000001 200.5) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">MX</text>
+      <text transform="translate(558.0550000000001 225) scale(0.87 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">Multiplier</text>
+    </g>
+    <g id="mx-adder">
+      <rect x="457.5" y="308.1" width="68.7" height="54.1" rx="0.8" fill="#C4DFB4" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(491.85 331) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">MX</text>
+      <text transform="translate(491.85 356) scale(0.883 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">Adder</text>
+    </g>
+    <g id="dot-product">
+      <rect x="371.23" y="447.3" width="142.4" height="54.06" rx="0.8" fill="#C4DFB4" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(442.43 470) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="Lato" font-size="23" font-weight="normal" fill="#000000">Dot Product</text>
+      <text transform="translate(442.43 496) scale(0.89 1)" x="0" y="0" text-anchor="middle" font-family="Lato" font-size="23" font-weight="normal" fill="#000000">Unit</text>
+    </g>
+    <g id="accumulator">
+      <rect x="370.1" y="525.7" width="143.7" height="28.0" rx="0.8" fill="#D2D2D2" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(441.95 548) scale(0.878 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">Accumulator</text>
+    </g>
+    <rect x="434" y="62.5" width="70" height="33.2" rx="7" fill="#000000" stroke="none" stroke-width="2.65" />
+    <text transform="translate(469.0 86.9) scale(0.93 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="18.4" font-weight="bold" fill="#FFFFFF">Read</text>
+    <rect x="545.7" y="457.7" width="70.0" height="33.2" rx="7" fill="#000000" stroke="none" stroke-width="2.65" />
+    <text transform="translate(580.7 482.09999999999997) scale(1.03 1)" x="0" y="0" text-anchor="middle" font-family="Inter" font-size="19.4" font-weight="bold" fill="#FFFFFF">Write</text>
+    <text transform="translate(375.5 89.1) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="22" font-weight="normal" fill="#000000">q</text>
+    <text transform="translate(384.5 95.4) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#000000">t</text>
+    <text transform="translate(413.8 89.1) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="22" font-weight="normal" fill="#000000">d</text>
+    <text transform="translate(422.8 95.4) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#000000">t</text>
+    <text transform="translate(527.4 89.1) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="22" font-weight="normal" fill="#000000">k</text>
+    <text transform="translate(536.4 95.4) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#000000">t</text>
+    <text transform="translate(581.1 89.1) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="22" font-weight="normal" fill="#000000">v</text>
+    <text transform="translate(590.1 95.4) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="15" font-weight="normal" fill="#000000">t</text>
+    <text transform="translate(461.4 37.1) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="23" font-weight="normal" fill="#000000">S</text>
+    <text transform="translate(475.1 43.2) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#000000">t-1</text>
+    <text transform="translate(581.4 533.2) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="23" font-weight="normal" fill="#000000">S</text>
+    <text transform="translate(590.1 539.3) scale(0.91 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="14" font-weight="normal" fill="#000000">t</text>
+  </g>
+  <g id="pipeline-schedule">
+    <polyline points="635.5,135.1 947,135.1" fill="none" stroke="#000000" stroke-width="2.65" stroke-dasharray="10.6 10.6" />
+    <polyline points="642,271.6 951,271.6" fill="none" stroke="#000000" stroke-width="2.65" stroke-dasharray="10.6 10.6" />
+    <polyline points="642,405.6 951,405.6" fill="none" stroke="#000000" stroke-width="2.65" stroke-dasharray="10.6 10.6" />
+    <g id="stage-1">
+      <text transform="translate(682.6 85.0) scale(0.86 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">Stage 1</text>
+      <rect x="728.2" y="53.5" width="44.7" height="44.7" rx="0.5" fill="#006DC6" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(750.5500000000001 84.9) scale(0.864 1)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="22" font-weight="normal" fill="#000000">U0</text>
+      <rect x="783.8" y="53.5" width="44.7" height="44.7" rx="0.5" fill="#72BB73" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(806.15 84.9) scale(0.864 1)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="22" font-weight="normal" fill="#000000">B1</text>
+      <rect x="839.4" y="53.5" width="44.7" height="44.7" rx="0.5" fill="#77A7DC" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(861.75 84.9) scale(0.864 1)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="22" font-weight="normal" fill="#000000">U1</text>
+      <rect x="895" y="53.5" width="44.7" height="44.7" rx="0.5" fill="#CFE8D0" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(917.35 84.9) scale(0.864 1)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="22" font-weight="normal" fill="#000000">B2</text>
+    </g>
+    <g id="stage-2">
+      <text transform="translate(682.6 212.1) scale(0.86 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">Stage 2</text>
+      <rect x="728.2" y="181.1" width="44.7" height="44.7" rx="0.5" fill="#2D8E00" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(750.5500000000001 212.1) scale(0.864 1)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="22" font-weight="normal" fill="#000000">B0</text>
+      <rect x="783.8" y="181.1" width="44.7" height="44.7" rx="0.5" fill="#006DC6" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(806.15 212.1) scale(0.864 1)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="22" font-weight="normal" fill="#000000">U0</text>
+      <rect x="839.4" y="181.1" width="44.7" height="44.7" rx="0.5" fill="#72BB73" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(861.75 212.1) scale(0.864 1)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="22" font-weight="normal" fill="#000000">B1</text>
+      <rect x="895" y="181.1" width="44.7" height="44.7" rx="0.5" fill="#77A7DC" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(917.35 212.1) scale(0.864 1)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="22" font-weight="normal" fill="#000000">U1</text>
+    </g>
+    <g id="stage-3">
+      <text transform="translate(682.6 347.0) scale(0.86 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">Stage 3</text>
+      <rect x="728.2" y="316" width="44.7" height="44.7" rx="0.5" fill="#FEFFFF" stroke="#000000" stroke-width="2.65" stroke-dasharray="9 10" />
+      <rect x="782.8" y="316" width="44.7" height="44.7" rx="0.5" fill="#008E00" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(805.15 347.0) scale(0.864 1)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="22" font-weight="normal" fill="#000000">B0</text>
+      <rect x="838.4" y="316" width="44.7" height="44.7" rx="0.5" fill="#006DC6" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(860.75 347.0) scale(0.864 1)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="22" font-weight="normal" fill="#000000">U0</text>
+      <rect x="895" y="316" width="44.7" height="44.7" rx="0.5" fill="#72BB73" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(917.35 347.0) scale(0.864 1)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="22" font-weight="normal" fill="#000000">B1</text>
+    </g>
+    <g id="stage-4">
+      <text transform="translate(682.6 481.3) scale(0.86 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">Stage 4</text>
+      <rect x="728.2" y="449.8" width="44.7" height="44.7" rx="0.5" fill="#FEFFFF" stroke="#000000" stroke-width="2.65" stroke-dasharray="9 10" />
+      <rect x="783.8" y="449.8" width="44.7" height="44.7" rx="0.5" fill="#FEFFFF" stroke="#000000" stroke-width="2.65" stroke-dasharray="9 10" />
+      <rect x="839.4" y="449.8" width="44.7" height="44.7" rx="0.5" fill="#008E00" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(861.75 481.2) scale(0.864 1)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="22" font-weight="normal" fill="#000000">B0</text>
+      <rect x="894" y="449.8" width="44.7" height="44.7" rx="0.5" fill="#006DC6" stroke="#000000" stroke-width="2.65" />
+      <text transform="translate(916.35 481.2) scale(0.864 1)" x="0" y="0" text-anchor="middle" font-family="Liberation Sans" font-size="22" font-weight="normal" fill="#000000">U0</text>
+    </g>
+    <text transform="translate(747.6 542.6) scale(0.858 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">i</text>
+    <text transform="translate(803.1 542.6) scale(0.858 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">i+1</text>
+    <text transform="translate(859 542.6) scale(0.858 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">i+2</text>
+    <text transform="translate(915 542.6) scale(0.858 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="21" font-weight="normal" fill="#000000">i+3</text>
+    <text transform="translate(665.6 560.2) scale(0.883 1)" x="0" y="0" text-anchor="middle" font-family="Inter" font-size="22" font-weight="normal" fill="#000000">Iteration</text>
+    <polyline points="721.7,554.2 937.0,554.2" fill="none" stroke="#000000" stroke-width="2.65" />
+    <polygon points="954.9,554.2 937.0,561.0 937.0,547.4000000000001" fill="#000000" stroke="#000000" stroke-width="0" />
+  </g>
+  <g id="panel-titles">
+    <text transform="translate(164 603) scale(0.915 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="26.5" font-weight="normal" fill="#000000">SPU</text>
+    <text transform="translate(485.3 603) scale(0.915 1)" x="0" y="0" text-anchor="middle" font-family="DejaVu Sans" font-size="26.5" font-weight="normal" fill="#000000">SPE</text>
+    <text transform="translate(809.6 603) scale(0.968 1)" x="0" y="0" text-anchor="middle" font-family="Inter" font-size="26.5" font-weight="normal" fill="#000000">PIPELINE</text>
+  </g>
+</svg>

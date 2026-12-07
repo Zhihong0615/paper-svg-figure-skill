@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="937" height="524" viewBox="0 0 937 524">
+  <title>Tiled tall-and-skinny matrix multiplication</title>
+  <rect width="937" height="524" fill="#FFFFFF" />
+  <g id="a-to-output">
+    <path d="M205.2, 315.9 L424.7001838801966, 316.9209310878149" stroke="#000000" stroke-width="5" fill="none" />
+    <polygon points="441.7, 317.0 424.6629749803448, 324.9208445559577 424.7373927800484, 308.9210176196721" fill="#000000" />
+  </g>
+  <g id="a-resident-back">
+    <circle cx="289.1" cy="402.3" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+  </g>
+  <g id="matrix-b">
+    <path d="M291.35, 61.42 h394.82 l18.98, 18.98 v203.86 h-394.82 l-18.98, -18.98 Z M291.35, 61.42 l18.98, 18.98 h394.82 M310.33000000000004, 80.4 v203.86" stroke="#4471C4" stroke-width="3.06" fill="none" />
+  </g>
+  <g id="matrix-c">
+    <path d="M325.03, 97.8 h392.11 l198.12, 198.12 v198.69 h-392.11 l-198.12, -198.12 Z M325.03, 97.8 l198.12, 198.12 h392.11 M523.15, 295.92 v198.69" stroke="#000000" stroke-width="3.06" fill="none" />
+  </g>
+  <g id="matrix-a">
+    <path d="M77.35, 97.8 h43.56 l197.77, 197.77 v199.53 h-43.56 l-197.77, -197.77 Z M77.35, 97.8 l197.77, 197.77 h43.56 M275.12, 295.57 v199.53" stroke="#548234" stroke-width="3.06" fill="none" />
+  </g>
+  <g id="a-resident">
+    <circle cx="205.3" cy="244.8" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="246" cy="282.7" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="289.1" cy="328.5" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="205.2" cy="316.9" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="245.9" cy="356.3" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="204.8" cy="389.2" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="245.5" cy="426.4" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="288.7" cy="472.4" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+  </g>
+  <g id="b-resident">
+    <circle cx="351.1" cy="148.3" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="433.1" cy="148.3" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="351.1" cy="201.85" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="433.1" cy="201.85" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="350.8" cy="256.85" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="432.8" cy="256.85" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+  </g>
+  <g id="previous-output-resident">
+    <circle cx="459.1" cy="387.9" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="499.90000000000003" cy="425.79999999999995" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="543.0" cy="471.65" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="543.0" cy="387.9" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="583.8000000000001" cy="425.79999999999995" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+    <circle cx="626.95" cy="471.65" r="16.4" fill="#FF0000" stroke="#000000" stroke-width="3" />
+  </g>
+  <g id="current-output-vertices">
+    <circle cx="459.1" cy="317.0" r="16.4" fill="#FFFFFF" stroke="#000000" stroke-width="3" />
+    <circle cx="499.90000000000003" cy="354.9" r="16.4" fill="#FFFFFF" stroke="#000000" stroke-width="3" />
+    <circle cx="543.0" cy="400.75" r="16.4" fill="#FFFFFF" stroke="#000000" stroke-width="3" />
+    <circle cx="543.0" cy="317.0" r="16.4" fill="#FFFFFF" stroke="#000000" stroke-width="3" />
+    <circle cx="583.8000000000001" cy="354.9" r="16.4" fill="#FFFFFF" stroke="#000000" stroke-width="3" />
+    <circle cx="626.95" cy="400.75" r="16.4" fill="#FFFFFF" stroke="#000000" stroke-width="3" />
+  </g>
+  <g id="c-near-edge">
+    <path d="M325.03, 97.8 l198.12, 198.12" stroke="#000000" stroke-width="3.06" fill="none" />
+  </g>
+  <g id="active-output">
+    <path d="M417.46, 284.11 h147.85 l106.28, 106.28 v32.28 h-147.85 l-106.28, -106.28 Z M417.46, 284.11 l106.28, 106.28 h147.85 M523.74, 390.39 v32.28" stroke="#FF0000" stroke-width="3.06" fill="none" />
+  </g>
+  <g id="previous-output">
+    <path d="M416.85, 355.8 h147.85 l106.46, 106.46 v32.35 h-147.85 l-106.46, -106.46 Z M416.85, 355.8 l106.46, 106.46 h147.85 M523.3100000000001, 462.26 v32.35" stroke="#000000" stroke-width="3.06" fill="none" />
+  </g>
+  <g id="a-tile">
+    <path d="M167.59, 285.67 h37.49 l116.46, 116.46 v25.1 h-37.49 l-116.46, -116.46 Z M167.59, 285.67 l116.46, 116.46 h37.49 M284.05, 402.13 v25.1" stroke="#FF0000" stroke-width="3.06" fill="none" />
+  </g>
+  <g id="b-tile">
+    <path d="M289.67, 175.8 h176.9 l22.4, 22.4 v28.76 h-176.9 l-22.4, -22.4 Z M289.67, 175.8 l22.4, 22.4 h176.9 M312.07, 198.20000000000002 v28.76" stroke="#FF0000" stroke-width="3.06" fill="none" />
+  </g>
+  <g id="data-dependencies">
+    <path d="M357, 215 L436.11833652929175, 298.64934258603535" stroke="#000000" stroke-width="5" fill="none" />
+    <polygon points="447.8, 311 430.30626245213193, 304.1465959840157 441.9304106064516, 293.152089188055" fill="#000000" />
+    <path d="M459, 372 L459.0, 350.0" stroke="#000000" stroke-width="5" fill="none" />
+    <polygon points="459, 333 467.0, 350.0 451.0, 350.0" fill="#000000" />
+  </g>
+  <g id="dimension-brackets">
+    <path d="M344,133 Q344.5,119.4 347,119.4 H388.7 Q391.3,119.4 391.3,105 Q391.3,119.4 394,119.4 H435 Q437.5,119.4 437.7,133" stroke="#000000" stroke-width="3.06" fill="none" />
+    <path d="M178,396 Q168,405 169,407.3 L214.8,453 Q217,455 207,464 Q216,455 218,456 L263.8,502 Q266,504 276,493" stroke="#000000" stroke-width="3.06" fill="none" />
+    <path d="M662,413.5 L716.5,387 M662.6,486.2 L717.4,459.6" stroke="#000000" stroke-width="3.06" fill="none" />
+  </g>
+  <g id="matrix-and-tile-labels">
+    <text x="16.55" y="92.12" font-family="Liberation Sans" font-size="48.75" fill="#000000">Matrix A</text>
+    <text x="278" y="55" font-family="Liberation Sans" font-size="48.75" fill="#000000">Matrix B</text>
+    <text x="728.92" y="337" font-family="Liberation Sans" font-size="48.75" fill="#000000">Matrix C</text>
+    <text x="43.7" y="223.25" font-family="Liberation Sans" font-size="48.75" fill="#000000">d</text>
+    <text x="710.6" y="203.5" font-family="Liberation Sans" font-size="48.75" fill="#000000">d</text>
+    <text x="83.72" y="380.12" font-family="Liberation Sans" font-size="48.75" fill="#000000">N</text>
+    <text x="485.8" y="74.38" font-family="Liberation Sans" font-size="48.75" fill="#000000">N</text>
+    <text x="377.75" y="103" font-family="Liberation Sans" font-size="48.75" fill="#000000">b</text>
+    <text x="178.25" y="483.38" font-family="Liberation Sans" font-size="48.75" fill="#000000">a</text>
+    <text x="721" y="389.12" font-family="Liberation Sans" font-size="48.75" fill="#000000">V</text>
+    <text x="724.6" y="472.38" font-family="Liberation Sans" font-size="48.75" fill="#000000">V</text>
+    <text x="275" y="207" font-family="Liberation Sans" font-size="33" fill="#000000">r</text>
+    <text x="172.5" y="359" font-family="Liberation Sans" font-size="33" fill="#000000">r</text>
+    <text x="753.8" y="400" font-family="Liberation Sans" font-size="33" fill="#000000">r</text>
+    <text x="758.1" y="482" font-family="Liberation Sans" font-size="33" fill="#000000">r-1</text>
+    <text x="144.7" y="349.88" font-family="Liberation Serif" font-size="48.88" fill="#000000">α</text>
+    <text x="249.12" y="198.12" font-family="Liberation Serif" font-size="49.12" fill="#000000">β</text>
+  </g>
+  <g id="schedule-order">
+    <g id="step-1">
+      <path d="M622,369 V320 H614 L630.2,303.6 L646.4,320 H638 V369 Z" stroke="#172B51" stroke-width="3.06" fill="#4471C4" />
+      <circle cx="684.6" cy="347.1" r="26.5" fill="#000000" stroke="none" stroke-width="3" />
+      <text x="684.6" y="358.70000000000005" font-family="DejaVu Sans" font-size="32" fill="#FFFFFF" text-anchor="middle">1</text>
+    </g>
+    <g id="step-2">
+      <path d="M506.3,197.1 H555.5 V188.9 L571.9,205.3 L555.5,221.5 V213.5 H506.3 Z" stroke="#172B51" stroke-width="3.06" fill="#4471C4" />
+      <circle cx="534.8" cy="162.8" r="26.5" fill="#000000" stroke="none" stroke-width="3" />
+      <text x="534.8" y="174.4" font-family="DejaVu Sans" font-size="32" fill="#FFFFFF" text-anchor="middle">2</text>
+    </g>
+    <g id="step-3">
+      <path d="M104.8,239.4 L128.3,238.4 L122.7,244.5 L159.2,277.7 L148,289.8 L111.6,256.5 L105.8,262.7 Z" stroke="#172B51" stroke-width="3.06" fill="#4471C4" />
+      <circle cx="150.7" cy="214.7" r="26.5" fill="#000000" stroke="none" stroke-width="3" />
+      <text x="150.7" y="226.29999999999998" font-family="DejaVu Sans" font-size="32" fill="#FFFFFF" text-anchor="middle">3</text>
+    </g>
+  </g>
+</svg>

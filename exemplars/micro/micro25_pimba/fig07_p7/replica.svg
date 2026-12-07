@@ -1,0 +1,264 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg stroke-linejoin="round" stroke-linecap="round" xmlns="http://www.w3.org/2000/svg" width="2110" height="468" viewBox="0 0 2110 468">
+  <rect x="0" y="0" width="2110" height="468" rx="0" fill="#ffffff" stroke="none" stroke-width="3.35" />
+  <rect x="20.5" y="20" width="708.3" height="387.2" rx="0" fill="#e5eaf3" stroke="none" stroke-width="3.35" />
+  <rect x="747.8" y="20" width="539.5" height="387.2" rx="0" fill="#ebf4e6" stroke="none" stroke-width="3.35" />
+  <rect x="1320" y="20" width="769.5" height="387.2" rx="0" fill="#f0f0f0" stroke="none" stroke-width="3.35" />
+  <g id="pimba-system">
+    <g id="prefill">
+      <text x="108.3" y="56" text-anchor="middle" font-size="27.0" font-family="DejaVu Sans" font-weight="bold" fill="#000000" textLength="79.0" lengthAdjust="spacingAndGlyphs">Prefill</text>
+      <text x="108.3" y="92" text-anchor="middle" font-size="27.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="130.0" lengthAdjust="spacingAndGlyphs">Hello, I am</text>
+      <path d="M108.3 105.6 L108.3 356.0" stroke="#000000" stroke-width="2.8" fill="none" stroke-linecap="butt" />
+      <polygon points="108.3,369 103.3,356.0 113.3,356.0" fill="#000000" stroke="none" stroke-width="0" />
+      <rect x="42.599999999999994" y="120.3" width="131.4" height="56.5" rx="17" fill="#a0b0cd" stroke="#000000" stroke-width="3.35" />
+      <text x="108.3" y="159" text-anchor="middle" font-size="27.0" font-family="Inter" font-weight="normal" fill="#000000" textLength="104.5" lengthAdjust="spacingAndGlyphs">QKV Gen</text>
+      <rect x="42.599999999999994" y="195.7" width="131.4" height="79" rx="17" fill="#a0b0cd" stroke="#000000" stroke-width="3.35" />
+      <text x="108.3" y="230" text-anchor="middle" font-size="27.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="60.5" lengthAdjust="spacingAndGlyphs">State</text>
+      <text x="108.3" y="262" text-anchor="middle" font-size="27.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="83.5" lengthAdjust="spacingAndGlyphs">Update</text>
+      <rect x="42.599999999999994" y="293.9" width="131.4" height="56.2" rx="17" fill="#a0b0cd" stroke="#000000" stroke-width="3.35" />
+      <text x="108.3" y="332" text-anchor="middle" font-size="25.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="46.5" lengthAdjust="spacingAndGlyphs">FFN</text>
+      <text x="108.3" y="390" text-anchor="middle" font-size="28.0" font-family="Lato" font-weight="normal" fill="#000000" textLength="51.5" lengthAdjust="spacingAndGlyphs">your</text>
+    </g>
+    <g id="generation">
+      <text x="297.1" y="56" text-anchor="middle" font-size="27.0" font-family="DejaVu Sans" font-weight="bold" fill="#000000" textLength="147.0" lengthAdjust="spacingAndGlyphs">Generation</text>
+      <text x="297.1" y="92" text-anchor="middle" font-size="28.0" font-family="Lato" font-weight="normal" fill="#000000" textLength="51.5" lengthAdjust="spacingAndGlyphs">your</text>
+      <path d="M297.1 105.6 L297.1 356.0" stroke="#000000" stroke-width="2.8" fill="none" stroke-linecap="butt" />
+      <polygon points="297.1,369 292.1,356.0 302.1,356.0" fill="#000000" stroke="none" stroke-width="0" />
+      <rect x="231.40000000000003" y="120.3" width="131.4" height="56.5" rx="17" fill="#a0b0cd" stroke="#000000" stroke-width="3.35" />
+      <text x="297.1" y="159" text-anchor="middle" font-size="27.0" font-family="Inter" font-weight="normal" fill="#000000" textLength="104.5" lengthAdjust="spacingAndGlyphs">QKV Gen</text>
+      <rect x="231.40000000000003" y="195.7" width="131.4" height="79" rx="17" fill="#c5dfb4" stroke="#000000" stroke-width="3.35" />
+      <text x="297.1" y="230" text-anchor="middle" font-size="27.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="60.5" lengthAdjust="spacingAndGlyphs">State</text>
+      <text x="297.1" y="262" text-anchor="middle" font-size="27.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="83.5" lengthAdjust="spacingAndGlyphs">Update</text>
+      <rect x="231.40000000000003" y="293.9" width="131.4" height="56.2" rx="17" fill="#a0b0cd" stroke="#000000" stroke-width="3.35" />
+      <text x="297.1" y="332" text-anchor="middle" font-size="25.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="46.5" lengthAdjust="spacingAndGlyphs">FFN</text>
+      <text x="297.1" y="390" text-anchor="middle" font-size="26.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="102.0" lengthAdjust="spacingAndGlyphs">assistant</text>
+    </g>
+    <path d="M142.5 379.5 H202.9 V81.7 H250" stroke="#000000" stroke-width="3.35" fill="none" />
+    <path d="M246 81.7 L249.3 81.7" stroke="#000000" stroke-width="2.8" fill="none" stroke-linecap="butt" />
+    <polygon points="262.3,81.7 249.3,86.7 249.3,76.7" fill="#000000" stroke="none" stroke-width="0" />
+    <g id="compiler-and-runtime">
+      <path d="M422 55 L437.89134274732515 49.22132991006358" stroke="#000000" stroke-width="1.6" fill="none" />
+      <path d="M433.448682927198 48.70871531543353 L437.89134274732515 49.22132991006358 L434.8156551795448 52.46788900938727" stroke="#000000" stroke-width="1.6" fill="none" />
+      <path d="M422 55 L439.009386012153 76.86921058705389" stroke="#000000" stroke-width="1.6" fill="none" />
+      <path d="M422 55 L437.1314066276445 62.20543172744974" stroke="#000000" stroke-width="1.6" fill="none" />
+      <path d="M422 75 L439.98415991244264 52.111069202345746" stroke="#000000" stroke-width="1.6" fill="none" />
+      <path d="M422 75 L436.83355856267167 79.94451952089055" stroke="#000000" stroke-width="1.6" fill="none" />
+      <path d="M433.6712809025033 76.78224186072218 L436.83355856267167 79.94451952089055 L432.4063698384359 80.57697505292423" stroke="#000000" stroke-width="1.6" fill="none" />
+      <path d="M422 75 L437.1314066276445 67.79456827255026" stroke="#000000" stroke-width="1.6" fill="none" />
+      <path d="M444 47 L454.009386012153 59.86921058705388" stroke="#000000" stroke-width="1.6" fill="none" />
+      <path d="M453.13232799284594 55.483920490518734 L454.009386012153 59.86921058705388 L449.97491912334067 57.939682944578415" stroke="#000000" stroke-width="1.6" fill="none" />
+      <path d="M443 82 L453.6994593589355 69.8739460598731" stroke="#000000" stroke-width="1.6" fill="none" />
+      <path d="M449.5532970998579 71.55005420715979 L453.6994593589355 69.8739460598731 L452.55264852131825 74.19654075550717" stroke="#000000" stroke-width="1.6" fill="none" />
+      <path d="M443 65 L451.5 65.0" stroke="#000000" stroke-width="1.6" fill="none" />
+      <circle cx="422" cy="55" r="3.8" fill="#e5eaf3" stroke="#000000" stroke-width="2" />
+      <circle cx="422" cy="75" r="3.8" fill="#e5eaf3" stroke="#000000" stroke-width="2" />
+      <circle cx="444" cy="47" r="3.8" fill="#e5eaf3" stroke="#000000" stroke-width="2" />
+      <circle cx="443" cy="82" r="3.8" fill="#e5eaf3" stroke="#000000" stroke-width="2" />
+      <circle cx="458" cy="65" r="3.8" fill="#e5eaf3" stroke="#000000" stroke-width="2" />
+      <circle cx="443" cy="65" r="3.8" fill="#e5eaf3" stroke="#000000" stroke-width="2" />
+      <circle cx="458" cy="65" r="5.5" fill="#e5eaf3" stroke="#000000" stroke-width="1.8" />
+      <circle cx="458" cy="65" r="2.9" fill="#000000" stroke="none" stroke-width="0" />
+      <text x="584" y="76" text-anchor="middle" font-size="27.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="223.0" lengthAdjust="spacingAndGlyphs">Model Specification</text>
+      <path d="M558.3 91 L558.3 100.5" stroke="#000000" stroke-width="16" fill="none" stroke-linecap="butt" />
+      <polygon points="558.3,113 539.3,100.5 577.3,100.5" fill="#000000" stroke="none" stroke-width="0" />
+      <path d="M558.3 161 V180 M496.3 229 V246 M624.4 229 V246" stroke="#000000" stroke-width="3.35" fill="none" />
+      <rect x="413.2" y="112" width="290.2" height="52.1" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.35" />
+      <text x="563.5" y="147.5" text-anchor="middle" font-size="26.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="103.5" lengthAdjust="spacingAndGlyphs">Compiler</text>
+      <path d="M471.70 135.48 L471.70 141.52 Q465.95 142.41 469.39 147.11 L465.11 151.39 Q460.41 147.95 459.52 153.70 L453.48 153.70 Q452.59 147.95 447.89 151.39 L443.61 147.11 Q447.05 142.41 441.30 141.52 L441.30 135.48 Q447.05 134.59 443.61 129.89 L447.89 125.61 Q452.59 129.05 453.48 123.30 L459.52 123.30 Q460.41 129.05 465.11 125.61 L469.39 129.89 Q465.95 134.59 471.70 135.48 Z" stroke="#000000" stroke-width="2.5" fill="#ffffff" />
+      <path d="M451.5 135.5 l-3 3 3 3 M461.5 135.5 l3 3 -3 3 M458.5 134.5 l-4 8" stroke="#000000" stroke-width="2" fill="none" />
+      <rect x="413.2" y="178.7" width="290.2" height="52.1" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.35" />
+      <text x="578" y="216.2" text-anchor="middle" font-size="27.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="183.5" lengthAdjust="spacingAndGlyphs">Runtime Engine</text>
+      <rect x="452.4" y="188.2" width="8.2" height="11" rx="3.2" fill="#000000" stroke="none" stroke-width="3.35" transform="rotate(0 456.5 205.2)" />
+      <rect x="452.4" y="188.2" width="8.2" height="11" rx="3.2" fill="#000000" stroke="none" stroke-width="3.35" transform="rotate(45 456.5 205.2)" />
+      <rect x="452.4" y="188.2" width="8.2" height="11" rx="3.2" fill="#000000" stroke="none" stroke-width="3.35" transform="rotate(90 456.5 205.2)" />
+      <rect x="452.4" y="188.2" width="8.2" height="11" rx="3.2" fill="#000000" stroke="none" stroke-width="3.35" transform="rotate(135 456.5 205.2)" />
+      <rect x="452.4" y="188.2" width="8.2" height="11" rx="3.2" fill="#000000" stroke="none" stroke-width="3.35" transform="rotate(180 456.5 205.2)" />
+      <rect x="452.4" y="188.2" width="8.2" height="11" rx="3.2" fill="#000000" stroke="none" stroke-width="3.35" transform="rotate(225 456.5 205.2)" />
+      <rect x="452.4" y="188.2" width="8.2" height="11" rx="3.2" fill="#000000" stroke="none" stroke-width="3.35" transform="rotate(270 456.5 205.2)" />
+      <rect x="452.4" y="188.2" width="8.2" height="11" rx="3.2" fill="#000000" stroke="none" stroke-width="3.35" transform="rotate(315 456.5 205.2)" />
+      <circle cx="456.5" cy="205.2" r="11.4" fill="#000000" stroke="none" stroke-width="0" />
+      <circle cx="456.5" cy="205.2" r="8.6" fill="#ffffff" stroke="none" stroke-width="0" />
+      <circle cx="456.5" cy="205.2" r="6.7" fill="#000000" stroke="none" stroke-width="0" />
+      <ellipse cx="456.5" cy="205.2" rx="3.3" ry="5.5" fill="#ffffff" />
+      <ellipse cx="457.0" cy="205.2" rx="1.5" ry="3.8" fill="#000000" />
+      <rect x="413.2" y="245.9" width="145.1" height="52.1" rx="0" fill="#a0b0cd" stroke="#000000" stroke-width="3.35" />
+      <text x="485.7" y="282" text-anchor="middle" font-size="25.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="122.0" lengthAdjust="spacingAndGlyphs">GPU kernel</text>
+      <path d="M478.3 299 L478.3 307.1" stroke="#000000" stroke-width="16" fill="none" stroke-linecap="butt" />
+      <polygon points="478.3,319.6 459.3,307.1 497.3,307.1" fill="#000000" stroke="none" stroke-width="0" />
+      <rect x="432.0" y="320.8" width="92.6" height="56.3" rx="0" fill="#2a4575" stroke="none" stroke-width="3.35" />
+      <text x="478.3" y="360" text-anchor="middle" font-size="26" font-family="DejaVu Sans" font-weight="bold" fill="#ffffff" textLength="57" lengthAdjust="spacingAndGlyphs">GPU</text>
+      <rect x="558.3" y="245.9" width="145.1" height="52.1" rx="0" fill="#c5dfb4" stroke="#000000" stroke-width="3.35" />
+      <text x="630.8" y="282" text-anchor="middle" font-size="26.0" font-family="Liberation Sans" font-weight="normal" fill="#000000" textLength="117.0" lengthAdjust="spacingAndGlyphs">PIM kernel</text>
+      <path d="M641.7 299 L641.7 307.1" stroke="#000000" stroke-width="16" fill="none" stroke-linecap="butt" />
+      <polygon points="641.7,319.6 622.7,307.1 660.7,307.1" fill="#000000" stroke="none" stroke-width="0" />
+      <rect x="595.4000000000001" y="320.8" width="92.6" height="56.3" rx="0" fill="#679548" stroke="none" stroke-width="3.35" />
+      <text x="641.7" y="360" text-anchor="middle" font-size="26.0" font-family="DejaVu Sans" font-weight="bold" fill="#ffffff" textLength="55.5" lengthAdjust="spacingAndGlyphs">PIM</text>
+      <path d="M559.8 348.8 L544.5 348.8" stroke="#666666" stroke-width="16" fill="none" stroke-linecap="butt" />
+      <polygon points="525.5,348.8 544.5,332.8 544.5,364.8" fill="#666666" stroke="none" stroke-width="0" />
+      <path d="M559.8 348.8 L576.0 348.8" stroke="#666666" stroke-width="16" fill="none" stroke-linecap="butt" />
+      <polygon points="595,348.8 576.0,364.8 576.0,332.8" fill="#666666" stroke="none" stroke-width="0" />
+    </g>
+    <path d="M686.7 322.5 L692.7 300 M705.1 267 L773.5 42 M689 376.5 L773.5 384" stroke="#000000" stroke-width="3.3" fill="none" stroke-dasharray="13 14" />
+  </g>
+  <g id="pim-architecture">
+    <rect x="773.6" y="42.3" width="490.3" height="342.5" rx="0" fill="#c5dfb4" stroke="#000000" stroke-width="3.35" />
+    <g id="bank-pair-0">
+      <rect x="787" y="53.9" width="189.7" height="110.5" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.35" />
+      <text x="881.85" y="104.0" text-anchor="middle" font-size="27.0" font-family="Inter" font-weight="normal" fill="#000000" textLength="81.0" lengthAdjust="spacingAndGlyphs">Bank 0</text>
+      <rect x="787" y="132.7" width="189.7" height="31.7" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.35" />
+      <text x="881.85" y="159.2" text-anchor="middle" font-size="28.0" font-family="Lato" font-weight="normal" fill="#000000" textLength="128.5" lengthAdjust="spacingAndGlyphs">Row Buffer</text>
+      <rect x="787" y="262.4" width="189.7" height="110.5" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.35" />
+      <text x="881.85" y="344.20000000000005" text-anchor="middle" font-size="27.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="79.5" lengthAdjust="spacingAndGlyphs">Bank 1</text>
+      <rect x="787" y="262.4" width="189.7" height="31.7" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.35" />
+      <text x="881.85" y="288.9" text-anchor="middle" font-size="28.0" font-family="Lato" font-weight="normal" fill="#000000" textLength="128.5" lengthAdjust="spacingAndGlyphs">Row Buffer</text>
+      <path d="M830.6 164.5 V178.1 H799.5 V203.9 H817" stroke="#000000" stroke-width="3.35" fill="none" />
+      <path d="M830.6 262.4 V248.3 H799.5 V222.7 H817" stroke="#000000" stroke-width="3.35" fill="none" />
+      <polygon points="816.4,194.5 837,202 837,222.7 816.4,230.1" fill="#cccccc" stroke="#000000" stroke-width="3.35" />
+      <path d="M933.1 164.5 V178.1 H964.2 V203.9 H946.7" stroke="#000000" stroke-width="3.35" fill="none" />
+      <path d="M933.1 262.4 V248.3 H964.2 V222.7 H946.7" stroke="#000000" stroke-width="3.35" fill="none" />
+      <polygon points="947.3000000000001,194.5 926.7,202 926.7,222.7 947.3000000000001,230.1" fill="#cccccc" stroke="#000000" stroke-width="3.35" />
+      <path d="M837 212.6 H926.7" stroke="#000000" stroke-width="3.35" fill="none" />
+      <rect x="848.85" y="194.5" width="66" height="35.6" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.35" />
+      <text x="881.85" y="222.8" text-anchor="middle" font-size="26.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="47.0" lengthAdjust="spacingAndGlyphs">SPU</text>
+    </g>
+    <g id="bank-pair-1">
+      <rect x="1054.7" y="53.9" width="189.7" height="110.5" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.35" />
+      <rect x="1054.7" y="53.9" width="94.85" height="39.65" rx="0" fill="#4c8794" stroke="none" stroke-width="3.35" />
+      <rect x="1149.55" y="53.9" width="94.85" height="39.65" rx="0" fill="#80b5bf" stroke="none" stroke-width="3.35" />
+      <rect x="1054.7" y="93.55" width="94.85" height="39.65" rx="0" fill="#ddeef2" stroke="none" stroke-width="3.35" />
+      <rect x="1149.55" y="93.55" width="94.85" height="39.65" rx="0" fill="#eefcff" stroke="none" stroke-width="3.35" />
+      <rect x="1054.7" y="53.9" width="189.7" height="110.5" rx="0" fill="none" stroke="#000000" stroke-width="3.35" />
+      <text x="1149.55" y="104.0" text-anchor="middle" font-size="27.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="96.0" lengthAdjust="spacingAndGlyphs" opacity="0.72">Bank 14</text>
+      <path d="M1098.2 73.9 H1199.7 L1098.2 113.2 H1178.7" stroke="#b1001c" stroke-width="3.35" fill="none" />
+      <path d="M1170.7 113.2 L1178.2 113.2" stroke="#b1001c" stroke-width="3.4" fill="none" stroke-linecap="butt" />
+      <polygon points="1200.2,113.2 1178.2,121.7 1178.2,104.7" fill="#b1001c" stroke="none" stroke-width="0" />
+      <rect x="1054.7" y="132.7" width="189.7" height="31.7" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.35" />
+      <text x="1149.55" y="159.2" text-anchor="middle" font-size="28.0" font-family="Lato" font-weight="normal" fill="#000000" textLength="128.5" lengthAdjust="spacingAndGlyphs">Row Buffer</text>
+      <rect x="1054.7" y="262.4" width="189.7" height="110.5" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.35" />
+      <rect x="1054.7" y="294.1" width="94.85" height="39.65" rx="0" fill="#4c944c" stroke="none" stroke-width="3.35" />
+      <rect x="1149.55" y="294.1" width="94.85" height="39.65" rx="0" fill="#80bf80" stroke="none" stroke-width="3.35" />
+      <rect x="1054.7" y="333.75" width="94.85" height="39.65" rx="0" fill="#b3e0b3" stroke="none" stroke-width="3.35" />
+      <rect x="1149.55" y="333.75" width="94.85" height="39.65" rx="0" fill="#eeffee" stroke="none" stroke-width="3.35" />
+      <rect x="1054.7" y="262.4" width="189.7" height="110.5" rx="0" fill="none" stroke="#000000" stroke-width="3.35" />
+      <text x="1149.55" y="344.20000000000005" text-anchor="middle" font-size="27.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="96.0" lengthAdjust="spacingAndGlyphs" opacity="0.72">Bank 15</text>
+      <path d="M1098.2 314.1 H1199.7 L1098.2 353.40000000000003 H1178.7" stroke="#b1001c" stroke-width="3.35" fill="none" />
+      <path d="M1170.7 353.40000000000003 L1178.2 353.40000000000003" stroke="#b1001c" stroke-width="3.4" fill="none" stroke-linecap="butt" />
+      <polygon points="1200.2,353.40000000000003 1178.2,361.90000000000003 1178.2,344.90000000000003" fill="#b1001c" stroke="none" stroke-width="0" />
+      <rect x="1054.7" y="262.4" width="189.7" height="31.7" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.35" />
+      <text x="1149.55" y="288.9" text-anchor="middle" font-size="28.0" font-family="Lato" font-weight="normal" fill="#000000" textLength="128.5" lengthAdjust="spacingAndGlyphs">Row Buffer</text>
+      <path d="M1098.3 164.5 V178.1 H1067.2 V203.9 H1084.7" stroke="#000000" stroke-width="3.35" fill="none" />
+      <path d="M1098.3 262.4 V248.3 H1067.2 V222.7 H1084.7" stroke="#000000" stroke-width="3.35" fill="none" />
+      <polygon points="1084.1000000000001,194.5 1104.7,202 1104.7,222.7 1084.1000000000001,230.1" fill="#cccccc" stroke="#000000" stroke-width="3.35" />
+      <path d="M1200.8000000000002 164.5 V178.1 H1231.9 V203.9 H1214.4" stroke="#000000" stroke-width="3.35" fill="none" />
+      <path d="M1200.8000000000002 262.4 V248.3 H1231.9 V222.7 H1214.4" stroke="#000000" stroke-width="3.35" fill="none" />
+      <polygon points="1215.0,194.5 1194.4,202 1194.4,222.7 1215.0,230.1" fill="#cccccc" stroke="#000000" stroke-width="3.35" />
+      <path d="M1104.7 212.6 H1194.4" stroke="#000000" stroke-width="3.35" fill="none" />
+      <rect x="1116.55" y="194.5" width="66" height="35.6" rx="0" fill="#ffffff" stroke="#000000" stroke-width="3.35" />
+      <text x="1149.55" y="222.8" text-anchor="middle" font-size="26.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="47.0" lengthAdjust="spacingAndGlyphs">SPU</text>
+    </g>
+    <rect x="995.2" y="208.5" width="8.6" height="9.6" rx="0" fill="#000000" stroke="none" stroke-width="3.35" />
+    <rect x="1011.5" y="208.5" width="8.6" height="9.6" rx="0" fill="#000000" stroke="none" stroke-width="3.35" />
+    <rect x="1027.8" y="208.5" width="8.6" height="9.6" rx="0" fill="#000000" stroke="none" stroke-width="3.35" />
+    <path d="M1341.3 118.5 L1311.3 118.5" stroke="#000000" stroke-width="24.5" fill="none" stroke-linecap="butt" />
+    <polygon points="1279.3,118.5 1311.3,89.5 1311.3,147.5" fill="#000000" stroke="none" stroke-width="0" />
+    <path d="M1338.8 320.1 L1308.8 320.1" stroke="#000000" stroke-width="24.5" fill="none" stroke-linecap="butt" />
+    <polygon points="1276.8,320.1 1308.8,291.1 1308.8,349.1" fill="#000000" stroke="none" stroke-width="0" />
+  </g>
+  <g id="state-chunk-layout">
+    <rect x="1354.2" y="104.4" width="62.0" height="123.4" rx="0" fill="#48828f" stroke="none" stroke-width="3.35" />
+    <rect x="1416.2" y="104.4" width="62.0" height="123.4" rx="0" fill="#78adb7" stroke="none" stroke-width="3.35" />
+    <rect x="1478.2" y="104.4" width="62.0" height="123.4" rx="0" fill="#d3e4e7" stroke="none" stroke-width="3.35" />
+    <rect x="1540.2" y="104.4" width="62.0" height="123.4" rx="0" fill="#e3f1f4" stroke="none" stroke-width="3.35" />
+    <rect x="1354.2" y="227.8" width="62.0" height="123.4" rx="0" fill="#488f48" stroke="none" stroke-width="3.35" />
+    <rect x="1416.2" y="227.8" width="62.0" height="123.4" rx="0" fill="#78b778" stroke="none" stroke-width="3.35" />
+    <rect x="1478.2" y="227.8" width="62.0" height="123.4" rx="0" fill="#a8d6a8" stroke="none" stroke-width="3.35" />
+    <rect x="1540.2" y="227.8" width="62.0" height="123.4" rx="0" fill="#e3f4e3" stroke="none" stroke-width="3.35" />
+    <path d="M1416.2 104.4 v246.8" stroke="#aaaaaa" stroke-width="2.4" fill="none" />
+    <path d="M1540.2 104.4 v246.8" stroke="#aaaaaa" stroke-width="2.4" fill="none" />
+    <rect x="1354.2" y="104.4" width="248" height="246.8" rx="0" fill="none" stroke="#000000" stroke-width="3.35" />
+    <path d="M1478.2 104.4 v246.8" stroke="#000000" stroke-width="4.2" fill="none" />
+    <rect x="1354.2" y="227.8" width="248" height="123.4" rx="0" fill="none" stroke="#b1001c" stroke-width="3.35" />
+    <text x="1416.2" y="160.0" text-anchor="middle" font-size="30.0" font-family="DejaVu Sans" font-weight="bold" fill="#000000" textLength="95.5" lengthAdjust="spacingAndGlyphs">Chunk</text>
+    <text x="1416.2" y="196.0" text-anchor="middle" font-size="30" font-family="DejaVu Sans" font-weight="bold" fill="#000000" textLength="20" lengthAdjust="spacingAndGlyphs">0</text>
+    <text x="1540.2" y="160.0" text-anchor="middle" font-size="30.0" font-family="DejaVu Sans" font-weight="bold" fill="#000000" textLength="95.5" lengthAdjust="spacingAndGlyphs">Chunk</text>
+    <text x="1541.2" y="196.0" text-anchor="middle" font-size="29.0" font-family="DejaVu Sans" font-weight="bold" fill="#000000" textLength="18.5" lengthAdjust="spacingAndGlyphs">1</text>
+    <text x="1416.2" y="283.4" text-anchor="middle" font-size="30.0" font-family="DejaVu Sans" font-weight="bold" fill="#000000" textLength="95.5" lengthAdjust="spacingAndGlyphs">Chunk</text>
+    <text x="1417.2" y="319.4" text-anchor="middle" font-size="30.0" font-family="DejaVu Sans" font-weight="bold" fill="#000000" textLength="20.0" lengthAdjust="spacingAndGlyphs">2</text>
+    <text x="1540.2" y="283.4" text-anchor="middle" font-size="30.0" font-family="DejaVu Sans" font-weight="bold" fill="#000000" textLength="95.5" lengthAdjust="spacingAndGlyphs">Chunk</text>
+    <text x="1542.2" y="318.4" text-anchor="middle" font-size="29.0" font-family="DejaVu Sans" font-weight="bold" fill="#000000" textLength="20.0" lengthAdjust="spacingAndGlyphs">3</text>
+    <path d="M1358 103 Q1358 96 1386 96 H1444 Q1465 96 1478 92 Q1481 83 1484 92 Q1499 96 1521 96 H1577 Q1602 96 1602 104" stroke="#000000" stroke-width="3.2" fill="none" />
+    <path d="M1604 104 Q1614 101 1614 134 V194 Q1615 225 1621 227 Q1615 228 1614 262 V316 Q1614 351 1605 351" stroke="#000000" stroke-width="3.35" fill="none" />
+    <text x="1439.5" y="74" text-anchor="middle" font-size="31.0" font-family="Liberation Sans" font-weight="normal" fill="#000000" textLength="49.0" lengthAdjust="spacingAndGlyphs">dim</text>
+    <text x="1485" y="82" text-anchor="middle" font-size="20.0" font-family="Inter" font-weight="normal" fill="#000000" textLength="44.0" lengthAdjust="spacingAndGlyphs">state</text>
+    <text x="1653" y="230" text-anchor="middle" font-size="31.0" font-family="Liberation Sans" font-weight="normal" fill="#000000" textLength="50.0" lengthAdjust="spacingAndGlyphs">dim</text>
+    <text x="1698.5" y="238" text-anchor="middle" font-size="20.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="43.5" lengthAdjust="spacingAndGlyphs">head</text>
+    <text x="1481" y="389" text-anchor="middle" font-size="27.0" font-family="DejaVu Sans" font-weight="bold" fill="#000000" textLength="71.5" lengthAdjust="spacingAndGlyphs">State</text>
+    <path d="M1630 301 Q1626 289 1644 286 C1655 282 1636 276 1615 278" stroke="#000000" stroke-width="1.6" fill="none" />
+    <path d="M1624 278 L1618.0 278.0" stroke="#000000" stroke-width="1.6" fill="none" stroke-linecap="butt" />
+    <polygon points="1603,278 1618.0,272.0 1618.0,284.0" fill="#000000" stroke="none" stroke-width="0" />
+    <text x="1674" y="335" text-anchor="middle" font-size="28.0" font-family="Lato" font-weight="normal" fill="#000000" textLength="70.5" lengthAdjust="spacingAndGlyphs">chunk</text>
+    <text x="1674" y="366" text-anchor="middle" font-size="27.0" font-family="Inter" font-weight="normal" fill="#000000" textLength="69.0" lengthAdjust="spacingAndGlyphs">group</text>
+  </g>
+  <g id="iteration-computation">
+    <path d="M1766.3 180 V105 H1782 M1918 264.8 H1778.4 V239" stroke="#000000" stroke-width="2.4" fill="none" />
+    <path d="M1778 105 L1780.0 105.0" stroke="#000000" stroke-width="2.8" fill="none" stroke-linecap="butt" />
+    <polygon points="1793,105 1780.0,110.0 1780.0,100.0" fill="#000000" stroke="none" stroke-width="0" />
+    <path d="M1778.4 249 L1778.4 242.0" stroke="#000000" stroke-width="2.8" fill="none" stroke-linecap="butt" />
+    <polygon points="1778.4,229 1783.4,242.0 1773.4,242.0" fill="#000000" stroke="none" stroke-width="0" />
+    <rect x="1737.8" y="180.4" width="81.2" height="46.3" rx="0" fill="#cccccc" stroke="#000000" stroke-width="2.8" />
+    <text x="1778.3" y="213" text-anchor="middle" font-size="23" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="63" lengthAdjust="spacingAndGlyphs">DRAM</text>
+    <text x="1849.7" y="51" text-anchor="middle" font-size="25.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="184.0" lengthAdjust="spacingAndGlyphs">Current Iteration</text>
+    <polygon points="1843.8,57.3 1860.5,57.3 1852,74.4" fill="#ff0000" stroke="none" stroke-width="0" />
+    <rect x="1794.3" y="80.3" width="77.3" height="77.8" rx="0" fill="#a8d6a8" stroke="#000000" stroke-width="3.35" />
+    <rect x="1832.8999999999999" y="80.3" width="38.7" height="77.8" rx="0" fill="#e3f4e3" stroke="#b1001c" stroke-width="3.35" />
+    <rect x="1856.7" y="166.9" width="77.3" height="77.8" rx="0" fill="#2e7522" stroke="#000000" stroke-width="3.35" />
+    <rect x="1895.3" y="166.9" width="38.7" height="77.8" rx="0" fill="#86b286" stroke="#b1001c" stroke-width="3.35" />
+    <rect x="1977.8" y="166.9" width="77.3" height="77.8" rx="0" fill="#757575" stroke="#000000" stroke-width="3.35" />
+    <rect x="2016.3999999999999" y="166.9" width="38.7" height="77.8" rx="0" fill="#d1d1d1" stroke="#b1001c" stroke-width="3.35" />
+    <rect x="1918.3" y="254.7" width="77.3" height="77.8" rx="0" fill="#21471a" stroke="#000000" stroke-width="3.35" />
+    <rect x="1956.8999999999999" y="254.7" width="38.7" height="77.8" rx="0" fill="#829980" stroke="#b1001c" stroke-width="3.35" />
+    <rect x="1917.9" y="80.3" width="20.4" height="77.7" rx="0" fill="#f0f0f0" stroke="#000000" stroke-width="2.8" />
+    <text x="1928.1000000000001" y="129" text-anchor="middle" font-size="25" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="15" lengthAdjust="spacingAndGlyphs">d</text>
+    <rect x="1967.3" y="80.3" width="20.4" height="77.7" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.8" />
+    <text x="1977.5" y="129" text-anchor="middle" font-size="26.0" font-family="Liberation Sans" font-weight="normal" fill="#000000" textLength="12.0" lengthAdjust="spacingAndGlyphs">k</text>
+    <rect x="2046" y="79.1" width="20.2" height="39.3" rx="0" fill="#757575" stroke="#000000" stroke-width="2.8" />
+    <text x="2050.7" y="104.39999999999999" text-anchor="middle" font-size="26.0" font-family="Lato" font-weight="normal" fill="#000000" textLength="11.5" lengthAdjust="spacingAndGlyphs">v</text>
+    <text x="2062" y="113.0" text-anchor="middle" font-size="18.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="12.5" lengthAdjust="spacingAndGlyphs">1</text>
+    <rect x="2046" y="118.89999999999999" width="20.2" height="39.3" rx="0" fill="#d1d1d1" stroke="#b1001c" stroke-width="2.8" />
+    <text x="2050.7" y="144.2" text-anchor="middle" font-size="26.0" font-family="Lato" font-weight="normal" fill="#000000" textLength="11.5" lengthAdjust="spacingAndGlyphs">v</text>
+    <text x="2062" y="152.79999999999998" text-anchor="middle" font-size="20.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="11.0" lengthAdjust="spacingAndGlyphs">2</text>
+    <circle cx="1894.4" cy="119.4" r="14.9" fill="#000000" stroke="none" stroke-width="0" />
+    <path d="M1887.4 119.4 h14 M1894.4 112.4 v14" stroke="#ffffff" stroke-width="4.7" fill="none" transform="rotate(45 1894.4 119.4)" stroke-linecap="square" />
+    <path d="M1894.4 133.4 L1894.4 153.4" stroke="#000000" stroke-width="2.8" fill="none" stroke-linecap="butt" />
+    <polygon points="1894.4,166.4 1889.4,153.4 1899.4,153.4" fill="#000000" stroke="none" stroke-width="0" />
+    <circle cx="2015.7" cy="118.9" r="14.9" fill="#000000" stroke="none" stroke-width="0" />
+    <path d="M2008.7 118.9 h14 M2015.7 111.9 v14" stroke="#ffffff" stroke-width="4.7" fill="none" transform="rotate(45 2015.7 118.9)" stroke-linecap="square" />
+    <path d="M2015.7 132.9 L2015.7 152.9" stroke="#000000" stroke-width="2.8" fill="none" stroke-linecap="butt" />
+    <polygon points="2015.7,165.9 2010.7,152.9 2020.7,152.9" fill="#000000" stroke="none" stroke-width="0" />
+    <circle cx="1957.2" cy="205.8" r="14.9" fill="#000000" stroke="none" stroke-width="0" />
+    <path d="M1950.2 205.8 h14 M1957.2 198.8 v14" stroke="#ffffff" stroke-width="4.7" fill="none" transform="rotate(0 1957.2 205.8)" stroke-linecap="square" />
+    <path d="M1957.2 219.8 L1957.2 239.8" stroke="#000000" stroke-width="2.8" fill="none" stroke-linecap="butt" />
+    <polygon points="1957.2,252.8 1952.2,239.8 1962.2,239.8" fill="#000000" stroke="none" stroke-width="0" />
+    <path d="M1917 295.7 L1903.0 295.7" stroke="#000000" stroke-width="2.8" fill="none" stroke-linecap="butt" />
+    <polygon points="1890,295.7 1903.0,290.7 1903.0,300.7" fill="#000000" stroke="none" stroke-width="0" />
+    <rect x="1805.6" y="275.8" width="84.3" height="43.6" rx="9" fill="#000000" stroke="none" stroke-width="3.35" />
+    <text x="1848" y="293" text-anchor="middle" font-size="20.0" font-family="DejaVu Sans" font-weight="bold" fill="#ffffff" textLength="35.5" lengthAdjust="spacingAndGlyphs">Dot</text>
+    <text x="1848" y="316" text-anchor="middle" font-size="20.0" font-family="DejaVu Sans" font-weight="bold" fill="#ffffff" textLength="77.5" lengthAdjust="spacingAndGlyphs">Product</text>
+    <path d="M1849 340 L1849.0 333.0" stroke="#000000" stroke-width="2.8" fill="none" stroke-linecap="butt" />
+    <polygon points="1849,320 1854.0,333.0 1844.0,333.0" fill="#000000" stroke="none" stroke-width="0" />
+    <rect x="1808.9" y="340.5" width="78" height="20.3" rx="0" fill="#ffffff" stroke="#000000" stroke-width="2.9" />
+    <text x="1850" y="357" text-anchor="middle" font-size="25.0" font-family="DejaVu Sans" font-weight="normal" fill="#000000" textLength="15.0" lengthAdjust="spacingAndGlyphs">q</text>
+    <text x="1901.5" y="389" text-anchor="middle" font-size="27.0" font-family="DejaVu Sans" font-weight="bold" fill="#000000" textLength="335.0" lengthAdjust="spacingAndGlyphs">Computes over iterations</text>
+  </g>
+  <g id="panel-captions">
+    <circle cx="280.5" cy="430.5" r="11.9" fill="#000000" stroke="none" stroke-width="0" />
+    <text x="280.5" y="438.8" text-anchor="middle" font-family="Liberation Serif" font-size="24" font-weight="bold" fill="#ffffff">1</text>
+    <text x="395.5" y="441.9" text-anchor="middle" font-size="26.0" font-family="DejaVu Sans" font-weight="bold" fill="#000000" textLength="187.5" lengthAdjust="spacingAndGlyphs">Pimba System</text>
+    <circle cx="905.5" cy="430.5" r="11.9" fill="#000000" stroke="none" stroke-width="0" />
+    <text x="905.5" y="438.8" text-anchor="middle" font-family="Liberation Serif" font-size="24" font-weight="bold" fill="#ffffff">2</text>
+    <text x="1041" y="441.9" text-anchor="middle" font-size="26.0" font-family="DejaVu Sans" font-weight="bold" fill="#000000" textLength="224.0" lengthAdjust="spacingAndGlyphs">PIM Architecture</text>
+    <circle cx="1484" cy="430.5" r="11.9" fill="#000000" stroke="none" stroke-width="0" />
+    <text x="1484" y="438.8" text-anchor="middle" font-family="Liberation Serif" font-size="24" font-weight="bold" fill="#ffffff">3</text>
+    <text x="1726" y="441.9" text-anchor="middle" font-size="27.0" font-family="Inter" font-weight="bold" fill="#000000" textLength="439.0" lengthAdjust="spacingAndGlyphs">PIM banks with state data layout</text>
+  </g>
+</svg>

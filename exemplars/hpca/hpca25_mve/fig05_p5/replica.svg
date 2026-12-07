@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="855" height="371" viewBox="0 0 855 371">
+  <defs>
+    <clipPath id="figure-crop">
+      <rect x="19" y="20" width="816" height="331" rx="0" fill="#ffffff" stroke="none" stroke-width="1.8" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="855" height="371" rx="0" fill="#ffffff" stroke="none" stroke-width="1.8" />
+  <g clip-path="url(#figure-crop)">
+    <g id="logical-registers">
+      <g id="rear-plane">
+        <rect x="84.6" y="14.5" width="123" height="181" rx="0" fill="#f8ddff" stroke="#7030a0" stroke-width="1.8" />
+        <path d="M146.0 14.5 v181" stroke="#7030a0" stroke-width="1.8" fill="none" />
+        <path d="M84.6 74.1 h123" stroke="#7030a0" stroke-width="1.8" fill="none" />
+        <path d="M84.6 134.0 h123" stroke="#7030a0" stroke-width="1.8" fill="none" />
+      </g>
+      <g id="front-plane">
+        <rect x="107" y="36.8" width="123" height="181" rx="0" fill="#cf89b9" stroke="#7030a0" stroke-width="1.8" />
+        <path d="M168.4 36.8 v181" stroke="#7030a0" stroke-width="1.8" fill="none" />
+        <path d="M107 96.4 h123" stroke="#7030a0" stroke-width="1.8" fill="none" />
+        <path d="M107 156.3 h123" stroke="#7030a0" stroke-width="1.8" fill="none" />
+        <text x="137" y="79.2" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">a</text>
+        <text x="198" y="79.2" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">b</text>
+        <text x="137" y="140.1" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">c</text>
+        <text x="198" y="140.1" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">d</text>
+        <text x="137" y="200.3" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">e</text>
+        <text x="198" y="200.3" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">f</text>
+      </g>
+      <g id="dimension-annotations">
+        <path d="M235 28 l5.8 -5.8 -1 -2" stroke="#843b0b" stroke-width="1.8" fill="none" />
+        <path d="M237.7 36.8 Q248.7 36.8 248.7 37.8 V216.8 Q248.7 217.8 237.7 217.8" stroke="#5b9bd5" stroke-width="1.8" fill="none" />
+        <path d="M109 231 Q109 242 110 242 H229 Q230 242 230 231" stroke="#548234" stroke-width="1.8" fill="none" />
+        <text x="338.25" y="43" font-family="Liberation Sans" font-size="29.75" text-anchor="middle" fill="#843b0b">Length=2</text>
+        <text x="318" y="122.1" font-family="Liberation Sans" font-size="29.75" text-anchor="middle" fill="#203764">Dim[1]</text>
+        <text x="316" y="157" font-family="Liberation Sans" font-size="29.75" text-anchor="middle" fill="#203764">Length=3</text>
+        <text x="302.9" y="234" font-family="Liberation Sans" font-size="29.75" text-anchor="middle" fill="#375722">Dim[0]</text>
+        <text x="302" y="269" font-family="Liberation Sans" font-size="29.75" text-anchor="middle" fill="#375722">Length = 2</text>
+      </g>
+    </g>
+    <g id="physical-register">
+      <rect x="603.2" y="-30" width="220.2" height="328" rx="10" fill="#f2f2f2" stroke="#000000" stroke-width="1.8" stroke-dasharray="15 5.6 1.8 5.6" stroke-dashoffset="7" />
+      <g id="active-subtree">
+        <rect x="461.5" y="-9" width="73" height="53.3" rx="8" fill="#f3b183" stroke="#c45a11" stroke-width="1.8" />
+        <text x="496" y="33.8" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">[0]</text>
+        <g id="branch-0-0">
+          <path d="M498 45 L434.210168264703 101.87926663063982" stroke="#843b0b" stroke-width="1.8" fill="none" />
+          <polygon points="426.0,109.2 430.4832494584833,97.69954460497283 437.9370870709227,106.05898865630681" fill="#843b0b" />
+          <rect x="401.6" y="109.6" width="48.8" height="48.6" rx="8" fill="#8eaadc" stroke="#1e4e79" stroke-width="1.8" />
+          <text x="424.0" y="145.9" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">[0]</text>
+          <path d="M426.0 158.3 L412.75730685547376 213.70139347172042" stroke="#1e4e79" stroke-width="1.8" fill="none" />
+          <polygon points="410.2,224.4 407.31074353198596,212.39949179984285 418.20387017896155,215.003295143598" fill="#1e4e79" />
+          <rect x="398" y="225" width="24.4" height="65.7" rx="4" fill="#a9d18e" stroke="#548234" stroke-width="1.8" />
+          <text x="409.2" y="271.15" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">a</text>
+          <path d="M426.0 158.3 L438.56567520403013 213.67274206575948" stroke="#1e4e79" stroke-width="1.8" fill="none" />
+          <polygon points="441.0,224.4 433.10452571023495,214.9120346891623 444.0268246978253,212.43344944235665" fill="#1e4e79" />
+          <rect x="428" y="225" width="26" height="65.7" rx="4" fill="#a9d18e" stroke="#548234" stroke-width="1.8" />
+          <text x="440.0" y="271.15" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">b</text>
+        </g>
+        <g id="branch-0-1">
+          <path d="M498 45 L496.34251296575883 98.2053337991421" stroke="#843b0b" stroke-width="1.8" fill="none" />
+          <polygon points="496.0,109.2 490.745228354413,98.03096356202852 501.9397975771047,98.37970403625567" fill="#843b0b" />
+          <rect x="472.6" y="109.6" width="46.8" height="48.6" rx="8" fill="#8eaadc" stroke="#1e4e79" stroke-width="1.8" />
+          <text x="495.0" y="145.9" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">[1]</text>
+          <path d="M496.0 158.3 L484.34227185529505 215.62067051656362" stroke="#1e4e79" stroke-width="1.8" fill="none" />
+          <polygon points="482.15,226.4 478.854613209182,214.50460484477705 489.8299305014081,216.7367361883502" fill="#1e4e79" />
+          <rect x="469" y="227" width="26.3" height="65.4" rx="4" fill="#a9d18e" stroke="#548234" stroke-width="1.8" />
+          <text x="481.15" y="273.15" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">c</text>
+          <path d="M496.0 158.3 L510.9755861926483 215.75562927996324" stroke="#1e4e79" stroke-width="1.8" fill="none" />
+          <polygon points="513.75,226.4 505.5566338260841,217.1680581273423 516.3945385592125,214.34320043258418" fill="#1e4e79" />
+          <rect x="500.7" y="227" width="26.1" height="65.4" rx="4" fill="#a9d18e" stroke="#548234" stroke-width="1.8" />
+          <text x="512.75" y="273.15" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">d</text>
+        </g>
+        <g id="branch-0-2">
+          <path d="M498 45 L560.698696303222 101.81377985415457" stroke="#843b0b" stroke-width="1.8" fill="none" />
+          <polygon points="568.85,109.2 556.938438774428,105.96353446342339 564.458953832016,97.66402524488576" fill="#843b0b" />
+          <rect x="545.5" y="109.6" width="46.7" height="48.6" rx="8" fill="#8eaadc" stroke="#1e4e79" stroke-width="1.8" />
+          <text x="568.85" y="145.9" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">[2]</text>
+          <path d="M568.85 158.3 L554.6323227686044 213.74474719736006" stroke="#1e4e79" stroke-width="1.8" fill="none" />
+          <polygon points="551.9,224.4 549.2078304327149,212.35374651516148 560.0568151044938,215.13574787955864" fill="#1e4e79" />
+          <rect x="539.8" y="225" width="24.2" height="65.5" rx="4" fill="#a9d18e" stroke="#548234" stroke-width="1.8" />
+          <text x="550.9" y="271.15" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">e</text>
+          <path d="M568.85 158.3 L581.0352802407757 213.6571837742455" stroke="#1e4e79" stroke-width="1.8" fill="none" />
+          <polygon points="583.4,224.4 575.5662101622098,214.86104110621426 586.5043503193416,212.45332644227676" fill="#1e4e79" />
+          <rect x="571" y="225" width="24.8" height="65.5" rx="4" fill="#a9d18e" stroke="#548234" stroke-width="1.8" />
+          <text x="582.4" y="271.15" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">f</text>
+        </g>
+      </g>
+      <g id="masked-subtree">
+        <rect x="676.15" y="-9" width="74.7" height="53.3" rx="8" fill="#fbe5d6" stroke="#f3b183" stroke-width="1.8" />
+        <text x="711.5" y="33.8" font-family="Liberation Sans" font-size="33.5" text-anchor="middle" fill="#000000">[1]</text>
+        <g id="branch-1-0">
+          <path d="M713.5 45 L648.8551524279715 101.93003037207458" stroke="#f3b183" stroke-width="1.8" fill="none" />
+          <polygon points="640.6,109.2 645.1540769810276,97.7274073178346 652.5562278749153,106.13265342631456" fill="#f3b183" />
+          <rect x="616.4" y="109.6" width="48.4" height="48.6" rx="8" fill="#dae3f3" stroke="#9dc3e6" stroke-width="1.8" />
+          <path d="M640.6 158.3 L627.4347279251258 213.89602156459628" stroke="#9dc3e6" stroke-width="1.8" fill="none" />
+          <polygon points="624.9000000000001,224.6 621.9854298125566,212.6056146208959 632.884026037695,215.18642850829667" fill="#9dc3e6" />
+          <rect x="612.7" y="225.2" width="24.4" height="65.7" rx="4" fill="#e2f0d9" stroke="#a9d18e" stroke-width="1.8" />
+          <path d="M640.6 158.3 L653.8713736207203 215.68289165530467" stroke="#9dc3e6" stroke-width="1.8" fill="none" />
+          <polygon points="656.35,226.4 648.4153911906936,216.9447378120289 659.327356050747,214.42104549858044" fill="#9dc3e6" />
+          <rect x="644" y="227" width="24.7" height="65.4" rx="4" fill="#e2f0d9" stroke="#a9d18e" stroke-width="1.8" />
+        </g>
+        <g id="branch-1-1">
+          <path d="M713.5 45 L712.6713187822818 98.20133417750874" stroke="#f3b183" stroke-width="1.8" fill="none" />
+          <polygon points="712.5,109.2 707.0719979999226,98.11411734289256 718.270639564641,98.28855101212493" fill="#f3b183" />
+          <rect x="689.2" y="109.6" width="46.6" height="48.6" rx="8" fill="#dae3f3" stroke="#9dc3e6" stroke-width="1.8" />
+          <path d="M712.5 158.3 L699.0975394953344 215.78728342252793" stroke="#9dc3e6" stroke-width="1.8" fill="none" />
+          <polygon points="696.6,226.5 693.643792874076,214.5158087703577 704.5512861165929,217.05875807469818" fill="#9dc3e6" />
+          <rect x="683.5" y="227.1" width="26.2" height="65.4" rx="4" fill="#e2f0d9" stroke="#a9d18e" stroke-width="1.8" />
+          <path d="M712.5 158.3 L725.7748238268548 215.78209428517425" stroke="#9dc3e6" stroke-width="1.8" fill="none" />
+          <polygon points="728.25,226.5 720.3184354629435,217.04218397332093 731.2312121907661,214.52200459702757" fill="#9dc3e6" />
+          <rect x="715.1" y="227.1" width="26.3" height="65.4" rx="4" fill="#e2f0d9" stroke="#a9d18e" stroke-width="1.8" />
+        </g>
+        <g id="branch-1-2">
+          <path d="M713.5 45 L776.9101282510211 101.85656750999382" stroke="#f3b183" stroke-width="1.8" fill="none" />
+          <polygon points="785.0999999999999,109.2 773.1716535288361,106.02595676401941 780.648602973206,97.68717825596823" fill="#f3b183" />
+          <rect x="761.8" y="109.6" width="46.6" height="48.6" rx="8" fill="#dae3f3" stroke="#9dc3e6" stroke-width="1.8" />
+          <path d="M785.0999999999999 158.3 L772.6542312760339 213.86595733326254" stroke="#9dc3e6" stroke-width="1.8" fill="none" />
+          <polygon points="770.25,224.6 767.1896277366039,212.64198504728162 778.1188348154639,215.08992961924346" fill="#9dc3e6" />
+          <rect x="758.1" y="225.2" width="24.3" height="65.7" rx="4" fill="#e2f0d9" stroke="#a9d18e" stroke-width="1.8" />
+          <path d="M785.0999999999999 158.3 L799.3678711470552 213.9446974735155" stroke="#9dc3e6" stroke-width="1.8" fill="none" />
+          <polygon points="802.1,224.6 793.9433534972086,215.33559943501464 804.7923887969018,212.55379551201636" fill="#9dc3e6" />
+          <rect x="789.9" y="225.2" width="24.4" height="65.7" rx="4" fill="#e2f0d9" stroke="#a9d18e" stroke-width="1.8" />
+        </g>
+      </g>
+      <g id="dimension-extents">
+        <rect x="441" y="-25.25" width="330" height="76.8" rx="9" fill="none" stroke="#843b0b" stroke-width="1.8" stroke-dasharray="7.45 5.6" stroke-dashoffset="13.5" />
+        <rect x="388.8" y="94.5" width="214.4" height="69.2" rx="12" fill="none" stroke="#1e4e79" stroke-width="1.8" stroke-dasharray="7.45 5.6" stroke-dashoffset="5.75" />
+        <rect x="388.8" y="217.55" width="72.4" height="80.4" rx="10" fill="none" stroke="#548234" stroke-width="1.8" stroke-dasharray="7.45 5.6" stroke-dashoffset="2.75" />
+      </g>
+    </g>
+    <g id="register-mapping">
+      <path d="M83.6 287.7 Q83.6 306.5 85.19999999999999 306.5 H235.20000000000002 Q236.8 306.5 236.8 287.7" stroke="#000000" stroke-width="2.8" fill="none" />
+      <path d="M374.6 287.7 Q374.6 306.5 376.20000000000005 306.5 H834.1 Q835.7 306.5 835.7 287.7" stroke="#000000" stroke-width="2.8" fill="none" />
+      <text x="157.1" y="342" font-family="Liberation Sans" font-size="30" text-anchor="middle" fill="#000000">3D Logical Registers</text>
+      <text x="605.37" y="343.76" font-family="Liberation Sans" font-size="29.75" text-anchor="middle" fill="#000000">Physical SIMD Register (PR)</text>
+      <path d="M311.3 330.9 H371" stroke="#4471c4" stroke-width="3.2" fill="none" stroke-dasharray="13 9 3 10" />
+      <path d="M358 323.4 L370.7 330.9 L358 338.4" stroke="#4471c4" stroke-width="3.2" fill="none" />
+    </g>
+  </g>
+</svg>

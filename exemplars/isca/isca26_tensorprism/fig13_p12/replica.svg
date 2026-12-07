@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="992" height="322" viewBox="0 0 992 322" font-family="DejaVu Sans">
+  <title>On-chip data reuse efficiency by workload and accelerator</title>
+  <rect x="0" y="0" width="992" height="322" fill="#ffffff" />
+  <g id="horizontal-grid">
+    <line x1="80.9400" y1="227.1400" x2="971.0300" y2="227.1400" stroke="#bbbbbb" stroke-width="0.7600" stroke-dashoffset=".15" stroke-dasharray="3.44 1.397" />
+    <line x1="80.9400" y1="175.3400" x2="971.0300" y2="175.3400" stroke="#bbbbbb" stroke-width="0.7600" stroke-dashoffset=".15" stroke-dasharray="3.44 1.397" />
+    <line x1="80.9400" y1="123.5400" x2="971.0300" y2="123.5400" stroke="#bbbbbb" stroke-width="0.7600" stroke-dashoffset=".15" stroke-dasharray="3.44 1.397" />
+    <line x1="80.9400" y1="71.7400" x2="971.0300" y2="71.7400" stroke="#bbbbbb" stroke-width="0.7600" stroke-dashoffset=".15" stroke-dasharray="3.44 1.397" />
+  </g>
+  <g id="y-axis">
+    <line x1="76.5900" y1="278.9400" x2="80.9400" y2="278.9400" stroke="#000000" stroke-width="0.8500" />
+    <text x="73.2000" y="285.9400" font-size="18.5000" text-anchor="end">0</text>
+    <line x1="76.5900" y1="227.1400" x2="80.9400" y2="227.1400" stroke="#000000" stroke-width="0.8500" />
+    <text x="73.2000" y="234.1400" font-size="18.5000" text-anchor="end">20</text>
+    <line x1="76.5900" y1="175.3400" x2="80.9400" y2="175.3400" stroke="#000000" stroke-width="0.8500" />
+    <text x="73.2000" y="182.3400" font-size="18.5000" text-anchor="end">40</text>
+    <line x1="76.5900" y1="123.5400" x2="80.9400" y2="123.5400" stroke="#000000" stroke-width="0.8500" />
+    <text x="73.2000" y="130.5400" font-size="18.5000" text-anchor="end">60</text>
+    <line x1="76.5900" y1="71.7400" x2="80.9400" y2="71.7400" stroke="#000000" stroke-width="0.8500" />
+    <text x="73.2000" y="78.7400" font-size="18.5000" text-anchor="end">80</text>
+    <text x="0" y="0" font-size="25.1100" text-anchor="middle" transform="translate(39.99 168.28) rotate(-90)">Reuse Efficiency(%)</text>
+  </g>
+  <defs>
+    <clipPath id="plot-area">
+      <rect x="80.9400" y="57.8000" width="890.0900" height="221.1400" fill="white" />
+    </clipPath>
+  </defs>
+  <g id="bars" clip-path="url(#plot-area)">
+    <g id="bars-uber">
+      <rect x="89.2846" y="214.2444" width="20.3979" height="64.6956" fill="#fff1cd" stroke="#000000" stroke-width="1.1800" id="bars-uber-Spade" />
+      <rect x="126.3717" y="214.5811" width="20.3979" height="64.3589" fill="#ffe6d6" stroke="#000000" stroke-width="1.1800" id="bars-uber-HotTiles" />
+      <rect x="163.4588" y="149.4685" width="20.3979" height="129.4715" fill="#f1dfeb" stroke="#000000" stroke-width="1.1800" id="bars-uber-gSpTc" />
+      <rect x="200.5458" y="166.5780" width="20.3979" height="112.3620" fill="#e6b6ac" stroke="#000000" stroke-width="1.1800" id="bars-uber-TCP" />
+      <rect x="237.6329" y="127.4639" width="20.3979" height="151.4761" fill="#f4b8b6" stroke="#000000" stroke-width="1.1800" id="bars-uber-HyperSB" />
+      <rect x="274.7200" y="68.2875" width="20.3979" height="210.6525" fill="#ffa2a4" stroke="#000000" stroke-width="1.1800" id="bars-uber-TensorPrism" />
+    </g>
+    <g id="bars-nel1">
+      <rect x="311.8071" y="234.9022" width="20.3979" height="44.0378" fill="#fff1cd" stroke="#000000" stroke-width="1.1800" id="bars-nel1-Spade" />
+      <rect x="348.8942" y="240.2143" width="20.3979" height="38.7257" fill="#ffe6d6" stroke="#000000" stroke-width="1.1800" id="bars-nel1-HotTiles" />
+      <rect x="385.9813" y="220.8282" width="20.3979" height="58.1118" fill="#f1dfeb" stroke="#000000" stroke-width="1.1800" id="bars-nel1-gSpTc" />
+      <rect x="423.0683" y="224.2496" width="20.3979" height="54.6904" fill="#e6b6ac" stroke="#000000" stroke-width="1.1800" id="bars-nel1-TCP" />
+      <rect x="460.1554" y="222.4599" width="20.3979" height="56.4801" fill="#f4b8b6" stroke="#000000" stroke-width="1.1800" id="bars-nel1-HyperSB" />
+      <rect x="497.2425" y="167.3032" width="20.3979" height="111.6368" fill="#ffa2a4" stroke="#000000" stroke-width="1.1800" id="bars-nel1-TensorPrism" />
+    </g>
+    <g id="bars-flkr">
+      <rect x="534.3296" y="203.5658" width="20.3979" height="75.3742" fill="#fff1cd" stroke="#000000" stroke-width="1.1800" id="bars-flkr-Spade" />
+      <rect x="571.4167" y="191.9782" width="20.3979" height="86.9618" fill="#ffe6d6" stroke="#000000" stroke-width="1.1800" id="bars-flkr-HotTiles" />
+      <rect x="608.5038" y="147.4224" width="20.3979" height="131.5176" fill="#f1dfeb" stroke="#000000" stroke-width="1.1800" id="bars-flkr-gSpTc" />
+      <rect x="645.5908" y="163.4933" width="20.3979" height="115.4467" fill="#e6b6ac" stroke="#000000" stroke-width="1.1800" id="bars-flkr-TCP" />
+      <rect x="682.6779" y="137.2359" width="20.3979" height="141.7041" fill="#f4b8b6" stroke="#000000" stroke-width="1.1800" id="bars-flkr-HyperSB" />
+      <rect x="719.7650" y="84.4362" width="20.3979" height="194.5038" fill="#ffa2a4" stroke="#000000" stroke-width="1.1800" id="bars-flkr-TensorPrism" />
+    </g>
+    <g id="bars-chcr">
+      <rect x="756.8521" y="202.6567" width="20.3979" height="76.2833" fill="#fff1cd" stroke="#000000" stroke-width="1.1800" id="bars-chcr-Spade" />
+      <rect x="793.9392" y="201.9574" width="20.3979" height="76.9826" fill="#ffe6d6" stroke="#000000" stroke-width="1.1800" id="bars-chcr-HotTiles" />
+      <rect x="831.0263" y="151.4136" width="20.3979" height="127.5264" fill="#f1dfeb" stroke="#000000" stroke-width="1.1800" id="bars-chcr-gSpTc" />
+      <rect x="868.1133" y="162.6361" width="20.3979" height="116.3040" fill="#e6b6ac" stroke="#000000" stroke-width="1.1800" id="bars-chcr-TCP" />
+      <rect x="905.2004" y="150.5848" width="20.3979" height="128.3552" fill="#f4b8b6" stroke="#000000" stroke-width="1.1800" id="bars-chcr-HyperSB" />
+      <rect x="942.2875" y="92.4704" width="20.3979" height="186.4696" fill="#ffa2a4" stroke="#000000" stroke-width="1.1800" id="bars-chcr-TensorPrism" />
+    </g>
+  </g>
+  <g id="plot-frame">
+    <text x="192.2012" y="301.0500" font-size="20.5800" text-anchor="middle">uber</text>
+    <line x1="303.4625" y1="57.8000" x2="303.4625" y2="278.9400" stroke="#000000" stroke-width="0.9400" />
+    <text x="414.7237" y="301.0500" font-size="20.5800" text-anchor="middle">nel1</text>
+    <line x1="525.9850" y1="57.8000" x2="525.9850" y2="278.9400" stroke="#000000" stroke-width="0.9400" />
+    <text x="637.2462" y="301.0500" font-size="20.5800" text-anchor="middle">flkr</text>
+    <line x1="748.5075" y1="57.8000" x2="748.5075" y2="278.9400" stroke="#000000" stroke-width="0.9400" />
+    <text x="859.7687" y="301.0500" font-size="20.5800" text-anchor="middle">chcr</text>
+    <rect x="80.9400" y="57.8000" width="890.0900" height="221.1400" fill="none" stroke="#000000" stroke-width="0.9400" />
+  </g>
+  <g id="legend">
+    <rect x="57.1000" y="20.9500" width="908.7000" height="32.5700" fill="#ffffff" rx="3.4000" stroke="#d6d6d6" stroke-width="0.7000" />
+    <g id="legend-Spade">
+      <rect x="64.5500" y="29.4000" width="36.5500" height="12.6500" fill="#fff1cd" stroke="#000000" stroke-width="1.1800" id="legend-Spade-Spade" />
+      <text x="115.6500" y="41.9800" font-size="18.2100" text-anchor="start">Spade</text>
+    </g>
+    <g id="legend-HotTiles">
+      <rect x="209.1000" y="29.4000" width="36.5500" height="12.6500" fill="#ffe6d6" stroke="#000000" stroke-width="1.1800" id="legend-HotTiles-HotTiles" />
+      <text x="260.2000" y="41.9800" font-size="18.2100" text-anchor="start">HotTiles</text>
+    </g>
+    <g id="legend-gSpTc">
+      <rect x="370.0000" y="29.4000" width="36.5500" height="12.6500" fill="#f1dfeb" stroke="#000000" stroke-width="1.1800" id="legend-gSpTc-gSpTc" />
+      <text x="421.1000" y="41.9800" font-size="18.2100" text-anchor="start">gSpTc</text>
+    </g>
+    <g id="legend-TCP">
+      <rect x="510.4500" y="29.4000" width="36.5500" height="12.6500" fill="#e6b6ac" stroke="#000000" stroke-width="1.1800" id="legend-TCP-TCP" />
+      <text x="561.5500" y="41.9800" font-size="18.2100" text-anchor="start">TCP</text>
+    </g>
+    <g id="legend-HyperSB">
+      <rect x="631.8000" y="29.4000" width="36.5500" height="12.6500" fill="#f4b8b6" stroke="#000000" stroke-width="1.1800" id="legend-HyperSB-HyperSB" />
+      <text x="682.9000" y="41.9800" font-size="18.2100" text-anchor="start">HyperSB</text>
+    </g>
+    <g id="legend-TensorPrism">
+      <rect x="798.2200" y="29.4000" width="36.5500" height="12.6500" fill="#ffa2a4" stroke="#000000" stroke-width="1.1800" id="legend-TensorPrism-TensorPrism" />
+      <text x="849.3200" y="41.9800" font-size="18.2100" text-anchor="start">TensorPrism</text>
+    </g>
+  </g>
+</svg>

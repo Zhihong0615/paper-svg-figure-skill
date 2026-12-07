@@ -1,0 +1,897 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="707" viewBox="0 0 1040 707">
+  <defs>
+    <linearGradient id="thermal-scale" x1="0%" x2="0%" y1="0%" y2="100%">
+      <stop offset="0" stop-color="#b71a39" />
+      <stop offset="0.478" stop-color="#dedad8" />
+      <stop offset="1" stop-color="#4254c3" />
+    </linearGradient>
+    <linearGradient id="fan-exhaust" x1="0%" x2="0%" y1="0%" y2="100%">
+      <stop offset="0" stop-color="#750000" />
+      <stop offset="0.32" stop-color="#750000" />
+      <stop offset="0.35" stop-color="#3e0077" />
+      <stop offset="1" stop-color="#0000ff" />
+    </linearGradient>
+    <linearGradient id="fan-intake" x1="0%" x2="0%" y1="0%" y2="100%">
+      <stop offset="0" stop-color="#0000ff" />
+      <stop offset="0.32" stop-color="#0000ff" />
+      <stop offset="0.36" stop-color="#3e0077" />
+      <stop offset="1" stop-color="#0000ff" />
+    </linearGradient>
+    <linearGradient id="fan-violet" x1="0%" x2="0%" y1="0%" y2="100%">
+      <stop offset="0" stop-color="#8e00ff" />
+      <stop offset="0.32" stop-color="#8e00ff" />
+      <stop offset="0.36" stop-color="#3e0077" />
+      <stop offset="1" stop-color="#8e00ff" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1040" height="707" fill="#ffffff" />
+  <g id="datacenter">
+    <rect x="72.85" y="26.3" width="767.4" height="634.35" fill="#f2c8b3" />
+    <g id="cold-aisle-1">
+      <rect x="72.85" y="78.6" width="767.4" height="50.25" fill="#c3d4f2" />
+      <line x1="83" y1="103.07499999999999" x2="119" y2="103.07499999999999" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 118.45,95.62499999999999 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="196.2" y1="103.07499999999999" x2="232.2" y2="103.07499999999999" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 231.64999999999998,95.62499999999999 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="309.2" y1="103.07499999999999" x2="345.2" y2="103.07499999999999" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 344.65,95.62499999999999 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="535.5" y1="103.07499999999999" x2="571.5" y2="103.07499999999999" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 570.95,95.62499999999999 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="648.6" y1="103.07499999999999" x2="684.6" y2="103.07499999999999" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 684.0500000000001,95.62499999999999 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="758.5" y1="103.07499999999999" x2="794.5" y2="103.07499999999999" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 793.95,95.62499999999999 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <rect x="46.95" y="77.6" width="27.5" height="52.35" fill="#000000" rx="1.2" />
+      <text transform="translate(68 103.225) rotate(-90)" font-family="DejaVu Sans" font-size="20.75" fill="#ffffff" text-anchor="middle">AHU</text>
+      <g id="row-1">
+        <rect x="73.4" y="52.65" width="766.5" height="25.949999999999996" fill="#bababa" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+        <g id="row-1-rack-1">
+          <rect x="74" y="53.15" width="34.35" height="24.999999999999996" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(82.8 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(96.5 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-1-rack-2">
+          <rect x="136.1" y="53.15" width="34.35" height="24.999999999999996" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(148.0 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(161.7 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-1-rack-3">
+          <rect x="197.9" y="53.15" width="34.35" height="24.999999999999996" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(206.3 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(220.0 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-1-rack-4">
+          <rect x="263.05" y="53.15" width="34.35" height="24.999999999999996" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(275.0 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(288.7 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-1-rack-5">
+          <rect x="321.85" y="53.15" width="34.35" height="24.999999999999996" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(333.3 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(347.0 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-1-rack-6">
+          <rect x="385.45" y="53.15" width="34.35" height="24.999999999999996" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(395.1 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(408.8 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-1-rack-7">
+          <rect x="574.2" y="53.15" width="34.35" height="24.999999999999996" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(583.8 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(597.5 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-1-rack-8">
+          <rect x="640.95" y="53.15" width="34.35" height="24.999999999999996" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(652.4 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(666.1 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-1-rack-9">
+          <rect x="700.15" y="53.15" width="34.35" height="24.999999999999996" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(710.8 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(724.5 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-1-rack-10">
+          <rect x="764.95" y="53.15" width="34.35" height="24.999999999999996" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(776.0 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(789.7 65.625) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+      </g>
+      <g id="row-2">
+        <rect x="73.4" y="128.85" width="766.5" height="25.5" fill="#bababa" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+        <g id="row-2-rack-1">
+          <rect x="104.8" y="129.35" width="34.35" height="24.55" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(117.2 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(130.9 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-2-rack-2">
+          <rect x="169.9" y="129.35" width="34.35" height="24.55" fill="#f2c8b3" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(182.4 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(196.1 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-2-rack-3">
+          <rect x="230.15" y="129.35" width="34.35" height="24.55" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(240.8 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(254.5 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-2-rack-4">
+          <rect x="291.95" y="129.35" width="34.35" height="24.55" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(302.25 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(315.95 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-2-rack-5">
+          <rect x="480.75" y="129.35" width="34.35" height="24.55" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(491.1 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(504.8 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-2-rack-6">
+          <rect x="542.55" y="129.35" width="34.35" height="24.55" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(553.0 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(566.7 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-2-rack-7">
+          <rect x="609.1" y="129.35" width="34.35" height="24.55" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(618.2 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(631.9000000000001 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-2-rack-8">
+          <rect x="665.4" y="129.35" width="34.35" height="24.55" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(676.45 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(690.1500000000001 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-2-rack-9">
+          <rect x="728.55" y="129.35" width="34.35" height="24.55" fill="#f2c8b3" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(738.3 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(752.0 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-2-rack-10">
+          <rect x="806.85" y="129.35" width="34.35" height="24.55" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(817.1 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(830.8000000000001 141.6) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="cold-aisle-2">
+      <rect x="72.85" y="226.4" width="767.4" height="49.099999999999994" fill="#c3d4f2" />
+      <line x1="83" y1="250.29999999999998" x2="119" y2="250.29999999999998" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 118.45,242.85 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="196.2" y1="250.29999999999998" x2="232.2" y2="250.29999999999998" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 231.64999999999998,242.85 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="309.2" y1="250.29999999999998" x2="345.2" y2="250.29999999999998" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 344.65,242.85 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="422.4" y1="250.29999999999998" x2="458.4" y2="250.29999999999998" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 457.84999999999997,242.85 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="535.5" y1="250.29999999999998" x2="571.5" y2="250.29999999999998" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 570.95,242.85 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="648.6" y1="250.29999999999998" x2="684.6" y2="250.29999999999998" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 684.0500000000001,242.85 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="758.5" y1="250.29999999999998" x2="794.5" y2="250.29999999999998" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 793.95,242.85 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <rect x="46.95" y="225.4" width="27.5" height="51.199999999999996" fill="#000000" rx="1.2" />
+      <text transform="translate(68 250.45) rotate(-90)" font-family="DejaVu Sans" font-size="20.75" fill="#ffffff" text-anchor="middle">AHU</text>
+      <g id="row-3">
+        <rect x="73.4" y="200.45" width="766.5" height="25.950000000000017" fill="#bababa" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+        <g id="row-3-rack-1">
+          <rect x="74" y="200.95" width="34.35" height="25.000000000000018" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(82.8 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(96.5 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-3-rack-2">
+          <rect x="136.1" y="200.95" width="34.35" height="25.000000000000018" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(148.0 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(161.7 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-3-rack-3">
+          <rect x="197.9" y="200.95" width="34.35" height="25.000000000000018" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(206.3 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(220.0 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-3-rack-4">
+          <rect x="263.05" y="200.95" width="34.35" height="25.000000000000018" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(275.0 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(288.7 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-3-rack-5">
+          <rect x="321.85" y="200.95" width="34.35" height="25.000000000000018" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(333.3 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(347.0 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-3-rack-6">
+          <rect x="385.45" y="200.95" width="34.35" height="25.000000000000018" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(395.1 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(408.8 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-3-rack-7">
+          <rect x="574.2" y="200.95" width="34.35" height="25.000000000000018" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(583.8 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(597.5 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-3-rack-8">
+          <rect x="640.95" y="200.95" width="34.35" height="25.000000000000018" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(652.4 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(666.1 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-3-rack-9">
+          <rect x="700.15" y="200.95" width="34.35" height="25.000000000000018" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(710.8 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(724.5 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-3-rack-10">
+          <rect x="764.95" y="200.95" width="34.35" height="25.000000000000018" fill="#f2c8b3" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(776.0 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(789.7 213.425) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+      </g>
+      <g id="row-4">
+        <rect x="73.4" y="275.5" width="766.5" height="25.899999999999977" fill="#bababa" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+        <g id="row-4-rack-1">
+          <rect x="101.5" y="276.0" width="34.35" height="24.949999999999978" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(113.7 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(127.4 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-4-rack-2">
+          <rect x="169.9" y="276.0" width="34.35" height="24.949999999999978" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(182.4 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(196.1 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-4-rack-3">
+          <rect x="230.15" y="276.0" width="34.35" height="24.949999999999978" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(240.8 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(254.5 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-4-rack-4">
+          <rect x="291.95" y="276.0" width="34.35" height="24.949999999999978" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(302.25 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(315.95 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-4-rack-5">
+          <rect x="480.75" y="276.0" width="34.35" height="24.949999999999978" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(491.1 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(504.8 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-4-rack-6">
+          <rect x="542.55" y="276.0" width="34.35" height="24.949999999999978" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(553.0 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(566.7 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-4-rack-7">
+          <rect x="609.1" y="276.0" width="34.35" height="24.949999999999978" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(618.2 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(631.9000000000001 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-4-rack-8">
+          <rect x="665.4" y="276.0" width="34.35" height="24.949999999999978" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(676.45 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(690.1500000000001 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-4-rack-9">
+          <rect x="739.8" y="276.0" width="34.35" height="24.949999999999978" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(748.5 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(762.2 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-4-rack-10">
+          <rect x="806.85" y="276.0" width="34.35" height="24.949999999999978" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(817.1 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(830.8000000000001 288.45) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="cold-aisle-3">
+      <rect x="72.85" y="404.05" width="767.4" height="51.0" fill="#c3d4f2" />
+      <line x1="83" y1="428.90000000000003" x2="119" y2="428.90000000000003" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 118.45,421.45000000000005 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="196.2" y1="428.90000000000003" x2="232.2" y2="428.90000000000003" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 231.64999999999998,421.45000000000005 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="309.2" y1="428.90000000000003" x2="345.2" y2="428.90000000000003" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 344.65,421.45000000000005 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="422.4" y1="428.90000000000003" x2="458.4" y2="428.90000000000003" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 457.84999999999997,421.45000000000005 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="535.5" y1="428.90000000000003" x2="571.5" y2="428.90000000000003" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 570.95,421.45000000000005 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="648.6" y1="428.90000000000003" x2="684.6" y2="428.90000000000003" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 684.0500000000001,421.45000000000005 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="758.5" y1="428.90000000000003" x2="794.5" y2="428.90000000000003" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 793.95,421.45000000000005 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <rect x="46.95" y="403.05" width="27.5" height="53.1" fill="#000000" rx="1.2" />
+      <text transform="translate(68 429.05) rotate(-90)" font-family="DejaVu Sans" font-size="20.75" fill="#ffffff" text-anchor="middle">AHU</text>
+      <g id="row-5">
+        <rect x="73.4" y="378.15" width="766.5" height="25.900000000000034" fill="#bababa" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+        <g id="row-5-rack-1">
+          <rect x="102.95" y="378.65" width="34.35" height="24.950000000000035" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(113.7 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(127.4 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-5-rack-2">
+          <rect x="169.9" y="378.65" width="34.35" height="24.950000000000035" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(179.1 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(192.79999999999998 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-5-rack-3">
+          <rect x="230.15" y="378.65" width="34.35" height="24.950000000000035" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(240.8 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(254.5 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-5-rack-4">
+          <rect x="291.95" y="378.65" width="34.35" height="24.950000000000035" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(302.25 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(315.95 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-5-rack-5">
+          <rect x="480.75" y="378.65" width="34.35" height="24.950000000000035" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(491.1 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(504.8 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-5-rack-6">
+          <rect x="542.55" y="378.65" width="34.35" height="24.950000000000035" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(553.0 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(566.7 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-5-rack-7">
+          <rect x="609.1" y="378.65" width="34.35" height="24.950000000000035" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(618.2 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(631.9000000000001 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-5-rack-8">
+          <rect x="665.4" y="378.65" width="34.35" height="24.950000000000035" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(676.45 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(690.1500000000001 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-5-rack-9">
+          <rect x="728.55" y="378.65" width="34.35" height="24.950000000000035" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(741.7 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(755.4000000000001 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-5-rack-10">
+          <rect x="806.85" y="378.65" width="34.35" height="24.950000000000035" fill="#f2c8b3" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(817.1 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(830.8000000000001 391.1) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+      </g>
+      <g id="row-6">
+        <rect x="73.4" y="455.05" width="766.5" height="25.849999999999966" fill="#bababa" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+        <g id="row-6-rack-1">
+          <rect x="74" y="455.55" width="34.35" height="24.899999999999967" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(82.8 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(96.5 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-6-rack-2">
+          <rect x="136.1" y="455.55" width="34.35" height="24.899999999999967" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(148.0 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(161.7 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-6-rack-3">
+          <rect x="197.9" y="455.55" width="34.35" height="24.899999999999967" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(206.3 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(220.0 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-6-rack-4">
+          <rect x="263.05" y="455.55" width="34.35" height="24.899999999999967" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(275.0 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(288.7 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-6-rack-5">
+          <rect x="321.85" y="455.55" width="34.35" height="24.899999999999967" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(333.3 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(347.0 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-violet)" />
+          </g>
+        </g>
+        <g id="row-6-rack-6">
+          <rect x="385.45" y="455.55" width="34.35" height="24.899999999999967" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(395.1 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(408.8 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-6-rack-7">
+          <rect x="574.2" y="455.55" width="34.35" height="24.899999999999967" fill="#f2c8b3" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(583.8 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(597.5 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-6-rack-8">
+          <rect x="640.95" y="455.55" width="34.35" height="24.899999999999967" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(652.4 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(666.1 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-6-rack-9">
+          <rect x="700.15" y="455.55" width="34.35" height="24.899999999999967" fill="#f2c8b3" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(710.8 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(724.5 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-6-rack-10">
+          <rect x="764.95" y="455.55" width="34.35" height="24.899999999999967" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(776.0 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(789.7 467.975) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="cold-aisle-4">
+      <rect x="72.85" y="559.2" width="767.4" height="50.34999999999991" fill="#c3d4f2" />
+      <line x1="83" y1="583.725" x2="119" y2="583.725" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 118.45,576.275 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="196.2" y1="583.725" x2="232.2" y2="583.725" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 231.64999999999998,576.275 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="309.2" y1="583.725" x2="345.2" y2="583.725" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 344.65,576.275 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="422.4" y1="583.725" x2="458.4" y2="583.725" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 457.84999999999997,576.275 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="535.5" y1="583.725" x2="571.5" y2="583.725" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 570.95,576.275 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="648.6" y1="583.725" x2="684.6" y2="583.725" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 684.0500000000001,576.275 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <line x1="758.5" y1="583.725" x2="794.5" y2="583.725" stroke="#0000ff" stroke-width="3.05" stroke-dasharray="3.05 3.05" />
+      <path d="M 793.95,576.275 l 13.2,7.45 -13.2,7.45 Z" fill="#0000ff" stroke="#0000ff" stroke-width="2.35" stroke-linejoin="round" />
+      <rect x="46.95" y="558.2" width="27.5" height="52.44999999999991" fill="#000000" rx="1.2" />
+      <text transform="translate(68 583.875) rotate(-90)" font-family="DejaVu Sans" font-size="20.75" fill="#ffffff" text-anchor="middle">AHU</text>
+      <g id="row-7">
+        <rect x="73.4" y="533.35" width="766.5" height="25.850000000000023" fill="#bababa" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+        <g id="row-7-rack-1">
+          <rect x="101.5" y="533.85" width="34.35" height="24.900000000000023" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(113.7 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(127.4 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-7-rack-2">
+          <rect x="169.9" y="533.85" width="34.35" height="24.900000000000023" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(179.1 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(192.79999999999998 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-7-rack-3">
+          <rect x="230.15" y="533.85" width="34.35" height="24.900000000000023" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(240.8 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(254.5 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-7-rack-4">
+          <rect x="291.95" y="533.85" width="34.35" height="24.900000000000023" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(302.25 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(315.95 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-7-rack-5">
+          <rect x="480.75" y="533.85" width="34.35" height="24.900000000000023" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(491.1 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(504.8 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-7-rack-6">
+          <rect x="542.55" y="533.85" width="34.35" height="24.900000000000023" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(553.0 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(566.7 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-7-rack-7">
+          <rect x="609.1" y="533.85" width="34.35" height="24.900000000000023" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(618.2 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(631.9000000000001 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-7-rack-8">
+          <rect x="665.4" y="533.85" width="34.35" height="24.900000000000023" fill="#f2c8b3" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(676.45 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(690.1500000000001 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-7-rack-9">
+          <rect x="728.55" y="533.85" width="34.35" height="24.900000000000023" fill="#f2c8b3" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(741.7 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(755.4000000000001 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+        <g id="row-7-rack-10">
+          <rect x="806.85" y="533.85" width="34.35" height="24.900000000000023" fill="#f2c8b3" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(817.1 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+          <g transform="translate(830.8000000000001 546.2750000000001) scale(1 1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-exhaust)" />
+          </g>
+        </g>
+      </g>
+      <g id="row-8">
+        <rect x="73.4" y="609.55" width="766.5" height="25.950000000000045" fill="#bababa" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+        <g id="row-8-rack-1">
+          <rect x="74" y="610.05" width="34.35" height="25.000000000000046" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(82.8 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(96.5 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-8-rack-2">
+          <rect x="136.1" y="610.05" width="34.35" height="25.000000000000046" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(148.0 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(161.7 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-8-rack-3">
+          <rect x="197.9" y="610.05" width="34.35" height="25.000000000000046" fill="#80a3f9" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(206.3 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(220.0 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-8-rack-4">
+          <rect x="263.05" y="610.05" width="34.35" height="25.000000000000046" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(275.0 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(288.7 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-8-rack-5">
+          <rect x="321.85" y="610.05" width="34.35" height="25.000000000000046" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(333.3 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(347.0 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-violet)" />
+          </g>
+        </g>
+        <g id="row-8-rack-6">
+          <rect x="385.45" y="610.05" width="34.35" height="25.000000000000046" fill="#c3d4f2" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(395.1 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(408.8 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-8-rack-7">
+          <rect x="574.2" y="610.05" width="34.35" height="25.000000000000046" fill="#f2c8b3" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(583.8 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(597.5 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-8-rack-8">
+          <rect x="640.95" y="610.05" width="34.35" height="25.000000000000046" fill="#f2c8b3" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(652.4 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(666.1 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-8-rack-9">
+          <rect x="700.15" y="610.05" width="34.35" height="25.000000000000046" fill="#b30226" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(710.8 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(724.5 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+        <g id="row-8-rack-10">
+          <rect x="764.95" y="610.05" width="34.35" height="25.000000000000046" fill="#f2c8b3" stroke="#000000" stroke-width="2.25" stroke-linejoin="round" />
+          <g transform="translate(776.0 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+          <g transform="translate(789.7 622.525) scale(1 -1)">
+            <path d="M -0.86,7.9 H 0.86 V -2.5 H 3.05 L 0,-8.4 -3.05,-2.5 H -0.86 Z" fill="url(#fan-intake)" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="annotations">
+    <text transform="translate(456.65 110.9) rotate(0)" font-family="DejaVu Sans" font-size="20.5" fill="#000000" text-anchor="middle">Cold aisle</text>
+    <text transform="translate(456.4 186.9) rotate(0)" font-family="DejaVu Sans" font-size="20.75" fill="#000000" text-anchor="middle">Hot aisle</text>
+    <text transform="translate(35.1 341.2) rotate(-90)" font-family="DejaVu Sans" font-size="20.5" fill="#000000" text-anchor="middle">Rows</text>
+    <text transform="translate(455.7 686.1) rotate(0)" font-family="DejaVu Sans" font-size="20.85" fill="#000000" text-anchor="middle">Racks in row</text>
+    <g transform="translate(40.4 329.2) rotate(-43.2121573088683)">
+      <path d="M0 0 H58.19452589897235" stroke="black" stroke-width="1.7" />
+      <path d="M61.19452589897235 0 l-6.4 -3 v6 Z" />
+    </g>
+    <g transform="translate(39.2 352.5) rotate(41.023952704649304)">
+      <path d="M0 0 H60.226102204706564" stroke="black" stroke-width="1.7" />
+      <path d="M63.226102204706564 0 l-6.4 -3 v6 Z" />
+    </g>
+    <g transform="translate(402.8 666.6) rotate(-149.28586807762073)">
+      <path d="M0 0 H71.79124280288438" stroke="black" stroke-width="1.7" />
+      <path d="M74.79124280288438 0 l-6.4 -3 v6 Z" />
+    </g>
+    <g transform="translate(423.3 666.4) rotate(-118.072486935853)">
+      <path d="M0 0 H44.600000000000016" stroke="black" stroke-width="1.7" />
+      <path d="M47.600000000000016 0 l-6.4 -3 v6 Z" />
+    </g>
+    <g transform="translate(503.9 667.4) rotate(-25.2926100563204)">
+      <path d="M0 0 H93.66669540229454" stroke="black" stroke-width="1.7" />
+      <path d="M96.66669540229454 0 l-6.4 -3 v6 Z" />
+    </g>
+  </g>
+  <g id="temperature-scale">
+    <rect x="872.75" y="28.7" width="51.2" height="632.25" fill="url(#thermal-scale)" stroke="black" stroke-width="2.2" stroke-linejoin="round" />
+    <line x1="923.95" y1="28.7" x2="933.35" y2="28.7" stroke="black" stroke-width="2.15" />
+    <text transform="translate(944.4000000000001 36.55) rotate(0)" font-family="DejaVu Sans" font-size="22.25" fill="#000000" text-anchor="start">23</text>
+    <line x1="923.95" y1="155.15" x2="933.35" y2="155.15" stroke="black" stroke-width="2.15" />
+    <text transform="translate(944.4000000000001 163.0) rotate(0)" font-family="DejaVu Sans" font-size="22.25" fill="#000000" text-anchor="start">22</text>
+    <line x1="923.95" y1="281.6" x2="933.35" y2="281.6" stroke="black" stroke-width="2.15" />
+    <text transform="translate(944.4000000000001 289.45000000000005) rotate(0)" font-family="DejaVu Sans" font-size="22.25" fill="#000000" text-anchor="start">21</text>
+    <line x1="923.95" y1="408.05" x2="933.35" y2="408.05" stroke="black" stroke-width="2.15" />
+    <text transform="translate(944.4000000000001 415.90000000000003) rotate(0)" font-family="DejaVu Sans" font-size="22.25" fill="#000000" text-anchor="start">20</text>
+    <line x1="923.95" y1="534.5" x2="933.35" y2="534.5" stroke="black" stroke-width="2.15" />
+    <text transform="translate(944.4000000000001 542.35) rotate(0)" font-family="DejaVu Sans" font-size="22.25" fill="#000000" text-anchor="start">19</text>
+    <line x1="923.95" y1="660.95" x2="933.35" y2="660.95" stroke="black" stroke-width="2.15" />
+    <text transform="translate(944.4000000000001 668.8000000000001) rotate(0)" font-family="DejaVu Sans" font-size="22.25" fill="#000000" text-anchor="start">18</text>
+    <text transform="translate(999.4 0) rotate(90) scale(.98 1)" font-family="DejaVu Sans" font-size="27.8">
+      <tspan x="138.46938775510202" y="0">Median </tspan>
+      <tspan x="247.9591836734694" y="0">inlet </tspan>
+      <tspan x="318.8775510204082" y="0">temperature </tspan>
+      <tspan x="503.16326530612247" y="0">(°C)</tspan>
+    </text>
+  </g>
+</svg>

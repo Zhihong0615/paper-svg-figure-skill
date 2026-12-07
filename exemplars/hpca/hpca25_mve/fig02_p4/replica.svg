@@ -1,0 +1,255 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1065" height="613" viewBox="0 0 1065 613">
+  <title>MVE physical registers and their SRAM layout</title>
+  <rect width="1065" height="613" fill="#ffffff" />
+  <defs>
+    <clipPath id="source-crop">
+      <rect x="0" y="20" width="1065" height="593" />
+    </clipPath>
+  </defs>
+  <g id="figure" clip-path="url(#source-crop)" font-family="Liberation Sans">
+    <g id="logical-register-file">
+      <g id="logical-pr0">
+        <rect x="113.28" y="51.53" width="66.91" height="20.07" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+        <rect x="180.19" y="51.53" width="65.56" height="20.07" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+        <rect x="247.09" y="51.53" width="65.57000000000002" height="20.07" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+        <rect x="355.48" y="51.53" width="65.57" height="20.07" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+        <ellipse cx="327.38" cy="62.230000000000004" rx="2.68" ry="2.68" fill="#000000" stroke="#000000" stroke-width="1.338" />
+        <ellipse cx="340.76" cy="62.230000000000004" rx="2.68" ry="2.68" fill="#000000" stroke="#000000" stroke-width="1.338" />
+      </g>
+      <g id="logical-pr1">
+        <rect x="113.28" y="78.29" width="65.57" height="20.07" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+        <rect x="178.85" y="78.29" width="66.9" height="20.07" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+        <rect x="245.75" y="78.29" width="66.91000000000003" height="20.07" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+        <rect x="354.14" y="79.63000000000001" width="66.91000000000003" height="18.73" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+        <ellipse cx="327.38" cy="88.99000000000001" rx="2.68" ry="2.68" fill="#000000" stroke="#000000" stroke-width="1.338" />
+        <ellipse cx="339.43" cy="88.99000000000001" rx="2.68" ry="2.68" fill="#000000" stroke="#000000" stroke-width="1.338" />
+      </g>
+      <g id="logical-pr_last">
+        <rect x="113.28" y="143.86" width="65.57" height="20.07" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+        <rect x="178.85" y="143.86" width="66.9" height="20.07" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+        <rect x="245.75" y="143.86" width="66.91000000000003" height="20.07" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+        <rect x="354.14" y="143.86" width="66.91000000000003" height="20.07" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+        <ellipse cx="327.38" cy="154.56" rx="2.68" ry="2.68" fill="#000000" stroke="#000000" stroke-width="1.338" />
+        <ellipse cx="339.43" cy="154.56" rx="2.68" ry="2.68" fill="#000000" stroke="#000000" stroke-width="1.338" />
+      </g>
+      <ellipse cx="144.055" cy="113.755" rx="2.675" ry="3.345" fill="#000000" stroke="#000000" stroke-width="1.338" />
+      <ellipse cx="144.055" cy="126.465" rx="2.675" ry="2.675" fill="#000000" stroke="#000000" stroke-width="1.338" />
+      <text x="56.650 74.046" y="62.9" font-size="26.7625" fill="#000000" font-style="normal">PR</text>
+      <text x="92.780" y="68.25" font-size="17.396" fill="#000000" font-style="normal">0</text>
+      <text x="55.800 73.196" y="95.02" font-size="26.7625" fill="#000000" font-style="normal">PR</text>
+      <text x="91.930" y="100.36999999999999" font-size="17.396" fill="#000000" font-style="normal">1</text>
+      <text x="36.860 54.256" y="157.91" font-size="26.7625" fill="#000000" font-style="normal">PR</text>
+      <text x="72.990 85.033 90.386" y="163.26" font-size="17.396" fill="#000000" font-style="normal">N-1</text>
+      <path d="M171.49 42.76 a6.62 6.62 0 0 1 6.62 -6.62 h71.06 a6.62 6.62 0 0 1 6.62 6.62 v180.79 a6.62 6.62 0 0 1 -6.62 6.62 h-71.06 a6.62 6.62 0 0 1 -6.62 -6.62 Z" fill="none" stroke="#f0027e" stroke-width="3.011" stroke-dasharray="12.043 9.032" />
+      <text x="156.430 171.149 188.545 196.574 219.322 238.056 246.084 251.437 266.156 280.876 295.595 308.976 317.005 331.724 346.444 361.163" y="21.42" font-size="26.7625" fill="#000000" font-style="normal">#SIMD lanes:8192</text>
+      <text x="180.200 197.596 205.624 228.373" y="190.03" font-size="26.7625" fill="#000000" font-style="normal">SIMD</text>
+      <text x="189.560 194.912 209.632 224.351" y="222.14" font-size="26.7625" fill="#000000" font-style="normal">lane</text>
+      <text x="429.180" y="103.05" font-size="26.7625" fill="#000000" font-style="italic">N</text>
+      <text x="455.940 470.659 485.379 498.760 512.141 517.494 530.875 545.594" y="103.05" font-size="26.7625" fill="#000000" font-style="normal">physical</text>
+      <text x="429.180 438.547 453.266 467.986 473.338 486.719 494.748 509.468 518.834" y="135.16" font-size="26.7625" fill="#000000" font-style="normal">registers</text>
+      <g transform="translate(495.32 73.13) rotate(-90)">
+        <line x1="0" y1="0" x2="19.856" y2="0" stroke="#000000" stroke-width="2.01" />
+        <polygon points="26.28,0 18.25,-4.015 18.25,4.015" />
+      </g>
+      <g transform="translate(495.32 147.21) rotate(90)">
+        <line x1="0" y1="0" x2="12.596" y2="0" stroke="#000000" stroke-width="2.01" />
+        <polygon points="19.02,0 10.99,-4.015 10.99,4.015" />
+      </g>
+      <text x="82.340 91.707 106.426" y="285.03" font-size="26.7625" fill="#000000" font-style="normal">(a)</text>
+      <text x="129.500 144.219 158.939 173.658 179.011 192.392 207.111 212.464 221.831 235.212 240.564 255.284 274.017 283.384 298.104 306.132 312.823 318.176 332.895 342.262 355.643 370.363 383.744 398.463" y="264.96" font-size="26.7625" fill="#000000" font-style="normal">Logical view of in-cache</text>
+      <text x="154.930 169.649 184.369 197.750 211.131 216.484 229.865 244.584 249.937 259.304 268.671 283.390 298.109 303.462 316.843 324.872 339.591 348.958 355.649 363.678 369.030 374.383" y="297.08" font-size="26.7625" fill="#000000" font-style="normal">physical register file</text>
+    </g>
+    <g id="physical-sram-layout">
+      <polygon points="647.19,-26.08 694.0300000000001,-14.369999999999997 694.0300000000001,166.93999999999997 647.19,178.64999999999998" fill="#bf5b17" stroke="#000000" stroke-width="1.338" />
+      <text x="661.330 678.726 692.107 709.503 716.193 733.589 746.970 759.013 772.394 785.776 799.157" y="0.01" font-size="24.086" fill="#ffffff" font-style="normal" transform="rotate(90 661.33 0.01)">Row Decoder</text>
+      <text x="657.320" y="145.87" font-size="16.058" fill="#ffffff" font-style="normal" transform="rotate(90 657.32 145.87)">1</text>
+      <polygon points="676.63,3.36 724.8,15.4025 724.8,194.7075 676.63,206.75" fill="#bf5b17" stroke="#000000" stroke-width="1.338" />
+      <text x="691.710 709.106 722.487 739.883 746.573 763.969 777.350 789.393 802.774 816.156 829.537" y="28.11" font-size="24.086" fill="#ffffff" font-style="normal" transform="rotate(90 691.71 28.11)">Row Decoder</text>
+      <text x="687.700" y="173.97" font-size="16.058" fill="#ffffff" font-style="normal" transform="rotate(90 687.7 173.97)">0</text>
+      <text x="591.970 614.718 628.099 636.128 649.509 654.862 660.214 673.596 686.977 693.667 709.725 723.106 736.487 744.516 751.207 764.588 771.279 784.660" y="187.35" font-size="24.086" fill="#000000" font-style="normal" transform="rotate(-90 591.97 187.35)">Wordline Addr[1:0]</text>
+      <g transform="translate(602.36 77.62) rotate(0)">
+        <line x1="0" y1="0" x2="37.126000000000005" y2="0" stroke="#000000" stroke-width="3.011" />
+        <polygon points="44.35,0 35.32,-4.515 35.32,4.515" />
+      </g>
+      <g transform="translate(601.03 99.04) rotate(0)">
+        <line x1="0" y1="0" x2="71.136" y2="0" stroke="#000000" stroke-width="3.011" />
+        <polygon points="78.36,0 69.33,-4.515 69.33,4.515" />
+      </g>
+      <g id="sram-bit-matrix">
+        <rect x="743.54" y="8.71" width="216.77" height="186" fill="#fdc086" stroke="#000000" stroke-width="1.338" />
+        <line x1="756.92" y1="8.71" x2="756.92" y2="194.35" stroke="black" stroke-width="0.669" />
+        <line x1="770.3" y1="8.71" x2="770.3" y2="194.35" stroke="black" stroke-width="0.669" />
+        <line x1="786.36" y1="8.71" x2="786.36" y2="194.35" stroke="black" stroke-width="0.669" />
+        <line x1="802.41" y1="8.71" x2="802.41" y2="194.35" stroke="black" stroke-width="0.669" />
+        <line x1="817.13" y1="8.71" x2="817.13" y2="194.35" stroke="black" stroke-width="0.669" />
+        <line x1="831.85" y1="8.71" x2="831.85" y2="194.35" stroke="black" stroke-width="0.669" />
+        <line x1="898.76" y1="8.71" x2="898.76" y2="194.35" stroke="black" stroke-width="0.669" />
+        <line x1="914.82" y1="8.71" x2="914.82" y2="194.35" stroke="black" stroke-width="0.669" />
+        <line x1="928.2" y1="8.71" x2="928.2" y2="194.35" stroke="black" stroke-width="0.669" />
+        <line x1="944.26" y1="8.71" x2="944.26" y2="194.35" stroke="black" stroke-width="0.669" />
+        <line x1="744.88" y1="26.11" x2="960.51" y2="26.11" stroke="black" stroke-width="0.669" />
+        <line x1="744.88" y1="39.49" x2="960.51" y2="39.49" stroke="black" stroke-width="0.669" />
+        <line x1="743.54" y1="71.6" x2="959.17" y2="71.6" stroke="black" stroke-width="0.669" />
+        <line x1="743.54" y1="84.98" x2="959.17" y2="84.98" stroke="black" stroke-width="0.669" />
+        <line x1="743.54" y1="101.04" x2="959.17" y2="101.04" stroke="black" stroke-width="0.669" />
+        <line x1="743.54" y1="134.49" x2="959.17" y2="134.49" stroke="black" stroke-width="0.669" />
+        <line x1="743.54" y1="149.21" x2="959.17" y2="149.21" stroke="black" stroke-width="0.669" />
+        <line x1="743.54" y1="181.33" x2="959.17" y2="181.33" stroke="black" stroke-width="0.669" />
+        <g id="bits-pr0">
+          <ellipse cx="756.920625" cy="26.110625000000002" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="771.64" cy="26.110625000000002" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="787.0284375" cy="26.110625000000002" rx="7.3596875" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="802.416875" cy="26.110625000000002" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="817.13625" cy="25.4415625" rx="6.690625" ry="7.3596875" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="832.5246874999999" cy="26.110625000000002" rx="7.3596875" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="898.7618749999999" cy="26.110625000000002" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="913.4812499999999" cy="26.110625000000002" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="928.8696874999999" cy="26.110625000000002" rx="7.3596875" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="944.258125" cy="26.110625000000002" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="756.920625" cy="40.1596875" rx="6.690625" ry="7.3596875" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="771.64" cy="40.1596875" rx="6.690625" ry="7.3596875" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="787.0284375" cy="40.1596875" rx="7.3596875" ry="7.3596875" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="802.416875" cy="40.1596875" rx="6.690625" ry="7.3596875" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="817.13625" cy="39.490624999999994" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="832.5246874999999" cy="40.1596875" rx="7.3596875" ry="7.3596875" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="898.7618749999999" cy="40.82874999999999" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="913.4812499999999" cy="40.82874999999999" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="928.8696874999999" cy="40.1596875" rx="7.3596875" ry="7.3596875" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="944.258125" cy="40.82874999999999" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="756.920625" cy="71.600625" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="771.64" cy="71.600625" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="786.359375" cy="71.600625" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="801.7478125" cy="71.600625" rx="7.3596875" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="817.13625" cy="70.9315625" rx="6.690625" ry="7.3596875" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="831.8556249999999" cy="71.600625" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="897.4237499999999" cy="71.600625" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="913.4812499999999" cy="71.600625" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="928.200625" cy="71.600625" rx="6.690625" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="943.5890625" cy="71.600625" rx="7.3596875" ry="6.690625" fill="#7ec97e" stroke="#000000" stroke-width="1.338" />
+        </g>
+        <g id="bits-pr1">
+          <ellipse cx="756.920625" cy="86.32062499999999" rx="6.690625" ry="6.690625" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="771.64" cy="86.32062499999999" rx="6.690625" ry="6.690625" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="787.0284375" cy="86.32062499999999" rx="7.3596875" ry="6.690625" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="802.416875" cy="86.32062499999999" rx="6.690625" ry="6.690625" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="817.8053125" cy="85.65156249999998" rx="7.3596875" ry="7.3596875" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="833.19375" cy="86.32062499999999" rx="6.690625" ry="6.690625" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="898.7618749999999" cy="86.32062499999999" rx="6.690625" ry="6.690625" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="913.4812499999999" cy="86.32062499999999" rx="6.690625" ry="6.690625" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="929.5387499999999" cy="86.32062499999999" rx="6.690625" ry="6.690625" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="944.258125" cy="86.32062499999999" rx="6.690625" ry="6.690625" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="756.920625" cy="100.3696875" rx="6.690625" ry="7.3596875" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="771.64" cy="100.3696875" rx="6.690625" ry="7.3596875" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="787.6975" cy="100.3696875" rx="6.690625" ry="7.3596875" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="802.416875" cy="100.3696875" rx="6.690625" ry="7.3596875" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="817.8053125" cy="99.700625" rx="7.3596875" ry="6.690625" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="833.19375" cy="100.3696875" rx="6.690625" ry="7.3596875" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="898.7618749999999" cy="101.03875000000001" rx="6.690625" ry="6.690625" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="913.4812499999999" cy="101.03875000000001" rx="6.690625" ry="6.690625" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="929.5387499999999" cy="100.3696875" rx="6.690625" ry="7.3596875" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="944.258125" cy="101.03875000000001" rx="6.690625" ry="6.690625" fill="#beaed4" stroke="#000000" stroke-width="1.338" />
+        </g>
+        <g id="bits-pr_last">
+          <ellipse cx="756.920625" cy="135.1596875" rx="6.690625" ry="7.3596875" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="771.64" cy="135.1596875" rx="6.690625" ry="7.3596875" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="787.0284375" cy="135.1596875" rx="7.3596875" ry="7.3596875" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="802.416875" cy="135.1596875" rx="6.690625" ry="7.3596875" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="817.8053125" cy="134.490625" rx="7.3596875" ry="6.690625" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="833.19375" cy="135.1596875" rx="6.690625" ry="7.3596875" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="898.7618749999999" cy="135.82875" rx="6.690625" ry="6.690625" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="913.4812499999999" cy="135.82875" rx="6.690625" ry="6.690625" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="929.5387499999999" cy="135.1596875" rx="6.690625" ry="7.3596875" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="944.258125" cy="135.82875" rx="6.690625" ry="6.690625" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="756.920625" cy="149.21062500000002" rx="6.690625" ry="6.690625" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="771.64" cy="149.21062500000002" rx="6.690625" ry="6.690625" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="787.0284375" cy="149.21062500000002" rx="7.3596875" ry="6.690625" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="802.416875" cy="149.21062500000002" rx="6.690625" ry="6.690625" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="817.8053125" cy="149.21062500000002" rx="7.3596875" ry="6.690625" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="833.19375" cy="149.21062500000002" rx="6.690625" ry="6.690625" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="898.7618749999999" cy="149.87968750000002" rx="6.690625" ry="7.3596875" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="913.4812499999999" cy="149.87968750000002" rx="6.690625" ry="7.3596875" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="929.5387499999999" cy="149.21062500000002" rx="6.690625" ry="6.690625" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="944.258125" cy="149.87968750000002" rx="6.690625" ry="7.3596875" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="756.920625" cy="180.65968750000002" rx="6.690625" ry="7.3596875" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="771.64" cy="180.65968750000002" rx="6.690625" ry="7.3596875" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="786.359375" cy="180.65968750000002" rx="6.690625" ry="7.3596875" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="802.416875" cy="180.65968750000002" rx="6.690625" ry="7.3596875" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="817.13625" cy="179.99062500000002" rx="6.690625" ry="6.690625" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="832.5246874999999" cy="180.65968750000002" rx="7.3596875" ry="7.3596875" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="898.0928124999999" cy="181.32875" rx="7.3596875" ry="6.690625" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="913.4812499999999" cy="181.32875" rx="6.690625" ry="6.690625" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="928.200625" cy="180.65968750000002" rx="6.690625" ry="7.3596875" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+          <ellipse cx="944.258125" cy="181.32875" rx="6.690625" ry="6.690625" fill="#376bb0" stroke="#000000" stroke-width="1.338" />
+        </g>
+        <ellipse cx="853.13" cy="110.15" rx="3.24" ry="3.24" fill="#000000" stroke="#000000" stroke-width="1.338" />
+        <ellipse cx="863.83" cy="117.45" rx="3.24" ry="3.24" fill="#000000" stroke="#000000" stroke-width="1.338" />
+        <ellipse cx="873.81" cy="125.83" rx="3.24" ry="3.24" fill="#000000" stroke="#000000" stroke-width="1.338" />
+      </g>
+      <path transform="translate(963.66 17.41)" d="M0 0 C4.80 0 8.70 2.59 8.70 5.80 V22.97 C8.70 26.17 12.59 28.77 17.39 28.77 C12.59 28.77 8.70 31.36 8.70 34.57 V51.74 C8.70 54.94 4.80 57.54 0 57.54" stroke="black" stroke-width="2.007" fill="none" />
+      <text x="983.200 1000.596" y="54.88" font-size="26.7625" fill="#000000" font-style="normal">PR</text>
+      <text x="1019.330" y="60.23" font-size="17.396" fill="#000000" font-style="normal">0</text>
+      <path transform="translate(963.66 127.13)" d="M0 0 C4.80 0 8.70 2.59 8.70 5.80 V22.97 C8.70 26.17 12.59 28.77 17.39 28.77 C12.59 28.77 8.70 31.36 8.70 34.57 V51.74 C8.70 54.94 4.80 57.54 0 57.54" stroke="black" stroke-width="2.007" fill="none" />
+      <text x="984.740 1002.136" y="164.6" font-size="26.7625" fill="#000000" font-style="normal">PR</text>
+      <text x="1020.870 1032.913 1038.266" y="169.95" font-size="17.396" fill="#000000" font-style="normal">N-1</text>
+      <rect x="743.54" y="210.77" width="216.77" height="52.18" fill="#666666" stroke="#000000" stroke-width="1.338" />
+      <text x="789.700 807.096 821.815 831.182 836.534 851.254 865.973 880.693 890.059 904.779" y="244.89" font-size="26.7625" fill="#ffffff" font-style="normal">Peripheral</text>
+      <text x="601.500 610.867 625.586" y="306.44" font-size="26.7625" fill="#000000" font-style="normal">(b)</text>
+      <text x="668.460 685.856 700.575 713.956 727.338 732.690 746.071 760.791 766.143 775.510 780.863 795.582 808.963 823.683 838.402 846.431 854.459 869.179 877.207 883.898 901.294 920.027 933.409 942.776 957.495 972.214" y="291.72" font-size="26.7625" fill="#000000" font-style="normal">Physical layout of PRs and</text>
+      <text x="644.380 661.776 669.804 692.552 711.286 719.315 724.667 739.387 754.106 768.826 782.207 790.236 795.588 810.307 818.336 833.056 847.775 862.494 870.523 887.919 906.652 924.048 946.796 954.825 969.544 978.911 988.278 1002.997" y="323.84" font-size="26.7625" fill="#000000" font-style="normal">SIMD lanes in one SRAM array</text>
+    </g>
+    <g id="multi-array-architecture">
+      <g id="array-0">
+        <polygon points="157.44,372.68 185.54,379.705 185.54,486.08500000000004 157.44,493.11" fill="#bf5b17" stroke="#000000" stroke-width="1.338" />
+        <polygon points="165.47,387.4 193.57,394.42499999999995 193.57,500.805 165.47,507.83" fill="#bf5b17" stroke="#000000" stroke-width="1.338" />
+        <rect x="212.3" y="392.75" width="125.79" height="108.39" fill="#fdc086" stroke="#000000" stroke-width="1.338" />
+        <rect x="212.3" y="510.51" width="125.79" height="29.44" fill="#666666" stroke="#000000" stroke-width="1.338" />
+        <text x="232.440 249.836 268.569 285.965" y="421.52" font-size="26.7625" fill="#000000" font-style="normal">SRAM</text>
+        <text x="237.790 255.186 264.553 273.919 288.639" y="453.64" font-size="26.7625" fill="#000000" font-style="normal">Array</text>
+        <text x="302.020" y="458.99" font-size="17.396" fill="#000000" font-style="normal">0</text>
+      </g>
+      <g id="array-1">
+        <polygon points="358.16,372.68 386.26000000000005,379.705 386.26000000000005,486.08500000000004 358.16,493.11" fill="#bf5b17" stroke="#000000" stroke-width="1.338" />
+        <polygon points="366.19,387.4 395.62,394.7575 395.62,500.47249999999997 366.19,507.83" fill="#bf5b17" stroke="#000000" stroke-width="1.338" />
+        <rect x="413.02" y="392.75" width="127.12" height="108.39" fill="#fdc086" stroke="#000000" stroke-width="1.338" />
+        <rect x="413.02" y="510.51" width="127.12" height="29.44" fill="#666666" stroke="#000000" stroke-width="1.338" />
+        <text x="433.970 451.366 470.099 487.495" y="422.86" font-size="26.7625" fill="#000000" font-style="normal">SRAM</text>
+        <text x="439.320 456.716 466.082 475.449 490.169" y="454.98" font-size="26.7625" fill="#000000" font-style="normal">Array</text>
+        <text x="503.550" y="460.33000000000004" font-size="17.396" fill="#000000" font-style="normal">1</text>
+      </g>
+      <g id="array-SA-1">
+        <polygon points="615.08,372.68 643.1800000000001,379.705 643.1800000000001,486.08500000000004 615.08,493.11" fill="#bf5b17" stroke="#000000" stroke-width="1.338" />
+        <polygon points="624.44,387.4 652.5400000000001,394.42499999999995 652.5400000000001,500.805 624.44,507.83" fill="#bf5b17" stroke="#000000" stroke-width="1.338" />
+        <rect x="671.28" y="392.75" width="125.78" height="108.39" fill="#fdc086" stroke="#000000" stroke-width="1.338" />
+        <rect x="671.28" y="510.51" width="125.78" height="29.44" fill="#666666" stroke="#000000" stroke-width="1.338" />
+        <text x="690.290 707.686 726.419 743.815" y="421.52" font-size="26.7625" fill="#000000" font-style="normal">SRAM</text>
+        <text x="680.920 698.316 707.683 717.049 731.769" y="453.64" font-size="26.7625" fill="#000000" font-style="normal">Array</text>
+        <text x="745.150 757.193 769.236 774.589" y="458.99" font-size="17.396" fill="#000000" font-style="normal">SA-1</text>
+      </g>
+      <ellipse cx="562.23" cy="451.63" rx="3.345" ry="2.675" fill="#000000" stroke="#000000" stroke-width="1.338" />
+      <ellipse cx="574.94" cy="450.3" rx="2.675" ry="2.675" fill="#000000" stroke="#000000" stroke-width="1.338" />
+      <ellipse cx="588.32" cy="450.3" rx="2.675" ry="2.675" fill="#000000" stroke="#000000" stroke-width="1.338" />
+      <text x="213.410 230.806 245.525 254.892 260.244 274.964 289.683 304.403 313.769 328.489" y="532.59" font-size="26.7625" fill="#ffffff" font-style="normal">Peripheral</text>
+      <text x="135.230 152.626 166.007" y="529.91" font-size="24.086" fill="#000000" font-style="normal">Row</text>
+      <text x="111.150 128.546 141.927 153.970 167.351 180.732 194.114 202.142" y="558.01" font-size="24.086" fill="#000000" font-style="normal">Decoders</text>
+      <text x="19.920 42.668 56.049 64.078 77.459 82.812 88.164 101.546" y="432.23" font-size="24.086" fill="#000000" font-style="normal">Wordline</text>
+      <text x="22.600 38.657 52.039 65.420 73.449 80.139 93.521 100.211 113.592" y="460.33" font-size="24.086" fill="#000000" font-style="normal">Addr[1:0]</text>
+      <g transform="translate(127.33 432.23) rotate(0)">
+        <line x1="0" y1="0" x2="22.496" y2="0" stroke="#000000" stroke-width="3.011" />
+        <polygon points="29.72,0 20.689999999999998,-4.515 20.689999999999998,4.515" />
+      </g>
+      <g transform="translate(127.33 446.95) rotate(0)">
+        <line x1="0" y1="0" x2="31.246" y2="0" stroke="#000000" stroke-width="3.011" />
+        <polygon points="38.47,0 29.439999999999998,-4.515 29.439999999999998,4.515" />
+      </g>
+      <path d="M211.63 471.93 a4.91 4.91 0 0 1 4.91 -4.91 h641.8499999999999 a4.91 4.91 0 0 1 4.91 4.91 v19.62 a4.91 4.91 0 0 1 -4.91 4.91 h-641.8499999999999 a4.91 4.91 0 0 1 -4.91 -4.91 Z" fill="none" stroke="#000000" stroke-width="3.011" stroke-dasharray="9.032 3.011" />
+      <text x="807.760 823.817" y="491.1" font-size="24.086" fill="#000000" font-style="normal">PR</text>
+      <text x="841.210" y="495.12" font-size="16.058" fill="#000000" font-style="normal">a</text>
+      <text x="795.970 813.366 828.085 841.466 854.848 860.200 873.581 888.301 893.653 903.020 912.387 927.106 941.826 947.178 960.559 968.588 983.308" y="386.73" font-size="26.7625" fill="#000000" font-style="normal">Physical register</text>
+      <text x="840.130 853.511 868.231 882.950 897.669 911.051 919.079 933.799 939.151" y="418.85" font-size="26.7625" fill="#000000" font-style="normal">spans all</text>
+      <text x="817.380 834.776 853.509 870.905 893.653 901.682 916.401 925.768 935.135 949.854 963.236" y="450.96" font-size="26.7625" fill="#000000" font-style="normal">SRAM arrays</text>
+      <text x="221.430 230.797 244.178" y="590.13" font-size="26.7625" fill="#000000" font-style="normal">(c)</text>
+      <text x="261.950 278.007 292.727 307.446 330.194 344.914 359.633 367.662 382.381 397.101 405.129 411.820 425.201 430.554 445.273 464.007 473.374 488.093 496.122 502.813 508.165 522.884 532.251 545.633 560.352 573.733 588.453 603.172 611.201 625.920 635.287 648.668 663.388 668.740 676.769 691.488 704.869 712.898 727.618 736.984" y="590.13" font-size="26.7625" fill="#000000" font-style="normal">Zoomed out view of in-cache architecture</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+# Paper Context — Figure 3
+- **Paper**: DiTile-DGNN: An Efficient Accelerator for Distributed Dynamic Graph Neural Network Inference
+- **Venue**: isca 2025
+- **PDF**: `pdf/isca/isca25_ditile_dgnn.pdf`
+
+## Caption
+> Figure 3: An example of redundancy-free and dynamic paral- lelization strategy. 𝐺𝛼,𝛽means 𝛽-th part of the 𝛼-th snapshot, 𝑋[𝑚:𝑛] [𝑉] means the input feature of vertex 𝑉in the 𝑚-th to 𝑛-th snapshots, 𝑍𝛼[𝑉] means the output feature of vertex 𝑉in the 𝛼-th snapshot, 𝐻𝛼[𝑉] means the hidden feature of vertex 𝑉in the 𝛼-th snapshot.
+
+## Citing Paragraphs in Paper
+- **[p.5]** Spatial and temporary parallelism are required for deep learning ap- plications to enhance parallelism and data reuse. Unlike deep learn- ing models that rely on loop ordering, assigning graph partitions and snapshots is vital to ensure spatial and temporary parallelism for DGNN workloads. Specifically, the parallelism of DGNN is deter- mined by (1) data dependency between snapshots (called temporal parallelism), (2) graph data parallelism (called spatial parallelism), and (3) redundant computations between snapshots (called reuse). Nevertheless, given the use of distributed buffers, communication is avoidable to eliminate data duplication. Consequently, we aim to design an analytical model to optimize the placement of snapshots and graph partitions, reducing the overall communication between processing tiles. Specifically, inter-tile temporal communication refers to the communication caused by temporal dependencies between consecutive snapshots in the RNN kernels across tiles. The inter-tile spatial communication describes inter-tile spatial de- pendencies within the graph structure for the GNN kernel in the same snapshot. Reuse communication is the communication be- tween consecutive snapshots across tiles to reuse intermediate data between snapshots due to graph similarity. For example, Figure 3 shows the three types of communication patterns in DGNNs, where the number of snapshots assigned to each tile is referred to as the snapshot parallel factor, 𝑃𝑠, and the number of vertices assigned to each tile is the vertex parallel factor, 𝑃𝑣.

@@ -1,0 +1,747 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg font-family="Liberation Sans" xmlns="http://www.w3.org/2000/svg" width="993" height="702" viewBox="0 0 993 702">
+  <title>Effects of matrix tiling on two sparse tensor unfoldings</title>
+  <defs>
+    <marker id="green-tip" markerWidth="9" markerHeight="9" refX="8.5" refY="4.25" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <polygon points="0.000,0.000 8.500,4.250 0.000,8.500" fill="#00b050" />
+    </marker>
+    <marker id="red-tip" markerWidth="9" markerHeight="9" refX="8.5" refY="4.25" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <polygon points="0.000,0.000 8.500,4.250 0.000,8.500" fill="#bf0000" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="993" height="702" fill="#ffffff" />
+  <g id="panel-a">
+    <g id="tensor-contraction">
+      <rect x="178.68" y="32.01" width="212.42" height="38.33" fill="#f4f4f4" stroke="#f2f2f2" stroke-width="2.13" />
+      <text x="218.63" y="57.79" font-size="17.055" fill="#000000" font-weight="bold">C</text>
+      <text x="230.89" y="60.52" font-size="11.37" fill="#000000" font-weight="bold">I,J,L</text>
+      <text x="253.8" y="57.79" font-size="17.055" fill="#000000" font-weight="bold">=A</text>
+      <text x="276.01" y="60.52" font-size="11.37" fill="#000000" font-weight="bold">I,J,K</text>
+      <text x="300.17" y="57.79" font-size="17.055" fill="#000000">×</text>
+      <text x="312.43" y="57.79" font-size="17.055" fill="#000000" font-weight="bold">B</text>
+      <text x="324.69" y="60.52" font-size="11.37" fill="#000000" font-weight="bold">K,L</text>
+      <g id="tensor-A">
+        <rect x="67.3" y="98.25" width="23.95" height="23.75" fill="#f2e0eb" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="91.25" y="98.25" width="23.88" height="23.75" fill="#ffffff" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="115.13" y="98.25" width="24.17" height="23.75" fill="#ffffff" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="67.3" y="122" width="23.95" height="23.95" fill="#ffffff" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="91.25" y="122" width="23.88" height="23.95" fill="#ffffff" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="115.13" y="122" width="24.17" height="23.95" fill="#f2e0eb" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="67.3" y="145.95" width="23.95" height="24.17" fill="#f2e0eb" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="91.25" y="145.95" width="23.88" height="24.17" fill="#f2e0eb" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="115.13" y="145.95" width="24.17" height="24.17" fill="#ffffff" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="67.300,98.250 91.250,98.250 99.280,90.220 75.330,90.220" fill="#f4e6f0" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="91.250,98.250 115.130,98.250 123.160,90.220 99.280,90.220" fill="#ffffff" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="115.130,98.250 139.300,98.250 147.330,90.220 123.160,90.220" fill="#ffffff" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="75.330,90.220 99.280,90.220 107.310,82.190 83.360,82.190" fill="#ffffff" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="99.280,90.220 123.160,90.220 131.190,82.190 107.310,82.190" fill="#ffebdf" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="123.160,90.220 147.330,90.220 155.360,82.190 131.190,82.190" fill="#ffffff" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="83.360,82.190 107.310,82.190 115.340,74.160 91.390,74.160" fill="#ffffff" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="107.310,82.190 131.190,82.190 139.220,74.160 115.340,74.160" fill="#ffffff" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="131.190,82.190 155.360,82.190 163.390,74.160 139.220,74.160" fill="#f0d0ca" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="139.300,98.250 147.330,90.220 147.330,113.970 139.300,122.000" fill="#cccccc" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="147.330,90.220 155.360,82.190 155.360,105.940 147.330,113.970" fill="#cccccc" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="155.360,82.190 163.390,74.160 163.390,97.910 155.360,105.940" fill="#be9e98" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="139.300,122.000 147.330,113.970 147.330,137.920 139.300,145.950" fill="#c3b4be" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="147.330,113.970 155.360,105.940 155.360,129.890 147.330,137.920" fill="#ccb8ac" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="155.360,105.940 163.390,97.910 163.390,121.860 155.360,129.890" fill="#cccccc" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="139.300,145.950 147.330,137.920 147.330,162.090 139.300,170.120" fill="#cccccc" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="147.330,137.920 155.360,129.890 155.360,154.060 147.330,162.090" fill="#ccb8ac" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="155.360,129.890 163.390,121.860 163.390,146.030 155.360,154.060" fill="#cccccc" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+      </g>
+      <g id="tensor-B">
+        <rect x="217.85" y="98.54" width="23.4" height="23.97" fill="#ffa3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="241.25" y="98.54" width="23.56" height="23.97" fill="#ffa3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="264.81" y="98.54" width="24.18" height="23.97" fill="#ffa3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="217.85" y="122.51" width="23.4" height="23.11" fill="#ffa3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="241.25" y="122.51" width="23.56" height="23.11" fill="#ffa3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="264.81" y="122.51" width="24.18" height="23.11" fill="#ffa3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="217.85" y="145.62" width="23.4" height="24.17" fill="#ffa3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="241.25" y="145.62" width="23.56" height="24.17" fill="#ffa3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="264.81" y="145.62" width="24.18" height="24.17" fill="#ffa3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="217.850,98.540 241.250,98.540 249.280,90.510 225.880,90.510" fill="#ffb4b7" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="241.250,98.540 264.810,98.540 272.840,90.510 249.280,90.510" fill="#ffb4b7" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="264.810,98.540 288.990,98.540 297.020,90.510 272.840,90.510" fill="#ffb4b7" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="288.990,98.540 297.020,90.510 297.020,114.480 288.990,122.510" fill="#cc8385" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="288.990,122.510 297.020,114.480 297.020,137.590 288.990,145.620" fill="#cc8385" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="288.990,145.620 297.020,137.590 297.020,161.760 288.990,169.790" fill="#cc8385" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+      </g>
+      <g id="tensor-C">
+        <rect x="399.68" y="98.25" width="23.95" height="23.75" fill="#fff2cc" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="423.63" y="98.25" width="23.88" height="23.75" fill="#fff2cc" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="447.51" y="98.25" width="24.17" height="23.75" fill="#fff2cc" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="399.68" y="122" width="23.95" height="23.95" fill="#fff2cc" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="423.63" y="122" width="23.88" height="23.95" fill="#fff2cc" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="447.51" y="122" width="24.17" height="23.95" fill="#fff2cc" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="399.68" y="145.95" width="23.95" height="24.17" fill="#fff2cc" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="423.63" y="145.95" width="23.88" height="24.17" fill="#fff2cc" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <rect x="447.51" y="145.95" width="24.17" height="24.17" fill="#fff2cc" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="399.680,98.250 423.630,98.250 431.660,90.220 407.710,90.220" fill="#fff4d7" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="423.630,98.250 447.510,98.250 455.540,90.220 431.660,90.220" fill="#fff4d7" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="447.510,98.250 471.680,98.250 479.710,90.220 455.540,90.220" fill="#fff4d7" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="407.710,90.220 431.660,90.220 439.690,82.190 415.740,82.190" fill="#fff4d7" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="431.660,90.220 455.540,90.220 463.570,82.190 439.690,82.190" fill="#fff4d7" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="455.540,90.220 479.710,90.220 487.740,82.190 463.570,82.190" fill="#fff4d7" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="415.740,82.190 439.690,82.190 447.720,74.160 423.770,74.160" fill="#fff4d7" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="439.690,82.190 463.570,82.190 471.600,74.160 447.720,74.160" fill="#fff4d7" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="463.570,82.190 487.740,82.190 495.770,74.160 471.600,74.160" fill="#fff4d7" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="471.680,98.250 479.710,90.220 479.710,113.970 471.680,122.000" fill="#ccc3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="479.710,90.220 487.740,82.190 487.740,105.940 479.710,113.970" fill="#ccc3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="487.740,82.190 495.770,74.160 495.770,97.910 487.740,105.940" fill="#ccc3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="471.680,122.000 479.710,113.970 479.710,137.920 471.680,145.950" fill="#ccc3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="479.710,113.970 487.740,105.940 487.740,129.890 479.710,137.920" fill="#ccc3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="487.740,105.940 495.770,97.910 495.770,121.860 487.740,129.890" fill="#ccc3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="471.680,145.950 479.710,137.920 479.710,162.090 471.680,170.120" fill="#ccc3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="479.710,137.920 487.740,129.890 487.740,154.060 479.710,162.090" fill="#ccc3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+        <polygon points="487.740,129.890 495.770,121.860 495.770,146.030 487.740,154.060" fill="#ccc3a5" stroke="#032433" stroke-width="2.13" stroke-linejoin="round" />
+      </g>
+      <g transform="translate(195.65 127.23)">
+        <polygon points="0.000,-3.940 4.000,-8.180 7.920,-4.480 3.700,0.000 7.920,4.480 4.000,8.180 0.000,3.940 -4.000,8.180 -7.920,4.480 -3.700,0.000 -7.920,-4.480 -4.000,-8.180" fill="#000000" stroke="#000000" stroke-width="2.13" />
+      </g>
+      <rect x="336.54" y="124.47" width="23.16" height="8.85" fill="#000000" />
+      <rect x="336.54" y="134.57" width="23.16" height="8.85" fill="#000000" />
+      <g transform="translate(66.5 95.8) rotate(90)">
+        <path d="M0 0 Q0 9.06 1.51 9.06 H36.190000000000005 Q37.7 9.06 37.7 18.12 Q37.7 9.06 39.21 9.06 H73.89 Q75.4 9.06 75.4 0" fill="none" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g transform="translate(68.35 173) rotate(0)">
+        <path d="M0 0 Q0 4.15 0.6916666666666668 4.15 H31.833333333333332 Q32.525 4.15 32.525 8.3 Q32.525 4.15 33.21666666666667 4.15 H64.35833333333333 Q65.05 4.15 65.05 0" fill="none" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g transform="translate(140.34 171.56) rotate(-44.58)">
+        <path d="M0 0 Q0 6.25 1.0416666666666667 6.25 H17.423333333333332 Q18.465 6.25 18.465 12.5 Q18.465 6.25 19.506666666666668 6.25 H35.888333333333335 Q36.93 6.25 36.93 0" fill="none" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g transform="translate(297.8 90.34) rotate(90)">
+        <path d="M0 0 Q0 -9.06 1.51 -9.06 H36.2 Q37.71 -9.06 37.71 -18.12 Q37.71 -9.06 39.22 -9.06 H73.91 Q75.42 -9.06 75.42 0" fill="none" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g transform="translate(219.12 173.98) rotate(0)">
+        <path d="M0 0 Q0 4.15 0.6916666666666668 4.15 H31.838333333333335 Q32.53 4.15 32.53 8.3 Q32.53 4.15 33.22166666666667 4.15 H64.36833333333334 Q65.06 4.15 65.06 0" fill="none" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g transform="translate(397.43 95.08) rotate(90)">
+        <path d="M0 0 Q0 9.06 1.51 9.06 H36.2 Q37.71 9.06 37.71 18.12 Q37.71 9.06 39.22 9.06 H73.91 Q75.42 9.06 75.42 0" fill="none" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g transform="translate(400.67 172.69) rotate(0)">
+        <path d="M0 0 Q0 4.15 0.6916666666666668 4.15 H31.833333333333332 Q32.525 4.15 32.525 8.3 Q32.525 4.15 33.21666666666667 4.15 H64.35833333333333 Q65.05 4.15 65.05 0" fill="none" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g transform="translate(472.71 171.56) rotate(-44.58)">
+        <path d="M0 0 Q0 6.25 1.0416666666666667 6.25 H17.423333333333332 Q18.465 6.25 18.465 12.5 Q18.465 6.25 19.506666666666668 6.25 H35.888333333333335 Q36.93 6.25 36.93 0" fill="none" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <text x="32.72" y="136.58" font-size="17.055" fill="#000000" font-style="italic">I</text>
+      <text x="94.55" y="200.02" font-size="17.055" fill="#000000" font-style="italic">K</text>
+      <text x="168.48" y="172.05" font-size="17.055" fill="#000000" font-style="italic">J</text>
+      <text x="318.84" y="134.53" font-size="17.055" fill="#000000" font-style="italic">K</text>
+      <text x="247.81" y="204.12" font-size="17.055" fill="#000000" font-style="italic">L</text>
+      <text x="365.09" y="136.58" font-size="17.055" fill="#000000" font-style="italic">I</text>
+      <text x="429.69" y="197.98" font-size="17.055" fill="#000000" font-style="italic">L</text>
+      <text x="499.48" y="173.42" font-size="17.055" fill="#000000" font-style="italic">J</text>
+      <text x="75" y="239.59" font-size="17.055" fill="#000000">Tensor A</text>
+      <text x="216.93" y="240.27" font-size="17.055" fill="#000000">Tensor B</text>
+      <text x="401.76" y="236.52" font-size="17.055" fill="#000000">Tensor C</text>
+    </g>
+    <g id="unfolding-1">
+      <g id="fibers-by-column-0">
+        <rect x="154.15" y="307.59" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="174.616" y="307.59" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="194.926" y="307.59" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="215.236" y="307.59" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="235.702" y="307.59" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="256.012" y="307.59" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="276.478" y="307.59" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="296.944" y="307.59" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="317.254" y="307.59" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="154.15" y="328.056" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="174.616" y="328.056" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="194.926" y="328.056" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="215.236" y="328.056" width="20.466" height="20.466" fill="#ffebdf" stroke="#000000" stroke-width="1.42" />
+        <rect x="235.702" y="328.056" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="256.012" y="328.056" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="276.478" y="328.056" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="296.944" y="328.056" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="317.254" y="328.056" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="154.15" y="348.522" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="174.616" y="348.522" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="194.926" y="348.522" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="215.236" y="348.522" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="235.702" y="348.522" width="20.466" height="20.466" fill="#ffebdf" stroke="#000000" stroke-width="1.42" />
+        <rect x="256.012" y="348.522" width="20.466" height="20.466" fill="#ffebdf" stroke="#000000" stroke-width="1.42" />
+        <rect x="276.478" y="348.522" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="296.944" y="348.522" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="317.254" y="348.522" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g id="dense-operand-0">
+        <rect x="418.71" y="305.19" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="439.176" y="305.19" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="459.486" y="305.19" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="418.71" y="325.656" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="439.176" y="325.656" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="459.486" y="325.656" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="418.71" y="346.122" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="439.176" y="346.122" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="459.486" y="346.122" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g transform="translate(418.34999999999997 301.57) rotate(0)">
+        <path d="M0 0 Q0 -9.03 1.505 -9.03 H27.77 Q29.275 -9.03 29.275 -18.06 Q29.275 -9.03 30.779999999999998 -9.03 H57.044999999999995 Q58.55 -9.03 58.55 0" fill="none" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <text x="441.97" y="269.95" font-size="19.9" fill="#000000" font-style="italic">L</text>
+      <g transform="translate(170.27 300.31) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">0</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">0</text>
+      </g>
+      <g transform="translate(190.51 300.31) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">1</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">0</text>
+      </g>
+      <g transform="translate(211.6 300.31) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">2</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">0</text>
+      </g>
+      <g transform="translate(231.82 300.31) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">0</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">1</text>
+      </g>
+      <g transform="translate(252.05 300.31) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">1</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">1</text>
+      </g>
+      <g transform="translate(273.14 300.31) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">2</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">1</text>
+      </g>
+      <g transform="translate(291.73 300.31) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">0</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">2</text>
+      </g>
+      <g transform="translate(311.96 300.31) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">1</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">2</text>
+      </g>
+      <g transform="translate(333.05 300.31) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">2</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">2</text>
+      </g>
+      <text x="130.3" y="319.07" font-size="17.055" fill="#000000">K</text>
+      <text x="141.67" y="321.92" font-size="11.37" fill="#000000">0</text>
+      <text x="130.3" y="342.95" font-size="17.055" fill="#000000">K</text>
+      <text x="141.67" y="345.8" font-size="11.37" fill="#000000">1</text>
+      <text x="130.3" y="365.46" font-size="17.055" fill="#000000">K</text>
+      <text x="141.67" y="368.31" font-size="11.37" fill="#000000">2</text>
+      <text x="396.93" y="316" font-size="17.055" fill="#000000">K</text>
+      <text x="408.3" y="318.85" font-size="11.37" fill="#000000">0</text>
+      <text x="396.93" y="339.88" font-size="17.055" fill="#000000">K</text>
+      <text x="408.3" y="342.73" font-size="11.37" fill="#000000">1</text>
+      <text x="396.93" y="362.39" font-size="17.055" fill="#000000">K</text>
+      <text x="408.3" y="365.24" font-size="11.37" fill="#000000">2</text>
+      <g transform="translate(375.62 335.88)">
+        <polygon points="0.000,-3.940 4.000,-8.180 7.920,-4.480 3.700,0.000 7.920,4.480 4.000,8.180 0.000,3.940 -4.000,8.180 -7.920,4.480 -3.700,0.000 -7.920,-4.480 -4.000,-8.180" fill="#000000" stroke="#000000" stroke-width="2.13" />
+      </g>
+      <text x="239.38" y="265.52" font-size="17.055" fill="#000000" font-weight="bold">M=JI</text>
+      <rect x="151.27" y="392.53" width="348.94" height="36.25" fill="#f2f2f2" stroke="#f2f2f2" stroke-width="2.13" />
+      <text x="201.53" y="415.6" font-size="17.055" fill="#000000">Unfolding 1: Einsum: JIK,KL-&gt;JIL</text>
+    </g>
+    <g id="unfolding-2">
+      <g id="fibers-by-column-1">
+        <rect x="155.9" y="506.33" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="176.366" y="506.33" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="196.676" y="506.33" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="216.986" y="506.33" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="237.452" y="506.33" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="257.762" y="506.33" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="278.228" y="506.33" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="298.694" y="506.33" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="319.004" y="506.33" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="155.9" y="526.796" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="176.366" y="526.796" width="20.466" height="20.466" fill="#ffebdf" stroke="#000000" stroke-width="1.42" />
+        <rect x="196.676" y="526.796" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="216.986" y="526.796" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="237.452" y="526.796" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="257.762" y="526.796" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="278.228" y="526.796" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="298.694" y="526.796" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="319.004" y="526.796" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="155.9" y="547.262" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="176.366" y="547.262" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="196.676" y="547.262" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="216.986" y="547.262" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="237.452" y="547.262" width="20.466" height="20.466" fill="#ffebdf" stroke="#000000" stroke-width="1.42" />
+        <rect x="257.762" y="547.262" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="278.228" y="547.262" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="298.694" y="547.262" width="20.466" height="20.466" fill="#ffebdf" stroke="#000000" stroke-width="1.42" />
+        <rect x="319.004" y="547.262" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g id="dense-operand-1">
+        <rect x="422.57" y="503.92" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="443.036" y="503.92" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="463.346" y="503.92" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="422.57" y="524.386" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="443.036" y="524.386" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="463.346" y="524.386" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="422.57" y="544.852" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="443.036" y="544.852" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="463.346" y="544.852" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g transform="translate(422.21 500.3) rotate(0)">
+        <path d="M0 0 Q0 -9.03 1.505 -9.03 H27.77 Q29.275 -9.03 29.275 -18.06 Q29.275 -9.03 30.779999999999998 -9.03 H57.044999999999995 Q58.55 -9.03 58.55 0" fill="none" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <text x="445.77" y="477.68" font-size="19.9" fill="#000000" font-style="italic">L</text>
+      <g transform="translate(170.27 501.7) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">0</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">0</text>
+      </g>
+      <g transform="translate(190.51 501.7) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">0</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">1</text>
+      </g>
+      <g transform="translate(211.6 501.7) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">0</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">2</text>
+      </g>
+      <g transform="translate(231.82 501.7) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">1</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">0</text>
+      </g>
+      <g transform="translate(252.05 501.7) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">1</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">1</text>
+      </g>
+      <g transform="translate(273.14 501.7) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">1</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">2</text>
+      </g>
+      <g transform="translate(291.73 501.7) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">2</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">0</text>
+      </g>
+      <g transform="translate(311.96 501.7) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">2</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">1</text>
+      </g>
+      <g transform="translate(333.05 501.7) rotate(-90)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">2</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">2</text>
+      </g>
+      <text x="137.6" y="517.25" font-size="17.055" fill="#000000">K</text>
+      <text x="148.97" y="520.1" font-size="11.37" fill="#000000">0</text>
+      <text x="137.6" y="541.12" font-size="17.055" fill="#000000">K</text>
+      <text x="148.97" y="543.97" font-size="11.37" fill="#000000">1</text>
+      <text x="137.6" y="563.64" font-size="17.055" fill="#000000">K</text>
+      <text x="148.97" y="566.49" font-size="11.37" fill="#000000">2</text>
+      <text x="403.12" y="514.52" font-size="17.055" fill="#000000">K</text>
+      <text x="414.49" y="517.37" font-size="11.37" fill="#000000">0</text>
+      <text x="403.12" y="538.4" font-size="17.055" fill="#000000">K</text>
+      <text x="414.49" y="541.25" font-size="11.37" fill="#000000">1</text>
+      <text x="403.12" y="560.57" font-size="17.055" fill="#000000">K</text>
+      <text x="414.49" y="563.42" font-size="11.37" fill="#000000">2</text>
+      <g transform="translate(377.36 534.62)">
+        <polygon points="0.000,-3.940 4.000,-8.180 7.920,-4.480 3.700,0.000 7.920,4.480 4.000,8.180 0.000,3.940 -4.000,8.180 -7.920,4.480 -3.700,0.000 -7.920,-4.480 -4.000,-8.180" fill="#000000" stroke="#000000" stroke-width="2.13" />
+      </g>
+      <text x="239.38" y="463.7" font-size="17.055" fill="#000000" font-weight="bold">M=IJ</text>
+      <rect x="151.27" y="587.06" width="348.94" height="36.25" fill="#f2f2f2" stroke="#f2f2f2" stroke-width="2.13" />
+      <text x="201.53" y="610.71" font-size="17.055" fill="#000000">Unfolding 2: Einsum: IJK,KL-&gt;IJL</text>
+    </g>
+    <text x="19.18" y="663.92" font-size="22.74" fill="#000000">(a) Two matrices across different unfolding modes</text>
+  </g>
+  <g id="panel-b">
+    <rect x="745.25" y="30.65" width="212.42" height="38.32" fill="#f4f4f4" stroke="#f2f2f2" stroke-width="2.13" />
+    <text x="788.57" y="56.42" font-size="17.055" fill="#000000" font-weight="bold">C</text>
+    <text x="800.83" y="59.15" font-size="11.37" fill="#000000" font-weight="bold">M,L</text>
+    <text x="820.37" y="56.42" font-size="17.055" fill="#000000" font-weight="bold">=A</text>
+    <text x="842.58" y="59.15" font-size="11.37" fill="#000000" font-weight="bold">M,K</text>
+    <text x="863.36" y="56.42" font-size="17.055" fill="#000000">×</text>
+    <text x="875.62" y="56.42" font-size="17.055" fill="#000000" font-weight="bold">B</text>
+    <text x="887.88" y="59.15" font-size="11.37" fill="#000000" font-weight="bold">K,L</text>
+    <g id="matrix-partition-1">
+      <g id="sparse-0-0">
+        <rect x="603.29" y="79.51" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="623.756" y="79.51" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="644.222" y="79.51" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="603.29" y="99.976" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="623.756" y="99.976" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="644.222" y="99.976" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="603.29" y="120.286" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="623.756" y="120.286" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="644.222" y="120.286" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="603.29" y="140.596" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="623.756" y="140.596" width="20.466" height="20.466" fill="#ffebdf" stroke="#000000" stroke-width="1.42" />
+        <rect x="644.222" y="140.596" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="603.29" y="161.062" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="623.756" y="161.062" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="644.222" y="161.062" width="20.466" height="20.466" fill="#ffebdf" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g id="operand-0-0">
+        <rect x="736.82" y="94.12" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="757.286" y="94.12" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="777.596" y="94.12" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="736.82" y="114.586" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="757.286" y="114.586" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="777.596" y="114.586" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="736.82" y="135.052" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="757.286" y="135.052" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="777.596" y="135.052" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g id="output-0-0">
+        <rect x="847.81" y="79.05" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="868.276" y="79.05" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="888.742" y="79.05" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="847.81" y="99.516" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="868.276" y="99.516" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="888.742" y="99.516" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="847.81" y="119.826" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="868.276" y="119.826" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="888.742" y="119.826" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="847.81" y="140.136" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="868.276" y="140.136" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="888.742" y="140.136" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="847.81" y="160.602" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="868.276" y="160.602" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="888.742" y="160.602" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g id="sparse-0-1">
+        <rect x="603.29" y="189.07" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="623.756" y="189.07" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="644.222" y="189.07" width="20.466" height="20.466" fill="#ffebdf" stroke="#000000" stroke-width="1.42" />
+        <rect x="603.29" y="209.536" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="623.756" y="209.536" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="644.222" y="209.536" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="603.29" y="230.002" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="623.756" y="230.002" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="644.222" y="230.002" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="603.29" y="250.312" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="623.756" y="250.312" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="644.222" y="250.312" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g id="operand-0-1">
+        <rect x="736.82" y="217.31" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="757.286" y="217.31" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="777.596" y="217.31" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="736.82" y="237.776" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="757.286" y="237.776" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="777.596" y="237.776" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g id="output-0-1">
+        <rect x="847.81" y="189.9" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="868.276" y="189.9" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="888.742" y="189.9" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="847.81" y="210.366" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="868.276" y="210.366" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="888.742" y="210.366" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="847.81" y="230.832" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="868.276" y="230.832" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="888.742" y="230.832" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="847.81" y="251.142" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="868.276" y="251.142" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="888.742" y="251.142" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g transform="translate(569.19 93.6) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">0</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">0</text>
+      </g>
+      <g transform="translate(569.19 113.73) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">1</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">0</text>
+      </g>
+      <g transform="translate(569.19 134.87) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">2</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">0</text>
+      </g>
+      <g transform="translate(569.19 155) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">0</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">1</text>
+      </g>
+      <g transform="translate(569.19 175.12) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">1</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">1</text>
+      </g>
+      <g transform="translate(569.19 203.09) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">2</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">1</text>
+      </g>
+      <g transform="translate(569.19 221.51) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">0</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">2</text>
+      </g>
+      <g transform="translate(569.19 243) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">1</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">2</text>
+      </g>
+      <g transform="translate(569.19 264.83) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">2</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">2</text>
+      </g>
+      <text x="605.57" y="287.35" font-size="17.055" fill="#000000">K</text>
+      <text x="616.94" y="290.2" font-size="11.37" fill="#000000">0</text>
+      <text x="627.68" y="287.35" font-size="17.055" fill="#000000">K</text>
+      <text x="639.05" y="290.2" font-size="11.37" fill="#000000">1</text>
+      <text x="649.29" y="287.35" font-size="17.055" fill="#000000">K</text>
+      <text x="660.66" y="290.2" font-size="11.37" fill="#000000">2</text>
+      <text x="718.23" y="106.22" font-size="17.055" fill="#000000">K</text>
+      <text x="729.6" y="109.07" font-size="11.37" fill="#000000">0</text>
+      <text x="718.23" y="130.1" font-size="17.055" fill="#000000">K</text>
+      <text x="729.6" y="132.95" font-size="11.37" fill="#000000">1</text>
+      <text x="718.23" y="152.61" font-size="17.055" fill="#000000">K</text>
+      <text x="729.6" y="155.46" font-size="11.37" fill="#000000">2</text>
+      <text x="718.03" y="231.41" font-size="17.055" fill="#000000">K</text>
+      <text x="729.4" y="234.26" font-size="11.37" fill="#000000">1</text>
+      <text x="718.03" y="253.92" font-size="17.055" fill="#000000">K</text>
+      <text x="729.4" y="256.77" font-size="11.37" fill="#000000">2</text>
+      <g transform="translate(692.44 135.09)">
+        <polygon points="0.000,-3.940 4.000,-8.180 7.920,-4.480 3.700,0.000 7.920,4.480 4.000,8.180 0.000,3.940 -4.000,8.180 -7.920,4.480 -3.700,0.000 -7.920,-4.480 -4.000,-8.180" fill="#000000" stroke="#000000" stroke-width="2.13" />
+      </g>
+      <g transform="translate(693.6 231.93)">
+        <polygon points="0.000,-3.940 4.000,-8.180 7.920,-4.480 3.700,0.000 7.920,4.480 4.000,8.180 0.000,3.940 -4.000,8.180 -7.920,4.480 -3.700,0.000 -7.920,-4.480 -4.000,-8.180" fill="#000000" stroke="#000000" stroke-width="2.13" />
+      </g>
+      <rect x="811.79" y="122" width="23.16" height="8.85" fill="#000000" />
+      <rect x="811.79" y="132.1" width="23.16" height="8.85" fill="#000000" />
+      <rect x="811.48" y="224.86" width="23.16" height="8.85" fill="#000000" />
+      <rect x="811.48" y="234.96" width="23.16" height="8.85" fill="#000000" />
+      <path d="M922.17 185.21 H574.77" fill="none" stroke="#000000" stroke-width="1.42" stroke-dasharray="11.37 4.26 1.42 4.26" />
+      <text x="703.84" y="307.13" font-size="19.9" fill="#000000">Unfolding 1</text>
+    </g>
+    <g id="matrix-partition-2">
+      <g id="sparse-1-0">
+        <rect x="605.64" y="369.89" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="626.106" y="369.89" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="646.572" y="369.89" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="605.64" y="390.356" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="626.106" y="390.356" width="20.466" height="20.466" fill="#ffebdf" stroke="#000000" stroke-width="1.42" />
+        <rect x="646.572" y="390.356" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="605.64" y="410.666" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="626.106" y="410.666" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="646.572" y="410.666" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="605.64" y="430.976" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="626.106" y="430.976" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="646.572" y="430.976" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="605.64" y="451.442" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="626.106" y="451.442" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="646.572" y="451.442" width="20.466" height="20.466" fill="#ffebdf" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g id="operand-1-0">
+        <rect x="726.75" y="383.41" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="747.216" y="383.41" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="767.526" y="383.41" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="726.75" y="403.876" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="747.216" y="403.876" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="767.526" y="403.876" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="726.75" y="424.342" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="747.216" y="424.342" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="767.526" y="424.342" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g id="output-1-0">
+        <rect x="838.07" y="369.32" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="858.536" y="369.32" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="879.002" y="369.32" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="838.07" y="389.786" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="858.536" y="389.786" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="879.002" y="389.786" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="838.07" y="410.096" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="858.536" y="410.096" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="879.002" y="410.096" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="838.07" y="430.406" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="858.536" y="430.406" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="879.002" y="430.406" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="838.07" y="450.872" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="858.536" y="450.872" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="879.002" y="450.872" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g id="sparse-1-1">
+        <rect x="605.64" y="478.85" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="626.106" y="478.85" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="646.572" y="478.85" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="605.64" y="499.316" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="626.106" y="499.316" width="20.466" height="20.466" fill="#f2e0eb" stroke="#000000" stroke-width="1.42" />
+        <rect x="646.572" y="499.316" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="605.64" y="519.782" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="626.106" y="519.782" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="646.572" y="519.782" width="20.466" height="20.466" fill="#ffebdf" stroke="#000000" stroke-width="1.42" />
+        <rect x="605.64" y="540.092" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+        <rect x="626.106" y="540.092" width="20.466" height="20.466" fill="#ebc4bd" stroke="#000000" stroke-width="1.42" />
+        <rect x="646.572" y="540.092" width="20.466" height="20.466" fill="#ffffff" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g id="operand-1-1">
+        <rect x="727.07" y="494.03" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="747.536" y="494.03" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="767.846" y="494.03" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="727.07" y="514.496" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="747.536" y="514.496" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="767.846" y="514.496" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="727.07" y="534.962" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="747.536" y="534.962" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+        <rect x="767.846" y="534.962" width="20.466" height="20.466" fill="#ffa3a5" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g id="output-1-1">
+        <rect x="838.07" y="480.16" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="858.536" y="480.16" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="879.002" y="480.16" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="838.07" y="500.626" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="858.536" y="500.626" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="879.002" y="500.626" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="838.07" y="521.092" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="858.536" y="521.092" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="879.002" y="521.092" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="838.07" y="541.402" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="858.536" y="541.402" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+        <rect x="879.002" y="541.402" width="20.466" height="20.466" fill="#fff2cc" stroke="#000000" stroke-width="1.42" />
+      </g>
+      <g transform="translate(574.11 382.85) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">0</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">0</text>
+      </g>
+      <g transform="translate(574.11 402.98) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">0</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">1</text>
+      </g>
+      <g transform="translate(574.11 424.13) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">0</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">2</text>
+      </g>
+      <g transform="translate(574.11 444.25) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">1</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">0</text>
+      </g>
+      <g transform="translate(574.11 464.38) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">1</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">1</text>
+      </g>
+      <g transform="translate(574.11 487.91) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">1</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">2</text>
+      </g>
+      <g transform="translate(574.11 510.77) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">2</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">0</text>
+      </g>
+      <g transform="translate(574.11 532.26) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">2</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">1</text>
+      </g>
+      <g transform="translate(574.11 554.09) rotate(0)">
+        <text x="0" y="0" font-size="17.055" fill="#000000">I</text>
+        <text x="4.8" y="2.8" font-size="11.37" fill="#000000">2</text>
+        <text x="11.19" y="0" font-size="17.055" fill="#000000">J</text>
+        <text x="19.72" y="2.8" font-size="11.37" fill="#000000">2</text>
+      </g>
+      <text x="608.9" y="578.3" font-size="17.055" fill="#000000">K</text>
+      <text x="620.27" y="581.15" font-size="11.37" fill="#000000">0</text>
+      <text x="631.01" y="578.3" font-size="17.055" fill="#000000">K</text>
+      <text x="642.38" y="581.15" font-size="11.37" fill="#000000">1</text>
+      <text x="652.62" y="578.3" font-size="17.055" fill="#000000">K</text>
+      <text x="663.99" y="581.15" font-size="11.37" fill="#000000">2</text>
+      <text x="707" y="395.48" font-size="17.055" fill="#000000">K</text>
+      <text x="718.37" y="398.33" font-size="11.37" fill="#000000">0</text>
+      <text x="707" y="419.01" font-size="17.055" fill="#000000">K</text>
+      <text x="718.37" y="421.86" font-size="11.37" fill="#000000">1</text>
+      <text x="707" y="441.52" font-size="17.055" fill="#000000">K</text>
+      <text x="718.37" y="444.37" font-size="11.37" fill="#000000">2</text>
+      <text x="707.32" y="505.99" font-size="17.055" fill="#000000">K</text>
+      <text x="718.69" y="508.84" font-size="11.37" fill="#000000">0</text>
+      <text x="707.32" y="529.87" font-size="17.055" fill="#000000">K</text>
+      <text x="718.69" y="532.72" font-size="11.37" fill="#000000">1</text>
+      <text x="707.32" y="552.04" font-size="17.055" fill="#000000">K</text>
+      <text x="718.69" y="554.89" font-size="11.37" fill="#000000">2</text>
+      <g transform="translate(692.81 425.35)">
+        <polygon points="0.000,-3.940 4.000,-8.180 7.920,-4.480 3.700,0.000 7.920,4.480 4.000,8.180 0.000,3.940 -4.000,8.180 -7.920,4.480 -3.700,0.000 -7.920,-4.480 -4.000,-8.180" fill="#000000" stroke="#000000" stroke-width="2.13" />
+      </g>
+      <g transform="translate(693.98 522.2)">
+        <polygon points="0.000,-3.940 4.000,-8.180 7.920,-4.480 3.700,0.000 7.920,4.480 4.000,8.180 0.000,3.940 -4.000,8.180 -7.920,4.480 -3.700,0.000 -7.920,-4.480 -4.000,-8.180" fill="#000000" stroke="#000000" stroke-width="2.13" />
+      </g>
+      <rect x="802.05" y="412.27" width="23.16" height="8.85" fill="#000000" />
+      <rect x="802.05" y="422.37" width="23.16" height="8.85" fill="#000000" />
+      <rect x="801.74" y="515.13" width="23.16" height="8.85" fill="#000000" />
+      <rect x="801.74" y="525.23" width="23.16" height="8.85" fill="#000000" />
+      <path d="M905.02 474.26 L581.97 476.5" fill="none" stroke="#000000" stroke-width="1.42" stroke-dasharray="11.37 4.26 1.42 4.26" />
+      <text x="699.85" y="605.25" font-size="19.9" fill="#000000">Unfolding 2</text>
+    </g>
+    <text x="575.35" y="643.45" font-size="22.74" fill="#000000">(b) Traditional matrix partition in</text>
+    <text x="597.76" y="670.74" font-size="22.74" fill="#000000">two different unfolding ways</text>
+  </g>
+  <g id="reuse-and-size-annotations">
+    <rect x="66.65" y="303.98" width="30.23" height="243.44" fill="#f4f4f4" stroke="#f2f2f2" stroke-width="2.13" />
+    <rect x="644.22" y="42.15" width="73.25" height="27.04" fill="#f4f4f4" stroke="#f2f2f2" stroke-width="2.13" />
+    <rect x="687.5" y="328.49" width="102.69" height="32.18" fill="#f4f4f4" stroke="#f2f2f2" stroke-width="2.13" />
+    <rect x="943.38" y="240.98" width="28.62" height="170.74" fill="#f2f2f2" stroke="#f2f2f2" stroke-width="2.13" />
+    <text x="87.17" y="531.57" font-size="17.055" fill="#bf0000" font-weight="bold" transform="rotate(-90 87.17 531.57)">Different sparsity patterns</text>
+    <text x="656.64" y="59.49" font-size="17.055" fill="#00b050" font-weight="bold">Reuse</text>
+    <text x="695.9" y="349.43" font-size="17.055" fill="#bf0000" font-weight="bold">Lost reuse</text>
+    <text x="952.29" y="266.88" font-size="17.055" fill="#bf0000" font-weight="bold" transform="rotate(90 952.29 266.88)">Size explosion</text>
+    <rect x="603.29" y="79.51" width="20.47" height="20.47" fill="none" stroke="#00b050" stroke-width="4.26" />
+    <rect x="603.29" y="120.13" width="20.47" height="20.47" fill="none" stroke="#00b050" stroke-width="4.26" />
+    <rect x="607.88" y="369.89" width="20.47" height="20.47" fill="none" stroke="#bf0000" stroke-width="4.26" />
+    <rect x="605.64" y="498.9" width="20.47" height="20.47" fill="none" stroke="#bf0000" stroke-width="4.26" />
+    <path d="M120 337.6 C108.3 337.6 97.2 369 96.35 406.8" fill="none" stroke="#bf0000" stroke-width="2.13" marker-end="url(#red-tip)" />
+    <path d="M127.28 535.96 C111.8 535.96 99.1 498.2 98.05 451.5" fill="none" stroke="#bf0000" stroke-width="2.13" marker-end="url(#red-tip)" />
+    <path d="M909.17 170.65 C933.5 170.65 955.7 200.6 957.55 240.98" fill="none" stroke="#bf0000" stroke-width="2.13" marker-end="url(#red-tip)" />
+    <path d="M899.43 490.5 C928.3 490.5 955 454.9 957.58 411.72" fill="none" stroke="#bf0000" stroke-width="2.13" marker-end="url(#red-tip)" />
+    <path d="M624.8 89.74 C640.6 98.8 640.6 120.9 624.8 130.52" fill="none" stroke="#00b050" stroke-width="2.13" marker-end="url(#green-tip)" marker-start="url(#green-tip)" />
+    <path d="M643.69 89.74 L683.45 67.29" fill="none" stroke="#00b050" stroke-width="2.13" marker-end="url(#green-tip)" />
+    <path d="M629.05 380.12 C643.7 400.1 646.1 489.1 626.11 509.56" fill="none" stroke="#bf0000" stroke-width="2.13" marker-end="url(#red-tip)" marker-start="url(#red-tip)" />
+    <path d="M635.55 390.5 L678.96 344.02" fill="none" stroke="#bf0000" stroke-width="2.13" marker-end="url(#red-tip)" />
+  </g>
+  <path d="M523.9 20.95 V681.75" fill="none" stroke="#000000" stroke-width="2.13" stroke-dasharray="8.53 6.40" />
+</svg>

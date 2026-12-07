@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="862" height="577" viewBox="0 0 862 577">
+  <title>CXL Port Architecture</title>
+  <rect width="862" height="577" fill="#FFFFFF" />
+  <g id="port-enclosure">
+    <rect x="21.61" y="86.11" width="818.81" height="404.29" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+  </g>
+  <g id="host-remote">
+    <rect x="93.5" y="21.43" width="686.98" height="43.68" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+    <text x="436.64" y="54.9" text-anchor="middle" font-family="Liberation Serif" font-size="33.0" fill="#000000">
+      <tspan font-weight="bold">H</tspan>ost / <tspan font-weight="bold">R</tspan>emote PIM Device</text>
+  </g>
+  <g id="local">
+    <rect x="208.5" y="511.89" width="457.0" height="43.71" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+    <text x="436.65" y="545.9" text-anchor="middle" font-family="Liberation Serif" font-size="32.9" fill="#000000">
+      <tspan font-weight="bold">L</tspan>ocal PIM Device</text>
+  </g>
+  <g id="tx">
+    <rect x="171.42" y="105.82" width="125.12" height="39.58" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+    <text x="233.48" y="137.1" text-anchor="middle" font-family="Nimbus Roman" font-size="33.2" fill="#000000">Tx</text>
+  </g>
+  <g id="rx">
+    <rect x="572.61" y="105.82" width="125.85" height="39.58" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+    <text x="635.285" y="136.9" text-anchor="middle" font-family="Nimbus Roman" font-size="32.8" fill="#000000">Rx</text>
+  </g>
+  <g id="pack">
+    <rect x="67.74" y="175.33" width="331.23" height="43.71" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+    <text x="233.105" y="208.9" text-anchor="middle" font-family="Liberation Serif" font-size="33.0" fill="#000000">Flit Pack</text>
+  </g>
+  <g id="unpack">
+    <rect x="468.46" y="175.89" width="335.34" height="43.71" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+    <text x="635.78" y="210.1" text-anchor="middle" font-family="Liberation Serif" font-size="33.0" fill="#000000">Flit Unpack</text>
+  </g>
+  <g id="prepare">
+    <rect x="70.16" y="355" width="328.81" height="43.11" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+    <text x="233.965" y="388.1" text-anchor="middle" font-family="Liberation Serif" font-size="33.1" fill="#000000">Prepare Request</text>
+  </g>
+  <g id="check">
+    <rect x="472.03" y="353.79" width="331.81" height="43.71" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+    <text x="637.385" y="387.0" text-anchor="middle" font-family="Nimbus Roman" font-size="33.0" fill="#000000">Integrity Check</text>
+  </g>
+  <g id="data">
+    <rect x="134.84" y="428.64" width="198.81" height="43.76" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+    <text x="233.995" y="462.0" text-anchor="middle" font-family="Nimbus Roman" font-size="33.0" fill="#000000">Data</text>
+  </g>
+  <g id="request">
+    <rect x="538.5" y="428.64" width="198.21" height="43.76" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+    <text x="637.355" y="462.1" text-anchor="middle" font-family="Nimbus Roman" font-size="33.5" fill="#000000">Request</text>
+  </g>
+  <g id="connections">
+    <line x1="234.25" y1="511" x2="234.25" y2="482.4" stroke="#000000" stroke-width="2.75" />
+    <polygon points="234.25,472.4 239.75,483.4 228.75,483.4" fill="#000000" />
+    <line x1="234.25" y1="428.6" x2="234.25" y2="408.1" stroke="#000000" stroke-width="2.75" />
+    <polygon points="234.25,398.1 239.75,409.1 228.75,409.1" fill="#000000" />
+    <line x1="233.45" y1="175.3" x2="233.81608462416295" y2="155.39830861368716" stroke="#000000" stroke-width="2.75" />
+    <polygon points="234,145.4 239.2967628241072,156.49929293176626 228.2986233490513,156.29698601834548" fill="#000000" />
+    <line x1="233.85" y1="105.8" x2="233.85" y2="75.5" stroke="#000000" stroke-width="2.75" />
+    <polygon points="233.85,65.5 239.35,76.5 228.35,76.5" fill="#000000" />
+    <line x1="635.5" y1="65.5" x2="635.5" y2="95.8" stroke="#000000" stroke-width="2.75" />
+    <polygon points="635.5,105.8 630.0,94.8 641.0,94.8" fill="#000000" />
+    <line x1="635.5" y1="145.4" x2="635.8360875976069" y2="165.90134345402635" stroke="#000000" stroke-width="2.75" />
+    <polygon points="636,175.9 630.3204352570822,164.99162962074516 641.3189574576531,164.81132597811282" fill="#000000" />
+    <line x1="637.95" y1="397.5" x2="637.7111042530356" y2="419.00061722680056" stroke="#000000" stroke-width="2.75" />
+    <polygon points="637.6,429 632.2225541530795,417.9395716103111 643.2218752035988,418.0617862886502" fill="#000000" />
+    <line x1="637.6" y1="472.4" x2="637.6" y2="502.5" stroke="#000000" stroke-width="2.75" />
+    <polygon points="637.6,512.5 632.1,501.5 643.1,501.5" fill="#000000" />
+    <line x1="472" y1="376" x2="408.9995402831572" y2="376.6041139972848" stroke="#000000" stroke-width="2.75" />
+    <polygon points="399,376.7 409.94675700997954,371.09477824127686 410.0522316129663,382.0942725527497" fill="#000000" />
+    <line x1="86.92" y1="248.4" x2="86.92" y2="229.65" stroke="#000000" stroke-width="2.75" />
+    <polygon points="86.92,219.65 92.42,230.65 81.42,230.65" fill="#000000" />
+    <line x1="86.92" y1="355" x2="86.92" y2="337.45" stroke="#000000" stroke-width="2.75" />
+    <polygon points="86.92,327.45 92.42,338.45 81.42,338.45" fill="#000000" />
+    <line x1="186.66" y1="248.4" x2="186.66" y2="229.65" stroke="#000000" stroke-width="2.75" />
+    <polygon points="186.66,219.65 192.16,230.65 181.16,230.65" fill="#000000" />
+    <line x1="186.66" y1="355" x2="186.66" y2="337.45" stroke="#000000" stroke-width="2.75" />
+    <polygon points="186.66,327.45 192.16,338.45 181.16,338.45" fill="#000000" />
+    <line x1="285.195" y1="248.4" x2="285.195" y2="229.65" stroke="#000000" stroke-width="2.75" />
+    <polygon points="285.195,219.65 290.695,230.65 279.695,230.65" fill="#000000" />
+    <line x1="285.195" y1="355" x2="285.195" y2="337.45" stroke="#000000" stroke-width="2.75" />
+    <polygon points="285.195,327.45 290.695,338.45 279.695,338.45" fill="#000000" />
+    <line x1="384.575" y1="248.4" x2="384.575" y2="229.65" stroke="#000000" stroke-width="2.75" />
+    <polygon points="384.575,219.65 390.075,230.65 379.075,230.65" fill="#000000" />
+    <line x1="384.575" y1="355" x2="384.575" y2="337.45" stroke="#000000" stroke-width="2.75" />
+    <polygon points="384.575,327.45 390.075,338.45 379.075,338.45" fill="#000000" />
+    <line x1="491.185" y1="219.6" x2="491.185" y2="238.96" stroke="#000000" stroke-width="2.75" />
+    <polygon points="491.185,248.96 485.685,237.96 496.685,237.96" fill="#000000" />
+    <line x1="491.185" y1="328.04" x2="491.185" y2="343.79" stroke="#000000" stroke-width="2.75" />
+    <polygon points="491.185,353.79 485.685,342.79 496.685,342.79" fill="#000000" />
+    <line x1="588.22" y1="219.6" x2="588.22" y2="238.96" stroke="#000000" stroke-width="2.75" />
+    <polygon points="588.22,248.96 582.72,237.96 593.72,237.96" fill="#000000" />
+    <line x1="558.35" y1="328.04" x2="558.35" y2="343.79" stroke="#000000" stroke-width="2.75" />
+    <polygon points="558.35,353.79 552.85,342.79 563.85,342.79" fill="#000000" />
+    <line x1="685.22" y1="219.6" x2="685.22" y2="238.96" stroke="#000000" stroke-width="2.75" />
+    <polygon points="685.22,248.96 679.72,237.96 690.72,237.96" fill="#000000" />
+    <line x1="685.22" y1="328.04" x2="685.22" y2="343.79" stroke="#000000" stroke-width="2.75" />
+    <polygon points="685.22,353.79 679.72,342.79 690.72,342.79" fill="#000000" />
+    <line x1="782.27" y1="219.6" x2="782.27" y2="238.96" stroke="#000000" stroke-width="2.75" />
+    <polygon points="782.27,248.96 776.77,237.96 787.77,237.96" fill="#000000" />
+    <line x1="782.27" y1="328.04" x2="782.27" y2="343.79" stroke="#000000" stroke-width="2.75" />
+    <polygon points="782.27,353.79 776.77,342.79 787.77,342.79" fill="#000000" />
+  </g>
+  <g id="transmit-queues">
+    <g id="l2r-rwd">
+      <rect x="42" y="248.4" width="89.84" height="79.05" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+      <text x="85.42" y="282.0" text-anchor="middle" font-family="Nimbus Roman" font-size="30.0" fill="#000000">L2R</text>
+      <text x="86.67" y="317.75" text-anchor="middle" font-family="Nimbus Roman" font-size="29.4" fill="#000000">RWD</text>
+    </g>
+    <g id="l2r-ndr">
+      <rect x="142.03" y="248.4" width="89.26" height="79.05" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+      <text x="186.16" y="282.0" text-anchor="middle" font-family="Nimbus Roman" font-size="30.0" fill="#000000">L2R</text>
+      <text x="185.91" y="318.1" text-anchor="middle" font-family="Nimbus Roman" font-size="30.1" fill="#000000">NDR</text>
+    </g>
+    <g id="l2h-ndr">
+      <rect x="240.29" y="248.4" width="89.81" height="79.05" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+      <text x="287.345" y="282.1" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" fill="#000000">L2H</text>
+      <text x="287.545" y="318.05" text-anchor="middle" font-family="Nimbus Roman" font-size="30.4" fill="#000000">NDR</text>
+    </g>
+    <g id="l2h-drs">
+      <rect x="339.65" y="248.4" width="89.85" height="79.05" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+      <text x="386.175" y="282.1" text-anchor="middle" font-family="Nimbus Roman" font-size="30.1" fill="#000000">L2H</text>
+      <text x="386.025" y="318.1" text-anchor="middle" font-family="Nimbus Roman" font-size="30.3" fill="#000000">DRS</text>
+    </g>
+  </g>
+  <g id="receive-queues">
+    <g id="r2l-ndr">
+      <rect x="446.87" y="248.96" width="88.63" height="79.08" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+      <text x="489.535" y="282.1" text-anchor="middle" font-family="Nimbus Roman" font-size="30.2" fill="#000000">R2L</text>
+      <text x="489.435" y="318.05" text-anchor="middle" font-family="Nimbus Roman" font-size="30.0" fill="#000000">NDR</text>
+    </g>
+    <g id="r2l-rwd">
+      <rect x="543.9" y="248.96" width="88.64" height="79.08" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+      <text x="586.97" y="282.1" text-anchor="middle" font-family="Nimbus Roman" font-size="30.1" fill="#000000">R2L</text>
+      <text x="588.07" y="318.1" text-anchor="middle" font-family="Nimbus Roman" font-size="30.0" fill="#000000">RWD</text>
+    </g>
+    <g id="h2l-rwd">
+      <rect x="640.9" y="248.96" width="88.64" height="79.08" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+      <text x="685.22" y="282.1" text-anchor="middle" font-family="Nimbus Roman" font-size="30.2" fill="#000000">H2L</text>
+      <text x="686.22" y="318.35" text-anchor="middle" font-family="Nimbus Roman" font-size="30.5" fill="#000000">RWD</text>
+    </g>
+    <g id="h2l-req">
+      <rect x="737.97" y="248.96" width="88.6" height="79.08" fill="#FFFFFF" stroke="#172B51" stroke-width="2.75" />
+      <text x="781.07" y="281.0" text-anchor="middle" font-family="Nimbus Roman" font-size="30.4" fill="#000000">H2L</text>
+      <text x="781.17" y="317.35" text-anchor="middle" font-family="Nimbus Roman" font-size="31.1" fill="#000000">Req</text>
+    </g>
+  </g>
+</svg>

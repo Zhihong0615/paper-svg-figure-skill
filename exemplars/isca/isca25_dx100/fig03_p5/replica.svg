@@ -1,0 +1,186 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2080" height="452" viewBox="0 0 2080 452">
+  <title>Stream and Indirect Access unit functionality and architecture</title>
+  <rect x="0" y="0" width="2080.00" height="452.00" fill="#ffffff" />
+  <g id="indirect-code">
+    <rect x="21.52" y="21.64" width="604.70" height="358.30" fill="#ffffff" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+    <g id="indirect-code-line-1">
+      <text transform="translate(32.410 60.150) scale(0.9625 1)" x="0.000 15.849 31.699 47.548 63.397 79.247 95.096 110.945 126.795 142.644 158.494 173.823 190.712 205.522 221.891 237.740 253.590 269.439 284.769 301.138 316.987" y="1 1 0 -0.5 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.5 0 0 0.5" font-family="Liberation Mono" font-size="26.465" fill="#3b7d22">// TC: Condition Tile</text>
+    </g>
+    <g id="indirect-code-line-2">
+      <text transform="translate(32.410 93.520) scale(0.9625 1)" x="0.000 15.849 31.699 47.548 63.397 78.727 95.096 110.945 126.795 142.644 158.494 174.343 190.192 206.042 221.891 237.221 253.590 269.439" y="1 1 0 -0.5 0 -0.5 0 0 0 0 0 0.5 0 0 -0.5 0 0 0.5" font-family="Liberation Mono" font-size="26.465" fill="#3b7d22">// TS1: Index Tile</text>
+    </g>
+    <g id="indirect-code-line-3">
+      <text transform="translate(32.410 126.890) scale(0.9625 1)" x="0.000 15.849 31.699 47.548 63.397 79.247 95.096 110.945 126.795 143.164 158.494 174.343 190.192 206.042 221.891 237.221 253.590 269.439 285.288 301.138 316.987 332.836 348.686 364.535 380.384 396.753 412.083 428.452 443.782" y="1 1 0 -0.5 0 -0.5 0 0 0 0 0 0 0.5 0 -0.5 0 0 0.5 0 -0.5 0 0 -0.5 1 0 -0.5 -0.5 0 -0.5" font-family="Liberation Mono" font-size="26.465" fill="#3b7d22">// TS2: Value Tile (IST/IRMW)</text>
+    </g>
+    <g id="indirect-code-line-4">
+      <text transform="translate(32.410 160.260) scale(0.9625 1)" x="0.000 15.849 31.699 47.548 63.397 79.247 95.096 110.945 126.795 142.644 159.013 173.823 190.192 206.561 222.410 237.221 253.590 269.439 285.288 301.138 316.468 332.836 348.686 364.535 380.384 396.234 412.083 427.932 443.782" y="1 1 0 -0.5 -0.5 0 0 -0.5 0.5 0 0 0 0 0 0 0 0 0 0 -0.5 0 0 0.5 0 -0.5 0 0 -0.5 -0.5" font-family="Liberation Mono" font-size="26.465" fill="#3b7d22">// TD: Destination Tile (ILD)</text>
+    </g>
+    <g id="indirect-code-line-5">
+      <text transform="translate(32.410 193.630) scale(0.9625 1)" x="0.519 15.849 31.179 47.548 63.397 78.727 95.096 110.945 126.795 142.644 159.013 174.343 189.673 206.042 220.852 237.740 253.590 269.439 285.288 301.657 317.506 332.836 348.166 364.535 380.384 396.234" y="1 0 0.5 0 -0.5 0 0 1 0 0 0 0 0 0 1.5 0 -0.5 0 0 -0.5 0 0 0 1.5 1.5 -0.5" font-family="Liberation Mono" font-size="26.465" fill="#000000">for (i = 0; i &lt; TILE; i++)</text>
+    </g>
+    <g id="indirect-code-line-6">
+      <text transform="translate(78.175 227.000) scale(0.9625 1)" x="-0.519 16.369 31.699 47.548 63.397 79.247 95.096 110.426 126.795 142.644 159.013 173.823 189.673 206.561 221.891" y="0 1 0 -0.5 0 0 -0.5 0 -0.5 0 0 0 0 0 -0.5" font-family="Liberation Mono" font-size="26.465" fill="#000000">if (SPD[TC][i])</text>
+    </g>
+    <g id="indirect-code-line-7">
+      <text transform="translate(123.940 260.370) scale(0.9625 1)" x="-0.519 15.849 31.699 47.548 63.397 79.247 95.096 110.945 126.795 142.125 158.494 174.343 189.673 206.561 221.371 237.221 254.109" y="0 0 0 0 1 0 0 0 -0.5 0 -0.5 0 -0.5 0 0 0 0" font-family="Liberation Mono" font-size="26.465" fill="#000000">idx = SPD[TS1][i]</text>
+    </g>
+    <g id="indirect-code-line-8">
+      <text transform="translate(123.940 293.740) scale(0.9625 1)" x="0.000 15.849 31.699 47.029 63.397 79.247 95.616 110.426 126.275 143.164 158.494 174.343 190.192 206.042 221.891 237.740 254.109 268.919 284.769 301.138 316.987 333.356" y="0 0 -0.5 0 -0.5 -0.5 0 0 0 0 0 1 0 -0.5 0 0 -0.5 0 0 0 0 0" font-family="Liberation Mono" font-size="26.465" fill="#000000">SPD[TD][i] = BASE[idx]</text>
+      <text transform="translate(505.315 293.740) scale(0.9625 1)" x="0.000 15.849 31.699 47.548 63.397 79.247" y="1 1 0 0 0 -0.5" font-family="Liberation Mono" font-size="26.465" fill="#3b7d22">// ILD</text>
+    </g>
+    <g id="indirect-code-line-9">
+      <text transform="translate(123.940 327.110) scale(0.9625 1)" x="0.000 15.849 31.699 48.068 62.878 78.727 95.096 110.945 127.314 142.644 158.494 174.343 190.192 206.042 221.891 237.221 253.590 269.439 285.288 301.657 316.468 332.317 349.205" y="-0.5 0 0 -0.5 0 0 0 0 0 0 1 0 0 0 -0.5 0 -0.5 0 -0.5 0 0 0 0" font-family="Liberation Mono" font-size="26.465" fill="#000000">BASE[idx] = SPD[TS2][i]</text>
+      <text transform="translate(505.315 327.110) scale(0.9625 1)" x="0.000 15.849 31.699 47.548 63.397 79.247" y="1 1 0 0 0 -0.5" font-family="Liberation Mono" font-size="26.465" fill="#3b7d22">// IST</text>
+    </g>
+    <g id="indirect-code-line-10">
+      <text transform="translate(123.940 360.480) scale(0.9625 1)" x="0.000 15.849 31.699 48.068 62.878 78.727 95.096 110.945 127.314 142.644 158.494 174.343 190.192 206.042 221.891 237.740 253.070 269.439 285.288 301.138 317.506 332.317 348.166 365.055" y="-0.5 0 0 -0.5 0 0 0 0 0 0 1.5 1 0 0 0 -0.5 0 -0.5 0 -0.5 0 0 0 0" font-family="Liberation Mono" font-size="26.465" fill="#000000">BASE[idx] += SPD[TS2][i]</text>
+      <text transform="translate(505.315 360.480) scale(0.9625 1)" x="0.000 15.849 31.699 47.548 63.917 79.247 95.616" y="1 1 0 0 -0.5 -0.5 0" font-family="Liberation Mono" font-size="26.465" fill="#3b7d22">// IRMW</text>
+    </g>
+    <g id="indirect-code-caption">
+      <text transform="translate(137.590 425.315) scale(1.0 1)" x="0.000 10.235 23.949 34.184 41.919 52.154 67.603 83.052 91.554 101.789 115.503 129.217 137.719 145.454 167.852 183.301 191.803 200.305 208.040 225.230 240.679 256.128 269.842 278.344 286.846 302.295 317.744 331.458 339.960 348.462 356.964" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">(a) Indirect Unit Functionality</text>
+    </g>
+  </g>
+  <g id="indirect-unit">
+    <rect x="630.26" y="21.64" width="576.38" height="358.30" fill="#f2f2f2" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+    <g id="indirect-unit-connections">
+      <line x1="712.17" y1="100" x2="712.17" y2="127" stroke="#000000" stroke-width="1.53" />
+      <line x1="867.55" y1="100" x2="867.55" y2="127" stroke="#000000" stroke-width="1.53" />
+      <line x1="1135.52" y1="100" x2="1135.52" y2="127" stroke="#000000" stroke-width="1.53" />
+      <line x1="779" y1="159.5" x2="801" y2="159.5" stroke="#000000" stroke-width="1.53" />
+      <line x1="1047" y1="159.5" x2="1067" y2="159.5" stroke="#000000" stroke-width="1.53" />
+      <line x1="828.45" y1="192" x2="828.45" y2="219" stroke="#000000" stroke-width="1.53" />
+      <line x1="970.02" y1="192" x2="970.02" y2="219" stroke="#000000" stroke-width="1.53" />
+      <line x1="856" y1="251.18" x2="883" y2="251.18" stroke="#000000" stroke-width="1.53" />
+      <line x1="988" y1="251.18" x2="1017" y2="251.18" stroke="#000000" stroke-width="1.53" />
+      <line x1="785.31" y1="285" x2="785.31" y2="312" stroke="#000000" stroke-width="1.53" />
+      <line x1="935.3" y1="284" x2="935.3" y2="312" stroke="#000000" stroke-width="1.53" />
+      <line x1="1086.31" y1="284" x2="1086.31" y2="312" stroke="#000000" stroke-width="1.53" />
+      <line x1="1173.27" y1="192" x2="1173.27" y2="312" stroke="#000000" stroke-width="1.53" />
+    </g>
+    <g id="indirect-unit-scratchpad">
+      <rect x="644.42" y="38.83" width="545.37" height="61.35" fill="#fff2cc" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+      <text transform="translate(848.400 77.805) scale(1.0 1)" x="0.000 17.190 30.904 41.139 54.853 63.355 77.069 92.518 107.967 121.681" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Scratchpad</text>
+    </g>
+    <g id="indirect-unit-controller">
+      <rect x="644.42" y="126.13" width="135.50" height="66.74" fill="#ffffff" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+      <text transform="translate(648.650 167.465) scale(1.0 1)" x="0.000 20.660 36.109 51.558 60.060 70.295 85.744 94.246 102.748 116.462" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Controller</text>
+    </g>
+    <g id="indirect-unit-address-generator">
+      <rect x="799.8" y="126.13" width="135.50" height="66.74" fill="#ffffff" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+      <text transform="translate(816.680 151.955) scale(1.0 1)" x="0.000 22.398 37.847 53.296 63.531 77.245 89.225" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Address</text>
+      <text transform="translate(805.580 182.965) scale(1.0 1)" x="0.000 22.398 36.112 51.561 65.275 75.510 89.224 97.726 113.175" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Generator</text>
+    </g>
+    <g id="indirect-unit-word-table">
+      <rect x="952.16" y="126.13" width="95.39" height="66.74" fill="#ffffff" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+      <text transform="translate(965.750 151.955) scale(1.0 1)" x="0.000 26.690 42.139 52.374" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Word</text>
+      <text transform="translate(965.590 182.965) scale(1.0 1)" x="0.000 16.770 30.484 45.933 54.435" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Table</text>
+    </g>
+    <g id="indirect-unit-word-modifier">
+      <rect x="1066.76" y="126.13" width="123.03" height="66.74" fill="#ffffff" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+      <text transform="translate(1094.240 151.955) scale(1.0 1)" x="0.000 26.690 42.139 52.374" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Word</text>
+      <text transform="translate(1073.400 182.965) scale(1.0 1)" x="0.000 27.420 42.869 58.318 66.820 77.055 85.557 99.271" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Modifier</text>
+    </g>
+    <g id="indirect-unit-address-decoder">
+      <rect x="714.53" y="218.82" width="141.56" height="66.74" fill="#ffffff" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+      <text transform="translate(737.330 244.655) scale(1.0 1)" x="0.000 22.398 37.847 53.296 63.531 77.245 89.225" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Address</text>
+      <text transform="translate(735.590 275.665) scale(1.0 1)" x="0.000 22.398 36.112 49.826 65.275 80.724 94.438" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Decoder</text>
+    </g>
+    <g id="indirect-unit-row-table">
+      <rect x="882.05" y="217.81" width="106.51" height="66.74" fill="#ffffff" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+      <text transform="translate(905.980 243.975) scale(1.0 1)" x="0.000 20.660 36.109" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Row</text>
+      <text transform="translate(901.160 274.985) scale(1.0 1)" x="0.000 16.770 30.484 45.933 54.435" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Table</text>
+    </g>
+    <g id="indirect-unit-request-generator">
+      <rect x="1016.2" y="217.81" width="140.55" height="66.74" fill="#ffffff" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+      <text transform="translate(1036.560 243.975) scale(1.0 1)" x="0.000 20.660 34.374 49.823 65.272 78.986 90.966" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Request</text>
+      <text transform="translate(1024.590 274.985) scale(1.0 1)" x="0.000 22.398 36.112 51.561 65.275 75.510 89.224 97.726 113.175" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Generator</text>
+    </g>
+    <g id="indirect-unit-interface">
+      <rect x="644.42" y="311.18" width="545.37" height="50.90" fill="#d0e0e3" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+      <text transform="translate(862.210 347.455) scale(1.0 1)" x="0.000 10.235 25.684 34.186 47.900 58.135 68.370 82.084 95.798" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Interface</text>
+    </g>
+    <g id="indirect-unit-caption">
+      <text transform="translate(737.090 424.305) scale(1.0 1)" x="0.000 10.235 25.684 35.919 43.654 53.889 69.338 84.787 93.289 103.524 117.238 130.952 139.454 147.189 169.587 185.036 193.538 202.040 208.060 230.458 240.693 254.407 269.856 278.358 286.860 300.574 314.288 322.790 338.239 348.474" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">(b) Indirect Unit Architecture</text>
+    </g>
+  </g>
+  <g id="stream-code">
+    <rect x="1210.68" y="20.97" width="508.30" height="358.30" fill="#ffffff" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+    <g id="stream-code-line-1">
+      <text transform="translate(1221.550 59.480) scale(0.9625 1)" x="0.000 15.849 31.699 47.548 63.397 79.247 95.096 110.945 126.795 142.644 158.494 173.823 190.712 205.522 221.891 237.740 253.590 269.439 284.769 301.138 316.987" y="1 1 0 -0.5 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.5 0 0 0.5" font-family="Liberation Mono" font-size="26.465" fill="#3b7d22">// TC: Condition Tile</text>
+    </g>
+    <g id="stream-code-line-2">
+      <text transform="translate(1221.550 92.850) scale(0.9625 1)" x="0.000 15.849 31.699 47.548 63.397 79.247 95.096 110.945 127.314 142.644 158.494 174.343 190.192 206.042 221.371 237.740 253.590 269.439 285.288 301.138 316.987 332.836 348.686" y="1 1 0 -0.5 0 0 0 0 0 0 0 0.5 0 -0.5 0 0 0.5 0 -0.5 0 0 -0.5 -0.5" font-family="Liberation Mono" font-size="26.465" fill="#3b7d22">// TS: Value Tile (SST)</text>
+    </g>
+    <g id="stream-code-line-3">
+      <text transform="translate(1221.550 126.220) scale(0.9625 1)" x="0.000 15.849 31.699 47.548 63.397 79.247 95.096 110.945 126.795 142.644 159.013 173.823 190.192 206.561 222.410 237.221 253.590 269.439 285.288 301.138 316.468 332.836 348.686 364.535 380.384 396.234 412.083 427.932 443.782" y="1 1 0 -0.5 -0.5 0 0 -0.5 0.5 0 0 0 0 0 0 0 0 0 0 -0.5 0 0 0.5 0 -0.5 0 0 -0.5 -0.5" font-family="Liberation Mono" font-size="26.465" fill="#3b7d22">// TD: Destination Tile (SLD)</text>
+    </g>
+    <g id="stream-code-line-4">
+      <text transform="translate(1221.550 159.590) scale(0.9625 1)" x="0.000 15.849 31.699 47.548 62.878 79.247 95.096 110.945 126.795 142.644 158.494 174.343 190.192 206.042 221.891 237.740 253.070 269.439 285.808 300.618 316.987 332.836 348.686 365.055 380.384 396.753 412.083 427.932 443.782" y="1 1 0 0 0 0 0.5 0 0.5 0 0 0 0 0.5 0 0 0 0 1 0.5 0 0.5 0 -0.5 0 0 0 0 -0.5" font-family="Liberation Mono" font-size="26.465" fill="#3b7d22">// Single Loop: i from F to G</text>
+    </g>
+    <g id="stream-code-line-5">
+      <text transform="translate(1221.550 192.960) scale(0.9625 1)" x="-0.519 15.849 31.699 47.548 63.397" y="0 0 1 0 0" font-family="Liberation Mono" font-size="26.465" fill="#000000">i = 0</text>
+    </g>
+    <g id="stream-code-line-6">
+      <text transform="translate(1221.550 226.330) scale(0.9625 1)" x="0.519 15.849 31.179 47.548 62.878 79.247 95.096 110.945 126.795 142.644 159.013 174.862 190.192 205.522 221.891 237.740 253.590 268.400 285.288 301.138 317.506 332.836 348.166 364.535 380.384 396.234 412.083 427.932 443.782 459.631 475.481" y="1 0 0.5 -0.5 0 0 0 0 1 0 -0.5 0 0 0 0 0 0 1.5 0 -0.5 0 0 0 0 0 0 1.5 1 0 0 -0.5" font-family="Liberation Mono" font-size="26.465" fill="#000000">for(idx = F; idx &lt; G; idx += S)</text>
+    </g>
+    <g id="stream-code-line-7">
+      <text transform="translate(1252.060 259.700) scale(0.9625 1)" x="-0.519 16.369 31.699 47.548 63.397 79.247 95.096 110.426 126.795 142.644 159.013 173.823 189.673 206.561 221.891" y="0 1 0 -0.5 0 0 -0.5 0 -0.5 0 0 0 0 0 -0.5" font-family="Liberation Mono" font-size="26.465" fill="#000000">if (SPD[TC][i])</text>
+    </g>
+    <g id="stream-code-line-8">
+      <text transform="translate(1282.570 293.070) scale(0.9625 1)" x="0.000 15.849 31.699 47.029 63.397 79.247 95.616 110.426 126.275 143.164 158.494 174.343 190.192 206.042 221.891 237.740 254.109 268.919 284.769 301.138 316.987 333.356" y="0 0 -0.5 0 -0.5 -0.5 0 0 0 0 0 1 0 -0.5 0 0 -0.5 0 0 0 0 0" font-family="Liberation Mono" font-size="26.465" fill="#000000">SPD[TD][i] = BASE[idx]</text>
+      <text transform="translate(1633.435 293.070) scale(0.9625 1)" x="0.000 15.849 31.699 47.548 63.397" y="1 1 0 0 -0.5" font-family="Liberation Mono" font-size="26.465" fill="#3b7d22">//SLD</text>
+    </g>
+    <g id="stream-code-line-9">
+      <text transform="translate(1282.570 326.440) scale(0.9625 1)" x="0.000 15.849 31.699 48.068 62.878 78.727 95.096 110.945 127.314 142.644 158.494 174.343 190.192 206.042 221.891 237.221 253.590 269.439 285.808 300.618 316.468 333.356" y="-0.5 0 0 -0.5 0 0 0 0 0 0 1 0 0 0 -0.5 0 -0.5 0 0 0 0 0" font-family="Liberation Mono" font-size="26.465" fill="#000000">BASE[idx] = SPD[TS][i]</text>
+      <text transform="translate(1633.435 326.440) scale(0.9625 1)" x="0.000 15.849 31.699 47.548 63.397" y="1 1 0 0 -0.5" font-family="Liberation Mono" font-size="26.465" fill="#3b7d22">//SST</text>
+    </g>
+    <g id="stream-code-line-10">
+      <text transform="translate(1252.060 359.810) scale(0.9625 1)" x="-0.519 15.849 31.699" y="0 1.5 1.5" font-family="Liberation Mono" font-size="26.465" fill="#000000">i++</text>
+    </g>
+    <g id="stream-code-caption">
+      <text transform="translate(1274.860 423.635) scale(1.0 1)" x="0.000 10.235 23.949 34.184 41.919 59.109 67.611 77.846 91.560 105.274 129.224 136.959 159.357 174.806 183.308 191.810 199.545 216.735 232.184 247.633 261.347 269.849 278.351 293.800 309.249 322.963 331.465 339.967 348.469" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">(c) Stream Unit Functionality</text>
+    </g>
+  </g>
+  <g id="stream-unit">
+    <rect x="1722.68" y="20.97" width="331.00" height="358.30" fill="#f2f2f2" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+    <g id="stream-unit-connections">
+      <line x1="1805.6" y1="80" x2="1805.6" y2="116" stroke="#000000" stroke-width="1.53" />
+      <line x1="1805.6" y1="186" x2="1805.87" y2="217" stroke="#000000" stroke-width="1.53" />
+      <line x1="1977.5" y1="80" x2="1977.5" y2="116" stroke="#000000" stroke-width="1.53" />
+      <line x1="1977.5" y1="186" x2="1977.5" y2="217" stroke="#000000" stroke-width="1.53" />
+      <line x1="1876" y1="252.2" x2="1915" y2="252.2" stroke="#000000" stroke-width="1.53" />
+      <line x1="1977.5" y1="287" x2="1977.5" y2="319" stroke="#000000" stroke-width="1.53" />
+    </g>
+    <g id="stream-unit-scratchpad">
+      <rect x="1734.82" y="35.46" width="305.38" height="45.17" fill="#fff2cc" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+      <text transform="translate(1818.680 69.715) scale(1.0 1)" x="0.000 17.190 30.904 41.139 54.853 63.355 77.069 92.518 107.967 121.681" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Scratchpad</text>
+    </g>
+    <g id="stream-unit-controller">
+      <rect x="1734.82" y="115.35" width="141.56" height="70.78" fill="#ffffff" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+      <text transform="translate(1741.950 160.385) scale(1.0 1)" x="0.000 20.660 36.109 51.558 60.060 70.295 85.744 94.246 102.748 116.462" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Controller</text>
+    </g>
+    <g id="stream-unit-word-modifier">
+      <rect x="1914.47" y="115.35" width="126.06" height="70.78" fill="#ffffff" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+      <text transform="translate(1943.300 146.225) scale(1.0 1)" x="0.000 26.690 42.139 52.374" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Word</text>
+      <text transform="translate(1922.460 177.235) scale(1.0 1)" x="0.000 27.420 42.869 58.318 66.820 77.055 85.557 99.271" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Modifier</text>
+    </g>
+    <g id="stream-unit-address-generator">
+      <rect x="1735.15" y="216.8" width="141.23" height="70.79" fill="#ffffff" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+      <text transform="translate(1756.080 247.685) scale(1.0 1)" x="0.000 22.398 37.847 53.296 63.531 77.245 89.225" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Address</text>
+      <text transform="translate(1744.970 278.695) scale(1.0 1)" x="0.000 22.398 36.112 51.561 65.275 75.510 89.224 97.726 113.175" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Generator</text>
+    </g>
+    <g id="stream-unit-request-table">
+      <rect x="1914.47" y="216.8" width="126.06" height="70.79" fill="#ffffff" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+      <text transform="translate(1927.480 247.685) scale(1.0 1)" x="0.000 20.660 34.374 49.823 65.272 78.986 90.966" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Request</text>
+      <text transform="translate(1943.130 278.695) scale(1.0 1)" x="0.000 16.770 30.484 45.933 54.435" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Table</text>
+    </g>
+    <g id="stream-unit-interface">
+      <rect x="1734.82" y="318.26" width="305.71" height="45.17" fill="#d1e0e3" stroke="#000000" stroke-width="1.53" stroke-linejoin="round" />
+      <text transform="translate(1832.630 352.515) scale(1.0 1)" x="0.000 10.235 25.684 34.186 47.900 58.135 68.370 82.084 95.798" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">Interface</text>
+    </g>
+    <g id="stream-unit-caption">
+      <text transform="translate(1707.200 424.305) scale(1.0 1)" x="0.000 10.235 25.684 35.919 43.654 60.844 69.346 79.581 93.295 107.009 130.959 138.694 161.092 176.541 185.043 193.545 199.565 221.963 232.198 245.912 261.361 269.863 278.365 292.079 305.793 314.295 329.744 339.979" y="0" font-family="Nimbus Roman" font-size="31.01" fill="#000000">(d) Stream Unit Architecture</text>
+    </g>
+  </g>
+</svg>

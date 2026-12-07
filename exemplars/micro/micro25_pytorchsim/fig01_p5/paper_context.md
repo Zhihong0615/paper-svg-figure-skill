@@ -1,0 +1,11 @@
+# Paper Context — Figure 1
+- **Paper**: PyTorchSim: A Comprehensive, Fast, and Accurate NPU Simulation Framework
+- **Venue**: micro 2025
+- **PDF**: `pdf/micro/micro25_pytorchsim.pdf`
+
+## Caption
+> Figure 1: Overview of PyTorchSim framework.
+
+## Citing Paragraphs in Paper
+- **[p.4]** PyTorchSim consists of a request generator/scheduler, a com- piler backend for PyTorch 2, and NPU functional/timing models, including Spike, Gem5, and TOGSim (Fig. 1). We employ the com- piled mode of PyTorch 2 to enable NPU simulation without DNN model code modification, while properly modeling the impact of the compiler optimizations and supporting DNN training. The only changes required in the PyTorch code are specifying our simu- lated NPU as the target device, importing the device library, and choosing this device in the beginning. Among different compila- tion approaches for PyTorch, we adopt Inductor introduced with PyTorch 2, considering its broad adoption in deep learning, and we extend it for NPU simulation. Our backend for Inductor takes the Aten IR and loop-level IR, lowers them through MLIR and LLVM IR, and generates machine code for our target NPU architecture. Our target NPU architecture is based on a customized RISC-V ISA with vector extension, which includes a rich set of instructions
+- **[p.9]** Our load generator (Fig. 1) takes the user’s DNN request profile describing DNN model, input data, and request arrival time distri- bution. Requests are then generated and pushed to one or multi- ple request queues for single-user and multi-model scenarios. The scheduler can choose requests from the queues and create a batch of requests that use the same DNN. Depending on the batch size, the tensor size and tiling method can change. Thus, the backend compiler will be triggered for new batch sizes, and the compiled code and the TOG will be kept in a TOG cache such that it can be reused for later requests with the same batch size and DNN. To allocate memory for each kernel, we use PyTorch’s memory allo- cator provided for GPUs [11]. For multi-model tenancy, NPU can be partitioned to associate each subset of cores with a different re- quest queue. The scheduler implements different policies, including temporal sharing and spatial sharing, while maximizing batching.

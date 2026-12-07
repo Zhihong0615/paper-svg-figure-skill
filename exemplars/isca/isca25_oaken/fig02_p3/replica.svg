@@ -1,0 +1,352 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2138" height="600" viewBox="0 0 2138 600">
+  <title>LLM decoding and multi-head attention for three batched requests</title>
+  <rect x="0" y="0" width="2138" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="0.94" />
+  <g id="autoregressive-inference">
+    <rect x="24.4" y="443.8" width="500.6" height="41.1" rx="0" fill="#d8d8d8" stroke="none" stroke-width="0.94" />
+    <polyline points="204.4,38.5 204.4,524" fill="none" stroke="#7e7e7e" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="8.1 8.95" stroke-linecap="round" />
+    <text transform="translate(105.906 53.959) scale(0.965 0.94)" text-anchor="middle" font-family="Inter" font-size="24" font-weight="normal" fill="#000000">Input Token(s)</text>
+    <text transform="translate(96.555 429.888) scale(1.036 0.932)" text-anchor="middle" font-family="Inter" font-size="24" font-weight="normal" fill="#000000">Output Token</text>
+    <rect x="41.800000000000004" y="65.9" width="134.4" height="26.9" rx="0" fill="#d8d8d8" stroke="#000000" stroke-width="0.94" />
+    <rect x="41.800000000000004" y="92.80000000000001" width="134.4" height="26.9" rx="0" fill="#d8d8d8" stroke="#000000" stroke-width="0.94" />
+    <rect x="41.800000000000004" y="119.7" width="134.4" height="26.9" rx="0" fill="#d8d8d8" stroke="#000000" stroke-width="0.94" />
+    <rect x="41.800000000000004" y="146.6" width="134.4" height="26.9" rx="0" fill="#d8d8d8" stroke="#000000" stroke-width="0.94" />
+    <rect x="36.5" y="71.2" width="134.4" height="26.9" rx="0" fill="#f2f2f2" stroke="#000000" stroke-width="0.94" />
+    <rect x="36.5" y="98.1" width="134.4" height="26.9" rx="0" fill="#f2f2f2" stroke="#000000" stroke-width="0.94" />
+    <rect x="36.5" y="125.0" width="134.4" height="26.9" rx="0" fill="#f2f2f2" stroke="#000000" stroke-width="0.94" />
+    <rect x="36.5" y="151.89999999999998" width="134.4" height="26.9" rx="0" fill="#f2f2f2" stroke="#000000" stroke-width="0.94" />
+    <rect x="31.200000000000003" y="76.5" width="134.4" height="26.9" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.94" />
+    <text transform="translate(98.397 97.863) scale(1.018 1.004)" text-anchor="middle" font-family="Liberation Serif" font-size="26" font-weight="normal" fill="#000000">Oaken</text>
+    <rect x="31.200000000000003" y="103.4" width="134.4" height="26.9" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.94" />
+    <text transform="translate(98.415 124.857) scale(1.022 0.964)" text-anchor="middle" font-family="Liberation Serif" font-size="26" font-weight="normal" fill="#000000">means</text>
+    <rect x="31.200000000000003" y="130.3" width="134.4" height="26.9" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.94" />
+    <text transform="translate(98.225 151.801) scale(1.021 0.96)" text-anchor="middle" font-family="Liberation Serif" font-size="26" font-weight="normal" fill="#000000">made</text>
+    <rect x="31.200000000000003" y="157.2" width="134.4" height="26.9" rx="0" fill="#ffffff" stroke="#000000" stroke-width="0.94" />
+    <text transform="translate(98.591 178.947) scale(1.028 0.988)" text-anchor="middle" font-family="Liberation Serif" font-size="26" font-weight="normal" fill="#000000">of</text>
+    <polyline points="102,184 102.0,200.9" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="102,207.6 95.3,200.9 108.7,200.9" fill="#000000" />
+    <g id="decode-step-0">
+      <rect x="27.700000000000003" y="198.6" width="148.6" height="197.5" rx="3" fill="none" stroke="#000000" stroke-width="0.94" />
+      <rect x="35.25" y="207.5" width="133.5" height="40" rx="3" fill="#f2f2f2" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(102.264 235.755) scale(0.899 0.93)" text-anchor="middle" font-family="DejaVu Sans" font-size="24" font-weight="normal" fill="#000000">Decoder 1</text>
+      <rect x="35.25" y="275.6" width="133.5" height="40" rx="3" fill="#f2f2f2" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(102.225 303.764) scale(0.898 0.934)" text-anchor="middle" font-family="DejaVu Sans" font-size="24" font-weight="normal" fill="#000000">Decoder 2</text>
+      <rect x="35.25" y="347.5" width="133.5" height="40" rx="3" fill="#f2f2f2" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(101.663 375.631) scale(0.9 0.932)" text-anchor="middle" font-family="DejaVu Sans" font-size="24" font-weight="normal" fill="#000000">Decoder N</text>
+      <polyline points="102,247.5 102.0,268.90000000000003" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+      <polygon points="102,275.6 95.3,268.90000000000003 108.7,268.90000000000003" fill="#000000" />
+      <circle cx="103.2" cy="325.2" r="1.4" fill="#000000" />
+      <circle cx="103.2" cy="331.7" r="1.4" fill="#000000" />
+      <circle cx="103.2" cy="338.2" r="1.4" fill="#000000" />
+      <polyline points="102,387.5 102.0,441.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+      <polygon points="102,447.7 95.3,441.0 108.7,441.0" fill="#000000" />
+      <rect x="40.8" y="447.9" width="134.4" height="26.8" rx="0" fill="#9cc3e4" stroke="#000000" stroke-width="0.94" />
+      <rect x="37.8" y="450.9" width="134.4" height="26.8" rx="0" fill="#bcd6ed" stroke="#000000" stroke-width="0.94" />
+      <rect x="34.8" y="453.9" width="134.4" height="26.8" rx="0" fill="#ddebf6" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(102.028 475.202) scale(1.003 0.975)" text-anchor="middle" font-family="Liberation Serif" font-size="26" font-weight="normal" fill="#000000">oak</text>
+      <polyline points="175,467.6 221,467.6 221,62 301,62 301.0,86.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+      <polygon points="301,92.7 294.3,86.0 307.7,86.0" fill="#000000" />
+    </g>
+    <g id="decode-step-1">
+      <rect x="253.25" y="93.0" width="107.5" height="31.6" rx="0" fill="#9cc3e4" stroke="#000000" stroke-width="0.94" />
+      <rect x="250.25" y="96.0" width="107.5" height="31.6" rx="0" fill="#bcd6ed" stroke="#000000" stroke-width="0.94" />
+      <rect x="247.25" y="99.0" width="107.5" height="31.6" rx="0" fill="#ddebf6" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(301.028 122.802) scale(1.003 0.975)" text-anchor="middle" font-family="Liberation Serif" font-size="26" font-weight="normal" fill="#000000">oak</text>
+      <polyline points="301,131 301.0,172.3" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+      <polygon points="301,179 294.3,172.3 307.7,172.3" fill="#000000" />
+      <rect x="235.7" y="164.4" width="130.6" height="248" rx="3" fill="none" stroke="#000000" stroke-width="0.94" />
+      <rect x="242.4" y="179" width="117.2" height="45.4" rx="3" fill="#f2f2f2" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(301.264 209.955) scale(0.899 0.93)" text-anchor="middle" font-family="DejaVu Sans" font-size="24" font-weight="normal" fill="#000000">Decoder 1</text>
+      <rect x="242.4" y="256.1" width="117.2" height="45.4" rx="3" fill="#f2f2f2" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(301.225 286.964) scale(0.898 0.934)" text-anchor="middle" font-family="DejaVu Sans" font-size="24" font-weight="normal" fill="#000000">Decoder 2</text>
+      <rect x="242.4" y="352.1" width="117.2" height="45.4" rx="3" fill="#f2f2f2" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(300.663 382.931) scale(0.9 0.932)" text-anchor="middle" font-family="DejaVu Sans" font-size="24" font-weight="normal" fill="#000000">Decoder N</text>
+      <polyline points="301,224.4 301.0,249.40000000000003" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+      <polygon points="301,256.1 294.3,249.40000000000003 307.7,249.40000000000003" fill="#000000" />
+      <circle cx="306" cy="322.4" r="1.4" fill="#000000" />
+      <circle cx="306" cy="328.9" r="1.4" fill="#000000" />
+      <circle cx="306" cy="335.4" r="1.4" fill="#000000" />
+      <polyline points="301,397.5 301.0,441.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+      <polygon points="301,447.7 294.3,441.0 307.7,441.0" fill="#000000" />
+      <rect x="253.25" y="447.9" width="107.5" height="26.8" rx="0" fill="#9cc3e4" stroke="#000000" stroke-width="0.94" />
+      <rect x="250.25" y="450.9" width="107.5" height="26.8" rx="0" fill="#bcd6ed" stroke="#000000" stroke-width="0.94" />
+      <rect x="247.25" y="453.9" width="107.5" height="26.8" rx="0" fill="#ddebf6" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(300.908 474.776) scale(1.008 0.973)" text-anchor="middle" font-family="Liberation Serif" font-size="26" font-weight="normal" fill="#000000">trees</text>
+      <polyline points="360,469.3 382.5,469.3 382.5,62 460.4,62 460.4,86.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+      <polygon points="460.4,92.7 453.7,86.0 467.09999999999997,86.0" fill="#000000" />
+    </g>
+    <g id="decode-step-2">
+      <rect x="412.65" y="93.0" width="107.5" height="31.6" rx="0" fill="#9cc3e4" stroke="#000000" stroke-width="0.94" />
+      <rect x="409.65" y="96.0" width="107.5" height="31.6" rx="0" fill="#bcd6ed" stroke="#000000" stroke-width="0.94" />
+      <rect x="406.65" y="99.0" width="107.5" height="31.6" rx="0" fill="#ddebf6" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(460.308 122.376) scale(1.008 0.973)" text-anchor="middle" font-family="Liberation Serif" font-size="26" font-weight="normal" fill="#000000">trees</text>
+      <polyline points="460.4,131 460.4,172.3" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+      <polygon points="460.4,179 453.7,172.3 467.09999999999997,172.3" fill="#000000" />
+      <rect x="395.09999999999997" y="164.4" width="130.6" height="248" rx="3" fill="none" stroke="#000000" stroke-width="0.94" />
+      <rect x="401.79999999999995" y="179" width="117.2" height="45.4" rx="3" fill="#f2f2f2" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(460.664 209.955) scale(0.899 0.93)" text-anchor="middle" font-family="DejaVu Sans" font-size="24" font-weight="normal" fill="#000000">Decoder 1</text>
+      <rect x="401.79999999999995" y="256.1" width="117.2" height="45.4" rx="3" fill="#f2f2f2" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(460.625 286.964) scale(0.898 0.934)" text-anchor="middle" font-family="DejaVu Sans" font-size="24" font-weight="normal" fill="#000000">Decoder 2</text>
+      <rect x="401.79999999999995" y="352.1" width="117.2" height="45.4" rx="3" fill="#f2f2f2" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(460.063 382.931) scale(0.9 0.932)" text-anchor="middle" font-family="DejaVu Sans" font-size="24" font-weight="normal" fill="#000000">Decoder N</text>
+      <polyline points="460.4,224.4 460.4,249.40000000000003" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+      <polygon points="460.4,256.1 453.7,249.40000000000003 467.09999999999997,249.40000000000003" fill="#000000" />
+      <circle cx="465.4" cy="322.4" r="1.4" fill="#000000" />
+      <circle cx="465.4" cy="328.9" r="1.4" fill="#000000" />
+      <circle cx="465.4" cy="335.4" r="1.4" fill="#000000" />
+      <polyline points="460.4,397.5 460.4,441.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+      <polygon points="460.4,447.7 453.7,441.0 467.09999999999997,441.0" fill="#000000" />
+      <rect x="412.65" y="447.9" width="107.5" height="26.8" rx="0" fill="#9cc3e4" stroke="#000000" stroke-width="0.94" />
+      <rect x="409.65" y="450.9" width="107.5" height="26.8" rx="0" fill="#bcd6ed" stroke="#000000" stroke-width="0.94" />
+      <rect x="406.65" y="453.9" width="107.5" height="26.8" rx="0" fill="#ddebf6" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(460.288 475.053) scale(0.93 0.949)" text-anchor="middle" font-family="Liberation Serif" font-size="26" font-weight="normal" fill="#000000">.</text>
+    </g>
+    <text transform="translate(114.644 520.846) scale(1.041 1.0)" text-anchor="middle" font-family="Lato" font-size="27" font-weight="normal" fill="#000000">Prefill Phase</text>
+    <text transform="translate(376.294 521.023) scale(0.92 0.952)" text-anchor="middle" font-family="DejaVu Sans" font-size="27" font-weight="normal" fill="#000000">Generation Phase</text>
+    <text transform="translate(394.900 574.464) scale(0.977 0.996)" text-anchor="middle" font-family="Inter" font-size="29" font-weight="normal" fill="#000000">(a)</text>
+  </g>
+  <g id="batched-attention">
+    <rect x="802.5" y="147.6" width="290" height="389.5" rx="6" fill="#fef7f1" stroke="none" stroke-width="0.94" />
+    <rect x="1104" y="147.6" width="713" height="389.5" rx="6" fill="#fdf7f7" stroke="none" stroke-width="0.94" />
+    <rect x="1828" y="147.6" width="290" height="389.5" rx="6" fill="#faf8fd" stroke="none" stroke-width="0.94" />
+    <polyline points="1098.1,144.5 1098.1,537.5" fill="none" stroke="#7e7e7e" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="8.1 8.95" stroke-linecap="round" />
+    <polyline points="1823,147.8 1823,532" fill="none" stroke="#7e7e7e" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="8.1 8.95" stroke-linecap="round" />
+    <g id="qkv-linear-transform">
+      <text transform="translate(847.363 216.945) scale(1.083 1.04)" text-anchor="middle" font-family="Lato" font-size="23" font-weight="normal" fill="#7e7e7e">Input</text>
+      <text transform="translate(847.731 240.694) scale(0.949 0.967)" text-anchor="middle" font-family="DejaVu Sans" font-size="23" font-weight="normal" fill="#7e7e7e">Hidden</text>
+      <text transform="translate(847.387 264.955) scale(1.093 1.036)" text-anchor="middle" font-family="Lato" font-size="23" font-weight="normal" fill="#7e7e7e">States</text>
+      <rect x="807.5" y="280.3" width="75" height="26.9" rx="0" fill="#fff2cc" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(845.045 302.136) scale(0.952 1.009)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">E<tspan font-size="16.0" dy="4">1</tspan></text>
+      <rect x="807.5" y="307.2" width="75" height="26.9" rx="0" fill="#ffd864" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(844.867 329.060) scale(0.93 1.022)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">E<tspan font-size="16.0" dy="4">2</tspan></text>
+      <rect x="807.5" y="334.1" width="75" height="26.9" rx="0" fill="#f2b600" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(844.827 355.893) scale(0.832 1.05)" text-anchor="middle" font-family="Liberation Sans" font-size="25" font-weight="normal" fill="#000000">E<tspan font-size="16.0" dy="4">3</tspan></text>
+      <text transform="translate(896.095 330.494) scale(1.046 1.037)" text-anchor="middle" font-family="Inter" font-size="28" font-weight="normal" fill="#000000">×</text>
+      <rect x="909.3" y="181.6" width="75.2" height="75.2" rx="0" fill="#d8d8d8" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(946.964 228.042) scale(1.022 0.992)" text-anchor="middle" font-family="Inter" font-size="25" font-weight="normal" fill="#000000">W<tspan font-size="16.0" dy="4">Q</tspan></text>
+      <text transform="translate(998.878 228.626) scale(1.04 1.024)" text-anchor="middle" font-family="Inter" font-size="24" font-weight="bold" fill="#000000">=</text>
+      <rect x="1011.5" y="179.0" width="75.2" height="26.9" rx="0" fill="#ebf0df" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(1049.285 201.478) scale(0.971 0.996)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">Q<tspan font-size="16.0" dy="4">1</tspan></text>
+      <rect x="1011.5" y="205.9" width="75.2" height="26.9" rx="0" fill="#a8cf8c" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(1048.849 228.124) scale(0.933 1.024)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">Q<tspan font-size="16.0" dy="4">2</tspan></text>
+      <rect x="1011.5" y="232.8" width="75.2" height="26.9" rx="0" fill="#7eba56" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(1048.823 254.926) scale(0.935 1.009)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">Q<tspan font-size="16.0" dy="4">3</tspan></text>
+      <rect x="909.3" y="282.8" width="75.2" height="75.2" rx="0" fill="#d8d8d8" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(947.424 329.187) scale(1.006 0.986)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">W<tspan font-size="16.0" dy="4">K</tspan></text>
+      <text transform="translate(998.878 329.826) scale(1.04 1.024)" text-anchor="middle" font-family="Inter" font-size="24" font-weight="bold" fill="#000000">=</text>
+      <rect x="1011.5" y="280.3" width="75.2" height="26.9" rx="0" fill="#ebf0df" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(1049.279 302.765) scale(0.903 1.043)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">K<tspan font-size="16.0" dy="4">1</tspan></text>
+      <rect x="1011.5" y="307.2" width="75.2" height="26.9" rx="0" fill="#a8cf8c" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(1049.147 329.229) scale(0.892 1.011)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">K<tspan font-size="16.0" dy="4">2</tspan></text>
+      <rect x="1011.5" y="334.1" width="75.2" height="26.9" rx="0" fill="#7eba56" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(1049.079 356.157) scale(0.884 1.002)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">K<tspan font-size="16.0" dy="4">3</tspan></text>
+      <rect x="909.3" y="381.5" width="75.2" height="75.2" rx="0" fill="#d8d8d8" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(947.631 427.848) scale(1.025 1.041)" text-anchor="middle" font-family="Liberation Sans" font-size="25" font-weight="normal" fill="#000000">W<tspan font-size="16.0" dy="4">V</tspan></text>
+      <text transform="translate(998.878 428.526) scale(1.04 1.024)" text-anchor="middle" font-family="Inter" font-size="24" font-weight="bold" fill="#000000">=</text>
+      <rect x="1011.5" y="377.7" width="75.2" height="26.9" rx="0" fill="#ebf0df" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(1049.915 399.936) scale(0.946 1.011)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">V<tspan font-size="16.0" dy="4">1</tspan></text>
+      <rect x="1011.5" y="404.59999999999997" width="75.2" height="26.9" rx="0" fill="#a8cf8c" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(1048.941 427.010) scale(0.969 1.069)" text-anchor="middle" font-family="Liberation Sans" font-size="25" font-weight="normal" fill="#000000">V<tspan font-size="16.0" dy="4">2</tspan></text>
+      <rect x="1011.5" y="431.5" width="75.2" height="26.9" rx="0" fill="#7eba56" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(1048.842 453.828) scale(0.957 1.05)" text-anchor="middle" font-family="Liberation Sans" font-size="25" font-weight="normal" fill="#000000">V<tspan font-size="16.0" dy="4">3</tspan></text>
+      <text transform="translate(949.118 490.104) scale(0.824 0.978)" text-anchor="middle" font-family="DejaVu Sans" font-size="27" font-weight="bold" fill="#bf0000">Shared</text>
+      <text transform="translate(954.223 522.098) scale(1.033 1.027)" text-anchor="middle" font-family="Lato" font-size="27" font-weight="normal" fill="#000000">Activation-Weight</text>
+    </g>
+    <g id="per-request-attention">
+      <text transform="translate(1479.781 189.992) scale(1.065 1.038)" text-anchor="middle" font-family="Lato" font-size="23" font-weight="normal" fill="#7e7e7e">Score</text>
+      <text transform="translate(1772.501 189.974) scale(0.942 0.969)" text-anchor="middle" font-family="DejaVu Sans" font-size="23" font-weight="normal" fill="#7e7e7e">Context</text>
+      <g id="request-1">
+        <text transform="translate(1161.421 225.087) scale(1.078 1.025)" text-anchor="middle" font-family="Lato" font-size="23.5" font-weight="bold" fill="#000000">Softmax (</text>
+        <rect x="1218.2" y="203.2" width="75.3" height="27.2" rx="0" fill="#ebf0df" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1256.035 225.828) scale(0.971 0.996)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">Q<tspan font-size="16.0" dy="4">1</tspan></text>
+        <text transform="translate(1305.595 225.494) scale(1.046 1.037)" text-anchor="middle" font-family="Inter" font-size="28" font-weight="normal" fill="#000000">×</text>
+        <rect x="1317.4" y="179.8" width="96.9" height="75.3" rx="0" fill="#eff4fb" stroke="none" stroke-width="0.94" />
+        <rect x="1392.5000000000002" y="179.8" width="21.799999999999955" height="75.3" rx="0" fill="#ebf0df" stroke="none" stroke-width="0.94" />
+        <polyline points="1392.5000000000002,179.8 1392.5000000000002,255.10000000000002" fill="none" stroke="#7e7e7e" stroke-width="0.9" stroke-linejoin="round" stroke-dasharray="0.4 2" stroke-linecap="round" />
+        <rect x="1317.4" y="179.8" width="96.9" height="75.3" rx="0" fill="none" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1370.386 226.064) scale(0.882 1.043)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">K<tspan font-size="16.0" dy="4">1</tspan><tspan font-size="16.0" dy="-16">T</tspan></text>
+        <rect x="1642.3" y="168.6" width="69.7" height="91.3" rx="0" fill="#eff4fb" stroke="none" stroke-width="0.94" />
+        <rect x="1642.3" y="238.39999999999998" width="69.7" height="21.5" rx="0" fill="#ebf0df" stroke="none" stroke-width="0.94" />
+        <polyline points="1642.3,238.39999999999998 1712.0,238.39999999999998" fill="none" stroke="#7e7e7e" stroke-width="0.9" stroke-linejoin="round" stroke-dasharray="0.4 2" stroke-linecap="round" />
+        <rect x="1642.3" y="168.6" width="69.7" height="91.3" rx="0" fill="none" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1677.965 223.586) scale(0.946 1.011)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">V<tspan font-size="16.0" dy="4">1</tspan></text>
+        <text transform="translate(1427.677 226.553) scale(1.031 1.114)" text-anchor="middle" font-family="Lato" font-size="24" font-weight="bold" fill="#000000">)=</text>
+        <rect x="1441.3" y="201.6" width="80.6" height="27" rx="0" fill="#fff2cc" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1481.591 224.031) scale(0.979 1.015)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">S<tspan font-size="16.0" dy="4">1</tspan></text>
+        <rect x="1537.6" y="201.6" width="80.6" height="27" rx="0" fill="#fff2cc" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1577.891 224.031) scale(0.979 1.015)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">S<tspan font-size="16.0" dy="4">1</tspan></text>
+        <text transform="translate(1528.883 229.546) scale(0.801 0.801)" text-anchor="middle" font-family="DejaVu Sans" font-size="27" font-weight="bold" fill="#000000">,</text>
+        <text transform="translate(1630.095 222.494) scale(1.046 1.037)" text-anchor="middle" font-family="Inter" font-size="28" font-weight="normal" fill="#000000">×</text>
+        <text transform="translate(1727.078 222.826) scale(1.04 1.024)" text-anchor="middle" font-family="Inter" font-size="23" font-weight="bold" fill="#000000">=</text>
+        <rect x="1738.7" y="201.2" width="75.1" height="27" rx="0" fill="#fff2cc" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1776.398 223.635) scale(0.885 0.966)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">C<tspan font-size="16.0" dy="4">1</tspan></text>
+      </g>
+      <g id="request-2">
+        <text transform="translate(1161.421 327.087) scale(1.078 1.025)" text-anchor="middle" font-family="Lato" font-size="23.5" font-weight="bold" fill="#000000">Softmax (</text>
+        <rect x="1218.2" y="305.2" width="75.3" height="27.2" rx="0" fill="#a8cf8c" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1255.599 327.574) scale(0.933 1.024)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">Q<tspan font-size="16.0" dy="4">2</tspan></text>
+        <text transform="translate(1305.595 327.494) scale(1.046 1.037)" text-anchor="middle" font-family="Inter" font-size="28" font-weight="normal" fill="#000000">×</text>
+        <rect x="1317.4" y="282" width="96.9" height="75.3" rx="0" fill="#cde1f2" stroke="none" stroke-width="0.94" />
+        <rect x="1392.5000000000002" y="282" width="21.799999999999955" height="75.3" rx="0" fill="#a8cf8c" stroke="none" stroke-width="0.94" />
+        <polyline points="1392.5000000000002,282 1392.5000000000002,357.3" fill="none" stroke="#7e7e7e" stroke-width="0.9" stroke-linejoin="round" stroke-dasharray="0.4 2" stroke-linecap="round" />
+        <rect x="1317.4" y="282" width="96.9" height="75.3" rx="0" fill="none" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1370.355 328.105) scale(0.88 1.045)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">K<tspan font-size="16.0" dy="4">2</tspan><tspan font-size="16.0" dy="-16">T</tspan></text>
+        <rect x="1642.3" y="271.4" width="69.7" height="91.3" rx="0" fill="#cde0f2" stroke="none" stroke-width="0.94" />
+        <rect x="1642.3" y="341.2" width="69.7" height="21.5" rx="0" fill="#a7d08c" stroke="none" stroke-width="0.94" />
+        <polyline points="1642.3,341.2 1712.0,341.2" fill="none" stroke="#7e7e7e" stroke-width="0.9" stroke-linejoin="round" stroke-dasharray="0.4 2" stroke-linecap="round" />
+        <rect x="1642.3" y="271.4" width="69.7" height="91.3" rx="0" fill="none" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1676.991 322.060) scale(0.969 1.069)" text-anchor="middle" font-family="Liberation Sans" font-size="25" font-weight="normal" fill="#000000">V<tspan font-size="16.0" dy="4">2</tspan></text>
+        <text transform="translate(1427.677 328.553) scale(1.031 1.114)" text-anchor="middle" font-family="Lato" font-size="24" font-weight="bold" fill="#000000">)=</text>
+        <rect x="1440.4" y="303.8" width="80.6" height="27" rx="0" fill="#fde499" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1480.619 326.070) scale(0.948 1.02)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">S<tspan font-size="16.0" dy="4">2</tspan></text>
+        <rect x="1536.8" y="303.8" width="80.6" height="27" rx="0" fill="#fde499" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1577.019 326.070) scale(0.948 1.02)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">S<tspan font-size="16.0" dy="4">2</tspan></text>
+        <text transform="translate(1528.883 331.546) scale(0.801 0.801)" text-anchor="middle" font-family="DejaVu Sans" font-size="27" font-weight="bold" fill="#000000">,</text>
+        <text transform="translate(1630.095 324.494) scale(1.046 1.037)" text-anchor="middle" font-family="Inter" font-size="28" font-weight="normal" fill="#000000">×</text>
+        <text transform="translate(1727.078 324.826) scale(1.04 1.024)" text-anchor="middle" font-family="Inter" font-size="23" font-weight="bold" fill="#000000">=</text>
+        <rect x="1738.7" y="303.40000000000003" width="75.1" height="27" rx="0" fill="#ffd864" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1776.334 325.453) scale(0.876 0.979)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">C<tspan font-size="16.0" dy="4">2</tspan></text>
+      </g>
+      <g id="request-3">
+        <text transform="translate(1161.421 428.087) scale(1.078 1.025)" text-anchor="middle" font-family="Lato" font-size="23.5" font-weight="bold" fill="#000000">Softmax (</text>
+        <rect x="1218.2" y="406.2" width="75.3" height="27.2" rx="0" fill="#7eba56" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1255.573 428.476) scale(0.935 1.009)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">Q<tspan font-size="16.0" dy="4">3</tspan></text>
+        <text transform="translate(1305.595 428.494) scale(1.046 1.037)" text-anchor="middle" font-family="Inter" font-size="28" font-weight="normal" fill="#000000">×</text>
+        <rect x="1317.4" y="382.3" width="96.9" height="75.3" rx="0" fill="#9cc3e4" stroke="none" stroke-width="0.94" />
+        <rect x="1392.5000000000002" y="382.3" width="21.799999999999955" height="75.3" rx="0" fill="#7eba56" stroke="none" stroke-width="0.94" />
+        <polyline points="1392.5000000000002,382.3 1392.5000000000002,457.6" fill="none" stroke="#7e7e7e" stroke-width="0.9" stroke-linejoin="round" stroke-dasharray="0.4 2" stroke-linecap="round" />
+        <rect x="1317.4" y="382.3" width="96.9" height="75.3" rx="0" fill="none" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1370.062 429.043) scale(0.893 0.992)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">K<tspan font-size="16.0" dy="4">3</tspan><tspan font-size="16.0" dy="-16">T</tspan></text>
+        <rect x="1642.3" y="371.8" width="69.7" height="91.3" rx="0" fill="#9cc3e4" stroke="none" stroke-width="0.94" />
+        <rect x="1642.3" y="441.6" width="69.7" height="21.5" rx="0" fill="#7eba56" stroke="none" stroke-width="0.94" />
+        <polyline points="1642.3,441.6 1712.0,441.6" fill="none" stroke="#7e7e7e" stroke-width="0.9" stroke-linejoin="round" stroke-dasharray="0.4 2" stroke-linecap="round" />
+        <rect x="1642.3" y="371.8" width="69.7" height="91.3" rx="0" fill="none" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1676.892 425.178) scale(0.957 1.05)" text-anchor="middle" font-family="Liberation Sans" font-size="25" font-weight="normal" fill="#000000">V<tspan font-size="16.0" dy="4">3</tspan></text>
+        <text transform="translate(1427.677 429.553) scale(1.031 1.114)" text-anchor="middle" font-family="Lato" font-size="24" font-weight="bold" fill="#000000">)=</text>
+        <rect x="1440.4" y="405.2" width="80.6" height="27" rx="0" fill="#ffbf00" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1480.797 426.957) scale(0.829 0.981)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">S<tspan font-size="16.0" dy="4">3</tspan></text>
+        <rect x="1536.8" y="405.2" width="80.6" height="27" rx="0" fill="#ffbf00" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1577.197 426.957) scale(0.829 0.981)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">S<tspan font-size="16.0" dy="4">3</tspan></text>
+        <text transform="translate(1528.883 432.546) scale(0.801 0.801)" text-anchor="middle" font-family="DejaVu Sans" font-size="27" font-weight="bold" fill="#000000">,</text>
+        <text transform="translate(1630.095 425.494) scale(1.046 1.037)" text-anchor="middle" font-family="Inter" font-size="28" font-weight="normal" fill="#000000">×</text>
+        <text transform="translate(1727.078 425.826) scale(1.04 1.024)" text-anchor="middle" font-family="Inter" font-size="23" font-weight="bold" fill="#000000">=</text>
+        <rect x="1738.7" y="404.8" width="75.1" height="27" rx="0" fill="#f2b600" stroke="#000000" stroke-width="0.94" />
+        <text transform="translate(1776.251 426.720) scale(0.868 0.98)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">C<tspan font-size="16.0" dy="4">3</tspan></text>
+      </g>
+      <text transform="translate(1365.881 490.116) scale(0.962 0.991)" text-anchor="middle" font-family="Inter" font-size="27" font-weight="bold" fill="#bf0000">Not Shared</text>
+      <text transform="translate(1677.081 490.116) scale(0.962 0.991)" text-anchor="middle" font-family="Inter" font-size="27" font-weight="bold" fill="#bf0000">Not Shared</text>
+      <text transform="translate(1462.781 522.050) scale(1.023 1.022)" text-anchor="middle" font-family="Lato" font-size="27" font-weight="normal" fill="#000000">Activation-Activation</text>
+    </g>
+    <g id="output-projection">
+      <rect x="1834.2" y="275.6" width="75.2" height="26.9" rx="0" fill="#fff2cc" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(1871.948 297.985) scale(0.885 0.966)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">C<tspan font-size="16.0" dy="4">1</tspan></text>
+      <rect x="1834.2" y="302.5" width="75.2" height="26.9" rx="0" fill="#ffd864" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(1871.884 324.503) scale(0.876 0.979)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">C<tspan font-size="16.0" dy="4">2</tspan></text>
+      <rect x="1834.2" y="329.40000000000003" width="75.2" height="26.9" rx="0" fill="#f2b600" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(1871.801 351.270) scale(0.868 0.98)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">C<tspan font-size="16.0" dy="4">3</tspan></text>
+      <text transform="translate(1922.095 324.494) scale(1.046 1.037)" text-anchor="middle" font-family="Inter" font-size="28" font-weight="normal" fill="#000000">×</text>
+      <rect x="1933.6" y="279.2" width="75.1" height="75.2" rx="0" fill="#d8d8d8" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(1970.809 325.944) scale(1.073 1.054)" text-anchor="middle" font-family="Liberation Sans" font-size="25" font-weight="normal" fill="#000000">W<tspan font-size="16.0" dy="4">o</tspan></text>
+      <text transform="translate(2025.278 322.826) scale(1.04 1.024)" text-anchor="middle" font-family="Inter" font-size="23" font-weight="bold" fill="#000000">=</text>
+      <rect x="2040.9" y="274.8" width="75.2" height="26.9" rx="0" fill="#fff2cc" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(2078.545 296.636) scale(0.952 1.009)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">E<tspan font-size="16.0" dy="4">1</tspan></text>
+      <rect x="2040.9" y="301.7" width="75.2" height="26.9" rx="0" fill="#ffd864" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(2078.367 323.560) scale(0.93 1.022)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">E<tspan font-size="16.0" dy="4">2</tspan></text>
+      <rect x="2040.9" y="328.6" width="75.2" height="26.9" rx="0" fill="#f2b600" stroke="#000000" stroke-width="0.94" />
+      <text transform="translate(2078.327 350.393) scale(0.832 1.05)" text-anchor="middle" font-family="Liberation Sans" font-size="25" font-weight="normal" fill="#000000">E<tspan font-size="16.0" dy="4">3</tspan></text>
+      <text transform="translate(2077.454 213.924) scale(0.961 0.972)" text-anchor="middle" font-family="DejaVu Sans" font-size="23" font-weight="normal" fill="#7e7e7e">Output</text>
+      <text transform="translate(2077.231 237.194) scale(0.949 0.967)" text-anchor="middle" font-family="DejaVu Sans" font-size="23" font-weight="normal" fill="#7e7e7e">Hidden</text>
+      <text transform="translate(2076.887 260.955) scale(1.093 1.036)" text-anchor="middle" font-family="Lato" font-size="23" font-weight="normal" fill="#7e7e7e">States</text>
+      <text transform="translate(1971.618 383.104) scale(0.824 0.978)" text-anchor="middle" font-family="DejaVu Sans" font-size="27" font-weight="bold" fill="#bf0000">Shared</text>
+      <text transform="translate(1971.223 522.098) scale(1.033 1.027)" text-anchor="middle" font-family="Lato" font-size="27" font-weight="normal" fill="#000000">Activation-Weight</text>
+    </g>
+    <text transform="translate(1461.394 574.442) scale(0.908 0.999)" text-anchor="middle" font-family="DejaVu Sans" font-size="29" font-weight="normal" fill="#000000">(b)</text>
+  </g>
+  <g id="decoder-layer">
+    <rect x="545.9" y="61.4" width="237.5" height="422.2" rx="6" fill="#ffffff" stroke="#000000" stroke-width="0.94" />
+    <polyline points="518.4,224 546,61.5" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 6" stroke-linecap="round" />
+    <polyline points="518,302 546,483.5" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 6" stroke-linecap="round" />
+    <polyline points="767.5,141 802.5,23" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 6" stroke-linecap="round" />
+    <polyline points="767.5,207.5 805,535" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 6" stroke-linecap="round" />
+    <polyline points="670.25,61.5 670.25,83.1" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="670.25,89.8 663.55,83.1 676.95,83.1" fill="#000000" />
+    <rect x="572.8" y="89.8" width="194.9" height="39.8" rx="5.5" fill="#d8d8d8" stroke="#000000" stroke-width="0.94" />
+    <text transform="translate(669.654 118.284) scale(1.015 1.02)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">LayerNorm</text>
+    <polyline points="670.25,129.6 670.25,139.60000000000002" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="670.25,146.3 663.55,139.60000000000002 676.95,139.60000000000002" fill="#000000" />
+    <rect x="572.8" y="146.3" width="194.9" height="62.2" rx="5.5" fill="#262626" stroke="#000000" stroke-width="0.94" />
+    <text transform="translate(672.734 169.897) scale(0.91 0.926)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#ffffff">Multi-Head</text>
+    <text transform="translate(670.667 197.901) scale(0.925 0.923)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#ffffff">Attention</text>
+    <polyline points="670.25,208.5 670.25,218.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="670.25,224.7 663.55,218.0 676.95,218.0" fill="#000000" />
+    <rect x="572.8" y="224.7" width="194.9" height="39.8" rx="5.5" fill="#d8d8d8" stroke="#000000" stroke-width="0.94" />
+    <text transform="translate(670.584 252.606) scale(0.889 0.935)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">Residual</text>
+    <polyline points="670.25,264.5 670.25,285.6" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="670.25,292.3 663.55,285.6 676.95,285.6" fill="#000000" />
+    <rect x="572.8" y="292.3" width="194.9" height="40" rx="5.5" fill="#d8d8d8" stroke="#000000" stroke-width="0.94" />
+    <text transform="translate(669.654 320.884) scale(1.015 1.02)" text-anchor="middle" font-family="Lato" font-size="25" font-weight="normal" fill="#000000">LayerNorm</text>
+    <polyline points="670.25,332.3 670.25,341.90000000000003" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="670.25,348.6 663.55,341.90000000000003 676.95,341.90000000000003" fill="#000000" />
+    <rect x="572.8" y="348.6" width="194.9" height="61.9" rx="5.5" fill="#a5a5a5" stroke="#000000" stroke-width="0.94" />
+    <text transform="translate(670.431 372.964) scale(0.923 0.931)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">Feed-Forward</text>
+    <text transform="translate(670.893 401.030) scale(0.938 0.94)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">Network</text>
+    <polyline points="670.25,410.5 670.25,420.6" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="670.25,427.3 663.55,420.6 676.95,420.6" fill="#000000" />
+    <rect x="572.8" y="427.3" width="194.9" height="40" rx="5.5" fill="#d8d8d8" stroke="#000000" stroke-width="0.94" />
+    <text transform="translate(670.584 455.306) scale(0.889 0.935)" text-anchor="middle" font-family="DejaVu Sans" font-size="25" font-weight="normal" fill="#000000">Residual</text>
+    <polyline points="670.25,467.3 670.25,476.8" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="670.25,483.5 663.55,476.8 676.95,476.8" fill="#000000" />
+    <circle cx="670.25" cy="72.5" r="3.9" />
+    <polyline points="670.25,72.5 559.6,72.5 559.6,244.6 566.0999999999999,244.6" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="572.8,244.6 566.0999999999999,251.29999999999998 566.0999999999999,237.9" fill="#000000" />
+    <circle cx="670.25" cy="276" r="3.9" />
+    <polyline points="670.25,276 559.6,276 559.6,447.3 566.0999999999999,447.3" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="572.8,447.3 566.0999999999999,454.0 566.0999999999999,440.6" fill="#000000" />
+  </g>
+  <g id="attention-dataflow">
+    <rect x="802.8" y="63.5" width="173.8" height="75.1" rx="4" fill="#fbe4d4" stroke="#000000" stroke-width="0.94" />
+    <rect x="1129.3" y="64.1" width="256" height="51.4" rx="6" fill="#f8e8e8" stroke="#000000" stroke-width="0.94" />
+    <rect x="1409.4" y="64.1" width="107.7" height="51.4" rx="2" fill="#bfbfbf" stroke="#000000" stroke-width="0.94" />
+    <rect x="1540.5" y="64.1" width="274" height="75.2" rx="6" fill="#f8e8e8" stroke="#000000" stroke-width="0.94" />
+    <rect x="1835.4" y="64.1" width="279" height="75.2" rx="6" fill="#f2e9f9" stroke="#000000" stroke-width="0.94" />
+    <text transform="translate(890.386 93.090) scale(0.819 0.955)" text-anchor="middle" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#000000">Generate</text>
+    <text transform="translate(889.973 125.049) scale(0.921 0.968)" text-anchor="middle" font-family="Lato" font-size="24" font-weight="bold" fill="#000000">QKV</text>
+    <text transform="translate(1257.705 99.434) scale(0.905 0.996)" text-anchor="middle" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#000000">Q × K<tspan font-size="15.36" dy="-12">T</tspan></text>
+    <text transform="translate(1462.890 98.046) scale(1.058 0.998)" text-anchor="middle" font-family="Lato" font-size="24" font-weight="bold" fill="#000000">Softmax</text>
+    <text transform="translate(1676.122 110.447) scale(0.998 0.944)" text-anchor="middle" font-family="DejaVu Sans" font-size="24" font-weight="bold" fill="#000000">S × V</text>
+    <text transform="translate(1974.897 110.079) scale(1.028 0.995)" text-anchor="middle" font-family="Lato" font-size="24" font-weight="bold" fill="#000000">Projection</text>
+    <polyline points="977,74.4 1028.8,74.4" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="1035.5,74.4 1028.8,81.10000000000001 1028.8,67.7" fill="#000000" />
+    <text transform="translate(1049.059 82.317) scale(0.992 0.984)" text-anchor="middle" font-family="Inter" font-size="24" font-weight="bold" fill="#000000">Q</text>
+    <polyline points="1066,74.4 1122.6,74.4" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="1129.3,74.4 1122.6,81.10000000000001 1122.6,67.7" fill="#000000" />
+    <polyline points="977,100.8 1028.8,100.8" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="1035.5,100.8 1028.8,107.5 1028.8,94.1" fill="#000000" />
+    <text transform="translate(1049.660 108.237) scale(0.823 0.963)" text-anchor="middle" font-family="Inter" font-size="24" font-weight="bold" fill="#000000">K</text>
+    <polyline points="1066,100.8 1122.6,100.8" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="1129.3,100.8 1122.6,107.5 1122.6,94.1" fill="#000000" />
+    <polyline points="977,127.5 1028.8,127.5" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="1035.5,127.5 1028.8,134.2 1028.8,120.8" fill="#000000" />
+    <text transform="translate(1048.819 135.019) scale(0.919 0.95)" text-anchor="middle" font-family="Inter" font-size="24" font-weight="bold" fill="#000000">V</text>
+    <polyline points="1066,128.5 1533.8,128.5" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="1540.5,128.5 1533.8,135.2 1533.8,121.8" fill="#000000" />
+    <polyline points="1385.3,89.5 1402.7,89.5" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="1409.4,89.5 1402.7,96.2 1402.7,82.8" fill="#000000" />
+    <polyline points="1517,89.5 1533.8,89.5" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="1540.5,89.5 1533.8,96.2 1533.8,82.8" fill="#000000" />
+    <polyline points="1814.5,101.7 1828.7,101.7" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="1835.4,101.7 1828.7,108.4 1828.7,95.0" fill="#000000" />
+    <polyline points="994,100.8 994.0,61.0" fill="none" stroke="#bf0000" stroke-width="2.6" stroke-linejoin="round" />
+    <polygon points="994,52.2 1002.8,61.0 985.2,61.0" fill="#bf0000" />
+    <circle cx="994" cy="100.8" r="4.3" fill="#bf0000" />
+    <polyline points="1012.7,127.5 1012.7,61.0" fill="none" stroke="#bf0000" stroke-width="2.6" stroke-linejoin="round" />
+    <polygon points="1012.7,52.2 1021.5,61.0 1003.9000000000001,61.0" fill="#bf0000" />
+    <circle cx="1012.7" cy="127.5" r="4.3" fill="#bf0000" />
+    <polyline points="1113.1,52.2 1113.1,91.8" fill="none" stroke="#bf0000" stroke-width="2.6" stroke-linejoin="round" />
+    <polygon points="1113.1,100.8 1104.1,91.8 1122.1,91.8" fill="#bf0000" />
+    <polyline points="1526.3,52.2 1526.3,119.5" fill="none" stroke="#bf0000" stroke-width="2.6" stroke-linejoin="round" />
+    <polygon points="1526.3,128.5 1517.3,119.5 1535.3,119.5" fill="#bf0000" />
+    <rect x="802.5" y="21" width="1312" height="31.3" rx="6.5" fill="#9cc3e4" stroke="#000000" stroke-width="0.94" />
+    <text transform="translate(1458.342 46.087) scale(0.842 1.008)" text-anchor="middle" font-family="DejaVu Sans" font-size="26" font-weight="bold" fill="#000000">KV Cache</text>
+  </g>
+</svg>
